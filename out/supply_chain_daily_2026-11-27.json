@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-29T08:00:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude-opus-5-5"},
+  "event_window": {"start": "2026-11-26", "end": "2026-11-27"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"AI infrastructure": 1, "data center": 1, "semiconductor": 1},
+    "importance_distribution": {"critical": 0, "high": 1, "relevant": 0},
+    "top_tickers": ["NVDA", "SMCI", "DELL", "YTLPOWR.KL"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261126-001",
+      "slug": "supply-disruption-nvda-smci-sea-ai-server-shipment-halt",
+      "event_date": "2026-11-26",
+      "published_at": "2026-11-26",
+      "ingested_at": "2026-11-29T08:00:00+08:00",
+      "event_type": "supply_disruption",
+      "event_type_secondary": ["trade_policy"],
+      "themes": ["AI infrastructure", "data center", "semiconductor"],
+      "regions": ["US", "MY", "SG", "TH", "ID", "CN", "TW"],
+      "importance_score": 85,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "NVIDIA 通知 Dell、Supermicro 等夥伴暫停對馬來西亞、新加坡、泰國、印尼出貨 AI 伺服器",
+      "title_original": "Nvidia halts AI server shipments to four Southeast Asian countries amid tighter US export controls (FT)",
+      "summary_zh": "據 Financial Times 引述三位知情人士，NVIDIA 已要求製造夥伴暫停 AI 伺服器出貨至馬來西亞、新加坡、泰國與印尼，Dell 與 Supermicro 已告知當地客戶訂單無法出貨。此舉緊接 BIS 11 月中旬發布的暫行最終規則：對上述國家（另含巴西）出貨先進晶片須申請許可，且向中國總部企業提供逾 1,200 萬 TPP 算力的資料中心須於 90 天內取得許可。暫停是否為暫時性尚不明，NVIDIA 未公開回應。",
+      "why_it_matters": "東南亞是過去兩年 AI 伺服器出貨與『中國以外』資料中心擴張最快的區域（馬來西亞自 2021 年核准約 950 億美元資料中心投資），出貨凍結等同把此區域需求暫時移出 NVIDIA 的可交付市場：Dell、Supermicro 及其台系 ODM/EMS 的東南亞專案營收遞延，YTL Power 等以 GPU 租賃為商業模式的當地業者面臨建置延宕；同時，原本經第三國租用算力的中國 AI 業者被迫轉向華為昇騰等國產方案，強化中國本土 AI 晶片的需求替代。後續若以許可制恢復，出貨將轉向美系 CSP 自營（享豁免但需月報）而非中資租戶，區域算力供給結構將重新分配。",
+      "tickers": ["NVDA", "DELL", "SMCI", "YTLPOWR.KL"],
+      "companies": [
+        {"name": "NVIDIA Corporation", "ticker": "NVDA", "exchange": "NASDAQ", "country": "US", "role": "supplier"},
+        {"name": "Dell Technologies Inc.", "ticker": "DELL", "exchange": "NYSE", "country": "US", "role": "affected_party"},
+        {"name": "Super Micro Computer, Inc.", "ticker": "SMCI", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "YTL Power International", "ticker": "YTLPOWR.KL", "exchange": "Bursa Malaysia", "country": "MY", "role": "customer"},
+        {"name": "U.S. Department of Commerce, Bureau of Industry and Security", "ticker": null, "exchange": null, "country": "US", "role": "regulator"}
+      ],
+      "supply_chain": {
+        "upstream": ["NVIDIA GPU", "HBM", "CoWoS"],
+        "component": "AI server (NVIDIA GPU-based)",
+        "supplier": ["NVIDIA Corporation", "Dell Technologies Inc.", "Super Micro Computer, Inc."],
+        "customer": ["Southeast Asia data center / GPU cloud operators"],
+        "end_market": ["AI data centers in Malaysia, Singapore, Thailand, Indonesia", "China-headquartered AI firms renting overseas compute"]
+      },
+      "products": ["AI server", "GPU"],
+      "materials": [],
+      "change": {
+        "type": "shipment_suspension",
+        "before": "東南亞四國可正常接收 NVIDIA AI 伺服器出貨，並為中資 AI 企業提供境外算力租賃",
+        "after": "NVIDIA 夥伴暫停對四國出貨，待 BIS 許可與合規釐清；中資租用境外算力須許可"
+      },
+      "financial_data": {
+        "amount": null, "currency": "USD", "capacity_change_pct": null, "price_change_pct": null,
+        "revenue_exposure_pct": null, "contract_duration_years": null, "effective_date": "2026-11-26"
+      },
+      "search_keywords": [
+        "nvidia", "nvda", "輝達", "dell", "supermicro", "smci", "美超微", "ytl power",
+        "ai server", "ai 伺服器", "gpu", "export controls", "出口管制", "bis",
+        "malaysia", "馬來西亞", "singapore", "新加坡", "thailand", "泰國", "indonesia", "印尼",
+        "southeast asia", "東南亞", "data center", "資料中心", "remote access", "算力租賃",
+        "shipment halt", "暫停出貨", "supply_disruption", "trade_policy",
+        "ai infrastructure", "semiconductor"
+      ],
+      "sources": [
+        {"publisher": "Financial Times (via TNGlobal)", "source_type": "wire", "url": "https://technode.global/2026/11/27/nvidia-said-to-halt-server-shipments-to-four-se-asian-countries-amid-tighter-us-export-controls-report/", "is_primary": true, "accessed_at": "2026-11-29T08:00:00+08:00"},
+        {"publisher": "Benzinga", "source_type": "wire", "url": "https://www.benzinga.com/markets/tech/26/11/63661506/nvidia-pauses-server-shipments-to-4-southeast-asian-nations-as-us-tightens-china-ai-chip-controls-report", "is_primary": false, "accessed_at": "2026-11-29T08:00:00+08:00"},
+        {"publisher": "DIGITIMES", "source_type": "trade", "url": "https://www.digitimes.com/news/a20261127VL214.html", "is_primary": false, "accessed_at": "2026-11-29T08:00:00+08:00"},
+        {"publisher": "Gibson Dunn — BIS remote access / third-country diversion rule summary", "source_type": "analyst", "url": "https://www.gibsondunn.com/wp-content/uploads/2026/11/bis-expands-advanced-computing-controls-to-address-data-center-remote-access-and-third-country-diversion.pdf", "is_primary": false, "accessed_at": "2026-11-29T08:00:00+08:00"},
+        {"publisher": "Reuters (via The Standard) — SE Asia data center shares slump", "source_type": "wire", "url": "https://www.thestandard.com.hk/innovation/article/348740/US-AI-chip-curbs-threaten-Southeast-Asia-data-center-boom-shares-slump", "is_primary": false, "accessed_at": "2026-11-29T08:00:00+08:00"}
+      ]
+    }
+  ]
+}
