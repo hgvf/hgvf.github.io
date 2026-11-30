@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-11-30T09:00:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "runtime-selected"},
+  "event_window": {"start": "2026-11-27", "end": "2026-11-29"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"PCB": 1, "optical communication": 1, "AI infrastructure": 1, "data center": 1},
+    "importance_distribution": {"relevant": 1},
+    "top_tickers": ["603228.SS", "3228.HK"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261127-001",
+      "slug": "capacity-603228-kinwong-msap-pcb-optical-module",
+      "event_date": "2026-11-27",
+      "published_at": "2026-11-27",
+      "ingested_at": "2026-11-30T09:00:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": ["PCB", "optical communication", "AI infrastructure", "data center"],
+      "regions": ["CN"],
+      "importance_score": 72,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "景旺電子董事會通過 26.8 億元人民幣珠海斗門高階 mSAP 精密線路板新廠，鎖定 800G/1.6T/3.2T 光模組",
+      "title_original": "Kinwong Electronic to invest RMB 2.68bn in high-end mSAP precision PCB project for 800G/1.6T/3.2T optical modules",
+      "summary_zh": "景旺電子 (603228.SS / 3228.HK) 11 月 27 日晚公告，董事會通過由間接全資子公司珠海景泓電子於珠海斗門富山工業園投資約 26.8 億元人民幣興建高階 mSAP 精密線路板新廠，建設期約 24 個月，以自有及自籌資金分期投入，產品主要供 800G、1.6T 與 3.2T 光模組。公司表示金灣基地既有 5 條 mSAP 產線稼動率偏高，難以滿足客戶交期需求；新增產能數字與首批出貨時間未揭露。",
+      "why_it_matters": "光模組 PCB 的 mSAP 細線路產能是 800G→1.6T 升級的瓶頸節點之一，景旺在既有 5 條已量產驗證產線之外另建新基地，屬成熟製程的規模化複製，約 2028 年起可望明顯擴大其在中系光模組廠 (Innolight、Eoptolink 等) 的 PCB 供應份額，並對勝宏、深南、滬電等同業在高階光模組板的定價與交期優勢形成壓力；對光模組廠而言，則緩解 1.6T 放量期 PCB 單一來源與交期過長的風險。惟新增產能未量化，且 24 個月建設期意味 2027 年供給緊張仍難紓解。",
+      "tickers": ["603228.SS", "3228.HK"],
+      "companies": [
+        {"name": "Shenzhen Kinwong Electronic Co., Ltd. (景旺電子)", "ticker": "603228.SS", "exchange": "SSE", "country": "CN", "role": "supplier"},
+        {"name": "Zhuhai Jinghong Electronic Technology Co., Ltd. (珠海景泓電子)", "ticker": null, "exchange": null, "country": "CN", "role": "investee"}
+      ],
+      "supply_chain": {
+        "upstream": ["ultra-thin copper foil", "ABF/BT-class laminate", "mSAP process equipment"],
+        "component": "high-end mSAP precision PCB for optical modules",
+        "supplier": ["Shenzhen Kinwong Electronic Co., Ltd."],
+        "customer": ["optical transceiver makers (unnamed)"],
+        "end_market": ["800G/1.6T/3.2T optical modules", "AI data center networking"]
+      },
+      "products": ["mSAP PCB", "800G optical module", "1.6T optical module", "3.2T optical module"],
+      "materials": ["copper foil", "copper clad laminate"],
+      "change": {
+        "type": "new_facility",
+        "before": "景旺 mSAP 產能集中於珠海金灣基地 5 條產線，稼動率偏高、交期吃緊",
+        "after": "新增珠海斗門 mSAP 新基地（投資約 26.8 億元人民幣、建設期約 24 個月），專供 800G/1.6T/3.2T 光模組 PCB"
+      },
+      "financial_data": {
+        "amount": 2680000000,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "景旺電子", "景旺电子", "kinwong", "kinwong electronic", "603228", "603228.ss", "3228", "3228.hk",
+        "珠海景泓", "msap", "pcb", "印刷電路板", "精密線路板",
+        "optical module", "光模組", "光模块", "800g", "1.6t", "3.2t", "optical transceiver",
+        "optical communication", "ai infrastructure", "data center", "capacity", "擴產", "新廠", "珠海", "斗門"
+      ],
+      "sources": [
+        {"publisher": "同花順財經 (10jqka) — 景旺電子公告轉述", "source_type": "trade", "url": "http://stock.10jqka.com.cn/20261127/c682319624.shtml", "is_primary": true, "accessed_at": "2026-11-30T09:00:00+08:00"},
+        {"publisher": "智通財經 via Investing.com", "source_type": "trade", "url": "https://cn.investing.com/news/stock-market-news/article-3689324", "is_primary": false, "accessed_at": "2026-11-30T09:00:00+08:00"},
+        {"publisher": "21財經", "source_type": "trade", "url": "https://m.21jingji.com/article/20261129/herald/78d652950ebece8d8ac02f03c981a8d6.html", "is_primary": false, "accessed_at": "2026-11-30T09:00:00+08:00"}
+      ]
+    }
+  ]
+}
