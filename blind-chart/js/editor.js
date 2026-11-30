@@ -4,7 +4,7 @@
 // 網站負擔：回測數字來自預先算好的 config/preset-stats.json；快速回測的題目只在按下按鈕後才下載。
 import { $, $$, esc, toast, download } from './ui.js';
 import { allStrategies } from './strategies.js';
-import { saveCustomStrategy, deleteCustomStrategy, allSessions, setSettings } from './store.js';
+import { saveCustomStrategy, deleteCustomStrategy, customStrategies, allSessions, setSettings } from './store.js';
 import {
   INDICATORS, STOPS, SIZING, PRESETS, CATEGORIES, POS_VARS, ACCT_VARS,
   validateSpec, deepClone, prepare, barsFromPuzzle, simulate, maxWarmup, normalizeSpec, knownSeries, getKnob, setKnob, rng, presetById,
@@ -47,7 +47,8 @@ function stratList(list, currentId, page) {
         ${groups.map(([g, l]) => `<div class="strat-group">${esc(g)}</div>
         <div class="strat-list">${l.map(s => `<button data-id="${esc(s.id)}" class="${s.id === currentId ? 'on' : ''}">${esc(shortName(s))}</button>`).join('')}</div>`).join('')}
       </div>
-      <label class="btn btn-sm ed-imp">匯入策略 JSON<input type="file" id="eImp" accept="application/json" hidden></label>
+      <button class="btn btn-sm btn-primary ed-imp" id="ePaste">＋ 貼上 JSON 新增策略</button>
+      <label class="btn btn-sm ed-imp2">從檔案匯入<input type="file" id="eImp" accept="application/json,.json" hidden></label>
     </aside>`;
 }
 
@@ -65,10 +66,124 @@ export function bindAside(root, isDirty) {
   $$('.strat-list button', root).forEach(b => b.onclick = () => go(`#/editor/${encodeURIComponent(b.dataset.id)}`));
   $('#edSelect', root).onchange = e => { if (!go(e.target.value ? `#/editor/${encodeURIComponent(e.target.value)}` : '#/editor')) e.target.value = ''; };
   $$('.ed-nav', root).forEach(a => a.onclick = e => { if (isDirty && isDirty() && !confirm('目前的調整還沒儲存，確定離開？')) e.preventDefault(); });
+  $('#ePaste', root).onclick = () => { if (!isDirty || !isDirty() || confirm('目前的調整還沒儲存，確定離開？')) openImportDialog(); };
   $('#eImp', root).onchange = async e => {
-    try { const s = JSON.parse(await e.target.files[0].text()); if (!s.id) throw new Error('缺 id'); delete s.builtin; saveCustomStrategy(s); location.hash = `#/editor/${encodeURIComponent(s.id)}`; }
-    catch (err) { toast(`匯入失敗：${err.message}`); }
+    const f = e.target.files[0]; e.target.value = '';
+    if (f) openImportDialog(await f.text());
   };
+}
+
+// ───────────────────────────── 貼上 JSON / 改名 ─────────────────────────────
+/** 貼上的文字 → 策略物件。容許 ```json 圍欄、前後說明文字。 */
+export function parseStrategyText(text) {
+  let t = String(text || '').trim();
+  const fence = /```(?:json)?\s*([\s\S]*?)```/i.exec(t);
+  if (fence) t = fence[1].trim();
+  if (!t.startsWith('{')) { const a = t.indexOf('{'), b = t.lastIndexOf('}'); if (a >= 0 && b > a) t = t.slice(a, b + 1); }
+  if (!t) throw new Error('沒有內容');
+  const o = JSON.parse(t);
+  if (!o || typeof o !== 'object' || Array.isArray(o)) throw new Error('要是一個策略物件 { ... }');
+  delete o.builtin;
+  return o;
+}
+const slug = s => String(s || '').toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40);
+const newId = base => `${slug(base) || 'my'}-${Date.now().toString(36).slice(-5)}`;
+
+function dialog(html) {
+  const d = document.createElement('dialog');
+  d.className = 'card ed-dialog';
+  d.innerHTML = html;
+  document.body.appendChild(d);
+  d.addEventListener('close', () => d.remove());
+  d.addEventListener('click', e => { if (e.target === d) d.close(); });
+  d.showModal();
+  return d;
+}
+
+export function openImportDialog(prefill = '') {
+  const d = dialog(`
+    <h2>新增策略 <span class="sub">貼上策略 JSON，取個名字就能存成「我的策略」</span></h2>
+    <label class="field"><span class="lbl">策略 JSON</span>
+      <textarea class="input" id="impText" rows="14" spellcheck="false" placeholder='{ "entry": { "signal": "close > highest(close, 20)[1]" }, "stops": [ ... ], ... }'>${esc(prefill)}</textarea>
+      <span class="sub">可以直接貼整段回覆，會自動抓 \`\`\`json 區塊裡的內容。格式見 <a class="link" href="#/guide">JSON 寫法</a>。</span>
+    </label>
+    <div class="form-grid imp-names">
+      <label class="field"><span class="lbl">名稱</span><input class="input" id="impName" placeholder="例：我的 20 日突破（寬停損）" maxlength="60"></label>
+      <label class="field"><span class="lbl">短名稱 <span class="sub">選單上顯示</span></span><input class="input" id="impShort" placeholder="例：寬停損突破" maxlength="16"></label>
+      <label class="field"><span class="lbl">類型</span><select class="input" id="impCat"><option value="">（不分類）</option>${CATEGORIES.map(c => `<option>${esc(c)}</option>`).join('')}</select></label>
+    </div>
+    <ul class="err-list" id="impErr"></ul>
+    <div class="ctrl" style="justify-content:flex-end">
+      <span class="sub" id="impOk" style="margin-right:auto"></span>
+      <button class="btn" id="impCancel">取消</button>
+      <button class="btn btn-primary" id="impSave" disabled>儲存</button>
+    </div>`);
+  const $d = s => d.querySelector(s);
+  let parsed = null, touched = { name: false, short: false };
+  const check = () => {
+    parsed = null;
+    const txt = $d('#impText').value;
+    if (!txt.trim()) { $d('#impErr').innerHTML = ''; $d('#impOk').textContent = ''; $d('#impSave').disabled = true; return; }
+    let errs;
+    try {
+      const o = parseStrategyText(txt);
+      errs = validateSpec({ ...o, id: o.id || 'new' });          // 沒有 id 也行，存檔時自動產生
+      parsed = o;
+      if (!touched.name && o.name) $d('#impName').value = o.name;
+      if (!touched.short && o.short) $d('#impShort').value = o.short;
+      if (o.category && CATEGORIES.includes(o.category) && !$d('#impCat').dataset.touched) $d('#impCat').value = o.category;
+    } catch (e) { errs = [{ path: 'JSON', message: e.message }]; }
+    $d('#impErr').innerHTML = errs.map(e => `<li><code>${esc(e.path)}</code>：${esc(e.message)}</li>`).join('');
+    $d('#impOk').innerHTML = errs.length ? `<span class="tag neg">${errs.length} 個錯誤</span>` : '<span class="ok-badge">✓ 規則有效</span>';
+    $d('#impSave').disabled = !!errs.length || !$d('#impName').value.trim();
+  };
+  $d('#impText').addEventListener('input', check);
+  $d('#impName').addEventListener('input', () => { touched.name = true; check(); });
+  $d('#impShort').addEventListener('input', () => { touched.short = true; });
+  $d('#impCat').addEventListener('change', e => { e.target.dataset.touched = '1'; });
+  $d('#impCancel').onclick = () => d.close();
+  $d('#impSave').onclick = () => {
+    if (!parsed) return;
+    const name = $d('#impName').value.trim(), short = $d('#impShort').value.trim(), cat = $d('#impCat').value;
+    const s = { ...parsed, name, short: short || name.slice(0, 16) };
+    if (cat) s.category = cat; else delete s.category;
+    const mine = customStrategies().some(x => x.id === s.id);
+    if (!s.id || presetById(s.id) || (mine && !confirm(`已經有 id 為「${s.id}」的策略，要覆蓋它嗎？\n（按「取消」會另存成新的策略）`))) s.id = newId(s.id || name);
+    saveCustomStrategy(s);
+    d.close();
+    toast(`已新增「${s.short}」`);
+    location.hash = `#/editor/${encodeURIComponent(s.id)}`;
+  };
+  check();
+  (prefill ? $d('#impName') : $d('#impText')).focus();
+}
+
+function openRenameDialog(spec, onDone) {
+  const d = dialog(`
+    <h2>改名</h2>
+    <div class="form-grid imp-names">
+      <label class="field"><span class="lbl">名稱</span><input class="input" id="rnName" maxlength="60" value="${esc(spec.name || '')}"></label>
+      <label class="field"><span class="lbl">短名稱 <span class="sub">選單上顯示</span></span><input class="input" id="rnShort" maxlength="16" value="${esc(spec.short || '')}"></label>
+    </div>
+    <p class="sub">只改名字，規則不變；目前還沒儲存的調整也不會被存進去。</p>
+    <div class="ctrl" style="justify-content:flex-end;margin-top:10px">
+      <button class="btn" id="rnCancel">取消</button>
+      <button class="btn btn-primary" id="rnSave">儲存</button>
+    </div>`);
+  const $d = s => d.querySelector(s);
+  $d('#rnCancel').onclick = () => d.close();
+  const go = () => {
+    const name = $d('#rnName').value.trim(), short = $d('#rnShort').value.trim();
+    if (!name) { toast('名稱不能空白'); return; }
+    const stored = customStrategies().find(x => x.id === spec.id) || spec;
+    saveCustomStrategy({ ...stored, name, short: short || name.slice(0, 16) });
+    d.close();
+    toast('已改名');
+    onDone(name, short || name.slice(0, 16));
+  };
+  $d('#rnSave').onclick = go;
+  d.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target.tagName === 'INPUT') { e.preventDefault(); go(); } });
+  $d('#rnName').select();
 }
 export { stratList };
 
@@ -159,7 +274,8 @@ function renderStrategy(root, list, stats, loaded) {
           <span id="eOk"></span>
           <span class="dirty-tag" id="dirtyTag" hidden>● 已調整，還沒儲存</span>
         </div>
-        <h2 class="ed-title">${esc(shortName(spec))}</h2>
+        <h2 class="ed-title"><span id="eTitle">${esc(shortName(spec))}</span>${builtin ? '' : ' <button class="btn btn-sm ed-rename" id="eRename" title="改名">✎ 改名</button>'}</h2>
+        ${!builtin && spec.name && spec.name !== shortName(spec) ? `<p class="sub" id="eFullName">${esc(spec.name)}</p>` : ''}
         ${spec.idea ? `<p class="ed-idea">${esc(spec.idea)}</p>` : ''}
         ${statLine(baseId, stats)}
         <ul class="err-list" id="eErr"></ul>
@@ -212,6 +328,11 @@ function renderStrategy(root, list, stats, loaded) {
     const s = { ...deepClone(spec), id: `${spec.id}-copy-${Date.now().toString(36).slice(-4)}`, name: `${spec.name || spec.id}（複製）`, short: `${shortName(spec)}（複製）`, basedOn: baseId || undefined };
     saveCustomStrategy(s); location.hash = `#/editor/${encodeURIComponent(s.id)}`;
   };
+  $('#eRename') && ($('#eRename').onclick = () => openRenameDialog(spec, (name, short) => {
+    for (const o of [spec, orig]) { o.name = name; o.short = short; }
+    location.hash = `#/editor/${encodeURIComponent(spec.id)}`;
+    window.dispatchEvent(new HashChangeEvent('hashchange'));     // 重畫側欄與標題
+  }));
   $('#eDel') && ($('#eDel').onclick = () => { if (confirm('刪除這個策略？')) { deleteCustomStrategy(spec.id); location.hash = '#/editor'; } });
   $('#edTabs').onclick = e => {
     const b = e.target.closest('[data-t]'); if (!b) return;
