@@ -398,3 +398,11 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .84rem; }
   .live-fields { grid-template-columns: minmax(0, 1fr); }
   .live-chart { height: 62dvh; min-height: 340px; }
 }
+
+/* ── 策略：貼上 JSON / 改名 ── */
+.ed-imp2 { margin-top: 6px; }
+.ed-rename { vertical-align: middle; margin-left: 6px; font-size: .78rem; padding: 4px 9px; }
+.ed-dialog { width: min(760px, calc(100vw - 24px)); max-height: calc(100dvh - 32px); overflow-y: auto; margin: auto; padding: 18px; border: 1px solid var(--line-strong); background: var(--card-solid); }
+.ed-dialog::backdrop { background: rgba(42, 26, 14, .38); }
+.ed-dialog textarea { min-height: 220px; }
+.ed-dialog .imp-names { grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); margin-top: 4px; }
