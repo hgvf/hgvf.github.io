@@ -12,7 +12,7 @@
 // Bump this whenever the price-fetch logic changes so the live deployment can be
 // verified by visiting /version. "batched-v7" = single batched Yahoo v7 quote
 // call + single Firestore commit (~8 subrequests total, well under the 50 limit).
-const WORKER_VERSION = 'batched-v7+spark50+retry+paginate+chart-v8+diag+host-fallback+snapshot+variants-2026-11-06';
+const WORKER_VERSION = 'batched-v7+spark50+retry+paginate+chart-v8+diag+host-fallback+snapshot+variants+ohlc+search-2026-11-30';
 
 export default {
   async fetch(request, env) {
@@ -39,12 +39,15 @@ export default {
         .split(',').map(s => s.trim()).filter(Boolean).slice(0, 25);
       const range    = url.searchParams.get('range')    || '6mo';
       const interval = url.searchParams.get('interval') || '1d';
+      // ohlc=1 → each entry also carries split/dividend-adjusted bars
+      // { t:[date], o, h, l, c, v } (blind-chart「最新行情」tab).
+      const ohlc     = url.searchParams.get('ohlc') === '1';
       if (!symbols.length) {
         return new Response(JSON.stringify({ ok: false, error: 'no symbols' }), { status: 400, headers: jsonHeaders() });
       }
       try {
         const session = await getYahooSession();
-        const data = await fetchChartSeries(symbols, range, interval, session);
+        const data = await fetchChartSeries(symbols, range, interval, session, ohlc);
         return new Response(JSON.stringify({ ok: true, range, interval, data }), { headers: jsonHeaders() });
       } catch (err) {
         return new Response(JSON.stringify({ ok: false, error: err.message }), { status: 500, headers: jsonHeaders() });
@@ -74,6 +77,20 @@ export default {
       try {
         const out = await snapshotPrices(env, symbols, !!body.refresh);
         return new Response(JSON.stringify({ ok: true, ...out }), { headers: jsonHeaders() });
+      } catch (err) {
+        return new Response(JSON.stringify({ ok: false, error: err.message }), { status: 500, headers: jsonHeaders() });
+      }
+    }
+
+    // Public ticker lookup (Yahoo autocomplete) — fallback for the blind-chart
+    // ticker box when a code is not in its static index. GET /search?q=005930
+    // Returns { ok, quotes:[{ symbol, name, exchange, type }] } (equities + ETFs only).
+    if (url.pathname === '/search') {
+      const q = (url.searchParams.get('q') || '').trim().slice(0, 20);
+      if (!q) return new Response(JSON.stringify({ ok: false, error: 'no query' }), { status: 400, headers: jsonHeaders() });
+      try {
+        const quotes = await yahooSearch(q);
+        return new Response(JSON.stringify({ ok: true, quotes }), { headers: { ...jsonHeaders(), 'Cache-Control': 'public, max-age=3600' } });
       } catch (err) {
         return new Response(JSON.stringify({ ok: false, error: err.message }), { status: 500, headers: jsonHeaders() });
       }
@@ -596,16 +613,16 @@ async function fetchSparkData(symbols, session) {
    "查無股價資料" in the UI — whereas the crumb-authenticated chart endpoint works
    like the v7 quote path. Highlight News only ever passes a handful of tickers
    (capped at 25), so per-symbol requests stay well under the 50-subrequest cap. */
-async function fetchChartSeries(symbols, range, interval, session) {
+async function fetchChartSeries(symbols, range, interval, session, ohlc = false) {
   const out = {};
   for (const sym of symbols) {
-    let entry = await fetchOneChart(sym, range, interval, session);
+    let entry = await fetchOneChart(sym, range, interval, session, ohlc);
     // A single transient 401 (stale crumb) / 429 shouldn't blank a symbol —
     // refresh the session once and retry, mirroring the quote-batch retry.
     if (!entry) {
       await sleep(200);
       session = (await getYahooSession()) || session;
-      entry = await fetchOneChart(sym, range, interval, session);
+      entry = await fetchOneChart(sym, range, interval, session, ohlc);
     }
     if (entry) out[sym] = entry;
   }
@@ -614,10 +631,11 @@ async function fetchChartSeries(symbols, range, interval, session) {
 
 /* Single-symbol v8 chart fetch → { name, currency, series:[{date, close}] } or
    null on any failure/empty response. */
-async function fetchOneChart(symbol, range, interval, session) {
+async function fetchOneChart(symbol, range, interval, session, ohlc = false) {
   try {
     let url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(symbol)}`
-      + `?range=${encodeURIComponent(range)}&interval=${encodeURIComponent(interval)}`;
+      + `?range=${encodeURIComponent(range)}&interval=${encodeURIComponent(interval)}`
+      + (ohlc ? '&events=div%2Csplit&includeAdjustedClose=true' : '');
     if (session?.crumb) url += `&crumb=${encodeURIComponent(session.crumb)}`;
     const res = await fetch(url, {
       headers: { 'User-Agent': YAHOO_UA, ...(session?.cookie ? { Cookie: session.cookie } : {}) },
@@ -636,14 +654,60 @@ async function fetchOneChart(symbol, range, interval, session) {
       series.push({ date: new Date(ts[j] * 1000).toISOString().slice(0, 10), close: Math.round(c * 100) / 100 });
     }
     if (!series.length) return null;
-    return {
+    const entry = {
       name: meta.shortName || meta.longName || meta.symbol || symbol,
       currency: meta.currency || null,
       series,
     };
+    if (ohlc) entry.bars = ohlcBars(r);
+    return entry;
   } catch {
     return null;
   }
+}
+
+/* v8 chart result → adjusted { t, o, h, l, c, v }. Open/high/low are scaled by
+   adjclose/close of the same bar (Yahoo's "auto adjust"), so splits and
+   dividends do not show up as price gaps. Bars without a close are dropped;
+   dates use the exchange's local time zone (gmtoffset). */
+function ohlcBars(r) {
+  const q   = r.indicators?.quote?.[0] || {};
+  const adj = r.indicators?.adjclose?.[0]?.adjclose || [];
+  const off = r.meta?.gmtoffset || 0;
+  const ts  = r.timestamp || [];
+  const out = { t: [], o: [], h: [], l: [], c: [], v: [] };
+  const rd  = x => Math.round(x * 10000) / 10000;
+  for (let j = 0; j < ts.length; j++) {
+    const c = q.close?.[j];
+    if (c == null || !(c > 0)) continue;
+    const f = adj[j] > 0 ? adj[j] / c : 1;
+    const o = q.open?.[j] ?? c, h = q.high?.[j] ?? Math.max(o, c), l = q.low?.[j] ?? Math.min(o, c);
+    const date = new Date((ts[j] + off) * 1000).toISOString().slice(0, 10);
+    if (out.t.length && out.t[out.t.length - 1] === date) {           // live bar duplicated → keep the latest
+      for (const k of ['t', 'o', 'h', 'l', 'c', 'v']) out[k].pop();
+    }
+    out.t.push(date);
+    out.o.push(rd(o * f)); out.h.push(rd(h * f)); out.l.push(rd(l * f)); out.c.push(rd(c * f));
+    out.v.push(q.volume?.[j] ?? 0);
+  }
+  return out;
+}
+
+/* Yahoo autocomplete → [{ symbol, name, exchange, type }] (equities + ETFs). */
+async function yahooSearch(q) {
+  for (const host of ['query2', 'query1']) {
+    try {
+      const url = `https://${host}.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(q)}`
+        + '&quotesCount=10&newsCount=0&listsCount=0&enableFuzzyQuery=false';
+      const res = await fetch(url, { headers: { 'User-Agent': YAHOO_UA } });
+      if (!res.ok) continue;
+      const data = await res.json();
+      return (data.quotes || [])
+        .filter(x => x.symbol && (x.quoteType === 'EQUITY' || x.quoteType === 'ETF'))
+        .map(x => ({ symbol: x.symbol, name: x.shortname || x.longname || x.symbol, exchange: x.exchange || '', type: x.quoteType }));
+    } catch { /* next host */ }
+  }
+  return [];
 }
 
 /* Obtain a cookie + crumb pair so the authenticated v7 quote endpoint works. */

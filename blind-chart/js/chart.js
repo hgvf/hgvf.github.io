@@ -27,26 +27,29 @@ export const TOOLS = {
   macd: { label: 'MACD', pane: 'sub', title: 'MACD 12/26/9', lines: [['_macd.macd', '#2563EB', 'DIF'], ['_macd.signal', '#EA580C', 'MACD']], hist: '_macd.hist', levels: [0] },
 };
 
-const baseOpts = (el, playStart) => ({
+// dates（選填）：每根 K 棒的真實日期（「最新行情」頁用）；沒有時軸上只顯示第幾根，不洩漏日期。
+const baseOpts = (el, playStart, dates = null) => ({
   autoSize: true,
   layout: { background: { type: 'solid', color: 'transparent' }, textColor: '#6B4C35', fontFamily: 'Inter, "Noto Sans TC", sans-serif', fontSize: 11 },
   grid: { vertLines: { color: 'rgba(120,80,30,0.07)' }, horzLines: { color: 'rgba(120,80,30,0.07)' } },
   rightPriceScale: { borderColor: 'rgba(120,80,30,0.2)', minimumWidth: 64 },
   timeScale: { borderColor: 'rgba(120,80,30,0.2)', rightOffset: 6, barSpacing: 7, minBarSpacing: 1.5,
-    tickMarkFormatter: t => { const b = barOf(t) - playStart; return b < 0 ? `${b}` : `#${b + 1}`; } },
-  localization: { timeFormatter: t => { const b = barOf(t) - playStart; return b < 0 ? `背景 ${b}` : `第 ${b + 1} 根`; }, priceFormatter: p => p.toFixed(2) },
+    tickMarkFormatter: t => { if (dates) return shortDate(dates[barOf(t)]); const b = barOf(t) - playStart; return b < 0 ? `${b}` : `#${b + 1}`; } },
+  localization: { timeFormatter: t => { if (dates) return dates[barOf(t)] || ''; const b = barOf(t) - playStart; return b < 0 ? `背景 ${b}` : `第 ${b + 1} 根`; }, priceFormatter: p => p.toFixed(2) },
   crosshair: { mode: 0 },
   handleScroll: { vertTouchDrag: false },
 });
 
+const shortDate = d => (d ? `${+d.slice(5, 7)}/${+d.slice(8, 10)}` : '');
+
 const SELL_TXT = { stop: '停損', trail: '移停', target: '停利', time_stop: '時間到', exit_signal: '賣' };
 
 export class ChartView {
-  /** opts: { playStart, spec, showVolume, tools: 一般指標的序列（computeIndicators(bars, TOOL_INDS)） } */
-  constructor(mainEl, subEl, legendEl, { playStart, spec, showVolume = true, tools = null }) {
-    this.playStart = playStart; this.spec = spec; this.legendEl = legendEl;
+  /** opts: { playStart, spec, showVolume, tools: 一般指標的序列（computeIndicators(bars, TOOL_INDS)）, dates: 真實日期（選填） } */
+  constructor(mainEl, subEl, legendEl, { playStart, spec, showVolume = true, tools = null, dates = null }) {
+    this.playStart = playStart; this.spec = spec; this.legendEl = legendEl; this.dates = dates;
     this.toolSeries = tools || {};
-    this.chart = LC().createChart(mainEl, baseOpts(mainEl, playStart));
+    this.chart = LC().createChart(mainEl, baseOpts(mainEl, playStart, dates));
     this.candles = this.chart.addCandlestickSeries({ upColor: COL.up, downColor: COL.down, borderUpColor: COL.up, borderDownColor: COL.down, wickUpColor: COL.up, wickDownColor: COL.down, priceLineVisible: false });
     this.vol = showVolume ? this.chart.addHistogramSeries({ priceScaleId: 'vol', priceFormat: { type: 'volume' }, lastValueVisible: false, priceLineVisible: false }) : null;
     if (this.vol) this.chart.priceScale('vol').applyOptions({ scaleMargins: { top: 0.82, bottom: 0 } });
@@ -105,7 +108,7 @@ export class ChartView {
     if (!id) { this.subEl.hidden = true; if (this.sub) { this.sub.remove(); this.sub = null; } this.subEl.querySelector('.sub-legend')?.remove(); return; }
     this.subEl.hidden = false;
     if (!this.sub) {
-      this.sub = LC().createChart(this.subEl, { ...baseOpts(this.subEl, this.playStart), timeScale: { visible: false, rightOffset: 6, barSpacing: 7 } });
+      this.sub = LC().createChart(this.subEl, { ...baseOpts(this.subEl, this.playStart, this.dates), timeScale: { visible: false, rightOffset: 6, barSpacing: 7 } });
       this.sub.timeScale().subscribeVisibleLogicalRangeChange(r => { if (r && !this._syncing) { this._syncing = true; this.chart.timeScale().setVisibleLogicalRange(r); this._syncing = false; } });
     }
     this.subSeries.forEach(s => this.sub.removeSeries(s.s));
