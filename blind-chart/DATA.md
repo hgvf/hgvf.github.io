@@ -81,3 +81,11 @@ node blind-chart/tools/gen-puzzles.mjs --segments build/segments.jsonl.gz --out 
 
 - `config/universe.json`：每市場的流動性門檻（片段內成交金額中位數）、單日漲跌幅上限、連續零成交量上限
 - `config/puzzles.json`：背景 / 可操作 / 揭曉根數、每市場題數、regime 配額、`minSignals`、`seed`
+
+## 5. 「最新行情」分頁（不用題庫）
+
+`#/live`：輸入真實代號 → 抓最近 N 根日 K → 用同一份 engine 跑影子帳戶（完全照規則），顯示歷史進出場與最新一根的狀態。
+
+- **行情**：`watchlist-worker` 的 `GET /chart?symbols=2330.TW&range=1y&ohlc=1`（Yahoo v8 chart，還原權值的 OHLCV）。worker 要重新部署（`worker/**` 合併到 main 會自動部署）才有 `ohlc=1`；舊版 worker 只回收盤價，頁面會用收盤價代替開高低並顯示警告。
+- **代號索引**：`config/tickers.json`，由 `python blind-chart/tools/build_tickers.py` 產生（TWSE / TPEx 中文簡稱、NASDAQ trader、JPX 英文名、KRX KIND）。美股用英文代號搜尋，其他市場只認數字代號。索引裡找不到（例如韓股）時，退回 worker 的 `GET /search?q=`（Yahoo 自動完成）。
+- 部位以 1 股為單位（台股零股），避免高價股一張都買不起。

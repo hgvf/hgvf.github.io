@@ -10,6 +10,7 @@ import { renderReport } from './report.js';
 import { renderHistory } from './history.js';
 import { renderEditor } from './editor.js';
 import { renderGuide } from './guide.js';
+import { renderLive, stopLive } from './live.js';
 import { qm, initTips } from './glossary.js';
 import { loadPresetStats } from './presetstats.js';
 
@@ -17,12 +18,13 @@ const view = $('#view');
 
 async function route() {
   stopPlay();
+  stopLive();
   const [, name = 'setup', arg] = (location.hash || '#/setup').split('/');
   $$('#nav a').forEach(a => a.classList.toggle('active', a.dataset.route === name || (name === 'report' && a.dataset.route === 'history') || (name === 'guide' && a.dataset.route === 'editor')));
   view.innerHTML = '';
   view.className = 'view';
   try {
-    await bannerForBank();
+    if (name === 'live') $('#banner').hidden = true; else await bannerForBank();
     if (name === 'play') {
       let id = arg;
       if (!id) { const s = (await allSessions()).find(x => x.status === 'playing'); id = s?.id; }
@@ -32,6 +34,7 @@ async function route() {
     else if (name === 'history') await renderHistory(view);
     else if (name === 'editor') await renderEditor(view, arg);
     else if (name === 'guide') await renderGuide(view);
+    else if (name === 'live') await renderLive(view, arg);
     else await renderSetup(view);
   } catch (e) {
     console.error(e);
