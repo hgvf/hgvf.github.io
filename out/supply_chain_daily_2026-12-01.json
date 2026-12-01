@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-02T06:40:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude-opus-5-5"},
+  "event_window": {"start": "2026-11-30", "end": "2026-12-01"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"robotics": 1, "humanoid robotics": 1, "industrial automation": 1, "defense": 1},
+    "importance_distribution": {"critical": 0, "high": 1, "relevant": 0},
+    "top_tickers": ["TSLA", "002050.SZ", "601689.SS"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261130-001",
+      "slug": "trade-policy-china-legged-robot-joint-module-export-control",
+      "event_date": "2026-11-30",
+      "published_at": "2026-11-30",
+      "ingested_at": "2026-12-02T06:40:00+08:00",
+      "event_type": "trade_policy",
+      "event_type_secondary": [],
+      "themes": ["robotics", "humanoid robotics", "industrial automation", "defense"],
+      "regions": ["CN", "US"],
+      "importance_score": 85,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "中國商務部、海關總署公告2026年第63號：腿足式機器人、一體化關節模組及相關軟體/技術納入兩用物項出口管制，12/29 生效",
+      "title_original": "MOFCOM & GAC Announcement No. 63 of 2026: Decision on Export Controls on Certain Legged Robot-Related Items",
+      "summary_zh": "商務部與海關總署於 11/30 發布第63號公告，將腿足式與輪腿式機器人（2B905.a；重量≥80kg、速度≥20km/h、續航≥15km、具無線/衛星通訊等任一條件即受管）、專為其設計且最大扭矩>200 N·m 及扭矩密度>100 N·m/kg 的一體化關節模組（2B905.b，含電機、減速器、編碼器、驅動器）、以及適用於所有腿足式機器人（含雙足人形）的作業系統、模擬、雲邊端平台、資料採集與模型訓練軟體（2D905）和靈巧手、柔性關節、多模態感知、決策、群體協同等10類技術（2E905）納入兩用物項出口管制清單，12/29 起出口須取得許可，無到期日。",
+      "why_it_matters": "中國是全球四足機器人與人形機器人關節/執行器的主要供應地，此公告把出口從自由貿易改為逐案許可：(1) Unitree 等中國廠的高規四足機型與重載關節模組出口須經審批，海外整機商與研究機構的取得時程與不確定性上升；(2) 更關鍵的是 2D905/2E905 軟體與技術管制涵蓋所有腿足式（含雙足人形），Tesla Optimus 等海外人形機器人專案若依賴三花智控、拓普集團等中國供應商的靈巧手/柔性關節設計，向美國或墨西哥廠技轉將需中國許可，迫使 OEM 加速非中國關節、減速器與致動器的雙供/在地化，日本 Harmonic Drive、Nabtesco 及美系致動器廠的議價力與份額有望提升；(3) 搭配 2024 年第46號公告禁止兩用物項流向美國軍事終端用戶，美方國防/無人地面載具專案取得中國零組件的路徑實質關閉。",
+      "tickers": ["TSLA", "002050.SZ", "601689.SS"],
+      "companies": [
+        {"name": "Ministry of Commerce of the PRC (MOFCOM)", "ticker": null, "exchange": null, "country": "CN", "role": "regulator"},
+        {"name": "General Administration of Customs of the PRC", "ticker": null, "exchange": null, "country": "CN", "role": "regulator"},
+        {"name": "Unitree Robotics", "ticker": null, "exchange": null, "country": "CN", "role": "affected_party"},
+        {"name": "AgiBot", "ticker": null, "exchange": null, "country": "CN", "role": "affected_party"},
+        {"name": "Tesla, Inc.", "ticker": "TSLA", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "Zhejiang Sanhua Intelligent Controls Co., Ltd.", "ticker": "002050.SZ", "exchange": "SZSE", "country": "CN", "role": "affected_party"},
+        {"name": "Ningbo Tuopu Group Co., Ltd.", "ticker": "601689.SS", "exchange": "SSE", "country": "CN", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["servo motor", "harmonic/planetary reducer", "encoder", "motor driver"],
+        "component": "integrated joint module / legged robot / robot software & technology",
+        "supplier": ["Unitree Robotics", "AgiBot", "Zhejiang Sanhua Intelligent Controls Co., Ltd.", "Ningbo Tuopu Group Co., Ltd."],
+        "customer": ["Tesla, Inc.", "overseas robot OEMs", "research institutions"],
+        "end_market": ["humanoid robotics", "quadruped robots", "industrial inspection", "defense unmanned ground vehicles"]
+      },
+      "products": ["legged robot", "wheel-legged robot", "integrated joint module", "dexterous hand", "robot operating system"],
+      "materials": [],
+      "change": {
+        "type": "export_license_requirement",
+        "before": "中國產腿足式機器人、高扭矩關節模組及相關軟體/技術可自由出口，海外 OEM 可直接採購或由中國供應商技轉至海外廠",
+        "after": "2026/12/29 起符合門檻的整機、>200 N·m 關節模組，以及所有腿足式（含人形）相關軟體與10類技術出口均須取得商務部兩用物項許可，報關須標註管制編碼"
+      },
+      "financial_data": {
+        "amount": null, "currency": null, "capacity_change_pct": null, "price_change_pct": null,
+        "revenue_exposure_pct": null, "contract_duration_years": null, "effective_date": "2026-12-29"
+      },
+      "search_keywords": [
+        "mofcom", "商務部", "海關總署", "export control", "出口管制", "兩用物項", "dual-use",
+        "legged robot", "腿足式機器人", "四足機器人", "quadruped", "humanoid", "人形機器人",
+        "joint module", "關節模組", "一體化關節", "actuator", "dexterous hand", "靈巧手",
+        "unitree", "宇樹", "agibot", "智元", "tesla", "tsla", "optimus",
+        "sanhua", "三花智控", "002050.sz", "002050", "tuopu", "拓普集團", "601689.ss", "601689",
+        "trade_policy", "robotics", "humanoid robotics", "industrial automation", "defense", "2b905"
+      ],
+      "sources": [
+        {"publisher": "MOFCOM — 商務部 海關總署公告2026年第63號", "source_type": "primary", "url": "https://www.mofcom.gov.cn/zwgk/zcfb/art/2026/art_15dd5d4a7e144c8ebbe2ce80f446d05f.html", "is_primary": true, "accessed_at": "2026-12-02T06:25:00+08:00"},
+        {"publisher": "Geopolitechs", "source_type": "analyst", "url": "https://www.geopolitechs.org/p/mofcom-announcements-62-and-63-retaliation", "is_primary": false, "accessed_at": "2026-12-02T06:22:00+08:00"},
+        {"publisher": "CASRAI", "source_type": "trade", "url": "https://casrai.org/news/china-mofcom-announcement-63-legged-robots-export-controls-2026", "is_primary": false, "accessed_at": "2026-12-02T06:20:00+08:00"}
+      ]
+    }
+  ]
+}
