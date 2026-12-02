@@ -1,0 +1,486 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-02T08:00:00+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude-opus-5-5"
+  },
+  "event_window": {
+    "start": "2026-12-01",
+    "end": "2026-12-01"
+  },
+  "event_count": 3,
+  "digest": {
+    "themes_distribution": {
+      "semiconductor": 3,
+      "AI infrastructure": 1
+    },
+    "importance_distribution": {
+      "critical": 0,
+      "high": 2,
+      "relevant": 1
+    },
+    "top_tickers": [
+      "5333.T",
+      "002371.SZ",
+      "6856.T",
+      "4901.T",
+      "AMAT",
+      "LRCX",
+      "8035.T"
+    ]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261201-001",
+      "slug": "capacity-ngk-susceptor-chamber-parts-70pct-expansion",
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "ingested_at": "2026-12-02T08:00:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": [
+        "semiconductor",
+        "AI infrastructure"
+      ],
+      "regions": [
+        "JP",
+        "US",
+        "MY"
+      ],
+      "importance_score": 86,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "NGK 宣布投資約 2,065 億日圓，於日本、美國、馬來西亞擴充半導體設備用陶瓷部材（susceptor／chamber 部材）產能約 70%",
+      "title_original": "NGK to boost global production capacity for semiconductor manufacturing equipment products",
+      "summary_zh": "NGK（日本碍子）12/1 公告至 2029 年前投資約 2,065 億日圓：新設小牧工廠約 470 億、石川工廠約 1,200 億（含已公布 700 億，獲國家補助）、馬來西亞約 240 億日圓，將前段製程用 susceptor（陶瓷加熱載台）與 chamber 部材全球產能提升約 70%。",
+      "why_it_matters": "NGK 是 CVD／蝕刻設備用 AlN 陶瓷 susceptor 的主要供應商，此類部件是 Applied Materials、Lam Research、Tokyo Electron 等設備商在 AI 驅動擴產週期中的長交期瓶頸之一；約 70% 的擴產將緩解前段設備出貨的部件約束，並強化 NGK 在高階陶瓷部件的份額與議價力，對京瓷、Ferrotec 等同業形成產能競爭壓力。美國與馬來西亞的佈局也讓設備商得以在地化採購 chamber 部材、降低日本單一來源風險。",
+      "tickers": [
+        "5333.T",
+        "AMAT",
+        "LRCX",
+        "8035.T"
+      ],
+      "companies": [
+        {
+          "name": "NGK Insulators, Ltd. (NGK株式会社)",
+          "ticker": "5333.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "supplier"
+        },
+        {
+          "name": "Applied Materials, Inc.",
+          "ticker": "AMAT",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "customer"
+        },
+        {
+          "name": "Lam Research Corp",
+          "ticker": "LRCX",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "customer"
+        },
+        {
+          "name": "Tokyo Electron Ltd.",
+          "ticker": "8035.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "customer"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "aluminum nitride ceramics"
+        ],
+        "component": "susceptor / chamber components for wafer fab equipment",
+        "supplier": [
+          "NGK Insulators, Ltd."
+        ],
+        "customer": [
+          "Applied Materials, Inc.",
+          "Lam Research Corp",
+          "Tokyo Electron Ltd."
+        ],
+        "end_market": [
+          "semiconductor front-end fabs",
+          "AI chips",
+          "memory"
+        ]
+      },
+      "products": [
+        "susceptor",
+        "ceramic heater",
+        "chamber components"
+      ],
+      "materials": [
+        "aluminum nitride"
+      ],
+      "change": {
+        "type": "capacity_expansion",
+        "before": "susceptor 與 chamber 部材產能受限，設備商面臨長交期",
+        "after": "至 2029 年產能提升約 70%，新增小牧、石川、馬來西亞產線，美國亦有佈局"
+      },
+      "financial_data": {
+        "amount": 206500000000,
+        "currency": "JPY",
+        "capacity_change_pct": 70,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "ngk",
+        "5333.t",
+        "5333",
+        "ngk insulators",
+        "日本碍子",
+        "日本ガイシ",
+        "susceptor",
+        "ceramic heater",
+        "chamber components",
+        "陶瓷加熱器",
+        "半導體設備零部件",
+        "aluminum nitride",
+        "aln",
+        "capacity",
+        "擴產",
+        "semiconductor",
+        "半導體",
+        "wafer fab equipment",
+        "applied materials",
+        "amat",
+        "lam research",
+        "lrcx",
+        "tokyo electron",
+        "8035.t",
+        "malaysia",
+        "ai infrastructure"
+      ],
+      "sources": [
+        {
+          "publisher": "NGK株式会社 プレスリリース (via Zaikei)",
+          "source_type": "primary",
+          "url": "https://www.zaikei.co.jp/releases/3742256/",
+          "is_primary": true,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        },
+        {
+          "publisher": "MONOist (ITmedia)",
+          "source_type": "trade",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news047.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        },
+        {
+          "publisher": "中部経済新聞",
+          "source_type": "trade",
+          "url": "https://www.chukei-news.co.jp/news/2026/12/02/OK0002612020301_01/",
+          "is_primary": false,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261201-002",
+      "slug": "supply-disruption-naura-horiba-mfc-shortage-china-equipment",
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "ingested_at": "2026-12-02T08:00:00+08:00",
+      "event_type": "supply_disruption",
+      "event_type_secondary": [
+        "supplier_change"
+      ],
+      "themes": [
+        "semiconductor"
+      ],
+      "regions": [
+        "CN",
+        "JP",
+        "US"
+      ],
+      "importance_score": 80,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "中國半導體設備商陷關鍵零部件斷供：北方華創約 850 億元在手訂單受 MFC 等零件短缺拖累交付，HORIBA MFC 產能遭鎖定至 2028 年",
+      "title_original": "China chip-equipment makers' backlog stalled by shortages of MFCs, specialty steel and sensors (Jiemian exclusive)",
+      "summary_zh": "界面新聞 12/1 獨家報導：北方華創手握約 850 億元人民幣訂單，但因質量流量控制器（MFC）、大同特殊鋼、感測器等關鍵零部件短缺難以交付，中微公司、拓荊科技亦有類似情況；HORIBA 過去每年對中國供應數十萬台 MFC，相關產能已被其他客戶鎖定至 2028 年，部分型號交期約 100 週。北方華創三季報已承認個別物料供應緊張造成交付壓力。",
+      "why_it_matters": "MFC 單價僅占設備價值約 2–4%，卻成為中國前段設備國產化的硬瓶頸：海外設備龍頭（Applied Materials 等）提前鎖定 HORIBA 等日美零件產能，等於把中國設備商的出貨節奏與中國晶圓廠擴產推遲；同時為華丞電子、高凱技術等國產 MFC／零部件供應商打開驗證與份額替代窗口，HORIBA 則享有結構性賣方市場與定價權。",
+      "tickers": [
+        "002371.SZ",
+        "6856.T",
+        "688012.SS",
+        "688072.SS",
+        "AMAT"
+      ],
+      "companies": [
+        {
+          "name": "NAURA Technology Group (北方華創)",
+          "ticker": "002371.SZ",
+          "exchange": "SZSE",
+          "country": "CN",
+          "role": "affected_party"
+        },
+        {
+          "name": "HORIBA, Ltd. (堀場製作所)",
+          "ticker": "6856.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "incumbent_supplier"
+        },
+        {
+          "name": "Advanced Micro-Fabrication Equipment Inc. China (中微公司)",
+          "ticker": "688012.SS",
+          "exchange": "SSE",
+          "country": "CN",
+          "role": "affected_party"
+        },
+        {
+          "name": "Piotech Inc. (拓荊科技)",
+          "ticker": "688072.SS",
+          "exchange": "SSE",
+          "country": "CN",
+          "role": "affected_party"
+        },
+        {
+          "name": "Applied Materials, Inc.",
+          "ticker": "AMAT",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "customer"
+        },
+        {
+          "name": "華丞電子",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "new_supplier"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "specialty steel",
+          "sensors",
+          "piezoelectric ceramics"
+        ],
+        "component": "mass flow controller (MFC)",
+        "supplier": [
+          "HORIBA, Ltd.",
+          "華丞電子"
+        ],
+        "customer": [
+          "NAURA Technology Group",
+          "AMEC",
+          "Piotech"
+        ],
+        "end_market": [
+          "China wafer fabs",
+          "semiconductor equipment"
+        ]
+      },
+      "products": [
+        "mass flow controller",
+        "etch and deposition equipment"
+      ],
+      "materials": [
+        "specialty steel"
+      ],
+      "change": {
+        "type": "component_shortage",
+        "before": "中國設備商 MFC 等關鍵零件主要依賴日美進口（HORIBA 每年供應數十萬台）",
+        "after": "HORIBA 相關產能被鎖定至 2028 年、交期約 100 週，中國設備出貨受阻並被迫加速國產零件驗證"
+      },
+      "financial_data": {
+        "amount": 85000000000,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "naura",
+        "北方華創",
+        "北方华创",
+        "002371.sz",
+        "002371",
+        "horiba",
+        "堀場",
+        "6856.t",
+        "mfc",
+        "mass flow controller",
+        "質量流量控制器",
+        "零部件短缺",
+        "supply disruption",
+        "lead time",
+        "交期",
+        "amec",
+        "中微公司",
+        "688012",
+        "piotech",
+        "拓荊科技",
+        "688072",
+        "semiconductor equipment",
+        "半導體設備",
+        "國產化",
+        "localization",
+        "specialty steel",
+        "applied materials"
+      ],
+      "sources": [
+        {
+          "publisher": "界面新聞（via 新浪財經）",
+          "source_type": "trade",
+          "url": "https://finance.sina.cn/2026-12-01/detail-inkaqrkn3151761.d.html",
+          "is_primary": true,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        },
+        {
+          "publisher": "騰訊新聞",
+          "source_type": "trade",
+          "url": "https://news.qq.com/rain/a/20261201A05A0X00",
+          "is_primary": false,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        },
+        {
+          "publisher": "經濟日報 (udn)",
+          "source_type": "trade",
+          "url": "https://udn.com/news/story/7333/9914133",
+          "is_primary": false,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261201-003",
+      "slug": "capacity-fujifilm-hsinchu-cmp-slurry-plant",
+      "event_date": "2026-12-01",
+      "published_at": "2026-12-01",
+      "ingested_at": "2026-12-02T08:00:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": [
+        "semiconductor"
+      ],
+      "regions": [
+        "TW",
+        "JP"
+      ],
+      "importance_score": 71,
+      "importance_tier": "relevant",
+      "evidence_level": "reported",
+      "title_zh": "富士軟片新竹湖口新廠落成，銅 CMP 研磨液與 NTI 顯影液台灣產能 2–3 年內可望倍增，2027/4 投產",
+      "title_original": "FUJIFILM completes new Hsinchu plant; Taiwan capacity for CMP slurries and developers to more than double",
+      "summary_zh": "FUJIFILM Electronic Materials Taiwan 於 12/1 舉行新竹湖口新廠暨營運總部落成典禮，基地逾 25,000 平方公尺（大於現有新竹、台南廠合計），2027 年 4 月投產，產線於 2–3 年內逐步導入，銅 CMP 研磨液與負型顯影（NTI）顯影液產能可望增逾一倍，並與客戶開發先進封裝用 PI。",
+      "why_it_matters": "富士軟片為全球銅 CMP 研磨液龍頭、NTI 顯影液專利唯一供應者，台灣產能倍增直接對應台積電 2nm／先進封裝擴產所需耗材，降低晶圓廠對日本進口的物流與單一據點風險；同時擠壓 Entegris（CMC）、Resonac 等同業在台份額，並在先進封裝 PI 材料上與 HD MicroSystems、旭化成競爭。",
+      "tickers": [
+        "4901.T",
+        "2330.TW",
+        "ENTG"
+      ],
+      "companies": [
+        {
+          "name": "FUJIFILM Holdings Corp",
+          "ticker": "4901.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "supplier"
+        },
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co. (TSMC)",
+          "ticker": "2330.TW",
+          "exchange": "TWSE",
+          "country": "TW",
+          "role": "customer"
+        },
+        {
+          "name": "Entegris, Inc.",
+          "ticker": "ENTG",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "abrasive particles",
+          "specialty chemicals"
+        ],
+        "component": "copper CMP slurry / NTI developer",
+        "supplier": [
+          "FUJIFILM Electronic Materials Taiwan"
+        ],
+        "customer": [
+          "Taiwan Semiconductor Manufacturing Co."
+        ],
+        "end_market": [
+          "advanced logic",
+          "advanced packaging"
+        ]
+      },
+      "products": [
+        "CMP slurry",
+        "NTI developer",
+        "polyimide"
+      ],
+      "materials": [
+        "copper CMP slurry",
+        "polyimide"
+      ],
+      "change": {
+        "type": "capacity_expansion",
+        "before": "台灣產能分布於新竹、台南既有廠",
+        "after": "湖口新廠 2027/4 投產，2–3 年內 CMP 研磨液與顯影液台灣產能逾倍"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": 100,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2027-04-01"
+      },
+      "search_keywords": [
+        "fujifilm",
+        "富士軟片",
+        "富士フイルム",
+        "4901.t",
+        "4901",
+        "cmp slurry",
+        "研磨液",
+        "nti developer",
+        "顯影液",
+        "polyimide",
+        "pi",
+        "新竹",
+        "湖口",
+        "hsinchu",
+        "tsmc",
+        "台積電",
+        "2330.tw",
+        "2330",
+        "entegris",
+        "capacity",
+        "擴產",
+        "semiconductor materials",
+        "半導體材料",
+        "advanced packaging"
+      ],
+      "sources": [
+        {
+          "publisher": "TrendForce News",
+          "source_type": "trade",
+          "url": "https://www.trendforce.com/news/2026/12/02/news-fujifilm-eyes-over-2x-taiwan-capacity-for-cmp-slurries-and-developers-new-hsinchu-plant-to-open-in-april-2027/",
+          "is_primary": true,
+          "accessed_at": "2026-12-02T08:00:00+08:00"
+        }
+      ]
+    }
+  ]
+}
