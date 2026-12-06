@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-07T06:10:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude-opus-5-5"},
+  "event_window": {"start": "2026-12-04", "end": "2026-12-04"},
+  "event_count": 2,
+  "digest": {
+    "themes_distribution": {"semiconductor": 2, "advanced packaging": 1, "AI infrastructure": 1, "memory": 1},
+    "importance_distribution": {"critical": 0, "high": 2, "relevant": 0},
+    "top_tickers": ["TSM", "2330.TW", "AAPL", "AMD", "000660.KS"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261204-001",
+      "slug": "capacity-tsm-aapl-arizona-fab5-100b-expansion",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-04",
+      "ingested_at": "2026-12-07T06:10:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": ["semiconductor", "advanced packaging", "AI infrastructure"],
+      "regions": ["US", "TW"],
+      "importance_score": 86,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "台積電 Arizona 第五座晶圓廠動土，加碼 1,000 億美元，美國總投資承諾升至 2,650 億美元",
+      "title_original": "TSMC breaks ground on fifth Arizona fab, pledges additional $100 billion",
+      "summary_zh": "台積電 12/4 於 Phoenix 園區舉行第五座晶圓廠（Phase 5）動土典禮，CEO 魏哲家宣布再加碼 1,000 億美元，Arizona 投資承諾由 2020 年的 120 億美元累計升至 2,650 億美元；園區規劃含至少兩座先進封裝廠與研發中心。Apple 表示 2026 年將自該廠取得逾 1 億顆晶片，AMD 已出貨數百萬顆 Arizona 製 EPYC；魏哲家同時表示「已沒有更多晶圓可分配」，顯示先進製程產能仍吃緊。",
+      "why_it_matters": "加碼使美國本土先進製程與先進封裝產能規劃再擴大約六成（1,650→2,650 億美元承諾），Apple、AMD、Broadcom、Qualcomm 等美系客戶的 sourcing 將逐步由「台灣前段＋台灣封裝」轉為部分美國在地閉環，降低 Section 232 關稅與地緣風險暴露；目前 Arizona 晶片仍須回台封裝，兩座封裝廠落地後將直接壓縮 Amkor 以外在美 OSAT 的切入空間，並削弱 Intel Foundry（EMIB/18A）以「美國在地」為賣點的差異化。Fab 5 製程與量產時程尚未正式揭露，屬長週期產能訊號。",
+      "tickers": ["TSM", "2330.TW", "AAPL", "AMD", "AVGO", "QCOM", "INTC"],
+      "companies": [
+        {"name": "Taiwan Semiconductor Manufacturing Co.", "ticker": "TSM", "exchange": "NYSE", "country": "TW", "role": "supplier"},
+        {"name": "Taiwan Semiconductor Manufacturing Co.", "ticker": "2330.TW", "exchange": "TWSE", "country": "TW", "role": "supplier"},
+        {"name": "Apple Inc.", "ticker": "AAPL", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Advanced Micro Devices, Inc.", "ticker": "AMD", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Broadcom Inc.", "ticker": "AVGO", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Qualcomm Inc.", "ticker": "QCOM", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Intel Corporation", "ticker": "INTC", "exchange": "NASDAQ", "country": "US", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["wafer fab equipment", "silicon wafers"],
+        "component": "leading-edge logic wafers and advanced packaging",
+        "supplier": ["Taiwan Semiconductor Manufacturing Co."],
+        "customer": ["Apple Inc.", "Advanced Micro Devices, Inc.", "Broadcom Inc.", "Qualcomm Inc."],
+        "end_market": ["AI accelerators", "data center CPUs", "smartphones"]
+      },
+      "products": ["advanced logic wafers", "2nm", "advanced packaging"],
+      "materials": [],
+      "change": {
+        "type": "capacity_expansion",
+        "before": "Arizona 投資承諾 1,650 億美元，先進封裝全數在亞洲，Arizona 晶片需回台封裝",
+        "after": "承諾升至 2,650 億美元，Fab 5 動土，園區規劃含至少兩座先進封裝廠，邁向美國在地前後段閉環"
+      },
+      "financial_data": {
+        "amount": 100000000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": ["tsm", "2330.tw", "2330", "tsmc", "台積電", "taiwan semiconductor", "arizona", "phoenix", "fab 5", "亞利桑那", "apple", "aapl", "amd", "broadcom", "avgo", "qualcomm", "qcom", "intel", "intc", "capacity", "擴產", "semiconductor", "半導體", "advanced packaging", "先進封裝", "ai infrastructure", "2nm", "reshoring", "晶圓廠", "100 billion"],
+      "sources": [
+        {"publisher": "CNBC", "source_type": "wire", "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html", "is_primary": true, "accessed_at": "2026-12-07T06:05:00+08:00"},
+        {"publisher": "TechCrunch", "source_type": "trade", "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/", "is_primary": false, "accessed_at": "2026-12-07T06:05:00+08:00"},
+        {"publisher": "AppleInsider", "source_type": "trade", "url": "https://appleinsider.com/articles/26/12/04/tsmc-arizona-fab-is-supplying-100-million-chips-in-a-year-for-apple", "is_primary": false, "accessed_at": "2026-12-07T06:05:00+08:00"}
+      ]
+    },
+    {
+      "event_id": "SC-20261204-002",
+      "slug": "capacity-000660-solidigm-new-york-nand-fab-withdrawn",
+      "event_date": "2026-12-04",
+      "published_at": "2026-12-04",
+      "ingested_at": "2026-12-07T06:10:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": ["trade_policy"],
+      "themes": ["memory", "semiconductor"],
+      "regions": ["US", "KR", "CN"],
+      "importance_score": 81,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "SK hynix 旗下 Solidigm 撤回紐約 Marcy 450 億美元 NAND 雙廠計畫，終止土地租賃選擇權",
+      "title_original": "SK Hynix's Solidigm drops plan for $45 billion New York NAND chip complex",
+      "summary_zh": "Reuters 12/4 報導，SK hynix 美國子公司 Solidigm 撤回於紐約州 Marcy 興建兩座 NAND Flash 廠（初期約 450 億美元、長期最高可達 1,000 億美元）的計畫，並終止園區土地租賃選擇權，紐約州長辦公室證實。主因為美國商務部未核准 SK hynix 大連 NAND 廠擴產所需美製設備出口許可，原規劃以大連擴產獲利支應美國建廠；另有消息指 NAND 需求轉弱。Solidigm 表示正評估全球候選廠址。",
+      "why_it_matters": "此案顯示美國對中國廠的設備出口管制與美國本土 reshoring 目標正面衝突：SK hynix/Solidigm 的 NAND 產能將持續集中於大連且無法升級，美國本土 NAND 前段產能缺口未能填補，Micron 成為唯一在美具規模記憶體擴產者、議價與補貼地位相對提升；同時 Samsung、Kioxia/SanDisk 在 enterprise SSD（QLC）供應的份額競爭壓力減輕。對紐約 Marcy 園區設備與建廠供應鏈（AMAT、LRCX、TEL 等潛在訂單）屬長期需求下修。",
+      "tickers": ["000660.KS", "MU", "005930.KS", "SNDK", "285A.T"],
+      "companies": [
+        {"name": "SK hynix Inc.", "ticker": "000660.KS", "exchange": "KRX", "country": "KR", "role": "affected_party"},
+        {"name": "Solidigm", "ticker": null, "exchange": null, "country": "US", "role": "affected_party"},
+        {"name": "Micron Technology, Inc.", "ticker": "MU", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "affected_party"},
+        {"name": "Sandisk Corporation", "ticker": "SNDK", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "Kioxia Holdings Corporation", "ticker": "285A.T", "exchange": "TSE", "country": "JP", "role": "affected_party"},
+        {"name": "U.S. Department of Commerce (BIS)", "ticker": null, "exchange": null, "country": "US", "role": "regulator"},
+        {"name": "State of New York", "ticker": null, "exchange": null, "country": "US", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["wafer fab equipment"],
+        "component": "NAND flash wafers",
+        "supplier": ["SK hynix Inc.", "Solidigm"],
+        "customer": [],
+        "end_market": ["enterprise SSD", "AI data center storage"]
+      },
+      "products": ["NAND flash", "enterprise SSD"],
+      "materials": [],
+      "change": {
+        "type": "capacity_plan_cancellation",
+        "before": "Solidigm 規劃於紐約 Marcy 興建兩座 NAND 廠（約 450 億美元），並以大連廠擴產支應",
+        "after": "美國 NAND 建廠計畫撤回、租賃選擇權終止；大連擴產設備許可未獲准，NAND 新產能選址重新評估"
+      },
+      "financial_data": {
+        "amount": 45000000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2026-12-03"
+      },
+      "search_keywords": ["000660.ks", "000660", "sk hynix", "海力士", "solidigm", "nand", "nand flash", "快閃記憶體", "memory", "記憶體", "new york", "marcy", "紐約", "dalian", "大連", "export control", "出口管制", "bis", "capacity", "建廠取消", "micron", "mu", "samsung", "kioxia", "sandisk", "enterprise ssd", "semiconductor", "半導體", "reshoring"],
+      "sources": [
+        {"publisher": "Reuters (via Digital Today)", "source_type": "wire", "url": "https://www.digitaltoday.co.kr/en/view/135406/sk-hynix-solidigm-withdraws-45-billion-new-york-nand-plant-plan", "is_primary": true, "accessed_at": "2026-12-07T06:06:00+08:00"},
+        {"publisher": "Market Speaker", "source_type": "trade", "url": "https://marketspeaker.com/sk-hynix-solidigm-new-york-chip-plant-plan/", "is_primary": false, "accessed_at": "2026-12-07T06:06:00+08:00"}
+      ]
+    }
+  ]
+}
