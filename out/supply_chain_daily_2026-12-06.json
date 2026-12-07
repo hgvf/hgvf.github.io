@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-07T08:30:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude-opus-5-5"},
+  "event_window": {"start": "2026-12-06", "end": "2026-12-06"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"memory": 1, "PCB": 1, "AI infrastructure": 1},
+    "importance_distribution": {"critical": 0, "high": 0, "relevant": 1},
+    "top_tickers": ["005930.KS", "000660.KS", "009150.KS", "353200.KS", "222800.KQ"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261206-001",
+      "slug": "raw-material-bom-samsung-sk-hynix-ddr5-substrate-price-hike",
+      "event_date": "2026-12-06",
+      "published_at": "2026-12-06",
+      "ingested_at": "2026-12-07T08:30:00+08:00",
+      "event_type": "raw_material_bom",
+      "event_type_secondary": ["supply_agreement"],
+      "themes": ["memory", "PCB", "AI infrastructure"],
+      "regions": ["KR"],
+      "importance_score": 73,
+      "importance_tier": "relevant",
+      "evidence_level": "reported",
+      "title_zh": "Samsung 同意 DDR5 封裝載板再漲約 15%，為今年第二輪；SK hynix 正協商跟進",
+      "title_original": "Samsung, SK hynix to pay more for memory chip components amid AI server boom",
+      "summary_zh": "據 The Korea Herald（12/6 週日）與 ET News 報導，Samsung Electronics 已同意韓系載板供應商將 DDR5 記憶體封裝載板價格調升約 15%，為繼上半年 10–15% 漲幅後今年第二度調價；SK hynix 正與供應商協商類似漲幅。上半年漲價主因銅、金成本，此輪則是載板廠產能被 HBM/AI 伺服器用高階 FC-BGA 板排擠、標準 DDR5 載板供給吃緊。部分載板廠正與記憶體廠洽談長期供應協議（LTA），漲價預計於 2027Q1 完整反映於供應商財報。具體協議簽署日未揭露。",
+      "why_it_matters": "標準化記憶體載板通常年年降價，一年內兩度漲價代表議價權已由記憶體廠轉向載板廠：Samsung Electro-Mechanics、Daeduck Electronics、Simmtech、Haesung DS 的 BT/DDR5 載板 ASP 與毛利可望於 2027Q1 起跳升（券商估算載板每漲 10% 約增 Daeduck 隔年營益 250 億韓元）。成本端，DDR5 BOM 上升將與 DRAM 合約價上漲疊加，轉嫁至 PC/伺服器/手機 OEM；結構上，載板產能優先配給 HBM 與 AI 板，若 LTA 落地將把通用 DDR5 載板由現貨/季議價轉為鎖量長約，進一步壓縮二線記憶體與模組廠取得載板的彈性。",
+      "tickers": ["005930.KS", "000660.KS", "009150.KS", "353200.KS", "222800.KQ"],
+      "companies": [
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "customer"},
+        {"name": "SK hynix Inc.", "ticker": "000660.KS", "exchange": "KRX", "country": "KR", "role": "customer"},
+        {"name": "Samsung Electro-Mechanics Co., Ltd.", "ticker": "009150.KS", "exchange": "KRX", "country": "KR", "role": "supplier"},
+        {"name": "Daeduck Electronics Co., Ltd.", "ticker": "353200.KS", "exchange": "KRX", "country": "KR", "role": "supplier"},
+        {"name": "Simmtech Co., Ltd.", "ticker": "222800.KQ", "exchange": "KOSDAQ", "country": "KR", "role": "supplier"},
+        {"name": "Haesung DS Co., Ltd.", "ticker": null, "exchange": null, "country": "KR", "role": "supplier"}
+      ],
+      "supply_chain": {
+        "upstream": ["BT resin", "copper foil", "gold plating", "glass fabric"],
+        "component": "DDR5 memory package substrate",
+        "supplier": ["Samsung Electro-Mechanics", "Daeduck Electronics", "Simmtech", "Haesung DS"],
+        "customer": ["Samsung Electronics", "SK hynix"],
+        "end_market": ["AI server", "PC", "smartphone"]
+      },
+      "products": ["DDR5 package substrate", "BT substrate", "DDR5 DRAM", "memory module PCB"],
+      "materials": ["copper", "gold", "BT resin"],
+      "change": {
+        "type": "component_price_increase",
+        "before": "上半年 DDR5 載板已漲 10–15%（主因銅、金成本）",
+        "after": "Samsung 再接受約 15% 漲幅、SK hynix 協商中；調價主因轉為載板產能稀缺，且開始洽談 LTA"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": 15,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "samsung", "samsung electronics", "三星", "005930.ks", "005930",
+        "sk hynix", "海力士", "000660.ks", "000660",
+        "samsung electro-mechanics", "semco", "三星電機", "009150.ks", "009150",
+        "daeduck", "353200.ks", "353200", "simmtech", "222800.kq", "222800", "haesung ds",
+        "ddr5", "substrate", "載板", "package substrate", "bt substrate",
+        "price hike", "漲價", "memory", "記憶體", "dram", "pcb", "ai infrastructure",
+        "raw_material_bom", "long-term agreement", "lta", "hbm"
+      ],
+      "sources": [
+        {"publisher": "The Korea Herald (via ANI)", "source_type": "wire", "url": "https://www.aninews.in/news/business/samsung-sk-hynix-to-pay-more-for-memory-chip-components-amid-ai-server-boom20261207154341/", "is_primary": true, "accessed_at": "2026-12-07T08:20:00+08:00"},
+        {"publisher": "Android Headlines", "source_type": "trade", "url": "https://www.androidheadlines.com/2026/12/samsung-sk-hynix-memory-substrate-price-hikes.html", "is_primary": false, "accessed_at": "2026-12-07T08:20:00+08:00"},
+        {"publisher": "Particle (citing The Korea Herald)", "source_type": "trade", "url": "https://particle.news/story/samsung-agrees-to-pay-about-15-more-for-ddr5-substrates", "is_primary": false, "accessed_at": "2026-12-07T08:20:00+08:00"},
+        {"publisher": "Digital Today", "source_type": "trade", "url": "https://www.digitaltoday.co.kr/en/view/133460/memory-package-substrates-also-hit-by-short-supply-price-hikes-begin", "is_primary": false, "accessed_at": "2026-12-07T08:20:00+08:00"}
+      ]
+    }
+  ]
+}
