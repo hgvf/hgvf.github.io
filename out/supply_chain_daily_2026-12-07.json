@@ -1,0 +1,118 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-09T06:30:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude-opus-5-5"},
+  "event_window": {"start": "2026-12-07", "end": "2026-12-08"},
+  "event_count": 2,
+  "digest": {
+    "themes_distribution": {"memory": 1, "HBM": 1, "AI infrastructure": 1, "semiconductor": 1, "rare earth": 1, "critical minerals": 1, "permanent magnet": 1},
+    "importance_distribution": {"critical": 0, "high": 0, "relevant": 2},
+    "top_tickers": ["005930.KS", "000660.KS", "MU", "LIN.AX", "ILU.AX"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261207-001",
+      "slug": "raw-material-bom-samsung-q4-dram-contract-price-hike-20pct",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-07",
+      "ingested_at": "2026-12-09T06:30:00+08:00",
+      "event_type": "raw_material_bom",
+      "event_type_secondary": ["supply_disruption"],
+      "themes": ["memory", "HBM", "AI infrastructure", "semiconductor"],
+      "regions": ["KR", "US", "CN", "TW"],
+      "importance_score": 76,
+      "importance_tier": "relevant",
+      "evidence_level": "reported",
+      "title_zh": "Samsung 第四季 DRAM 合約價較前季調漲約 20%，HBM 與伺服器 DRAM 漲幅最大，為今年第四度上調",
+      "title_original": "Samsung reportedly raises Q4 DRAM contract prices about 20% (ETNews)",
+      "summary_zh": "韓國 ETNews 引述業界消息，Samsung 已與主要客戶敲定 2026 年第四季 DRAM 供貨合約，價格較第三季上漲約 20%，主要產品漲幅 15% 至 20% 以上，以 HBM 與伺服器 DRAM 最高，並已按新價出貨；這是繼 Q1 約 100%、Q2 約 30%、Q3 約 20% 後的第四次季度調漲。Samsung 未證實，表示合約價不便揭露。報導並指三大記憶體廠 2027 年 DRAM/HBM 產能已大致以長約售罄，多數客戶僅獲配需求量的 60–70%。",
+      "why_it_matters": "漲幅落在 TrendForce 預估區間（含 HBM 15–20%）上緣，代表記憶體供應商的定價權仍在擴大：成本壓力直接轉嫁至 AI 伺服器 ODM（廣達、緯創、Supermicro）與 hyperscaler 的伺服器 BOM，非 AI 的 PC／手機品牌則因只能拿到 60–70% 配額而同時面臨缺料與毛利壓縮；Samsung、SK hynix、Micron 的長約（LTA）比重上升，進一步把現貨與中小客戶擠出供給，有利於能簽長約的大型雲端客戶、不利於二線 OEM。",
+      "tickers": ["005930.KS", "000660.KS", "MU"],
+      "companies": [
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "supplier"},
+        {"name": "SK hynix Inc.", "ticker": "000660.KS", "exchange": "KRX", "country": "KR", "role": "affected_party"},
+        {"name": "Micron Technology, Inc.", "ticker": "MU", "exchange": "NASDAQ", "country": "US", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["DRAM wafer capacity", "HBM TSV capacity"],
+        "component": "DRAM (server DRAM, HBM, DDR5)",
+        "supplier": ["Samsung Electronics Co., Ltd."],
+        "customer": ["hyperscalers", "AI server ODMs", "PC/smartphone OEMs"],
+        "end_market": ["AI servers", "data center", "PC", "smartphone"]
+      },
+      "products": ["DRAM", "HBM", "server DRAM", "DDR5"],
+      "materials": [],
+      "change": {
+        "type": "contract_price_increase",
+        "before": "Q3 2026 DRAM 合約價（已較年初累計大幅上漲）",
+        "after": "Q4 2026 合約價再漲約 20%，HBM／伺服器 DRAM 漲幅最大；客戶配額僅需求量 60–70%"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": 20,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2026-10-01"
+      },
+      "search_keywords": ["samsung", "samsung electronics", "三星", "005930.ks", "005930", "sk hynix", "000660.ks", "000660", "micron", "mu", "dram", "記憶體", "memory", "hbm", "server dram", "ddr5", "contract price", "合約價", "price hike", "漲價", "allocation", "long-term agreement", "lta", "ai server", "raw_material_bom", "ai infrastructure", "semiconductor", "etnews"],
+      "sources": [
+        {"publisher": "ETNews (전자신문)", "source_type": "trade", "url": "https://m.etnews.com/20261207000341", "is_primary": true, "accessed_at": "2026-12-09T06:20:00+08:00"},
+        {"publisher": "N GLOBE", "source_type": "trade", "url": "https://nglobenews.com/en/article/south-korea-samsung-dram-prices-q4-20-percent-2026-12-08", "is_primary": false, "accessed_at": "2026-12-09T06:20:00+08:00"},
+        {"publisher": "cloudnews.tech", "source_type": "trade", "url": "https://cloudnews.tech/samsung-q4-dram-contract-prices-20-percent-etnews/", "is_primary": false, "accessed_at": "2026-12-09T06:20:00+08:00"}
+      ]
+    },
+    {
+      "event_id": "SC-20261207-002",
+      "slug": "capacity-lin-ilu-kangankunde-monazite-first-production",
+      "event_date": "2026-12-07",
+      "published_at": "2026-12-08",
+      "ingested_at": "2026-12-09T06:30:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": ["supply_agreement"],
+      "themes": ["rare earth", "critical minerals", "permanent magnet"],
+      "regions": ["MW", "AU", "KZ"],
+      "importance_score": 75,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "Lindian 馬拉威 Kangankunde 稀土礦產出首批獨居石精礦，Stage 1 年產能 2 萬噸，2027 年 1 月首船出口、供應 Iluka 精煉廠",
+      "title_original": "Lindian becomes a rare earths producer with first monazite concentrate delivered on schedule at Kangankunde",
+      "summary_zh": "Lindian Resources 於 2026-12-07 在馬拉威 Kangankunde 選礦廠產出首批獨居石精礦（12-08 公告）。Stage 1 設計產能 20,000 tpa，目標於 2027 年 3 月季底達產；首批商業出貨預定 2027 年 1 月經莫三比克 Nacala 港出口，之後按月交貨。Stage 1 產量已分配給 Iluka Resources（15 年長約，供 Eneabba 精煉廠）、一家未具名大型稀土精煉集團及 Lindian 自有哈薩克 SARECO MREC 處理廠；另推進新增 100,000 tpa 的 Stage 2 擴產。",
+      "why_it_matters": "Kangankunde 是少數進入量產的非中國大型輕稀土（NdPr 富集）礦源，首批精礦如期產出使 Iluka Eneabba 精煉廠取得第三方獨居石原料、降低其對自有礦砂與中國原料的依賴，也為西方 NdFeB 磁鐵供應鏈（機器人、國防、EV 馬達）新增可追溯的上游 feedstock；若 Stage 2 的 10 萬噸擴產落地，非中國稀土精礦供給可望顯著增加，削弱中國在稀土原料端的議價與出口管制槓桿。",
+      "tickers": ["LIN.AX", "ILU.AX"],
+      "companies": [
+        {"name": "Lindian Resources Ltd", "ticker": "LIN.AX", "exchange": "ASX", "country": "AU", "role": "supplier"},
+        {"name": "Iluka Resources Ltd", "ticker": "ILU.AX", "exchange": "ASX", "country": "AU", "role": "customer"}
+      ],
+      "supply_chain": {
+        "upstream": ["Kangankunde carbonatite ore"],
+        "component": "monazite concentrate (NdPr feedstock)",
+        "supplier": ["Lindian Resources Ltd"],
+        "customer": ["Iluka Resources Ltd", "unnamed rare earths refining group", "SARECO (Lindian, Kazakhstan)"],
+        "end_market": ["NdFeB permanent magnet", "robotics", "defense", "EV traction motors"]
+      },
+      "products": ["monazite concentrate"],
+      "materials": ["NdPr", "rare earth oxide", "monazite"],
+      "change": {
+        "type": "new_mine_production_start",
+        "before": "Kangankunde 為開發中專案，無商業產量",
+        "after": "首批獨居石精礦產出，Stage 1 設計產能 20,000 tpa，2027/1 首船出口；Stage 2 規劃再增 100,000 tpa"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": 15,
+        "effective_date": "2026-12-07"
+      },
+      "search_keywords": ["lindian", "lindian resources", "lin.ax", "lin", "iluka", "iluka resources", "ilu.ax", "ilu", "kangankunde", "malawi", "馬拉威", "monazite", "獨居石", "rare earth", "稀土", "ndpr", "eneabba", "sareco", "kazakhstan", "offtake", "permanent magnet", "永磁", "ndfeb", "critical minerals", "關鍵礦產", "capacity", "first production"],
+      "sources": [
+        {"publisher": "Lindian Resources — PR Newswire (company release)", "source_type": "primary", "url": "https://www.prnewswire.com/in/news-releases/lindian-becomes-a-rare-earths-producer-with-first-monazite-concentrate-delivered-on-schedule-at-kangankunde-302959713.html", "is_primary": true, "accessed_at": "2026-12-09T06:15:00+08:00"},
+        {"publisher": "Mining Technology", "source_type": "trade", "url": "https://www.mining-technology.com/news/lindian-monazite-offtake-malawi-project", "is_primary": false, "accessed_at": "2026-12-09T06:15:00+08:00"}
+      ]
+    }
+  ]
+}
