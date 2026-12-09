@@ -1,0 +1,136 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-10T06:30:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude-opus-5-5"},
+  "event_window": {"start": "2026-12-09", "end": "2026-12-09"},
+  "event_count": 2,
+  "digest": {
+    "themes_distribution": {"data center": 2, "AI infrastructure": 1, "power grid": 1},
+    "importance_distribution": {"critical": 0, "high": 1, "relevant": 1},
+    "top_tickers": ["005930.KS", "MOD", "NEX.PA"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261209-001",
+      "slug": "strategic-investment-samsung-mod-data-center-cooling-acquisition",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09",
+      "ingested_at": "2026-12-10T06:30:00+08:00",
+      "event_type": "strategic_investment",
+      "event_type_secondary": ["supplier_change"],
+      "themes": ["data center", "AI infrastructure"],
+      "regions": ["KR", "US", "DE"],
+      "importance_score": 82,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "Samsung 以 145 億美元全現金收購資料中心散熱大廠 Modexus Solutions（前 Modine），為韓企史上最大海外併購",
+      "title_original": "Samsung Electronics To Acquire Modexus Solutions, Expanding AI Data Center Cooling Solutions for Future Growth",
+      "summary_zh": "Samsung Electronics 宣布以約 145 億美元（每股 267.35 美元現金）收購美國資料中心散熱系統商 Modexus Solutions（NYSE: MOD，前 Modine Manufacturing）100% 股權，雙方董事會一致通過，預計 2027 年中完成。Modexus 擁有 10 國 29 座製造據點，提供 chiller、氣冷與液冷方案，客戶為北美主要 hyperscaler 與資料中心營運商；將與 Samsung 2025 年收購的德國 FläktGroup 組成「歐洲 FläktGroup＋北美 Modexus」雙核心散熱平台。",
+      "why_it_matters": "記憶體供應商 Samsung 直接切入 AI 資料中心熱管理（chiller、CDU、液冷）這一 GPU 機櫃功率密度提升後的瓶頸環節，使北美 hyperscaler 的散熱設備供應商版圖出現一個資本實力遠超同業的新對手；Vertiv、Trane、Johnson Controls 等既有散熱供應商在 hyperscaler 標案的議價力與份額可能承壓，而 Samsung 可將 HBM/伺服器 DRAM 與散熱設備綁定銷售給同一批客戶，強化其對 hyperscaler 資本支出的多元暴險。對 Modexus 原客戶而言，供應商轉為韓國集團子公司，亦引入 CFIUS 審查與交期優先順序的新變數。",
+      "tickers": ["005930.KS", "MOD"],
+      "companies": [
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "investor"},
+        {"name": "Modexus Solutions (formerly Modine Manufacturing)", "ticker": "MOD", "exchange": "NYSE", "country": "US", "role": "investee"},
+        {"name": "FläktGroup", "ticker": null, "exchange": null, "country": "DE", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["compressors", "heat exchangers", "coolant distribution units"],
+        "component": "data center cooling systems (chillers, air & liquid cooling)",
+        "supplier": ["Modexus Solutions", "FläktGroup"],
+        "customer": ["North American hyperscalers", "data center operators"],
+        "end_market": ["AI data center", "cloud computing"]
+      },
+      "products": ["chiller", "liquid cooling", "coolant distribution unit", "air cooling"],
+      "materials": [],
+      "change": {
+        "type": "vertical_integration_acquisition",
+        "before": "Modexus 為獨立美國上市散熱供應商；Samsung 散熱業務僅 FläktGroup（以歐洲為主）",
+        "after": "Samsung 取得北美 hyperscaler 散熱供應地位，形成跨歐美的資料中心散熱平台，Modexus 成為 Samsung 獨立子公司"
+      },
+      "financial_data": {
+        "amount": 14500000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "samsung", "samsung electronics", "三星", "005930.ks", "005930",
+        "modexus", "modexus solutions", "modine", "mod",
+        "fläktgroup", "flaktgroup",
+        "data center", "資料中心", "ai infrastructure",
+        "cooling", "散熱", "liquid cooling", "液冷", "chiller", "cdu",
+        "hyperscaler", "acquisition", "併購", "strategic_investment",
+        "thermal management", "vertiv"
+      ],
+      "sources": [
+        {"publisher": "Samsung Newsroom", "source_type": "primary", "url": "https://news.samsung.com/global/samsung-electronics-to-acquire-modexus-solutions-expanding-ai-data-center-cooling-solutions-for-future-growth", "is_primary": true, "accessed_at": "2026-12-10T06:20:00+08:00"},
+        {"publisher": "CNBC", "source_type": "wire", "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html", "is_primary": false, "accessed_at": "2026-12-10T06:20:00+08:00"},
+        {"publisher": "Bloomberg", "source_type": "wire", "url": "https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push", "is_primary": false, "accessed_at": "2026-12-10T06:20:00+08:00"},
+        {"publisher": "DIGITIMES", "source_type": "trade", "url": "https://www.digitimes.com/news/a20261209VL215/samsung-data-center-cooling-business-growth.html", "is_primary": false, "accessed_at": "2026-12-10T06:20:00+08:00"}
+      ]
+    },
+    {
+      "event_id": "SC-20261209-002",
+      "slug": "strategic-investment-nex-viakable-north-america-power-cable",
+      "event_date": "2026-12-09",
+      "published_at": "2026-12-09",
+      "ingested_at": "2026-12-10T06:30:00+08:00",
+      "event_type": "strategic_investment",
+      "event_type_secondary": [],
+      "themes": ["power grid", "data center"],
+      "regions": ["FR", "MX", "US"],
+      "importance_score": 74,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "Nexans 以 44 億美元收購墨西哥線纜商 Viakable，北美營收占比由約 24% 拉升至 43%",
+      "title_original": "Nexans to Acquire Viakable, Powering Up Its Electrification Pure Play Strategy in North America",
+      "summary_zh": "Nexans 與墨西哥 Xignux 簽約，以企業價值 44 億美元（約 41 億歐元、cash-free/debt-free）收購其線纜事業 Viakable 100% 股權，約為 2026E 調整後 EBITDA 11 倍。Viakable 2026 年預估營收約 34 億歐元、約 65% 來自美國；合併後 Nexans 在北美擁有 17 座線纜廠與 5 個美國配送中心。交易以約 21 億歐元增資與約 20 億歐元新債籌資，預計 2027 年 Q2 完成。",
+      "why_it_matters": "北美低／中壓電力線纜與建築用線在資料中心與電網更新需求下長期供不應求，此案讓 Nexans 一舉取得以墨西哥為基地、享 USMCA 關稅優勢的大規模產能，北美占比升至約 43%，與 Southwire、Prysmian（含 Encore Wire）形成三強競爭，壓縮中小型線纜商的報價空間；對 utilities 與資料中心 EPC 而言，供應商集中度提高、議價力下降，但墨西哥產能的整合也提供美國本土以外的近岸供貨選項。",
+      "tickers": ["NEX.PA"],
+      "companies": [
+        {"name": "Nexans S.A.", "ticker": "NEX.PA", "exchange": "Euronext Paris", "country": "FR", "role": "investor"},
+        {"name": "Viakable", "ticker": null, "exchange": null, "country": "MX", "role": "investee"},
+        {"name": "Xignux S.A. de C.V.", "ticker": null, "exchange": null, "country": "MX", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["copper rod", "aluminum rod", "insulation compounds"],
+        "component": "low/medium-voltage power cable and building wire",
+        "supplier": ["Nexans S.A.", "Viakable"],
+        "customer": ["utilities", "electrical distributors", "data center contractors"],
+        "end_market": ["power grid", "data center", "construction"]
+      },
+      "products": ["power cable", "building wire", "low-voltage cable", "medium-voltage cable"],
+      "materials": ["copper", "aluminum"],
+      "change": {
+        "type": "horizontal_consolidation_acquisition",
+        "before": "Viakable 為 Xignux 旗下獨立線纜商；Nexans 北美營收占比約 24%",
+        "after": "Nexans 整合 Viakable 美墨產能，北美占比約 43%，合併 17 座北美線纜廠"
+      },
+      "financial_data": {
+        "amount": 4400000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "nexans", "nex.pa", "nex", "viakable", "xignux",
+        "power grid", "電網", "data center", "資料中心",
+        "power cable", "電力線纜", "線纜", "building wire", "low-voltage", "medium-voltage",
+        "copper", "銅", "aluminum", "mexico", "墨西哥", "usmca",
+        "north america", "北美", "acquisition", "併購", "strategic_investment",
+        "electrification", "southwire", "prysmian"
+      ],
+      "sources": [
+        {"publisher": "Nexans — Regulated information", "source_type": "primary", "url": "https://www.nexans.com/regulated-informations/nexans-to-acquire-viakable/", "is_primary": true, "accessed_at": "2026-12-10T06:22:00+08:00"},
+        {"publisher": "GlobeNewswire (Nexans press release)", "source_type": "primary", "url": "https://www.globenewswire.com/news-release/2026/12/09/3417977/0/en/nexans-to-acquire-viakable-powering-up-its-electrification-pure-play-strategy-in-north-america.html", "is_primary": false, "accessed_at": "2026-12-10T06:22:00+08:00"},
+        {"publisher": "Investing.com", "source_type": "wire", "url": "https://www.investing.com/news/stock-market-news/nexans-shares-slump-20-on-44-billion-deal-for-cable-maker-viakable-5075613", "is_primary": false, "accessed_at": "2026-12-10T06:22:00+08:00"}
+      ]
+    }
+  ]
+}
