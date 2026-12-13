@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-14T06:30:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "runtime-selected"},
+  "event_window": {"start": "2026-12-11", "end": "2026-12-11"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"semiconductor": 1, "AI infrastructure": 1},
+    "importance_distribution": {"critical": 0, "high": 0, "relevant": 1},
+    "top_tickers": ["SNPS", "CDNS", "INTC", "TSM"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261211-001",
+      "slug": "trade-policy-bis-backside-power-quantum-worldwide-license",
+      "event_date": "2026-12-11",
+      "published_at": "2026-12-11",
+      "ingested_at": "2026-12-14T06:30:00+08:00",
+      "event_type": "trade_policy",
+      "event_type_secondary": [],
+      "themes": ["semiconductor", "AI infrastructure"],
+      "regions": ["US", "CN"],
+      "importance_score": 72,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "美國 BIS 對背面供電（BSPDN）設計軟體/製程技術、大型氦冷凍系統等四類量子與晶片技術實施全球出口許可",
+      "title_original": "Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (BIS interim final rule, FR Doc. 2026-25447)",
+      "summary_zh": "美國商務部 BIS 於 12/11 公開一項 interim final rule，12/15 於 Federal Register 刊登即生效：對四類技術的出口、再出口與境內移轉要求全球許可（case-by-case 審查）——(1) 4.5K 下冷卻功率 ≥1,500W 的大型閉環氦冷凍系統（新 ECCN 3A004）；(2) 4.5K 以下 CMOS 晶片用 Cryo-ECAD 軟體（3D008）；(3) 超穩定共振腔及相關光學元件；(4) 晶片背面供電（backside power delivery）設計軟體與開發/生產技術（3D007、3E005）。僅保留 GOV 與對 A:5 盟國的 STA 例外，BIS 估計每年新增約 100 件申請，公眾意見截止 2027/2/13。",
+      "why_it_matters": "背面供電是 2nm 世代以下（Intel 18A PowerVia、TSMC A16 Super Power Rail、Samsung SF2 系列）提升邏輯密度與降低 IR drop 的關鍵架構；把其 EDA 設計軟體與製程技術納入全球許可，等於封住中國晶圓廠（SMIC、Huawei 體系）透過 Synopsys/Cadence 授權或技術移轉跳過此節點的路徑，強化美系 EDA 與領先晶圓廠在先進節點的技術壟斷，同時 Synopsys/Cadence 在中國的新世代 PDK/工具授權面臨額外合規摩擦。成品晶片管制不變，故對既有 AI 加速器供貨無直接影響；量子方面，大型氦冷凍機與 Cryo-ECAD 的許可要求將拉長非盟國量子電腦建置的關鍵設備 lead time。（對非 A:5 地區包含台灣在內的技術移轉是否需許可，需待 FR 原文確認，屬推論。）",
+      "tickers": ["SNPS", "CDNS", "INTC", "TSM", "2330.TW", "005930.KS", "0981.HK"],
+      "companies": [
+        {"name": "U.S. Bureau of Industry and Security", "ticker": null, "exchange": null, "country": "US", "role": "regulator"},
+        {"name": "Synopsys, Inc.", "ticker": "SNPS", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "Cadence Design Systems, Inc.", "ticker": "CDNS", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "Intel Corporation", "ticker": "INTC", "exchange": "NASDAQ", "country": "US", "role": "affected_party"},
+        {"name": "Taiwan Semiconductor Manufacturing Co., Ltd.", "ticker": "TSM", "exchange": "NYSE", "country": "TW", "role": "affected_party"},
+        {"name": "Taiwan Semiconductor Manufacturing Co., Ltd.", "ticker": "2330.TW", "exchange": "TWSE", "country": "TW", "role": "affected_party"},
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "affected_party"},
+        {"name": "Semiconductor Manufacturing International Corp.", "ticker": "0981.HK", "exchange": "HKEX", "country": "CN", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["EDA software", "process technology", "helium cryogenics"],
+        "component": "backside power delivery (BSPDN) design software & process technology",
+        "supplier": ["Synopsys, Inc.", "Cadence Design Systems, Inc."],
+        "customer": ["foundries", "quantum computer builders"],
+        "end_market": ["leading-edge logic", "AI accelerators", "quantum computing"]
+      },
+      "products": ["backside power delivery", "Cryo-ECAD software", "helium refrigeration system", "ultra-stable resonator cavity"],
+      "materials": ["helium"],
+      "change": {
+        "type": "export_license_requirement",
+        "before": "背面供電設計軟體/技術、大型氦冷凍系統、Cryo-ECAD 與超穩定共振腔未有專屬全球許可要求",
+        "after": "自 2026/12/15 起四類技術出口、再出口、境內移轉需 BIS 全球許可（新 ECCN 3A004、3D007、3D008、3E005），僅 GOV 與 A:5 STA 例外"
+      },
+      "financial_data": {
+        "amount": null, "currency": null, "capacity_change_pct": null, "price_change_pct": null,
+        "revenue_exposure_pct": null, "contract_duration_years": null, "effective_date": "2026-12-15"
+      },
+      "search_keywords": [
+        "bis", "export control", "出口管制", "backside power delivery", "背面供電", "bspdn",
+        "quantum", "量子", "helium", "氦", "cryo-ecad", "eda", "synopsys", "snps", "cadence", "cdns",
+        "intel", "intc", "tsmc", "台積電", "tsm", "2330.tw", "2330", "samsung", "005930.ks",
+        "smic", "中芯", "0981.hk", "3e005", "3d007", "trade_policy", "semiconductor", "ai infrastructure", "commerce department"
+      ],
+      "sources": [
+        {"publisher": "Federal Register / BIS — Interim Final Rule 2026-25447 (public inspection)", "source_type": "primary", "url": "https://www.federalregister.gov/public-inspection/current", "is_primary": true, "accessed_at": "2026-12-14T06:20:00+08:00"},
+        {"publisher": "N Globe News", "source_type": "trade", "url": "https://nglobenews.com/en/article/us-quantum-semiconductor-export-controls-worldwide-2026-12-12", "is_primary": false, "accessed_at": "2026-12-14T06:20:00+08:00"},
+        {"publisher": "Bytes Europe (Reuters syndication)", "source_type": "wire", "url": "https://www.byteseu.com/2581764/", "is_primary": false, "accessed_at": "2026-12-14T06:20:00+08:00"}
+      ]
+    }
+  ]
+}
