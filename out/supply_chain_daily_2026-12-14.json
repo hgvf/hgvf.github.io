@@ -1,0 +1,64 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-15T06:20:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude"},
+  "event_window": {"start": "2026-12-14", "end": "2026-12-14"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"AI infrastructure": 1, "data center": 1},
+    "importance_distribution": {"high": 1},
+    "top_tickers": ["NET"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261214-001",
+      "slug": "supply-agreement-net-ai-cpu-compute-8-6b",
+      "event_date": "2026-12-14",
+      "published_at": "2026-12-14",
+      "ingested_at": "2026-12-15T06:20:00+08:00",
+      "event_type": "supply_agreement",
+      "event_type_secondary": ["capacity"],
+      "themes": ["AI infrastructure", "data center"],
+      "regions": ["US"],
+      "importance_score": 83,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "Cloudflare 與美國大型 AI 公司簽 7 年逾 86 億美元 CPU 算力合約，追加約 23 億美元 capex 建置",
+      "title_original": "Cloudflare Announces $8.6+ Billion Agreement with Leading AI Company",
+      "summary_zh": "Cloudflare 宣布與一家未具名的美國領先 AI 公司簽訂為期 7 年、總值逾 86 億美元合約，其中 79 億美元為專供 AI agent 工作負載的 CPU 算力基礎設施，另含逾 7.5 億美元雲端服務 pool-of-funds 擴充；平均年合約值逾 12 億美元。約 45% CPU 產能預計於 FY2027 Q2 末交付、FY2027 底全數部署，需增量 capex 約 23 億美元（約半數落在 FY2026 Q4）。",
+      "why_it_matters": "年均逾 12 億美元合約約相當於 Cloudflare 2026 全年營收（約 29.9 億美元）的四成，單一 AI 客戶集中度大幅提高。更重要的是需求結構：AI agent 推論/執行把採購從 GPU 延伸到大量通用 CPU 伺服器，約 23 億美元的自研伺服器 capex 集中於 2026Q4–2027Q3，將直接拉動 x86/Arm 伺服器 CPU（AMD EPYC 等）、DRAM、伺服器 ODM 與邊緣機房電力的採購，在 DRAM 已緊缺的環境下進一步加劇記憶體與伺服器零組件的搶料；同時顯示 AI lab 開始分散算力來源至 hyperscaler 以外的邊緣網路業者。",
+      "tickers": ["NET"],
+      "companies": [
+        {"name": "Cloudflare, Inc.", "ticker": "NET", "exchange": "NYSE", "country": "US", "role": "supplier"},
+        {"name": "Unnamed leading U.S.-based AI company", "ticker": null, "exchange": null, "country": "US", "role": "customer"}
+      ],
+      "supply_chain": {
+        "upstream": ["server CPU", "DRAM", "server ODM", "data center power"],
+        "component": "CPU compute infrastructure for AI agent workloads",
+        "supplier": ["Cloudflare, Inc."],
+        "customer": ["Unnamed leading U.S.-based AI company"],
+        "end_market": ["AI agents", "AI inference"]
+      },
+      "products": ["CPU compute infrastructure", "cloud services", "servers"],
+      "materials": [],
+      "change": {
+        "type": "long_term_capacity_agreement",
+        "before": "Cloudflare 營收以分散的網路/安全/開發者平台訂閱為主，無單一 AI 客戶大型長期算力合約",
+        "after": "7 年、年均逾 12 億美元的專屬 CPU 算力合約，FY2027 底前新增約 23 億美元伺服器建置"
+      },
+      "financial_data": {
+        "amount": 8600000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": 40,
+        "contract_duration_years": 7,
+        "effective_date": null
+      },
+      "search_keywords": ["cloudflare", "net", "supply_agreement", "ai infrastructure", "data center", "資料中心", "ai 基礎設施", "cpu", "伺服器", "server", "compute", "算力", "ai agent", "inference", "推論", "capex", "workers", "dram", "long-term agreement", "長約"],
+      "sources": [
+        {"publisher": "Cloudflare press release (Business Wire via Yahoo Finance)", "source_type": "primary", "url": "https://finance.yahoo.com/technology/ai/articles/cloudflare-announces-8-6-billion-211500592.html", "is_primary": true, "accessed_at": "2026-12-15T06:10:00+08:00"}
+      ]
+    }
+  ]
+}
