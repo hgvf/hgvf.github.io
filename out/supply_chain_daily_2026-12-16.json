@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-17T06:15:00+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": null},
+  "event_window": {"start": "2026-12-16", "end": "2026-12-16"},
+  "event_count": 3,
+  "digest": {
+    "themes_distribution": {"semiconductor": 2, "AI infrastructure": 2, "HBM": 1, "memory": 1, "optical communication": 1, "data center": 1},
+    "importance_distribution": {"critical": 0, "high": 3, "relevant": 0},
+    "top_tickers": ["005930.KS", "MU", "AAPL", "STM", "AMZN", "TSLA"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261216-001",
+      "slug": "capacity-samsung-taylor-texas-2nm-fabs",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16",
+      "ingested_at": "2026-12-17T06:15:00+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": ["semiconductor", "AI infrastructure", "HBM"],
+      "regions": ["US", "KR"],
+      "importance_score": 87,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "Samsung 將德州投資上調至最高 1,330 億美元，Taylor 再增建 3 座 2nm 以下晶圓廠",
+      "title_original": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "summary_zh": "Samsung 宣布將德州半導體投資由約 370 億美元上調至最高 1,330 億美元，在 Taylor 既有兩座先進廠（Fab 1 已運轉、Fab 2 目標 2030 量產）之外再建 3 座 2nm 或更先進製程晶圓廠，並確認將在 Taylor 生產 HBM base die。Tesla 為目前唯一公開的錨定客戶（165 億美元合約至 2033 年），韓媒報導 AMD、NVIDIA 可能採購 base die。新廠時程未揭露。",
+      "why_it_matters": "投資額約為原計畫 3.6 倍、美國本土先進邏輯廠數由 2 座增至 5 座，使 Samsung 成為 TSMC Arizona 之外唯一大規模在美 2nm 量產選項，強化 Tesla 等美系客戶的雙源談判籌碼並對 TSMC 美國定價權形成壓力。HBM base die 轉向邏輯製程在美生產，若 AMD/NVIDIA 確認採用，將使 Samsung 在 HBM4 世代以「base die + 記憶體」一站式方案搶回對 SK hynix 的份額；設備商（AMAT、LRCX、ASML）與美國廠務/氣體供應鏈亦取得多年訂單能見度。惟新廠時程未定，實際產能貢獻多落在 2030 年後。",
+      "tickers": ["005930.KS", "TSLA", "AMD", "NVDA", "TSM"],
+      "companies": [
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "supplier"},
+        {"name": "Tesla, Inc.", "ticker": "TSLA", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Advanced Micro Devices, Inc.", "ticker": "AMD", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "NVIDIA Corporation", "ticker": "NVDA", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Taiwan Semiconductor Manufacturing Co., Ltd.", "ticker": "TSM", "exchange": "NYSE", "country": "TW", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["semiconductor equipment", "wafers", "specialty gases"],
+        "component": "2nm-class logic wafers; HBM base die",
+        "supplier": ["Samsung Electronics Co., Ltd."],
+        "customer": ["Tesla, Inc.", "Advanced Micro Devices, Inc.", "NVIDIA Corporation"],
+        "end_market": ["AI accelerators", "autonomous driving", "HBM"]
+      },
+      "products": ["2nm logic wafer", "HBM base die"],
+      "materials": [],
+      "change": {
+        "type": "capacity_expansion",
+        "before": "Samsung 德州投資約 370 億美元，Taylor 規劃 2 座先進邏輯廠",
+        "after": "德州投資上調至最高 1,330 億美元，Taylor 共 5 座先進廠（新增 3 座 2nm 以下），並生產 HBM base die"
+      },
+      "financial_data": {"amount": 133000000000, "currency": "USD", "capacity_change_pct": 150, "price_change_pct": null, "revenue_exposure_pct": null, "contract_duration_years": null, "effective_date": null},
+      "search_keywords": ["samsung", "samsung electronics", "三星", "005930.ks", "005930", "taylor", "texas", "德州", "2nm", "foundry", "晶圓代工", "fab", "晶圓廠", "hbm", "hbm base die", "base die", "tesla", "tsla", "amd", "nvidia", "nvda", "tsmc", "台積電", "tsm", "capacity", "擴產", "semiconductor", "半導體", "ai infrastructure", "reshoring"],
+      "sources": [
+        {"publisher": "CNBC", "source_type": "wire", "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html", "is_primary": true, "accessed_at": "2026-12-17T06:10:00+08:00"}
+      ]
+    },
+    {
+      "event_id": "SC-20261216-002",
+      "slug": "supply-agreement-mu-aapl-lpddr5x-manassas",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16",
+      "ingested_at": "2026-12-17T06:15:00+08:00",
+      "event_type": "supply_agreement",
+      "event_type_secondary": ["capacity", "supplier_change"],
+      "themes": ["memory", "semiconductor"],
+      "regions": ["US"],
+      "importance_score": 85,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "Micron 與 Apple 簽約約 85 億美元採購承諾，Manassas 廠首度在美量產 LPDDR5X 供 Apple 自研 5G 數據機",
+      "title_original": "Micron and Apple Announce Strategic Memory Supply Agreements for U.S. Production of Advanced LPDDR5X",
+      "summary_zh": "Micron 與 Apple 宣布擴大合作，Apple 承諾向 Micron 維吉尼亞州 Manassas 廠採購約 85 億美元記憶體產品，主力為以 1α 製程生產、用於 Apple 自研 5G 數據機的客製 LPDDR5X，為美國首次量產 LPDDR5X。Micron 將再投資逾 10 億美元擴充 Manassas 產能（維州累計逾 35 億美元），供貨自 2028 年開始並延續至 2030 年後。Micron 成為 Apple American Manufacturing Program 最新夥伴。",
+      "why_it_matters": "Apple 以約 85 億美元的長期採購承諾鎖定美國本土低功耗 DRAM 產能，等同將自研數據機的記憶體 sourcing 部分由韓系（Samsung、SK hynix）海外產線移轉至 Micron 美國廠，削弱韓廠在 Apple 行動記憶體的份額；Micron 則取得成熟製程（1α）產線的長期滿載保證，降低 Manassas 擴產的需求風險。此案也確立「客戶預付/承諾 + 在地產能」的 reshoring 模式，可能被其他 OEM 用以對沖關稅與地緣風險。",
+      "tickers": ["MU", "AAPL", "005930.KS", "000660.KS"],
+      "companies": [
+        {"name": "Micron Technology, Inc.", "ticker": "MU", "exchange": "NASDAQ", "country": "US", "role": "supplier"},
+        {"name": "Apple Inc.", "ticker": "AAPL", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Samsung Electronics Co., Ltd.", "ticker": "005930.KS", "exchange": "KRX", "country": "KR", "role": "affected_party"},
+        {"name": "SK hynix Inc.", "ticker": "000660.KS", "exchange": "KRX", "country": "KR", "role": "affected_party"}
+      ],
+      "supply_chain": {
+        "upstream": ["DRAM wafers", "1-alpha process"],
+        "component": "LPDDR5X DRAM",
+        "supplier": ["Micron Technology, Inc."],
+        "customer": ["Apple Inc."],
+        "end_market": ["smartphones", "Apple in-house 5G modem"]
+      },
+      "products": ["LPDDR5X", "DRAM"],
+      "materials": [],
+      "change": {
+        "type": "long_term_supply_agreement",
+        "before": "Apple 行動 DRAM 主要來自海外產線，美國無 LPDDR5X 量產",
+        "after": "Apple 承諾約 85 億美元採購 Micron Manassas 美國產 LPDDR5X 等記憶體，2028 年起供貨"
+      },
+      "financial_data": {"amount": 8500000000, "currency": "USD", "capacity_change_pct": null, "price_change_pct": null, "revenue_exposure_pct": null, "contract_duration_years": null, "effective_date": "2028-01-01"},
+      "search_keywords": ["micron", "mu", "美光", "apple", "aapl", "蘋果", "lpddr5x", "dram", "記憶體", "memory", "manassas", "virginia", "1-alpha", "1α", "5g modem", "數據機", "supply agreement", "長約", "american manufacturing program", "reshoring", "samsung", "sk hynix", "semiconductor"],
+      "sources": [
+        {"publisher": "Micron / Apple joint press release (GlobeNewswire, via QuiverQuant)", "source_type": "primary", "url": "https://www.quiverquant.com/news/Micron+and+Apple+Announce+Strategic+Memory+Supply+Agreements+for+U.S.+Production+of+Advanced+LPDDR5X", "is_primary": true, "accessed_at": "2026-12-17T06:08:00+08:00"},
+        {"publisher": "Tom's Hardware", "source_type": "trade", "url": "https://www.tomshardware.com/pc-components/dram/apple-to-procure-american-made-memory-from-micron-starting-in-2028-and-beyond-2030-companies-announce-usd8-5-billion-deal", "is_primary": false, "accessed_at": "2026-12-17T06:08:00+08:00"}
+      ]
+    },
+    {
+      "event_id": "SC-20261216-003",
+      "slug": "supply-agreement-stm-amzn-datacenter-lasers",
+      "event_date": "2026-12-16",
+      "published_at": "2026-12-16",
+      "ingested_at": "2026-12-17T06:15:00+08:00",
+      "event_type": "supply_agreement",
+      "event_type_secondary": ["capacity", "strategic_investment"],
+      "themes": ["optical communication", "AI infrastructure", "data center"],
+      "regions": ["FR", "US"],
+      "importance_score": 84,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "STMicroelectronics 與 AWS 簽數十億美元 AI 資料中心雷射晶片供應協議，Tours 廠投資逾 2.5 億美元並收購 Almae 產能",
+      "title_original": "STMicroelectronics signs multibillion-dollar Amazon deal for laser chips",
+      "summary_zh": "STMicroelectronics 宣布與 Amazon Web Services 簽訂數十億美元（金額未揭露）供應協議，提供 AI 資料中心光互連用特殊雷射晶片，為雙方兩年內第三份協議。ST 將於法國 Tours 廠投資逾 2.5 億美元，未來數年生產數億顆雷射，並收購法國 Almae Technologies 的雷射技術與產能。ST 另授予 Amazon 認股權證，可以約 5.55 億美元再購入至多 1,360 萬股，連同既有權證 Amazon 可持有約 4.3%。",
+      "why_it_matters": "光模組上游 InP 雷射（EML/CW）是目前 AI 光互連最緊的瓶頸，Lumentum 稱產能售罄至 2029 年。AWS 以權證綁定 + 採購承諾扶植 ST 成為新的大量雷射來源，直接稀釋 Lumentum、Coherent 對 hyperscaler 的議價力與既有雷射市佔，並降低 AWS 自身 800G/1.6T 光模組受雷射配額限制的風險；ST 則藉 Almae 收購與 Tours 擴產切入高毛利光通訊元件。認股權證結構也延續 hyperscaler 以股權鎖定關鍵元件產能的趨勢。",
+      "tickers": ["STM", "AMZN", "LITE", "COHR"],
+      "companies": [
+        {"name": "STMicroelectronics N.V.", "ticker": "STM", "exchange": "NYSE", "country": "CH", "role": "supplier"},
+        {"name": "Amazon.com, Inc. (Amazon Web Services)", "ticker": "AMZN", "exchange": "NASDAQ", "country": "US", "role": "customer"},
+        {"name": "Almae Technologies", "ticker": null, "exchange": null, "country": "FR", "role": "investee"},
+        {"name": "Lumentum Holdings Inc.", "ticker": "LITE", "exchange": "NASDAQ", "country": "US", "role": "incumbent_supplier"},
+        {"name": "Coherent Corp.", "ticker": "COHR", "exchange": "NYSE", "country": "US", "role": "incumbent_supplier"}
+      ],
+      "supply_chain": {
+        "upstream": ["indium phosphide (InP) wafers"],
+        "component": "data center laser chips for optical interconnect",
+        "supplier": ["STMicroelectronics N.V."],
+        "customer": ["Amazon Web Services"],
+        "end_market": ["AI data center", "optical transceivers"]
+      },
+      "products": ["laser chip", "optical transceiver"],
+      "materials": ["InP"],
+      "change": {
+        "type": "long_term_supply_agreement",
+        "before": "AWS 資料中心雷射主要依賴 Lumentum、Coherent 等既有 InP 雷射供應商，ST 雷射量產規模有限",
+        "after": "ST 取得 AWS 數十億美元雷射供應合約，Tours 擴產至年產數億顆並收購 Almae 產能，Amazon 持股權證增至約 4.3%"
+      },
+      "financial_data": {"amount": 555000000, "currency": "USD", "capacity_change_pct": null, "price_change_pct": null, "revenue_exposure_pct": null, "contract_duration_years": null, "effective_date": null},
+      "search_keywords": ["stmicroelectronics", "st", "stm", "意法半導體", "amazon", "aws", "amzn", "亞馬遜", "laser", "雷射", "laser chip", "optical interconnect", "光通訊", "optical communication", "optical transceiver", "光模組", "inp", "almae", "tours", "warrants", "認股權證", "lumentum", "lite", "coherent", "cohr", "ai data center", "data center", "supply agreement"],
+      "sources": [
+        {"publisher": "Yahoo Finance (Reuters)", "source_type": "wire", "url": "https://finance.yahoo.com/technology/ai/articles/stmicroelectronics-wins-multibillion-dollar-amazon-132834417.html", "is_primary": true, "accessed_at": "2026-12-17T06:08:00+08:00"},
+        {"publisher": "PiQ Markets", "source_type": "trade", "url": "https://piqmarkets.com/story/stmicroelectronics-signs-multibillion-dollar-amazon-deal-for-laser-chips", "is_primary": false, "accessed_at": "2026-12-17T06:08:00+08:00"}
+      ]
+    }
+  ]
+}
