@@ -1,0 +1,77 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-18T06:04:41+08:00",
+  "generator": {"name": "supply-chain-intelligence-daily", "version": "1.0", "model": "claude"},
+  "event_window": {"start": "2026-12-17", "end": "2026-12-17"},
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {"HBM": 1, "advanced packaging": 1, "memory": 1, "AI infrastructure": 1, "semiconductor": 1},
+    "importance_distribution": {"critical": 0, "high": 1, "relevant": 0},
+    "top_tickers": ["MU", "WOLF"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261217-001",
+      "slug": "capacity-mu-wolf-hbm-advanced-packaging-new-york",
+      "event_date": "2026-12-17",
+      "published_at": "2026-12-17",
+      "ingested_at": "2026-12-18T06:04:41+08:00",
+      "event_type": "capacity",
+      "event_type_secondary": ["strategic_investment"],
+      "themes": ["HBM", "advanced packaging", "memory", "AI infrastructure", "semiconductor"],
+      "regions": ["US"],
+      "importance_score": 86,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "Micron 宣布投資 250 億美元於紐約 Marcy 興建首座美國 HBM 先進封裝廠，並入股 Wolfspeed 2 億美元租用其無塵室作 2028 年試產線",
+      "title_original": "Micron to Invest $25 Billion in Marcy, New York, for its First U.S. Advanced Packaging Site for High-Bandwidth Memory",
+      "summary_zh": "Micron 於 12/17 宣布在紐約州 Marcy 投資 250 億美元，興建約 30 萬平方呎無塵室的 HBM 先進封裝廠（研發＋量產），HBM 量產預定 2031 年；過渡期將租用 Wolfspeed 既有 Marcy 無塵室建置封裝研發與小量試產線，2028 年啟用，相關協議合計 6 億美元，其中含 2 億美元認購 Wolfspeed 普通股。紐約州 Green CHIPS 提供 12 億美元租稅抵減及 2 億美元基礎建設補助，Micron 預期適用 35% 聯邦 AMIC 投資抵減。同日財報中 Micron 表示 2027 年 HBM 已全數售罄、價量皆已定案。",
+      "why_it_matters": "目前 Micron HBM 堆疊/封裝產能集中於亞洲（台灣、新加坡），美國本土缺乏 HBM 封裝節點；Marcy 廠與 Clay DRAM 晶圓廠形成 60 英里內『晶圓進、封裝成品出』聚落，讓 NVIDIA、hyperscaler 等美國 AI 加速器客戶首度取得在地 HBM 供應鏈，降低對亞洲後段的地緣依賴，並與 SK hynix Indiana 2.5D 封裝廠、TSMC/Amkor Arizona 封裝計畫共同重塑美國先進封裝地圖。由於 2031 年才量產，短期 HBM 緊缺（2027 年已售罄）不會因此緩解，但中長期 Micron 在美系客戶的 sourcing 份額與議價力可望提升。Wolfspeed 方面，2 億美元股權加無塵室租賃為其閒置 Marcy 產能帶來現金與再利用，等同由記憶體巨頭為其 SiC 業務提供資產支撐。",
+      "tickers": ["MU", "WOLF"],
+      "companies": [
+        {"name": "Micron Technology, Inc.", "ticker": "MU", "exchange": "NASDAQ", "country": "US", "role": "supplier"},
+        {"name": "Wolfspeed, Inc.", "ticker": "WOLF", "exchange": "NYSE", "country": "US", "role": "investee"},
+        {"name": "New York State (Empire State Development / Green CHIPS)", "ticker": null, "exchange": null, "country": "US", "role": "regulator"}
+      ],
+      "supply_chain": {
+        "upstream": ["DRAM wafer", "TSV / stacking materials"],
+        "component": "HBM advanced packaging (stacking, TSV, assembly & test)",
+        "supplier": ["Micron Technology, Inc."],
+        "customer": ["AI accelerator makers", "hyperscalers"],
+        "end_market": ["AI data center accelerators"]
+      },
+      "products": ["HBM", "HBM advanced packaging"],
+      "materials": [],
+      "change": {
+        "type": "new_capacity_greenfield_facility",
+        "before": "Micron HBM 後段封裝集中於亞洲，美國無大規模 HBM 封裝產能；Wolfspeed Marcy 無塵室部分閒置",
+        "after": "2028 年於 Wolfspeed Marcy 無塵室啟用 HBM 封裝試產線，2031 年 Marcy 新建約 30 萬平方呎無塵室量產，成為美國首座 HBM 先進封裝基地"
+      },
+      "financial_data": {
+        "amount": 25000000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2031-01-01"
+      },
+      "search_keywords": [
+        "mu", "micron", "美光", "micron technology",
+        "wolf", "wolfspeed",
+        "hbm", "高頻寬記憶體", "high-bandwidth memory",
+        "advanced packaging", "先進封裝", "hbm packaging",
+        "marcy", "new york", "紐約", "clay",
+        "memory", "記憶體", "dram",
+        "ai infrastructure", "semiconductor", "半導體",
+        "capacity", "產能", "strategic_investment", "green chips", "reshoring", "在地化"
+      ],
+      "sources": [
+        {"publisher": "Micron Technology — press release (via Yahoo Finance)", "source_type": "primary", "url": "https://finance.yahoo.com/technology/articles/micron-invest-25-billion-marcy-142000465.html", "is_primary": true, "accessed_at": "2026-12-18T06:04:41+08:00"},
+        {"publisher": "Micron Technology — FQ1-27 earnings release (SEC 8-K Ex.99.1)", "source_type": "primary", "url": "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm", "is_primary": false, "accessed_at": "2026-12-18T06:04:41+08:00"},
+        {"publisher": "Micron Technology — FQ1-27 Prepared Remarks", "source_type": "primary", "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2027/q1/Q1FY27-Prepared-Remarks.pdf", "is_primary": false, "accessed_at": "2026-12-18T06:04:41+08:00"},
+        {"publisher": "Tom's Hardware", "source_type": "trade", "url": "https://www.tomshardware.com/tech-industry/semiconductors/micron-announces-usd25-billion-hbm-packaging-facility-in-new-york-state-site-expected-to-begin-production-in-2031-create-18-000-jobs", "is_primary": false, "accessed_at": "2026-12-18T06:04:41+08:00"}
+      ]
+    }
+  ]
+}
