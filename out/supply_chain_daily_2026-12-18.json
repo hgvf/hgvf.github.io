@@ -1,0 +1,111 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-21T06:20:00+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude"
+  },
+  "event_window": {
+    "start": "2026-12-18",
+    "end": "2026-12-20"
+  },
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {
+      "AI infrastructure": 1,
+      "data center": 1,
+      "semiconductor": 1
+    },
+    "importance_distribution": {
+      "relevant": 1
+    },
+    "top_tickers": ["NVDA"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261218-001",
+      "slug": "trade-policy-nvda-entity-list-gpu-cloud-diversion",
+      "event_date": "2026-12-18",
+      "published_at": "2026-12-18",
+      "ingested_at": "2026-12-21T06:20:00+08:00",
+      "event_type": "trade_policy",
+      "event_type_secondary": ["supply_disruption"],
+      "themes": ["AI infrastructure", "data center", "semiconductor"],
+      "regions": ["US", "TW", "JP", "SG", "MY", "ID", "TH", "KR", "CN", "BR", "FR", "AE", "PK"],
+      "importance_score": 75,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "美國 BIS 將 47 個實體列入 Entity List，鎖定東南亞與台日 GPU 雲端／伺服器轉運網路（含 Megaspeed 印尼、Novagate、Ubitus），部分適用外國直接產品規則",
+      "title_original": "Additions to the Entity List (BIS final rule, effective December 18, 2026; FR Doc. 2026-26009)",
+      "summary_zh": "BIS 最終規則自 2026-12-18 生效，新增 47 個實體、修改 3 筆既有條目，橫跨台灣、日本、新加坡、馬來西亞、印尼、泰國、南韓、中國、巴西、法國、UAE、巴基斯坦。其中 43 筆涉先進晶片與 AI 伺服器轉運：台灣 10 筆（含 Ubitus Taiwan、Air Tiger Express Logistics、Super Pendl 等）與日本 3 筆（Ubitus KK 等）被指將先進半導體與伺服器轉給未授權終端用戶；Megaspeed 印尼子公司、Aolani Cloud、ZData 與 Novagate Cloud 六國關係企業則因可能向受關注遠端用戶提供大量算力被列入；另 20 餘家中、馬、新、韓、台貿易商加註 footnote 4，許可要求延伸至受 EAR 管轄的外國製產品。全部採 presumption of denial；運送中貨物須於 2027-01-19 前完成。",
+      "why_it_matters": "此規則首度把『在第三國蓋 GPU 叢集、再把算力租給中國用戶』的 neocloud 模式（Megaspeed、Novagate、Aolani、ZData）系統性納入實體清單，等於把東南亞 GPU 雲端從 NVIDIA／伺服器 ODM 的可銷售客戶池中剔除一部分，短期壓縮 Supermicro、Dell 及台灣 AI 伺服器 ODM 對新馬印泰中小型雲端業者的出貨，並迫使區域雲端商強化 KYC 與遠端用戶審查。對 20 餘家轉運商適用 footnote 4（外國直接產品規則），代表即使是台灣製造的先進 IC 與整機也受限，貨運代理與通路商（如 Air Tiger）也被納入，物流端合規成本上升。被列入者多為中小型業者，對 NVIDIA 整體營收暴險有限，但會加速出貨流向轉往受美國核准的大型 hyperscaler 與主權 AI 專案。",
+      "tickers": ["NVDA"],
+      "companies": [
+        {"name": "U.S. Department of Commerce, Bureau of Industry and Security", "ticker": null, "exchange": null, "country": "US", "role": "regulator"},
+        {"name": "PT Megaspeed International Indonesia", "ticker": null, "exchange": null, "country": "ID", "role": "affected_party"},
+        {"name": "Novagate Cloud Pte. Ltd. (and affiliates in BR, FR, ID, MY, TH)", "ticker": null, "exchange": null, "country": "SG", "role": "affected_party"},
+        {"name": "Aolani Cloud", "ticker": null, "exchange": null, "country": "MY", "role": "affected_party"},
+        {"name": "ZData Computility / ZData Cloud Technology", "ticker": null, "exchange": null, "country": "MY", "role": "affected_party"},
+        {"name": "Ubitus Taiwan Limited / Ubitus KK", "ticker": null, "exchange": null, "country": "TW", "role": "affected_party"},
+        {"name": "Air Tiger Express Logistics (Taiwan) Co., Ltd.", "ticker": null, "exchange": null, "country": "TW", "role": "affected_party"},
+        {"name": "Mind SJ Corporation", "ticker": null, "exchange": null, "country": "KR", "role": "affected_party"},
+        {"name": "NVIDIA Corporation", "ticker": "NVDA", "exchange": "NASDAQ", "country": "US", "role": "supplier"}
+      ],
+      "supply_chain": {
+        "upstream": ["advanced-node AI GPU", "AI server"],
+        "component": "advanced computing ICs / AI servers / remote GPU compute",
+        "supplier": ["NVIDIA Corporation", "AI server OEM/ODM"],
+        "customer": ["Southeast Asian GPU cloud operators", "freight forwarders and traders"],
+        "end_market": ["AI training compute", "remote compute for China end users"]
+      },
+      "products": ["AI GPU", "AI server", "GPU cloud compute"],
+      "materials": [],
+      "change": {
+        "type": "entity_list_addition",
+        "before": "東南亞與台日 GPU 雲端／貿易商可在一般許可或 NLR 下取得美系先進晶片與 AI 伺服器，並向境外遠端用戶出租算力",
+        "after": "47 實體所有 EAR 物項需許可且推定拒絕；20 餘家轉運商另適用 footnote 4 外國直接產品規則；運送中貨物須在 2027-01-19 前完成"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2026-12-18"
+      },
+      "search_keywords": [
+        "trade_policy", "entity list", "實體清單", "bis", "export control", "出口管制",
+        "nvidia", "nvda", "輝達", "megaspeed", "novagate", "aolani", "zdata", "ubitus", "優必達",
+        "air tiger", "mind sj", "gpu", "ai server", "ai 伺服器", "gpu cloud", "neocloud",
+        "remote compute", "遠端算力", "diversion", "轉運", "foreign direct product rule", "fdpr",
+        "ai infrastructure", "data center", "資料中心", "semiconductor", "半導體",
+        "singapore", "malaysia", "indonesia", "taiwan", "japan"
+      ],
+      "sources": [
+        {
+          "publisher": "Federal Register Public Inspection — BIS final rule, FR Doc. 2026-26009",
+          "source_type": "primary",
+          "url": "https://public-inspection.federalregister.gov/2026-26009.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-21T06:05:00+08:00"
+        },
+        {
+          "publisher": "Reuters (via GV Wire)",
+          "source_type": "wire",
+          "url": "https://gvwire.com/2026/12/18/trump-administration-blacklists-megaspeed-unit/",
+          "is_primary": false,
+          "accessed_at": "2026-12-21T06:05:00+08:00"
+        },
+        {
+          "publisher": "South China Morning Post",
+          "source_type": "wire",
+          "url": "https://scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit",
+          "is_primary": false,
+          "accessed_at": "2026-12-21T06:05:00+08:00"
+        }
+      ]
+    }
+  ]
+}
