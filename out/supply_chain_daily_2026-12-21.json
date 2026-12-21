@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-22T06:04:49+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude"
+  },
+  "event_window": {
+    "start": "2026-12-21",
+    "end": "2026-12-21"
+  },
+  "event_count": 4,
+  "digest": {
+    "themes_distribution": {
+      "AI infrastructure": 4,
+      "semiconductor": 3,
+      "data center": 3,
+      "advanced packaging": 2,
+      "memory": 1
+    },
+    "importance_distribution": {
+      "high": 4
+    },
+    "top_tickers": [
+      "NVDA",
+      "ASML",
+      "8035.T",
+      "7731.T",
+      "7751.T",
+      "3189.TW",
+      "TT",
+      "0941.HK"
+    ]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261221-001",
+      "slug": "trade-policy-nvda-asml-export-controls-modernization-act",
+      "event_date": "2026-12-21",
+      "published_at": "2026-12-21",
+      "event_type": "trade_policy",
+      "event_type_secondary": [],
+      "themes": [
+        "semiconductor",
+        "AI infrastructure",
+        "data center",
+        "memory",
+        "advanced packaging"
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "NL",
+        "JP"
+      ],
+      "importance_score": 89,
+      "evidence_level": "confirmed",
+      "title_zh": "美國國會通過《出口管制現代化法案》（S.6088），AI 晶片與浸潤式 DUV 對中管制將入法，待川普簽署",
+      "title_original": "House passes Export Controls Modernization Act 331-0, sending AI chip export curbs to Trump",
+      "summary_zh": "美國眾議院 12/21 以 331 比 0 通過參議院 12/20 無異議通過的 S.6088，送交總統；法案尚未簽署，白宮未表態。法案要求對中國等關切國家（含總部設於該國的境外實體）出口達門檻的 AI 晶片須逐案許可、禁用通用許可，核准前至少 15 天須送交國會。設備方面，商務部須於生效後 90 天內列出關鍵瓶頸設備，明文納入浸潤式 DUV，並於 150 天內發布管制規則；盟國若未同步，美國管制將延伸至該國生產的設備，僅可一次性展延最多 90 天。",
+      "why_it_matters": "機制在於把原本可由行政部門調整的管制變成法律，川普政府以許可放行 NVIDIA H200 等級晶片的彈性縮小。設備端衝擊集中於非美廠：ASML、Tokyo Electron、Nikon、Canon 的浸潤式 DUV 與維修服務對中業務受限，NBC 引述分析師估 ASML 營收約減少 10%。中國先進邏輯與 DRAM 廠取得機台、維修及 TSV／混合鍵合設備的難度上升，相對有利中國本土設備與 AI 晶片供應商，也減輕三星、SK 海力士、美光面對中國擴產的競爭。風險是中國可能以稀土等原料管制反制。上述影響以法案簽署生效為前提。",
+      "companies": [
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        },
+        {
+          "name": "ASML Holding N.V.",
+          "ticker": "ASML",
+          "exchange": "NASDAQ",
+          "country": "NL",
+          "role": "affected_party"
+        },
+        {
+          "name": "Tokyo Electron Limited",
+          "ticker": "8035.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "affected_party"
+        },
+        {
+          "name": "Nikon Corporation",
+          "ticker": "7731.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "affected_party"
+        },
+        {
+          "name": "Canon Inc.",
+          "ticker": "7751.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "affected_party"
+        },
+        {
+          "name": "U.S. Congress",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "regulator"
+        },
+        {
+          "name": "U.S. Department of Commerce (BIS)",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "regulator"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "semiconductor manufacturing equipment"
+        ],
+        "component": "AI accelerators / immersion DUV lithography",
+        "supplier": [
+          "NVIDIA Corporation",
+          "ASML Holding N.V.",
+          "Tokyo Electron Limited"
+        ],
+        "customer": [
+          "Chinese AI data center operators",
+          "Chinese advanced-node fabs"
+        ],
+        "end_market": [
+          "AI data center",
+          "advanced logic",
+          "DRAM"
+        ]
+      },
+      "products": [
+        "AI accelerator",
+        "immersion DUV lithography",
+        "TSV etch and deposition tools",
+        "hybrid bonding equipment"
+      ],
+      "materials": [],
+      "change": {
+        "type": "statutory_export_control",
+        "before": "AI 晶片對中出口由行政規則與許可政策決定；荷、日設備依各自國內管制，仍可出售部分浸潤式 DUV 並維修",
+        "after": "國會兩院通過，待總統簽署；生效後許可要求入法，150 天內對關鍵設備與維修實施管制，盟國未跟進則由美國規則延伸適用"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "nvidia",
+        "nvda",
+        "輝達",
+        "asml",
+        "艾司摩爾",
+        "tokyo electron",
+        "8035.t",
+        "8035",
+        "東京威力科創",
+        "nikon",
+        "7731.t",
+        "canon",
+        "7751.t",
+        "s.6088",
+        "export controls modernization act",
+        "match act",
+        "ai overwatch act",
+        "chip security act",
+        "export control",
+        "出口管制",
+        "trade_policy",
+        "duv",
+        "浸潤式",
+        "ai chip",
+        "ai 晶片",
+        "h200",
+        "blackwell",
+        "semiconductor",
+        "半導體設備",
+        "bis",
+        "china",
+        "中國",
+        "hybrid bonding",
+        "tsv",
+        "dram",
+        "ai infrastructure"
+      ],
+      "sources": [
+        {
+          "publisher": "U.S. GovInfo — S.6088 (Engrossed in Senate) bill text",
+          "source_type": "primary",
+          "url": "https://www.govinfo.gov/bulkdata/BILLS/119/2/s/BILLS-119s6088es.xml",
+          "is_primary": true,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "NBC News",
+          "source_type": "wire",
+          "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "CNBC",
+          "source_type": "wire",
+          "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "The Washington Times",
+          "source_type": "wire",
+          "url": "https://www.washingtontimes.com/news/2026/dec/21/congress-tightens-chip-export-control-laws-wake-nvidia-scandal/",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        }
+      ],
+      "importance_tier": "high",
+      "ingested_at": "2026-12-22T06:04:49+08:00",
+      "tickers": [
+        "NVDA",
+        "ASML",
+        "8035.T",
+        "7731.T",
+        "7751.T"
+      ]
+    },
+    {
+      "event_id": "SC-20261221-002",
+      "slug": "capacity-3189-kinsus-abf-substrate-capex",
+      "event_date": "2026-12-21",
+      "published_at": "2026-12-21",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": [
+        "semiconductor",
+        "advanced packaging",
+        "AI infrastructure"
+      ],
+      "regions": [
+        "TW",
+        "US"
+      ],
+      "importance_score": 82,
+      "evidence_level": "confirmed",
+      "title_zh": "景碩董事會追加 146.5 億元資本支出擴 ABF 載板，累計核准預算達 744.5 億元",
+      "title_original": "景碩董事會通過新增資本支出預算案",
+      "summary_zh": "景碩 12/21 公告董事會核准新增資本支出預算新台幣 146.5 億元，加計 10 月底核准的 598 億元，總額達 744.5 億元（約增 24.5%）。資金主要用於購置廠房與擴充 ABF 載板產能，地點包括既有廠區、桃園幼獅廠及中壢新廠用地，並支應未來 3 年每年至少 200 億元支出。實際支付將依客戶需求與市況調整。",
+      "why_it_matters": "AI 加速器封裝尺寸放大，使高階 ABF 載板成為供給瓶頸。景碩 11 月已獲 NVIDIA 逾 10 億美元現金投資，用於幼獅廠新增設備，並鎖定 2027 下半年後的供應；此次追加把擴產延伸到廠房與中壢新廠，使景碩在 NVIDIA 載板供應中的角色加重，欣興、Ibiden 等同業的份額與議價力面臨稀釋壓力（此為推論）。NVIDIA 取得更多長期產能保障，未綁約的 ASIC 與 CPU 客戶則可能較難取得高階產能。公司未揭露此筆預算對應的產能增幅，若 AI 需求轉弱，折舊負擔將由景碩承擔。",
+      "companies": [
+        {
+          "name": "Kinsus Interconnect Technology Corp.",
+          "ticker": "3189.TW",
+          "exchange": "TWSE",
+          "country": "TW",
+          "role": "supplier"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "customer"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "ABF film",
+          "T-glass fiber cloth"
+        ],
+        "component": "ABF substrate",
+        "supplier": [
+          "Kinsus Interconnect Technology Corp."
+        ],
+        "customer": [
+          "NVIDIA Corporation"
+        ],
+        "end_market": [
+          "AI accelerator",
+          "data center server"
+        ]
+      },
+      "products": [
+        "ABF substrate"
+      ],
+      "materials": [
+        "ABF film",
+        "T-glass"
+      ],
+      "change": {
+        "type": "capacity_expansion_budget",
+        "before": "10 月底核准資本支出預算 598 億元",
+        "after": "追加 146.5 億元，累計 744.5 億元，擴及幼獅廠與中壢新廠"
+      },
+      "financial_data": {
+        "amount": 14650000000,
+        "currency": "TWD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "景碩",
+        "kinsus",
+        "3189.tw",
+        "3189",
+        "nvidia",
+        "nvda",
+        "輝達",
+        "abf",
+        "abf substrate",
+        "abf載板",
+        "載板",
+        "ic substrate",
+        "capacity",
+        "擴產",
+        "capex",
+        "資本支出",
+        "幼獅廠",
+        "中壢",
+        "advanced packaging",
+        "先進封裝",
+        "semiconductor",
+        "半導體",
+        "ai infrastructure",
+        "ai晶片",
+        "t-glass"
+      ],
+      "sources": [
+        {
+          "publisher": "公開資訊觀測站重大訊息（Yahoo股市轉載公告）",
+          "source_type": "primary",
+          "url": "https://tw.stock.yahoo.com/news/%E5%85%AC%E5%91%8A-%E6%99%AF%E7%A2%A9%E8%91%A3%E4%BA%8B%E6%9C%83%E9%80%9A%E9%81%8E%E6%96%B0%E5%A2%9E%E8%B3%87%E6%9C%AC%E6%94%AF%E5%87%BA%E9%A0%90%E7%AE%97%E6%A1%88-104556855.html",
+          "is_primary": true,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "中央社",
+          "source_type": "wire",
+          "url": "https://www.cna.com.tw/news/afe/202612210270.aspx",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "聯合新聞網（11 月 NVIDIA 投資背景）",
+          "source_type": "wire",
+          "url": "https://udn.com/news/story/7240/9885543",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        }
+      ],
+      "importance_tier": "high",
+      "ingested_at": "2026-12-22T06:04:49+08:00",
+      "tickers": [
+        "3189.TW",
+        "NVDA"
+      ]
+    },
+    {
+      "event_id": "SC-20261219-001",
+      "slug": "strategic-investment-tt-baltimore-aircoil-cooling",
+      "event_date": "2026-12-19",
+      "published_at": "2026-12-21",
+      "event_type": "strategic_investment",
+      "event_type_secondary": [],
+      "themes": [
+        "data center",
+        "AI infrastructure"
+      ],
+      "regions": [
+        "US"
+      ],
+      "importance_score": 80,
+      "evidence_level": "confirmed",
+      "title_zh": "Trane 以 67.5 億美元收購冷卻塔大廠 Baltimore Aircoil，補齊資料中心散熱末端",
+      "title_original": "Trane Technologies to Acquire Baltimore Aircoil Company",
+      "summary_zh": "Trane Technologies 於 12/19 與 Amsted Industries 簽約、12/21 公布，以 67.5 億美元現金（扣除稅務效益後淨額 62.3 億美元）收購 Baltimore Aircoil Company（BAC）100% 股權。BAC 生產乾式與絕熱冷卻器、流體冷卻器、冷卻塔及工業冷凝器，客戶含資料中心營運商與大型 hyperscaler。交易預計 2027 年第二季末完成，仍待反壟斷等監管核准。",
+      "why_it_matters": "資料中心散熱鏈中，冰水主機與戶外排熱設備原本多由不同供應商提供。交易完成後，Trane 可將冰水主機、控制系統與 BAC 的冷卻塔／乾式冷卻器整合報價，獨立的 BAC 則轉為 Trane 旗下產品線。這對 Johnson Controls、Carrier、Vertiv 等系統競爭者，以及 SPX Technologies、EVAPCO 等排熱設備廠形成整包競標壓力；hyperscaler 介面較單純，但少一家獨立供應商，議價空間可能縮小。競爭影響為推論，且交易並未新增產能。",
+      "companies": [
+        {
+          "name": "Trane Technologies plc",
+          "ticker": "TT",
+          "exchange": "NYSE",
+          "country": "IE",
+          "role": "investor"
+        },
+        {
+          "name": "Baltimore Aircoil Company, Inc.",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "investee"
+        },
+        {
+          "name": "Amsted Industries Incorporated",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "affected_party"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [],
+        "component": "heat rejection equipment (cooling towers, dry/adiabatic coolers)",
+        "supplier": [
+          "Baltimore Aircoil Company, Inc.",
+          "Trane Technologies plc"
+        ],
+        "customer": [
+          "data center operators",
+          "hyperscalers"
+        ],
+        "end_market": [
+          "data center cooling",
+          "industrial process cooling",
+          "industrial refrigeration"
+        ]
+      },
+      "products": [
+        "cooling tower",
+        "dry cooler",
+        "adiabatic cooler",
+        "industrial condenser"
+      ],
+      "materials": [],
+      "change": {
+        "type": "acquisition",
+        "before": "BAC 為 Amsted Industries 旗下的排熱設備供應商",
+        "after": "交易完成後 BAC 成為 Trane 全資子公司，與冰水主機及控制系統整合"
+      },
+      "financial_data": {
+        "amount": 6750000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "trane",
+        "trane technologies",
+        "tt",
+        "baltimore aircoil",
+        "bac",
+        "amsted",
+        "cooling tower",
+        "冷卻塔",
+        "dry cooler",
+        "乾式冷卻器",
+        "adiabatic cooler",
+        "heat rejection",
+        "data center",
+        "資料中心",
+        "data center cooling",
+        "散熱",
+        "冷卻",
+        "chiller",
+        "冰水主機",
+        "acquisition",
+        "收購",
+        "併購",
+        "strategic_investment",
+        "ai infrastructure",
+        "hyperscaler"
+      ],
+      "sources": [
+        {
+          "publisher": "Trane Technologies — Form 8-K/A (SEC EDGAR)",
+          "source_type": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/tt-20261219.htm",
+          "is_primary": true,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "Trane Technologies — Press Release (Form 8-K Exhibit 99.1)",
+          "source_type": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001466258/000162828026080525/tttoacquirebacpressrelease.htm",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        }
+      ],
+      "importance_tier": "high",
+      "ingested_at": "2026-12-22T06:04:49+08:00",
+      "tickers": [
+        "TT"
+      ]
+    },
+    {
+      "event_id": "SC-20261220-001",
+      "slug": "supply-agreement-dahua-china-mobile-ascend-supernode",
+      "event_date": "2026-12-20",
+      "published_at": "2026-12-21",
+      "event_type": "supply_agreement",
+      "event_type_secondary": [
+        "supplier_change"
+      ],
+      "themes": [
+        "AI infrastructure",
+        "data center",
+        "semiconductor"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "importance_score": 80,
+      "evidence_level": "reported",
+      "title_zh": "中國移動第二批 AI 超節點集採 5.2 萬卡定標，七家得標者全為華為昇騰整機夥伴",
+      "title_original": "中国移动2026年至2027年新一代人工智能超节点设备（第二批）集中采购中标结果",
+      "summary_zh": "中國移動第二批 AI 超節點集採共 52,160 卡，媒體報導 12/20 公示得標結果，七家廠商均為華為昇騰整機合作夥伴，外部依報價測算總額約人民幣 266 億元（非官方數字）。其中大華股份 12/21 公告子公司華啟智慧得標份額 12.28%、金額約 36.94 億元（含稅），交貨期 30 天，正式合約尚未簽署。首批為 20,480 卡，第二批數量增加約 155%，測算單卡價格約降 10%。",
+      "why_it_matters": "中國最大電信商把 AI 算力的大宗採購集中到昇騰體系，5.2 萬卡的需求未流向 NVIDIA 或其他中國 AI 晶片平台。華為取得規模出貨與軟體生態黏著度，並把量能分散給七家整機廠，最高份額測算約 21%。整機廠取得營收，但報價差距不到 1%、單卡價格下滑，顯示毛利被壓縮，價值留在晶片端。大量短期交貨也將增加昇騰對中國先進製程與 HBM 產能的占用（此為推論）。",
+      "companies": [
+        {
+          "name": "China Mobile Limited",
+          "ticker": "0941.HK",
+          "exchange": "HKEX",
+          "country": "CN",
+          "role": "customer"
+        },
+        {
+          "name": "Zhejiang Dahua Technology Co., Ltd.",
+          "ticker": "002236.SZ",
+          "exchange": "SZSE",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "Huawei Technologies Co., Ltd.",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "Digital China Group (神州鯤泰)",
+          "ticker": "000034.SZ",
+          "exchange": "SZSE",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "Huawei Ascend AI processor",
+          "HBM"
+        ],
+        "component": "AI supernode server",
+        "supplier": [
+          "河南昆侖",
+          "華鯤振宇",
+          "寶德計算",
+          "百信信息",
+          "華啟智慧",
+          "長江計算",
+          "神州鯤泰"
+        ],
+        "customer": [
+          "China Mobile Limited"
+        ],
+        "end_market": [
+          "AI data center"
+        ]
+      },
+      "products": [
+        "AI supernode",
+        "Ascend AI server"
+      ],
+      "materials": [],
+      "change": {
+        "type": "centralized_procurement_award",
+        "before": "首批集採 20,480 卡，測算約人民幣 116 億元",
+        "after": "第二批 52,160 卡，測算約人民幣 266 億元，由七家昇騰夥伴分食"
+      },
+      "financial_data": {
+        "amount": 3694000000,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": -10,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "中國移動",
+        "中国移动",
+        "china mobile",
+        "0941.hk",
+        "0941",
+        "大華股份",
+        "大华股份",
+        "dahua",
+        "002236.sz",
+        "002236",
+        "華啟智慧",
+        "神州鯤泰",
+        "digital china",
+        "000034.sz",
+        "000034",
+        "華為",
+        "华为",
+        "huawei",
+        "昇騰",
+        "昇腾",
+        "ascend",
+        "nvidia",
+        "nvda",
+        "超節點",
+        "超节点",
+        "supernode",
+        "ai server",
+        "集採",
+        "ai infrastructure",
+        "data center",
+        "算力",
+        "國產替代",
+        "supply_agreement",
+        "semiconductor"
+      ],
+      "sources": [
+        {
+          "publisher": "同花順財經（大華股份 12/21 公告報導）",
+          "source_type": "wire",
+          "url": "http://stock.10jqka.com.cn/20261221/c683114228.shtml",
+          "is_primary": true,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "搜狐（第二批集採分析）",
+          "source_type": "trade",
+          "url": "https://www.sohu.com/a/1117742444_128075",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        },
+        {
+          "publisher": "每日經濟新聞",
+          "source_type": "wire",
+          "url": "https://www.nbd.com.cn/articles/2026-12-17/4680430.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-22T06:04:49+08:00"
+        }
+      ],
+      "importance_tier": "high",
+      "ingested_at": "2026-12-22T06:04:49+08:00",
+      "tickers": [
+        "0941.HK",
+        "002236.SZ",
+        "000034.SZ",
+        "NVDA"
+      ]
+    }
+  ]
+}
