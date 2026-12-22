@@ -19,6 +19,7 @@ import {
 } from './admin.js';
 import { initExperience } from './experience.js';
 import { renderSideProjectNav, renderSideProjectPage } from './sideprojects.js';
+import { renderNoteNav, renderNotePage } from './notes.js';
 import { setToolsSignedIn } from './tools.js';
 
 /* ── App state ─────────────────────────────────────────────── */
@@ -66,6 +67,11 @@ function showPage(pageId) {
 
 renderSideProjectNav(document.getElementById('sideProjectNav'));
 renderSideProjectPage(document.getElementById('sideProjectGrid'), document.getElementById('spToggleAll'));
+renderNoteNav(document.getElementById('noteNav'), '', () => {
+  showPage('note');
+  if (window.innerWidth < 768) document.getElementById('sidebar')?.classList.remove('open');
+});
+renderNotePage(document.getElementById('noteBoard'));
 
 document.querySelectorAll('[data-page]').forEach(item => {
   item.addEventListener('click', e => {
