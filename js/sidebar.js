@@ -3,6 +3,7 @@
 
 import { onAuth, signInGoogle, signOutUser } from "./reports.js";
 import { renderSideProjectNav } from "./sideprojects.js";
+import { renderNoteNav } from "./notes.js";
 import { setToolsSignedIn } from "./tools.js";
 
 export async function mountSidebar(activeReport) {
@@ -21,8 +22,9 @@ export async function mountSidebar(activeReport) {
   }
 
   renderSideProjectNav(host.querySelector("#sideProjectNav"), "../");
+  renderNoteNav(host.querySelector("#noteNav"), "../");
 
-  // Headers with data-href (Side Project) open their intro page in the SPA.
+  // Headers with data-href (Side Project, Note) open their intro page in the SPA.
   host.querySelectorAll(".nav-folder-header").forEach(btn =>
     btn.addEventListener("click", () => {
       if (btn.dataset.href) { location.href = btn.dataset.href; return; }
