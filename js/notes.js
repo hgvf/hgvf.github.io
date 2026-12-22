@@ -9,8 +9,13 @@
      url         — HackMD 連結
      icon        — 一個 emoji
      tagline     — 標題下的小字（可留空）
-     description — 卡片上的簡介（可留空，會顯示預留的文字框）
-     tags        — 標籤，頁面上方的篩選按鈕會自動產生 */
+     description — 卡片上的簡介（留空時用 HackMD 開頭第一段代替）
+     tags        — 標籤，頁面上方的篩選按鈕會自動產生
+
+   ▸ 章節、筆記數、論文數、更新時間都從 HackMD 自動讀取（js/hackmd.js），筆記要設成公開可讀。
+     章節 = H2，筆記 = H2 底下的 H3，論文 = 不重複的 arXiv / DOI / ACL 等連結。 */
+
+import { cachedNote, fetchNote, noteBaseUrl } from './hackmd.js';
 
 export const TOPICS = [
   {
@@ -52,6 +57,26 @@ export function renderNoteNav(container, base = '', openPage) {
     a.addEventListener('click', e => { e.preventDefault(); openPage(); }));
 }
 
+const CHAPTERS_SHOWN = 3;
+
+function agoText(ms) {
+  const days = Math.floor((Date.now() - ms) / 86400000);
+  if (days < 1) return '今天更新';
+  if (days < 30) return `${days} 天前更新`;
+  if (days < 365) return `${Math.floor(days / 30)} 個月前更新`;
+  return `${Math.floor(days / 365)} 年前更新`;
+}
+
+/** The text around the first hit, with the hit marked. */
+function snippetHTML(text, q) {
+  const at = text.toLowerCase().indexOf(q);
+  if (at < 0) return '';
+  const from = Math.max(0, at - 18);
+  const to = at + q.length + 40;
+  return `<span class="nt-snippet">${from ? '…' : ''}${esc(text.slice(from, at))}<mark>${
+    esc(text.slice(at, at + q.length))}</mark>${esc(text.slice(at + q.length, to))}${to < text.length ? '…' : ''}</span>`;
+}
+
 function cardHTML(t) {
   return `
     <article class="sp-card nt-card">
@@ -62,12 +87,12 @@ function cardHTML(t) {
           ${t.tagline ? `<span class="sp-tagline">${esc(t.tagline)}</span>` : ''}
         </span>
       </div>
-      ${t.description
-        ? `<p class="nt-desc">${esc(t.description)}</p>`
-        : '<p class="nt-desc-empty">簡介待補</p>'}
+      <div class="nt-desc-slot"></div>
       ${t.tags?.length ? `<div class="sp-tags nt-tags">${t.tags.map(g =>
         `<button type="button" class="sp-tag nt-tag" data-tag="${esc(g)}">${esc(g)}</button>`).join('')}</div>` : ''}
+      <div class="nt-index"></div>
       <div class="sp-foot nt-foot">
+        <button type="button" class="sp-more nt-more" aria-expanded="false" hidden></button>
         ${t.url
           ? `<a class="sp-link" href="${esc(t.url)}" target="_blank" rel="noopener"><span>HackMD</span>${ICON_EXTERNAL}</a>`
           : '<span class="sp-link nt-link-pending">連結待補</span>'}
@@ -75,13 +100,16 @@ function cardHTML(t) {
     </article>`;
 }
 
-/** Render the Note page: search + tag filter on top, one card per topic. */
+/** Render the Note page: totals, search + tag filter, one card per topic with its
+    chapter index. HackMD is only contacted once the page is actually shown. */
 export function renderNotePage(container) {
   if (!container) return;
   const tags = [...new Set(TOPICS.flatMap(t => t.tags || []))];
   container.innerHTML = `
+    <dl class="nt-stats"></dl>
+    <p class="nt-stats-note" role="status" hidden></p>
     <div class="nt-toolbar">
-      <input type="search" class="nt-search" placeholder="搜尋主題、簡介或標籤" aria-label="搜尋筆記">
+      <input type="search" class="nt-search" placeholder="搜尋主題、章節或內文" aria-label="搜尋筆記">
       <div class="nt-filters" role="group" aria-label="依標籤篩選">
         <button type="button" class="nt-chip" data-tag="">全部</button>
         ${tags.map(g => `<button type="button" class="nt-chip" data-tag="${esc(g)}">${esc(g)}</button>`).join('')}
@@ -90,23 +118,83 @@ export function renderNotePage(container) {
     <div class="sp-grid">${TOPICS.map(cardHTML).join('')}</div>
     <p class="sp-empty nt-no-match" role="status" hidden>找不到符合的筆記</p>`;
 
-  const cards = [...container.querySelectorAll('.nt-card')];
-  const search = container.querySelector('.nt-search');
-  const noMatch = container.querySelector('.nt-no-match');
+  const $ = s => container.querySelector(s);
+  const search = $('.nt-search');
+  // status: none (no url) | loading | ok | failed; note = parsed HackMD content
+  const items = [...container.querySelectorAll('.nt-card')].map((card, i) => {
+    const topic = TOPICS[i];
+    const note = topic.url ? cachedNote(topic.url) : null;
+    return { card, topic, note, open: false, status: !topic.url ? 'none' : note ? 'ok' : 'loading' };
+  });
   let activeTag = '';
 
-  const applyFilter = () => {
+  const renderStats = () => {
+    const ok = items.filter(x => x.note);
+    const failed = items.filter(x => x.status === 'failed').length;
+    const num = f => (ok.length ? f().toLocaleString() : '–');
+    const chapters = ok.flatMap(x => x.note.chapters);
+    $('.nt-stats').innerHTML = [
+      ['主題', TOPICS.length],
+      ['章節', num(() => chapters.length)],
+      ['筆記', num(() => chapters.reduce((s, c) => s + c.notes, 0))],
+      ['論文', num(() => new Set(ok.flatMap(x => [...x.note.papers])).size)],
+    ].map(([k, v]) => `<div class="nt-stat"><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+    const note = $('.nt-stats-note');
+    note.hidden = !failed;
+    note.textContent = failed ? `有 ${failed} 個主題讀不到，未計入總計` : '';
+  };
+
+  const renderCard = (x, q) => {
+    const { card, topic: t, note } = x;
+    const desc = t.description || note?.intro;
+    card.querySelector('.nt-desc-slot').innerHTML = desc
+      ? `<p class="nt-desc">${esc(desc)}</p>` : '<p class="nt-desc-empty">簡介待補</p>';
+
+    const index = card.querySelector('.nt-index');
+    const more = card.querySelector('.nt-more');
+    more.hidden = true;
+    if (!note) {
+      index.innerHTML = x.status === 'loading' ? '<p class="nt-state">讀取章節中…</p>'
+        : x.status === 'failed' ? '<p class="nt-state">目前讀不到章節，請直接開啟 HackMD</p>' : '';
+      return;
+    }
+    const { chapters } = note;
+    const total = chapters.reduce((s, c) => s + c.notes, 0);
+    const max = Math.max(1, ...chapters.map(c => c.notes));
+    const hits = q ? chapters.filter(c => c.title.toLowerCase().includes(q) || c.text.toLowerCase().includes(q)) : [];
+    const list = hits.length ? hits : x.open ? chapters : chapters.slice(0, CHAPTERS_SHOWN);
+    const base = noteBaseUrl(t.url);
+    index.innerHTML = `
+      <p class="nt-meta">${chapters.length} 章 · ${total} 篇筆記 · ${note.papers.size} 篇論文${
+        note.updated ? ` · <time datetime="${new Date(note.updated).toISOString()}" title="${esc(new Date(note.updated).toLocaleString('zh-TW'))}">${agoText(note.updated)}</time>` : ''}</p>
+      ${hits.length ? `<p class="nt-state">符合的章節 ${hits.length} 個</p>` : ''}
+      ${chapters.length ? `<ol class="nt-chapters">${list.map(c => `
+        <li><a href="${esc(`${base}#${encodeURIComponent(c.slug)}`)}" target="_blank" rel="noopener">
+          <span class="nt-ch-title">${esc(c.title)}</span>
+          <span class="nt-ch-count">${c.notes} 筆記 · ${c.papers.size} 論文</span>
+          <span class="nt-ch-bar" aria-hidden="true"><i style="width:${c.notes / max * 100}%"></i></span>
+          ${hits.length ? snippetHTML(c.text, q) : ''}
+        </a></li>`).join('')}</ol>` : '<p class="nt-state">這份筆記還沒有 H2 章節</p>'}`;
+    if (!hits.length && chapters.length > CHAPTERS_SHOWN) {
+      more.hidden = false;
+      more.textContent = x.open ? '收合' : `展開其餘 ${chapters.length - CHAPTERS_SHOWN} 章`;
+      more.setAttribute('aria-expanded', String(x.open));
+    }
+  };
+
+  const update = () => {
     const q = search.value.trim().toLowerCase();
-    const has = s => String(s ?? '').toLowerCase().includes(q);
     let shown = 0;
-    cards.forEach((card, i) => {
-      const t = TOPICS[i];
+    items.forEach(x => {
+      const { topic: t, note } = x;
+      const texts = [t.name, t.tagline, t.description || note?.intro, ...(t.tags || []),
+        ...(note?.chapters.flatMap(c => [c.title, c.text]) || [])];
       const hit = (!activeTag || t.tags?.includes(activeTag))
-        && (!q || [t.name, t.tagline, t.description, ...(t.tags || [])].some(has));
-      card.hidden = !hit;
-      if (hit) shown++;
+        && (!q || texts.some(s => String(s ?? '').toLowerCase().includes(q)));
+      x.card.hidden = !hit;
+      if (hit) { shown++; renderCard(x, q); }
     });
-    noMatch.hidden = shown > 0;
+    $('.nt-no-match').hidden = shown > 0;
     container.querySelectorAll('[data-tag]').forEach(b => {
       const on = b.dataset.tag === activeTag;
       b.classList.toggle('active', on);
@@ -114,12 +202,38 @@ export function renderNotePage(container) {
     });
   };
 
-  search.addEventListener('input', applyFilter);
+  items.forEach(x => x.card.querySelector('.nt-more').addEventListener('click', () => {
+    x.open = !x.open;
+    update();
+  }));
+  search.addEventListener('input', update);
   container.addEventListener('click', e => {
     const b = e.target.closest('[data-tag]');
     if (!b) return;
     activeTag = b.dataset.tag === activeTag ? '' : b.dataset.tag;
-    applyFilter();
+    update();
   });
-  applyFilter();
+
+  const load = () => items.filter(x => x.topic.url).forEach(async x => {
+    try {
+      x.note = await fetchNote(x.topic.url);
+      x.status = 'ok';
+    } catch (e) {
+      console.warn('note load failed:', x.topic.name, e);
+      // Offline: keep showing the cached copy. Gone / private: drop it.
+      if (e.gone) x.note = null;
+      if (!x.note) x.status = 'failed';
+    }
+    renderStats();
+    update();
+  });
+  const io = new IntersectionObserver(entries => {
+    if (!entries.some(e => e.isIntersecting)) return;
+    io.disconnect();
+    load();
+  });
+  io.observe(container);
+
+  renderStats();
+  update();
 }

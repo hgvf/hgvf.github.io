@@ -355,3 +355,16 @@ python earnings-guess/pipeline/cli.py plan --credentials scripts/serviceAccount.
 玩法：重點一張一張出現（按「下一張」），看完才能猜股價反應；情緒標籤只放在混淆過的 answer 裡，揭曉時才顯示。題庫頁只讀 `index.json`（每張附 90 字 teaser）並分頁顯示，卡片再多也不必逐張下載。卡片附法說前 40 根日 K（以 t0 前一天收盤 = 100 縮放），揭曉後接上法說後 20 根與產業 ETF；資料由 pipeline 一起算好放進卡片 JSON（每張約 3 KB），前端不打任何行情 API。
 
 示範模式：`/earnings-guess/?demo=1`。
+
+## 15. Note（學習筆記，內文在 HackMD）
+
+側欄 Note 資料夾與 `index.html#note`。只要改 `js/notes.js` 的 `TOPICS`：貼上 HackMD 連結、簡介、標籤。章節索引與數字由瀏覽器即時讀 `<筆記網址>/download` 算出來（`js/hackmd.js`），筆記必須公開可讀；上次讀到的內容存在 localStorage，先顯示再於背景更新。
+
+| 數值 | 算法 |
+|---|---|
+| 章節 | H2 數量 |
+| 筆記 | H2 底下的 H3 數量 |
+| 論文 | 不重複的論文連結（網站清單在 `PAPER_RULES`），總計跨主題去重 |
+| 更新時間 | HackMD 回應的 `Last-Modified` |
+
+測試：`node --test js/test/*.test.mjs`

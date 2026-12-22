@@ -949,6 +949,11 @@ table.wl-table td.chg-neutral  { color: var(--neutral); }
 }
 
 /* ── Note page (js/notes.js) — reuses the .sp-card skeleton ─────── */
+.nt-stats { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; margin-bottom: 1.25rem; }
+.nt-stat { display: flex; flex-direction: column-reverse; }
+.nt-stat dt { font-size: 0.78rem; color: var(--text-muted); }
+.nt-stat dd { font-size: 1.7rem; font-weight: 700; line-height: 1.2; color: var(--text-primary); }
+.nt-stats-note { margin: -0.6rem 0 1.25rem; font-size: 0.8rem; color: var(--text-secondary); }
 .nt-toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1.25rem; }
 .nt-search {
   flex: 1 1 220px; max-width: 340px; font: inherit; font-size: 0.85rem; color: var(--text-primary);
@@ -969,7 +974,24 @@ table.wl-table td.chg-neutral  { color: var(--neutral); }
 .nt-card[hidden] { display: none; }
 .nt-head { display: flex; align-items: center; gap: 0.8rem; }
 .nt-desc { margin-top: 0.85rem; font-size: 0.85rem; line-height: 1.65; color: var(--text-secondary); }
-.nt-foot { justify-content: flex-end; }
+.nt-foot .sp-link { margin-left: auto; }
+.nt-more[hidden] { display: none; }
+.nt-meta { margin-top: 0.85rem; font-size: 0.8rem; color: var(--text-secondary); }
+.nt-state { margin-top: 0.7rem; font-size: 0.8rem; color: var(--text-secondary); }
+.nt-chapters { list-style: none; margin-top: 0.5rem; }
+.nt-chapters a {
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.3rem 0.75rem; align-items: baseline;
+  margin: 0 -0.5rem; padding: 0.45rem 0.5rem; border-radius: var(--radius-sm); font-size: 0.85rem;
+  transition: background var(--transition);
+}
+.nt-chapters a:hover { background: var(--accent-light); }
+.nt-chapters a:hover .nt-ch-title { color: var(--accent); }
+.nt-ch-title { overflow-wrap: anywhere; color: var(--text-primary); }
+.nt-ch-count { font-size: 0.75rem; color: var(--text-secondary); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.nt-ch-bar { grid-column: 1 / -1; height: 5px; border-radius: 0 4px 4px 0; background: var(--accent-light); overflow: hidden; }
+.nt-ch-bar i { display: block; height: 100%; border-radius: 0 4px 4px 0; background: var(--accent); }
+.nt-snippet { grid-column: 1 / -1; font-size: 0.78rem; line-height: 1.5; color: var(--text-secondary); overflow-wrap: anywhere; }
+.nt-snippet mark { background: rgba(193, 127, 79, 0.35); color: inherit; border-radius: 3px; }
 .nt-tags { flex-wrap: wrap; overflow: visible; }
 .nt-tag { font-family: inherit; border: 0; cursor: pointer; }
 .nt-desc-empty {
