@@ -21,7 +21,7 @@ export const TOPICS = [
   {
     name: 'Agentic RAG 系統',
     icon: '🤖',
-    url: '',
+    url: 'https://hackmd.io/@hgvf/rylTiBIb7l',
     tagline: '',
     description: '',
     tags: ['RAG', 'Agent', 'LLM'],
