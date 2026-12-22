@@ -37,13 +37,34 @@ arXiv:2309.15217 and [again](https://arxiv.org/abs/2310.11511)
 https://doi.org/10.1016/S0140-6736(20)30183-5
 `);
   assert.equal(n.intro, '這是簡介。');
-  assert.deepEqual(n.chapters.map(c => [c.title, c.slug, c.notes, c.papers.size]), [
+  assert.deepEqual(n.chapters.map(c => [c.title, c.slug, c.notes.length, c.papers.size]), [
     ['Retrieval 策略', 'Retrieval-策略', 2, 2],
     ['Evaluation', 'Evaluation', 1, 2],
     ['Retrieval 策略', 'Retrieval-策略-1', 0, 0],
   ]);
   assert.equal(n.papers.size, 4);
   assert.ok(n.papers.has('doi:10.1016/s0140-6736(20)30183-5'));
+});
+
+test('each note keeps its own points and papers', () => {
+  const [c] = parseNote(`## A
+### [X](https://arxiv.org/abs/2401.00001)
+- Note
+    - \`Adapt\`: first
+        - nested
+
+        | a | b |
+        | --- | --- |
+### Empty
+---
+<style>.x { color: red }</style>
+<a class="b" href="#top">back</a>
+`).chapters;
+  assert.deepEqual(c.notes.map(n => [n.title, [...n.papers.keys()], n.points]), [
+    ['X', ['arxiv:2401.00001'], [{ depth: 0, text: 'Adapt: first' }, { depth: 1, text: 'nested' }]],
+    ['Empty', [], []],
+  ]);
+  assert.ok(!/color|back/.test(c.text));
 });
 
 test('the same paper gets one id across link styles', () => {

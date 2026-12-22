@@ -15,7 +15,8 @@
    ▸ 章節、筆記數、論文數、更新時間都從 HackMD 自動讀取（js/hackmd.js），筆記要設成公開可讀。
      章節 = H2，筆記 = H2 底下的 H3，論文 = 不重複的 arXiv / DOI / ACL 等連結。 */
 
-import { cachedNote, fetchNote, noteBaseUrl } from './hackmd.js';
+import { cachedNote, fetchNote } from './hackmd.js';
+import { createNoteMap } from './notemap.js';
 
 export const TOPICS = [
   {
@@ -79,11 +80,13 @@ function snippetHTML(text, q) {
 
 function cardHTML(t) {
   return `
-    <article class="sp-card nt-card">
+    <article class="sp-card nt-card${t.url ? ' nt-clickable' : ''}">
       <div class="nt-head">
         <span class="sp-icon" aria-hidden="true">${esc(t.icon || '📝')}</span>
         <span class="sp-head-text">
-          <span class="sp-name">${esc(t.name)}</span>
+          ${t.url
+            ? `<button type="button" class="sp-name nt-open" aria-haspopup="dialog">${esc(t.name)}</button>`
+            : `<span class="sp-name">${esc(t.name)}</span>`}
           ${t.tagline ? `<span class="sp-tagline">${esc(t.tagline)}</span>` : ''}
         </span>
       </div>
@@ -136,8 +139,8 @@ export function renderNotePage(container) {
     $('.nt-stats').innerHTML = [
       ['主題', TOPICS.length],
       ['章節', num(() => chapters.length)],
-      ['筆記', num(() => chapters.reduce((s, c) => s + c.notes, 0))],
-      ['論文', num(() => new Set(ok.flatMap(x => [...x.note.papers])).size)],
+      ['筆記', num(() => chapters.reduce((s, c) => s + c.notes.length, 0))],
+      ['論文', num(() => new Set(ok.flatMap(x => [...x.note.papers.keys()])).size)],
     ].map(([k, v]) => `<div class="nt-stat"><dt>${k}</dt><dd>${v}</dd></div>`).join('');
     const note = $('.nt-stats-note');
     note.hidden = !failed;
@@ -159,22 +162,21 @@ export function renderNotePage(container) {
       return;
     }
     const { chapters } = note;
-    const total = chapters.reduce((s, c) => s + c.notes, 0);
-    const max = Math.max(1, ...chapters.map(c => c.notes));
+    const total = chapters.reduce((s, c) => s + c.notes.length, 0);
+    const max = Math.max(1, ...chapters.map(c => c.notes.length));
     const hits = q ? chapters.filter(c => c.title.toLowerCase().includes(q) || c.text.toLowerCase().includes(q)) : [];
     const list = hits.length ? hits : x.open ? chapters : chapters.slice(0, CHAPTERS_SHOWN);
-    const base = noteBaseUrl(t.url);
     index.innerHTML = `
       <p class="nt-meta">${chapters.length} 章 · ${total} 篇筆記 · ${note.papers.size} 篇論文${
         note.updated ? ` · <time datetime="${new Date(note.updated).toISOString()}" title="${esc(new Date(note.updated).toLocaleString('zh-TW'))}">${agoText(note.updated)}</time>` : ''}</p>
       ${hits.length ? `<p class="nt-state">符合的章節 ${hits.length} 個</p>` : ''}
       ${chapters.length ? `<ol class="nt-chapters">${list.map(c => `
-        <li><a href="${esc(`${base}#${encodeURIComponent(c.slug)}`)}" target="_blank" rel="noopener">
+        <li><button type="button" class="nt-ch" data-chapter="${esc(c.slug)}">
           <span class="nt-ch-title">${esc(c.title)}</span>
-          <span class="nt-ch-count">${c.notes} 筆記 · ${c.papers.size} 論文</span>
-          <span class="nt-ch-bar" aria-hidden="true"><i style="width:${c.notes / max * 100}%"></i></span>
+          <span class="nt-ch-count">${c.notes.length} 筆記 · ${c.papers.size} 論文</span>
+          <span class="nt-ch-bar" aria-hidden="true"><i style="width:${c.notes.length / max * 100}%"></i></span>
           ${hits.length ? snippetHTML(c.text, q) : ''}
-        </a></li>`).join('')}</ol>` : '<p class="nt-state">這份筆記還沒有 H2 章節</p>'}`;
+        </button></li>`).join('')}</ol>` : '<p class="nt-state">這份筆記還沒有 H2 章節</p>'}`;
     if (!hits.length && chapters.length > CHAPTERS_SHOWN) {
       more.hidden = false;
       more.textContent = x.open ? '收合' : `展開其餘 ${chapters.length - CHAPTERS_SHOWN} 章`;
@@ -214,7 +216,8 @@ export function renderNotePage(container) {
     update();
   });
 
-  const load = () => items.filter(x => x.topic.url).forEach(async x => {
+  const map = createNoteMap();
+  const refresh = async x => {
     try {
       x.note = await fetchNote(x.topic.url);
       x.status = 'ok';
@@ -226,11 +229,21 @@ export function renderNotePage(container) {
     }
     renderStats();
     update();
-  });
+    map.refresh(x);
+  };
+  // Anywhere on the card opens the map, except its own links and buttons.
+  items.filter(x => x.topic.url).forEach(x => x.card.addEventListener('click', e => {
+    const chapter = e.target.closest('[data-chapter]');
+    if (!chapter && !e.target.closest('.nt-open') && e.target.closest('a, button')) return;
+    if (!chapter && String(getSelection())) return;      // selecting text, not clicking
+    map.open(x, chapter?.dataset.chapter);
+    refresh(x);                                          // pick up edits made since
+  }));
+
   const io = new IntersectionObserver(entries => {
     if (!entries.some(e => e.isIntersecting)) return;
     io.disconnect();
-    load();
+    items.filter(x => x.topic.url).forEach(refresh);
   });
   io.observe(container);
 

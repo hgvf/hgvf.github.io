@@ -367,4 +367,6 @@ python earnings-guess/pipeline/cli.py plan --credentials scripts/serviceAccount.
 | 論文 | 不重複的論文連結（網站清單在 `PAPER_RULES`），總計跨主題去重 |
 | 更新時間 | HackMD 回應的 `Last-Modified` |
 
+點字卡會從右側滑出筆記地圖（`js/notemap.js`）：每個 H2 是一棵樹，H3 是節點，點節點看重點與論文連結。
+
 測試：`node --test js/test/*.test.mjs`

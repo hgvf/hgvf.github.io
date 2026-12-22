@@ -75,8 +75,10 @@ export function paperId(url) {
   return null;
 }
 
+/** Distinct papers linked in `text`: Map of paper id → url. */
 function papersIn(text) {
-  const ids = new Set();
+  const found = new Map();
+  const add = (id, url) => { if (!found.has(id)) found.set(id, url); };
   for (const [raw] of text.matchAll(/https?:\/\/[^\s<>"'`\]|]+/g)) {
     // Drop the ')' closing a markdown link, but keep balanced ones (some DOIs have them).
     let url = raw;
@@ -85,35 +87,55 @@ function papersIn(text) {
       if (raw[i] === '(') depth++;
       else if (raw[i] === ')' && --depth < 0) { url = raw.slice(0, i); break; }
     }
-    const id = paperId(url.replace(/[.,;:!?，。；：、）」]+$/, ''));
-    if (id) ids.add(id);
+    url = url.replace(/[.,;:!?，。；：、）」]+$/, '');
+    const id = paperId(url);
+    if (id) add(id, url);
   }
-  for (const m of text.matchAll(/\barxiv:\s?(\d{4}\.\d{4,5})/gi)) ids.add(`arxiv:${m[1]}`);
-  return ids;
+  for (const m of text.matchAll(/\barxiv:\s?(\d{4}\.\d{4,5})/gi)) add(`arxiv:${m[1]}`, `https://arxiv.org/abs/${m[1]}`);
+  return found;
 }
 
 /* ── Parse ─────────────────────────────────────────────────────── */
-/** markdown → { intro, papers:Set, chapters:[{ title, slug, notes, papers:Set, text }] } */
+/** Bullets / sentences of a note as { depth, text }, without tables, images and bare "Note" labels. */
+function pointsOf(lines) {
+  const pts = [];
+  for (const line of lines) {
+    const m = line.match(/^(\s*)(?:[-*+]|\d+[.)])?\s*(.*)$/);
+    const text = plain(m[2].replace(/^(?:\[[ xX]\]|>+)\s+/, ''));
+    if (!text || /^\|/.test(text) || /^[-*_\s]+$/.test(text) || /^(note|notes|筆記)[:：]?$/i.test(text) || /^(:::|\{%)/.test(text)) continue;
+    pts.push({ indent: m[1].replace(/\t/g, '    ').length, text });
+  }
+  const levels = [...new Set(pts.map(p => p.indent))].sort((a, b) => a - b);
+  return pts.map(p => ({ depth: levels.indexOf(p.indent), text: p.text }));
+}
+
+/** markdown → { intro, papers:Map, chapters:[{ title, slug, papers:Map, text,
+                  notes:[{ title, slug, papers:Map, points }] }] } */
 export function parseNote(md) {
   const lines = md.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n')
     .replace(/^---\n[\s\S]*?\n(?:---|\.\.\.)(?:\n|$)/, '')   // YAML front matter
     .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/<(style|script)\b[\s\S]*?<\/\1>/gi, '')
+    .replace(/<a\b[^>]*href="#[^>]*>[\s\S]*?<\/a>/gi, '')     // in-page navigation buttons
     .split('\n');
   const chapters = [];
   const seen = new Map();
   const allLines = [];
   const introLines = [];
-  let cur = null, fence = null;
+  let cur = null, note = null, fence = null;
 
   const heading = (level, raw) => {
     const title = plain(raw);
     const base = slugify(title);
     const n = seen.get(base) || 0;                     // repeated headings get -1, -2 …
     seen.set(base, n + 1);
+    const slug = n ? `${base}-${n}` : base;
+    if (level <= 3) note = null;
     if (level === 1) cur = null;                       // an H1 closes the previous chapter
-    if (level === 2) chapters.push(cur = { title, slug: n ? `${base}-${n}` : base, notes: 0, lines: [] });
+    if (level === 2) chapters.push(cur = { title, slug, notes: [], lines: [] });
     else if (cur) {
-      if (level === 3) cur.notes++;
+      if (level === 3) cur.notes.push(note = { title, slug, lines: [], raw });
+      else if (note) note.lines.push(raw);
       cur.lines.push(raw);
     }
     if (level <= 2 && introLines.some(l => l.trim())) introLines.done = true;
@@ -139,6 +161,7 @@ export function parseNote(md) {
       continue;
     }
     allLines.push(line);
+    note?.lines.push(line);
     if (cur) cur.lines.push(line);
     else if (!chapters.length && !introLines.done) introLines.push(line);
   }
@@ -149,9 +172,14 @@ export function parseNote(md) {
   return {
     intro: intro ? plain(intro).replace(/\s+/g, ' ').slice(0, 160) : '',
     papers: papersIn(allLines.join('\n')),
-    chapters: chapters.map(({ lines: l, ...c }) => {
+    chapters: chapters.map(({ lines: l, notes, ...c }) => {
       const text = l.join('\n');
-      return { ...c, papers: papersIn(text), text: plain(text).replace(/https?:\/\/\S+/g, ' ').replace(/\s+/g, ' ') };
+      return {
+        ...c,
+        notes: notes.map(({ lines: nl, raw, ...m }) => ({ ...m, papers: papersIn(`${raw}\n${nl.join('\n')}`), points: pointsOf(nl) })),
+        papers: papersIn(text),
+        text: plain(text).replace(/https?:\/\/\S+/g, ' ').replace(/\s+/g, ' '),
+      };
     }),
   };
 }
