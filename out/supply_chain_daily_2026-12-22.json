@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-23T06:05:17+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude"
+  },
+  "event_window": {
+    "start": "2026-12-22",
+    "end": "2026-12-22"
+  },
+  "event_count": 3,
+  "digest": {
+    "themes_distribution": {
+      "AI infrastructure": 3,
+      "data center": 2,
+      "semiconductor": 3,
+      "optical communication": 2,
+      "critical minerals": 1
+    },
+    "importance_distribution": {
+      "critical": 0,
+      "high": 2,
+      "relevant": 1
+    },
+    "top_tickers": [
+      "INTC",
+      "NVDA",
+      "688498.SS",
+      "002428.SZ",
+      "BABA",
+      "0700.HK"
+    ]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261222-001",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "ingested_at": "2026-12-23T06:05:17+08:00",
+      "slug": "supplier-change-intc-nvda-china-crescent-island",
+      "event_type": "supplier_change",
+      "event_type_secondary": [
+        "supply_agreement"
+      ],
+      "themes": [
+        "AI infrastructure",
+        "data center",
+        "semiconductor"
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "importance_score": 84,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+      "title_zh": "Intel 傳獲中國雲端大廠逾 200 萬顆 Crescent Island AI 晶片採購承諾，潛在金額 160–220 億美元，填補 NVIDIA 暫停出貨缺口",
+      "title_original": "Intel wins major China AI chip commitments as Nvidia falters",
+      "summary_zh": "Reuters 12/22 引述三名知情人士報導，ByteDance、阿里巴巴、騰訊等中國業者承諾採購逾 200 萬顆 Intel Crescent Island（GPU D-Series），以單價 8,000–11,000 美元估算約 160–220 億美元。約束力說法不一：一名消息人士稱尚無正式訂單，另兩名稱中國主要雲端業者已下單。Intel 預計 2027 年 Q2 量產，稱年供貨可逾 50 萬顆、目標 100 萬顆。",
+      "why_it_matters": "NVIDIA 暫停對中出貨 RTX Pro 5500（報導單價約 11,400 美元）後，中國推論晶片需求出現由 NVIDIA 轉向 Intel 的具體跡象。Crescent Island 採 LPDDR5X 而非 HBM，若放量，記憶體需求會偏向 LPDDR5X，並避開 HBM 供應瓶頸。限制在供給與法規：以年供 50–100 萬顆推算，200 萬顆需約 2–4 年才能交付；國會已通過、待川普簽署的《出口管制現代化法案》對此產品的影響也未明，承諾能否轉為營收仍有高度不確定性。",
+      "tickers": [
+        "INTC",
+        "NVDA",
+        "BABA",
+        "9988.HK",
+        "0700.HK"
+      ],
+      "companies": [
+        {
+          "name": "Intel Corporation",
+          "ticker": "INTC",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "new_supplier"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "incumbent_supplier"
+        },
+        {
+          "name": "Alibaba Group Holding Limited",
+          "ticker": "BABA",
+          "exchange": "NYSE",
+          "country": "CN",
+          "role": "customer"
+        },
+        {
+          "name": "Alibaba Group Holding Limited",
+          "ticker": "9988.HK",
+          "exchange": "HKEX",
+          "country": "CN",
+          "role": "customer"
+        },
+        {
+          "name": "Tencent Holdings Limited",
+          "ticker": "0700.HK",
+          "exchange": "HKEX",
+          "country": "CN",
+          "role": "customer"
+        },
+        {
+          "name": "ByteDance Ltd.",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "customer"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "LPDDR5X"
+        ],
+        "component": "AI inference GPU",
+        "supplier": [
+          "Intel Corporation"
+        ],
+        "customer": [
+          "ByteDance Ltd.",
+          "Alibaba Group Holding Limited",
+          "Tencent Holdings Limited"
+        ],
+        "end_market": [
+          "China cloud AI inference"
+        ]
+      },
+      "products": [
+        "Crescent Island",
+        "Intel GPU D-Series",
+        "RTX Pro 5500"
+      ],
+      "materials": [
+        "LPDDR5X"
+      ],
+      "change": {
+        "type": "supplier_substitution",
+        "before": "中國雲端大廠以 NVIDIA 出口合規版 RTX Pro 5500 為主要選項，先前據報訂購逾 300 萬張",
+        "after": "NVIDIA 暫停出貨，ByteDance、阿里巴巴、騰訊等據報承諾採購逾 200 萬顆 Intel Crescent Island（是否均為正式訂單說法不一）"
+      },
+      "financial_data": {
+        "amount": null,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "intel",
+        "intc",
+        "英特爾",
+        "nvidia",
+        "nvda",
+        "輝達",
+        "alibaba",
+        "baba",
+        "9988.hk",
+        "9988",
+        "阿里巴巴",
+        "tencent",
+        "0700.hk",
+        "0700",
+        "騰訊",
+        "crescent island",
+        "gpu d-series",
+        "rtx pro 5500",
+        "lpddr5x",
+        "ai chip",
+        "ai晶片",
+        "inference",
+        "推論",
+        "china",
+        "中國",
+        "export control",
+        "出口管制",
+        "supplier_change",
+        "supply_agreement",
+        "ai infrastructure",
+        "data center",
+        "semiconductor",
+        "半導體"
+      ],
+      "sources": [
+        {
+          "publisher": "Reuters（The Express Tribune 轉載）",
+          "source_type": "wire",
+          "url": "https://tribune.com.pk/story/2646854/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters",
+          "is_primary": true,
+          "accessed_at": "2026-12-23T06:05:17+08:00"
+        },
+        {
+          "publisher": "TrendForce",
+          "source_type": "trade",
+          "url": "https://www.trendforce.com/news/2026/12/22/news-intel-reportedly-secures-up-to-us22b-in-china-ai-chip-commitments-amid-nvidia-shipment-disruptions/",
+          "is_primary": false,
+          "accessed_at": "2026-12-23T06:05:17+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261222-002",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "ingested_at": "2026-12-23T06:05:17+08:00",
+      "slug": "supply-agreement-688498-high-power-laser-chip-order",
+      "event_type": "supply_agreement",
+      "event_type_secondary": [],
+      "themes": [
+        "optical communication",
+        "AI infrastructure",
+        "data center",
+        "semiconductor"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "importance_score": 82,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "源杰科技再獲 C 客戶約 24.6 億元人民幣大功率雷射晶片訂單，單筆約為 2025 全年營收 4 倍",
+      "title_original": "陕西源杰半导体科技股份有限公司关于签订日常经营重大订单的公告",
+      "summary_zh": "源杰科技 12/22 晚間公告，收到 C 客戶大功率雷射晶片採購訂單約 24.60 億元人民幣（不含稅，以美元計價），客戶身分豁免揭露。12/15 才公告 A 客戶同類訂單 17.80 億元，兩筆合計 42.4 億元，約為 2026 年前三季營收 16.09 億元的 2.6 倍。公告未列交付期限，並提示交付與收入認列受產能爬坡影響。",
+      "why_it_matters": "一週內兩個不同客戶以十億元級訂單鎖定大功率雷射晶片，顯示光互連瓶頸已上移到雷射光源，買方開始提前綁定中國供應商產能。源杰取得訂單能見度與議價力，未提前下單的光模組廠取得同類光源的難度可能上升，Lumentum、Coherent 等海外雷射供應商則面臨中國來源分食增量（此為推論，公告未揭露客戶或被替代者）。訂單規模遠高於現有營收，InP 基板與產能爬坡將決定實際交付，短期不等於營收。",
+      "tickers": [
+        "688498.SS"
+      ],
+      "companies": [
+        {
+          "name": "Yuanjie Semiconductor Technology Co., Ltd. (源杰科技)",
+          "ticker": "688498.SS",
+          "exchange": "SSE STAR",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "C 客戶（未揭露）",
+          "ticker": null,
+          "exchange": null,
+          "country": null,
+          "role": "customer"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "InP substrate"
+        ],
+        "component": "high-power laser chip",
+        "supplier": [
+          "Yuanjie Semiconductor Technology Co., Ltd. (源杰科技)"
+        ],
+        "customer": [
+          "C 客戶（未揭露）"
+        ],
+        "end_market": [
+          "AI data center optical interconnect"
+        ]
+      },
+      "products": [
+        "high-power laser chip"
+      ],
+      "materials": [
+        "InP"
+      ],
+      "change": {
+        "type": "major_purchase_order",
+        "before": "12/15 已公告 A 客戶約 17.80 億元人民幣同類訂單；2025 年全年營收約 6.01 億元",
+        "after": "新增 C 客戶約 24.60 億元人民幣訂單，一週內兩筆合計約 42.40 億元"
+      },
+      "financial_data": {
+        "amount": 2460000000,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "688498.ss",
+        "688498",
+        "源杰科技",
+        "源傑科技",
+        "yuanjie",
+        "yuanjie semiconductor",
+        "laser chip",
+        "high-power laser",
+        "cw laser",
+        "雷射晶片",
+        "激光器芯片",
+        "光晶片",
+        "光芯片",
+        "inp",
+        "磷化銦",
+        "optical communication",
+        "光通訊",
+        "光模組",
+        "optical transceiver",
+        "cpo",
+        "矽光子",
+        "silicon photonics",
+        "ai infrastructure",
+        "data center",
+        "資料中心",
+        "semiconductor",
+        "supply_agreement",
+        "purchase order",
+        "訂單"
+      ],
+      "sources": [
+        {
+          "publisher": "源杰科技公告 2026-072（上交所揭露，東方財富 PDF）",
+          "source_type": "primary",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612221832993598_1.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-23T06:05:17+08:00"
+        },
+        {
+          "publisher": "每日經濟新聞",
+          "source_type": "trade",
+          "url": "https://www.nbd.com.cn/articles/2026-12-22/4684696.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-23T06:05:17+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261222-003",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "ingested_at": "2026-12-23T06:05:17+08:00",
+      "slug": "capacity-002428-inp-substrate-1m-wafer-expansion",
+      "event_type": "capacity",
+      "event_type_secondary": [
+        "strategic_investment"
+      ],
+      "themes": [
+        "optical communication",
+        "semiconductor",
+        "AI infrastructure",
+        "critical minerals"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "importance_score": 78,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "雲南鍺業董事會通過定增 36.25 億元人民幣，擬新建年產 100 萬片（6 吋當量）磷化銦基板產能",
+      "title_original": "云南锗业：2026年度向特定对象发行A股股票预案",
+      "summary_zh": "雲南鍺業 12/22 公告定增預案，募資不超過 36.25 億元人民幣，其中 27.25 億元投入總投資 31.87 億元的 InP 單晶片項目。規劃昆明 85 萬片（建設期 30 個月）、湖北黃岡 15 萬片（15 個月），均為 6 吋當量；另以 3 億元收購子公司雲南鑫耀 8.3333% 股權。項目備案與環評辦理中，定增尚待股東會、深交所審核及證監會註冊。",
+      "why_it_matters": "InP 基板是 EML 與 CW 雷射的上游瓶頸，公司引用 Omdia、Yole 數據稱 2025 年全球供需缺口逾 70%。公司前一輪擴產目標為年產 45 萬片（折合 4 吋），本案以面積粗估約為其 5 倍；若如期落地，中國雷射晶片廠可降低對海外基板的依賴，Sumitomo Electric、AXT 等既有供應商的稀缺溢價將受壓（競爭影響為推論）。但最快也要約 15 個月建設期，且公司 6 吋目前僅具小批量能力，2027 年供給仍緊，良率與審批是主要變數，2028 年後則須留意供過於求。",
+      "tickers": [
+        "002428.SZ",
+        "5802.T",
+        "AXTI"
+      ],
+      "companies": [
+        {
+          "name": "Yunnan Lincang Xinyuan Germanium Industry Co., Ltd. (雲南鍺業)",
+          "ticker": "002428.SZ",
+          "exchange": "SZSE",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "Yunnan Xinyao Semiconductor Material Co., Ltd. (雲南鑫耀)",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "investee"
+        },
+        {
+          "name": "Sumitomo Electric Industries, Ltd.",
+          "ticker": "5802.T",
+          "exchange": "TSE",
+          "country": "JP",
+          "role": "affected_party"
+        },
+        {
+          "name": "AXT, Inc.",
+          "ticker": "AXTI",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "Indium",
+          "high-purity red phosphorus"
+        ],
+        "component": "InP substrate",
+        "supplier": [
+          "Yunnan Lincang Xinyuan Germanium Industry Co., Ltd. (雲南鍺業)"
+        ],
+        "customer": [],
+        "end_market": [
+          "EML / CW laser",
+          "AI data center optical interconnect"
+        ]
+      },
+      "products": [
+        "InP substrate"
+      ],
+      "materials": [
+        "InP",
+        "Indium"
+      ],
+      "change": {
+        "type": "new_capacity_plan",
+        "before": "前一輪擴產目標為年產 45 萬片（折合 4 吋），6 吋僅具小批量生產能力",
+        "after": "擬新增年產 100 萬片（6 吋當量），昆明 85 萬片、黃岡 15 萬片，建設期 15–30 個月，尚待審批"
+      },
+      "financial_data": {
+        "amount": 3625000000,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "002428.sz",
+        "002428",
+        "雲南鍺業",
+        "云南锗业",
+        "yunnan germanium",
+        "雲南鑫耀",
+        "云南鑫耀",
+        "xinyao",
+        "sumitomo electric",
+        "住友電工",
+        "5802.t",
+        "5802",
+        "axt",
+        "axti",
+        "inp",
+        "indium phosphide",
+        "磷化銦",
+        "磷化铟",
+        "indium",
+        "銦",
+        "substrate",
+        "基板",
+        "襯底",
+        "6-inch",
+        "laser",
+        "雷射",
+        "optical communication",
+        "光通訊",
+        "semiconductor",
+        "ai infrastructure",
+        "critical minerals",
+        "關鍵礦物",
+        "capacity",
+        "strategic_investment",
+        "擴產",
+        "定增"
+      ],
+      "sources": [
+        {
+          "publisher": "雲南鍺業 募集資金使用可行性分析報告（深交所揭露，東方財富 PDF）",
+          "source_type": "primary",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612221832994074_1.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-23T06:05:17+08:00"
+        },
+        {
+          "publisher": "同花順財經",
+          "source_type": "trade",
+          "url": "http://stock.10jqka.com.cn/20261222/c683160796.shtml",
+          "is_primary": false,
+          "accessed_at": "2026-12-23T06:05:17+08:00"
+        }
+      ]
+    }
+  ]
+}
