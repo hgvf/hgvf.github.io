@@ -1,0 +1,280 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-24T06:04:39+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude"
+  },
+  "event_window": {
+    "start": "2026-12-23",
+    "end": "2026-12-23"
+  },
+  "event_count": 2,
+  "digest": {
+    "themes_distribution": {
+      "AI infrastructure": 1,
+      "data center": 1,
+      "power grid": 2
+    },
+    "importance_distribution": {
+      "relevant": 2
+    },
+    "top_tickers": [
+      "NUAI",
+      "VST",
+      "033100.KQ",
+      "PEG"
+    ]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261222-004",
+      "slug": "supply-agreement-nuai-vst-180mw-ai-lease",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-23",
+      "ingested_at": "2026-12-24T06:04:39+08:00",
+      "event_type": "supply_agreement",
+      "event_type_secondary": [
+        "capacity"
+      ],
+      "themes": [
+        "AI infrastructure",
+        "data center",
+        "power grid"
+      ],
+      "regions": [
+        "US"
+      ],
+      "importance_score": 76,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "New Era Energy & Digital 與未具名 AI 大廠簽 15 年、180MW 德州供電園區租約，初始租期約 52 億美元",
+      "title_original": "New Era Energy & Digital signs 15-year, 180 MW lease for Texas Critical Data Centers Phase 1",
+      "summary_zh": "New Era 子公司於 12/22 簽約、12/23 以 8-K 揭露：德州 Ector County 園區 Phase 1 全部 180MW 關鍵 IT 容量，由一家未具名 AI 公司以 triple-net 方式承租 15 年，初始租期租金約 52 億美元（年均約 3.48 億美元），兩次 5 年續租全數行使則約 102 億美元。電力來自 Vistra 關係企業 Luminant 的 20 年 PPA，最高 207MW；供電基地預計 2027 年 9 月交付，運算模組由租戶自行採購與營運。",
+      "why_it_matters": "租金按 180MW 全額計收、不論使用率，等於把 Phase 1 容量一次鎖定給單一租戶，其他算力買家須等 Phase 2，且該租戶對未來容量還有一次性優先要約權。園區採既有表後私有電網，不必走 ERCOT 的 Batch Zero 程序，顯示已有現成電力的場址對 AI 買家具議價力。Vistra 除 20 年售電外，無須出資即分得 Phase 1 淨營運收入的 5%。模組由租戶自購，伺服器與模組化機房訂單的決定權因此落在租戶而非園區業者。主要風險是 New Era 估計每 MW 約需 600 萬美元（180MW 合計約 10.8 億美元），Macquarie 最高 2 億美元融資仍待核准。",
+      "tickers": [
+        "NUAI",
+        "VST"
+      ],
+      "companies": [
+        {
+          "name": "New Era Energy & Digital, Inc.",
+          "ticker": "NUAI",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "supplier"
+        },
+        {
+          "name": "Vistra Corp. (Luminant)",
+          "ticker": "VST",
+          "exchange": "NYSE",
+          "country": "US",
+          "role": "supplier"
+        },
+        {
+          "name": "未具名 AI 公司 (undisclosed)",
+          "ticker": null,
+          "exchange": null,
+          "country": null,
+          "role": "customer"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "firm power (Luminant PPA)"
+        ],
+        "component": "powered data center pads",
+        "supplier": [
+          "New Era Energy & Digital, Inc.",
+          "Vistra Corp. (Luminant)"
+        ],
+        "customer": [
+          "未具名 AI 公司 (undisclosed)"
+        ],
+        "end_market": [
+          "AI data center"
+        ]
+      },
+      "products": [
+        "powered land lease",
+        "data center power capacity"
+      ],
+      "materials": [],
+      "change": {
+        "type": "long_term_capacity_lease",
+        "before": "TCDC Phase 1 已有 Luminant 20 年 PPA，但尚無簽約租戶",
+        "after": "Phase 1 全部 180MW 由單一 AI 租戶鎖定 15 年，預計 2027 年 9 月交付"
+      },
+      "financial_data": {
+        "amount": 5200000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": 15,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "nuai",
+        "new era energy",
+        "new era energy & digital",
+        "vst",
+        "vistra",
+        "luminant",
+        "texas critical data centers",
+        "tcdc",
+        "ai infrastructure",
+        "data center",
+        "資料中心",
+        "power grid",
+        "電力",
+        "ppa",
+        "購電協議",
+        "180mw",
+        "behind-the-meter",
+        "表後供電",
+        "ercot",
+        "lease",
+        "租約",
+        "supply_agreement",
+        "supply agreement",
+        "capacity",
+        "texas",
+        "德州",
+        "macquarie"
+      ],
+      "sources": [
+        {
+          "publisher": "New Era Energy & Digital — 8-K Exhibit 99.1 (SEC EDGAR)",
+          "source_type": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002028336/000119312526507404/nuai-ex99_1.htm",
+          "is_primary": true,
+          "accessed_at": "2026-12-24T06:04:39+08:00"
+        },
+        {
+          "publisher": "StockTitan (8-K 摘要，含簽約日)",
+          "source_type": "trade",
+          "url": "https://www.stocktitan.net/sec-filings/NUAI/8-k-new-era-energy-digital-inc-reports-material-event-6ca242e7721c.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-24T06:04:39+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261223-001",
+      "slug": "supply-agreement-cheryong-pseg-transformer",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-23",
+      "ingested_at": "2026-12-24T06:04:39+08:00",
+      "event_type": "supply_agreement",
+      "event_type_secondary": [],
+      "themes": [
+        "power grid"
+      ],
+      "regions": [
+        "KR",
+        "US"
+      ],
+      "importance_score": 72,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "韓國 Cheryong Electric 再獲美國 PSE&G 約 4,594 萬美元配電變壓器訂單，相當 2025 年營收 27.4%",
+      "title_original": "제룡전기 단일판매ㆍ공급계약체결 (PSE&G 배전 변압기)",
+      "summary_zh": "Cheryong Electric（제룡전기）12/23 向 DART 申報，取得美國公用事業 PSE&G 配電變壓器訂單 45,935,700 美元（約 614.4 億韓元），相當 2025 年營收 27.4%，其中單相 3,589 萬美元、三相 1,005 萬美元。合約期自 2026/12/23 至 2028/12/1，產品自製、分批交貨、DDP 條件、無預付款。",
+      "why_it_matters": "PSE&G 去年 12 月才與 Cheryong 簽約（調價後 3,598 萬美元），這次金額高出約 28%，交期延伸到 2028 年底，代表美國電網業主持續把配電變壓器採購交給韓國供應商，而非轉回本土製造。對 Cheryong 而言，2026 年前三季營收年減 39.9%，此單補上部分訂單缺口，但也提高對單一客戶的集中度。DDP 條件下由賣方負擔進口稅費，若美國關稅上調，成本壓力會先落在 Cheryong 的毛利。",
+      "tickers": [
+        "033100.KQ",
+        "PEG"
+      ],
+      "companies": [
+        {
+          "name": "Cheryong Electric Co., Ltd.",
+          "ticker": "033100.KQ",
+          "exchange": "KOSDAQ",
+          "country": "KR",
+          "role": "supplier"
+        },
+        {
+          "name": "Public Service Electric and Gas Company (PSEG 子公司)",
+          "ticker": "PEG",
+          "exchange": "NYSE",
+          "country": "US",
+          "role": "customer"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [],
+        "component": "distribution transformer",
+        "supplier": [
+          "Cheryong Electric Co., Ltd."
+        ],
+        "customer": [
+          "Public Service Electric and Gas Company"
+        ],
+        "end_market": [
+          "US power distribution grid"
+        ]
+      },
+      "products": [
+        "single-phase distribution transformer",
+        "three-phase distribution transformer"
+      ],
+      "materials": [],
+      "change": {
+        "type": "supply_contract",
+        "before": "2025/12/22 簽訂的 PSE&G 合約，調價後為 3,598 萬美元",
+        "after": "新增 4,594 萬美元訂單，交期至 2028/12/1"
+      },
+      "financial_data": {
+        "amount": 45935700,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": 27.4,
+        "contract_duration_years": 1.9,
+        "effective_date": "2026-12-23"
+      },
+      "search_keywords": [
+        "cheryong electric",
+        "cheryong",
+        "제룡전기",
+        "033100.kq",
+        "033100",
+        "pse&g",
+        "pseg",
+        "peg",
+        "public service electric and gas",
+        "transformer",
+        "distribution transformer",
+        "變壓器",
+        "配電變壓器",
+        "power grid",
+        "電網",
+        "supply_agreement",
+        "supply agreement",
+        "供應合約",
+        "korea",
+        "韓國",
+        "ddp",
+        "關稅"
+      ],
+      "sources": [
+        {
+          "publisher": "Special Times（DART 公告內容轉載）",
+          "source_type": "trade",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=501744",
+          "is_primary": true,
+          "accessed_at": "2026-12-24T06:04:39+08:00"
+        },
+        {
+          "publisher": "FA Journal",
+          "source_type": "trade",
+          "url": "https://www.fajournal.com/news/articleView.html?idxno=21775",
+          "is_primary": false,
+          "accessed_at": "2026-12-24T06:04:39+08:00"
+        }
+      ]
+    }
+  ]
+}
