@@ -1,0 +1,210 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "al-husayn",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "侯賽因彈道飛彈",
+  "en": "al-Husayn"
+ },
+ "year": 1987,
+ "maker": "伊拉克（由蘇聯 R-17 飛毛腿改造）",
+ "countries": [
+  "IQ"
+ ],
+ "summary": "伊拉克把飛毛腿飛彈的彈頭減輕、燃料加長，射程翻倍。1991 年 2 月 25 日一枚落在達蘭的美軍營房，28 人死亡。",
+ "specs": {
+  "range": {
+   "value": 650,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 5,
+   "text": "約 5",
+   "src": "B"
+  },
+  "weight_kg": {
+   "value": 6400,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 12.46,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 88,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆；設計上可裝化學、生物彈頭",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性導引，沒有末段修正",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 1000,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 150,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "液體燃料（煤油＋紅煙硝酸）",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "MAZ-543 改裝車、Al-Nida 拖車、混凝土發射井",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Al-Husayn (missile)",
+    "美國審計總署 GAO/IMTEC-92-26（1992）"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "MAZ-543 改裝發射車",
+   "src": "A"
+  },
+  "basing": {
+   "value": "公路機動或固定發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Al-Husayn (missile)",
+    "美國審計總署 GAO/IMTEC-92-26（1992）"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "1 節，液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "沒有；但重返大氣層時常自行解體，碎片擾亂攔截",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "650",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "500",
+   "kg",
+   "A"
+  ],
+  [
+   "CEP",
+   "1,000",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "al-Husayn",
+   "year": 1987,
+   "note": "射程 650 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "打城市或大型基地，靠數量與心理效果，不求精準。",
+   "src": "A"
+  },
+  {
+   "text": "飛行時間約 8 分鐘。",
+   "src": "A"
+  },
+  {
+   "text": "彈體重返時容易斷裂翻滾，意外讓愛國者難以命中彈頭。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1988-02-29 至 04-20",
+   "conflict": "兩伊戰爭 · 襲城戰",
+   "who": "伊拉克",
+   "result": "對德黑蘭等城市發射約 200 枚，約 2,000 人死亡",
+   "src": "A"
+  },
+  {
+   "date": "1991-02-25",
+   "conflict": "波灣戰爭 · 達蘭",
+   "who": "伊拉克",
+   "result": "1 枚擊中美軍營房，28 人死亡、110 人受傷",
+   "src": "A"
+  },
+  {
+   "date": "1991-01 至 02",
+   "conflict": "波灣戰爭",
+   "who": "伊拉克",
+   "result": "對沙烏地 46 枚、以色列 42 枚",
+   "src": "A"
+  }
+ ],
+ "units": [
+  {
+   "name": "224th Missile Brigade",
+   "zh": "伊拉克第 224 飛彈旅",
+   "country": "IQ",
+   "branch": "陸軍",
+   "status": "disbanded",
+   "note": "1976 年成立，操作 R-17 與侯賽因",
+   "src": "A"
+  },
+  {
+   "name": "223rd Missile Brigade",
+   "zh": "伊拉克第 223 飛彈旅",
+   "country": "IQ",
+   "branch": "陸軍",
+   "status": "disbanded",
+   "note": "1989 年成立，配 4 具 Al-Nida 發射車",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "scud",
+  "飛毛腿",
+  "侯賽因"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Al-Husayn (missile)",
+   "url": "https://en.wikipedia.org/wiki/Al-Husayn_(missile)"
+  },
+  "B": {
+   "type": "政府",
+   "title": "美國審計總署 GAO/IMTEC-92-26（1992）",
+   "url": "https://www.gao.gov/products/imtec-92-26"
+  }
+ },
+ "variants_note": "年份未查到的型號：al-Abbas（射程更長的後續型）。"
+}

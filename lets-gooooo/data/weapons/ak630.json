@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ak630",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T18:23:20Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -98,7 +98,18 @@
    "src": "WK"
   }
  ],
- "mounted_on": [],
+ "mounted_on": [
+  {
+   "id": "tarantul-class",
+   "note": "2 座",
+   "src": "A"
+  },
+  {
+   "id": "slava-class",
+   "note": "6 座",
+   "src": "B"
+  }
+ ],
  "usage": [
   {
    "text": "由雷達或光電指揮儀引導，對付反艦飛彈、飛機與小艇",
@@ -118,6 +129,16 @@
    "type": "維基",
    "title": "Wikipedia：AK-630",
    "url": "https://en.wikipedia.org/wiki/AK-630"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Tarantul-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Slava-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser"
   }
  },
  "combat_note": "所讀來源沒有寫確認的攔截戰果"

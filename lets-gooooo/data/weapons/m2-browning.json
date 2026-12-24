@@ -1,0 +1,163 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m2-browning",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "mg",
+ "icon": "gun",
+ "name": {
+  "zh": "M2 白朗寧重機槍",
+  "en": "M2 Browning (.50 cal)"
+ },
+ "year": 1933,
+ "maker": "美國 General Dynamics、FN 等",
+ "countries": [
+  "US",
+  "TW",
+  "GB",
+  "IL",
+  "JP",
+  "KR",
+  "AU",
+  "CA",
+  "DE",
+  "FR"
+ ],
+ "summary": "12.7 mm 重機槍，1930 年代設計，到現在還是美軍與盟國車輛、艦艇的標準武器。",
+ "specs": {
+  "cartridge": {
+   "value": "12.7×99 mm（.50 BMG）",
+   "src": "A"
+  },
+  "action": {
+   "value": "槍管短後座",
+   "src": "A"
+  },
+  "feed": {
+   "value": "彈鏈",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 525,
+   "text": "450–600（M2HB）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 887,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 1800,
+   "text": "1,800（最大 7,400）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 1143,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.654,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 38,
+   "text": "38（含三腳架 58）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "sights": {
+   "value": "機械瞄具；可加裝光學瞄準具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3000000,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M2 Browning",
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "12.7",
+   "mm",
+   "A"
+  ],
+  [
+   "有效射程",
+   "1,800",
+   "m",
+   "A"
+  ],
+  [
+   "產量",
+   "300 萬",
+   "挺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M2HB",
+   "year": 1933,
+   "note": "重槍管型，現在最常見",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "裝在悍馬車、裝甲車、艦艇與飛機上，對步兵、輕裝甲與低空目標射擊。",
+   "src": "A"
+  },
+  {
+   "text": "2003 年德貝卡隘口，特戰隊用車載 M2 壓制伊拉克步兵與車輛。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1942–1945",
+   "conflict": "第二次世界大戰",
+   "who": "美國",
+   "result": "戰機、戰車與艦艇的主要機槍",
+   "src": "A"
+  },
+  {
+   "date": "2003-04-06",
+   "conflict": "伊拉克戰爭 · 德貝卡隘口",
+   "who": "美國陸軍特戰部隊",
+   "result": "車載壓制火力",
+   "src": "B"
+  }
+ ],
+ "aliases": [
+  "白朗寧",
+  "50機槍",
+  ".50 cal",
+  "m2hb"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：M2 Browning",
+   "url": "https://en.wikipedia.org/wiki/M2_Browning"
+  },
+  "B": {
+   "type": "公開報告",
+   "title": "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+   "url": "https://arsof-history.org/articles/v1n1_debecka_crossroads_page_1.html"
+  }
+ },
+ "variants_note": "年份未查到的型號：M2A1（改良型：快換槍管、扳機保險）。"
+}

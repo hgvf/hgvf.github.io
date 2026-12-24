@@ -1,0 +1,152 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bofors-40mm",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-small",
+ "icon": "gun",
+ "name": {
+  "zh": "波佛斯 40 mm L/60 機砲",
+  "en": "Bofors 40 mm L/60"
+ },
+ "year": 1934,
+ "maker": "瑞典波佛斯；美英等國授權生產",
+ "countries": [
+  "SE",
+  "US",
+  "GB",
+  "TW",
+  "TR",
+  "IT",
+  "AR",
+  "IR"
+ ],
+ "summary": "史上最普及的中口徑防空機砲，二戰到 1980 年代的小艦艇都看得到。",
+ "specs": {
+  "caliber_mm": {
+   "value": 40,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 56,
+   "text": "名義 60，實際 56.25",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 7.2,
+   "text": "最大 7.2",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 120,
+   "text": "120（實用 80–100）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 900,
+   "text": "850–900",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 0.9,
+   "src": "A"
+  },
+  "elevation_deg": {
+   "value": "−5 至 +90",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 40 mm L/60 gun",
+    "Wikipedia：Battle of Latakia"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 40 mm L/60 gun",
+    "Wikipedia：Battle of Latakia"
+   ]
+  },
+  "crew": {
+   "value": 4,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "目視瞄準；艦載型可接指揮儀",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "40",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "120",
+   "發/分",
+   "A"
+  ],
+  [
+   "產量",
+   "6 萬以上",
+   "門",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "後續 L/70 型口徑相同，但彈藥不同。",
+ "usage": [
+  {
+   "text": "對付低空飛機與小型船艇，靠彈夾人工供彈。",
+   "src": "A"
+  },
+  {
+   "text": "1973 年的以色列與敘利亞小艦艇都還帶著 40 mm 機砲。",
+   "src": "B"
+  }
+ ],
+ "combat": [],
+ "combat_note": "參與過的戰爭超過數十場，這裡不逐一列；資料庫戰例的使用見掛載關係。",
+ "mounted_on": [
+  {
+   "id": "pc-461-class",
+   "note": "1 門",
+   "src": "A"
+  },
+  {
+   "id": "auk-class",
+   "note": "數門",
+   "src": "A"
+  },
+  {
+   "id": "blackwood-class",
+   "note": "3 門",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "bofors",
+  "波佛斯",
+  "40mm"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Bofors 40 mm L/60 gun",
+   "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Latakia",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Latakia"
+  }
+ }
+}

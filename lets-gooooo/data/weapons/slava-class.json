@@ -1,0 +1,295 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "slava-class",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "cruiser",
+ "icon": "ship",
+ "name": {
+  "zh": "光榮級巡洋艦（1164 型）",
+  "en": "Slava class (Project 1164 Atlant)"
+ },
+ "year": 1982,
+ "maker": "蘇聯尼古拉耶夫 61 公社船廠",
+ "countries": [
+  "RU",
+  "UA"
+ ],
+ "summary": "蘇聯為了獵殺美國航艦而造的飛彈巡洋艦，兩舷各排四組巨大的飛彈筒。首艦莫斯科號 2022 年被烏克蘭岸射飛彈擊沉。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 9380,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 11490,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 186.4,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 20.8,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 8.4,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 32,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 6800,
+   "src": "A",
+   "note": "18 節時"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva",
+    "中文維基百科：光荣级导弹巡洋舰"
+   ]
+  },
+  "crew": {
+   "value": 485,
+   "text": "476–529",
+   "src": "A"
+  },
+  "vls_cells": {
+   "value": 64,
+   "src": "A",
+   "note": "8 座 8 發轉輪式"
+  },
+  "propulsion": {
+   "value": "COGOG 燃氣渦輪，雙軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 130000,
+   "src": "A"
+  },
+  "radar": {
+   "value": "MR-800 三維搜索雷達、MR-700／710 對空搜索雷達",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "3R41（S-300F）、Osa-M 射控雷達",
+   "src": "A"
+  },
+  "sonar_suite": {
+   "value": "MG-332 艦殼聲納、拖曳聲納",
+   "src": "A"
+  },
+  "ew_suite": {
+   "value": "Kolcho 電戰系統、MR-404 干擾機、PK-2 干擾彈發射器",
+   "src": "A"
+  },
+  "armament": {
+   "value": "P-500／P-1000 反艦飛彈 ×16、S-300F ×64、Osa-M ×40、AK-130 雙聯 130 mm 砲 ×1、AK-630 ×6、魚雷、反潛火箭",
+   "src": "A"
+  },
+  "aviation": {
+   "value": "Ka-25 或 Ka-27 直升機 ×1",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva",
+    "中文維基百科：光荣级导弹巡洋舰"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva",
+    "中文維基百科：光荣级导弹巡洋舰"
+   ]
+  },
+  "launchers": {
+   "value": "反艦飛彈雙聯筒 ×8",
+   "src": "A"
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva",
+    "中文維基百科：光荣级导弹巡洋舰"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva",
+    "中文維基百科：光荣级导弹巡洋舰"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "11,490",
+   "t",
+   "A"
+  ],
+  [
+   "反艦飛彈",
+   "16",
+   "枚",
+   "A"
+  ],
+  [
+   "區域防空飛彈",
+   "64",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "三艘依裝備時期略有不同，沒有正式批次。",
+ "usage": [
+  {
+   "text": "以遠程超音速反艦飛彈打擊航艦戰鬥群。",
+   "src": "A"
+  },
+  {
+   "text": "三層防空：S-300F、Osa-M、AK-630。",
+   "src": "A"
+  },
+  {
+   "text": "莫斯科號被擊中時，沒有任何紀錄顯示這三層防空曾經開火。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-04-13",
+   "conflict": "俄烏戰爭 · 莫斯科號",
+   "who": "俄羅斯黑海艦隊",
+   "result": "被 2 枚海王星飛彈擊中，4 月 14 日沉沒",
+   "src": "B"
+  },
+  {
+   "date": "2015–2016",
+   "conflict": "敘利亞內戰",
+   "who": "俄羅斯",
+   "result": "莫斯科號在拉塔基亞外海以 S-300F 掩護赫梅敏空軍基地",
+   "src": "A"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "s-300f",
+   "note": "64 枚",
+   "src": "A"
+  },
+  {
+   "id": "osa-m",
+   "note": "2 座、40 枚",
+   "src": "A"
+  },
+  {
+   "id": "ak630",
+   "note": "6 座",
+   "src": "A"
+  },
+  {
+   "id": "ak130",
+   "note": "1 座",
+   "src": "A"
+  }
+ ],
+ "ships": [
+  {
+   "name": "Moskva",
+   "zh": "莫斯科（原 Slava）",
+   "pennant": "121",
+   "country": "RU",
+   "builder": "61 公社船廠",
+   "laid_down": "1976",
+   "launched": "1979",
+   "commissioned": "1982",
+   "status": "sunk",
+   "note": "2022-04-14 沉沒",
+   "src": "A"
+  },
+  {
+   "name": "Marshal Ustinov",
+   "zh": "烏斯季諾夫元帥",
+   "pennant": "055",
+   "country": "RU",
+   "builder": "61 公社船廠",
+   "laid_down": "1978",
+   "launched": "1982",
+   "commissioned": "1986",
+   "status": "active",
+   "note": "北方艦隊，2016 年完成大修",
+   "src": "A"
+  },
+  {
+   "name": "Varyag",
+   "zh": "瓦良格",
+   "pennant": "011",
+   "country": "RU",
+   "builder": "61 公社船廠",
+   "laid_down": "1979",
+   "launched": "1983",
+   "commissioned": "1989",
+   "status": "active",
+   "note": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Ukraina",
+   "zh": "烏克蘭",
+   "pennant": "",
+   "country": "UA",
+   "builder": "61 公社船廠",
+   "laid_down": "1983",
+   "launched": "1990",
+   "status": "building",
+   "note": "未完工，停在尼古拉耶夫",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "aliases": [
+  "slava",
+  "光榮級",
+  "莫斯科號",
+  "moskva",
+  "1164"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Slava-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Sinking of the Moskva",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva"
+  },
+  "C": {
+   "type": "維基",
+   "title": "中文維基百科：光荣级导弹巡洋舰",
+   "url": "https://zh.wikipedia.org/wiki/光荣级导弹巡洋舰"
+  }
+ }
+}

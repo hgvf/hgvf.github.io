@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "javelin",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "role": "infantry",
+ "icon": "missile",
+ "name": {
+  "zh": "FGM-148 標槍反裝甲飛彈",
+  "en": "FGM-148 Javelin"
+ },
+ "year": 1996,
+ "maker": "美國雷神＋洛克希德馬丁",
+ "countries": [
+  "US",
+  "TW",
+  "GB",
+  "AU",
+  "UA",
+  "PL",
+  "EE",
+  "LT",
+  "NO",
+  "FR",
+  "JO"
+ ],
+ "summary": "射後不理的單兵反裝甲飛彈：射手鎖定後飛彈自己飛，可以從頭頂攻擊戰車最薄的地方。2003 年在伊拉克德貝卡隘口首度大顯身手，2022 年起在烏克蘭大量使用。",
+ "specs": {
+  "range": {
+   "value": 2.5,
+   "text": "2.5（輕量型瞄準器 4；車載 4.75）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FGM-148 Javelin",
+    "中文維基百科：FGM-148標槍飛彈",
+    "Wikipedia：Battle of Debecka Pass"
+   ]
+  },
+  "speed_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FGM-148 Javelin",
+    "中文維基百科：FGM-148標槍飛彈",
+    "Wikipedia：Battle of Debecka Pass"
+   ]
+  },
+  "weight_kg": {
+   "value": 22.3,
+   "text": "22.3（飛彈含發射筒 15.9，瞄準器 6.4）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 8.4,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "縱列高爆反裝甲彈頭",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 760,
+   "text": "超過 760",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "紅外線影像尋標，射後不理",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "1–2",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "單兵肩射、三腳架、車載武器站",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "飛彈約 21.7 萬美元（2021 年 G 型），輕量型瞄準器約 25 萬美元",
+   "src": "A"
+  }
+ },
+ "facts": [
+  [
+   "產量",
+   "飛彈 5 萬枚以上、瞄準器 12,000 套",
+   "A"
+  ],
+  [
+   "發射方式",
+   "軟發射：先用小推力彈出，離開射手才點主火箭，可在室內或掩體內使用",
+   "A"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "2.5–4",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   ">760",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重（含筒）",
+   "15.9",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "基本型",
+   "year": 1996,
+   "note": "最早服役型，瞄準器射程 2,500 m",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "射手用瞄準器的熱像儀鎖定目標，發射後可以立刻移位或裝下一發。",
+   "src": "A"
+  },
+  {
+   "text": "頂攻模式先爬到約 150 m 再往下打，直攻模式約 60 m，用來打掩體或直升機。",
+   "src": "A"
+  },
+  {
+   "text": "瞄準器要先冷卻才能用熱像鎖定。德貝卡隘口開打時，來不及冷卻就先遇上戰車。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2003-04-06",
+   "conflict": "伊拉克戰爭 · 德貝卡隘口",
+   "who": "美國陸軍特戰部隊",
+   "result": "少數特戰小組以標槍擋下伊拉克 T-55 與 MT-LB 連隊",
+   "src": "C"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "戰爭初期大量用於阻擋俄軍裝甲縱隊",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "發射前",
+   "method": "紅外線影像鎖定",
+   "note": "射手以熱像儀框住目標",
+   "src": "A"
+  },
+  {
+   "phase": "飛行中",
+   "method": "影像自主追蹤",
+   "note": "射手不用再管",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "標槍",
+  "fgm-148",
+  "標槍飛彈"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：FGM-148 Javelin",
+   "url": "https://en.wikipedia.org/wiki/FGM-148_Javelin"
+  },
+  "B": {
+   "type": "維基",
+   "title": "中文維基百科：FGM-148標槍飛彈",
+   "url": "https://zh.wikipedia.org/wiki/FGM-148標槍飛彈"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Debecka Pass",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
+  }
+ },
+ "variants_note": "年份未查到的型號：輕量型瞄準器（LWCLU）（射程延伸到 4,000 m）。"
+}

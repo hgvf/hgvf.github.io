@@ -1,0 +1,264 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "crotale",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "vls",
+ "name": {
+  "zh": "響尾蛇短程防空系統",
+  "en": "Crotale / Shahine"
+ },
+ "year": 1971,
+ "maker": "法國湯姆笙 CSF／馬特拉（今 Thales）",
+ "countries": [
+  "FR",
+  "SA",
+  "KR",
+  "FI",
+  "ZA",
+  "AE",
+  "GR",
+  "PK",
+  "UA"
+ ],
+ "summary": "法國的短程防空飛彈系統，沙烏地用的是裝在 AMX-30 戰車底盤上的沙欣型。",
+ "specs": {
+  "compat_missiles": {
+   "value": "R.440、R.460（沙欣）、VT-1",
+   "src": "A"
+  },
+  "range": {
+   "value": 11,
+   "text": "11（VT-1，Mk3 可達 15）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "ceiling_m": {
+   "value": 6000,
+   "text": "6,000（Mk3 為 9,000）",
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "P4R 四輪車；沙欣為 AMX-30 履帶底盤；芬蘭用 Sisu Pasi",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "text": "4（沙欣 6、芬蘭 8）",
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "radar": {
+   "value": "S 波段脈衝都卜勒搜索雷達，20 km",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "Ku 波段追蹤雷達 30 km，另有熱像與電視",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 1,
+   "src": "A",
+   "note": "每車同時導引一個目標"
+  },
+  "tracks": {
+   "value": "8 個",
+   "src": "A"
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "mobility": {
+   "value": "輪型或履帶，隨裝甲部隊機動",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  },
+  "built_count": {
+   "value": 6600,
+   "text": "R.440 飛彈約 6,600 枚",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "Wikipedia：Abqaiq–Khurais attack",
+    "法文維基百科：Crotale (missile)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "11",
+   "km",
+   "A"
+  ],
+  [
+   "射高",
+   "6,000",
+   "m",
+   "A"
+  ],
+  [
+   "彈速",
+   "3.5",
+   "Mach",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Crotale 原型",
+   "year": 1971,
+   "note": "R.440 飛彈；1971 年先在南非服役，稱 Cactus",
+   "src": "C"
+  },
+  {
+   "name": "沙欣",
+   "year": 1980,
+   "note": "沙烏地專用，AMX-30 底盤，6 發",
+   "src": "A"
+  },
+  {
+   "name": "Crotale NG",
+   "year": 1990,
+   "note": "VT-1 飛彈，3.5 馬赫",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "保護機場、油廠與機動部隊，攔截低空飛機與巡弋飛彈。",
+   "src": "A"
+  },
+  {
+   "text": "2019 年沙烏地布蓋格附近的沙欣系統沒有攔下任何來襲目標。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2019-09-14",
+   "conflict": "布蓋格油廠空襲",
+   "who": "沙烏地",
+   "result": "沒有攔截紀錄",
+   "src": "B"
+  }
+ ],
+ "units": [
+  {
+   "name": "Royal Saudi Air Defense",
+   "zh": "沙烏地防空軍",
+   "country": "SA",
+   "branch": "防空軍",
+   "status": "active",
+   "note": "使用沙欣型；數量未查",
+   "src": "A"
+  },
+  {
+   "name": "French Air Force",
+   "zh": "法國空軍",
+   "country": "FR",
+   "branch": "空軍",
+   "status": "active",
+   "note": "機場防空",
+   "src": "A"
+  },
+  {
+   "name": "Finnish Army",
+   "zh": "芬蘭陸軍",
+   "country": "FI",
+   "branch": "陸軍",
+   "status": "active",
+   "note": "Crotale NG 裝在 Sisu Pasi 車上",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "shahine",
+  "沙欣",
+  "r440",
+  "vt-1"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Crotale (missile)",
+   "url": "https://en.wikipedia.org/wiki/Crotale_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Abqaiq–Khurais attack",
+   "url": "https://en.wikipedia.org/wiki/Abqaiq–Khurais_attack"
+  },
+  "C": {
+   "type": "維基",
+   "title": "法文維基百科：Crotale (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Crotale_(missile)"
+  }
+ }
+}

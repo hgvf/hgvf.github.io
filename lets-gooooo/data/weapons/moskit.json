@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "moskit",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-24T18:23:20Z",
  "kind": "munition",
  "category": "ssm",
  "role": "supersonic",
@@ -120,7 +120,13 @@
   ]
  ],
  "variants": [],
- "mounted_on": [],
+ "mounted_on": [
+  {
+   "id": "tarantul-class",
+   "note": "4 枚（12411 型）",
+   "src": "A"
+  }
+ ],
  "usage": [
   {
    "text": "艦、機、岸基、潛艦都有；通常低空 10–20 m 巡航，接近目標降到 7 m 以下",
@@ -237,6 +243,11 @@
    "type": "維基",
    "title": "Wikipedia：P-270 Moskit",
    "url": "https://en.wikipedia.org/wiki/P-270_Moskit"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Tarantul-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette"
   }
  },
  "variants_note": "條目列艦射、空射與岸基型，未列各型年份",

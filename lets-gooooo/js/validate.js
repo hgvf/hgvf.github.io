@@ -218,6 +218,15 @@ export function validateBattle(r, { knownWeapons } = {}) {
   // optional blocks: a wrong shape here would break the page, so name the field instead
   const list = (v, at, ok, want) => { if (v == null) return; if (!Array.isArray(v)) E(`${at} 要是陣列`); else v.forEach((x, i) => { if (!ok(x)) E(`${at}[${i}] 要寫成 ${want}`); }); };
   const strs = v => Array.isArray(v) && v.every(str), poly = v => Array.isArray(v) && v.length > 2 && v.every(ll);
+  if (isObj(V.hit)) {
+    const H = V.hit, xy = p => Array.isArray(p) && num(p[0]) && num(p[1]), said = q => Array.isArray(q) && num(q[0]) && str(q[1]);
+    if (!xy(H.impact)) E('views.hit.impact 要是 [x, y]');
+    list(H.notes, 'views.hit.notes', n => xy(n?.at) && str(n.text) && (!n.t || Array.isArray(n.t)), '{t:[起,迄], at:[x,y], text, side}');
+    list(H.chips, 'views.hit.chips', said, '[命中後分鐘, 文字]'); list(H.before, 'views.hit.before', said, '[分鐘, 文字]'); list(H.labels, 'views.hit.labels', l => xy(l) && str(l[2]), '[x, y, 文字]');
+    if (H.before?.some?.((q, i, a) => i && q[0] < a[i - 1][0])) E('views.hit.before 沒有照時間排');
+    if (H.callout && !(xy(H.callout.at) && strs(H.callout.lines))) E('views.hit.callout 要是 {at:[x,y], lines:[文字]}');
+    if (H.sunk && !str(H.sunk.title)) E('views.hit.sunk 要是 {title, note}（沉沒時刻寫在單位的 sunk）');
+  }
   list(r.tiles, 'tiles', t => isObj(t) && t.value != null && str(t.label), '{icon,value,label,side}');
   list(r.conditions, 'conditions', c => Array.isArray(c) && str(c[0]) && str(c[1]), '[項目, 值]');
   list(r.land, 'land', poly, '[[經,緯],…] 多邊形'); list(r.water, 'water', poly, '[[經,緯],…] 多邊形');

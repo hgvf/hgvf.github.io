@@ -1,0 +1,324 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "balao-class",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssk",
+ "icon": "ship",
+ "name": {
+  "zh": "巴拉歐級柴電潛艦（GUPPY 改良型）",
+  "en": "Balao class (GUPPY II)"
+ },
+ "year": 1943,
+ "maker": "美國朴茨茅斯、電船、馬雷島、克蘭普、馬尼托沃克船廠",
+ "countries": [
+  "US",
+  "AR",
+  "TW",
+  "TR",
+  "GR",
+  "IT",
+  "BR",
+  "CL",
+  "PE",
+  "VE",
+  "ES",
+  "NL"
+ ],
+ "summary": "美國二戰建造最多的潛艦，戰後改裝流線外殼、大電池與呼吸管，賣給許多盟國。阿根廷聖塔菲號 1982 年被英國直升機打殘；台灣的海豹號至今仍在服役。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 1900,
+   "src": "B",
+   "note": "GUPPY II"
+  },
+  "displacement_sub_t": {
+   "value": 2480,
+   "src": "B",
+   "note": "GUPPY II"
+  },
+  "length_ship_m": {
+   "value": 93.6,
+   "src": "B"
+  },
+  "beam_m": {
+   "value": 8.3,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 18,
+   "src": "B",
+   "note": "GUPPY II"
+  },
+  "speed_sub_kn": {
+   "value": 16,
+   "src": "B",
+   "note": "GUPPY II，只能維持約半小時"
+  },
+  "depth_m": {
+   "value": 122,
+   "text": "122（400 呎，測試深度）",
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 15000,
+   "src": "B",
+   "note": "GUPPY II，水面 11 節"
+  },
+  "submerged_range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "endurance_days": {
+   "value": 75,
+   "src": "A"
+  },
+  "crew": {
+   "value": 76,
+   "text": "76–80",
+   "src": "C"
+  },
+  "drive_type": {
+   "value": "柴電",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "柴油機帶動發電機，直驅電動馬達 ×2，雙軸；GUPPY 型加裝呼吸管",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "quieting": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "sensors": {
+   "value": "潛望鏡、水面搜索雷達",
+   "src": "A"
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "tubes": {
+   "value": "533 mm 魚雷管 ×10（艦艏 6、艦艉 4）",
+   "src": "A"
+  },
+  "armament": {
+   "value": "魚雷最多 24 枚；聖塔菲號南喬治亞任務帶了 23 枚",
+   "src": "C"
+  },
+  "built_count": {
+   "value": 120,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Balao-class submarine",
+    "Wikipedia：ARA Santa Fe (S-21)",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "battery": {
+   "value": "GUPPY 型 504 顆電池組",
+   "src": "B"
+  },
+  "recharge": {
+   "value": "水面或呼吸管航行時由柴油機充電",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "水下排水量",
+   "2,480",
+   "t",
+   "B"
+  ],
+  [
+   "水下極速",
+   "16",
+   "節",
+   "B"
+  ],
+  [
+   "建造數",
+   "120",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "巴拉歐級原型",
+   "year": 1943,
+   "note": "測試深度 400 呎",
+   "src": "A"
+  },
+  {
+   "name": "GUPPY II",
+   "year": 1947,
+   "note": "流線帆罩、大電池、呼吸管",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "GUPPY 改裝後可以用呼吸管潛航充電，但噪音與老化問題多。",
+   "src": "A"
+  },
+  {
+   "text": "1982 年 4 月聖塔菲號浮航靠岸躲雷達，把陸戰隊送上南喬治亞島，離開時被直升機逮到。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-04-25",
+   "conflict": "福克蘭戰爭 · 南喬治亞",
+   "who": "阿根廷聖塔菲號",
+   "result": "遭直升機深水炸彈與飛彈重創，被俘",
+   "src": "B"
+  },
+  {
+   "date": "1944-10-24",
+   "conflict": "第二次世界大戰 · 台灣海峽",
+   "who": "美國唐恩號（USS Tang）",
+   "result": "被自己射出後繞圈回頭的魚雷擊沉",
+   "src": "A"
+  }
+ ],
+ "ships": [
+  {
+   "name": "ARA Santa Fe",
+   "zh": "聖塔菲",
+   "pennant": "S-21",
+   "country": "AR",
+   "builder": "電船",
+   "commissioned": "1971-07-01",
+   "status": "sunk",
+   "note": "原 USS Catfish；1982-04-25 重創被俘",
+   "src": "B"
+  },
+  {
+   "name": "ROCS Hai Pao",
+   "zh": "海豹",
+   "pennant": "SS-792",
+   "country": "TW",
+   "builder": "克蘭普",
+   "status": "active",
+   "note": "原 USS Tusk，目前全球仍在服役的巴拉歐級",
+   "src": "A"
+  },
+  {
+   "name": "USS Tang",
+   "zh": "唐恩",
+   "pennant": "SS-306",
+   "country": "US",
+   "builder": "馬雷島",
+   "status": "sunk",
+   "note": "1944-10-24 沉沒",
+   "src": "A"
+  },
+  {
+   "name": "USS Clamagore",
+   "zh": "克拉馬戈爾",
+   "pennant": "SS-343",
+   "country": "US",
+   "builder": "電船",
+   "status": "decommissioned",
+   "note": "美國最後一艘巴拉歐級，1975 年除役",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "全級 120 艘，只列與戰例和台灣相關的艦。",
+ "aliases": [
+  "balao",
+  "guppy",
+  "聖塔菲",
+  "santa fe",
+  "海豹",
+  "海豹號",
+  "catfish"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Balao-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Balao-class_submarine"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：ARA Santa Fe (S-21)",
+   "url": "https://en.wikipedia.org/wiki/ARA_Santa_Fe_(S-21)"
+  },
+  "C": {
+   "type": "政府",
+   "title": "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
+   "url": "https://www.argentina.gob.ar/armada/ataque-al-submarino-ara-santa-fe"
+  }
+ }
+}

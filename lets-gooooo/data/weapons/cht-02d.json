@@ -1,0 +1,174 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "cht-02d",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "CHT-02D 重型魚雷",
+  "en": "CHT-02D"
+ },
+ "year": null,
+ "maker": "北韓",
+ "countries": [
+  "KP"
+ ],
+ "summary": "北韓外銷型錄上的重型魚雷。2010 年南韓在天安號沉沒海域撈到五葉對轉螺旋槳與馬達，調查團認定就是這一型。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "韓國民軍合同調查團 2010-05-20 發表文全文（韓聯社，Daum 轉載）",
+    "Daily NK：Results Confirm North Korea Sank Cheonan",
+    "Wikipedia：Sinking of ROKS Cheonan"
+   ]
+  },
+  "speed_kn": {
+   "value": null,
+   "searched": [
+    "韓國民軍合同調查團 2010-05-20 發表文全文（韓聯社，Daum 轉載）",
+    "Daily NK：Results Confirm North Korea Sank Cheonan",
+    "Wikipedia：Sinking of ROKS Cheonan"
+   ]
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "韓國民軍合同調查團 2010-05-20 發表文全文（韓聯社，Daum 轉載）",
+    "Daily NK：Results Confirm North Korea Sank Cheonan",
+    "Wikipedia：Sinking of ROKS Cheonan"
+   ]
+  },
+  "weight_kg": {
+   "value": 1700,
+   "src": "B"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "韓國民軍合同調查團 2010-05-20 發表文全文（韓聯社，Daum 轉載）",
+    "Daily NK：Results Confirm North Korea Sank Cheonan",
+    "Wikipedia：Sinking of ROKS Cheonan"
+   ]
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "text": "53.3（21 吋）",
+   "src": "B"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高性能炸藥，非接觸引爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "音響與航跡歸向、被動聲響追蹤",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電動馬達，五葉對轉螺旋槳",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "小型潛艇",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "韓國民軍合同調查團 2010-05-20 發表文全文（韓聯社，Daum 轉載）",
+    "Daily NK：Results Confirm North Korea Sank Cheonan",
+    "Wikipedia：Sinking of ROKS Cheonan"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "裝藥",
+   "250",
+   "kg",
+   "A"
+  ],
+  [
+   "直徑",
+   "53.3",
+   "cm",
+   "B"
+  ],
+  [
+   "全重",
+   "1.7",
+   "t",
+   "B"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "公開資料只有這一型的外銷型錄。",
+ "usage": [
+  {
+   "text": "在船底下方引爆，靠氣泡脹縮把龍骨折斷，不需要直接撞上船身。",
+   "src": "A"
+  },
+  {
+   "text": "調查團模擬：水深 6–9 m、離中線左舷 3 m、當量 200–300 kg，與天安號的損傷相符。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2010-03-26",
+   "conflict": "天安號沉沒",
+   "who": "北韓（南韓方面認定，北韓否認）",
+   "result": "炸斷護衛艦天安號，46 人死亡",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "末段",
+   "method": "音響／航跡歸向",
+   "note": "調查團依外銷型錄說明",
+   "src": "A"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "cht02d",
+  "北韓魚雷",
+  "1番"
+ ],
+ "sources": {
+  "A": {
+   "type": "官方報告",
+   "title": "韓國民軍合同調查團 2010-05-20 發表文全文（韓聯社，Daum 轉載）",
+   "url": "https://v.daum.net/v/20100520105106210"
+  },
+  "B": {
+   "type": "媒體",
+   "title": "Daily NK：Results Confirm North Korea Sank Cheonan",
+   "url": "https://www.dailynk.com/english/results-confirm-north-korea-sank-c/"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Sinking of ROKS Cheonan",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_ROKS_Cheonan"
+  }
+ },
+ "todo": [
+  "服役年代未公開"
+ ],
+ "mounted_on": [
+  {
+   "id": "yono-class",
+   "note": "2 枚",
+   "src": "A"
+  }
+ ]
+}

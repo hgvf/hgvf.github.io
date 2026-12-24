@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "osa-m",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "name": {
+  "zh": "Osa-M 艦載短程防空飛彈",
+  "en": "4K33 Osa-M (SA-N-4 Gecko)"
+ },
+ "year": 1972,
+ "maker": "蘇聯火炬設計局等",
+ "countries": [
+  "RU",
+  "UA",
+  "IN",
+  "PL",
+  "DZ",
+  "LY",
+  "GR"
+ ],
+ "summary": "蘇聯艦艇的短程防空飛彈，平時發射架縮在甲板下，要用才升起來。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "speed_mach": {
+   "value": 2.4,
+   "text": "2.4（最高約 3）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 126,
+   "text": "126（9M33M3 為 170）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.158,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "warhead_kg": {
+   "value": 19,
+   "text": "19（M3 為 40）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆破片，觸發與近炸引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無線電指令（視線指令）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "雙推力固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "ZIF-122 可收放雙臂發射架",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "reaction_time_s": {
+   "value": 26,
+   "src": "A",
+   "note": "陸基型"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K33 Osa",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "每座備彈",
+   "20",
+   "枚",
+   "B"
+  ],
+  [
+   "彈速",
+   "2.4",
+   "Mach",
+   "A"
+  ],
+  [
+   "服役",
+   "1972",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "陸基型為 9K33（SA-8），艦載型共用飛彈系列。",
+ "usage": [
+  {
+   "text": "攔截漏過區域防空的飛機與反艦飛彈。",
+   "src": "A"
+  },
+  {
+   "text": "莫斯科號遭攻擊時沒有開火紀錄。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-04-13",
+   "conflict": "俄烏戰爭 · 莫斯科號",
+   "who": "俄羅斯",
+   "result": "沒有攔截紀錄",
+   "src": "C"
+  }
+ ],
+ "aliases": [
+  "sa-n-4",
+  "osa",
+  "黃蜂防空飛彈",
+  "4k33"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K33 Osa",
+   "url": "https://en.wikipedia.org/wiki/9K33_Osa"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Slava-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Sinking of the Moskva",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "slava-class",
+   "note": "2 座、40 枚",
+   "src": "A"
+  }
+ ]
+}

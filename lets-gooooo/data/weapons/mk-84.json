@@ -1,0 +1,142 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk-84",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "unguided",
+ "icon": "bomb",
+ "name": {
+  "zh": "Mk 84 兩千磅通用炸彈",
+  "en": "Mark 84 bomb"
+ },
+ "year": 1950,
+ "maker": "美國 Paligen 等",
+ "countries": [
+  "US",
+  "IL",
+  "SA"
+ ],
+ "summary": "美軍最大的通用炸彈，加上導引套件就變成寶石路或 JDAM。1981 年以色列用它炸毀伊拉克奧西拉克反應爐。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 84 bomb",
+    "Wikipedia：Operation Opera"
+   ]
+  },
+  "weight_kg": {
+   "value": 925,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.84,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 46,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 429,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Tritonal、H6 或 PBXN-109 高爆",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 84 bomb",
+    "Wikipedia：Operation Opera"
+   ]
+  },
+  "guidance": {
+   "value": "無（可加裝寶石路、JDAM 套件）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 84 bomb",
+    "Wikipedia：Operation Opera"
+   ]
+  },
+  "launch_platforms": {
+   "value": "F-15E、F-16、F/A-18、B-52 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 16,000 美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈重",
+   "925",
+   "kg",
+   "A"
+  ],
+  [
+   "裝藥",
+   "429",
+   "kg",
+   "A"
+  ],
+  [
+   "長度",
+   "3.84",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "無導引時由投彈電腦算落點；搭配導引套件後成為精準炸彈。",
+   "src": "A"
+  },
+  {
+   "text": "巴比倫行動的 F-16 每架掛 2 枚，低空拉升後俯衝投放。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1981-06-07",
+   "conflict": "巴比倫行動",
+   "who": "以色列空軍",
+   "result": "16 枚炸向奧西拉克反應爐",
+   "src": "B"
+  }
+ ],
+ "aliases": [
+  "mark 84",
+  "2000磅炸彈"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 84 bomb",
+   "url": "https://en.wikipedia.org/wiki/Mark_84_bomb"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Opera",
+   "url": "https://en.wikipedia.org/wiki/Operation_Opera"
+  }
+ },
+ "variants_note": "年份未查到的型號：GBU-10 寶石路 II（雷射導引套件）、GBU-24 寶石路 III（低空投放雷射導引）、GBU-31 JDAM（衛星與慣性導引）。",
+ "mounted_on": [
+  {
+   "id": "f-a-18c",
+   "note": "",
+   "src": "A"
+  }
+ ]
+}
