@@ -1,5 +1,5 @@
 // view3d.js — 3D view. three.js is only loaded when the tab is opened. Altitude ×4, models enlarged.
-import { at, fixedPos, orbitAt, clamp, phase, plain, KY, NM, RAD } from './core.js';
+import { at, fixedPos, headingOf, orbitAt, clamp, phase, plain, KY, NM, RAD } from './core.js';
 import { ROOT } from '../store.js';
 import { artFile } from '../art.js';
 const SC = 10, VX = 4, HEX = { a: 0xc2581f, b: 0x2c4f7c, n: 0x5d6b2f, hit: 0xb8281c }, CSS = { a: '#c2581f', b: '#2c4f7c', n: '#5d6b2f', hit: '#b8281c' };
@@ -32,6 +32,7 @@ export async function create3d(B, box, bub, S) {
     if (u.radome) part(g, new T.SphereGeometry(.32, 12, 8), 0xe8e4dc, L * .18, 2.1); part(g, bx(.6, .35, .5), 0x6e777a, L * .36, .7); return g;
   }
   function flyer(u) {
+    if (u.kind === 'sub') return ground(u);
     const g = new T.Group();
     if (u.kind === 'msl') {
       part(g, new T.CylinderGeometry(.035, .035, .6, 8), 0xf2efe8).rotation.z = Math.PI / 2; const n = part(g, new T.ConeGeometry(.035, .12, 8), 0x3d4649, .36); n.rotation.z = -Math.PI / 2;
@@ -46,7 +47,7 @@ export async function create3d(B, box, bub, S) {
   const O = {};
   for (const [id, u] of Object.entries(B.units)) {
     const o = O[id] = { u, objs: [] };
-    if (u.pos) { const m = ground(u), h = new T.Group(); h.add(m); const lb = label(plain(u.label || u.short || u.zh), u.star ? CSS.hit : CSS[u.side]); lb.position.y = 6; h.add(lb); m.rotation.y = Math.PI / 2 - (u.heading ?? 90) * RAD; h.userData.u = id; o.model = m; o.objs = [h]; Sc.add(h); }
+    if (u.pos) { const m = ground(u), h = new T.Group(); h.add(m); const lb = label(plain(u.label || u.short || u.zh), u.star ? CSS.hit : CSS[u.side]); lb.position.y = 6; h.add(lb); h.userData.u = id; o.model = m; o.objs = [h]; Sc.add(h); }
     else { for (let i = 0; i < (u.orbit?.count || 1); i++) { const g = flyer(u); g.userData.u = id; Sc.add(g); o.objs.push(g); } if (u.track && V.trail?.[id] !== 0) o.line = line(u.kind === 'msl' ? 0xf6f1e7 : HEX[u.side]); if (u.label_3d) o.label = label(plain(u.label_3d), u.kind === 'msl' ? CSS.hit : CSS[u.side]); }
   }
   // optional .glb replacements: art/models/<drawing or kind>.glb, nose along +X
@@ -70,7 +71,7 @@ export async function create3d(B, box, bub, S) {
     const now = performance.now() / 1000;
     for (const [id, o] of Object.entries(O)) {
       const u = o.u;
-      if (u.pos) { const p = fixedPos(u, t), w = w3(p[0], p[1]), h = o.objs[0]; h.position.set(w[0], 0, w[2]); h.visible = !(u.sunk != null && t >= u.sunk); o.w = w; const k = u.list && t >= u.list[0] ? clamp((t - u.list[0]) / (u.list[1] - u.list[0]), 0, 1) : 0; o.model.rotation.x = k * .5; h.position.y = -k * .6; if (u.kind === 'ship') o.model.position.y = Math.sin(now * 1.3 + w[0]) * .06; continue; }
+      if (u.pos) { const p = fixedPos(u, t), w = w3(p[0], p[1]), h = o.objs[0]; h.position.set(w[0], 0, w[2]); h.visible = !(u.sunk != null && t >= u.sunk); o.w = w; o.model.rotation.y = Math.PI / 2 - headingOf(u, t) * RAD; const k = u.list && t >= u.list[0] ? clamp((t - u.list[0]) / (u.list[1] - u.list[0]), 0, 1) : 0; o.model.rotation.x = k * .5; h.position.y = -k * .6; if (u.kind === 'ship') o.model.position.y = Math.sin(now * 1.3 + w[0]) * .06; continue; }
       if (u.orbit) { o.objs.forEach((g, i) => { const q = orbitAt(u.orbit, t, i * 14); g.visible = !!q; if (!q) return; const w = w3(q[0], q[1], q[2]); g.position.set(...w); g.rotation.y = -(t * (u.orbit.deg_per_min || 6) + i * 14) * RAD - Math.PI / 2; }); continue; }
       const g = o.objs[0], c = at(u.track, t); o.p = null; g.visible = !!c;
       if (c) { const p = w3(...c); g.position.set(p[0], p[1] + .3, p[2]); const n = w3(...(at(u.track, Math.min(u.track.at(-1)[0], t + .05)) || c)), dx = n[0] - p[0], dz = n[2] - p[2]; if (Math.hypot(dx, dz) > 1e-4) g.rotation.y = Math.atan2(-dz, dx); o.p = p; }

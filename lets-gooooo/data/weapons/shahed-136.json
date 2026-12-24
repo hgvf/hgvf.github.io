@@ -1,0 +1,237 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "shahed-136",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "missile",
+ "name": {
+  "zh": "見證者 136 遊蕩彈藥",
+  "en": "Shahed 136"
+ },
+ "year": 2021,
+ "maker": "Shahed Aviation Industries、HESA",
+ "countries": [
+  "IR",
+  "RU"
+ ],
+ "summary": "伊朗的低價長程自殺無人機，三角翼、活塞發動機，飛行聲像機車。俄國自產版叫天竺葵 2 型，每晚成批打烏克蘭，用便宜目標消耗昂貴的防空飛彈。",
+ "specs": {
+  "range": {
+   "value": 2500,
+   "src": "WP",
+   "note": "宣稱值；估計 1,000–2,500"
+  },
+  "endurance_h": {
+   "value": 10,
+   "src": "GUR",
+   "text": "10–12",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "max_speed_kmh": {
+   "value": 185,
+   "src": "WP"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HESA Shahed 136",
+    "網路搜尋：Shahed-136 Geran-2 altitude"
+   ]
+  },
+  "mtow_kg": {
+   "value": 200,
+   "src": "WP"
+  },
+  "payload_kg": {
+   "value": 50,
+   "src": "WP",
+   "note": "即戰鬥部"
+  },
+  "length_m": {
+   "value": 3.5,
+   "src": "WP"
+  },
+  "wingspan_m": {
+   "value": 2.5,
+   "src": "WP"
+  },
+  "warhead_kg": {
+   "value": 50,
+   "src": "WP",
+   "note": "俄製 90 kg 版航程縮短"
+  },
+  "guidance": {
+   "value": "衛星定位＋慣性導航，打固定座標；俄製版加抗干擾天線",
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "活塞發動機 ×1，後推螺旋槳",
+   "src": "WP"
+  },
+  "sensors": {
+   "value": "基本型沒有尋標器；部分俄製版加攝影機",
+   "src": "WP"
+  },
+  "launch_method": {
+   "value": "固體火箭助推，卡車發射架 5 聯裝",
+   "src": "WP"
+  },
+  "unit_cost": {
+   "value": "1–5 萬美元（國內造價），外銷約 19.3 萬美元",
+   "src": "WP"
+  },
+  "engine_maker": {
+   "value": "MD-550（仿德國 Limbach L550E）",
+   "src": "WP"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HESA Shahed 136",
+    "網路搜尋：Shahed-136 Geran-2 altitude"
+   ]
+  },
+  "autonomy": {
+   "value": "發射前輸入座標，全程自主；沒有人在迴路",
+   "src": "WP"
+  },
+  "compat_weapons": {
+   "value": "內建戰鬥部，不掛其他武器",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "戰鬥部",
+   "50",
+   "kg",
+   "WP"
+  ],
+  [
+   "航程",
+   "2,500",
+   "km",
+   "WP"
+  ],
+  [
+   "造價",
+   "1–5",
+   "萬美元",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Shahed 136",
+   "year": 2021,
+   "note": "伊朗原版",
+   "src": "WP"
+  },
+  {
+   "name": "Geran-2 天竺葵 2 型",
+   "year": 2022,
+   "note": "俄國版；到 2025 年春已造 26,000 架",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "夜間多方向低空成批突入，與巡弋、彈道飛彈混用。",
+   "src": "WP"
+  },
+  {
+   "text": "逼對方用昂貴飛彈打便宜目標，再找防空缺口。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-09-13",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "烏克蘭首次確認擊落",
+   "src": "WP"
+  },
+  {
+   "date": "2022-10-17",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "成批攻擊基輔",
+   "src": "WP"
+  },
+  {
+   "date": "2024-04-13",
+   "conflict": "伊朗攻擊以色列",
+   "who": "伊朗",
+   "result": "與飛彈混合齊射，多數途中被攔截",
+   "src": "WP"
+  },
+  {
+   "date": "2026",
+   "conflict": "2026 年伊朗戰事",
+   "who": "伊朗",
+   "result": "大量用於攻擊波斯灣周邊目標",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "IRGC Aerospace Force",
+   "zh": "伊朗革命衛隊航太部隊",
+   "country": "IR",
+   "status": "active",
+   "branch": "革命衛隊",
+   "src": "WP"
+  },
+  {
+   "name": "Russian Armed Forces",
+   "zh": "俄羅斯軍隊",
+   "country": "RU",
+   "status": "active",
+   "qty": 26000,
+   "note": "Geran-2 累計生產（2025 年春）",
+   "branch": "無人系統部隊",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "設計",
+   "Shahed Aviation Industries",
+   "WP"
+  ],
+  [
+   "生產",
+   "HESA",
+   "WP"
+  ],
+  [
+   "俄國生產",
+   "葉拉布加工廠",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：HESA Shahed 136",
+   "url": "https://en.wikipedia.org/wiki/HESA_Shahed_136"
+  },
+  "GUR": {
+   "type": "官方",
+   "title": "烏克蘭國防部情報總局：Geran-2",
+   "url": "https://war-sanctions.gur.gov.ua/en/uav/336"
+  }
+ },
+ "aliases": [
+  "shahed",
+  "geran-2",
+  "見證者",
+  "天竺葵"
+ ]
+}

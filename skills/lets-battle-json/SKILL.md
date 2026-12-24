@@ -69,7 +69,9 @@ description: "Research one engagement (局部衝突、海空戰、單次交戰) 
 | `loadout` | `[{w:"weapons 裡的代號", phases:[[分鐘,"×2"],[664,"0 · 已發射",1]]}]`。沒有武裝寫 `no_loadout:true` |
 | `size` | 艦艇：`CV` `CG` `DD` `FF` `PC` `AUX` |
 | `heading` | 靜止單位的艏向，正北 0、正東 90 |
-| `drawing` | 外型圖代號：`type42 type22 county type21 rothesay hermes invincible superetendard seaharrier neptune kc130h am39 sub heli drone tank samsite inf base`，沒寫會用該種類的通用圖 |
+| `drawing` | 外型圖代號：`type42 type22 county type21 rothesay hermes invincible superetendard seaharrier neptune kc130h am39 sub heli drone tank samsite inf base belgrano saar3 osa alvand platform reactor ifv t72 f15 f16 fck1 f14 intruder torpedo bomb antiship sabot`，沒寫會用該種類的通用圖 |
+| `headings` | 選填 `[[分鐘,艦艏方位],…]`，船艦或潛艦會在重播中轉向；固定方位用 `heading` |
+| `kind_zh` | 選填，圖例上的種類名稱（例如「主力戰車」），沒寫用該種類的通用名 |
 | `label_map` `label_tac` `label_prof` `label_3d` | 各視角的標籤，可用 `{alt}` 帶入高度 |
 | `star` `hit` `sunk` `list` `burn` | 主角、命中時刻、沉沒時刻、傾斜 `[起,迄]`、火勢 `[[分鐘,0–1]]` |
 
@@ -101,11 +103,11 @@ description: "Research one engagement (局部衝突、海空戰、單次交戰) 
 
 共用：`side`（顏色）、`t:[出現,消失]`、`unit`（跟著單位走，取代 `at`）、`dx,dy`。
 
-**`prof` 側視剖面**：`ref`（距離從它量起）、`range_nm`、`alt_max`、`units`、`far`、`alt_ticks`、`axis`；`antenna_m` 用來算雷達水平線，陸戰寫 `no_horizon:true`。`overlays`：`fog {alt:[低,高],text}`、`range {d:[近,遠],alt,text}`、`top {d,text}`、`vline {d,text}`、`alt {d,alt,text}`。
+**`prof` 側視剖面**：`ref`（距離從它量起）、`range_nm`、`alt_max`、`units`、`far`、`alt_ticks`、`axis`；`antenna_m` 用來算雷達水平線，陸戰寫 `no_horizon:true`。`overlays`：`fog {alt:[低,高],text}`、`range {d:[近,遠],alt,text}`、`top {d,text}`、`vline {d,text}`、`alt {d,alt,text}`。 有潛艦時加 `depth_max`（公尺），海面以下會畫出來，`alt` 與 `alt_ticks` 用負值。陸戰可用 `unit:"km"`；`overlays` 的 `terrain {pts:[[距離,高度],…],text,at}` 畫稜線。`units` 裡的固定目標用 `label_prof`、`prof_dy`、`face_left` 調標籤與朝向。
 
 **`v3` 3D**：`origin`、`ground`、`focus` `[[分鐘,單位]]`（鏡頭跟誰）、`bridge`、`trail` `{單位:分鐘}`、`rings`、`effects` `[{k:"flash"|"splash",t,at}]`、`note`。
 
-**`hit` 命中特寫**（1000×520）：`unit`、`missile`、`impact` `[x,y]`、`approach` `{from,weapon,label,note}`、`title`、`subtitle`、`topview`、`fire` `[x,y,w,h]`、`callout` `{at,lines}`、`chips` `[[命中後分鐘, 文字]]`、`before`、`notes`、`list`、`sunk`、`labels`、`modules` `[[武器代號,x,y,w,h]]`。沒有這場的艦體圖時會用外型圖代替。
+**`hit` 命中特寫**（1000×520）：`unit`、`missile`、`impact` `[x,y]`、`approach` `{from,weapon,label,note}`、`title`、`subtitle`、`topview`、`fire` `[x,y,w,h]`、`callout` `{at,lines}`、`chips` `[[命中後分鐘, 文字]]`、`before`、`notes`、`list`、`sunk`、`labels`、`modules` `[[武器代號,x,y,w,h]]`。沒有這場的艦體圖時會用外型圖代替。 `mirror:true` 把外型左右翻轉（命中左舷時用）；`approach.straight:true` 讓來襲武器走直線（魚雷、炸彈、砲彈）。
 
 沒有依據就**不要寫那個視角**，頁面會自動收掉分頁。
 
@@ -119,7 +121,7 @@ description: "Research one engagement (局部衝突、海空戰、單次交戰) 
 - `conditions` `[[項目,值]]`：天候、海象、能見度。只寫來源有講的。
 - `forces` `[{side,title,sub,units:[單位代號],platforms:[{unit:代號,name,sub}]}]`。沒有出現在地圖上的平台用 `{ref:資料庫 id,kind,name,sub}`。
 - `aar[]` 戰報卡片：`stats {items:[[值,說明,side]]}`、`bars {rows:[[標籤,[[寬%,side]],值]]}`、`people {total,parts:[[人數,標籤,side]]}`、`chain {steps,hot,sub}`。每張都有 `title`、可加 `note`。
-- `report`：手繪風戰報圖。`title,subtitle,time_note,bounds,labels,circles,crosses,routes:[{unit|pts,from,to,side,dash}],legend,sequence:[{n,time,text,side,at,dx,dy,inset_only}],stamp:{at:[x,y],lines},foot`；`text_at` 是圓半徑的倍數。選填 `inset`（左下局部圖 `{title,bounds,rings,routes,notes,numbers}`）與 `profile`（下方剖面 `{title,max_nm,max_alt,lines:[{pts:[[nm,m]],side}],labels,axis}`），寫法照謝菲爾德號範例。
+- `report`：手繪風戰報圖。`title,subtitle,time_note,bounds,labels,circles,crosses,routes:[{unit|pts,from,to,side,dash}],legend,sequence:[{n,time,text,side,at,dx,dy,inset_only}],stamp:{at:[x,y],lines},foot`；`text_at` 是圓半徑的倍數。選填 `inset`（左下局部圖 `{title,bounds,rings,routes,notes,numbers}`）與 `profile`（下方剖面 `{title,max_nm,max_alt,lines:[{pts:[[nm,m]],side}],labels,axis}`），寫法照謝菲爾德號範例。 `legend_at:[x,y]` 移動圖例，預設在地圖下方中間，會蓋到交戰點時要改；`stamp` 同樣避開編號。左下兩格沒寫 `inset`／`profile` 時，自動放戰果與「為什麼」。
 - `disputes` `[{topic,versions:[…]}]`：版本後面註明是誰的說法。查過確定沒有爭議才寫 `disputes_none:true`。
 
 ## 交出去之前

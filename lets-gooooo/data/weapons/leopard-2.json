@@ -1,0 +1,390 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "leopard-2",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "mbt",
+ "icon": "tank",
+ "name": {
+  "zh": "豹 2A6 主力戰車",
+  "en": "Leopard 2A6"
+ },
+ "year": 1979,
+ "maker": "Krauss-Maffei Wegmann（KNDS）",
+ "countries": [
+  "DE",
+  "GR",
+  "TR",
+  "ES",
+  "CL",
+  "ID",
+  "SG",
+  "QA",
+  "NO",
+  "FI",
+  "SE",
+  "PL",
+  "CA",
+  "PT",
+  "NL",
+  "AT",
+  "CH",
+  "DK",
+  "HU",
+  "UA"
+ ],
+ "summary": "德國主力戰車，全系列約造 3,600 輛，二十國使用。1,500 馬力柴油機推 62 噸；A6 起換 55 倍徑 120 mm 長砲管，穿甲更強。",
+ "specs": {
+  "weight_t": {
+   "value": 62.3,
+   "src": "WP",
+   "note": "A4 55.2、A7V 66.5"
+  },
+  "length_m": {
+   "value": 10.97,
+   "src": "WP",
+   "note": "砲管朝前"
+  },
+  "width_m": {
+   "value": 3.75,
+   "src": "WP"
+  },
+  "height_m": {
+   "value": 3.0,
+   "src": "WP"
+  },
+  "crew": {
+   "value": 4,
+   "src": "WP"
+  },
+  "max_speed_kmh": {
+   "value": 70,
+   "src": "WP"
+  },
+  "road_range_km": {
+   "value": 340,
+   "src": "WP"
+  },
+  "power_hp": {
+   "value": 1500,
+   "src": "WP"
+  },
+  "pwr": {
+   "value": 24.2,
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "MTU MB 873 Ka-501 十二汽缸渦輪增壓柴油機",
+   "src": "WP"
+  },
+  "engine_maker": {
+   "value": "MTU",
+   "src": "WP"
+  },
+  "main_gun": {
+   "value": "Rheinmetall Rh-120 L/55 120 mm 滑膛砲",
+   "src": "WP"
+  },
+  "secondary_guns": {
+   "value": "MG3 7.62 mm ×2（4,750 發）",
+   "src": "WP"
+  },
+  "ready_rounds": {
+   "value": 15,
+   "src": "WP",
+   "note": "砲塔尾艙；全車 42 發"
+  },
+  "fire_control": {
+   "value": "EMES 15 砲手主瞄準鏡（雷射測距、熱像）",
+   "src": "WP"
+  },
+  "sensors": {
+   "value": "PERI R17 車長獨立周視鏡",
+   "src": "WP"
+  },
+  "stabilizer": {
+   "value": "WNA-H22 雙軸穩定",
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "bms": {
+   "value": "IFIS 戰場管理系統（A5 起，A7 整合）",
+   "src": "KNDS",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "armor": {
+   "value": "第三代複合裝甲；A5 起砲塔正面加楔形附加裝甲",
+   "src": "WP"
+  },
+  "era": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Leopard 2",
+    "網路搜尋：Leopard 2A6／2A7 specifications"
+   ]
+  },
+  "aps": {
+   "value": "A7A1、2A8 裝 Trophy；A6 沒有",
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "soft_kill": {
+   "value": "76 mm 煙幕彈發射器 ×16",
+   "src": "WP"
+  },
+  "fording_m": {
+   "value": 1.2,
+   "src": "WP",
+   "note": "裝呼吸管 4 m；搜尋或摘要取得，待核對原文"
+  },
+  "obstacle": {
+   "value": "垂直牆 1.1 m、越壕 3 m",
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "built_count": {
+   "value": 3600,
+   "src": "WP",
+   "note": "全系列"
+  },
+  "unit_cost": {
+   "value": "2A8 約 2,900 萬歐元（2023 年）",
+   "src": "WP"
+  },
+  "caliber_mm_main": {
+   "value": 120,
+   "src": "WP"
+  },
+  "gun_type": {
+   "value": "滑膛砲，55 倍徑",
+   "src": "WP"
+  },
+  "main_round": {
+   "value": "DM53／DM63 鎢芯尾翼穩定脫殼穿甲彈",
+   "src": "WP"
+  },
+  "loader": {
+   "value": "人工裝填",
+   "src": "WP"
+  },
+  "armor_ke_mm": {
+   "value": 920,
+   "src": "WP",
+   "text": "920–940",
+   "note": "A6 砲塔正面，民間估計，可信度低；搜尋或摘要取得，待核對原文"
+  },
+  "armor_ce_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Leopard 2",
+    "網路搜尋：Leopard 2A6／2A7 specifications"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "主砲",
+   "120",
+   "mm L/55",
+   "WP"
+  ],
+  [
+   "動力",
+   "1,500",
+   "hp",
+   "WP"
+  ],
+  [
+   "全系列產量",
+   "3,600",
+   "輛",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "豹 2",
+   "year": 1979,
+   "note": "最早服役型",
+   "src": "WP"
+  },
+  {
+   "name": "豹 2A5",
+   "year": 1995,
+   "note": "砲塔加楔形裝甲",
+   "src": "WP"
+  },
+  {
+   "name": "豹 2A6",
+   "year": 2001,
+   "note": "L/55 長砲管",
+   "src": "WP"
+  },
+  {
+   "name": "豹 2A7",
+   "year": 2014,
+   "note": "防護與供電升級",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "獵殲式射控：車長找下一個目標時，砲手打眼前的。",
+   "src": "WP"
+  },
+  {
+   "text": "長砲管配 DM53 可在 2 公里外打穿多數戰車正面。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1999",
+   "conflict": "科索沃",
+   "who": "德國",
+   "result": "隨維和部隊部署",
+   "src": "WP"
+  },
+  {
+   "date": "2007–2008",
+   "conflict": "阿富汗",
+   "who": "加拿大、丹麥",
+   "result": "支援步兵作戰",
+   "src": "WP"
+  },
+  {
+   "date": "2016–2017",
+   "conflict": "敘利亞巴布",
+   "who": "土耳其",
+   "result": "2A4 損失約 10 輛",
+   "src": "WP"
+  },
+  {
+   "date": "2023 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "截至 2025-07-01 至少 24 輛被毀",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "Hellenic Army",
+   "zh": "希臘陸軍",
+   "country": "GR",
+   "status": "active",
+   "qty": 170,
+   "note": "2A6 HEL",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Turkish Land Forces",
+   "zh": "土耳其陸軍",
+   "country": "TR",
+   "status": "active",
+   "qty": 298,
+   "note": "2A4",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Chilean Army",
+   "zh": "智利陸軍",
+   "country": "CL",
+   "status": "active",
+   "qty": 172,
+   "note": "2A4",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Indonesian Army",
+   "zh": "印尼陸軍",
+   "country": "ID",
+   "status": "active",
+   "qty": 103,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Singapore Army",
+   "zh": "新加坡陸軍",
+   "country": "SG",
+   "status": "active",
+   "qty": 96,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Qatari Emiri Land Force",
+   "zh": "卡達陸軍",
+   "country": "QA",
+   "status": "active",
+   "qty": 62,
+   "note": "2A7",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Norwegian Army",
+   "zh": "挪威陸軍",
+   "country": "NO",
+   "status": "planned",
+   "qty": 54,
+   "note": "訂購 2A8",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "German Army",
+   "zh": "德國陸軍",
+   "country": "DE",
+   "status": "active",
+   "note": "數量未查",
+   "branch": "陸軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "車體",
+   "Krauss-Maffei Wegmann",
+   "WP"
+  ],
+  [
+   "主砲",
+   "Rheinmetall",
+   "WP"
+  ],
+  [
+   "發動機",
+   "MTU",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：Leopard 2",
+   "url": "https://en.wikipedia.org/wiki/Leopard_2"
+  },
+  "KNDS": {
+   "type": "官方",
+   "title": "KNDS：Leopard 2 A7",
+   "url": "https://knds.de/en/systems-products/tracked-vehicles/main-battle-tank/leopard-2-a7"
+  }
+ },
+ "variants_note": "A4 是數量最多的型別；2A8 是目前新造型，裝 Trophy。",
+ "aliases": [
+  "leopard",
+  "豹2",
+  "2a6"
+ ],
+ "count": 3600,
+ "count_src": "WP"
+}

@@ -1,0 +1,404 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "f-15",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "aircraft",
+ "role": "fighter",
+ "generation": {
+  "value": 4,
+  "src": "WP"
+ },
+ "icon": "jet",
+ "name": {
+  "zh": "F-15C 鷹式",
+  "en": "F-15C Eagle"
+ },
+ "year": 1976,
+ "maker": "McDonnell Douglas（今 Boeing）",
+ "countries": [
+  "US",
+  "IL",
+  "JP",
+  "SA"
+ ],
+ "summary": "美國空優戰機，推重比超過 1、機背大翼面積換來高空纏鬥能力。官方空戰紀錄 104 比 0；以色列 1979 年拿下首勝，1981 年護航 F-16 轟炸伊拉克反應爐。",
+ "specs": {
+  "first_flight": {
+   "value": "1972-07-27",
+   "src": "WP"
+  },
+  "retired": {
+   "value": "使用中（美國空軍現役部隊 F-15C 於 2025-04 退役）",
+   "src": "WP"
+  },
+  "max_speed_kmh": {
+   "value": 2655,
+   "src": "WP",
+   "note": "2.5 馬赫，高空"
+  },
+  "combat_radius_km": {
+   "value": 1085,
+   "src": "WP",
+   "note": "反空作戰"
+  },
+  "ferry_range_km": {
+   "value": 5600,
+   "src": "WP"
+  },
+  "ceiling_m": {
+   "value": 20000,
+   "src": "WP"
+  },
+  "climb_ms": {
+   "value": 340.6,
+   "src": "WP"
+  },
+  "empty_kg": {
+   "value": 13154,
+   "src": "WP"
+  },
+  "mtow_kg": {
+   "value": 30844,
+   "src": "WP"
+  },
+  "payload_kg": {
+   "value": 7300,
+   "src": "WP",
+   "note": "機身下掛點"
+  },
+  "hardpoints": {
+   "value": "9 處",
+   "src": "WP"
+  },
+  "length_air_m": {
+   "value": 19.43,
+   "src": "WP"
+  },
+  "wingspan_m": {
+   "value": 13.06,
+   "src": "WP"
+  },
+  "height_m": {
+   "value": 5.64,
+   "src": "WP"
+  },
+  "crew": {
+   "value": 1,
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "F100-PW-220 渦輪扇 ×2",
+   "src": "WP"
+  },
+  "thrust": {
+   "value": "每具 64.9 kN，開後燃 105.7 kN",
+   "src": "WP"
+  },
+  "radar": {
+   "value": "APG-63／APG-70；升級換 APG-63(V)3 主動陣列雷達",
+   "src": "WP"
+  },
+  "armament": {
+   "value": "M61A1 20 mm 機砲（940 發）、AIM-7、AIM-9、AIM-120",
+   "src": "WP"
+  },
+  "built_count": {
+   "value": 1198,
+   "src": "WP",
+   "note": "A 至 DJ 型"
+  },
+  "unit_cost": {
+   "value": "約 3,000 萬美元（1998 年幣值）",
+   "src": "MIL",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "engine_maker": {
+   "value": "Pratt & Whitney",
+   "src": "WP"
+  },
+  "seats": {
+   "value": "C 型單座、D 型雙座",
+   "src": "WP"
+  },
+  "avionics": {
+   "value": "JHMCS 頭盔瞄具、Legion Pod 紅外線搜索追蹤莢艙（後期）",
+   "src": "WP"
+  },
+  "datalink": {
+   "value": "Link 16（JTIDS／FDL 終端）",
+   "src": "ASF",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "ew_suite": {
+   "value": "ALR-56 雷達預警、ALQ-135 內建干擾、ALQ-128；可掛 ALQ-131",
+   "src": "WP"
+  },
+  "compat_weapons": {
+   "value": "AIM-7 麻雀、AIM-9 響尾蛇、AIM-120；以色列另用 Python 系列",
+   "src": "WP"
+  },
+  "flares": {
+   "value": "ALE-45 投放器",
+   "src": "WP"
+  },
+  "chaff": {
+   "value": "ALE-45 投放器，與熱焰彈共用",
+   "src": "WP"
+  },
+  "takeoff_m": {
+   "value": 274,
+   "src": "MIL",
+   "note": "滑跑，空戰構型；搜尋或摘要取得，待核對原文"
+  },
+  "landing_m": {
+   "value": 1067,
+   "src": "MIL",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "stol": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-15C Eagle",
+    "網路搜尋：F-15C Eagle 規格"
+   ]
+  },
+  "refuel": {
+   "value": "可受油：硬管受油口，由 KC-135、KC-10 加油",
+   "src": "AF",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "afterburner": {
+   "value": "有；每具 105.7 kN",
+   "src": "WP"
+  },
+  "intake": {
+   "value": "兩側可變斜板進氣口，依攻角與速度自動調整",
+   "src": "WP"
+  },
+  "hobs": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-15C Eagle",
+    "網路搜尋：F-15C Eagle 規格"
+   ]
+  },
+  "helmet": {
+   "value": "JHMCS",
+   "src": "WP"
+  },
+  "twr": {
+   "value": 1.07,
+   "src": "WP",
+   "text": "1.07（一般）／1.26（減重）"
+  },
+  "g_limit": {
+   "value": 9,
+   "src": "WP"
+  },
+  "stealth": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-15C Eagle",
+    "網路搜尋：F-15C Eagle 規格"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "極速",
+   "2.5",
+   "馬赫",
+   "WP"
+  ],
+  [
+   "空戰紀錄",
+   "104:0",
+   "",
+   "WP"
+  ],
+  [
+   "推重比",
+   "1.07",
+   "",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "F-15A/B",
+   "year": 1976,
+   "note": "最早服役型",
+   "src": "WP"
+  },
+  {
+   "name": "F-15C/D",
+   "year": 1979,
+   "note": "加大內油，可掛適形油箱",
+   "src": "WP"
+  },
+  {
+   "name": "F-15J",
+   "year": 1981,
+   "note": "日本三菱授權生產",
+   "src": "WP"
+  },
+  {
+   "name": "F-15E",
+   "year": 1989,
+   "note": "雙座打擊型",
+   "src": "WP"
+  },
+  {
+   "name": "F-15EX",
+   "year": 2020,
+   "note": "新造多用途型",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "高空高速攔截，先用中程飛彈，再進入纏鬥。",
+   "src": "WP"
+  },
+  {
+   "text": "替攻擊機護航：歌劇院行動中 F-15A 負責攔截與通信中繼。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1979-06-27",
+   "conflict": "以色列與敘利亞空戰",
+   "who": "以色列",
+   "result": "F-15 首次空戰擊落",
+   "src": "WP"
+  },
+  {
+   "date": "1981-06-07",
+   "conflict": "歌劇院行動",
+   "who": "以色列",
+   "result": "F-15A 護航 F-16 轟炸歐西拉克反應爐",
+   "src": "WP"
+  },
+  {
+   "date": "1982-06",
+   "conflict": "黎巴嫩戰爭",
+   "who": "以色列",
+   "result": "記錄擊落 41 架",
+   "src": "WP"
+  },
+  {
+   "date": "1984-06-05",
+   "conflict": "波斯灣",
+   "who": "沙烏地阿拉伯",
+   "result": "擊落 2 架伊朗 F-4",
+   "src": "WP"
+  },
+  {
+   "date": "1991",
+   "conflict": "沙漠風暴",
+   "who": "美國",
+   "result": "F-15C 擊落 34 架",
+   "src": "WP"
+  },
+  {
+   "date": "1999",
+   "conflict": "聯盟力量行動",
+   "who": "美國",
+   "result": "擊落 4 架 MiG-29",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "Israeli Air Force",
+   "zh": "以色列空軍",
+   "country": "IL",
+   "status": "active",
+   "qty": 38,
+   "note": "A 型 38、B 型 6、C 型 16、D 型 11（2022 年）；數量欄為 A 型",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Japan Air Self-Defense Force",
+   "zh": "日本航空自衛隊",
+   "country": "JP",
+   "status": "active",
+   "qty": 155,
+   "note": "F-15J 155 架，另有 DJ 44 架",
+   "branch": "航空自衛隊",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Saudi Air Force",
+   "zh": "沙烏地皇家空軍",
+   "country": "SA",
+   "status": "active",
+   "qty": 46,
+   "note": "C 型 46 架，另有 D 型 16 架（2024 年）",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "US Air Force F-15C (active)",
+   "zh": "美國空軍現役 F-15C 部隊",
+   "country": "US",
+   "status": "retired",
+   "note": "2025-04 全數退役，國民兵部分續用",
+   "branch": "空軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "機體",
+   "McDonnell Douglas",
+   "WP"
+  ],
+  [
+   "發動機",
+   "Pratt & Whitney",
+   "WP"
+  ],
+  [
+   "日本授權生產",
+   "三菱重工",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：McDonnell Douglas F-15 Eagle",
+   "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle"
+  },
+  "AF": {
+   "type": "官方",
+   "title": "美國空軍：F-15 Eagle",
+   "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104501/f-15-eagle/"
+  },
+  "ASF": {
+   "type": "媒體",
+   "title": "Air & Space Forces Magazine：F-15 Eagle",
+   "url": "https://www.airandspaceforces.com/?p=248789"
+  },
+  "MIL": {
+   "type": "資料庫",
+   "title": "MILAVIA：F-15 specifications",
+   "url": "https://milavia.net/aircraft/f-15/f-15_specs.htm"
+  }
+ },
+ "aliases": [
+  "eagle",
+  "f-15a",
+  "f-15j",
+  "鷹式"
+ ],
+ "count": 1198,
+ "count_src": "WP"
+}

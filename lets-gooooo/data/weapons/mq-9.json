@@ -1,0 +1,295 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mq-9",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "ucav",
+ "icon": "jet",
+ "name": {
+  "zh": "MQ-9A 死神",
+  "en": "MQ-9 Reaper"
+ },
+ "year": 2007,
+ "maker": "General Atomics",
+ "countries": [
+  "US",
+  "TW",
+  "FR",
+  "IT",
+  "NL",
+  "ES",
+  "JP",
+  "IN",
+  "GB",
+  "PL"
+ ],
+ "summary": "美國空軍主力攻擊無人機，渦輪螺旋槳推動、翼展 20 米，可帶 1.7 噸武器在 1 萬 5 千米高空待命一整天。台灣訂購 4 架海上型 MQ-9B，2026 年開始交機。",
+ "specs": {
+  "range": {
+   "value": 1850,
+   "src": "WP",
+   "note": "各資料說法不一"
+  },
+  "endurance_h": {
+   "value": 30,
+   "src": "WP",
+   "note": "純偵察 30 小時、掛彈 23 小時、滿載 14 小時"
+  },
+  "max_speed_kmh": {
+   "value": 480,
+   "src": "WP"
+  },
+  "ceiling_m": {
+   "value": 15000,
+   "src": "WP",
+   "note": "一般任務高度 7,600 m"
+  },
+  "mtow_kg": {
+   "value": 5300,
+   "src": "WP"
+  },
+  "payload_kg": {
+   "value": 1700,
+   "src": "WP"
+  },
+  "length_m": {
+   "value": 11,
+   "src": "NAVAIR",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "wingspan_m": {
+   "value": 20,
+   "src": "WP"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MQ-9 Reaper",
+    "網路搜尋：MQ-9 Reaper 規格"
+   ]
+  },
+  "guidance": {
+   "value": "衛星遙控；起降由前線視距地面站接手，Block 5 可自動起降",
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "渦輪螺旋槳 ×1（950 shp），後推式",
+   "src": "WP"
+  },
+  "sensors": {
+   "value": "AAS-52 多光譜瞄準系統、Lynx 合成孔徑雷達",
+   "src": "WP"
+  },
+  "launch_method": {
+   "value": "跑道滑跑起降",
+   "src": "WP"
+  },
+  "unit_cost": {
+   "value": "3,000–5,000 萬美元（2025 年）",
+   "src": "WP"
+  },
+  "engine_maker": {
+   "value": "Honeywell TPE331-10",
+   "src": "NAVAIR",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "datalink": {
+   "value": "Ku 波段衛星與 C 波段視距鏈；ARC-210 無線電",
+   "src": "WP"
+  },
+  "autonomy": {
+   "value": "航線自動飛行；武器由遠端組員發射",
+   "src": "WP"
+  },
+  "compat_weapons": {
+   "value": "AGM-114 地獄火、GBU-12／38／39／49／54、AIM-9；6 個掛點",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "續航",
+   "30",
+   "小時",
+   "WP"
+  ],
+  [
+   "掛載",
+   "1,700",
+   "kg",
+   "WP"
+  ],
+  [
+   "產量",
+   "575",
+   "架",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MQ-9A Block 1",
+   "year": 2007,
+   "note": "最早服役型",
+   "src": "WP"
+  },
+  {
+   "name": "MQ-9A Block 5",
+   "year": 2017,
+   "note": "供電與通訊升級",
+   "src": "WP"
+  },
+  {
+   "name": "MQ-9A ER",
+   "year": 2015,
+   "note": "外掛油箱、加長翼展",
+   "src": "WP"
+  },
+  {
+   "name": "MQ-9B 天空衛士",
+   "year": 2023,
+   "note": "可進民航空域；台灣採購型（年份待核對）",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "長時間盯住目標、辨識身分後再攻擊。",
+   "src": "WP"
+  },
+  {
+   "text": "只適合沒有中長程防空飛彈的空域；葉門與伊朗戰事中損失都不小。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2007-10-28",
+   "conflict": "阿富汗",
+   "who": "美國",
+   "result": "首次以地獄火攻擊致死",
+   "src": "WP"
+  },
+  {
+   "date": "2017–2025",
+   "conflict": "葉門",
+   "who": "美國",
+   "result": "多架遭胡塞武裝擊落",
+   "src": "WP"
+  },
+  {
+   "date": "2026",
+   "conflict": "2026 年伊朗戰事",
+   "who": "美國",
+   "result": "大量參戰並損失一部分機隊（比例說法待核對）",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "Republic of China Air Force",
+   "zh": "中華民國空軍",
+   "country": "TW",
+   "status": "active",
+   "qty": 4,
+   "note": "MQ-9B，2026-03 先到 2 架",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "French Air and Space Force",
+   "zh": "法國空軍",
+   "country": "FR",
+   "status": "active",
+   "qty": 12,
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Netherlands Air Force",
+   "zh": "荷蘭皇家空軍",
+   "country": "NL",
+   "status": "active",
+   "qty": 8,
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Spanish Air Force",
+   "zh": "西班牙空軍",
+   "country": "ES",
+   "status": "active",
+   "qty": 4,
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Air Force",
+   "zh": "英國皇家空軍",
+   "country": "GB",
+   "status": "retired",
+   "note": "2025-09 退役，換 Protector（MQ-9B）",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Indian Armed Forces",
+   "zh": "印度三軍",
+   "country": "IN",
+   "status": "planned",
+   "qty": 31,
+   "note": "訂購 MQ-9B",
+   "branch": "跨軍種",
+   "src": "WP"
+  },
+  {
+   "name": "US Air Force",
+   "zh": "美國空軍",
+   "country": "US",
+   "status": "active",
+   "note": "主要使用者；現有數量變動，未列",
+   "branch": "空軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "機體",
+   "General Atomics",
+   "WP"
+  ],
+  [
+   "發動機",
+   "Honeywell",
+   "WP"
+  ],
+  [
+   "光電系統",
+   "Raytheon",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：General Atomics MQ-9 Reaper",
+   "url": "https://en.wikipedia.org/wiki/General_Atomics_MQ-9_Reaper"
+  },
+  "NAVAIR": {
+   "type": "官方",
+   "title": "NAVAIR：MQ-9A Reaper",
+   "url": "https://www.navair.navy.mil/product/MQ-9A-Reaper"
+  }
+ },
+ "aliases": [
+  "reaper",
+  "死神",
+  "mq-9b"
+ ],
+ "count": 575,
+ "count_src": "WP"
+}

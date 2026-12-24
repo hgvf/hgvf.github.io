@@ -1,0 +1,327 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nasams",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "NASAMS 中程防空系統",
+  "en": "NASAMS"
+ },
+ "year": 1998,
+ "maker": "Kongsberg、Raytheon",
+ "countries": [
+  "NO",
+  "US",
+  "ES",
+  "NL",
+  "FI",
+  "LT",
+  "AU",
+  "HU",
+  "ID",
+  "UA",
+  "TW",
+  "OM",
+  "QA"
+ ],
+ "summary": "挪威與美國合作，把 AIM-120 空對空飛彈改成地面發射。發射架可分散到 25 公里外，靠網路連成一片；守華府，也守基輔，台灣已購三套。",
+ "specs": {
+  "compat_missiles": {
+   "value": "AIM-120 AMRAAM、AMRAAM-ER、AIM-9X",
+   "src": "WP"
+  },
+  "range": {
+   "value": 40,
+   "src": "WP",
+   "text": "25–40",
+   "note": "AMRAAM；AMRAAM-ER 50–60"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NASAMS",
+    "網路搜尋：NASAMS 規格"
+   ]
+  },
+  "ceiling_m": {
+   "value": 21000,
+   "src": "WP",
+   "note": "AMRAAM；ER 型 35,700"
+  },
+  "launcher_vehicle": {
+   "value": "六聯裝箱式發射架，卡車或拖車載運",
+   "src": "WP"
+  },
+  "missiles_per_launcher": {
+   "value": 6,
+   "src": "WP"
+  },
+  "battery_layout": {
+   "value": "一個射擊單位：發射架 ×3、雷達 ×1、射控中心 ×1、光電感測器 ×1",
+   "src": "WP"
+  },
+  "radar": {
+   "value": "AN/MPQ-64F1 Sentinel（120 km）",
+   "src": "WP"
+  },
+  "fire_control_radar": {
+   "value": "飛彈主動雷達尋標，發射後不需照射；MSP500 光電可被動追蹤",
+   "src": "WP"
+  },
+  "engage_count": {
+   "value": 72,
+   "src": "WP",
+   "note": "連網營級，媒體引述；搜尋或摘要取得，待核對原文"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NASAMS",
+    "網路搜尋：NASAMS 規格"
+   ]
+  },
+  "c2": {
+   "value": "Kongsberg 射控指揮中心（FDC）",
+   "src": "WP"
+  },
+  "integration": {
+   "value": "開放架構，可接北約指管與其他雷達、發射架",
+   "src": "WP"
+  },
+  "datalink": {
+   "value": "Link 16、Link 11、JREAP、ATDL-1",
+   "src": "WP"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NASAMS",
+    "網路搜尋：NASAMS 規格"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NASAMS",
+    "網路搜尋：NASAMS 規格"
+   ]
+  },
+  "mobility": {
+   "value": "輪式，可拆分空運",
+   "src": "WP"
+  },
+  "crew": {
+   "value": 2,
+   "src": "WP",
+   "note": "射控中心操作員"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NASAMS",
+    "網路搜尋：NASAMS 規格"
+   ]
+  },
+  "unit_cost": {
+   "value": "澳洲案 25 億澳元（2017 年，整案）",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "40",
+   "km",
+   "WP"
+  ],
+  [
+   "每架飛彈",
+   "6",
+   "枚",
+   "WP"
+  ],
+  [
+   "烏克蘭擊落",
+   "900+",
+   "目標",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "NASAMS 1",
+   "year": 1998,
+   "note": "挪威首批",
+   "src": "WP"
+  },
+  {
+   "name": "NASAMS 2",
+   "year": 2006,
+   "note": "加 Link 16",
+   "src": "WP"
+  },
+  {
+   "name": "NASAMS 3",
+   "year": 2019,
+   "note": "可發射 AIM-9X 與 AMRAAM-ER",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "保護首都與要點，專打巡弋飛彈與無人機。",
+   "src": "WP"
+  },
+  {
+   "text": "雷達、發射架分開放，被打掉一個不會全垮。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-11 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "2022-11-15 發射 10 枚命中 10 個目標",
+   "src": "WP"
+  },
+  {
+   "date": "2024-02-26",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "首次證實損失一具發射架",
+   "src": "WP"
+  },
+  {
+   "date": "2025-02",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "廠商統計累計擊落約 900 個目標，成功率 94%",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "Norwegian Air Force",
+   "zh": "挪威空軍",
+   "country": "NO",
+   "status": "active",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "US National Capital Region",
+   "zh": "美國首都防空",
+   "country": "US",
+   "status": "active",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Spanish Army",
+   "zh": "西班牙陸軍",
+   "country": "ES",
+   "status": "active",
+   "qty": 4,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Finnish Air Defence",
+   "zh": "芬蘭防空部隊",
+   "country": "FI",
+   "status": "active",
+   "qty": 8,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Netherlands Army",
+   "zh": "荷蘭皇家陸軍",
+   "country": "NL",
+   "status": "active",
+   "qty": 2,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Hungarian Defence Forces",
+   "zh": "匈牙利國防軍",
+   "country": "HU",
+   "status": "active",
+   "qty": 7,
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Indonesian Air Force",
+   "zh": "印尼空軍",
+   "country": "ID",
+   "status": "active",
+   "qty": 2,
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Australian Army",
+   "zh": "澳洲陸軍",
+   "country": "AU",
+   "status": "active",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Ukrainian Air Force",
+   "zh": "烏克蘭空軍",
+   "country": "UA",
+   "status": "active",
+   "note": "數量不公開",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Republic of China Air Force",
+   "zh": "中華民國空軍",
+   "country": "TW",
+   "status": "planned",
+   "qty": 3,
+   "note": "2024-10 核准 3 套與 123 枚 AMRAAM-ER；規劃再購 9 套",
+   "branch": "空軍",
+   "src": "TT"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "指管與整合",
+   "Kongsberg",
+   "WP"
+  ],
+  [
+   "飛彈與雷達",
+   "Raytheon",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：NASAMS",
+   "url": "https://en.wikipedia.org/wiki/NASAMS"
+  },
+  "TT": {
+   "type": "媒體",
+   "title": "Taipei Times：強化防空報告",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/02/23/2003852725"
+  }
+ },
+ "aliases": [
+  "nasams",
+  "amraam"
+ ]
+}

@@ -1,0 +1,257 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-400",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "S-400 凱旋",
+  "en": "S-400 Triumf"
+ },
+ "year": 2007,
+ "maker": "Almaz-Antey",
+ "countries": [
+  "RU",
+  "CN",
+  "TR",
+  "IN",
+  "BY",
+  "DZ"
+ ],
+ "summary": "俄國長程防空系統，同一個營可混裝四種飛彈，最遠宣稱 400 公里。土耳其買它導致被踢出 F-35 計畫；烏克蘭用無人機與飛彈擊毀過多套。",
+ "specs": {
+  "compat_missiles": {
+   "value": "40N6E、48N6DM、48N6E2、9M96E2、9M96E",
+   "src": "WP"
+  },
+  "range": {
+   "value": 400,
+   "src": "WP",
+   "note": "40N6E 宣稱值；48N6DM 240、9M96E2 120"
+  },
+  "min_range_km": {
+   "value": 2,
+   "src": "WP"
+  },
+  "ceiling_m": {
+   "value": 30000,
+   "src": "WP",
+   "note": "40N6E"
+  },
+  "launcher_vehicle": {
+   "value": "5P85TE2（拖車）／5P85SE2（輪車）",
+   "src": "WP"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "WP",
+   "note": "大型飛彈；每管可改裝 4 枚 9M96"
+  },
+  "battery_layout": {
+   "value": "一個營通常 8 具發射架、1 部射控雷達；30K6E 可指揮最多 8 個營、72 具發射架、384 枚飛彈",
+   "src": "WP"
+  },
+  "radar": {
+   "value": "91N6E 搜索；96L6E 全高度補盲（300 km）",
+   "src": "WP"
+  },
+  "fire_control_radar": {
+   "value": "92N6E（探測 340 km，追蹤 20 個目標）",
+   "src": "WP"
+  },
+  "engage_count": {
+   "value": 36,
+   "src": "WP",
+   "note": "整套系統同時接戰 36 個、導引 72 枚；搜尋或摘要取得，待核對原文"
+  },
+  "tracks": {
+   "value": "91N6E 最多約 300 條航跡",
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "c2": {
+   "value": "30K6E 管制系統、55K6E 指揮車",
+   "src": "WP"
+  },
+  "integration": {
+   "value": "可指揮 S-300PMU1／PMU2，與鎧甲系統分層",
+   "src": "APA",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-400 Triumf",
+    "網路搜尋：S-400 Triumf 規格"
+   ]
+  },
+  "reaction_time_s": {
+   "value": 10,
+   "src": "WP",
+   "text": "9–10"
+  },
+  "emplace_min": {
+   "value": 5,
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "mobility": {
+   "value": "輪式，公路 60 km/h",
+   "src": "WP"
+  },
+  "crew": {
+   "value": 5,
+   "src": "APA",
+   "note": "55K6E 指揮車操作員；搜尋或摘要取得，待核對原文"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-400 Triumf",
+    "網路搜尋：S-400 Triumf 規格"
+   ]
+  },
+  "unit_cost": {
+   "value": "俄軍每連約 5 億美元；外銷 10–12.5 億美元（2021 年）",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "最大射程",
+   "400",
+   "km",
+   "WP"
+  ],
+  [
+   "射高",
+   "30",
+   "km",
+   "WP"
+  ],
+  [
+   "飛彈種類",
+   "4+",
+   "種",
+   "WP"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在邊境或要地形成多層攔截圈，迫使對手遠距發射武器。",
+   "src": "WP"
+  },
+  {
+   "text": "需要鎧甲系統在旁邊掩護低空，否則容易被無人機與 ATACMS 打到。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2015-11 起",
+   "conflict": "敘利亞",
+   "who": "俄羅斯",
+   "result": "部署在赫梅明基地嚇阻",
+   "src": "WP"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "雙方說法不一；多套遭烏軍飛彈、無人機擊毀",
+   "src": "WP"
+  },
+  {
+   "date": "2025-05",
+   "conflict": "印巴衝突",
+   "who": "印度",
+   "result": "印度稱用來攔截巴基斯坦飛機與飛彈",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "Russian Aerospace Forces",
+   "zh": "俄羅斯航太軍",
+   "country": "RU",
+   "status": "active",
+   "branch": "航太軍",
+   "src": "WP"
+  },
+  {
+   "name": "PLA",
+   "zh": "中國人民解放軍",
+   "country": "CN",
+   "status": "active",
+   "qty": 6,
+   "note": "6 個連",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Turkish Air Force",
+   "zh": "土耳其空軍",
+   "country": "TR",
+   "status": "active",
+   "qty": 4,
+   "note": "4 個連，尚未接入北約系統",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Indian Air Force",
+   "zh": "印度空軍",
+   "country": "IN",
+   "status": "active",
+   "qty": 5,
+   "note": "採購 5 個中隊，陸續交付",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Belarusian Air Force",
+   "zh": "白俄羅斯空防軍",
+   "country": "BY",
+   "status": "active",
+   "note": "數量未列",
+   "branch": "空防軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "系統",
+   "Almaz-Antey",
+   "WP"
+  ],
+  [
+   "飛彈",
+   "Fakel 設計局",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：S-400 missile system",
+   "url": "https://en.wikipedia.org/wiki/S-400_missile_system"
+  },
+  "APA": {
+   "type": "分析",
+   "title": "Air Power Australia：S-400",
+   "url": "https://ausairpower.net/APA-S-400-Triumf.html"
+  }
+ },
+ "variants_note": "外銷型飛彈代號加 E；差別主要在配哪幾種飛彈。",
+ "aliases": [
+  "s400",
+  "triumf",
+  "sa-21"
+ ]
+}

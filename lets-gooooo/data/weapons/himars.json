@@ -1,0 +1,332 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "himars",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "mlrs",
+ "icon": "missile",
+ "name": {
+  "zh": "M142 海馬士多管火箭",
+  "en": "M142 HIMARS"
+ },
+ "year": 2005,
+ "maker": "Lockheed Martin",
+ "countries": [
+  "US",
+  "TW",
+  "PL",
+  "RO",
+  "SG",
+  "UA",
+  "AU",
+  "JO",
+  "AE",
+  "EE",
+  "LT",
+  "LV"
+ ],
+ "summary": "輪式精準火箭砲，一個發射箱裝 6 枚 GMLRS 或 1 枚 ATACMS。打完就跑，可用 C-130 空運；2022 年起在烏克蘭專打後方彈藥庫與橋梁，台灣也已接裝。",
+ "specs": {
+  "caliber_mm": {
+   "value": 227,
+   "src": "WP",
+   "note": "ATACMS 為 610 mm"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "src": "WP",
+   "searched": [
+    "Wikipedia：M142 HIMARS（火箭砲沒有砲管）",
+    "網路搜尋：HIMARS specifications"
+   ]
+  },
+  "base_range_km": {
+   "value": 92,
+   "src": "WP",
+   "text": "15–92",
+   "note": "GMLRS"
+  },
+  "ext_range": {
+   "value": "GMLRS-ER 150 km、ATACMS 300 km、PrSM 60–499 km",
+   "src": "WP"
+  },
+  "rate_of_fire": {
+   "value": 12,
+   "src": "WP",
+   "note": "6 枚約 30 秒射完，換算每分鐘；搜尋或摘要取得，待核對原文"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M142 HIMARS",
+    "網路搜尋：M142 HIMARS 規格"
+   ]
+  },
+  "ammo_type": {
+   "value": "單一戰鬥部或替代彈頭 GMLRS、ATACMS、PrSM",
+   "src": "WP"
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M142 HIMARS",
+    "網路搜尋：M142 HIMARS 規格"
+   ]
+  },
+  "loader": {
+   "value": "車上吊臂自行更換整個發射箱",
+   "src": "WP"
+  },
+  "ready_rounds": {
+   "value": 6,
+   "src": "WP",
+   "note": "GMLRS；ATACMS 1 枚、PrSM 2 枚"
+  },
+  "emplace_min": {
+   "value": 3,
+   "src": "WP",
+   "text": "3 分鐘內",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M142 HIMARS",
+    "網路搜尋：M142 HIMARS 規格"
+   ]
+  },
+  "mobility": {
+   "value": "6×6 FMTV 卡車底盤，C-130 可載",
+   "src": "WP"
+  },
+  "weight_t": {
+   "value": 16.25,
+   "src": "WP"
+  },
+  "length_m": {
+   "value": 6.94,
+   "src": "WP"
+  },
+  "crew": {
+   "value": 3,
+   "src": "WP"
+  },
+  "built_count": {
+   "value": 750,
+   "src": "WP",
+   "note": "2025-11"
+  },
+  "unit_cost": {
+   "value": "發射車 490 萬美元（2024 會計年度）",
+   "src": "WP"
+  },
+  "max_speed_kmh": {
+   "value": 94,
+   "src": "WP"
+  },
+  "road_range_km": {
+   "value": 480,
+   "src": "WP"
+  },
+  "compat_missiles": {
+   "value": "M30／M31 GMLRS、GMLRS-ER、ATACMS、PrSM",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "GMLRS 射程",
+   "92",
+   "km",
+   "WP"
+  ],
+  [
+   "齊射",
+   "6",
+   "枚",
+   "WP"
+  ],
+  [
+   "PrSM 射程",
+   "499",
+   "km",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M142",
+   "year": 2005,
+   "note": "裝甲駕駛室為後續量產標準",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "停車、齊射、離開，全程數分鐘，避開反砲兵火力。",
+   "src": "WP"
+  },
+  {
+   "text": "專打指揮所、彈藥庫、橋梁等固定高價目標。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2010",
+   "conflict": "阿富汗",
+   "who": "美國",
+   "result": "支援地面作戰",
+   "src": "WP"
+  },
+  {
+   "date": "2015 起",
+   "conflict": "伊拉克、敘利亞",
+   "who": "美國",
+   "result": "打擊伊斯蘭國",
+   "src": "WP"
+  },
+  {
+   "date": "2022-06 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "攻擊後方彈藥庫與橋梁；證實 4 輛被毀",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "US Army",
+   "zh": "美國陸軍",
+   "country": "US",
+   "status": "active",
+   "qty": 368,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Republic of China Army",
+   "zh": "中華民國陸軍",
+   "country": "TW",
+   "status": "active",
+   "qty": 11,
+   "note": "首批 11 輛；第二批 18 輛 2026 年交付中，2025-12 另核准 82 輛",
+   "branch": "陸軍",
+   "src": "DM"
+  },
+  {
+   "name": "Polish Land Forces",
+   "zh": "波蘭陸軍",
+   "country": "PL",
+   "status": "active",
+   "qty": 20,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Romanian Land Forces",
+   "zh": "羅馬尼亞陸軍",
+   "country": "RO",
+   "status": "active",
+   "qty": 54,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Singapore Army",
+   "zh": "新加坡陸軍",
+   "country": "SG",
+   "status": "active",
+   "qty": 24,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Ukrainian Ground Forces",
+   "zh": "烏克蘭陸軍",
+   "country": "UA",
+   "status": "active",
+   "qty": 36,
+   "note": "含已損失 4 輛",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Australian Army",
+   "zh": "澳洲陸軍",
+   "country": "AU",
+   "status": "active",
+   "qty": 8,
+   "note": "陸續交機",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Jordanian Army",
+   "zh": "約旦陸軍",
+   "country": "JO",
+   "status": "active",
+   "qty": 12,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "UAE Land Forces",
+   "zh": "阿聯陸軍",
+   "country": "AE",
+   "status": "active",
+   "qty": 32,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Estonian Land Forces",
+   "zh": "愛沙尼亞陸軍",
+   "country": "EE",
+   "status": "active",
+   "qty": 6,
+   "branch": "陸軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "發射系統",
+   "Lockheed Martin",
+   "WP"
+  ],
+  [
+   "底盤",
+   "BAE Systems、Oshkosh",
+   "WP"
+  ],
+  [
+   "發動機",
+   "Caterpillar",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：M142 HIMARS",
+   "url": "https://en.wikipedia.org/wiki/M142_HIMARS"
+  },
+  "DM": {
+   "type": "智庫",
+   "title": "Taiwan Security Monitor：對台軍售積壓",
+   "url": "https://tsm.schar.gmu.edu/taiwan-arms-sale-backlog-may-2026-update/"
+  }
+ },
+ "variants_note": "構型大致相同，差別在射控升級與可用彈種。",
+ "aliases": [
+  "himars",
+  "海馬士"
+ ],
+ "count": 750,
+ "count_src": "WP"
+}

@@ -1,6 +1,255 @@
 {
  "battles": [
   {
+   "id": "latakia-1973",
+   "title": {
+    "zh": "拉塔基亞海戰",
+    "en": "Battle of Latakia"
+   },
+   "date": "1973-10-07",
+   "date_label": "1973 年 10 月 7 日深夜",
+   "war": {
+    "id": "yom-kippur-war",
+    "zh": "贖罪日戰爭",
+    "en": "Yom Kippur War"
+   },
+   "location": {
+    "lat": 35.521,
+    "lng": 35.726,
+    "name": "敘利亞 · 拉塔基亞外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列",
+     "countries": [
+      "IL"
+     ]
+    },
+    "b": {
+     "zh": "敘利亞",
+     "countries": [
+      "SY"
+     ]
+    }
+   },
+   "domain": "海戰 · 飛彈快艇",
+   "summary": "5 艘以色列飛彈快艇夜襲敘利亞拉塔基亞港外。敘軍先發射射程較遠的冥河飛彈，全被箔條與電子干擾引開；以軍逼近後用天使飛彈反擊，擊沉 5 艘艦艇，自己沒有損失。",
+   "result": "敘利亞海軍退回港內，以色列取得沿海制海權",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "8–12",
+     "label": "冥河發射 · 0 命中",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "5",
+     "label": "天使（最後交戰）",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "5",
+     "label": "敘軍艦艇沉沒",
+     "side": "hit"
+    },
+    {
+     "icon": "chaff",
+     "value": "全數",
+     "label": "來襲飛彈被引開",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "以軍損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "mk75",
+    "saar3-class",
+    "osa-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T06:00:00Z"
+  },
+  {
+   "id": "opera-1981",
+   "title": {
+    "zh": "歌劇院行動 · 空襲奧西拉克反應爐",
+    "en": "Operation Opera"
+   },
+   "date": "1981-06-07",
+   "date_label": "1981 年 6 月 7 日",
+   "war": {
+    "id": "israel-iraq-1981",
+    "zh": "以色列空襲伊拉克核設施",
+    "en": "Israeli strike on Osirak"
+   },
+   "location": {
+    "lat": 33.2033,
+    "lng": 44.5186,
+    "name": "伊拉克 · 圖韋塔核研究中心"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列",
+     "countries": [
+      "IL"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "空襲 · 長程打擊",
+   "summary": "以色列 8 架 F-16A 在 6 架 F-15A 掩護下，低空飛越沙烏地阿拉伯與伊拉克約 1,000 公里，用 16 枚無導引的 2,000 磅炸彈摧毀巴格達東南方的奧西拉克反應爐，全數返航。",
+   "result": "反應爐在裝填燃料前被毀，以軍沒有損失",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "8",
+     "label": "F-16A 攻擊",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "6",
+     "label": "F-15A 護航",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "16",
+     "label": "Mk 84 投下",
+     "side": "hit"
+    },
+    {
+     "icon": "cannon",
+     "value": "80 秒",
+     "label": "第一枚到最後一枚",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "以軍損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "f-16c",
+    "f-15"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T06:00:00Z"
+  },
+  {
+   "id": "belgrano-1982",
+   "title": {
+    "zh": "貝爾格拉諾將軍號擊沉戰",
+    "en": "Sinking of ARA General Belgrano"
+   },
+   "date": "1982-05-02",
+   "date_label": "1982 年 5 月 2 日",
+   "war": {
+    "id": "falklands-war",
+    "zh": "福克蘭戰爭",
+    "en": "Falklands War"
+   },
+   "location": {
+    "lat": -55.4,
+    "lng": -61.533,
+    "name": "南大西洋 · 福克蘭群島西南"
+   },
+   "sides": {
+    "a": {
+     "zh": "阿根廷",
+     "countries": [
+      "AR"
+     ]
+    },
+    "b": {
+     "zh": "英國",
+     "countries": [
+      "GB"
+     ]
+    }
+   },
+   "domain": "海戰 · 潛艦",
+   "summary": "英國核動力攻擊潛艦征服者號跟蹤阿根廷巡洋艦貝爾格拉諾將軍號，在全面禁區外以三枚二戰型直航魚雷攻擊，兩枚命中。巡洋艦當天沉沒，323 人死亡。",
+   "result": "貝爾格拉諾將軍號沉沒，阿根廷水面艦隊之後退回近岸",
+   "tiles": [
+    {
+     "icon": "tor",
+     "value": "3",
+     "label": "Mk 8 魚雷發射",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "2",
+     "label": "命中",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "巡洋艦沉沒",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "323",
+     "label": "阿方死亡",
+     "side": "a"
+    },
+    {
+     "icon": "gun",
+     "value": "1,400",
+     "label": "發射距離 碼",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "ara-general-belgrano",
+    "sea-cat",
+    "exocet",
+    "churchill"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T06:00:00Z"
+  },
+  {
    "id": "sheffield-1982",
    "title": {
     "zh": "謝菲爾德號擊沉戰",
@@ -117,6 +366,178 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T00:00:00Z"
+  },
+  {
+   "id": "praying-mantis-1988",
+   "title": {
+    "zh": "螳螂行動",
+    "en": "Operation Praying Mantis"
+   },
+   "date": "1988-04-18",
+   "date_label": "1988 年 4 月 18 日",
+   "war": {
+    "id": "iran-iraq-war",
+    "zh": "兩伊戰爭 · 油輪戰",
+    "en": "Iran–Iraq War (Tanker War)"
+   },
+   "location": {
+    "lat": 26.42,
+    "lng": 56.02,
+    "name": "波斯灣 · 荷姆茲海峽西側"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊朗",
+     "countries": [
+      "IR"
+     ]
+    }
+   },
+   "domain": "海空聯合 · 反艦",
+   "summary": "美國海軍為報復巡防艦羅伯茲號觸雷，攻擊伊朗兩座武裝油氣平台，隨後與出海的伊朗艦艇交戰。飛彈艇喬尚號與巡防艦沙漢德號沉沒，沙巴蘭號重創。",
+   "result": "伊朗海軍一天內失去主要水面兵力的一部分，美軍隨後停止攻擊",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "2",
+     "label": "伊朗艦艇沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "巡防艦重創",
+     "side": "hit"
+    },
+    {
+     "icon": "tank",
+     "value": "2",
+     "label": "油氣平台摧毀",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "56",
+     "label": "伊朗方面死亡",
+     "side": "b"
+    },
+    {
+     "icon": "heli",
+     "value": "2",
+     "label": "美軍死亡（AH-1T 墜海）",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "harpoon",
+    "a-6e",
+    "sm1",
+    "sm2er",
+    "mk45",
+    "mk75",
+    "alvand-class",
+    "mk8-45in",
+    "spruance"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T06:00:00Z"
+  },
+  {
+   "id": "73-easting-1991",
+   "title": {
+    "zh": "東距 73 之戰",
+    "en": "Battle of 73 Easting"
+   },
+   "date": "1991-02-26",
+   "date_label": "1991 年 2 月 26 日",
+   "war": {
+    "id": "gulf-war",
+    "zh": "波斯灣戰爭",
+    "en": "Gulf War"
+   },
+   "location": {
+    "lat": 29.845,
+    "lng": 46.791,
+    "name": "伊拉克東南部沙漠"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "陸戰 · 裝甲",
+   "summary": "美軍第 2 裝甲騎兵團在沙塵暴中撞上伊拉克共和衛隊的塔瓦卡納師。老鷹連以 9 輛 M1A1 與 12 輛布雷德利帶頭越過稜線，約 23 分鐘內擊毀守軍一個戰車連、預備隊與大量車輛，本身沒有人員傷亡。",
+   "result": "塔瓦卡納師的防線被突破，第 1 步兵師隨後超越接替攻擊",
+   "tiles": [
+    {
+     "icon": "tank",
+     "value": "9",
+     "label": "M1A1 戰車",
+     "side": "a"
+    },
+    {
+     "icon": "tank",
+     "value": "12",
+     "label": "M3 布雷德利",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "28+",
+     "label": "伊軍戰車被毀（老鷹連）",
+     "side": "b"
+    },
+    {
+     "icon": "gun",
+     "value": "23 分",
+     "label": "主要交戰時間",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "0",
+     "label": "老鷹連傷亡",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "m1a2-sepv3",
+    "m2-bradley",
+    "t-72"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T06:00:00Z"
   }
  ]
 }

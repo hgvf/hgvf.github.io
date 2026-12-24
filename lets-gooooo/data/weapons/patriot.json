@@ -1,0 +1,319 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "patriot",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "愛國者防空系統",
+  "en": "MIM-104 Patriot"
+ },
+ "year": 1984,
+ "maker": "Raytheon（系統）、Lockheed Martin（PAC-3）",
+ "countries": [
+  "US",
+  "DE",
+  "GR",
+  "IL",
+  "JP",
+  "KW",
+  "NL",
+  "PL",
+  "QA",
+  "RO",
+  "SA",
+  "ES",
+  "SE",
+  "KR",
+  "TW",
+  "AE",
+  "UA",
+  "JO"
+ ],
+ "summary": "美軍長程防空系統，用同一部相位陣列雷達搜索、追蹤與導引。PAC-2 打飛機，PAC-3 直接撞擊彈道飛彈；2023 年在基輔擊落極音速匕首飛彈。",
+ "specs": {
+  "compat_missiles": {
+   "value": "PAC-2／GEM-T、PAC-3 CRI、PAC-3 MSE",
+   "src": "WP"
+  },
+  "range": {
+   "value": 160,
+   "src": "WP",
+   "note": "PAC-2 對飛機；PAC-3 對彈道飛彈短得多"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MIM-104 Patriot",
+    "Lockheed Martin PAC-3 資料與網路搜尋"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MIM-104 Patriot",
+    "Lockheed Martin PAC-3 資料與網路搜尋"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "M901／M902／M903 發射架，M860 半拖車，HEMTT 牽引",
+   "src": "WP"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "WP",
+   "text": "4 或 16",
+   "note": "PAC-2 為 4 枚、PAC-3 CRI 16 枚、MSE 12 枚"
+  },
+  "battery_layout": {
+   "value": "雷達 ×1、交戰管制站 ×1、發電車、天線車、發射架最多 8 具；營級由資訊協調中心指揮",
+   "src": "WP"
+  },
+  "radar": {
+   "value": "AN/MPQ-53／65／65A 相位陣列",
+   "src": "WP"
+  },
+  "fire_control_radar": {
+   "value": "與搜索雷達同一部；新型 LTAMDS 將取代",
+   "src": "WP"
+  },
+  "engage_count": {
+   "value": 9,
+   "src": "RT",
+   "note": "同時導引的飛彈數"
+  },
+  "tracks": {
+   "value": "最多 100 個",
+   "src": "RT"
+  },
+  "c2": {
+   "value": "AN/MSQ-104／132 交戰管制站；營級 ICC；美軍正換 IBCS",
+   "src": "WP"
+  },
+  "integration": {
+   "value": "可接 THAAD、IBCS 與各國指管網",
+   "src": "WP"
+  },
+  "datalink": {
+   "value": "JTIDS／MIDS（Link 16）",
+   "src": "WP"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MIM-104 Patriot",
+    "Lockheed Martin PAC-3 資料與網路搜尋"
+   ]
+  },
+  "emplace_min": {
+   "value": 60,
+   "src": "WP",
+   "text": "1 小時內"
+  },
+  "mobility": {
+   "value": "公路機動，發射前須停放整平",
+   "src": "WP"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MIM-104 Patriot",
+    "Lockheed Martin PAC-3 資料與網路搜尋"
+   ]
+  },
+  "built_count": {
+   "value": 1106,
+   "src": "WP",
+   "note": "美軍發射架；另外銷 250 具以上"
+  },
+  "unit_cost": {
+   "value": "一個連約 10.9 億美元（含飛彈）",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "160",
+   "km",
+   "WP"
+  ],
+  [
+   "PAC-3 CRI 裝載",
+   "16",
+   "枚/架",
+   "WP"
+  ],
+  [
+   "使用國",
+   "19",
+   "國",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "PAC-1",
+   "year": 1988,
+   "note": "加反彈道飛彈軟體",
+   "src": "WP"
+  },
+  {
+   "name": "PAC-2",
+   "year": 1990,
+   "note": "改良彈頭與引信（年份待核對）",
+   "src": "WP"
+  },
+  {
+   "name": "PAC-3 CRI",
+   "year": 2001,
+   "note": "撞擊殺傷小型飛彈（年份待核對）",
+   "src": "WP"
+  },
+  {
+   "name": "PAC-3 MSE",
+   "year": 2016,
+   "note": "加大火箭馬達與彈翼",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "保護機場、首都等要點，PAC-3 打彈道飛彈、PAC-2 打飛機與巡弋飛彈。",
+   "src": "WP"
+  },
+  {
+   "text": "雷達只看前方扇區，常要幾個連互相掩護側背。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-01-18",
+   "conflict": "沙漠風暴",
+   "who": "美國",
+   "result": "首次實戰攔截（成效戰後有爭議）",
+   "src": "WP"
+  },
+  {
+   "date": "1991-02-25",
+   "conflict": "沙漠風暴：達蘭",
+   "who": "美國",
+   "result": "軟體計時誤差沒攔到飛毛腿，28 名美軍陣亡",
+   "src": "WP"
+  },
+  {
+   "date": "2003",
+   "conflict": "伊拉克戰爭",
+   "who": "美國",
+   "result": "攔截戰術彈道飛彈；3 次誤擊友軍事件",
+   "src": "WP"
+  },
+  {
+   "date": "2014-08",
+   "conflict": "以色列",
+   "who": "以色列",
+   "result": "擊落哈瑪斯無人機",
+   "src": "WP"
+  },
+  {
+   "date": "2015 起",
+   "conflict": "葉門戰爭",
+   "who": "沙烏地阿拉伯",
+   "result": "攔截胡塞彈道飛彈",
+   "src": "WP"
+  },
+  {
+   "date": "2023-05-04",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "在基輔上空擊落 Kh-47M2 匕首",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "US Army Air Defense Artillery",
+   "zh": "美國陸軍防空砲兵",
+   "country": "US",
+   "status": "active",
+   "qty": 483,
+   "note": "發射架數（2010 年）",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Republic of China Air Force Air Defense",
+   "zh": "中華民國空軍防空部隊",
+   "country": "TW",
+   "status": "active",
+   "note": "PAC-3 與 PAC-2；數量未列",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Ukrainian Air Force",
+   "zh": "烏克蘭空軍",
+   "country": "UA",
+   "status": "active",
+   "note": "美、德、荷等國提供，數量變動",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Japan Air Self-Defense Force",
+   "zh": "日本航空自衛隊",
+   "country": "JP",
+   "status": "active",
+   "note": "授權生產；數量未列",
+   "branch": "航空自衛隊",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "系統與雷達",
+   "Raytheon",
+   "WP"
+  ],
+  [
+   "PAC-3 飛彈",
+   "Lockheed Martin",
+   "WP"
+  ],
+  [
+   "PAC-3 尋標器",
+   "Boeing",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：MIM-104 Patriot",
+   "url": "https://en.wikipedia.org/wiki/MIM-104_Patriot"
+  },
+  "RT": {
+   "type": "資料庫",
+   "title": "Radartutorial：AN/MPQ-53",
+   "url": "https://www.radartutorial.eu/19.kartei/06.missile/karte003.en.html"
+  },
+  "LM": {
+   "type": "官方",
+   "title": "Lockheed Martin：PAC-3 MSE",
+   "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/mfc/pc/meads/mfc-pac-3-mse-pc.pdf"
+  }
+ },
+ "aliases": [
+  "pac-3",
+  "pac-2",
+  "愛國者"
+ ],
+ "count": 1106,
+ "count_src": "WP"
+}

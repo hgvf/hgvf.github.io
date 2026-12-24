@@ -1,0 +1,393 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "soryu-class",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssp",
+ "icon": "ship",
+ "name": {
+  "zh": "蒼龍級潛艦",
+  "en": "Sōryū-class submarine"
+ },
+ "year": 2009,
+ "maker": "三菱重工、川崎重工",
+ "countries": [
+  "JP"
+ ],
+ "summary": "日本第一種 AIP 潛艦，共 12 艘。前 10 艘用瑞典授權的史特林引擎延長潛航；最後兩艘拿掉 AIP，改成全世界最早服役的鋰離子電池潛艦。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 2900,
+   "src": "WP",
+   "note": "標準"
+  },
+  "displacement_sub_t": {
+   "value": 4200,
+   "src": "WP"
+  },
+  "length_ship_m": {
+   "value": 84,
+   "src": "WP"
+  },
+  "beam_m": {
+   "value": 9.1,
+   "src": "WP"
+  },
+  "speed_ship_kn": {
+   "value": 13,
+   "src": "WP"
+  },
+  "speed_sub_kn": {
+   "value": 20,
+   "src": "WP"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sōryū-class submarine",
+    "網路搜尋：Sōryū-class submarine 規格"
+   ]
+  },
+  "range_nm": {
+   "value": 6100,
+   "src": "WP",
+   "note": "AIP，6.5 節"
+  },
+  "submerged_range_nm": {
+   "value": 6100,
+   "src": "WP",
+   "note": "AIP，6.5 節"
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sōryū-class submarine",
+    "網路搜尋：Sōryū-class submarine 規格"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sōryū-class submarine",
+    "網路搜尋：Sōryū-class submarine 規格"
+   ]
+  },
+  "crew": {
+   "value": 65,
+   "src": "WP"
+  },
+  "drive_type": {
+   "value": "柴電 ＋ AIP（史特林）；11、12 號艦為純鋰離子電池",
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "Kawasaki 12V25/25SB 柴油機 ×2（水面 3,900 馬力）；主馬達水下 8,000 馬力，單軸",
+   "src": "WP"
+  },
+  "how_it_works": {
+   "value": "史特林引擎用艦上液態氧燒柴油，從外部加熱封閉氣體推動活塞發電，慢速潛航時不必升呼吸管。鋰離子型則靠大容量電池，充電更快、高速更持久。",
+   "src": "WP"
+  },
+  "quieting": {
+   "value": "X 型艉舵；船體沿用親潮級水滴與葉捲混合外形",
+   "src": "WP"
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sōryū-class submarine",
+    "網路搜尋：Sōryū-class submarine 規格"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sōryū-class submarine",
+    "網路搜尋：Sōryū-class submarine 規格"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sōryū-class submarine",
+    "網路搜尋：Sōryū-class submarine 規格"
+   ]
+  },
+  "sensors": {
+   "value": "ZPS-6F 導航與對海雷達",
+   "src": "WP"
+  },
+  "sonar_suite": {
+   "value": "ZQQ-7 整合聲納（艦艏、側面、拖曳陣列）；後期艦 ZQQ-7B",
+   "src": "WP"
+  },
+  "ew_suite": {
+   "value": "ZLR-3-6 電子支援；3 吋水下誘餌發射器 ×2",
+   "src": "WP"
+  },
+  "tubes": {
+   "value": "HU-606 533 mm ×6",
+   "src": "WP"
+  },
+  "armament": {
+   "value": "89 式魚雷、潛射魚叉、水雷，備彈 30 枚",
+   "src": "WP"
+  },
+  "built_count": {
+   "value": 12,
+   "src": "WP"
+  },
+  "unit_cost": {
+   "value": "約 5.4 億美元（6 號艦）",
+   "src": "WP"
+  },
+  "aip": {
+   "value": "Kawasaki Kockums V4-275R 史特林引擎 ×4（1–10 號艦）",
+   "src": "WP"
+  },
+  "battery": {
+   "value": "1–10 號艦鉛酸；11、12 號艦鋰離子",
+   "src": "WP"
+  },
+  "recharge": {
+   "value": "升呼吸管開柴油機充電；1–10 號艦可用史特林引擎低速補電",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "水下排水量",
+   "4,200",
+   "噸",
+   "WP"
+  ],
+  [
+   "備彈",
+   "30",
+   "枚",
+   "WP"
+  ],
+  [
+   "建造",
+   "12",
+   "艘",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIP 型",
+   "year": 2009,
+   "note": "1–10 號艦，史特林引擎",
+   "src": "WP"
+  },
+  {
+   "name": "鋰離子電池型",
+   "year": 2020,
+   "note": "凰龍、鬥龍，取消 AIP",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "在宗谷、津輕、對馬等海峽與西南諸島附近長時間埋伏監視。",
+   "src": "WP"
+  },
+  {
+   "text": "慢速時用 AIP，發現目標後改用電池衝刺佔位。",
+   "src": "WP"
+  }
+ ],
+ "combat": [],
+ "ships": [
+  {
+   "name": "JS Sōryū",
+   "zh": "蒼龍號",
+   "pennant": "SS-501",
+   "country": "JP",
+   "builder": "三菱重工神戶",
+   "laid_down": "2005-03-31",
+   "launched": "2007-12-05",
+   "commissioned": "2009-03-30",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Unryū",
+   "zh": "雲龍號",
+   "pennant": "SS-502",
+   "country": "JP",
+   "builder": "川崎重工神戶",
+   "laid_down": "2006-03-31",
+   "launched": "2008-10-15",
+   "commissioned": "2010-03-25",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Hakuryū",
+   "zh": "白龍號",
+   "pennant": "SS-503",
+   "country": "JP",
+   "builder": "三菱重工神戶",
+   "laid_down": "2007-02-06",
+   "launched": "2009-10-16",
+   "commissioned": "2011-03-14",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Kenryū",
+   "zh": "劍龍號",
+   "pennant": "SS-504",
+   "country": "JP",
+   "builder": "川崎重工神戶",
+   "laid_down": "2008-03-31",
+   "launched": "2010-11-15",
+   "commissioned": "2012-03-16",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Zuiryū",
+   "zh": "瑞龍號",
+   "pennant": "SS-505",
+   "country": "JP",
+   "builder": "三菱重工神戶",
+   "laid_down": "2009-03-16",
+   "launched": "2011-10-20",
+   "commissioned": "2013-03-06",
+   "status": "active",
+   "homeport": "橫須賀",
+   "src": "WP"
+  },
+  {
+   "name": "JS Kokuryū",
+   "zh": "黑龍號",
+   "pennant": "SS-506",
+   "country": "JP",
+   "builder": "川崎重工神戶",
+   "laid_down": "2011-01-21",
+   "launched": "2013-10-31",
+   "commissioned": "2015-03-09",
+   "status": "active",
+   "homeport": "橫須賀",
+   "src": "WP"
+  },
+  {
+   "name": "JS Jinryū",
+   "zh": "仁龍號",
+   "pennant": "SS-507",
+   "country": "JP",
+   "builder": "三菱重工神戶",
+   "laid_down": "2012-02-14",
+   "launched": "2014-10-08",
+   "commissioned": "2016-03-07",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Sekiryū",
+   "zh": "赤龍號",
+   "pennant": "SS-508",
+   "country": "JP",
+   "builder": "川崎重工神戶",
+   "laid_down": "2013-03-15",
+   "launched": "2015-11-02",
+   "commissioned": "2017-03-13",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Seiryū",
+   "zh": "清龍號",
+   "pennant": "SS-509",
+   "country": "JP",
+   "builder": "三菱重工神戶",
+   "laid_down": "2013-10-22",
+   "launched": "2016-10-12",
+   "commissioned": "2018-03-12",
+   "status": "active",
+   "homeport": "橫須賀",
+   "src": "WP"
+  },
+  {
+   "name": "JS Shōryū",
+   "zh": "翔龍號",
+   "pennant": "SS-510",
+   "country": "JP",
+   "builder": "川崎重工神戶",
+   "laid_down": "2015-01-28",
+   "launched": "2017-11-06",
+   "commissioned": "2019-03-18",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Ōryū",
+   "zh": "凰龍號",
+   "pennant": "SS-511",
+   "country": "JP",
+   "builder": "三菱重工神戶",
+   "laid_down": "2015-11-16",
+   "launched": "2018-10-04",
+   "commissioned": "2020-03-05",
+   "status": "active",
+   "homeport": "吳",
+   "src": "WP"
+  },
+  {
+   "name": "JS Tōryū",
+   "zh": "鬥龍號",
+   "pennant": "SS-512",
+   "country": "JP",
+   "builder": "川崎重工神戶",
+   "laid_down": "2017-01-27",
+   "launched": "2019-11-06",
+   "commissioned": "2021-03-24",
+   "status": "active",
+   "homeport": "橫須賀",
+   "src": "WP"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "suppliers": [
+  [
+   "造艦",
+   "三菱重工",
+   "WP"
+  ],
+  [
+   "造艦",
+   "川崎重工",
+   "WP"
+  ],
+  [
+   "史特林引擎",
+   "Kockums（川崎授權生產）",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：Sōryū-class submarine",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Dry%C5%AB-class_submarine"
+  }
+ },
+ "combat_note": "沒有實戰紀錄。蒼龍號 2021 年 2 月上浮時與商船擦撞。",
+ "aliases": [
+  "soryu",
+  "蒼龍"
+ ]
+}

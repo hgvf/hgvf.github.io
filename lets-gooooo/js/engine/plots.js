@@ -1,5 +1,5 @@
 // plots.js — the four SVG views: map (全域圖), tac (戰術俯視), prof (側視剖面), hit (命中特寫).
-import { col, at, trail, proj, heading, pts, bubble, fire, lerp, clamp, phase, fixedPos, orbitAt, unitPos, KY, NM, RAD } from './core.js';
+import { col, at, trail, proj, heading, pts, bubble, fire, lerp, clamp, phase, fixedPos, orbitAt, unitPos, headingOf, KY, NM, RAD } from './core.js';
 import { PATH, DRAW, GENERIC, shipPath, shipDeco, shipLen } from './drawings.js';
 import { artFile } from '../art.js';
 
@@ -50,7 +50,7 @@ export function geoView(B, key, svg, S) {
 
   function fixedUnit(id, u, t) {
     const p = fixedPos(u, t), [x, y] = P.p(p[0], p[1]); if (!inside(x, y)) return '';
-    const hit = u.hit != null && t >= u.hit, gone = u.sunk != null && t >= u.sunk, c = hit ? 'var(--hit)' : col(u.side), rot = (u.heading ?? 90) - 90;
+    const hit = u.hit != null && t >= u.hit, gone = u.sunk != null && t >= u.sunk, c = hit ? 'var(--hit)' : col(u.side), rot = headingOf(u, t) - 90;
     if (u.kind === 'ship') {
       const L = tac ? shipLen(u) : { CV: 8, FF: 5, PC: 4 }[u.size] || 6;
       let r = g(id, x, y, rot, tac ? L : 8, `<path d="${shipPath(u.size, L)}" fill="${c}"${tac ? ' stroke="var(--card)" stroke-width="1.2"' : ''}/>${tac ? shipDeco(u.size, L) : ''}`);
@@ -58,8 +58,8 @@ export function geoView(B, key, svg, S) {
       if (tac) r += T(x + L + 6, y + 4, u.label || u.short || u.zh, { size: u.star ? 14 : 12, w: u.star ? 800 : 600, c });
       return r + (tac && hit && !gone ? `<g transform="translate(${x} ${y - 8})">${fire()}</g>` : '');
     }
-    const k = tac ? 1.3 : .8;
-    return g(id, x, y, u.kind === 'sub' ? rot : 0, 14, `<path d="${PATH[u.kind] || PATH.base}" transform="scale(${k})" fill="${c}" stroke="var(--card)" stroke-width="1"/>`) + (tac || u.label_map ? T(x + 14, y + 4, tac ? u.label || u.short || u.zh : u.label_map, { w: 600, c }) : '');
+    const k = tac ? 1.3 : .8, turns = u.kind === 'sub' || u.heading != null || u.headings;
+    return (gone ? '<g opacity=".4">' : '') + g(id, x, y, turns ? rot : 0, 14, `<path d="${PATH[u.kind] || PATH.base}" transform="scale(${k})" fill="${c}" stroke="var(--card)" stroke-width="1"/>`) + (gone ? '</g>' : '') + (tac && hit && !gone ? `<g transform="translate(${x} ${y - 6})">${fire()}</g>` : '') + (tac || u.label_map ? T(x + 14, y + 4, tac ? u.label || u.short || u.zh : u.label_map, { w: 600, c }) : '');
   }
   function mover(id, u, t) {
     const msl = u.kind === 'msl', c = msl ? 'var(--hit)' : col(u.side), tr = u.trail || {}; let s = '';
@@ -81,16 +81,19 @@ export function geoView(B, key, svg, S) {
 }
 
 export function profView(B, svg, S) {
-  const V = B.views.prof, R = V.range_nm, M = V.alt_max, ref = fixedPos(B.units[V.ref], B.time.start), KX = 111.32 * Math.cos(ref[1] * RAD);
-  const X = d => 940 - d / R * 880, Y = a => 470 - Math.sqrt(Math.max(0, a) / M) * 420, dist = c => Math.hypot((c[0] - ref[0]) * KX, (c[1] - ref[1]) * KY) / NM;
+  const V = B.views.prof, R = V.range_nm, M = V.alt_max;
+  let ref = fixedPos(B.units[V.ref], B.time.start); const KX = 111.32 * Math.cos(ref[1] * RAD);   // distances are from where the reference unit is at that moment
+  const X = d => 940 - d / R * 880, D = V.depth_max || 0, Y0 = D ? 230 : 470, Y = a => a < 0 && D ? Y0 + Math.min(1, -a / D) * 235 : Y0 - Math.sqrt(Math.max(0, a) / M) * (Y0 - 50), U1 = V.unit === 'km' ? 1 : NM, un = V.unit === 'km' ? 'km' : 'nm', dist = c => Math.hypot((c[0] - ref[0]) * KX, (c[1] - ref[1]) * KY) / U1;
   const hf = Math.sqrt((V.antenna_m || 25) / .3048), u = B.units[V.ref], shipLike = ['ship', 'sub'].includes(u.kind);
   svg.setAttribute('viewBox', '0 0 1000 520');
   const poly = []; for (let d = 0; d <= R; d += R / 120) { const f = d / 1.23 - hf; poly.push([X(d), Y(Math.min(M, f <= 0 ? 0 : f * f * .3048))]); }
   const pl = poly.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
   let s = '<rect width="1000" height="520" fill="var(--card)"/>';
-  if (!V.no_horizon) s += `<polygon points="${pl} ${X(R)},470 ${X(0)},470" fill="${col(u.side)}" opacity=".09"/><polyline points="${pl}" fill="none" stroke="${col(u.side)}" stroke-width="1.6" stroke-dasharray="6 4"/>${T(X(R * .87), Y(M * .027), V.horizon_text || '雷達水平線以下', { size: 13, c: col(u.side) })}${T(X(R * .87), Y(M * .027) + 16, V.horizon_note || '', { size: 11, w: 400 })}`;
+  if (!V.no_horizon) s += `<polygon points="${pl} ${X(R)},${Y0} ${X(0)},${Y0}" fill="${col(u.side)}" opacity=".09"/><polyline points="${pl}" fill="none" stroke="${col(u.side)}" stroke-width="1.6" stroke-dasharray="6 4"/>${T(X(R * .87), Y(M * .027), V.horizon_text || '雷達水平線以下', { size: 13, c: col(u.side) })}${T(X(R * .87), Y(M * .027) + 16, V.horizon_note || '', { size: 11, w: 400 })}`;
+  if (D) s += `<rect x="60" y="${Y0}" width="880" height="${470 - Y0}" fill="var(--sea)" opacity=".7"/>`;
   for (const o of V.overlays || []) {
     const c = col(o.side);
+    if (o.k === 'terrain') s += `<polygon points="${o.pts.map(q => `${X(q[0]).toFixed(1)},${Y(q[1]).toFixed(1)}`).join(' ')} ${X(o.pts.at(-1)[0])},${Y0} ${X(o.pts[0][0])},${Y0}" fill="var(--land)" stroke="var(--landl)" stroke-width="1.6"/>${o.text ? T(X(o.at?.[0] ?? o.pts[0][0]), Y(o.at?.[1] ?? 0) - 8, o.text, { a: 'middle', size: 12 }) : ''}`;
     if (o.k === 'fog') s += `<rect x="60" y="${Y(o.alt[1])}" width="880" height="${Y(o.alt[0]) - Y(o.alt[1])}" fill="#9a8f80" opacity=".25"/><line x1="60" x2="940" y1="${Y(o.alt[0])}" y2="${Y(o.alt[0])}" stroke="var(--mut)" stroke-dasharray="4 4"/>${T(66, Y(o.alt[0]) - 6, o.text, { w: 400 })}`;
     if (o.k === 'range') s += `<rect x="${X(o.d[1])}" y="${Y(o.alt) - 4}" width="${X(o.d[0]) - X(o.d[1])}" height="10" rx="5" fill="${c}" opacity=".25"/>${T((X(o.d[0]) + X(o.d[1])) / 2, Y(o.alt) + 22 > 468 ? Y(o.alt) - 12 : Y(o.alt) + 22, o.text, { c, a: 'middle' })}`;
     if (o.k === 'top') s += `<line x1="${X(o.d[1])}" x2="${X(o.d[0])}" y1="44" y2="44" stroke="${c}" stroke-width="6" opacity=".35" stroke-linecap="round"/>${T((X(o.d[0]) + X(o.d[1])) / 2, 36, o.text, { c, a: 'middle', w: 400 })}`;
@@ -98,30 +101,33 @@ export function profView(B, svg, S) {
     if (o.k === 'alt') s += `<line x1="${X(o.d) - 8}" x2="${X(o.d) + 8}" y1="${Y(o.alt)}" y2="${Y(o.alt)}" stroke="${c}" stroke-width="2"/>${T(X(o.d) + 12, Y(o.alt) + 4, o.text, { size: 11, c, w: 400 })}`;
   }
   for (const a of V.alt_ticks || [0, .1, .25, .5, 1].map(f => Math.round(M * f))) s += `<line x1="56" x2="60" y1="${Y(a)}" y2="${Y(a)}" stroke="var(--mut)"/>${T(52, Y(a) + 4, a, { size: 11, a: 'end', w: 400 })}`;
-  s += T(14, 30, '高度 m', { w: 400 });
+  s += T(14, 30, D ? '高度／深度 m' : '高度 m', { w: 400 });
   for (let i = 0; i <= 6; i++) { const d = R * i / 6; s += `<line x1="${X(d)}" x2="${X(d)}" y1="470" y2="476" stroke="var(--mut)"/>${T(X(d), 492, +d.toFixed(1), { size: 11, a: 'middle', w: 400 })}`; }
-  s += T(X(R / 2), 512, V.axis || '距離 nm', { a: 'middle', w: 400 });
-  s += shipLike ? `<path d="M60 470 ${Array.from({ length: 45 }, (_, i) => `Q${60 + i * 20 + 10} ${i % 2 ? 466 : 474} ${80 + i * 20} 470`).join(' ')}" fill="none" stroke="var(--b)" opacity=".5"/>` : '<line x1="60" x2="960" y1="470" y2="470" stroke="var(--landl)" stroke-width="2"/>';
+  s += T(X(R / 2), 512, V.axis || `距離 ${un}`, { a: 'middle', w: 400 });
+  s += shipLike ? `<path d="M60 ${Y0} ${Array.from({ length: 45 }, (_, i) => `Q${60 + i * 20 + 10} ${i % 2 ? Y0 - 4 : Y0 + 4} ${80 + i * 20} ${Y0}`).join(' ')}" fill="none" stroke="var(--b)" opacity=".5"/>` : '<line x1="60" x2="960" y1="470" y2="470" stroke="var(--landl)" stroke-width="2"/>';
   const c0 = col(u.side);
-  s += `<g data-u="${V.ref}" class="uu" transform="translate(${X(0)} 470)"><rect x="-34" y="-46" width="66" height="50" fill="transparent"/>${u.kind === 'ship' ? `<path d="M-30 0L22 0L28 -6L-26 -6Z" fill="${c0}"/><rect x="-12" y="-16" width="16" height="10" fill="${c0}"/><line x1="-2" y1="-16" x2="-2" y2="-30" stroke="${c0}" stroke-width="2"/><rect x="-10" y="-34" width="16" height="5" fill="${c0}"/>` : `<path d="${PATH[u.kind] || PATH.base}" transform="translate(0 -12) scale(1.6)" fill="${c0}"/>`}<text y="-40" font-size="12" text-anchor="middle" fill="${c0}" font-weight="700">${u.short || u.zh}</text></g>`;
+  s += `<g data-u="${V.ref}" class="uu" transform="translate(${X(0)} ${Y0})"><rect x="-34" y="-46" width="66" height="50" fill="transparent"/>${u.kind === 'ship' ? `<path d="M-30 0L22 0L28 -6L-26 -6Z" fill="${c0}"/><rect x="-12" y="-16" width="16" height="10" fill="${c0}"/><line x1="-2" y1="-16" x2="-2" y2="-30" stroke="${c0}" stroke-width="2"/><rect x="-10" y="-34" width="16" height="5" fill="${c0}"/>` : `<path d="${PATH[u.kind] || PATH.base}" transform="translate(0 -12) scale(1.6)" fill="${c0}"/>`}<text y="-40" font-size="12" text-anchor="middle" fill="${c0}" font-weight="700">${u.short || u.zh}</text></g>`;
   svg.innerHTML = s + '<g></g>'; const layer = svg.lastElementChild;
   const jet = 'M10 0L-8 -4L-12 -10L-14 -10L-12 0L-14 4L10 2Z';
   return t => {
-    let s = '';
+    let s = ''; ref = fixedPos(u, t);
     for (const id of V.units) {
-      const m = B.units[id]; if (!m?.track) continue; const msl = m.kind === 'msl', c = msl ? 'var(--hit)' : col(m.side), q = [];
+      const m = B.units[id];
+      if (m?.pos) { const p = fixedPos(m, t), d = dist(p), hit = m.hit != null && t >= m.hit, c = hit ? 'var(--hit)' : col(m.side); if (d <= R && id !== V.ref) s += `<g data-u="${id}" class="uu" transform="translate(${X(d)} ${Y(m.alt || 0) - 9})"><circle r="16" fill="transparent"/><path d="${m.kind === 'ship' ? shipPath(m.size, 12) : PATH[m.kind] || PATH.base}"${m.face_left ? ' transform="scale(-1 1)"' : ''} fill="${c}"/>${m.label_prof ? T(0, m.prof_dy || -14, m.label_prof, { c, a: 'middle' }) : ''}</g>${hit ? `<g transform="translate(${X(d)} ${Y(m.alt || 0) - 14})">${fire()}</g>` : ''}`; continue; }
+      if (!m?.track) continue; const msl = m.kind === 'msl', c = msl ? 'var(--hit)' : col(m.side), q = [];
       const from = msl ? m.track[0][0] : Math.max(V.trail_from ?? m.track[0][0], m.track[0][0]), dt = Math.max(.1, (t - from) / 400);
-      for (let k = from; k <= t; k += dt) { const p = at(m.track, k); if (p && dist(p) <= R) q.push(`${X(dist(p)).toFixed(1)},${Y(p[2]).toFixed(1)}`); }
+      for (let k = from; k <= t; k += dt) { const p = at(m.track, k); ref = fixedPos(u, k); if (p && dist(p) <= R) q.push(`${X(dist(p)).toFixed(1)},${Y(p[2]).toFixed(1)}`); }
+      ref = fixedPos(u, t);
       const p = at(m.track, t); if (p && dist(p) <= R) q.push(`${X(dist(p)).toFixed(1)},${Y(p[2]).toFixed(1)}`);
       if (q.length > 1) s += `<polyline points="${q.join(' ')}" fill="none" stroke="${c}" stroke-width="2.4"/>`;
       if (!p) continue; const l = (m.label_prof || '').replace('{alt}', Math.round(p[2]));
-      if (dist(p) <= R) s += `<g data-u="${id}" class="uu" transform="translate(${X(dist(p))} ${Y(p[2])})"><circle r="16" fill="transparent"/>${msl ? '<rect x="-8" y="-2" width="16" height="4" rx="2" fill="var(--hit)"/>' : `<path d="${jet}" fill="${c}"/>`}${T(0, msl ? -10 : -16, l, { c, a: 'middle' })}</g>`;
-      else if (l) s += T(66, Y(p[2]), `← ${m.short || m.zh} ${Math.round(dist(p))} nm 外`, { c });
+      if (dist(p) <= R) s += `<g data-u="${id}" class="uu" transform="translate(${X(dist(p))} ${Y(p[2])})"><circle r="16" fill="transparent"/>${msl ? '<rect x="-8" y="-2" width="16" height="4" rx="2" fill="var(--hit)"/>' : m.kind === 'sub' ? `<path d="${PATH.sub}" transform="scale(1.7)" fill="${c}"/>` : `<path d="${jet}" fill="${c}"/>`}${T(0, msl ? -10 : -16, l, { c, a: 'middle' })}</g>`;
+      else if (l) s += T(66, Y(p[2]), `← ${m.short || m.zh} ${Math.round(dist(p))} ${un} 外`, { c });
     }
     for (const id of V.far || []) { const p = at(B.units[id].track, t); if (p) s += T(66, Y(p[2]) - 4, `← ${B.units[id].label_map || B.units[id].zh} ${Math.round(p[2])} m · ${Math.round(dist(p))} nm 外`, { w: 400, c: col(B.units[id].side) }); }
-    if (u.hit != null && t >= u.hit && !(t >= u.sunk)) s += `<g transform="translate(${X(0)} 440)">${fire()}</g>`;
+    if (u.hit != null && t >= u.hit && !(t >= u.sunk)) s += `<g transform="translate(${X(0)} ${Y0 - 30})">${fire()}</g>`;
     const placed = [];
-    for (const a of S.active(t, V.bubbles || V.units)) { const m = B.units[a[1]]; let x = X(0), y = a[1] === V.ref ? 440 : 410; if (m.track) { const p = at(m.track, t); if (!p || dist(p) > R) continue; x = X(dist(p)); y = Y(p[2]); } s += bubble(x, y, a[2], m.kind === 'msl' ? 'hit' : m.side, placed, 1000); }
+    for (const a of S.active(t, V.bubbles || V.units)) { const m = B.units[a[1]]; let x = X(0), y = a[1] === V.ref ? Y0 - 30 : Y0 - 60; if (m.pos && a[1] !== V.ref && V.units.includes(a[1])) { const d = dist(fixedPos(m, t)); if (d > R) continue; x = X(d); y = Y(m.alt || 0) - 16; } if (m.track) { const p = at(m.track, t); if (!p || dist(p) > R) continue; x = X(dist(p)); y = Y(p[2]); } s += bubble(x, y, a[2], m.kind === 'msl' ? 'hit' : m.side, placed, 1000); }
     layer.innerHTML = s;
   };
 }
@@ -131,7 +137,7 @@ export function hitView(B, svg, S) {
   const file = artFile(`battles/${B.id}/hit`), sea = ['ship', 'sub'].includes(u.kind);
   svg.setAttribute('viewBox', '0 0 1000 520');
   let s = `<rect width="1000" height="520" fill="var(--card)"/><rect y="330" width="1000" height="190" fill="var(--${sea ? 'sea' : 'land'})"/><g data-hull data-u="${V.unit}">`;
-  s += file ? `<image href="${file}" width="1000" height="520"/>` : `<g transform="translate(60 110) scale(2.2)">${DRAW[B.drawings?.[u.drawing]?.base || u.drawing]?.svg() || DRAW[GENERIC[u.kind]].svg()}</g>`;
+  s += file ? `<image href="${file}" width="1000" height="520"/>` : `<g transform="${V.mirror ? 'translate(940 110) scale(-2.2 2.2)' : 'translate(60 110) scale(2.2)'}">${DRAW[B.drawings?.[u.drawing]?.base || u.drawing]?.svg() || DRAW[GENERIC[u.kind]].svg()}</g>`;
   s += '<g data-in></g></g>' + (V.labels || []).map(l => T(l[0], l[1], l[2], { a: 'middle', w: 600 })).join('') + T(20, 30, V.title || u.zh, { size: 15, c: 'var(--ink)', w: 800 }) + T(20, 48, V.subtitle || '', { w: 400 });
   if (V.topview) s += `<g transform="translate(770 40)">${T(70, -6, '俯視', { size: 11, a: 'middle', w: 400 })}<path d="M0 20L110 20L140 30L110 40L0 40Z" fill="#8e979a"/>${T(120, 56, '艦艏', { size: 10, w: 400 })}${T(56, 64, V.topview, { size: 10, a: 'middle', c: 'var(--hit)' })}<g data-inset></g></g>`;
   s += (V.modules || []).map(q => `<g data-w="${q[0]}" class="mod"><rect x="${q[1]}" y="${q[2]}" width="${q[3]}" height="${q[4]}" rx="6"/></g>`).join('') + '<g data-top></g>';
@@ -139,8 +145,8 @@ export function hitView(B, svg, S) {
   return t => {
     let s = '', f = '', i = '';
     if (V.approach && t >= tL && t < tH) {
-      const A = V.approach, p = (t - tL) / (tH - tL), x = lerp(A.from[0], IX, Math.pow(p, .8)), y = p < .85 ? A.from[1] : lerp(A.from[1], IY, (p - .85) / .15);
-      s += `<g data-w="${A.weapon}" class="uu" transform="translate(${x} ${y})"><rect x="-6" y="-16" width="70" height="32" fill="transparent"/><rect y="-4" width="40" height="8" rx="4" fill="#f2efe8" stroke="var(--hit)" stroke-width="1.5"/><path d="M40 0l18 -6v12z" fill="#b9b2a6" opacity=".7"/><path d="M40 0l60 -3v6z" fill="#e8e2d6" opacity=".6"/></g>${T(x + 20, y - 14, A.label, { size: 13, a: 'middle', w: 800, c: 'var(--hit)' })}${T(980, 470, `${Math.max(0, (tH - t) * 60).toFixed(0)} 秒`, { size: 40, a: 'end', w: 800, c: 'var(--hit)' })}${T(980, 492, A.note || '距命中', { a: 'end', w: 400 })}`;
+      const A = V.approach, p = (t - tL) / (tH - tL), x = lerp(A.from[0], IX, Math.pow(p, .8)), y = A.straight ? lerp(A.from[1], IY, Math.pow(p, .8)) : p < .85 ? A.from[1] : lerp(A.from[1], IY, (p - .85) / .15);
+      s += `<g data-w="${A.weapon}" class="uu" transform="translate(${x} ${y})${A.straight ? ` rotate(${(Math.atan2(A.from[1] - IY, A.from[0] - IX) / RAD).toFixed(1)})` : ''}"><rect x="-6" y="-16" width="70" height="32" fill="transparent"/><rect y="-4" width="40" height="8" rx="4" fill="#f2efe8" stroke="var(--hit)" stroke-width="1.5"/><path d="M40 0l18 -6v12z" fill="#b9b2a6" opacity=".7"/><path d="M40 0l60 -3v6z" fill="#e8e2d6" opacity=".6"/></g>${T(x + 20, y - 14, A.label, { size: 13, a: 'middle', w: 800, c: 'var(--hit)' })}${T(980, 470, `${Math.max(0, (tH - t) * 60).toFixed(0)} 秒`, { size: 40, a: 'end', w: 800, c: 'var(--hit)' })}${T(980, 492, A.note || '距命中', { a: 'end', w: 400 })}`;
       i += `<line x1="56" y1="${90 - p * 50}" x2="56" y2="40" stroke="var(--hit)" stroke-width="2" stroke-dasharray="3 2"/><circle cx="56" cy="${90 - p * 50}" r="3" fill="var(--hit)"/>`;
     }
     if (t >= tH) {

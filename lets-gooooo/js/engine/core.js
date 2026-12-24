@@ -48,6 +48,12 @@ export function fixedPos(u, t) {
   let p = u.pos; for (const m of u.moves || []) if (t >= m.t0) { const q = clamp((t - m.t0) / (m.t1 - m.t0), 0, 1); p = [lerp(p[0], m.to[0], q), lerp(p[1], m.to[1], q)]; }
   return p;
 }
+/** Bow direction in degrees: `headings` [[t,deg],…] turns a ship during the replay, `heading` is fixed. */
+export function headingOf(u, t) {
+  const H = u.headings; if (!H?.length) return u.heading ?? 90;
+  if (t <= H[0][0]) return H[0][1]; for (let i = 1; i < H.length; i++) if (t <= H[i][0]) { const [a, x] = H[i - 1], [b, y] = H[i], d = ((y - x + 540) % 360) - 180; return x + d * (t - a) / ((b - a) || 1); }
+  return H.at(-1)[1];
+}
 /** [lon, lat, altitude] of any unit, or null when it is not on the field. */
 export function unitPos(u, t) { return u.track ? at(u.track, t) : u.orbit ? orbitAt(u.orbit, t) : [...fixedPos(u, t), 0]; }
 export function proj([lo0, lo1, la0, la1], W) {
