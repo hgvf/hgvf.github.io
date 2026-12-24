@@ -201,21 +201,19 @@ function render(){
 }
 let fromPanel=false;
 const rid=k=>{k=(k||'').replace(/^vs-/,'');return E[k]?k:ALIAS[k]&&E[ALIAS[k]]?ALIAS[k]:null};
-// ship: opened by clicking on the Burke cutaway, so the cutaway stays up. Any other way in shows the weapon itself.
-function open(id,push,ship){
+function open(id,push){
  id=rid(id);if(!id)return;
- if(id!==cur){vsel=null;pv=0;lv=0}
+ if(id!==cur){vsel=null;pv=0;lv=0;cut=true}
  // The main view must be visible before the stage is drawn, and a pick from 目錄 starts a new trail.
  if(onShow()&&push!==false&&!fromPanel)hist=[];
  cur=id;if(push!==false&&hist[hist.length-1]!==id)hist.push(id);
  if(hist.length>40)hist=hist.slice(-40);
- setCut(onBurke(id)&&(id==='burke'||!!(push===false?onShip[id]:ship)));
+ try{history.replaceState(null,'','#'+id)}catch(_){}
  drawShip();rail();stage();render();onOpen(id);
  if(push!==false&&!fromPanel){const r=$('panel').getBoundingClientRect();if(r.top>innerHeight*.5||r.top<-40&&r.bottom<innerHeight*.3){const pic=[...document.querySelectorAll('#own .own,#burke .stage')].find(e=>e.offsetParent),q=pic&&pic.getBoundingClientRect();if(!(q&&q.top>-20&&q.bottom<innerHeight))(pic||$('panel')).scrollIntoView({behavior:'smooth',block:pic?'center':'start'})}}
 }
-// 拆解圖 follows the selection: Burke parts light up on the ship, everything else gets its own stage
+// The Burke cutaway belongs to the Burke page only; every other entry shows itself.
 const DRAWN={type42:'type42',type22:'type22','county-class':'county',type21:'type21','hms-yarmouth':'rothesay','hms-hermes':'hermes','hms-invincible':'invincible','super-etendard':'superetendard','sea-harrier':'seaharrier','sp-2h-neptune':'neptune','kc-130h':'kc130h','learjet-35':'bizjet',dagger:'delta',lynx:'heli',mh60r:'heli','exocet-am39':'am39','f-15':'f15','f-16c':'f16','f-ck-1':'fck1','a-6e':'intruder','f-14':'f14','t-72':'t72','m2-bradley':'ifv','ara-general-belgrano':'belgrano','saar3-class':'saar3','osa-class':'osa','alvand-class':'alvand'};
-function onBurke(id){if(id==='burke')return true;if(!onBurkeFlights(id).length)return false;return E[id].t!=='mun'||(E[id].on||[]).some(o=>o[0]==='burke')}
 function picture(id,big){
  const e=E[id],a=ART(id)||(e.cls&&ART(e.cls));if(a)return [a,''];
  const sh=SHAPE(id);if(sh)return ['<img src="'+sh.src+'" alt="'+esc(e.zh)+'">',''];
@@ -226,20 +224,17 @@ function picture(id,big){
  return ['<svg viewBox="0 0 400 '+H+'" role="img" aria-label="'+esc(e.zh)+'">'+shapeSvg(id,L,m.D,20,e.t==='mun'?H/2:e.cat==='aircraft'?82:e.cat==='heli'?60:tall?90:62,sc)+'</svg>',m.L&&(m.D||e.t!=='mun')?'通用外型 · 依長度比例':'通用外型'];
 }
 // Every weapon has a model that turns with the pointer (spin.js); the still picture stays underneath until it is ready.
-// cut: the Burke cutaway is up. onShip remembers it per weapon for 上一頁; history.state remembers it across a reload.
 let turned=false,cut=true;
-const onShip={};
-function setCut(v){cut=onShip[cur]=v;try{history.replaceState({ship:v},'','#'+cur)}catch(_){}}
 function spinBox(id,still){return '<div class="spinbox" data-spin="'+id+'">'+still+(MODEL(id,fl)?'<span class="grab'+(turned?' off':'')+'">'+ico('turn',18)+'拖曳轉動</span>':'')+'</div>'}
 function startSpin(){const b=[...document.querySelectorAll('.spinbox')].find(e=>!e.closest('[hidden]')),u=b&&MODEL(b.dataset.spin,fl);if(u)SPIN(b,u,E[b.dataset.spin].zh,()=>{turned=true;const g=b.querySelector('.grab');g&&g.classList.add('off')})}
 function stage(){
  const e0=E[cur],L=levels(cur)[0],sib=L.ks.filter(k=>k!==cur).sort((a,b)=>Math.abs((E[a].yr||9999)-(e0.yr||1980))-Math.abs((E[b].yr||9999)-(e0.yr||1980))).slice(0,8);
  $('sibs').innerHTML=(sib.length?'<div class="box glass" style="margin-top:10px"><h2>同類：'+esc(L.l)+'</h2><div class="sib">'+sib.map(k=>'<button data-e="'+k+'"><span class="sp">'+picture(k)[0]+'</span><b>'+esc(E[k].zh)+'</b><small>'+(E[k].yr||'年份待補')+'</small></button>').join('')+'</div></div>':'');
- const b=onBurke(cur)&&(cut||cur==='burke');$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b){const m=MODEL(cur,fl),on=!!m&&!cut,own=cur!=='burke';$('ship').toggleAttribute('hidden',on);$('cap').hidden=on;$('bigv').hidden=!on;$('bigv').innerHTML=on?spinBox(cur,picture(cur,true)[0]):'';$('to3d').hidden=!m&&!own;$('to3d').textContent=on?'拆解圖':m?'3D 轉動':'看外型';if(on)startSpin();return}
+ const b=cur==='burke';$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b){const m=MODEL(cur,fl),on=!!m&&!cut;$('ship').toggleAttribute('hidden',on);$('cap').hidden=on;$('bigv').hidden=!on;$('bigv').innerHTML=on?spinBox(cur,picture(cur,true)[0]):'';$('to3d').hidden=!m;$('to3d').textContent=on?'拆解圖':'3D 轉動';if(on)startSpin();return}
  const e=E[cur],[p,kind]=picture(cur,true),cls=e.cls&&E[e.cls],own=(e.st||[]).length?e:cls&&cls.st.length?cls:null;
  const gs=own?own.st.map(s=>{const v=L.ks.map(k=>k===cur&&own===cls?e.cls:k).map(k=>(E[k].st.find(x=>x[0]===s[0]&&x[2]===s[2])||[])[1]).filter(x=>x!=null);return [s,Math.max(...v),v.length]}).filter(x=>x[1]>0&&x[0][1]>0).sort((a,b)=>b[2]-a[2]).slice(0,5):[];
  const links=[['搭載',[...(e.loads||[]),...(e.t==='plat'?derived(e.cls&&!derived(cur).length?e.cls:cur):[])]],['搭載平台',e.t==='plat'?[]:e.on||[]],['由誰發射',e.by||[]]].map(([t,l])=>[t,[...new Set(l.map(o=>o[0]))].filter(k=>E[k])]).filter(x=>x[1].length);
- $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span><button class="toburke" '+(onBurke(cur)?'data-ship="1"':'data-e="burke"')+'>柏克級拆解圖</button>'+spinBox(cur,p)+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
+ $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span>'+spinBox(cur,p)+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
   (links.length?'<div class="rail glass">'+links.map(([t,ids])=>'<div class="grp"><span>'+t+'</span><div>'+ids.map(k=>'<button class="chipb" data-e="'+k+'">'+sil(k,34,18)+esc(shortName(k))+'</button>').join('')+'</div></div>').join('')+'</div>':'')+
   (gs.length?'<div class="gauges">'+gs.map(([s,mx,n])=>gauge(n>1?s[1]:0,mx,s[0]+(s[2]?' '+s[2]:''),fmt(s[1]))).join('')+'</div><p class="vs" style="margin:6px 4px 0">'+(own===cls?'所屬艦級「'+esc(cls.zh)+'」的數值。':'')+(gs[0][2]>1?'滿格是「'+esc(L.l)+'」裡的最大值':'資料庫目前只有這一項「'+esc(L.l)+'」，所以只列數值、不畫比例')+'</p>':'');
  startSpin();
@@ -336,10 +331,10 @@ function vsOpen(id){id=rid(id);if(!id)return;vsId=id;
  h+='<div class="vsec"><h4>全部參數</h4><div class="vtw"><table class="vt"><thead><tr><th></th>'+ks.map(k=>'<th class="'+(k===id?'cur':'')+'"><button data-e="'+k+'">'+sil(k,48,24)+'<b>'+esc(shortName(k))+'</b><small>'+(E[k].yr||'—')+'</small>'+flags(E[k].cc,12,3)+'</button></th>').join('')+'</tr></thead><tbody>'+labels.map(key=>{const [l,uu]=key.split('|'),vals=ks.map(k=>valOf(k,l,uu)),m=Math.max(...vals.filter(v=>v!=null));
   return '<tr><td class="lb">'+esc(l)+'<small>'+esc(uu)+'</small></td>'+ks.map((k,i)=>{const v=vals[i];if(v==null)return '<td class="'+(k===id?'cur':'')+'"><span class="na">—</span></td>';const s=E[k].st.find(x=>x[0]===l&&x[2]===uu),best=DIR[l]&&v===m;return '<td class="'+(k===id?'cur':'')+(best?' best':'')+'"><span>'+fmt(v)+'</span>'+tag(s[3])+'<div class="trk"><i class="fill" data-w="'+(v/m*100).toFixed(1)+'"></i></div></td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div><div class="vs">— 代表沒有可查證的數字；欄位依服役年排序；點名稱進入該項</div></div>';
  $('vsBody').innerHTML=h;fold($('vsBody'),'.vsec');$('vsOv').classList.add('show');document.body.classList.add('noscroll');
- try{history.replaceState({ship:cut},'','#vs-'+id)}catch(_){}
+ try{history.replaceState(null,'','#vs-'+id)}catch(_){}
  requestAnimationFrame(()=>requestAnimationFrame(()=>$('vsBody').querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%')));
 }
-function vsClose(keep){if(!$('vsOv').classList.contains('show'))return;$('vsOv').classList.remove('show');document.body.classList.remove('noscroll');if(!keep)try{history.replaceState({ship:cut},'','#'+cur)}catch(_){}}
+function vsClose(keep){if(!$('vsOv').classList.contains('show'))return;$('vsOv').classList.remove('show');document.body.classList.remove('noscroll');if(!keep)try{history.replaceState(null,'','#'+cur)}catch(_){}}
 // manufacturers: every company name is a link to everything of theirs in the database
 let mkId=null;
 const mkHtml=s=>MK.split(s).map(([x,m])=>m?'<button class="mkl" data-mk="'+m+'">'+esc(x)+'</button>':esc(x)).join('');
@@ -361,9 +356,9 @@ function mkOpen(m){const M=MK.all[m];if(!M)return;mkId=m;
  if(todo.length)h+='<div class="vsec"><h4>其他主要產品，尚未收錄 '+todo.length+'</h4><div class="mkn">'+todo.map(([p,i])=>'<button data-mknew="'+i+'"><b>'+esc(p.zh)+'</b><small>'+esc(p.en)+'</small><i>'+esc(p.type)+'</i></button>').join('')+'</div><div class="vs">按一下會產生請 agent 新增的指令。</div></div>';
  if(M.url)h+='<p class="vs mks">公司資料'+(P.length?'與產品清單':'')+'來源：<a href="'+esc(M.url)+'" target="_blank" rel="noopener">'+esc(M.url_title||'Wikipedia')+'</a></p>';
  $('mkBody').innerHTML=h;fold($('mkBody'),'.vsec');$('mkOv').classList.add('show');$('mkOv').firstElementChild.scrollTop=0;document.body.classList.add('noscroll');
- try{history.replaceState({ship:cut},'','#maker-'+m)}catch(_){}
+ try{history.replaceState(null,'','#maker-'+m)}catch(_){}
 }
-function mkClose(keep){if(!$('mkOv').classList.contains('show'))return;$('mkOv').classList.remove('show');document.body.classList.remove('noscroll');if(!keep)try{history.replaceState({ship:cut},'','#'+cur)}catch(_){}}
+function mkClose(keep){if(!$('mkOv').classList.contains('show'))return;$('mkOv').classList.remove('show');document.body.classList.remove('noscroll');if(!keep)try{history.replaceState(null,'','#'+cur)}catch(_){}}
 // collapsible sections
 const folded=new Set();
 function fold(root,sel){root.querySelectorAll(sel||'.sec').forEach(sec=>{const h=sec.querySelector(':scope>h4');if(!h)return;const k=h.dataset.fold||h.textContent.replace(/[\d·\s]+$/,'').trim();h.dataset.fold=k;h.setAttribute('role','button');h.tabIndex=0;h.setAttribute('aria-expanded',!folded.has(k));if(!h.querySelector('.chev'))h.insertAdjacentHTML('beforeend','<i class="chev">⌄</i>');sec.classList.toggle('fold',folded.has(k))})}
@@ -407,7 +402,7 @@ function simDraw(full){const c=simCalc(),r=mc(c,3000),P=sm.p;
  const opt=(ks,sel)=>ks.map(k=>'<option value="'+k+'"'+(k===sel?' selected':'')+'>'+esc(E[k].zh)+'</option>').join('');
  let h='';
  if(full){h+='<div class="vsh"><div><small>攔截模擬 · 單一武器對武器</small><h3><select id="simT" aria-label="來襲飛彈">'+opt(THR(),sm.t)+'</select> <span class="vsx">對</span> <select id="simD" aria-label="攔截飛彈">'+opt(DEF(),sm.d)+'</select></h3></div><div class="vsa"><button class="ib" id="simX" aria-label="關閉">✕</button></div></div><div id="simLive"></div>';
-  $('simBody').innerHTML=h;$('simOv').classList.add('show');document.body.classList.add('noscroll');try{history.replaceState({ship:cut},'','#sim-'+sm.t+'--'+sm.d)}catch(_){}}
+  $('simBody').innerHTML=h;$('simOv').classList.add('show');document.body.classList.add('noscroll');try{history.replaceState(null,'','#sim-'+sm.t+'--'+sm.d)}catch(_){}}
  const pc=x=>Math.round(x*100)+'%';
  let L='<div class="simk"><div class="kp big"><small>全部攔下的機率</small><b>'+pc(r.pAll)+'</b><small>'+P.n[0]+' 枚來襲</small></div><div class="kp"><small>平均耗彈</small><b>'+r.fired.toFixed(1)+'</b><small>枚</small></div><div class="kp"><small>交換比</small><b>'+(isFinite(r.ratio)?r.ratio.toFixed(1)+' : 1':'—')+'</b><small>擊落 1 枚要射幾枚</small></div><div class="kp"><small>90% 擊落 1 枚要</small><b>'+(n90||'做不到')+'</b><small>'+(n90?'枚':'時間內最多射 '+maxShots+' 枚')+'</small></div><div class="kp"><small>預警時間</small><b>'+c.warn.toFixed(0)+'</b><small>秒 · '+c.Rd.toFixed(0)+' km 雷達地平線</small></div><div class="kp"><small>可射機會</small><b>'+c.opp.length+'</b><small>輪 · 單發 '+pc(pkAvg)+'</small></div></div>';
  L+=simSvg(c);
@@ -442,7 +437,7 @@ function simPlay(){const c=simCalc(),P=sm.p,svg=$('simSvg');if(!svg||!c.opp.leng
   g.innerHTML=h;
   if(t<tEnd+1.5)simRaf=requestAnimationFrame(step);else $('simRes').textContent=dead?'這一次：第 '+(c.opp.indexOf(dead)+1)+' 輪擊落，共射 '+shots.length+' 枚':'這一次：沒攔下，飛彈命中本艦（共射 '+shots.length+' 枚）'};
  simRaf=requestAnimationFrame(step)}
-function simClose(keep){if(!$('simOv').classList.contains('show'))return;cancelAnimationFrame(simRaf);$('simOv').classList.remove('show');document.body.classList.remove('noscroll');if(!keep)try{history.replaceState({ship:cut},'','#'+cur)}catch(_){}}
+function simClose(keep){if(!$('simOv').classList.contains('show'))return;cancelAnimationFrame(simRaf);$('simOv').classList.remove('show');document.body.classList.remove('noscroll');if(!keep)try{history.replaceState(null,'','#'+cur)}catch(_){}}
 document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.sp;if(!k)return;sm.p[k]=[+e.target.value,'Q'];simDraw(false);const el=document.querySelector('[data-sp="'+k+'"]');if(el)el.focus()});
 document.addEventListener('change',e=>{if(e.target.id==='simT'||e.target.id==='simD'){if(e.target.id==='simT')sm.t=e.target.value;else sm.d=e.target.value;sm.p=simDefaults(sm.t,sm.d);simDraw(true)}});
 document.addEventListener('keydown',e=>{const h=e.target.closest&&e.target.closest('[data-fold]');if(h&&(e.key==='Enter'||e.key===' ')){e.preventDefault();h.click()}});
@@ -543,20 +538,19 @@ document.addEventListener('click',e=>{
  const cr=t.closest('[data-crumb]');if(cr){hist=hist.slice(0,+cr.dataset.crumb+1);open(cr.dataset.e,false);return}
  const nd=t.closest('.nd');if(nd){vsel=+nd.dataset.v===vsel?null:+nd.dataset.v;render();return}
  const f=t.closest('[data-f]');if(f){setFlight(f.dataset.f);return}
- const h=t.closest('[data-h]');if(h){open(HS2E[h.dataset.h],true,true);return}
+ const h=t.closest('[data-h]');if(h){open(HS2E[h.dataset.h]);return}
  const ch=t.closest('[data-coh]');if(ch){coh=ch.dataset.coh;render();return}
- if(t.closest('#to3d')){setCut(!cut);stage();return}
- if(t.closest('[data-ship]')){const fs=onBurkeFlights(cur);setCut(true);if(fs.includes(fl))stage();else setFlight(fs[fs.length-1]);return}
- const en=t.closest('[data-e]');if(en){if(t.closest('#palOv'))palHide();if(t.closest('#cmpOv'))$('cmpOv').classList.remove('show');if(t.closest('#vsOv'))vsClose(true);if(t.closest('#mkOv'))mkClose(true);if(t.closest('#simOv'))simClose(true);fromPanel=!!t.closest('#panel');open(en.dataset.e,true,!!t.closest('#burke'));fromPanel=false;return}
+ if(t.closest('#to3d')){cut=!cut;stage();return}
+ const en=t.closest('[data-e]');if(en){if(t.closest('#palOv'))palHide();if(t.closest('#cmpOv'))$('cmpOv').classList.remove('show');if(t.closest('#vsOv'))vsClose(true);if(t.closest('#mkOv'))mkClose(true);if(t.closest('#simOv'))simClose(true);fromPanel=!!t.closest('#panel');open(en.dataset.e);fromPanel=false;return}
 });
 document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-h],.nd');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();g.click?g.click():g.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
 // hover link hotspot <-> part
 $('ship').addEventListener('mouseover',e=>{const h=e.target.closest('[data-h]');$('ship').querySelectorAll('.zone.hov').forEach(p=>p.classList.remove('hov'));if(h)$('ship').querySelectorAll('.zone[data-c="'+h.dataset.h+'"]').forEach(p=>p.classList.add('hov'))});
-$('ship').addEventListener('click',e=>{const p=e.target.closest('.zone[data-c]');if(p&&HS2E[p.dataset.c])open(HS2E[p.dataset.c],true,true)});
+$('ship').addEventListener('click',e=>{const p=e.target.closest('.zone[data-c]');if(p&&HS2E[p.dataset.c])open(HS2E[p.dataset.c])});
 $('srcs').innerHTML=Object.keys(SRC).filter(k=>SRC[k][2]).map(k=>'<li>'+tag(k)+' <a href="'+SRC[k][2]+'">'+esc(SRC[k][1])+'</a></li>').join('');
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^sim-/.test(h)){simFromHash(h);return}if(/^maker-/.test(h)){mkOpen(h.slice(6));return}mkClose(true);const k=rid(h);if(!k)return;if(/^vs-/.test(h)){if(k!==cur)open(k);vsOpen(k);return}vsClose(true);if(k!==cur)open(k)});
 
-const start=d=>{const hk=location.hash.slice(1);if(d&&F[d.fl])fl=d.fl;if(d&&Array.isArray(d.pins))pins=d.pins.filter(k=>E[k]);if(d&&d.coh==='era')coh='era';if(d&&Array.isArray(d.folded))d.folded.forEach(k=>folded.add(k));const link=rid(hk.replace(/^add$/,'')),old=d&&E[d.cur],c=link||(old?d.cur:'mk41'),ship=link?history.state&&history.state.ship:!old||d.cut;gauges();timeline();ops();tray();open(c,true,ship);if(/^vs-/.test(hk))vsOpen(c);if(/^sim-/.test(hk))simFromHash(hk);if(/^maker-/.test(hk))mkOpen(hk.slice(6))};
-const snapshot=()=>({fl,cur,cut,pins,coh,folded:[...folded]});
+const start=d=>{const hk=location.hash.slice(1);if(d&&F[d.fl])fl=d.fl;if(d&&Array.isArray(d.pins))pins=d.pins.filter(k=>E[k]);if(d&&d.coh==='era')coh='era';if(d&&Array.isArray(d.folded))d.folded.forEach(k=>folded.add(k));const c=rid(hk.replace(/^add$/,''))||(d&&E[d.cur]?d.cur:'burke');gauges();timeline();ops();tray();open(c);if(/^vs-/.test(hk))vsOpen(c);if(/^sim-/.test(hk))simFromHash(hk);if(/^maker-/.test(hk))mkOpen(hk.slice(6))};
+const snapshot=()=>({fl,cur,pins,coh,folded:[...folded]});
 return {start,open,snapshot,flag,pic,ico,shortName,tag,mkHtml,mkOpen};
 }

@@ -56,7 +56,7 @@ try {
   /** Switch between 目錄 and the weapon's main view; 目錄 keeps its scroll position. True when this call left 目錄. */
   const view = v => {
     const was = !$('vCat').hidden, now = v === 'cat'; if (was && !now) catY = scrollY;
-    $('vCat').hidden = !now; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+    $('vCat').hidden = !now; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('flights').hidden = now || cur !== 'burke'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
     if (was !== now) scrollTo(0, now ? catY : 0);
     return was && !now;
   };
