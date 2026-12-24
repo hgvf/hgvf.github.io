@@ -2,6 +2,7 @@
 const range = (n) => [...Array(n).keys()], star = (x, y, r) => `M${range(10).map((i) => { const a = Math.PI * (i / 5 - .5), q = i % 2 ? r * .382 : r; return `${(x + q * Math.cos(a)).toFixed(2)} ${(y + q * Math.sin(a)).toFixed(2)}`; }).join('L')}z`;
 const arrow = '<path class="kl-o" d="M12 20.500v-17M5.500 10 12 3.500l6.500 6.500"/>', turn = (deg, g) => `<g transform="rotate(${deg} 12 12)">${g}</g>`;
 const bars = (n) => [['M2.500 15.500h5V21h-5z'], ['M9.500 9.500h5V21h-5z'], ['M16.500 3.500h5V21h-5z']].map(([d], i) => `<path${i < n ? '' : ' opacity=".28"'} d="${d}"/>`).join('');
+const thermo = (name, top) => `<g class="kl-${name}"><path class="kl-o" d="M8.500 13.600V5a3.500 3.500 0 0 1 7 0v8.600a5 5 0 1 1-7 0z"/><circle cx="12" cy="17.300" r="2.900"/><path d="M10.900 ${top}h2.200v12h-2.200z"/></g>`;
 
 export const ICON = {
   // batted balls and swings
@@ -19,6 +20,7 @@ export const ICON = {
   out: arrow, in: turn(180, arrow),
   side: '<path class="kl-o" d="M2.500 12h19M8 6.500 2.500 12 8 17.500M16 6.500l5.500 5.500-5.500 5.500"/>',
   vary: '<path class="kl-o" d="M19.500 8.500A8.500 8.500 0 1 0 20.500 12M20.500 3.500v5.500H15"/>',
+  hot: thermo('hot', 5), cold: thermo('cold', 13),
   // answers
   yes: '<path class="kl-o" d="M4 12.800 9.500 18.300 20.500 6.200"/>', no: '<path class="kl-o" d="M6 6l12 12M18 6 6 18"/>', half: '<path class="kl-o" d="M3 14.200c2.700-5.200 6.200-5.200 9-2.200s6.300 3 9-2.200"/>', anti: '<path class="kl-o" d="M3 8.500h17L15 3.500M21 15.500H4l5 5"/>',
   // how far a number can be trusted, and whether it runs ahead of the game or behind it

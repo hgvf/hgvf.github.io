@@ -3,13 +3,15 @@ import './core.js';
 const {el, sign, day} = KL, P = () => dash.params();
 const band = (v, lo, hi) => (v <= lo ? 0 : v >= hi ? 2 : 1), BLOWS = ['吹出', '吹進', '橫風'], BLOW = {吹出: 'out', 吹進: 'in', 橫風: 'side', 亂風: 'vary'}, LEAST = 30, sideOf = () => P().side, folk = () => (sideOf() === 'bat' ? '打者' : '投手');
 const windId = (g) => (g.wind_dir === '無風' || !g.wind_mph ? '無風' : BLOWS.includes(g.wind_dir) ? `${g.wind_dir}${g.wind_mph >= 8 ? 1 : 0}` : g.wind_dir);
+// extreme heat and cold get a thermometer; both limits are in °C
+const COLD = 10, HOT = 32, warmth = (v) => (v <= COLD ? 0 : v <= 18 ? 1 : v <= 26 ? 2 : v < HOT ? 3 : 4), HEAT = {0: ['cold', '寒冷'], 4: ['hot', '炎熱']};
 // one letter a kind; test() sees one player's game: r.g is the game, r.opp the other team, r.pr how hard the opponent was
 const KIND = {
   d: (v) => { const [a, b = a] = v.split('_'); return {label: a === b ? day(a) : `${day(a)}–${day(b)}`, test: (r) => r.g.date >= a && r.g.date <= b}; },
   h: (v) => ({label: v === '1' ? '主場' : '客場', icons: [v === '1' ? 'home' : 'away'], test: (r) => r.h === +v}),
   o: (v) => ({label: `對${KL.teams()?.get(v)?.zh ?? v}`, team: v, test: (r) => r.opp === v}),
   p: (v) => ({label: v, test: (r) => r.g.park === v}),
-  t: (v) => ({label: ['18°C 以下', '19–26°C', '27°C 以上'][v], test: (r) => r.g.temp != null && band(r.g.temp, 18, 27) === +v}),
+  t: (v) => ({label: [`${COLD}°C 以下`, `${COLD + 1}–18°C`, '19–26°C', `27–${HOT - 1}°C`, `${HOT}°C 以上`][v], icons: HEAT[v] ? [HEAT[v][0]] : [], test: (r) => r.g.temp != null && warmth(r.g.temp) === +v}),
   r: (v) => ({label: v, icons: [v === '巨蛋' ? 'dome' : 'roof'], test: (r) => r.g.roof === v}),
   w: (v) => ({icons: ['wind', ...(BLOW[v.slice(0, 2)] ? [BLOW[v.slice(0, 2)]] : [])], label: /\d$/.test(v) ? `${v.slice(0, -1)} ${v.at(-1) === '1' ? '8 mph 以上' : '7 mph 以下'}` : v, test: (r) => r.g.roof === '露天' && windId(r.g) === v}),
   y: (v) => ({label: v, icons: [v === '日場' ? 'sun' : 'moon'], test: (r) => r.g.day === v}),
@@ -31,7 +33,7 @@ dash.draw('oneh', (n) => keepFocus(n, () => {
   chip(`d:${c.from === c.to ? c.from : `${c.from}_${c.to}`}`, c.from === c.to ? day(c.from) : `${day(c.from)}–${day(c.to)}`);
   if (c.games > 1) chip('', `${c.games} 場`); else if (c.opp) { chip(`h:${c.home ? 1 : 0}`, '', {tip: c.home ? '主場' : '客場'}); const t = KL.teams()?.get(c.opp); if (t) chip(`o:${t.team}`, '', {team: c.opp, tip: t.zh}); }
   const g = KL.game(c.gid);
-  if (g) { chip(`p:${g.park}`, g.park); if (g.temp != null) chip(`t:${band(g.temp, 18, 27)}`, `${g.temp}°C`); if (g.roof !== '露天') chip(`r:${g.roof}`, '', {tip: g.roof}); else { const w = windId(g); chip(`w:${w}`, `${w === '無風' ? 0 : g.wind_mph} mph`, {tip: w === '無風' ? w : g.wind_dir}); } chip(`y:${g.day}`, '', {tip: g.day}); }
+  if (g) { chip(`p:${g.park}`, g.park); if (g.temp != null) { const w = warmth(g.temp); chip(`t:${w}`, `${g.temp}°C`, {tip: HEAT[w]?.[1]}); } if (g.roof !== '露天') chip(`r:${g.roof}`, '', {tip: g.roof}); else { const w = windId(g); chip(`w:${w}`, `${w === '無風' ? 0 : g.wind_mph} mph`, {tip: w === '無風' ? w : g.wind_dir}); } chip(`y:${g.day}`, '', {tip: g.day}); }
   if (c.pr != null) chip(`q:${band(c.pr, 33, 67)}`, `對手 PR ${c.pr}`);
 }));
 
