@@ -67,7 +67,9 @@ function build() {
   write(G('weapon-ids.json'), W.map(w => ({ id: w.id, zh: w.name.zh, en: w.name.en, category: w.category, status: w.status })));
   write(G('battles.json'), { battles: B.map(battleSummary).sort((a, b) => a.date.localeCompare(b.date)) });
   const files = {}; for (const f of artFiles().sort()) files[f.replace(ART, '')] ??= f;
-  write(G('art.json'), { files });
+  // page layout needs the proportions of the side/top views: read them from the PNG header
+  const shapes = {}; for (const [k, f] of Object.entries(files)) if (k.startsWith('shapes/') && f.endsWith('.png')) { const b = fs.readFileSync(P('art', f)); shapes[k.slice(7)] = [b.readUInt32BE(16), b.readUInt32BE(20)]; }
+  write(G('art.json'), { files, shapes, icons: Object.fromEntries(W.map(w => [w.id, w.kind === 'platform' ? w.icon : '*'])) });
   const atlas = read(P('../war-atlas/data/index.json')), A = Array.isArray(atlas) ? atlas : atlas.battles;
   const pools = { battle: B.map(b => ({ id: b.id, md: b.date.slice(5) })), weapon: W.filter(w => w.kpi?.length).map(w => ({ id: w.id })), atlas: A.map(a => ({ id: a.id, md: /^\d{4}-\d\d-\d\d$/.test(a.date?.start || '') ? a.date.start.slice(5) : null })) };
   write(G('daily.json'), extendSchedule(fs.existsSync(G('daily.json')) ? read(G('daily.json')) : null, pools, twDay(), 400));

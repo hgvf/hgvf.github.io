@@ -25,10 +25,13 @@ import { artReady, artFile, artTag } from './js/art.js';
 import { DRAW } from './js/engine/drawings.js';
 const [ids, B] = await Promise.all([getJSON('data/generated/weapon-ids.json'), getJSON('data/generated/battles.json'), artReady]);
 const full = await Promise.all(B.battles.map(b => getJSON(`data/battles/${b.id}.json`))), label = {}; for (const b of full) for (const k in b.drawings || {}) label[k] = b.drawings[k].label;
+const zh = {}; for (const b of full) for (const u of Object.values(b.units)) if (u.drawing) zh[u.drawing] ??= u.zh;
 const S = [['戰例', '封面 1600×800；命中特寫 1000×520 去背', B.battles.flatMap(b => [[`battles/${b.id}/cover`, `${b.title.zh} 封面`], [`battles/${b.id}/hit`, `${b.title.zh} 命中特寫`]])],
- ['平台外型', '側視 400×112、俯視 400×130 的倍數，去背', Object.keys(DRAW).map(k => [`platforms/${k}`, label[k] || { bizjet: '商務噴射機', delta: '三角翼戰機' }[k] || k, DRAW[k]])],
- ['特效', '正方形去背動畫（動態 WebP 或 GIF）', [['effects/explosion', '命中爆炸']]],
+ ['平台外型', '側視 400×112、俯視 400×130 的倍數，去背', [...new Set([...Object.keys(DRAW), ...full.flatMap(b => Object.values(b.units).map(u => u.drawing).filter(Boolean))])].map(k => [`platforms/${k}`, label[k] || zh[k] || { bizjet: '商務噴射機', delta: '三角翼戰機' }[k] || k, DRAW[k]])],
+ ['特效', '12 格橫排 PNG，或正方形動態 WebP／GIF', [['effects/explosion', '命中爆炸']]],
  ['3D 模型', 'GLB，艦艏或機頭朝 +X', [...['ship', 'jet', 'prop', 'heli', 'msl', 'tank'].map(k => [`models/${k}`, `${k} 通用`]), ...Object.keys(label).map(k => [`models/${k}`, label[k]])]],
+ ['拆解圖', '1000×300 的倍數，去背', ['I', 'II', 'IIA', 'III'].map(f => [`cutaway/burke-${f}`, `柏克級 Flight ${f}`])],
+ ['武器側視／俯視', '去背並裁到貼邊，用在同比例比較與縮圖', ids.map(w => [`shapes/${w.id}`, w.zh])],
  ['武器', '1200×600，去背', ids.map(w => [`weapons/${w.id}`, w.zh])]];
 let f = 'all'; const draw = () => { let y = 0, n = 0; document.getElementById('out').innerHTML = S.map(([t, h, l]) => { const c = l.map(([p, name, d]) => { const on = !!artFile(p); n++; y += on; if (f === 'yes' && !on || f === 'no' && on) return ''; return `<button class="s${on ? ' y' : ''}" data-p="lets-gooooo/art/${p}"><span class="p">${on && !/\.glb$/.test(artFile(p)) ? artTag(p, name) : on ? 'GLB' : d ? `<svg viewBox="0 0 400 ${d.v === '俯視' ? 130 : 112}">${d.svg()}</svg>` : '內建線稿'}</span><b>${esc(name)}</b><code>art/${p}.*</code></button>`; }).join(''); return c ? `<h2>${t}</h2><p class="lead" style="color:var(--mut);margin:0">${h}</p><div class="g">${c}</div>` : ''; }).join(''); document.getElementById('n').textContent = `已換 ${y} / ${n}`; };
 document.addEventListener('click', async e => { const b = e.target.closest('[data-f]'), s = e.target.closest('[data-p]'); if (b) { f = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); } if (s) { const c = s.querySelector('code'), o = c.textContent; try { await navigator.clipboard.writeText(s.dataset.p); c.textContent = '已複製路徑'; } catch { c.textContent = s.dataset.p; } setTimeout(() => { c.textContent = o; }, 1500); } });

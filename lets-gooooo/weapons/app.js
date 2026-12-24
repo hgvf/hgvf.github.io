@@ -2,7 +2,7 @@
 // Ported from the weapon demo; every fact now comes from data/weapons/*.json through js/adapt.js.
 import { FLG } from '../js/flags.js';
 import { DRAW } from '../js/engine/drawings.js';
-export function createApp({SRC,E,CC,CAT,DER,SUP,GRP,DIR,ALIAS,USE,SIM,PROF,GUIDE,GTERM},{NAMES,ART,specBox,onOpen,MK,onAdd}){
+export function createApp({SRC,E,CC,CAT,DER,SUP,GRP,DIR,ALIAS,USE,SIM,PROF,GUIDE,GTERM},{NAMES,ART,SHAPE,CUT,specBox,onOpen,MK,onAdd}){
 const F={
  I:{hull:'51–71',len:505,disp:8300,vls:90,fwd:29,heli:0,harp:1,radar:'spy1d',ciws:2,cal:54,crew:303},
  II:{hull:'72–78',len:505,disp:8400,vls:90,fwd:29,heli:0,harp:1,radar:'spy1d',ciws:2,cal:54,crew:0},
@@ -32,62 +32,42 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const sk=k=>k==='Q'?'q':({'官方':'gov','CRS':'gov','NavWeaps':'nw'})[(SRC[k]||[])[0]]||'wiki';
 const tag=k=>{const s=SRC[k]||SRC.Q;return '<span class="si s-'+sk(k)+'" tabindex="0" role="note" aria-label="出處 '+esc(s[1])+'">'+(k==='Q'?'?':'')+'<span class="tip"><b>'+esc(s[0])+'</b> '+esc(s[1])+(s[2]?'<br><a href="'+s[2]+'">開啟來源 ↗</a>':'')+'</span></span>'};
 const ico=(k,s)=>'<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" aria-hidden="true"><path d="'+IC[k]+'"/></svg>';
-const shipSil=(w,h)=>'<svg viewBox="0 0 100 20" width="'+w+'" height="'+h+'" aria-hidden="true"><path d="M2,12 L80,12 L97,9 L92,17 L8,17 Z M40,12 l3,-6 h14 l3,6 M62,9 l2,-4 h6 l2,4" fill="#efe4d3" stroke="#4f3a2a" stroke-width="1"/></svg>';
-const subSil=(w,h)=>'<svg viewBox="0 0 100 20" width="'+w+'" height="'+h+'" aria-hidden="true"><path d="M6,11 Q22,7 40,7 L88,7 Q97,8 97,11.5 Q97,16 88,16 L40,16 Q22,16 6,12.5 Z M58,7 l2,-5 h12 l1,5 M10,10 l-6,-5 h4 l8,5 M10,13 l-6,5 h4 l8,-4" fill="#efe4d3" stroke="#4f3a2a" stroke-width="1"/></svg>';
-const sil=(e,w,h)=>(e.cat==='sub'?subSil:shipSil)(w,h);
+// small picture of an entry: its side/top view when art/shapes has one, otherwise the line icon
+const sil=(id,w,h)=>{const s=SHAPE(id);return s?'<img class="sil" src="'+s.src+'" alt="" style="width:'+w+'px;max-height:'+h+'px" loading="lazy">':ico(E[id].ic||'ship',Math.min(24,h))};
 const icOf=id=>isShip(E[id])?'ship':E[id].ic;
 // simplified national flags drawn as SVG (emoji flags don't render on Windows)
 
 const flag=(c,h)=>{h=h||14;const d=FLG[c];return d?'<svg class="flag" width="'+(h*1.5)+'" height="'+h+'" viewBox="0 0 30 20" role="img" aria-label="'+esc(CC[c]||c)+'"><title>'+esc(CC[c]||c)+'</title>'+d+'</svg>':'<span class="cc">'+esc(c)+'</span>'};
 const flags=(cs,h,max)=>{cs=cs||[];max=max||4;return '<span class="flags">'+cs.slice(0,max).map(c=>flag(c,h)).join('')+(cs.length>max?'<small>+'+(cs.length-max)+'</small>':'')+'</span>'};
 const isShip=e=>e.t==='plat'&&['ship','carrier','sub'].includes(e.cat);
-const pic=(e,s,h)=>isShip(e)?sil(e,s,h):ico(e.ic||'ship',Math.round(s*.4));
+const pic=sil;
 const fmt=n=>n>=1000?n.toLocaleString('en-US'):String(n);
 let fl='IIA',cur='mk41',hist=[],pins=[],vsel=null,coh='all';
 const era=id=>E[id].yr&&E[id].yr<=1991?'冷戰':'現代';
 
-const dy=x=>x<=400?150:150-24*Math.pow((x-400)/565,1.6);
-function hullPath(){let t='';for(let x=40;x<=965;x+=25)t+=(x===40?'M':'L')+x+','+dy(x).toFixed(1)+' ';return t+'L965,126 L940,192 Q905,230 820,232 L120,232 Q72,230 46,206 Z'}
+// Burke cutaway: a pixel side view per flight (art/cutaway, 1000×300 units) with hotspots on top.
+// Positions are printed by tools/art/scenes.py cut.
+const HS={spy1d:[694,72],spy6:[694,72],mk41:[806,116],mk45:[880,104],ciws:[750,96],harp:[429,84],lm2500:[437,264],sonar:[840,266],towed:[44,268],slq32:[556,76],heli:[122,108],mk32:[526,116]};
+const AN={spy1d:[[704,140]],spy6:[[704,138]],mk41:[[780,166],[298,130],[246,172]],mk45:[[856,152]],ciws:[[734,162],[296,120],[325,132]],harp:[[429,137]],lm2500:[[385,217],[489,217]],sonar:[[905,258]],towed:[[36,226]],slq32:[[558,125]],heli:[[122,158]],mk32:[[535,166]]};
 function parts(f){
- const s=F[f],g=[],P_=(id,d,x)=>g.push('<path class="part" data-c="'+id+'" d="'+d+'"'+(x||'')+'/>');
- g.push('<defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7efe4"/><stop offset="1" stop-color="#dcc8ac"/></linearGradient></defs><path class="part" style="fill:url(#hg)" d="'+hullPath()+'"/><path class="thin" style="opacity:.3" d="M60,172 L950,160"/>');
- if(s.heli){P_('heli','M165,150 L171,110 L292,110 L298,150 Z');g.push('<path class="thin" d="M70,146 l34,-6 l26,0 l6,6 M86,140 l-30,-4 M100,140 l40,-3"/>')}
- g.push('<path class="part" d="'+(s.heli?'M300,150 L306,124 L462,124 L468,150 Z':'M290,150 L296,124 L462,124 L468,150 Z')+'"/><path class="part" d="M362,124 L372,94 L410,94 L414,124 Z"/><path class="part" d="M468,150 L478,98 L518,98 L524,150 Z"/>');
- P_('mk41',s.heli?'M306,124 h40 v-8 h-40 Z':'M185,150 h84 v-7 h-84 Z');
- g.push('<path class="part" d="M548,150 L566,94 L704,94 L732,146 Z"/><path class="part" d="M590,94 L602,68 L684,68 L696,94 Z"/><path class="thin" d="M632,68 L644,14 M656,68 L644,14 M618,30 L670,30"/><rect class="part" x="636" y="36" width="16" height="8"/>');
- if(s.radar==='spy6'){P_('spy6','M664,104 l28,0 l4,30 l-34,0 Z');P_('spy6','M418,128 l-4,-22 l-24,0 l0,22 Z')}
- else{P_('spy1d','M672,106 l10,0 l7,7 l0,12 l-7,7 l-10,0 l-7,-7 l0,-12 Z');P_('spy1d','M402,108 l8,0 l5,5 l0,9 l-5,5 l-8,0 l-5,-5 l0,-9 Z')}
- P_('slq32','M576,110 h16 v12 h-16 Z');
- if(s.ciws===2||s.ciws==='2→1')P_('ciws','M736,'+(dy(740)-1).toFixed(0)+' v-10 h10 v10 Z M741,'+(dy(740)-11).toFixed(0)+' m-6,0 a6,6 0 1,1 12,0 Z');
- const ax=s.heli?250:330,ay=s.heli?110:124;
- P_('ciws','M'+(ax-5)+','+ay+' v-8 h10 v8 Z M'+ax+','+(ay-8)+' m-6,0 a6,6 0 1,1 12,0 Z');
- if(s.harp)P_('harp','M422,124 l30,-10 l3,4 l-30,10 Z');
- P_('mk41','M770,'+(dy(770)+1).toFixed(0)+' h56 v-7 h-56 Z');
- const gy=dy(860);P_('mk45','M842,'+gy.toFixed(0)+' l4,-14 l28,0 l6,11 Z M874,'+(gy-9).toFixed(0)+' L'+(s.cal===54?918:928)+','+(gy-13).toFixed(0));
- P_('mk32','M530,'+(dy(530)-1).toFixed(0)+' h18 v-6 h-18 Z');
- g.push('<path class="thin" style="stroke-dasharray:6 6;opacity:.45" d="M0,200 H1000"/>');
- P_('lm2500','M360,168 h64 v22 h-64 Z M440,168 h64 v22 h-64 Z',' style="stroke-dasharray:4 3"');
- g.push('<path class="thin" style="stroke-dasharray:4 3" d="M360,186 L120,222"/><circle class="thin" cx="112" cy="224" r="9"/>');
- P_('sonar','M870,226 q40,16 72,-10 q-12,22 -72,10 Z');
- P_('towed','M46,212 q-20,30 -46,40',' style="fill:none;stroke-dasharray:3 4"');
- return g.join('');
+ const src=CUT(f),z=availF(f).flatMap(k=>{const [w,h]=ZN[k]||[36,28];return anOf(k,f).map(([x,y])=>'<rect class="zone" data-c="'+k+'" x="'+(x-w/2)+'" y="'+(y-h/2)+'" width="'+w+'" height="'+h+'" rx="3"/>')});
+ return '<rect x="-20" y="216" width="1040" height="84" fill="#8fb4c2" opacity=".28"/>'+(src?'<image href="'+src+'" width="999" height="300"/>':'')+'<path class="thin" style="stroke-dasharray:3 4" d="M30,234 q-22,16 -42,22"/>'+z.join('');
 }
-
-const HS={spy1d:[700,72],spy6:[700,72],mk41:[798,104],mk45:[875,92],ciws:[752,88],harp:[438,88],lm2500:[470,262],sonar:[908,270],towed:[40,270],slq32:[560,74],heli:[228,84],mk32:[530,112]};
-const AN={spy1d:[685,112],spy6:[680,110],mk41:[798,134],mk45:[858,120],ciws:[741,118],harp:[438,118],lm2500:[470,190],sonar:[905,232],towed:[22,238],slq32:[584,112],heli:[230,120],mk32:[539,142]};
+const ZN={mk41:[66,20],mk45:[64,34],spy1d:[30,40],spy6:[30,40],lm2500:[52,30],sonar:[118,34],heli:[120,44],harp:[36,30],ciws:[24,40],slq32:[24,24],mk32:[34,20],towed:[30,20]};
+const anOf=(k,f)=>{const a=AN[k];return k==='ciws'?F[f].ciws===1?[a[1]]:F[f].heli?[a[0],a[1]]:[a[0],a[2]]:k==='mk41'?[a[0],F[f].heli?a[1]:a[2]]:k==='lm2500'?a:[a[0]]};
 function availF(f){const s=F[f];return Object.keys(HS).filter(k=>!(k==='spy1d'&&s.radar!=='spy1d'||k==='spy6'&&s.radar!=='spy6'||k==='harp'&&!s.harp||k==='heli'&&!s.heli))}
 // which hotspot to light for an entity
 function hsOf(id){const e=E[id];if(e.hs)return e.hs;if(id==='mk141')return 'harp';const b=(e.by||[])[0];return b&&E[b[0]]?hsOf(b[0]):null}
 function onBurkeFlights(id){const h=hsOf(id);if(!h)return [];return Object.keys(F).filter(f=>availF(f).includes(h))}
 function hsSvg(f,sel){
- return availF(f).map(k=>{let [x,y]=HS[k],[ax,ay]=AN[k];if(k==='ciws'&&F[f].ciws===1){x=250;y=70;ax=250;ay=100}
+ return availF(f).map(k=>{let [x,y]=HS[k],[ax,ay]=anOf(k,f)[0];if(k==='ciws'&&F[f].ciws===1){x=ax;y=84}
   const t=typeof TAG[k]==='function'?TAG[k](f):TAG[k],below=y>200;
   return '<g class="hs'+(k===sel?' on':'')+'" data-h="'+k+'" tabindex="0" role="button" aria-label="'+esc(E[HS2E[k]].zh)+'"><path class="ld" d="M'+x+','+y+' L'+ax+','+ay+'"/><circle cx="'+ax+'" cy="'+ay+'" r="2.5" class="ad"/><circle class="pulse" cx="'+x+'" cy="'+y+'" r="14"/><circle class="bg" cx="'+x+'" cy="'+y+'" r="14"/><g class="ic" transform="translate('+(x-9)+','+(y-9)+') scale(.75)"><path d="'+IC[E[HS2E[k]].ic]+'"/></g><text class="tag" x="'+x+'" y="'+(below?y+29:y-20)+'" text-anchor="middle">'+esc(t)+'</text></g>'}).join('');
 }
 function drawShip(){
  const sel=hsOf(cur);
  $('ship').innerHTML=parts(fl)+hsSvg(fl,sel);
- if(sel)$('ship').querySelectorAll('.part[data-c="'+sel+'"]').forEach(e=>e.classList.add('on'));
+ if(sel)$('ship').querySelectorAll('.zone[data-c="'+sel+'"]').forEach(e=>e.classList.add('on'));
  $('cap').textContent='FLIGHT '+fl+' · DDG-'+F[fl].hull;
  $('flights').innerHTML=Object.keys(F).map(k=>'<button data-f="'+k+'" aria-pressed="'+(k===fl)+'">'+k+'</button>').join('');
 }
@@ -161,7 +141,7 @@ function varTL(vars){
 }
 function tilesFor(list){
  return '<div class="tiles">'+list.map(([k,note,sr])=>{const e=E[k];if(!e)return '';
-  return '<button class="tile" data-e="'+k+'"><span class="row">'+(isShip(e)?sil(e,46,10):ico(e.ic,18))+'<b>'+esc(e.zh)+'</b></span>'+'<small'+(sr==='Q'?' class="q"':'')+'>'+esc(note||e.en)+'</small></button>'}).join('')+'</div>';
+  return '<button class="tile" data-e="'+k+'"><span class="row">'+sil(k,46,22)+'<b>'+esc(e.zh)+'</b></span>'+'<small'+(sr==='Q'?' class="q"':'')+'>'+esc(note||e.en)+'</small></button>'}).join('')+'</div>';
 }
 function derived(id){ // for platforms: systems & munitions that list it
  const out=[];for(const k in E){const o=(E[k].on||[]).find(x=>x[0]===id);if(o&&!isShip(E[k]))out.push([k,o[1],o[2]])}return out;
@@ -171,7 +151,7 @@ function platCompare(id){
  const B=E.burke;const bv=lb=>{const s=B.st.find(x=>x[0]===lb);return s&&s[1]};
  if(id==='burke'){
   return '<div class="sec"><h4>外國衍生與對照艦級</h4><div class="dcards">'+Object.keys(DER).map(k=>{const e=E[k];
-   return '<button class="dcard" data-e="'+k+'"><span class="row">'+shipSil(60,12)+'</span><b>'+esc(e.zh)+'</b><small>'+esc(DER[k].rel)+'</small>'+M.slice(0,4).map(([lb,u])=>{const s=e.st.find(x=>x[0]===lb);if(!s)return '';const d=(s[1]-bv(lb))/bv(lb)*100;return '<div class="dl"><span>'+lb+'</span><i class="'+(d>0.5?'up':d<-0.5?'dn':'eq')+'">'+(Math.abs(d)<0.5?'＝':(d>0?'+':'')+d.toFixed(0)+'%')+'</i></div>'}).join('')+'</button>'}).join('')+'</div></div>';
+   return '<button class="dcard" data-e="'+k+'"><span class="row">'+sil(k,72,24)+'</span><b>'+esc(e.zh)+'</b><small>'+esc(DER[k].rel)+'</small>'+M.slice(0,4).map(([lb,u])=>{const s=e.st.find(x=>x[0]===lb);if(!s)return '';const d=(s[1]-bv(lb))/bv(lb)*100;return '<div class="dl"><span>'+lb+'</span><i class="'+(d>0.5?'up':d<-0.5?'dn':'eq')+'">'+(Math.abs(d)<0.5?'＝':(d>0?'+':'')+d.toFixed(0)+'%')+'</i></div>'}).join('')+'</button>'}).join('')+'</div></div>';
  }
  if(!DER[id]||!E[id].st.length)return '';
  const e=E[id];
@@ -187,7 +167,7 @@ function render(){
  const crumbs=hist.slice(-3).map((k,i,a)=>(i?'<i>›</i>':'')+'<button data-e="'+k+'" data-crumb="'+(hist.length-a.length+i)+'">'+esc(shortName(k))+'</button>').join('');
  let h='<div class="nav"><button class="ib" id="back" aria-label="上一頁"'+(hist.length<2?' disabled':'')+'>←</button><div class="crumb">'+crumbs+'</div><button class="ib" id="foldAll" aria-label="全部收合或展開" title="全部收合／展開">≡</button><button class="ib'+(pins.includes(cur)?' on':'')+'" id="pin" aria-label="加入比較" title="加入比較">⇄</button></div>';
  h+='<div class="enter">';
- h+='<div class="hero"><div class="tileic'+(e.cat==='radar'?' sweep':'')+'">'+(ART(cur)||(isShip(e)?sil(e,54,12):ico(e.ic||'ship',34)))+'</div><div><h3>'+esc(e.zh)+'</h3><div class="en">'+esc(e.en)+'</div>'+(e.cc&&e.cc.length?'<div class="hflags">'+flags(e.cc,15,6)+'</div>':'')+'<div class="meta"><span class="pill c">'+esc(typeOf(cur))+'</span>'+(e.yr?'<span class="pill">'+e.yr+'</span>':'')+(e.mk?'<span class="pill">'+mkHtml(e.mk)+'</span>':'')+(e.note?'<span class="pill">'+esc(e.note)+'</span>':'')+'</div></div></div>';
+ h+='<div class="hero"><div class="tileic'+(e.cat==='radar'?' sweep':'')+'">'+(ART(cur)||ART(e.cls||cur)||ico(e.ic||'ship',34))+'</div><div><h3>'+esc(e.zh)+'</h3><div class="en">'+esc(e.en)+'</div>'+(e.cc&&e.cc.length?'<div class="hflags">'+flags(e.cc,15,6)+'</div>':'')+'<div class="meta"><span class="pill c">'+esc(typeOf(cur))+'</span>'+(e.yr?'<span class="pill">'+e.yr+'</span>':'')+(e.mk?'<span class="pill">'+mkHtml(e.mk)+'</span>':'')+(e.note?'<span class="pill">'+esc(e.note)+'</span>':'')+'</div></div></div>';
  if(e.kpi&&e.kpi.length)h+='<div class="kpis">'+e.kpi.map(([l,v,u,sr])=>'<div class="kpi"><small>'+esc(l)+tag(sr)+'</small><b'+(/^[\d.,–~≈<>×+\-\s]+$/.test(v)?'':' class="txt"')+'>'+esc(v)+(u?'<em>'+esc(u)+'</em>':'')+'</b></div>').join('')+'</div>';
  h+=specBox(cur);
  if(e.st&&e.st.length){const L0=levels(cur)[0];h+='<button class="vsb" data-vs="'+cur+'"><span>同類完整比較</span><small>'+esc(L0.l)+' · '+(L0.ks.length>1?L0.ks.length+' 項 · 參數與外型':'目前只有這一項，可放寬範圍')+'</small><i>↗</i></button>'}
@@ -234,6 +214,7 @@ const DRAWN={type42:'type42',type22:'type22','county-class':'county',type21:'typ
 function onBurke(id){if(id==='burke')return true;if(!onBurkeFlights(id).length)return false;return E[id].t!=='mun'||(E[id].on||[]).some(o=>o[0]==='burke')}
 function picture(id,big){
  const e=E[id],a=ART(id)||(e.cls&&ART(e.cls));if(a)return [a,''];
+ const sh=SHAPE(id);if(sh)return ['<img src="'+sh.src+'" alt="'+esc(e.zh)+'">',''];
  const pl=plan(id);if(pl)return ['<svg class="planp" viewBox="0 0 '+(pl.L*10)+' '+(pl.B*10)+'" role="img" aria-label="'+esc(e.zh)+'"><svg class="plan" width="'+pl.L*10+'" height="'+pl.B*10+'" '+pl.inner+'</svg>',(pl.own?'外型示意':'通用外型')+' · 俯視，長寬照機長與翼展'];
  const d=DRAW[DRAWN[id]||DRAWN[e.cls]];if(d)return ['<svg viewBox="0 0 400 '+(d.v==='俯視'?130:112)+'" role="img" aria-label="'+esc(e.zh)+'">'+d.svg()+'</svg>','外型示意 · '+d.v];
  if(e.t==='sys')return ['<svg class="big" viewBox="0 0 24 24" role="img" aria-label="'+esc(e.zh)+'"><path d="'+IC[e.ic]+'"/></svg>','圖示'];
@@ -248,7 +229,7 @@ function stage(){
  const gs=own?own.st.map(s=>{const v=L.ks.map(k=>k===cur&&own===cls?e.cls:k).map(k=>(E[k].st.find(x=>x[0]===s[0]&&x[2]===s[2])||[])[1]).filter(x=>x!=null);return [s,Math.max(...v),v.length]}).filter(x=>x[1]>0&&x[0][1]>0).sort((a,b)=>b[2]-a[2]).slice(0,5):[];
  const links=[['搭載',[...(e.loads||[]),...(e.t==='plat'?derived(e.cls&&!derived(cur).length?e.cls:cur):[])]],['搭載平台',e.t==='plat'?[]:e.on||[]],['由誰發射',e.by||[]]].map(([t,l])=>[t,[...new Set(l.map(o=>o[0]))].filter(k=>E[k])]).filter(x=>x[1].length);
  $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span><button class="toburke" data-e="burke">柏克級拆解圖</button>'+p+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
-  (links.length?'<div class="rail glass">'+links.map(([t,ids])=>'<div class="grp"><span>'+t+'</span><div>'+ids.map(k=>'<button class="chipb" data-e="'+k+'">'+ico(icOf(k)==='ship'&&!isShip(E[k])?E[k].ic:icOf(k),18)+esc(shortName(k))+'</button>').join('')+'</div></div>').join('')+'</div>':'')+
+  (links.length?'<div class="rail glass">'+links.map(([t,ids])=>'<div class="grp"><span>'+t+'</span><div>'+ids.map(k=>'<button class="chipb" data-e="'+k+'">'+sil(k,34,18)+esc(shortName(k))+'</button>').join('')+'</div></div>').join('')+'</div>':'')+
   (gs.length?'<div class="gauges">'+gs.map(([s,mx,n])=>gauge(n>1?s[1]:0,mx,s[0]+(s[2]?' '+s[2]:''),fmt(s[1]))).join('')+'</div><p class="vs" style="margin:6px 4px 0">'+(own===cls?'所屬艦級「'+esc(cls.zh)+'」的數值。':'')+(gs[0][2]>1?'滿格是「'+esc(L.l)+'」裡的最大值':'資料庫目前只有這一項「'+esc(L.l)+'」，所以只列數值、不畫比例')+'</p>':'');
 }
 function setFlight(f){fl=f;drawShip();rail();gauges();timeline();render()}
@@ -258,7 +239,7 @@ function timeline(){
  $('tl').innerHTML=bands.map(([f,a,b])=>'<g class="band2" data-f="'+f+'"><rect x="'+X(a)+'" y="34" width="'+(X(b+1)-X(a)-3)+'" height="26" rx="6" fill="'+(f===fl?'#b8562a':'#e3d3bd')+'"/><text x="'+(X(a)+8)+'" y="52" font-weight="700" font-size="15" fill="'+(f===fl?'#fff8f0':'#2a1d14')+'">'+f+'</text></g>').join('')+
  marks.map(([n,l],i)=>'<path d="M'+X(n)+',62 v'+(i%2?30:14)+'" stroke="#86695a"/><circle cx="'+X(n)+'" cy="62" r="3" fill="#2a1d14"/><text x="'+(X(n)+4)+'" y="'+(i%2?102:86)+'" font-size="13" fill="#86695a">'+l+'</text>').join('')+
  [51,79,125].map(n=>'<text x="'+X(n)+'" y="24" font-size="13" fill="#86695a">DDG-'+n+'</text>').join('')+'<text x="'+X(134)+'" y="24" font-size="13" fill="#86695a">建造中 →</text>';
- $('mini').innerHTML=Object.keys(F).map(k=>'<button data-f="'+k+'" aria-pressed="'+(k===fl)+'"><svg viewBox="20 0 980 280">'+parts(k).replace(/data-c="/g,'data-x="')+'</svg><b>'+k+'</b><div class="chg">'+CHG[k].map(([t,m])=>'<span class="'+(m?'':'o')+'">'+esc(t)+'</span>').join('')+'</div></button>').join('');
+ $('mini').innerHTML=Object.keys(F).map(k=>'<button data-f="'+k+'" aria-pressed="'+(k===fl)+'"><svg viewBox="20 40 980 220">'+parts(k).replace(/data-c="/g,'data-x="')+'</svg><b>'+k+'</b><div class="chg">'+CHG[k].map(([t,m])=>'<span class="'+(m?'':'o')+'">'+esc(t)+'</span>').join('')+'</div></button>').join('');
 }
 function ops(){
  $('der').innerHTML=['tico','kongo','atago','maya','sejong','alvaro','hobart','nansen'].map(k=>'<button data-e="'+k+'"><b>'+esc(E[k].zh)+'</b><span class="sq">'+Array.from({length:E[k].n||0},()=>'<i class="s"></i>').join('')+'</span></button>').join('');
@@ -272,7 +253,7 @@ function find(){
  const q=$('q').value.trim().toLowerCase();
  hit=(q?idx.filter(x=>q.split(/\s+/).every(w=>x.s.includes(w))):idx).map(x=>x.k);hi=0;
  const grp=[['元件','sys'],['彈藥','mun'],['載台','plat']];let n=0;
- $('pres').innerHTML=grp.map(([g,t])=>{const ks=hit.filter(k=>E[k].t===t);if(!ks.length)return '';return '<div class="gh">'+g+'</div>'+ks.map(k=>'<button data-i="'+(n++)+'" data-e="'+k+'">'+(isShip(E[k])?sil(E[k],28,8):ico(E[k].ic,20))+esc(E[k].zh)+'<small>'+esc(E[k].en)+'</small></button>').join('')}).join('')||'<div class="gh">找不到</div>';
+ $('pres').innerHTML=grp.map(([g,t])=>{const ks=hit.filter(k=>E[k].t===t);if(!ks.length)return '';return '<div class="gh">'+g+'</div>'+ks.map(k=>'<button data-i="'+(n++)+'" data-e="'+k+'">'+sil(k,34,20)+esc(E[k].zh)+'<small>'+esc(E[k].en)+'</small></button>').join('')}).join('')||'<div class="gh">找不到</div>';
  hit=[...$('pres').querySelectorAll('button')].map(b=>b.dataset.e);mark();
 }
 function mark(){$('pres').querySelectorAll('button').forEach((b,i)=>b.classList.toggle('on',i===hi));const b=$('pres').querySelector('button.on');if(b&&b.scrollIntoView)b.scrollIntoView({block:'nearest'})}
@@ -312,6 +293,7 @@ function shapeSvg(k,L,D,x,y,sc){const e=E[k],w=L*sc,cl=k===vsId?'cur':'';
 /** Top view stretched to the real 機長 × 翼展 (nose right), or null when either is unknown. */
 const PLAN={fighter:'fighter',tanker:'kc130h',transport:'kc130h',patrol:'neptune',aew:'neptune',bizjet:'bizjet'};
 function plan(k){const e=E[k];if(e.cat!=='aircraft')return null;
+ const im=SHAPE(k);if(im){const g=lb=>(e.st.find(s=>s[0]===lb)||[])[1],L=g('機長'),B=g('翼展');if(L&&B)return {L,B,own:true,inner:'viewBox="0 0 '+im.w+' '+im.h+'" preserveAspectRatio="none" overflow="visible"><image href="'+im.src+'" width="'+im.w+'" height="'+im.h+'" preserveAspectRatio="none"/></svg>'}}
  const own=DRAW[DRAWN[k]],d=own&&own.v==='俯視'?own:DRAW[PLAN[e.rec.role]||'seaharrier'],v=lb=>(e.st.find(s=>s[0]===lb)||[])[1],L=v('機長'),B=v('翼展');if(!L||!B)return null;
  const n=[...d.svg().matchAll(/points="([^"]+)"/g)].flatMap(m=>m[1].split(' ').map(p=>p.split(',').map(Number))),xs=n.map(p=>p[0]),ys=n.map(p=>p[1]),a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),f=Math.max(...ys);
  return {L,B,own:d===own,inner:'viewBox="'+[a,c,b-a,f-c].join(' ')+'" preserveAspectRatio="none" overflow="visible">'+d.svg()+'</svg>'}}
@@ -319,13 +301,13 @@ function plan(k){const e=E[k];if(e.cat!=='aircraft')return null;
 function fleet(ks){
  const ps=ks.map(k=>[k,plan(k)]).filter(x=>x[1]);if(!ps.length)return '<div class="vs">這一類沒有機長與翼展資料，暫時無法按比例畫外型。</div>';
  const mL=Math.max(...ps.map(x=>x[1].L)),mB=Math.max(...ps.map(x=>x[1].B));
- return '<div class="fleetw"><div class="fleet" style="--m:min('+(270/mL).toFixed(2)+'px,calc(88cqw / '+mB+'))">'+ps.map(([k,p])=>'<button class="fl'+(k===vsId?' cur':'')+'" data-e="'+k+'"><span class="fp" style="width:calc('+p.B+' * var(--m));height:calc('+p.L+' * var(--m))"><svg class="plan" style="width:calc('+p.L+' * var(--m));height:calc('+p.B+' * var(--m))" '+p.inner+'</span><b>'+flag((E[k].cc||[])[0],12)+' '+esc(shortName(k))+'</b><small>機長 '+fmt(p.L)+' m · 翼展 '+fmt(p.B)+' m</small></button>').join('')+'</div></div><div class="vs">全部用同一比例尺，長寬照機長與翼展畫。輪廓為示意，之後換成實際外型圖</div>'}
+ return '<div class="fleetw"><div class="fleet" style="--m:min('+(270/mL).toFixed(2)+'px,calc(88cqw / '+mB+'))">'+ps.map(([k,p])=>'<button class="fl'+(k===vsId?' cur':'')+'" data-e="'+k+'"><span class="fp" style="width:calc('+p.B+' * var(--m));height:calc('+p.L+' * var(--m))"><svg class="plan" style="width:calc('+p.L+' * var(--m));height:calc('+p.B+' * var(--m))" '+p.inner+'</span><b>'+flag((E[k].cc||[])[0],12)+' '+esc(shortName(k))+'</b><small>機長 '+fmt(p.L)+' m · 翼展 '+fmt(p.B)+' m</small></button>').join('')+'</div></div><div class="vs">全部用同一比例尺，長寬照機長與翼展畫</div>'}
 function vsShapes(ks){
  if(E[ks[0]].cat==='aircraft')return fleet(ks);
  const ds=ks.map(k=>[k,dimOf(k)]).filter(([,d])=>d.L);if(!ds.length)return '<div class="vs">這一類沒有長度資料，暫時無法按比例畫外型。</div>';
  const mx=Math.max(...ds.map(([,d])=>d.L)),W=760,sc=W/mx,step=mx>150?50:mx>60?20:mx>12?5:1,tick=[];for(let m=0;m<=mx;m+=step)tick.push('<i style="left:'+(m/mx*100).toFixed(2)+'%">'+m+'</i>');
  return '<div class="shapes">'+ds.map(([k,d])=>{const e=E[k],w=d.L*sc,dd=Math.max((d.D||d.L*.07)*sc,3),ex=e.t==='mun'?[dd*1.8,dd*1.8]:e.cat==='heli'?[w*.07,w*.1]:['vehicle','artillery','airdefense'].includes(e.cat)?[w*.27,w*.11]:e.cat==='sub'?[w*.13,w*.09]:[w*.14,w*.08];
-  return '<button class="sr'+(k===vsId?' cur':'')+'" data-e="'+k+'"><span class="sl"><b>'+flag((e.cc||[])[0],12)+' '+esc(shortName(k))+'</b><small>'+fmt(d.L)+' m'+(d.D?' × '+fmt(+(d.D*100).toFixed(1))+' cm':'')+'</small></span><svg viewBox="0 0 '+W+' '+(ex[0]+ex[1]+4).toFixed(1)+'" aria-hidden="true">'+shapeSvg(k,d.L,d.D,0,ex[0]+2,sc)+'</svg></button>'}).join('')+'<div class="ax"><span></span><div>'+tick.join('')+'<em>m</em></div></div></div><div class="vs">同一比例尺'+(E[ks[0]].t==='mun'?'；虛線表示沒有直徑資料、按長度估計':'')+'。形狀為示意，之後換成實際外型圖</div>'}
+  const sh=SHAPE(k),ih=sh?w*sh.h/sh.w:0;return '<button class="sr'+(k===vsId?' cur':'')+'" data-e="'+k+'"><span class="sl"><b>'+flag((e.cc||[])[0],12)+' '+esc(shortName(k))+'</b><small>'+fmt(d.L)+' m'+(d.D?' × '+fmt(+(d.D*100).toFixed(1))+' cm':'')+'</small></span><svg viewBox="0 0 '+W+' '+(sh?ih:ex[0]+ex[1]+4).toFixed(1)+'" aria-hidden="true">'+(sh?'<image href="'+sh.src+'" width="'+w.toFixed(1)+'" height="'+ih.toFixed(1)+'" preserveAspectRatio="none"/>':shapeSvg(k,d.L,d.D,0,ex[0]+2,sc))+'</svg></button>'}).join('')+'<div class="ax"><span></span><div>'+tick.join('')+'<em>m</em></div></div></div><div class="vs">同一比例尺'+(E[ks[0]].t==='mun'?'；彈體粗細為示意':'')+'</div>'}
 function vsOpen(id){id=rid(id);if(!id)return;vsId=id;
  const L=levelAt(id);let ks=L.ks;const all=ks.length;if(vsEra!=='all')ks=ks.filter(k=>eraOf(k)===vsEra||k===id);
  ks.sort((a,b)=>(E[a].yr||9999)-(E[b].yr||9999));
@@ -339,7 +321,7 @@ function vsOpen(id){id=rid(id);if(!id)return;vsId=id;
  const [lb,u]=vsKey?vsKey.split('|'):['',''];const vk=ks.map(k=>[k,valOf(k,lb,u)]).filter(x=>x[1]!=null).sort((a,b)=>b[1]-a[1]),mx=vk.length?vk[0][1]:1;
  if(ks.length>1)h+='<div class="vsec"><h4>排行</h4><div class="keys">'+labels.map(k=>{const [l,uu]=k.split('|');return '<button data-vkey="'+esc(k)+'" aria-pressed="'+(k===vsKey)+'">'+esc(l)+'</button>'}).join('')+'</div>'+vk.map(([k,v],i)=>{const s=E[k].st.find(x=>x[0]===lb&&x[2]===u),pr=prOf(k,vk.map(x=>x[0]),lb,u);return '<div class="rk'+(k===id?' cur':'')+'" data-e="'+k+'"><span class="n">'+(i+1)+'</span><span class="nm">'+flag((E[k].cc||[])[0],12)+' '+esc(shortName(k))+'<small>'+(E[k].yr||'—')+' · '+esc((E[k].cc||[]).map(c=>CC[c]||c).slice(0,4).join('、'))+((E[k].cc||[]).length>4?' 等':'')+'</small></span><div class="trk"><i class="fill" style="background:'+(DIR[lb]?prCol(pr,1):'#a99886')+'" data-w="'+(v/mx*100).toFixed(1)+'"></i></div><b>'+fmt(v)+' <small>'+esc(u)+'</small>'+tag(s[3])+'</b></div>'}).join('')+'</div>';
  // full table
- h+='<div class="vsec"><h4>全部參數</h4><div class="vtw"><table class="vt"><thead><tr><th></th>'+ks.map(k=>'<th class="'+(k===id?'cur':'')+'"><button data-e="'+k+'">'+(isShip(E[k])?sil(E[k],40,9):ico(E[k].ic||'ship',18))+'<b>'+esc(shortName(k))+'</b><small>'+(E[k].yr||'—')+'</small>'+flags(E[k].cc,12,3)+'</button></th>').join('')+'</tr></thead><tbody>'+labels.map(key=>{const [l,uu]=key.split('|'),vals=ks.map(k=>valOf(k,l,uu)),m=Math.max(...vals.filter(v=>v!=null));
+ h+='<div class="vsec"><h4>全部參數</h4><div class="vtw"><table class="vt"><thead><tr><th></th>'+ks.map(k=>'<th class="'+(k===id?'cur':'')+'"><button data-e="'+k+'">'+sil(k,48,24)+'<b>'+esc(shortName(k))+'</b><small>'+(E[k].yr||'—')+'</small>'+flags(E[k].cc,12,3)+'</button></th>').join('')+'</tr></thead><tbody>'+labels.map(key=>{const [l,uu]=key.split('|'),vals=ks.map(k=>valOf(k,l,uu)),m=Math.max(...vals.filter(v=>v!=null));
   return '<tr><td class="lb">'+esc(l)+'<small>'+esc(uu)+'</small></td>'+ks.map((k,i)=>{const v=vals[i];if(v==null)return '<td class="'+(k===id?'cur':'')+'"><span class="na">—</span></td>';const s=E[k].st.find(x=>x[0]===l&&x[2]===uu),best=DIR[l]&&v===m;return '<td class="'+(k===id?'cur':'')+(best?' best':'')+'"><span>'+fmt(v)+'</span>'+tag(s[3])+'<div class="trk"><i class="fill" data-w="'+(v/m*100).toFixed(1)+'"></i></div></td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div><div class="vs">— 代表沒有可查證的數字；欄位依服役年排序；點名稱進入該項</div></div>';
  $('vsBody').innerHTML=h;fold($('vsBody'),'.vsec');$('vsOv').classList.add('show');document.body.classList.add('noscroll');
  try{history.replaceState(null,'','#vs-'+id)}catch(_){}
@@ -510,7 +492,7 @@ function tray(){
 function compare(){
  const ks=pins,cols='minmax(6em,9em) '+ks.map(()=>'minmax(0,1fr)').join(' ');
  const labels=[];ks.forEach(k=>(E[k].st||[]).forEach(s=>{const key=s[0]+'|'+s[2];if(!labels.includes(key))labels.push(key)}));
- let h='<div class="cmph" style="grid-template-columns:'+cols+'"><span></span>'+ks.map(k=>'<div><button class="tile" data-e="'+k+'" style="width:100%"><span class="row">'+(isShip(E[k])?sil(E[k],40,9):ico(E[k].ic,18))+'<b>'+esc(E[k].zh)+'</b></span><small>'+esc(typeOf(k))+'</small>'+flags(E[k].cc,11,4)+'</button></div>').join('')+'</div>';
+ let h='<div class="cmph" style="grid-template-columns:'+cols+'"><span></span>'+ks.map(k=>'<div><button class="tile" data-e="'+k+'" style="width:100%"><span class="row">'+sil(k,48,24)+'<b>'+esc(E[k].zh)+'</b></span><small>'+esc(typeOf(k))+'</small>'+flags(E[k].cc,11,4)+'</button></div>').join('')+'</div>';
  h+=labels.map(key=>{const [lb,u]=key.split('|'),vals=ks.map(k=>{const s=(E[k].st||[]).find(x=>x[0]===lb&&x[2]===u);return s?s[1]:null}),mx=Math.max(...vals.filter(v=>v!=null));
   return '<div class="cr" style="grid-template-columns:'+cols+'"><span class="lb">'+esc(lb)+' · '+esc(u)+'</span>'+vals.map(v=>'<div class="cb">'+(v==null?'<span style="color:var(--mut)">—</span>':'<span>'+fmt(v)+'</span><div class="trk"><i class="fill" data-w="'+(v/mx*100).toFixed(1)+'"></i></div>')+'</div>').join('')+'</div>'}).join('');
  if(!labels.length)h+='<p class="vs">這幾項沒有共同的數字參數。</p>';
@@ -555,8 +537,8 @@ document.addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-h],.nd');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();g.click?g.click():g.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
 // hover link hotspot <-> part
-$('ship').addEventListener('mouseover',e=>{const h=e.target.closest('[data-h]');$('ship').querySelectorAll('.part.hov').forEach(p=>p.classList.remove('hov'));if(h)$('ship').querySelectorAll('.part[data-c="'+h.dataset.h+'"]').forEach(p=>p.classList.add('hov'))});
-$('ship').addEventListener('click',e=>{const p=e.target.closest('.part[data-c]');if(p&&HS2E[p.dataset.c])open(HS2E[p.dataset.c])});
+$('ship').addEventListener('mouseover',e=>{const h=e.target.closest('[data-h]');$('ship').querySelectorAll('.zone.hov').forEach(p=>p.classList.remove('hov'));if(h)$('ship').querySelectorAll('.zone[data-c="'+h.dataset.h+'"]').forEach(p=>p.classList.add('hov'))});
+$('ship').addEventListener('click',e=>{const p=e.target.closest('.zone[data-c]');if(p&&HS2E[p.dataset.c])open(HS2E[p.dataset.c])});
 $('srcs').innerHTML=Object.keys(SRC).filter(k=>SRC[k][2]).map(k=>'<li>'+tag(k)+' <a href="'+SRC[k][2]+'">'+esc(SRC[k][1])+'</a></li>').join('');
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^sim-/.test(h)){simFromHash(h);return}if(/^maker-/.test(h)){mkOpen(h.slice(6));return}mkClose(true);const k=rid(h);if(!k)return;if(/^vs-/.test(h)){if(k!==cur)open(k);vsOpen(k);return}vsClose(true);if(k!==cur)open(k)});
 

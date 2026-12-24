@@ -29,9 +29,11 @@ button:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-
 .stage{position:relative;overflow:hidden;padding:6px;background:radial-gradient(110% 100% at 62% 28%,#fffaf3 0%,#f3e9da 75%)}
 .stage::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#8a6f5a12 1px,transparent 1px),linear-gradient(90deg,#8a6f5a12 1px,transparent 1px);background-size:24px 24px;pointer-events:none}
 #ship{width:100%;height:auto;display:block;position:relative}
-.part{fill:#efe4d3;stroke:var(--hull);stroke-width:1.4;transition:fill .25s,stroke .25s}
-.part.on{stroke:var(--acc);stroke-width:2.6;fill:#f6c9ae}
-.part.hov{fill:#f8dccb}
+.zone{fill:#b8562a;fill-opacity:0;stroke:none;cursor:pointer;transition:fill-opacity .2s}
+.zone.on{fill-opacity:.24;stroke:var(--acc);stroke-width:2.4}
+.zone.hov{fill-opacity:.16}
+img[src*="/art/"],image{image-rendering:pixelated}
+.sil{height:auto;object-fit:contain;flex:none}
 .thin{fill:none;stroke:var(--hull);stroke-width:1}
 .hs{cursor:pointer}
 .hs .bg{fill:#fffaf3;stroke:var(--acc);stroke-width:1.6;transition:r .15s}
@@ -305,7 +307,7 @@ body.noscroll{overflow:hidden}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr));gap:8px}
 .wc{display:grid;grid-template-columns:52px minmax(0,1fr);gap:2px 10px;text-align:left;border:1px solid var(--line);background:#fffaf3;border-radius:14px;padding:10px;transition:border-color .15s,transform .15s;align-content:start}
 .wc:hover{border-color:var(--acc);transform:translateY(-1px)}.wc[aria-current=true]{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc)}
-.wc .wpic{grid-row:1/4;width:52px;height:52px;border-radius:12px;background:var(--p2);display:grid;place-items:center;overflow:hidden}.wc .wpic svg{max-width:46px;fill:none;stroke:var(--hull);stroke-width:1.5}.wc .wpic img,.tileic img{width:100%;height:100%;object-fit:cover}
+.wc .wpic{grid-row:1/4;width:52px;height:52px;border-radius:12px;background:var(--p2);display:grid;place-items:center;overflow:hidden}.wc .wpic svg{max-width:46px;fill:none;stroke:var(--hull);stroke-width:1.5}.wc .wpic img,.tileic img{width:100%;height:100%;object-fit:contain;padding:3px}
 .wc b{line-height:1.25}.wc small{color:var(--mut);font-size:12.5px;overflow-wrap:anywhere}
 .wc .full{grid-column:1/-1;display:flex;align-items:center;gap:8px;margin-top:6px;font-size:12px;color:var(--mut)}
 .meter{flex:1;height:5px;border-radius:3px;background:#e9dac5;overflow:hidden}.meter i{display:block;height:100%;background:var(--warn)}.meter i.ok{background:var(--ok)}

@@ -39,7 +39,7 @@ node lets-gooooo/tools/lets.mjs import 我的戰例.json
 
 ## 換這一場的圖
 
-封面放 `art/battles/<id>/cover.webp`，命中特寫的艦體放 `art/battles/<id>/hit.svg`。詳見 [換圖說明](ART_GUIDE.md)。
+封面放 `art/battles/<id>/cover.png`，命中特寫的艦體放 `art/battles/<id>/hit.png`；兩張都用 `tools/art/scenes.py` 產生，才會跟其他戰例同一種像素風格。詳見 [換圖說明](ART_GUIDE.md)。
 
 ## 陸戰、空襲與潛艦的額外欄位
 

@@ -9,7 +9,7 @@ description: Maintain the Let's gooooo section (lets-gooooo/) of hgvf.github.io 
 |---|---|
 | 新增戰例 | `skills/lets-battle-json/SKILL.md`（格式與查證規則） |
 | 新增或補齊武器 | `skills/lets-weapon-json/SKILL.md` |
-| 換圖、換動畫、3D 模型 | `lets-gooooo/docs/ART_GUIDE.md` |
+| 換圖、換動畫、3D 模型；**新增武器或戰例時補像素圖** | `lets-gooooo/docs/ART_GUIDE.md`（工具在 `lets-gooooo/tools/art/`） |
 | 整場戰役 | `skills/war-atlas/SKILL.md`（另一個子站） |
 
 ## 流程
