@@ -1,0 +1,195 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "c-802",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "C-802 反艦飛彈（鷹擊 83 家族）",
+  "en": "C-802 / YJ-83 family"
+ },
+ "year": 1998,
+ "maker": "中國航天科工三院",
+ "countries": [
+  "CN",
+  "IR",
+  "PK",
+  "BD",
+  "MM",
+  "ID",
+  "TH"
+ ],
+ "summary": "中國外銷的渦輪噴射反艦飛彈，伊朗仿製成「努爾」。2006 年外界長期認為擊中哈尼特號的就是它。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "120（C-802）／180（YJ-83、C-802A）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.9,
+   "text": "0.9（YJ-83 終端可達 1.4）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 800,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.38,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 36,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.22,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 190,
+   "text": "190（YJ-83）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆破片或半穿甲",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-83",
+    "Wikipedia：Noor (missile)",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "guidance": {
+   "value": "慣性中段＋主動雷達終端",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "渦輪噴射引擎",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-83",
+    "Wikipedia：Noor (missile)",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "launch_platforms": {
+   "value": "艦艇、岸置發射車、飛機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-83",
+    "Wikipedia：Noor (missile)",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-83",
+    "Wikipedia：Noor (missile)",
+    "Wikipedia：INS Hanit"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120–180",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "190",
+   "kg",
+   "A"
+  ],
+  [
+   "速度",
+   "0.9",
+   "馬赫",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "YJ-83",
+   "year": 1998,
+   "note": "射程 180 km",
+   "src": "A"
+  }
+ ],
+ "variants_note": "C-802 為外銷型，C-802A 射程加長；伊朗仿製型稱努爾（Noor）。",
+ "usage": [
+  {
+   "text": "貼著海面飛，最後階段打開自己的雷達找船。",
+   "src": "A"
+  },
+  {
+   "text": "哈尼特號事件究竟是 C-802 還是較小的 C-701，來源說法不同。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-07-14",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "黎巴嫩真主黨",
+   "result": "向以色列軍艦發射；一艘商船遭另一枚飛彈擊沉或擊傷的說法並存",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性導引",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動雷達尋標",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "yj-83",
+  "c802",
+  "noor",
+  "努爾",
+  "鷹擊83",
+  "css-n-8"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：YJ-83",
+   "url": "https://en.wikipedia.org/wiki/YJ-83"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Noor (missile)",
+   "url": "https://en.wikipedia.org/wiki/Noor_(missile)"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：INS Hanit",
+   "url": "https://en.wikipedia.org/wiki/INS_Hanit"
+  }
+ }
+}

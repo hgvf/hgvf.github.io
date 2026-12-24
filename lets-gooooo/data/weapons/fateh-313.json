@@ -1,0 +1,201 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "fateh-313",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "征服者 313 彈道飛彈",
+  "en": "Fateh-313"
+ },
+ "year": null,
+ "maker": "伊朗航太工業組織",
+ "countries": [
+  "IR"
+ ],
+ "summary": "征服者 110 的長程版本，用固體燃料，準備時間比飛毛腿短得多。",
+ "specs": {
+  "range": {
+   "value": 500,
+   "text": "300–500（各來源不一）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Fateh-313",
+    "Wikipedia：Fateh-110",
+    "Wikipedia：Operation Martyr Soleimani"
+   ]
+  },
+  "weight_kg": {
+   "value": 3245,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.76,
+   "text": "8.76（條目標示需要引註）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 61.2,
+   "text": "61.2（條目標示需要引註）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 380,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性，終端光電（伊朗說法）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 30,
+   "text": "10–30（Iran Watch 依損害推估）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Fateh-313",
+    "Wikipedia：Fateh-110",
+    "Wikipedia：Operation Martyr Soleimani"
+   ]
+  },
+  "propulsion": {
+   "value": "單節固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "機動發射車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Fateh-313",
+    "Wikipedia：Fateh-110",
+    "Wikipedia：Operation Martyr Soleimani"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "卡車底盤發射架",
+   "src": "A"
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Fateh-313",
+    "Wikipedia：Fateh-110",
+    "Wikipedia：Operation Martyr Soleimani"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節，固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Fateh-313",
+    "Wikipedia：Fateh-110",
+    "Wikipedia：Operation Martyr Soleimani"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "300–500",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "380",
+   "kg",
+   "A"
+  ],
+  [
+   "圓形公算誤差",
+   "10–30",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "屬於征服者 110（2002 年服役）家族。",
+ "usage": [
+  {
+   "text": "固體燃料不必在發射前加注，從停車到發射很快。",
+   "src": "A"
+  },
+  {
+   "text": "伊朗媒體說 2020 年 1 月的攻擊使用征服者 313 與奇雅姆。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2020-01-08",
+   "conflict": "美伊衝突 · 艾因阿薩德",
+   "who": "伊朗革命衛隊航太部隊",
+   "result": "攻擊伊拉克境內美軍基地",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "慣性導引",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "光電修正",
+   "note": "依伊朗官方說法",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "fateh",
+  "fateh-110",
+  "征服者",
+  "法塔赫"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Fateh-313",
+   "url": "https://en.wikipedia.org/wiki/Fateh-313"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Fateh-110",
+   "url": "https://en.wikipedia.org/wiki/Fateh-110"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Martyr Soleimani",
+   "url": "https://en.wikipedia.org/wiki/Operation_Martyr_Soleimani"
+  }
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "2k12-kub",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "2K12 立方體防空系統（SA-6）",
+  "en": "2K12 Kub (SA-6 Gainful)"
+ },
+ "year": 1967,
+ "maker": "蘇聯",
+ "countries": [
+  "RU",
+  "SY",
+  "EG",
+  "LY",
+  "IQ",
+  "RS",
+  "PL",
+  "CZ",
+  "SK",
+  "HU",
+  "BG",
+  "RO",
+  "UA",
+  "IN",
+  "CU",
+  "VN"
+ ],
+ "summary": "跟著裝甲部隊走的履帶防空系統，一輛雷達車帶四輛三聯裝發射車。1973 年讓以色列空軍吃足苦頭，1982 年在貝卡谷地幾乎全滅。",
+ "specs": {
+  "compat_missiles": {
+   "value": "3M9、3M9M1、3M9M3、3M9M4",
+   "src": "A"
+  },
+  "range": {
+   "value": 24,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "2P25 履帶發射車",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 3,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "1S91 雷達車 ×1、2P25 發射車 ×4、再裝填車 ×4",
+   "src": "A"
+  },
+  "radar": {
+   "value": "1S91 SURN（北約 Straight Flush），搜索與照射合一，約 75 km",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "1S91 連續波照射，另有光學瞄準",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "mobility": {
+   "value": "履帶自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "built_count": {
+   "value": 500,
+   "text": "500（發射車，條目標註存疑）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：2K12 Kub",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "24",
+   "km",
+   "A"
+  ],
+  [
+   "飛彈速度",
+   "2.8",
+   "馬赫",
+   "A"
+  ],
+  [
+   "每車飛彈",
+   "3",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "2K12 Kub",
+   "year": 1967,
+   "note": "最早量產型",
+   "src": "A"
+  },
+  {
+   "name": "Kub-M1",
+   "year": 1973,
+   "note": "改良型",
+   "src": "A"
+  },
+  {
+   "name": "Kub-M3",
+   "year": 1976,
+   "note": "再改良型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "雷達車找到目標後用連續波照著它，飛彈靠反射波飛過去。",
+   "src": "A"
+  },
+  {
+   "text": "會移動是最大優點；雷達一開機就會暴露位置，是反輻射飛彈的目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭",
+   "who": "埃及、敘利亞",
+   "result": "重創以色列 A-4 與 F-4",
+   "src": "A"
+  },
+  {
+   "date": "1982-06-09",
+   "conflict": "1982 黎巴嫩戰爭 · 貝卡谷地",
+   "who": "敘利亞",
+   "result": "據稱發射 57 枚全部落空，陣地遭摧毀",
+   "src": "B"
+  }
+ ],
+ "units_note": "各國編制資料不完整，未逐一列出。",
+ "aliases": [
+  "sa-6",
+  "gainful",
+  "kub",
+  "立方體",
+  "3m9"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：2K12 Kub",
+   "url": "https://en.wikipedia.org/wiki/2K12_Kub"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Mole Cricket 19",
+   "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  }
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "barak-1",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "name": {
+  "zh": "巴拉克一型短程防空飛彈",
+  "en": "Barak 1"
+ },
+ "year": null,
+ "maker": "以色列航太工業（IAI）／拉斐爾",
+ "countries": [
+  "IL",
+  "IN",
+  "CL",
+  "SG"
+ ],
+ "summary": "垂直發射、專門擋反艦飛彈的短程飛彈，用來代替近迫砲。2006 年哈尼特號帶著 64 枚，卻因為系統待命而沒有發射。",
+ "specs": {
+  "range": {
+   "value": 12,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 1",
+    "Wikipedia：INS Hanit",
+    "Wikipedia：Sa'ar 5-class corvette"
+   ]
+  },
+  "speed_mach": {
+   "value": 2.1,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 98,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 17,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 22,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "破片，近炸引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雷達視線指令（CLOS）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 1",
+    "Wikipedia：INS Hanit",
+    "Wikipedia：Sa'ar 5-class corvette"
+   ]
+  },
+  "launcher_type": {
+   "value": "8 聯裝垂直發射模組（1,700 kg）",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 1",
+    "Wikipedia：INS Hanit",
+    "Wikipedia：Sa'ar 5-class corvette"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 1",
+    "Wikipedia：INS Hanit",
+    "Wikipedia：Sa'ar 5-class corvette"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 1",
+    "Wikipedia：INS Hanit",
+    "Wikipedia：Sa'ar 5-class corvette"
+   ]
+  },
+  "combat_system": {
+   "value": "C3I 射控系統 1,300 kg，可獨立運作",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "0.5–12",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2.1",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "22",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "後續發展為巴拉克 8 等新系列。",
+ "usage": [
+  {
+   "text": "從甲板下垂直射出，再轉向目標，四面八方都能打。",
+   "src": "A"
+  },
+  {
+   "text": "系統要處於開啟狀態才有用，待命時來不及反應。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-07-14",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "以色列哈尼特號",
+   "result": "系統處於待命，沒有發射",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "雷達視線指令",
+   "note": "艦上雷達同時追蹤目標與飛彈",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "barak",
+  "巴拉克"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Barak 1",
+   "url": "https://en.wikipedia.org/wiki/Barak_1"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：INS Hanit",
+   "url": "https://en.wikipedia.org/wiki/INS_Hanit"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Sa'ar 5-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Sa%27ar_5-class_corvette"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "saar5-class",
+   "note": "64 枚",
+   "src": "B"
+  }
+ ]
+}

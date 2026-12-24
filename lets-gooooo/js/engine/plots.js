@@ -163,9 +163,9 @@ export function hitView(B, svg, S) {
       i += '<use href="#i-boom" x="47" y="31" width="18" height="18" style="color:var(--hit)"/>';
       if (t < tS) {
         const g = clamp(age / 40, 0, 1), ph = performance.now() / 400, [fx, fy, fw, fh] = V.fire || [IX - 85, IY - 32, 150, 90];
-        f += `<rect x="${fx}" y="${fy}" width="${fw * g + 20}" height="${fh}" fill="#e8742a" opacity="${.18 + .25 * g}"/>`;
-        for (let n = 0; n < 9; n++) { const k = (ph + n * .37) % 3; f += pix(fx + 10 + n * 16 + Math.sin(ph + n) * 5, fy + 32 - k * 30 * g, 6 + k * 5 * g, ['#ffd27a', '#f08a3a', '#d5502a'][n % 3], (.95 - k * .22) * Math.min(1, g * 3 + .3)); }
-        for (let n = 0; n < 10; n++) { const k = (ph * .6 + n * .3) % 3; s += pix(fx - 30 + n * 20 + k * 25, fy - 28 - k * 70, 14 + k * 14, n % 2 ? '#4a423e' : '#6b625a', (.6 - k * .17) * Math.min(1, g * 2 + .2)); }
+        if (V.fire !== false) f += `<rect x="${fx}" y="${fy}" width="${fw * g + 20}" height="${fh}" fill="#e8742a" opacity="${.18 + .25 * g}"/>`;
+        for (let n = 0; V.fire !== false && n < 9; n++) { const k = (ph + n * .37) % 3; f += pix(fx + 10 + n * 16 + Math.sin(ph + n) * 5, fy + 32 - k * 30 * g, 6 + k * 5 * g, ['#ffd27a', '#f08a3a', '#d5502a'][n % 3], (.95 - k * .22) * Math.min(1, g * 3 + .3)); }
+        for (let n = 0; V.fire !== false && n < 10; n++) { const k = (ph * .6 + n * .3) % 3; s += pix(fx - 30 + n * 20 + k * 25, fy - 28 - k * 70, 14 + k * 14, n % 2 ? '#4a423e' : '#6b625a', (.6 - k * .17) * Math.min(1, g * 2 + .2)); }
         if (V.callout) { const [cx, cy] = V.callout.at; s += `<line x1="${IX}" y1="${IY}" x2="${cx}" y2="${cy}" stroke="var(--hit)"/><g transform="translate(${cx} ${cy})"><rect width="150" height="${17 + V.callout.lines.length * 19}" rx="10" fill="var(--hit)"/>${V.callout.lines.map((l, n) => T(10, 21 + n * 19, l, { size: n ? 12 : 13, c: 'var(--onhit)', w: n ? 400 : 800 })).join('')}</g>`; }
         let cx = 40; for (const [a, l] of V.chips || []) if (age >= a) { const w = l.length * 14 + 20; s += `<g transform="translate(${cx} 392)"><rect width="${w}" height="28" rx="14" fill="var(--hit)" opacity=".9"/>${T(10, 19, l, { size: 13, c: 'var(--onhit)' })}</g>`; cx += w + 10; }
         for (const n of V.notes || []) if (live(n, t)) {

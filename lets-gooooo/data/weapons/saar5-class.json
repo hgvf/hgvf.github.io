@@ -1,0 +1,257 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "saar5-class",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "corvette",
+ "icon": "ship",
+ "name": {
+  "zh": "薩爾 5 級巡邏艦（護衛艦）",
+  "en": "Sa'ar 5-class corvette"
+ },
+ "year": 1994,
+ "maker": "美國英格爾斯造船廠",
+ "countries": [
+  "IL"
+ ],
+ "summary": "以色列海軍當年最大的水面艦，美國建造。哈尼特號 2006 年在貝魯特外海被真主黨的反艦飛彈擊中，防空系統當時是關著的。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 1065,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 1275,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 85.64,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 11.88,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 3.45,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 33,
+   "text": "33（燃氣渦輪）／20（柴油機）",
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 3500,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "crew": {
+   "value": 74,
+   "text": "74（官兵 64＋飛行組員 10）",
+   "src": "A"
+  },
+  "vls_cells": {
+   "value": 64,
+   "text": "64（巴拉克一型 8 聯裝模組）",
+   "src": "B"
+  },
+  "propulsion": {
+   "value": "LM2500 燃氣渦輪或 MTU 柴油機 ×2（CODOG）",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "radar": {
+   "value": "EL/M-2218S（後換 EL/M-2258 或 EL/M-2248）",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "EL/M-2221",
+   "src": "A"
+  },
+  "sonar_suite": {
+   "value": "EDO Type 796 艦體聲納、拖曳聲納",
+   "src": "B"
+  },
+  "ew_suite": {
+   "value": "干擾絲火箭、SLQ-25 魚雷誘餌、雷達預警",
+   "src": "B"
+  },
+  "armament": {
+   "value": "魚叉飛彈 ×8、巴拉克一型 ×64、20 mm 方陣近迫砲 ×1、Mk 32 魚雷管 ×6",
+   "src": "B"
+  },
+  "aviation": {
+   "value": "直升機甲板與機庫，AS565 黑豹直升機",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 2.6 億美元",
+   "src": "A"
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "launchers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia：INS Hanit"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "1,275",
+   "t",
+   "A"
+  ],
+  [
+   "巴拉克一型",
+   "64",
+   "枚",
+   "B"
+  ],
+  [
+   "極速",
+   "33",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "同級三艘，後來各換不同的相位陣列雷達。",
+ "usage": [
+  {
+   "text": "長時間巡邏、封鎖海岸線，也當小艦隊的指揮艦。",
+   "src": "A"
+  },
+  {
+   "text": "2006 年中彈前約一小時，有軍官認為沒有威脅而關掉防空系統，沒有回報艦長。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-07-14",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "以色列哈尼特號",
+   "result": "在貝魯特外海遭反艦飛彈擊中，4 人死亡，自力返港",
+   "src": "B"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "harpoon",
+   "note": "8 枚",
+   "src": "B"
+  },
+  {
+   "id": "barak-1",
+   "note": "64 枚",
+   "src": "B"
+  },
+  {
+   "id": "ciws",
+   "note": "1 座",
+   "src": "B"
+  },
+  {
+   "id": "mk32",
+   "note": "2 座三聯裝",
+   "src": "B"
+  }
+ ],
+ "ships": [
+  {
+   "name": "INS Eilat",
+   "zh": "埃拉特",
+   "pennant": "501",
+   "country": "IL",
+   "builder": "英格爾斯",
+   "status": "active",
+   "note": "首艦；1993 年 2 月下水",
+   "src": "A"
+  },
+  {
+   "name": "INS Lahav",
+   "zh": "拉哈夫",
+   "pennant": "502",
+   "country": "IL",
+   "builder": "英格爾斯",
+   "status": "active",
+   "note": "1993 年 8 月下水",
+   "src": "A"
+  },
+  {
+   "name": "INS Hanit",
+   "zh": "哈尼特（矛）",
+   "pennant": "503",
+   "country": "IL",
+   "builder": "英格爾斯",
+   "commissioned": "1995-02-07",
+   "status": "active",
+   "note": "2006 年中彈，2007 年重返現役",
+   "src": "B"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "aliases": [
+  "saar 5",
+  "sa'ar 5",
+  "hanit",
+  "哈尼特",
+  "薩爾五",
+  "薩爾5"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Sa'ar 5-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Sa%27ar_5-class_corvette"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：INS Hanit",
+   "url": "https://en.wikipedia.org/wiki/INS_Hanit"
+  }
+ }
+}

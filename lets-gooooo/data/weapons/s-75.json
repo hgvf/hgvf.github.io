@@ -1,0 +1,250 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-75",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "S-75 德維納防空系統（SA-2）",
+  "en": "S-75 Dvina (SA-2 Guideline)"
+ },
+ "year": 1957,
+ "maker": "蘇聯 KB-1（拉斯普列京設計局）",
+ "countries": [
+  "RU",
+  "CN",
+  "VN",
+  "EG",
+  "SY",
+  "CU",
+  "IQ",
+  "IN",
+  "KP",
+  "PL",
+  "DE"
+ ],
+ "summary": "冷戰最有名的高空防空飛彈。第一個戰果是 1959 年在北京附近擊落中華民國空軍的 RB-57D，隔年又擊落鮑爾斯的 U-2。",
+ "specs": {
+  "compat_missiles": {
+   "value": "V-750 系列",
+   "src": "A"
+  },
+  "range": {
+   "value": 45,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "單軌地面發射架（固定陣地）",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 1,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "發射架 ×6 圍繞導引雷達，另有約 6 枚備彈在拖車上",
+   "src": "A"
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "fire_control_radar": {
+   "value": "Fan Song（北約代號）",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "mobility": {
+   "value": "可拆遷，非機動",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "built_count": {
+   "value": 4600,
+   "text": "約 4,600 座發射架",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-75 Dvina",
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "45",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "195",
+   "kg",
+   "A"
+  ],
+  [
+   "飛彈速度",
+   "3.5",
+   "馬赫",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "SA-75 德維納",
+   "year": 1957,
+   "note": "最早部署型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有 S-75 Desna 與 S-75M Volkhov；中國授權與改良型稱紅旗一號、紅旗二號。",
+ "usage": [
+  {
+   "text": "雷達同時追蹤目標與飛彈，用無線電指令把飛彈導過去。",
+   "src": "A"
+  },
+  {
+   "text": "對付高空、直線飛行的飛機最有效，對低空與高機動目標較差。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1959-10-07",
+   "conflict": "臺灣海峽衝突",
+   "who": "中國",
+   "result": "以三枚飛彈擊落中華民國空軍 RB-57D，史上首次以防空飛彈擊落敵機",
+   "src": "A"
+  },
+  {
+   "date": "1960-05-01",
+   "conflict": "冷戰 · U-2 事件",
+   "who": "蘇聯",
+   "result": "擊落 CIA 的 U-2C，也誤擊己方 MiG-19",
+   "src": "B"
+  },
+  {
+   "date": "1982-06-09",
+   "conflict": "1982 黎巴嫩戰爭 · 貝卡谷地",
+   "who": "敘利亞",
+   "result": "與 SA-3、SA-6 混合部署，陣地遭摧毀",
+   "src": "C"
+  }
+ ],
+ "units_note": "使用國眾多，部隊番號未逐一列出。",
+ "aliases": [
+  "sa-2",
+  "guideline",
+  "v-750",
+  "紅旗二號",
+  "hq-2",
+  "德維納"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：S-75 Dvina",
+   "url": "https://en.wikipedia.org/wiki/S-75_Dvina"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：1960 U-2 incident",
+   "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Mole Cricket 19",
+   "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  }
+ }
+}

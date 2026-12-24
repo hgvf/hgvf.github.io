@@ -1,0 +1,160 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "c-701",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "light",
+ "icon": "missile",
+ "name": {
+  "zh": "C-701 輕型反艦飛彈（鷹擊 7）",
+  "en": "C-701 / YJ-7"
+ },
+ "year": null,
+ "maker": "中國航天科工三院",
+ "countries": [
+  "CN",
+  "IR"
+ ],
+ "summary": "用來打小艇的輕型飛彈，可從直升機、卡車或快艇發射。有分析認為 2006 年打中哈尼特號的是它，不是 C-802。",
+ "specs": {
+  "range": {
+   "value": 15,
+   "text": "15（機載可達 25）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.8,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 117,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 18,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.587,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 30.5,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "半穿甲高爆",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-7",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "guidance": {
+   "value": "電視、紅外線、主動雷達或毫米波等多種尋標頭",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "雙推力固體火箭",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-7",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "launch_platforms": {
+   "value": "直升機、飛機、車輛、快艇",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-7",
+    "Wikipedia：INS Hanit"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-7",
+    "Wikipedia：INS Hanit"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "15",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "30.5",
+   "kg",
+   "A"
+  ],
+  [
+   "彈重",
+   "117",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "依尋標頭不同有電視、雷達等多型；伊朗有仿製型。",
+ "usage": [
+  {
+   "text": "彈頭小，對大艦不容易擊沉，但足以打壞設備、引起火災。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-07-14",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "黎巴嫩真主黨",
+   "result": "哈尼特號條目認為擊中該艦的是 C-701",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "電視、紅外線或雷達尋標",
+   "note": "依型號而定",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "yj-7",
+  "c701",
+  "kowsar",
+  "鷹擊7"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：YJ-7",
+   "url": "https://en.wikipedia.org/wiki/YJ-7"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：INS Hanit",
+   "url": "https://en.wikipedia.org/wiki/INS_Hanit"
+  }
+ }
+}

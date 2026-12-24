@@ -1,0 +1,165 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-78",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-78 標準反輻射飛彈",
+  "en": "AGM-78 Standard ARM"
+ },
+ "year": 1968,
+ "maker": "美國通用動力",
+ "countries": [
+  "US",
+  "IL"
+ ],
+ "summary": "拿標準一型防空飛彈改成的大型反輻射飛彈，射程與彈頭都比百舌鳥大很多。",
+ "specs": {
+  "range": {
+   "value": 90,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.8,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 620,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.57,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 34.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 97,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動雷達尋標",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-78 Standard ARM",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "propulsion": {
+   "value": "Aerojet Mk 27 Mod 4 雙推力固體火箭",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-78 Standard ARM",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "launch_platforms": {
+   "value": "A-6B／E、F-105G、F-4",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-78 Standard ARM",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-78 Standard ARM",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "90",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "97",
+   "kg",
+   "A"
+  ],
+  [
+   "彈重",
+   "620",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "分批改良的型號年份未查到。",
+ "usage": [
+  {
+   "text": "讓載機在防空飛彈射程邊緣以外就能打雷達。",
+   "src": "A"
+  },
+  {
+   "text": "又大又貴，一架飛機帶不了幾枚。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1968",
+   "conflict": "越南戰爭",
+   "who": "美國",
+   "result": "接替部分百舌鳥任務",
+   "src": "A"
+  },
+  {
+   "date": "1982-06-09",
+   "conflict": "1982 黎巴嫩戰爭 · 貝卡谷地",
+   "who": "以色列",
+   "result": "F-4 發射，摧毀敘利亞防空陣地",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "被動雷達尋標",
+   "note": "朝雷達電波來源飛",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "standard arm",
+  "starm",
+  "agm78"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-78 Standard ARM",
+   "url": "https://en.wikipedia.org/wiki/AGM-78_Standard_ARM"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Mole Cricket 19",
+   "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  }
+ }
+}

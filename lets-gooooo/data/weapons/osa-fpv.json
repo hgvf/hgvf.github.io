@@ -1,0 +1,182 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "osa-fpv",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "黃蜂四軸攻擊無人機",
+  "en": "Osa FPV quadcopter"
+ },
+ "year": null,
+ "maker": "烏克蘭",
+ "countries": [
+  "UA"
+ ],
+ "summary": "藏在卡車貨櫃小木屋的屋頂下、開到機場旁邊才起飛的小型四軸無人機。117 架打了五座俄羅斯空軍基地。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "mtow_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "payload_kg": {
+   "value": 3.2,
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "warhead_kg": {
+   "value": 3.2,
+   "text": "約 3.2（酬載）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "遠端操作手第一人稱畫面；斷訊時由影像辨識輔助",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電動四旋翼",
+   "src": "A"
+  },
+  "sensors": {
+   "value": "攝影機",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "卡車木屋屋頂遙控掀開後垂直起飛",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  },
+  "datalink": {
+   "value": "經俄羅斯民用行動網路連回烏克蘭（分析人士推測）",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "ArduPilot 開源飛控，訊號中斷時以航位推算與影像辨識繼續",
+   "src": "A"
+  },
+  "compat_weapons": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia：Olenya airbase"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "酬載",
+   "3.2",
+   "kg",
+   "A"
+  ],
+  [
+   "本戰數量",
+   "117",
+   "架",
+   "A"
+  ],
+  [
+   "每車",
+   "約 36",
+   "架",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "只查到本次行動使用的型式。",
+ "usage": [
+  {
+   "text": "每架有一位操作手，從烏克蘭遠端瞄準機翼油箱等弱點。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-06-01",
+   "conflict": "俄烏戰爭 · 蛛網行動",
+   "who": "烏克蘭國家安全局",
+   "result": "美方估計擊中約 20 架、摧毀約 10 架軍機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "osa",
+  "蛛網",
+  "spiderweb",
+  "黃蜂",
+  "fpv"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Spiderweb",
+   "url": "https://en.wikipedia.org/wiki/Operation_Spiderweb"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Olenya airbase",
+   "url": "https://en.wikipedia.org/wiki/Olenya_airbase"
+  }
+ }
+}

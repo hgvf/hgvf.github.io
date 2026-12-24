@@ -24,7 +24,7 @@ def waves(im, y=50):
     im.paste((0, 0, 0, 0), (0, y + 4, im.width, im.height)); return im
 # Landing-gear doors etched on the belly, in metres from the middle of the aircraft: nose (x0, x1, half width), main (x0, x1, y0, y1). Approximate.
 DOORS = {'f-16c': ((1.2, 2.7, .28), (-1.7, .1, .2, .8)), 'f-15': ((3.0, 4.9, .3), (-2.9, -.9, .6, 1.4)), 'f-14': ((4.0, 6.1, .35), (-3.2, -.9, 1.2, 2.0)), 'f-ck-1': ((2.4, 3.9, .25), (-2.3, -.8, .55, 1.1)), 'a-6e': ((3.4, 5.0, .4), (-1.4, .4, .75, 1.4)), 'dagger': ((1.7, 3.4, .26), (-2.6, -1.0, .5, 1.3)), 'super-etendard': ((2.4, 4.0, .28), (-1.6, -.1, .4, 1.1)), 'sea-harrier': ((2.4, 3.9, .3), (-1.9, -.4, 0, .42)), 'kc-130h': ((9.4, 11.4, .6), (-3.2, 1.4, 1.5, 2.1)), 'sp-2h-neptune': ((6.4, 8.2, .5), (-2.6, .8, 3.3, 4.3)), 'learjet-35': ((3.9, 5.3, .25), (-1.0, .1, .35, 1.5))}
-SUBS = {'churchill', 'soryu-class', 'hai-kun-class', 'type-212a', 'daphne-class'}
+SUBS = {'churchill', 'soryu-class', 'hai-kun-class', 'type-212a', 'daphne-class', 'balao-class', 'yono-class', 'magura-v5'}
 def spin(name, m):
     """Model for the drag-to-rotate view: spin/<id>.bin with the whole hull, screws and gear doors. The Burke has one per flight."""
     import ships
@@ -43,7 +43,7 @@ for name in names:
         if {'side', 'plat'} & set(what):
             im, pr = kit.shoot(*((-90, 90) if m['side'] == 'top' else (-90, 0)), h=130, ss=8, samples=a.samples, path=f'{tmp}/b.png')
             for k in m['ids']: k[0] == '_' or 'side' not in what or put(kit.pixel(im, im.width // 8), 'shapes', k, 4)
-            a0, b0 = pr((-m['size'] / 2, 0, 0)), pr((m['size'] / 2, 0, 0)); top = m['side'] == 'top'; p = platform(im, a0, b0, top, m['roll']) if m['plat'] and 'plat' in what else None
+            a0, b0 = pr((-m['size'] / 2, 0, 0)), pr((m['size'] / 2, 0, 0)); top = m['side'] == 'top'; p = platform(im, a0, b0, top, m['roll'] or m.get('air')) if m['plat'] and 'plat' in what else None
             for k in m['plat'] if p else (): put(waves(p) if hasattr(m['fn'], '__module__') and m['fn'].__module__ == 'ships' or k == 'platform' else p, 'platforms', k, 4)
             if a.raw:
                 os.makedirs(a.raw, exist_ok=True); im.save(f'{a.raw}/{name}.png'); json.dump({k: [[round(float(c), 4) for c in pr(p)] for p in v] for k, v in kit.MARK.items()}, open(f'{a.raw}/{name}.json', 'w'))
