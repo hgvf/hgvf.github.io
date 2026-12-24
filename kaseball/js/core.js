@@ -1,42 +1,67 @@
-// Data layer: one row per player and game (data/g_*.parquet) becomes candles.
+// Data layer: one row per plate appearance (data/<season>/pa_*.parquet) becomes candles.
+import './runtime.js';
 const FILES = ['bat', 'pit'].flatMap((s) => ['ale', 'alc', 'alw', 'nle', 'nlc', 'nlw'].map((d) => `${s}_${d}`));
 const KEYS = ['tal', 'opp_', 'plt', 'rol', 'pk', 'hom', 'wea', 'dfn', 'form', 'luck'], WK = ['wind', 'pr', 'w_sp', 'w_pen', 'w_hand', 'w_park', 'w_home', 'w_wea', 'w_dfn', 'w_vel', 'w_form'];
-// the four ready-made mixes of factors: 帳面, 去手氣, 純狀態, 純手氣
-const MIX = {a: KEYS, n: KEYS.slice(0, -1), f: ['form'], l: ['luck']};
-// column letter and divisor of every other metric; they are stored as whole numbers
-const COL = {brl: ['b', 1e3], xw: ['x', 1e5], disc: ['d', 1e3], raw: ['r', 1e3], v: ['v', 10], ev: ['e', 10]};
-
-FILES.forEach((f) => dash.loader(`g_${f}`, (rows) => rows.map((r) => {
-  const o = {id: `${r.pid}-${r.g}`, pid: r.pid, game: r.g, gid: r.gid ?? null, date: new Date(Date.UTC(2026, 0, 1 + r.d)).toISOString().slice(0, 10), opp: r.o, home: r.h, pa: r.pa, counted: r.k, tension: r.ten / 100, barrels: r.brl, mind: r.mind == null ? null : r.mind / 1e4, body: r.body == null ? null : r.body / 1e4, pr: r.pr ?? null, raw: r};
-  KEYS.forEach((k) => { o[k] = r[k === 'opp_' ? 'opp' : k] / 1e4; }); o.total = KEYS.reduce((s, k) => s + o[k], 0);
-  let wind = 0; WK.slice(2).forEach((k) => { o[k] = r[k] == null ? null : r[k] / 10; wind += r[k] ?? 0; }); o.wind = o.pr == null ? null : wind / 10;
-  return o;
-})));
+// 檔案裡都是整數：十個因素和 wOBA 是千分之一，乘上當季的 rpw（1.000 wOBA 值幾分）換算成得分（分）後正數代表對這位球員有利
+FILES.forEach((f) => dash.loader(`pa_${f}`, (raw) => {
+  const run = (v, w) => Math.round(v * w / 1e7 * 1e4) / 1e4, by = (v, d) => (v == null ? null : v / d); let k = 0, last = '';
+  return raw.map((r) => {
+    const at = `${r.pid}-${r.g}`, w = r.rpw, pre = KEYS.slice(0, 8).reduce((s, q) => s + r[q], 0); k = at === last ? k + 1 : 1; last = at;
+    const o = {id: `${at}-${k}`, pid: r.pid, game: r.g, n: k, date: r.date, opp: r.opp, home: r.h, inning: r.i, vs: r.vs, hand: r.s ? '右' : '左', event: r.event, counted: r.q,
+      who: `${r.vs}（${r.s ? '右' : '左'}）`, result: r.b ? `${r.event}・Barrel` : r.event, ev: by(r.ev, 10), la: r.la ?? null, barrel: r.b, woba: r.w / 1000, xwoba: r.x / 1000, league: r.mu / 1000,
+      base: run(pre, w), total: run(pre + r.form + r.luck, w), tension: r.li / 100, ump: by(r.ump, 1000), speed: by(r.v, 10), speed_n: r.vn, act: r.c, act_exp: (r.ce ?? 0) / 100, act_n: r.cn, gid: r.gid ?? null, pr: r.pr ?? null};
+    KEYS.forEach((q) => { o[q] = run(r[q], w); });
+    // 開打前就知道的順逆風：紅 K 機率多或少幾個百分點，同一場的每個打席都一樣
+    let wind = 0; WK.slice(2).forEach((q) => { o[q] = by(r[q], 10); wind += r[q] ?? 0; }); o.wind = o.pr == null ? null : wind / 10;
+    return o;
+  });
+}));
 
 FILES.forEach((f) => dash.calc(`k_${f}`, {
-  inputs: [`g_${f}`],
-  // 選定球員的比賽做成開高低收、均線、盤前風向、張力、手氣、心理與身體指標，並標出每日 K 線型態
-  fn: (all) => {
-    const P = dash.params(), bat = P.side === 'bat', games = all.filter((r) => r.pid === Number(P.player) && r.counted).map((r) => ({...r}));
-    if (!games.length) return [];
-    const SET = bat ? {m1: 5, m2: 20, recent: 10} : {m1: 3, m2: 10, recent: 5};
+  inputs: [`pa_${f}`],
+  // 選定球員的打席依序累加，做成開高低收、均線、盤前風向、張力、手氣、心理與身體指標，並標出每日 K 線型態
+  fn: (pa) => {
+    const P = dash.params(), bat = P.side === 'bat', rows = pa.filter((r) => r.pid === Number(P.player));
+    if (!rows.length) return [];
+    const on = KEYS.filter((_, i) => String(P.fac).includes('tohrpawdfl'[i]));
+    const SET = bat ? {m1: 5, m2: 20, recent: 10, body: 5} : {m1: 3, m2: 10, recent: 5, body: 1};
     const rd = (v, d) => (v == null || !isFinite(v) ? null : Math.round(v * 10 ** d) / 10 ** d);
+    // 1. the "price" after every plate appearance
     const flow = ['idx', 'brl', 'xw', 'disc'].includes(P.metric), dec = {idx: 2, brl: 1, xw: 3, raw: 3, v: 1, ev: 1, disc: 1}[P.metric];
-    // 1. open, high, low and close of every game
-    let prev = P.metric === 'idx' ? 100 : null;
-    games.forEach((g) => {
-      const r = g.raw;
-      if (P.metric === 'idx') {
-        g.open = prev; g.close = Math.round((prev + MIX[P.fac].reduce((s, k) => s + g[k], 0)) * 1e4) / 1e4; g.high = Math.max(g.open, g.close) + r[`u_${P.fac}`] / 1e4; g.low = Math.min(g.open, g.close) - r[`l_${P.fac}`] / 1e4;
-      } else {
-        const [q, by] = COL[P.metric], v = (p) => (r[`${p}_${q}`] == null ? null : r[`${p}_${q}`] / by), c = v('c');
-        // a rolling metric stays where it was when the game added nothing to it
-        g.open = flow ? prev ?? v('o') : v('o'); g.close = c ?? (flow ? prev : null); g.high = v('h') ?? g.close; g.low = v('m') ?? g.close;
-      }
-      if (flow && g.close != null) prev = g.close; g.wn = g.wind == null ? 0 : 1; if (!g.wn) WK.forEach((k) => { g[k] = null; });
+    const rolling = (num, den, need, min) => {
+      let N = 0, D = 0, a = 0;
+      return rows.map((_, i) => { N += num(rows[i]); D += den(rows[i]); while (D - den(rows[a]) >= need) { N -= num(rows[a]); D -= den(rows[a]); a++; } return D >= min ? N / D : null; });
+    };
+    let path, sum = 100;
+    if (P.metric === 'idx') path = rows.map((r) => (sum += on.reduce((s, k) => s + r[k], 0)));
+    else if (P.metric === 'brl') path = rolling((r) => (r.ev == null ? 0 : 100 * r.barrel), (r) => (r.ev == null ? 0 : 1), 50, 20);
+    else if (P.metric === 'xw') path = rolling((r) => r.counted * r.xwoba, (r) => r.counted, 100, 30);
+    else if (P.metric === 'disc') path = rolling((r) => 100 * (r.act - r.act_exp), (r) => r.act_n, bat ? 150 : 300, bat ? 60 : 120);
+    else if (P.metric === 'raw') path = rows.map((r) => (r.counted ? r.xwoba : null));
+    else if (P.metric === 'v') path = rows.map((r) => r.speed);
+    else path = rows.map((r) => r.ev);
+    // 2. one candle per game
+    const games = []; let prev = P.metric === 'idx' ? 100 : null;
+    for (let i = 0; i < rows.length;) {
+      let j = i; while (j < rows.length && rows[j].game === rows[i].game) j++;
+      const g = rows.slice(i, j); if (!g.some((r) => r.counted)) { i = j; continue; }
+      const v = path.slice(i, j).filter((x) => x != null), add = (k) => g.reduce((s, r) => s + (r[k] ?? 0), 0);
+      const o = flow ? prev ?? v[0] : v[0], c = v.length ? v[v.length - 1] : o, all = flow ? [o, ...v] : v;
+      const G = {game: rows[i].game, date: rows[i].date, opp: rows[i].opp, home: rows[i].home, pa: g.length, open: o ?? null, close: c ?? null, high: all.length && all[0] != null ? Math.max(...all) : null, low: all.length && all[0] != null ? Math.min(...all) : null,
+        tension: add('tension'), barrels: add('barrel'), sp: g.reduce((s, r) => s + (r.speed == null ? 0 : r.speed * r.speed_n), 0), sn: g.reduce((s, r) => s + (r.speed == null ? 0 : r.speed_n), 0), an: g.reduce((s, r) => s + r.act - r.act_exp, 0), ad: add('act_n')};
+      const w = rows[i]; G.gid = w.gid; G.wn = w.wind == null ? 0 : 1; WK.forEach((k) => { G[k] = G.wn ? w[k] ?? null : null; });
+      KEYS.forEach((k) => { G[k] = add(k); }); G.steps = path.slice(i, j); if (flow && c != null) prev = c;
+      games.push(G); i = j;
+    }
+    // 3. indicators that only look backwards
+    games.forEach((g, i) => {
+      const W = games.slice(Math.max(0, i - SET.recent + 1), i + 1), S = (a, k) => a.reduce((s, x) => s + x[k], 0), full = i >= SET.recent - 1;
+      g.luck_recent = full ? S(W, 'luck') : null;
+      g.mind = full && S(W, 'ad') ? (bat ? 100 : -100) * S(W, 'an') / S(W, 'ad') : null;
+      const B = games.slice(Math.max(0, i - SET.body + 1), i + 1), Z = games.slice(0, Math.max(0, i - SET.body + 1));
+      g.body = S(Z, 'sn') >= 60 && S(B, 'sn') >= 5 ? S(B, 'sp') / S(B, 'sn') - S(Z, 'sp') / S(Z, 'sn') : null;
     });
-    games.forEach((g, i) => { g.luck_recent = i >= SET.recent - 1 ? games.slice(i - SET.recent + 1, i + 1).reduce((s, x) => s + x.luck, 0) : null; });
-    // 2. textbook patterns, daily candles of the index only
+    // 4. textbook patterns, daily candles of the index only
     games.forEach((g) => { g.pats = ''; });
     if (P.metric === 'idx') for (let t = SET.m2; t < games.length; t++) {
       const g = games[t], C = (k) => (t + 1 - k > 0 ? games[t - k].close : 100), body = g.close - g.open, b1 = games[t - 1].close - games[t - 1].open, b2 = games[t - 2].close - games[t - 2].open;
@@ -53,13 +78,13 @@ FILES.forEach((f) => dash.calc(`k_${f}`, {
         golden: m5 > m20 && m5p <= m20p, death: m5 < m20 && m5p >= m20p, rsi_lo: rsi < 30, rsi_hi: rsi > 70, hi20: hi, lo20: lo, bb_lo: g.close < m20 - 2 * sd, bb_hi: g.close > m20 + 2 * sd, long_red: body >= 1.2 * atr, long_blk: body <= -1.2 * atr};
       g.pats = Object.keys(T).filter((k) => T[k]).join(' ');
     }
-    // 3. merge games into days, weeks or months
+    // 5. merge games into days, weeks or months
     const bucket = (d) => { if (P.period === 'm') return d.slice(0, 7); const x = new Date(`${d}T00:00:00Z`); x.setUTCDate(x.getUTCDate() - ((x.getUTCDay() + 6) % 7)); return x.toISOString().slice(0, 10); };
     const out = [], by = new Map();
     for (const g of games) {
       if (g.close == null) continue;
       const key = P.period === 'd' ? `g${g.game}` : bucket(g.date);
-      if (!by.has(key)) { const o = {...g, key, from: g.date, to: g.date, games: 1, first: g.game, last: g.game, steps: [g.close]}; by.set(key, o); out.push(o); continue; }
+      if (!by.has(key)) { const o = {...g, key, from: g.date, to: g.date, games: 1, first: g.game, last: g.game, steps: P.period === 'd' ? g.steps : [g.close]}; by.set(key, o); out.push(o); continue; }
       const o = by.get(key); if (g.wn) { WK.forEach((k) => { if (g[k] != null) o[k] = ((o[k] ?? 0) * o.wn + g[k]) / (o.wn + 1); }); o.wn++; } o.gid = null; o.to = g.date; o.last = g.game; o.games++; o.steps.push(g.close); o.close = g.close; o.high = Math.max(o.high, g.high); o.low = Math.min(o.low, g.low); o.opp = '';
       for (const k of ['pa', 'tension', 'barrels', ...KEYS]) o[k] += g[k];
       for (const k of ['luck_recent', 'mind', 'body']) o[k] = g[k] ?? o[k];
@@ -74,21 +99,21 @@ FILES.forEach((f) => dash.calc(`k_${f}`, {
 }));
 
 FILES.forEach((f) => dash.calc(`sum_${f}`, {
-  inputs: [`g_${f}`],
-  // 整季每個因素的得分總和（分）
-  fn: (all) => {
-    const P = dash.params(), rows = all.filter((r) => r.pid === Number(P.player)); if (!rows.length) return [];
-    return [{id: String(P.player), ...Object.fromEntries([...KEYS, 'total'].map((k) => [k, Math.round(rows.reduce((s, r) => s + r[k], 0) * 10) / 10]))}];
+  inputs: [`pa_${f}`],
+  // 整季每個因素的得分總和（分），以及最冤的一個打席
+  fn: (pa) => {
+    const P = dash.params(), rows = pa.filter((r) => r.pid === Number(P.player)); if (!rows.length) return [];
+    return [{id: String(P.player), ...Object.fromEntries([...KEYS, 'total'].map((k) => [k, Math.round(rows.reduce((s, r) => s + r[k], 0) * 10) / 10])), worst: rows.reduce((m, r) => (r.luck < m.luck ? r : m)).id}];
   },
 }));
 
 FILES.forEach((f) => dash.calc(`vs_${f}`, {
-  inputs: [`g_${f}`],
+  inputs: [`pa_${f}`],
   // 整季對每支球隊的得分總和（分）
-  fn: (all) => {
+  fn: (pa) => {
     const pid = Number(dash.params().player), by = new Map(), r1 = (v) => Math.round(v * 10) / 10;
-    all.forEach((r) => { if (r.pid !== pid) return; const o = by.get(r.opp) ?? {opp: r.opp, games: 0, total: 0}; o.games++; o.total += r.total; by.set(r.opp, o); });
-    return [...by.values()].map((o) => ({...o, total: r1(o.total)})).sort((a, b) => b.total - a.total);
+    pa.forEach((r) => { if (r.pid !== pid) return; const o = by.get(r.opp) ?? {opp: r.opp, g: new Set(), total: 0}; o.g.add(r.game); o.total += r.total; by.set(r.opp, o); });
+    return [...by.values()].map((o) => ({opp: o.opp, games: o.g.size, total: r1(o.total)})).sort((a, b) => b.total - a.total);
   },
 }));
 

@@ -1,0 +1,102 @@
+name: Kaseball — daily update
+
+# 每天把前一天的 MLB 比賽補進 Kaseball：
+#   private repo kaseball-data（逐球資料 + 計算程式）→ 重算當季 →
+#   推到 orphan branch `kaseball-live`（每次 force-push，不留歷史）。
+#   網頁從 raw.githubusercontent.com 讀那個分支；main 的 git history 不會變大。
+#   新的逐球資料只存回 private repo，不會出現在這個 repo。
+#
+# 需要的設定：
+#   secrets.KASEBALL_DATA_TOKEN  fine-grained token，只開 kaseball-data 這個 repo 的 Contents: Read and write
+#   vars.KASEBALL_DATA_REPO      預設 hgvf/kaseball-data
+#
+# 還沒設定 token、還沒開季、或當天沒有新比賽時，會直接結束，不會失敗。
+# 手動按 Run workflow 時會先檢查資料來源和寫入權限，開季前可以用來確認設定對不對。
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '沒有新比賽也重算並發布一次'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '47 10 * 3-10 *'   # 3–10 月每天 18:47 台灣時間；美國前一晚的比賽都已結束，官方資料也整理好了
+
+permissions:
+  contents: write
+
+concurrency: { group: kaseball-daily, cancel-in-progress: false }
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      DATA_REPO: ${{ vars.KASEBALL_DATA_REPO || 'hgvf/kaseball-data' }}
+    steps:
+      - name: Is it set up?
+        id: ready
+        env:
+          TOKEN: ${{ secrets.KASEBALL_DATA_TOKEN }}
+        run: |
+          if [ -n "$TOKEN" ]; then echo "ok=true" >> "$GITHUB_OUTPUT"
+          else echo "::notice::還沒設定 KASEBALL_DATA_TOKEN，今天不更新"; fi
+      - name: Get data and code
+        if: steps.ready.outputs.ok
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ env.DATA_REPO }}
+          token: ${{ secrets.KASEBALL_DATA_TOKEN }}
+          path: data
+          # 舊球季的逐球檔（約 100 MB）每天用不到，不下載
+          sparse-checkout: |
+            /*
+            !/raw/seasons/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        if: steps.ready.outputs.ok
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: data/requirements.txt
+      - name: Install dependencies
+        if: steps.ready.outputs.ok
+        run: pip install -q -r data/requirements.txt
+      - name: Check sources and write access
+        if: steps.ready.outputs.ok && github.event_name == 'workflow_dispatch'
+        working-directory: data
+        run: |
+          python -m kase.check
+          git push --dry-run origin HEAD
+          echo "可以寫回 $DATA_REPO"
+      - name: Get what is live now
+        if: steps.ready.outputs.ok
+        run: |
+          git clone -q --depth 1 --branch kaseball-live "https://github.com/${{ github.repository }}.git" live || mkdir -p live
+          rm -rf live/.git
+      - name: Update
+        id: update
+        if: steps.ready.outputs.ok
+        working-directory: data
+        run: python -W ignore -m kase.update --out ../live ${{ inputs.force && '--force' || '' }}
+      - name: Publish to orphan branch kaseball-live
+        if: steps.update.outputs.publish == 'true'
+        run: |
+          cd live
+          git init -q -b kaseball-live
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          echo "Auto-generated season data for Kaseball — do not edit. Source: .github/workflows/kaseball_daily.yml" > README.md
+          git add -A
+          git commit -qm "kaseball ${{ steps.update.outputs.season }}: through ${{ steps.update.outputs.through }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kaseball-live
+      - name: Save new pitches to the private repo
+        if: steps.ready.outputs.ok
+        working-directory: data
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add raw state
+          git diff --cached --quiet && { echo "沒有新的逐球資料"; exit 0; }
+          git commit -qm "raw: update $(date -u +%Y-%m-%d)"
+          git push -q

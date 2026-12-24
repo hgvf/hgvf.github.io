@@ -10,6 +10,9 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 @media (max-width:560px){main{padding-inline:.875rem}}
 .kl-brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem .75rem}
 .kl-brand small{color:var(--mut);font-size:var(--cds-font-size-heading)}
+.kl-brand .kl-asof{font-size:var(--cds-font-size-caption)}
+.kl-pick .kl-select{flex:none}
+.kl-pick:has(>[data-season]:not([hidden])){flex-basis:29.5rem}
 .kl-home{align-self:center;display:grid;place-items:center;width:2.25rem;height:2.25rem;margin-left:-.4rem;border-radius:var(--cds-radius);color:var(--mut)}
 .kl-home:hover{color:var(--ink);background:color-mix(in srgb,var(--color-fg) 7%,transparent)}
 .kl-home:focus-visible{outline:2px solid var(--ma1);outline-offset:-2px}
@@ -105,7 +108,6 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl-box{position:relative;min-width:0;min-height:12rem}
 .kl-kbox{min-height:41.2rem}
 .kl-sbox{min-height:13.75rem}
-.kl-sbox:has(.kl-wick){min-height:18.75rem}
 #memory.kl-box,#after.kl-box{min-height:15.6rem}
 #traits{min-height:9rem}
 .kl-over{min-height:38px}
@@ -164,8 +166,10 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl-pre button{flex:1 1 auto;padding-inline:.4rem}
 .kl-fac,.kl-parts{list-style:none;display:grid;gap:.1rem}
 .kl-fac li{display:grid;grid-template-columns:minmax(0,1fr) 76px 3.4rem;gap:.5rem;align-items:center;padding:.3rem 0}
-.kl-fac li>span:first-child{line-height:1.4}
-.kl-fac li.is-out{opacity:.38}
+.kl-fac label{display:flex;gap:.55rem;align-items:center;cursor:pointer}
+.kl-fac input{flex:none;width:1rem;height:1rem;margin:0;accent-color:var(--ma1);cursor:pointer}
+.kl-fac small{display:block;color:var(--mut);font-size:var(--cds-font-size-caption);line-height:1.35}
+.kl-fac label span,.kl-fac .is-sum span{line-height:1.4}
 .kl-fac b,.kl-parts b{text-align:right}
 .kl-fac .is-sum,.kl-parts .is-sum{border-top:1px solid var(--color-border-line);margin-top:.25rem;padding-top:.5rem}
 .kl-fbar,.kl-pbar{display:block;min-width:0;height:12px}

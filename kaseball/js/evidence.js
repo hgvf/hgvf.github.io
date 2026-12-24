@@ -1,4 +1,5 @@
-// 心理面、環境、有沒有機會、排行榜: everything that is not the candle chart.
+// 心理面、環境、有沒有機會、排行榜、公式: everything that is not the candle chart.
+import './chart.js';
 const {el, sign, num, svg: canvas} = KL, P = () => dash.params();
 const rowsOf = (id, side) => { const g = dash.data(id); return g.status === 'ok' ? g.data.filter((r) => !side || r.side === side) : []; };
 const cell = (n, source, field, where) => { n.dataset.source = source; n.dataset.field = field; n.dataset.where = where; return n; };
@@ -104,7 +105,7 @@ dash.draw('foes', (box) => {
 pickBy('[data-hand]', 'hand', (k, b) => { hand = k; press('[data-hand]', (n) => n === b); dash.draw('parks'); });
 dash.draw('parks', (box) => {
   if (KL.wait(box, 'parks', 'teams')) return; const R = [...rowsOf('parks')].sort((a, b) => b[hand] - a[hand]), S = box.dataset.end === 'first' ? R.slice(0, 15) : R.slice(15), ext = d3.extent([...rowsOf('parks').flatMap((r) => [r.runs, r.left, r.right])]), ol = el('ol', 'kl-board is-park'); box.replaceChildren(ol);
-  S.forEach((r) => { const li = el('li'), why = el('span'); KL.line(why, '左打', sign(r.left, 2)); KL.line(why, '右打', sign(r.right, 2)); KL.line(why, '屋頂', r.roof); KL.line(why, '海拔', `${d3.format(',')(r.elev)} m`); if (r.temp != null) KL.line(why, '2026 年平均氣溫', `${r.temp}°C`); if (r.gust) KL.line(why, '每 10 mph 外吹再加', `${sign(r.gust, 2)} 分`);
+  S.forEach((r) => { const li = el('li'), why = el('span'); KL.line(why, '左打', sign(r.left, 2)); KL.line(why, '右打', sign(r.right, 2)); KL.line(why, '屋頂', r.roof); KL.line(why, '海拔', `${d3.format(',')(r.elev)} m`); if (r.temp != null) KL.line(why, '當季平均氣溫', `${r.temp}°C`); if (r.gust) KL.line(why, '每 10 mph 外吹再加', `${sign(r.gust, 2)} 分`);
     const n = el('span', 'kl-pname'); n.append(el('span', '', r.name), KL.help(why)); li.append(el('span', 'kl-no', String(R.indexOf(r) + 1)), KL.badge(r.team), n, track(r[hand], ext, 0, tone(r[hand])), cell(el('b', tone(r[hand]), sign(r[hand], 2)), 'parks', hand, `id=${r.id}`)); ol.append(li); });
 });
 
@@ -188,7 +189,7 @@ dash.draw('boardhead', (box) => {
 dash.draw('board', (box) => {
   if (KL.wait(box, 'boards', 'boardmeta', 'teams')) return; const m = meta(); box.replaceChildren(); if (!m) return;
   const R = field(m), first = box.dataset.end === 'first', S = first ? R.slice(0, 10) : R.slice(10).slice(-10).reverse(), V = rowsOf('boards', P().side).map((r) => r[m.board]).filter((v) => v != null).sort(d3.ascending), ext = d3.extent(V), mid = SIGNED.has(m.board) && ext[0] < 0 && ext[1] > 0 ? 0 : d3.median(V), cur = KL.player();
-  if (!S.length) { if (first) box.append(el('p', 'kl-empty', '這個標籤裡沒有人符合這個榜的場次門檻。')); return; }
+  if (!S.length) { if (first) box.append(el('p', 'kl-empty', P().tag ? '這個標籤裡沒有人符合這個榜的場次門檻。' : '這一季還沒有人符合這個榜的場次門檻。')); return; }
   const ol = el('ol', 'kl-board'); box.append(el('h3', '', first === (m.first === 'hi') ? m.hi_word : m.lo_word), ol);
   S.forEach((r) => { const v = r[m.board], c = SIGNED.has(m.board) ? tone(v, .5 / 10 ** m.dec) : '', li = el('li', r.key === cur?.key ? 'is-cur' : ''); li.append(el('span', 'kl-no', String(R.indexOf(r) + 1)), KL.badge(r.team), link(r.label, () => KL.open(P().side, r.id)), track(v, ext, mid, c), cell(el('b', c, show(m, v)), 'boards', m.board, `key=${r.key}`)); ol.append(li); });
 });
@@ -207,3 +208,13 @@ dash.draw('rank', (tb) => {
     ['luck', 'ctx', 'form', 'tal', 'all', 'woba', 'xwoba', 'pa', 'ump'].forEach((k) => { const c = el('td', FMT[k] ? '' : r[k] >= .05 ? 'is-up' : r[k] <= -.05 ? 'is-dn' : ''); c.textContent = FMT[k] ? FMT[k](r[k]) : sign(r[k], 1); if (k === sort.k) c.classList.add('kl-luck'); tr.append(c); }); tb.append(tr);
   });
 });
+
+// ---------- 公式: the player's unluckiest plate appearance, worked through
+const worst = () => { const f = KL.file(); if (!f) return null; const s = dash.data(`sum_${f}`), g = dash.data(`pa_${f}`); if (s.status !== 'ok' || g.status !== 'ok' || !s.data[0]) return null; const r = g.data.find((x) => x.id === s.data[0].worst); return r ? [r, `pa_${f}`] : null; };
+const EX = {ev: (v) => num(v, 1), la: (v) => num(v, 0), xwoba: (v) => num(v, 3), woba: (v) => num(v, 3), league: (v) => num(v, 3), total: (v) => sign(v, 2), event: (v) => v};
+dash.draw('ex', (n) => {
+  const w = worst(), k = n.dataset.k; if (!w) { n.textContent = '—'; return; } const [r, src] = w, bat = P().side === 'bat';
+  if (k === 'scene') { n.textContent = `${KL.day(r.date)} ${r.home ? '主場' : '客場'}對${r.opp}第 ${r.inning} 局，${bat ? `對上${r.hand}投 ${r.vs}` : `面對${r.hand}打 ${r.vs}`}`; return; }
+  n.replaceChildren(cell(el('span', '', r[k] == null ? '—' : EX[k](r[k])), src, k, `id=${r.id}`));
+});
+dash.draw('exparts', (box) => { const w = worst(); box.replaceChildren(); if (!w) return; box.append(KL.parts(w[0], w[1], `id=${w[0].id}`)); KL.bars(box); });

@@ -20,7 +20,7 @@
 <header class="kl-head">
   <div class="kl-brand">
     <a class="kl-home" href="../index.html#side-project" aria-label="回到首頁"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a>
-    <h1 id="title">Kaseball</h1><small>MLB 球員 K 線</small>
+    <h1 id="title">Kaseball</h1><small>MLB 球員 K 線</small><small class="kl-asof" data-draw="asof"></small>
   </div>
   <div class="kl-h"><p class="kl-lead" id="lead">能預告下一場的是對手、球場、天氣和球速，不是手氣、心情或 K 線型態。</p><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-lead">?</button><span class="kl-qt" role="tooltip" id="h-lead">一個打席是一次成交，一場球是一根 K 棒：比聯盟平均多拿分就漲，少拿就跌。結論來自 2023–2026 年 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席；前三季找出來的訊號，要在 2026 年再成立一次才算數。</span></span></div>
 </header>
@@ -35,6 +35,7 @@
     <button type="button" role="tab" id="tab-how" data-tab="how" aria-controls="how" aria-selected="false">公式與規劃</button>
   </div>
   <div class="kl-pick">
+    <select class="kl-select" data-season aria-label="球季" hidden></select>
     <div class="kl-seg" role="group" aria-label="打者或投手">
       <button type="button" data-side="bat" aria-pressed="true">打者</button>
       <button type="button" data-side="pit" aria-pressed="false">投手</button>
@@ -134,24 +135,24 @@
 
     <div class="kl-stack">
       <aside class="kl-card kl-side" id="factors">
-        <div class="kl-h"><h2 id="factors-h">漲跌從哪來</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-fac">?</button><span class="kl-qt" role="tooltip" id="h-fac">2026 年的得分拆成十份，正數對他有利。按鈕決定哪些因素畫進 K 線，變淡的就是沒算進去的。手氣是負的就是手背：打得紮實卻被接殺，或投得好卻被軟弱球落地。</span></span></div>
+        <div class="kl-h"><h2 id="factors-h">漲跌從哪來</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-fac">?</button><span class="kl-qt" role="tooltip" id="h-fac">這一季的得分拆成十份，正數對他有利。勾選的因素才會畫進 K 線。手氣是負的就是手背：打得紮實卻被接殺，或投得好卻被軟弱球落地。</span></span></div>
         <div class="kl-seg kl-pre" role="group" aria-label="因素組合">
-          <button type="button" data-preset="a" aria-pressed="true">帳面</button>
-          <button type="button" data-preset="n" aria-pressed="false">去手氣</button>
+          <button type="button" data-preset="tohrpawdfl" aria-pressed="true">帳面</button>
+          <button type="button" data-preset="tohrpawdf" aria-pressed="false">去手氣</button>
           <button type="button" data-preset="f" aria-pressed="false">純狀態</button>
           <button type="button" data-preset="l" aria-pressed="false">純手氣</button>
         </div>
         <ul class="kl-fac">
-          <li data-fac="an"><span>實力</span><span class="kl-fbar" data-draw="fbar" data-k="tal"></span><b data-draw="fval" data-k="tal">—</b></li>
-          <li data-fac="an"><span>對手</span><span class="kl-fbar" data-draw="fbar" data-k="opp_"></span><b data-draw="fval" data-k="opp_">—</b></li>
-          <li data-fac="an"><span>左右手</span><span class="kl-fbar" data-draw="fbar" data-k="plt"></span><b data-draw="fval" data-k="plt">—</b></li>
-          <li data-fac="an"><span>輪次</span><span class="kl-fbar" data-draw="fbar" data-k="rol"></span><b data-draw="fval" data-k="rol">—</b></li>
-          <li data-fac="an"><span>球場</span><span class="kl-fbar" data-draw="fbar" data-k="pk"></span><b data-draw="fval" data-k="pk">—</b></li>
-          <li data-fac="an"><span>主客場</span><span class="kl-fbar" data-draw="fbar" data-k="hom"></span><b data-draw="fval" data-k="hom">—</b></li>
-          <li data-fac="an"><span>天氣</span><span class="kl-fbar" data-draw="fbar" data-k="wea"></span><b data-draw="fval" data-k="wea">—</b></li>
-          <li data-fac="an"><span>守備</span><span class="kl-fbar" data-draw="fbar" data-k="dfn"></span><b data-draw="fval" data-k="dfn">—</b></li>
-          <li data-fac="anf"><span>狀態</span><span class="kl-fbar" data-draw="fbar" data-k="form"></span><b data-draw="fval" data-k="form">—</b></li>
-          <li data-fac="al"><span>手氣</span><span class="kl-fbar" data-draw="fbar" data-k="luck"></span><b data-draw="fval" data-k="luck">—</b></li>
+          <li><label><input type="checkbox" data-fac="t" checked><span>實力</span></label><span class="kl-fbar" data-draw="fbar" data-k="tal"></span><b data-draw="fval" data-k="tal">—</b></li>
+          <li><label><input type="checkbox" data-fac="o" checked><span>對手</span></label><span class="kl-fbar" data-draw="fbar" data-k="opp_"></span><b data-draw="fval" data-k="opp_">—</b></li>
+          <li><label><input type="checkbox" data-fac="h" checked><span>左右手</span></label><span class="kl-fbar" data-draw="fbar" data-k="plt"></span><b data-draw="fval" data-k="plt">—</b></li>
+          <li><label><input type="checkbox" data-fac="r" checked><span>輪次</span></label><span class="kl-fbar" data-draw="fbar" data-k="rol"></span><b data-draw="fval" data-k="rol">—</b></li>
+          <li><label><input type="checkbox" data-fac="p" checked><span>球場</span></label><span class="kl-fbar" data-draw="fbar" data-k="pk"></span><b data-draw="fval" data-k="pk">—</b></li>
+          <li><label><input type="checkbox" data-fac="a" checked><span>主客場</span></label><span class="kl-fbar" data-draw="fbar" data-k="hom"></span><b data-draw="fval" data-k="hom">—</b></li>
+          <li><label><input type="checkbox" data-fac="w" checked><span>天氣</span></label><span class="kl-fbar" data-draw="fbar" data-k="wea"></span><b data-draw="fval" data-k="wea">—</b></li>
+          <li><label><input type="checkbox" data-fac="d" checked><span>守備</span></label><span class="kl-fbar" data-draw="fbar" data-k="dfn"></span><b data-draw="fval" data-k="dfn">—</b></li>
+          <li><label><input type="checkbox" data-fac="f" checked><span>狀態</span></label><span class="kl-fbar" data-draw="fbar" data-k="form"></span><b data-draw="fval" data-k="form">—</b></li>
+          <li><label><input type="checkbox" data-fac="l" checked><span>手氣</span></label><span class="kl-fbar" data-draw="fbar" data-k="luck"></span><b data-draw="fval" data-k="luck">—</b></li>
           <li class="is-sum"><span>合計（分）</span><span></span><b data-draw="fval" data-k="total">—</b></li>
         </ul>
       </aside>
@@ -170,12 +171,13 @@
   </div>
 
   <div class="kl-card" id="one">
-    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒的開高低收，週 K 和月 K 會列出每一場；中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
+    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
     <div class="kl-three">
       <div class="kl-box kl-sbox" id="steps" data-draw="steps"></div>
       <div><h3>漲跌拆解</h3><div id="parts" data-draw="parts"></div></div>
       <div><h3>盤前風向</h3><div id="prewind" data-draw="prewind"></div></div>
     </div>
+    <div id="pas" data-draw="pas"></div>
   </div>
 
   <div class="kl-card" id="vs-card">
@@ -335,7 +337,7 @@
   </div>
 
   <div class="kl-card" id="team-card">
-    <div class="kl-h"><h2 id="team-h">球隊排名</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-team">?</button><span class="kl-qt" role="tooltip" id="h-team">同一個榜，每隊取球員的平均。只算 2026 年滿 200 個打席（或面對 200 名打者）的球員，球員算在季末的球隊。</span></span></div>
+    <div class="kl-h"><h2 id="team-h">球隊排名</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-team">?</button><span class="kl-qt" role="tooltip" id="h-team">同一個榜，每隊取球員的平均。只算當季滿 200 個打席（或面對 200 名打者）的球員，季初門檻按比例降低。球員算在最近一場的球隊。</span></span></div>
     <div class="kl-tiles" data-draw="teamboard"></div>
   </div>
 
@@ -411,12 +413,10 @@
   </details>
 
   <details class="kl-card kl-text" id="f-example">
-    <summary><h2 id="f-example-h">三、舉一個打席算一次</h2></summary>
-    <p>假設打者敲出初速 108 mph、仰角 24° 的飛球，xwOBA 是 1.250，結果被接殺，wOBA 權重 0。當月聯盟平均是 0.318。</p>
-    <p class="kl-formula">（0 − 0.318）× <span data-draw="cell" data-source="facts" data-field="text" data-where="key=rpw">—</span>＝−0.26 分</p>
-    <p>用點來拆，1 點是 0.001 wOBA：</p>
-    <p class="kl-formula">−318 點＝八項預期 +35 ＋狀態 +897 ＋手氣 −1,250</p>
-    <p>預期是 318＋35＝353 點。打得很紮實，狀態加 1,250 − 353＝897 點；球沒有落地，手氣扣 1,250 點。這就是手背。</p>
+    <summary><h2 id="f-example-h">三、拿<span data-draw="fname">—</span>這季最冤的一個打席算一次</h2></summary>
+    <p><span data-draw="ex" data-k="scene">—</span>。初速 <b data-draw="ex" data-k="ev">—</b> mph、仰角 <b data-draw="ex" data-k="la">—</b>°，xwOBA 是 <b data-draw="ex" data-k="xwoba">—</b>；結果是<b data-draw="ex" data-k="event">—</b>，wOBA 權重 <b data-draw="ex" data-k="woba">—</b>。當月聯盟平均是 <b data-draw="ex" data-k="league">—</b>。</p>
+    <p class="kl-formula">（<span data-draw="ex" data-k="woba">—</span> − <span data-draw="ex" data-k="league">—</span>）× <span data-draw="cell" data-source="facts" data-field="text" data-where="key=rpw">—</span><span data-for="pit" hidden> × −1</span>＝<span data-draw="ex" data-k="total">—</span> 分</p>
+    <div id="ex-parts" data-draw="exparts"></div>
   </details>
 
   <details class="kl-card kl-text" id="f-lead">
@@ -437,18 +437,18 @@
     <dl class="kl-defs">
       <div><dt>場面張力</dt><dd>這場每個打席 Leverage Index 的總和，相當於股票的成交量。一般場面是 1，九局平手、兩出局滿壘大約是 6.6，用局數、出局數、壘包與比分對勝率的影響算出來。</dd></div>
       <div><dt>手氣</dt><dd>打者近 10 場、投手近 5 場的手氣相加，單位是分。</dd></div>
-      <div><dt>急躁（打者）</dt><dd>近 10 場的追打率 − 預期追打率。預期是用四季逐球資料訓練的模型，算聯盟打者碰到同樣位置、球數、球種、球速時會不會揮棒。</dd></div>
+      <div><dt>急躁（打者）</dt><dd>近 10 場的追打率 − 預期追打率。預期是用四季逐球資料訓練的模型，算聯盟打者碰到同樣位置、球數、球種、球速時會不會揮棒，再依當季的實際比率校正。</dd></div>
       <div><dt>躲閃（投手）</dt><dd>預期好球帶率 − 近 5 場實際好球帶率。預期是聯盟投手在同樣球數下投進好球帶的比率。</dd></div>
       <div><dt>身體</dt><dd>打者是近 5 場揮棒速度減掉本季在那之前的平均；投手是這場速球球速減掉本季在那之前的平均。</dd></div>
       <div><dt>標籤</dt><dd>風格標籤取同一側（打者或投手）的前 20% 或後 20%，狀態標籤取前後 10%，掉球速是季末最後 3 場慢 1.1 mph 以上。球隊、標籤、球員與標籤的對應各是一張表，用 key 就能串起來。</dd></div>
-      <div><dt>主審</dt><dd>（模型算出這顆被判好球的機率 − 實際判決）× 好壞球在那個球數的得分價值。</dd></div>
+      <div><dt>主審</dt><dd>（模型算出這顆在當季被判好球的機率 − 實際判決）× 好壞球在那個球數的得分價值。</dd></div>
     </dl>
   </details>
 
   <details class="kl-card kl-text" id="f-test">
     <summary><h2 id="f-test-h">六、怎麼確認不是巧合</h2></summary>
     <dl class="kl-defs">
-      <div><dt>資料</dt><dd>Baseball Savant 的 Statcast，2023 到 2026 年例行賽 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=games">—</span> 場、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pitches">—</span>球、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席。可查的球員是 2026 年打席（投手為面對打者）滿 200 的人，另外加收鄭宗哲。這個公開版到每場為止，不提供每個打席的明細。逐人算出的 wOBA、xwOBA 和官方排行榜比對，誤差的標準差是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_w">—</span> 和 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_x">—</span>。</dd></div>
+      <div><dt>資料</dt><dd>Baseball Savant 的 Statcast，2023 到 2026 年例行賽 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=games">—</span> 場、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pitches">—</span>球、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席。可查的球員是當季打席（投手為面對打者）滿 200 的人，季初門檻按比例降低，另外加收鄭宗哲。逐人算出的 wOBA、xwOBA 和官方排行榜比對，誤差的標準差是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_w">—</span> 和 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_x">—</span>。</dd></div>
       <div><dt>型態</dt><dd>型態出現後的比賽，減掉同一球員當季平均，再減掉把該季場次順序隨機打散也會出現的部分。q 值用 Benjamini–Hochberg 校正。看得分（之後 1、5、10 場，<span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests">—</span> 組）沒有一組過關；看下一場是不是紅 K，過關的打者 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_bat">—</span> 種、投手 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_pit">—</span> 種，但差距都小。</dd></div>
       <div><dt>心理反應</dt><dd>「剛發生某件事」的題目，拿下一個打席和同一人同一場的其他打席比，事件那個打席本身不算。把每場打席順序隨機打散重算，所有題目的差距都回到 0，代表這個比法不會自己變出訊號。「某種場面」的題目和他自己的當季平均或相反場面比。</dd></div>
       <div><dt>個人特質</dt><dd>場次分兩半各算一次，兩半的相關換算成可信度。0.6 以上標「準」，0.3 到 0.6 標「看看就好」，更低代表測不到個人差異。數字已往聯盟平均收縮。</dd></div>
@@ -460,8 +460,8 @@
     <div class="kl-scroll"><table class="kl-table kl-verdict">
       <thead><tr><th class="is-text" scope="col">階段</th><th class="is-text" scope="col">內容</th><th class="is-text" scope="col">為什麼</th></tr></thead>
       <tbody>
-        <tr><th class="is-text" scope="row">1. 現在這頁</th><td class="is-text">四季全聯盟逐球資料、十因素 K 線、天氣與球場、領先指標、心理問題、標籤與排行榜。</td><td class="is-text">先確認哪些訊號是真的。</td></tr>
-        <tr><th class="is-text" scope="row">2. 每天更新</th><td class="is-text">2027 開季後每天補前一天的比賽，並在開打前算好當天的盤前風向；投手球速比平常慢 1.1 mph 以上就亮燈。</td><td class="is-text">盤前風向和球速是目前有效的訊號，越早看到越有用。</td></tr>
+        <tr><th class="is-text" scope="row">1. 現在這頁</th><td class="is-text">四季全聯盟逐球資料、十因素 K 線、天氣與球場、領先指標、心理問題、標籤與排行榜。2027 年起，球季期間每天傍晚補上前一天的比賽。</td><td class="is-text">先確認哪些訊號是真的。</td></tr>
+        <tr><th class="is-text" scope="row">2. 開打前先看</th><td class="is-text">每天開打前算好當天的盤前風向；投手球速比平常慢 1.1 mph 以上就亮燈。</td><td class="is-text">盤前風向和球速是目前有效的訊號，越早看到越有用。</td></tr>
         <tr><th class="is-text" scope="row">3. 補外部因素</th><td class="is-text">濕度與氣壓、傷兵復出、捕手配球、守備站位、預告先發與先發名單自動抓取。</td><td class="is-text">現在這些都混在狀態和手氣裡，拆出來才知道手背是真背還是有原因。</td></tr>
         <tr><th class="is-text" scope="row">4. 換題目</th><td class="is-text">不猜成績，改猜選擇：下一球會不會揮棒、投手會不會躲。</td><td class="is-text">心理反應在這裡最明顯，也最有機會做出能用的模型。</td></tr>
         <tr><th class="is-text" scope="row">5. 其他聯盟</th><td class="is-text">日職、韓職、中職。沒有公開逐球追蹤資料的聯盟，先用打席結果做簡化版。</td><td class="is-text">沒有初速和仰角就分不出狀態與手氣，要先找資料來源。</td></tr>

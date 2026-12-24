@@ -1,5 +1,2 @@
-// Order matters: the runtime puts d3 and dash on window, core adds KL, and the two drawing files use all three.
-import './runtime.js';
-import './core.js';
-import './chart.js';
+// runtime (window.d3, window.dash) -> core (window.KL) -> chart -> evidence; each file imports the one before it, so they always run in this order.
 import './evidence.js';
