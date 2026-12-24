@@ -1,6 +1,6 @@
 # 換圖與換動畫
 
-**把檔案放進 `lets-gooooo/art/` 對應的位置，跑一次 build，就換好了。** 不用改程式。沒放檔案的地方繼續用內建線稿；刪掉檔案就會變回來。
+**把檔案放進 `lets-gooooo/art/` 對應的位置，跑一次 build，就換好了。** 不用改程式。目前全站都是同一套像素圖，由 `tools/art/` 的 3D 模型算出來（見下方〈像素圖怎麼產生〉）。沒放檔案的地方會用內建線稿；刪掉檔案就會變回線稿。
 
 ```bash
 node lets-gooooo/tools/lets.mjs build
@@ -11,10 +11,13 @@ node lets-gooooo/tools/lets.mjs build
 | 位置（副檔名自選） | 用在 | 建議尺寸 |
 |---|---|---|
 | `weapons/<武器 id>` | 武器卡、詳細面板、每日三張 | 1200×600，去背 |
+| `spin/<武器 id>`（柏克級是 `spin/burke-<I、II、IIA、III>`） | 武器頁的 3D 模型，可以拖曳轉到任何角度 | `.bin`，由 `build.py --what spin` 產生；沒有自己的檔案時用 `class` 那一級的；都沒有就只顯示靜態圖 |
+| `shapes/<武器 id>` | 同比例比較、清單縮圖 | 側視（飛機用俯視、機頭朝右），PNG，去背並**裁到貼邊**：圖寬會對應實際長度 |
+| `cutaway/burke-<I、II、IIA、III>` | 柏克級拆解圖 | 1000×300 的倍數，去背，水線在 y=216 |
 | `battles/<戰例 id>/cover` | 目錄卡片、每日三張、播放頁頁首 | 1600×800 |
 | `battles/<戰例 id>/hit` | 命中特寫的艦體 | 1000×520，去背，水線在 y=330 |
 | `platforms/<外型代號>` | 單位卡與交戰雙方 | 側視 400×112、俯視 400×130 的倍數，去背 |
-| `effects/explosion` | 命中特寫的爆炸 | 正方形，去背動畫 |
+| `effects/explosion` | 命中特寫的爆炸 | PNG：12 格正方形橫向排成一條，依命中後的時間播放；或正方形的動態 WebP／GIF |
 | `models/<外型代號或種類>` | 3D 視角 | GLB，機頭／艦艏朝 +X |
 
 - 靜態圖：SVG、WebP、PNG、AVIF、JPG。動畫：動態 WebP、GIF、WebM、MP4。
@@ -23,3 +26,45 @@ node lets-gooooo/tools/lets.mjs build
 - 換了 `platforms/` 的圖，編號位置可能會偏。編號座標在戰例 JSON 的 `drawings.<代號>.points`，用同一張圖的 400×112（或 400×130）座標改。
 - `hit` 換圖後，`views.hit` 的 `labels`、`modules`、`impact` 也用 1000×520 座標對齊。
 - 只放你有權使用的圖。作者與授權記在 `art/CREDITS.md`。
+
+## 像素圖怎麼產生
+
+全站的圖來自 `tools/art/` 裡的 3D 模型（Blender 的 Python 模組 `bpy`），算圖後縮小、限制顏色、描一像素黑邊。同一個模型會產生武器圖、比較圖、單位卡和 3D 視角用的 GLB，所以風格與比例一致。
+
+```bash
+cd lets-gooooo/tools/art
+```
+
+```bash
+python3.13 -m venv .venv && .venv/bin/pip install bpy==5.3.1 pillow numpy
+```
+
+```bash
+.venv/bin/python build.py --only f-16c,burke
+```
+
+```bash
+.venv/bin/python scenes.py cover hit --only sheffield-1982
+```
+
+| 檔案 | 內容 |
+|---|---|
+| `kit.py` | 材質、零件（機身、機翼、輪胎、桁架…）、算圖、轉像素 |
+| `land_air.py` | 戰車、火砲、防空、飛機、直升機、無人機 |
+| `ships.py` | 水面艦、航艦、潛艦。沿艦身的位置用比例：0 是艦艉，1 是艦艏 |
+| `gear.py` | 飛彈、艦砲、雷達、發射架，以及戰例才會出現的物件（代號以 `_` 開頭） |
+| `build.py` | 產生 `weapons/`、`spin/`、`shapes/`、`platforms/`、`models/` |
+| `scenes.py` | 產生戰例封面、命中特寫、爆炸、拆解圖，並印出標籤可以對齊的座標 |
+
+### 新增武器時補一張圖
+
+1. 依類別在 `land_air.py`、`ships.py` 或 `gear.py` 加一個函式，用 `@model('<武器 id>', 長度公尺, …)` 標記。單位是公尺，機頭／艦艏朝 +X，尺寸照資料庫的長寬高。同型不同名的艦可以共用：`@model('type42 hms-sheffield hms-coventry', …)`。
+2. 會在戰例出現的，加 `plat='<外型代號>'`，會一起產生單位卡圖與 3D 模型。
+   - 3D 模型會自動產生，包含完整船體與底面。飛機的起落架艙門位置寫在 `build.py` 的 `DOORS`，船艦的螺旋槳、舵數量與艦艏聲納寫在 `ships.py` 的 `SCREWS`、`DOME`。網頁端的像素化、描邊與光線在 `weapons/spin.js`。
+3. 跑 `build.py --only <武器 id>`，**打開圖檢查**，再跑 `lets.mjs build`。
+
+全部重算時可以分四份同時跑：`build.py --part 1/4` 到 `4/4`，四核心約 10 分鐘。
+
+### 新增戰例時補圖
+
+在 `scenes.py` 加一個 `cover_…` 函式並登記到 `COVERS`（400×200 像素的畫面，用 `ramp`、`clouds`、`sea`、`smoke`、`boom` 和 `sprite` 拼），再把被命中的單位登記到 `HITS`。印出來的座標拿去填 `views.hit` 的 `labels`、`modules`、`impact`。

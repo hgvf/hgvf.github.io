@@ -1,0 +1,343 @@
+"""Missiles, guns, sensors and scenery. Equipment stands on z = 0 at the origin and faces +X, so ships.py can bolt it on."""
+from kit import *
+from land_air import S2, bodyat, tyre, belt, bradley, smoke, mg
+MODELS = {}
+def model(ids, size, side='side', az=-52, el=17, roll=0, plat=None):
+    def wrap(fn): MODELS[ids.split()[0]] = dict(fn=fn, ids=ids.split(), size=size, side=side, az=az, el=el, roll=roll, plat=(plat or '').split()); return fn
+    return wrap
+def ring(r, h, m='navyd', r2=None): cyl((0, 0, 0), (0, 0, h), r, m, r2, n=28)
+
+# ---------- guns ----------
+def barrel(l, r, el=8, z=0, x=0, m='navyd', sleeve=.35, brake=0, y=0):
+    with at(x, y, z, pitch=el):
+        cyl((0, 0, 0), (l * sleeve, 0, 0), r * 1.7, m, r * 1.35, n=16); cyl((l * sleeve * .9, 0, 0), (l, 0, 0), r, m, r * .85, n=14)
+        if brake: cyl((l - brake, 0, 0), (l, 0, 0), r * 1.5, 'gun', n=14)
+        cyl((l, 0, 0), (l + .02, 0, 0), r * .55, 'black', n=10)
+def mk45(m='navy'):
+    ring(2.0, .3); W = [(-2.7, 0, 1.55), (-2.5, 1.5, 1.25), (-.9, 2.35, .95), (1.2, 2.2, .85), (2.35, 1.0, 1.0), (2.6, 0, 1.3)]
+    rings(m, [[(x, -w, .25 + z) for x, z, w in W], [(x, w, .25 + z) for x, z, w in W]]); barrel(7.9, .115, 8, 1.35, 1.2, brake=.15); box(2.05, 0, 1.4, .5, .7, .9, 'navyd'); box(-2.55, .5, 1.0, .3, .8, 1.2, 'navyd')
+def mk42(m='navy'):
+    ring(2.1, .3); body([(-3.4, .6, .5, 1.5, 3), (-3.0, 1.5, 1.25, 1.55, 4), (.4, 1.65, 1.4, 1.65, 4), (1.7, 1.3, 1.1, 1.55, 3), (2.4, .7, .6, 1.5, 3)], m, 26); barrel(6.6, .13, 8, 1.65, 1.8, brake=.12); [sph(-.2, s * 1.05, 2.75, .55, 'glass' if s < 0 else m, half=True) for s in S2]; box(-3.1, 0, 1.5, .8, 1.6, 1.1, 'navyd')
+def mk75(m='navy'):
+    ring(1.35, .3); sph(-.1, 0, .9, 1.75, m, 1.75, half=True, n=28); cyl((-.1, 0, .25), (-.1, 0, .95), 1.6, m, 1.75, n=28); box(1.25, 0, 1.4, 1.0, .55, 1.4, 'navyd'); barrel(4.7, .085, 8, 1.45, .8, sleeve=.45, brake=.5)
+def oto127c(m='navy'):
+    ring(2.1, .3); body([(-2.9, .3, .3, 1.0), (-2.6, 1.2, 1.1, 1.3), (-1.4, 1.85, 1.75, 1.45), (.4, 1.95, 1.85, 1.45), (1.6, 1.5, 1.4, 1.35), (2.3, .7, .7, 1.3)], m, 30); box(1.6, 0, 1.7, 1.4, .6, 1.4, 'navyd'); barrel(6.9, .12, 8, 1.7, 1.2, sleeve=.4, brake=.55)
+def oto127lw(m='navy'):
+    ring(2.0, .3); rings(m, [[(-2.6, -1.4, .3), (1.6, -1.6, .3), (2.8, -.7, .3), (2.8, .7, .3), (1.6, 1.6, .3), (-2.6, 1.4, .3)], [(-2.8, -1.6, 1.0), (1.7, -1.75, 1.0), (2.9, -.7, 1.1), (2.9, .7, 1.1), (1.7, 1.75, 1.0), (-2.8, 1.6, 1.0)], [(-1.8, -.8, 2.5), (.5, -.85, 2.6), (1.2, -.4, 2.5), (1.2, .4, 2.5), (.5, .85, 2.6), (-1.8, .8, 2.5)]]); barrel(7.6, .125, 8, 1.6, 1.6, sleeve=.38, brake=.6)
+def mk8(m='rn'):
+    ring(2.1, .3, 'rn'); W = [(-2.6, 0, 1.45), (-2.7, 1.2, 1.5), (-1.9, 2.3, 1.15), (.3, 2.45, 1.0), (1.9, 1.5, .9), (2.5, .5, 1.05), (2.5, 0, 1.2)]; rings(m, [[(x, -w, .25 + z) for x, z, w in W], [(x, w, .25 + z) for x, z, w in W]]); barrel(6.6, .12, 8, 1.5, 1.2, m='navyd', sleeve=.4, brake=.6); cyl((4.2, 0, 1.93), (5.0, 0, 2.04), .22, 'navyd')
+def bofors57(m='navy'):
+    ring(1.4, .25); rings(m, [[(-1.9, -.9, .25), (1.0, -1.1, .25), (2.0, -.5, .25), (2.0, .5, .25), (1.0, 1.1, .25), (-1.9, .9, .25)], [(-2.0, -1.05, .9), (1.1, -1.2, .9), (2.1, -.5, 1.0), (2.1, .5, 1.0), (1.1, 1.2, .9), (-2.0, 1.05, .9)], [(-1.2, -.6, 1.95), (.3, -.65, 2.05), (.9, -.3, 1.9), (.9, .3, 1.9), (.3, .65, 2.05), (-1.2, .6, 1.95)]]); barrel(4.0, .075, 8, 1.35, 1.1, sleeve=.3, brake=.2)
+def ak130(m='navy'):
+    ring(2.4, .3); W = [(-3.4, 0, 2.0), (-3.5, 1.6, 2.0), (-2.6, 2.9, 1.7), (.9, 2.9, 1.7), (2.5, 1.5, 1.8), (2.6, 0, 2.0)]; rings(m, [[(x, -w, .25 + z) for x, z, w in W], [(x, w, .25 + z) for x, z, w in W]]); [barrel(7.4, .13, 8, 1.75, 1.6, sleeve=.35, y=s * .55) for s in S2]; box(2.1, 0, 1.75, .9, 2, 1.2, 'navyd'); cyl((-.8, -1.0, 3.1), (-.8, -1.0, 3.6), .4, 'navyd'); box(-2.6, .9, 3.3, .8, .8, .5, 'navyd')
+def fr100(m='navy'):
+    ring(1.8, .3); body([(-2.6, .4, .5, 1.2, 3), (-2.3, 1.3, 1.1, 1.35, 3.4), (.3, 1.5, 1.3, 1.5, 3.4), (1.6, 1.1, 1.0, 1.4, 3), (2.0, .5, .5, 1.4)], m, 26); box(1.7, 0, 1.55, .9, .7, .8, 'navyd'); barrel(5.6, .1, 8, 1.55, 1.5, brake=.25); cyl((-.4, .7, 2.7), (-.4, .7, 3.05), .38, 'navyd')
+def six_in(m='navy'):
+    ring(2.7, .8); rings(m, [[(-3.4, -2.3, .7), (2.0, -2.7, .7), (2.9, -1.9, .7), (2.9, 1.9, .7), (2.0, 2.7, .7), (-3.4, 2.3, .7)], [(-3.4, -2.2, 2.7), (.8, -2.5, 2.9), (1.8, -1.8, 2.8), (1.8, 1.8, 2.8), (.8, 2.5, 2.9), (-3.4, 2.2, 2.7)]]); [barrel(6.4, .17, 6, 2.0, 2.2, sleeve=.3, y=y) for y in (-1.3, 0, 1.3)]; [box(-1.6, s * 2.5, 2.3, .5, .7, .5, 'navyd') for s in S2]
+def five_in(m='navy'): ring(1.5, .4); blk(-1.6, 1.5, 2.6, .4, 2.6, m, f=.6, s=.2); barrel(3.2, .13, 14, 1.7, 1.2)
+def mk6(m='rn'): ring(1.9, .35); body([(-2.4, .9, .9, 1.4, 4), (-2.1, 1.6, 1.2, 1.45, 4), (1.2, 1.6, 1.25, 1.45, 4), (2.0, 1.2, .9, 1.35, 4)], m, 22); [barrel(4.6, .11, 10, 1.55, 1.6, y=s * .6) for s in S2]
+def oerlikon(m='navyd'): cyl((0, 0, 0), (0, 0, 1.2), .22, m); box(.1, 0, 1.45, .8, .25, .3, 'gun'); cyl((.3, 0, 1.5), (2.0, 0, 1.75), .05, 'gun'); box(.25, 0, 1.6, .06, 1.1, .9, m)
+def oerlikon35(m='navy'): ring(1.2, .3); blk(-1.3, 1.0, 1.9, .3, 1.9, m, f=.5, s=.3); [barrel(3.2, .06, 10, 1.4, .7, y=s * .4, brake=.2) for s in S2]
+def ak230(m='navy'): ring(.9, .3); sph(0, 0, .4, 1.1, m, 1.25, half=True); [barrel(2.0, .05, 8, .95, .6, y=s * .22) for s in S2]
+def millennium(m='navy'): ring(1.0, .3); blk(-1.2, 1.0, 1.8, .3, 1.9, m, f=.8, b=.3, s=.35); barrel(2.6, .07, 10, 1.4, .6, brake=.3)
+def phalanx(m='navy'):
+    ring(.95, .45, m); box(0, 0, .65, 1.9, 1.5, .4, m); [box(-.1, s * .72, 1.45, .7, .16, 1.4, m) for s in S2]
+    with at(0, 0, 1.55, pitch=6): cyl((-.6, 0, 0), (.4, 0, 0), .33, 'navyd', n=16); [cyl((.4, .13 * math.cos(k * math.pi / 3), .13 * math.sin(k * math.pi / 3)), (2.0, .13 * math.cos(k * math.pi / 3), .13 * math.sin(k * math.pi / 3)), .035, 'gun', n=6) for k in range(6)]; cyl((1.5, 0, 0), (1.6, 0, 0), .2, 'gun', n=14); cyl((-.15, 0, -.75), (-.15, 0, -.25), .42, 'navyd', n=16)
+    cyl((0, 0, 1.95), (0, 0, 3.35), .62, 'white', n=24); sph(0, 0, 3.35, .62, 'white', half=True, n=24); box(.35, .72, 2.1, .4, .3, .35, 'gun')
+def goalkeeper(m='navy'):
+    ring(1.5, .4); [prism([(-1.4, .4), (-1.2, 2.5), (.3, 2.7), (.9, 1.5), (1.0, .4)], s * .65, s * 1.2, m) for s in S2]
+    with at(0, 0, 1.75, pitch=6): cyl((-1.3, 0, 0), (.9, 0, 0), .5, 'navyd', n=18); [cyl((.8, .2 * math.cos(k * math.tau / 7), .2 * math.sin(k * math.tau / 7)), (3.3, .2 * math.cos(k * math.tau / 7), .2 * math.sin(k * math.tau / 7)), .05, 'gun', n=6) for k in range(7)]; cyl((2.4, 0, 0), (2.55, 0, 0), .32, 'gun', n=16); cyl((3.1, 0, 0), (3.25, 0, 0), .32, 'gun', n=16)
+    cyl((-.6, 0, 2.5), (-.6, 0, 3.4), .25, 'navyd'); box(-.6, 0, 3.55, .5, 2.5, .5, m)
+    with at(.7, 0, 3.0): dish(.62, 'cream')
+def ak630(m='navy'):
+    ring(1.25, .35); cyl((0, 0, .35), (0, 0, 1.15), 1.2, m, 1.15, n=24); sph(0, 0, 1.15, 1.15, m, .85, half=True, n=24); box(.95, 0, 1.25, .8, .7, .8, 'navyd')
+    with at(1.0, 0, 1.3, pitch=8): cyl((0, 0, 0), (1.7, 0, 0), .24, 'gun', .21, n=16); cyl((1.7, 0, 0), (1.74, 0, 0), .16, 'black', n=12); [cyl((.45 + i * .35, 0, 0), (.52 + i * .35, 0, 0), .27, 'navyd', n=16) for i in range(4)]
+def defa():
+    cyl((-.1, 0, 0), (1.1, 0, 0), .035, 'gun', .028, n=14); cyl((1.02, 0, 0), (1.12, 0, 0), .045, 'gun', n=14); cyl((-.42, 0, 0), (-.12, 0, 0), .115, 'steel', n=20); [cyl((-.44, .075 * math.cos(k * math.tau / 5), .075 * math.sin(k * math.tau / 5)), (-.1, .075 * math.cos(k * math.tau / 5), .075 * math.sin(k * math.tau / 5)), .03, 'brass', n=10) for k in range(5)]
+    box(-.6, 0, 0, .36, .16, .17, 'gun'); box(-.25, 0, -.1, .7, .1, .06, 'gun'); cyl((-.1, 0, .06), (.45, 0, .06), .018, 'steel', n=10); box(.1, 0, 0, .1, .12, .12, 'steel'); box(-.8, 0, 0, .1, .1, .1, 'steel')
+GUN = dict(az=-50, el=18)
+for ids, sz, fn in (('mk45', 11, mk45), ('mk42', 11, mk42), ('mk75', 7, mk75), ('oto127c', 11, oto127c), ('oto127lw', 12, oto127lw), ('mk8-45in', 10.5, mk8), ('bofors57', 7, bofors57), ('ak130', 12.5, ak130), ('fr100', 9.5, fr100), ('ciws', 4.6, phalanx), ('goalkeeper', 5, goalkeeper), ('ak630', 4, ak630)): model(ids, sz, **GUN)(fn)
+model('defa-552', 2, **GUN)(defa)
+
+# ---------- launchers ----------
+def canister(l, r, m='navy', cap='black'): cyl((-l / 2, 0, 0), (l / 2, 0, 0), r, m, n=20); [cyl((l * k - .06, 0, 0), (l * k + .06, 0, 0), r * 1.12, 'navyd', n=20) for k in (-.44, -.15, .15, .44)]; cyl((l / 2, 0, 0), (l / 2 + .03, 0, 0), r * .86, cap, n=18)
+def harpoon_quad(m='navy'):
+    with at(0, 0, 1.45, pitch=32): [(lambda y, z: canister_at(0, y, z, 4.7, .33, m))(s * .4, .1 + k * .78) for s in S2 for k in (0, 1)]
+    for s in S2: tube([(1.5, s * .75, 0), (1.35, s * .75, 2.1)], .09, 'navyd'); tube([(-1.5, s * .75, 0), (-1.4, s * .75, .8)], .09, 'navyd'); tube([(-1.5, s * .75, .1), (1.5, s * .75, .1)], .09, 'navyd'); tube([(-1.4, s * .75, .7), (1.45, s * .75, .2)], .07, 'navyd')
+def canister_at(x, y, z, l, r, m):
+    with at(x, y, z): canister(l, r, m)
+def nsm_quad(m='navy'):
+    with at(0, 0, .95, pitch=28): [box(0, s * .5, .05 + k * .92, 4.1, .86, .8, m) for s in S2 for k in (0, 1)]; [box(2.07, s * .5, .05 + k * .92, .04, .7, .64, 'navyd') for s in S2 for k in (0, 1)]
+    [tube([(1.2, s * .7, 0), (1.1, s * .7, 1.4)], .1, 'navyd') for s in S2]
+def exocet_box(m='rn'):
+    with at(0, 0, .6, pitch=12): [box(0, s * .62, .4, 5.4, 1.1, 1.05, m) for s in S2]; [box(2.72, s * .62, .4, .05, .95, .9, 'navyd') for s in S2]
+def c802_box():
+    with at(0, 0, .5, pitch=14): [box(0, 0, .3 + k * .9, 5.4, .85, .8, 'navy') for k in (0, 1)]; [box(2.72, 0, .3 + k * .9, .05, .7, .65, 'navyd') for k in (0, 1)]
+def gabriel_box():
+    with at(0, 0, .3, pitch=14): box(0, 0, .3, 3.5, 1.05, 1.0, 'navy'); box(1.77, 0, .3, .05, .9, .85, 'navyd'); [box(-1.2 + i * .8, 0, .3, .12, 1.12, 1.08, 'navyd') for i in range(4)]
+def styx_box(): body([(-3.4, .85, .8, .5, 4), (-3.3, .95, .9, .5, 4), (2.9, .95, .9, .5, 4), (3.3, .8, .75, .5, 4)], 'navy', 20); [body([(x, 1.02, .97, .5, 4), (x + .16, 1.02, .97, .5, 4)], 'navyd', 20) for x in (-2.4, -.8, .8, 2.3)]; cyl((3.28, 0, .5), (3.36, 0, .5), .68, 'navyd', n=16)
+def mk29(m='navy'):
+    ring(.9, .9); [box(0, s * .95, 1.9, 3.6, 1.15, 1.5, m) for s in S2]; [box(1.82, s * .95 + a * .28, 1.9 + b * .37, .04, .46, .62, 'navyd') for s in S2 for a in S2 for b in S2]; box(0, 0, 1.6, 1.2, .8, 1.2, 'navyd')
+def ram21(m='navy'):
+    ring(.7, .7)
+    with at(0, 0, 1.5, pitch=15): box(0, 0, 0, 2.6, 1.3, 1.2, m); [cyl((1.3, (a - 2) * .24, (b - 1) * .3), (1.33, (a - 2) * .24, (b - 1) * .3), .1, 'black', n=8) for a in range(5) for b in range(3)]
+def missile_small(l, r, m='white', nose='gun'): cyl((-l / 2, 0, 0), (l / 2 - r * 5, 0, 0), r, m, n=12); cyl((l / 2 - r * 5, 0, 0), (l / 2, 0, 0), r, nose, r * .1, n=12); cross(-l * .3, -l * .46, -l * .38, -l * .46, r, r * 2, .04, m)
+def mk13(m='navy'):
+    ring(1.6, .5); cyl((0, 0, .5), (0, 0, 1.8), .9, m)
+    with at(0, 0, 2.2, pitch=20): box(-.3, 0, .1, 4.2, .4, .4, 'navyd'); at_missile(.2, 0, .5, 4.6, .2)
+def at_missile(x, y, z, l, r, m='white'):
+    with at(x, y, z): missile_small(l, r, m)
+def seadart_launcher(m='rn'):
+    ring(1.7, .5); cyl((0, 0, .5), (0, 0, 2.2), .75, m); box(0, 0, 2.3, 1.2, 2.2, .8, m)
+    with at(0, 0, 2.5, pitch=16): [(box(0, s * 1.35, .1, 3.8, .3, .35, 'navyd'), at_missile(.3, s * 1.35, .55, 4.4, .24)) for s in S2]
+def seaslug(m='rn'):
+    ring(2.2, .5)
+    with at(0, 0, 2.2, pitch=10):
+        for s in S2: [tube([(-3.2, s * 1.5 + a, b), (3.4, s * 1.5 + a, b)], .11, 'navyd') for a in (-.75, .75) for b in (-.75, .75)]; [[tube([(x, s * 1.5 - .75, -.75), (x, s * 1.5 + .75, -.75), (x, s * 1.5 + .75, .75), (x, s * 1.5 - .75, .75), (x, s * 1.5 - .75, -.75)], .1, 'navyd')] for x in (-3.2, -1, 1.2, 3.4)]; at_missile(0, s * 1.5, 0, 5.8, .32)
+    cyl((0, 0, .4), (0, 0, 2.2), 1.2, m)
+def seacat(m='rn'): ring(.8, .4); cyl((0, 0, .4), (0, 0, 1.4), .45, m); box(0, 0, 1.5, .7, 2.2, .5, m); [at_missile(.2, y, 1.5 + z, 1.6, .12) for y in (-.95, .95) for z in (-.5, .5)]
+def seawolf6(m='rn'):
+    ring(1.3, .5); [box(0, s * .95, 1.8, 2.6, .75, 2.3, m) for s in S2]; box(0, 0, 1.7, 1.2, 1.2, 1.4, 'navyd'); [box(1.32, s * .95, 1.05 + k * .75, .04, .55, .6, 'navyd') for s in S2 for k in range(3)]
+def limbo(m='navyd'): ring(1.4, .5); [cyl((-.4, y, .7), (1.0, y, 3.0), .26, m, n=12) for y in (-.7, 0, .7)]; box(0, 0, .9, 1.2, 2.4, .8, m)
+def mk32_tubes(m='navy'):
+    ring(.6, .5); [canister_at(.2, y, .95 + z, 3.2, .2, m) for y, z in ((-.24, 0), (.24, 0), (0, .4))]; box(0, 0, .85, .5, 1.1, .5, 'navyd'); box(-1.2, 0, 1.1, .25, 1.0, 1.0, 'navyd'); [cyl((1.8, y, .95 + z), (1.85, y, .95 + z), .17, 'black', n=14) for y, z in ((-.24, 0), (.24, 0), (0, .4))]
+def mk41():
+    n = 4; m = 'navy'
+    for j in range(2):
+        for i in range(n):
+            x, y = (i - 1.5) * .95, (j - .5) * 1.35 + (.2 if j else -.2); box(x, y, 3.0, .86, 1.1, 6, m); box(x, y, 6.12, .8, 1.0, .2, 'navyd'); [box(x, y - .55 * (1 if y > 0 else -1) * -1, z, .88, .04, .08, 'navyd') for z in (1, 2, 3, 4, 5)]
+    box(0, 0, 3.2, 3.8, .36, 6.2, 'gun'); [box(0, s * 1.55, .3, 4.1, .2, .5, 'navyd') for s in S2]; box(0, 0, 6.05, 4.2, 3.4, .12, 'navyd')
+    x, y = -.475, -.875
+    with at(x, y, 6.2, pitch=0): box(-.42, 0, .42, .06, 1.0, .8, m)
+    with at(x, y, 6.9, pitch=90): body([(-1.2, .17, .17), (1.6, .17, .17), (2.4, .1, .1), (2.75, .01, .01)], 'white', 16); cross(-.6, -1.1, -.8, -1.1, .17, .22, .03, 'white'); cyl((1.2, 0, 0), (1.35, 0, 0), .175, 'yellow', n=16)
+VIEW = dict(az=-50, el=20)
+model('mk141', 5, **VIEW)(harpoon_quad); model('mk32', 4, **VIEW)(mk32_tubes); model('mk41', 9.5, **VIEW)(mk41)
+
+# ---------- sensors ----------
+def spg62(m='navyd'):
+    cyl((0, 0, 0), (0, 0, 1.0), .55, m)
+    with at(0, 0, 1.7, pitch=12): dish(1.15, 'cream'); box(-.5, 0, 0, .8, 1.0, 1.0, m)
+def spg60():
+    cyl((0, 0, 0), (0, 0, 1.4), .7, 'navyd')
+    with at(0, 0, 2.6, pitch=12): dish(2.0, 'navyd')
+def stir():
+    cyl((0, 0, 0), (0, 0, 1.2), .6, 'navyd')
+    with at(0, 0, 2.2, pitch=12): dish(1.3, 'navyd')
+def t910(): cyl((0, 0, 0), (0, 0, 1.0), .8, 'rn'); box(0, 0, 1.6, 1.4, 1.8, 1.2, 'rn'); [dish_at(.8, s * .75, 1.9, .75) for s in S2]
+def dish_at(x, y, z, r, m='cream'):
+    with at(x, y, z): dish(r, m)
+def t901():
+    cyl((0, 0, 0), (0, 0, 2), 1.4, 'rn')
+    with at(0, 0, 3.6, pitch=10): dish(2.4, 'navyd'); [dish_at(.2, s * 2.6, .6, .6) for s in S2]
+def dish_big():
+    with at(1, 0, 0): dish(2.2, 'navyd')
+def director(): cyl((0, 0, 0), (0, 0, 1.4), 1.3, 'navy'); box(0, 0, 2.2, 2.6, 3.6, 1.8, 'navy'); dish_at(1.4, 0, 3.4, 1.0, 'navyd')
+def dome_small(): cyl((0, 0, -.2), (0, 0, .8), .8, 'navyd'); sph(0, 0, 1.8, 1.4, 'cream')
+def nav_radar(): cyl((0, 0, 0), (0, 0, .8), .4, 'navyd'); box(0, 0, 1.0, .6, 3.4, .5, 'gun')
+def grid_ant(w, h, n, m='navyd', curve=.5, r=.12, x=0, z=0):
+    """Open lattice reflector, w wide and h tall."""
+    P = lambda i, k: (x - curve * (1 - (2 * i / n - 1) ** 2), w * (i / n - .5), z + h * k)
+    for i in range(n + 1): cyl(P(i, 0), P(i, 1), r, m, n=6)
+    for k in (0, .33, .66, 1):
+        for i in range(n): cyl(P(i, k), P(i + 1, k), r, m, n=6)
+def sps49(): cyl((0, 0, -.4), (0, 0, 1.2), .6, 'navyd'); grid_ant(7.3, 2.6, 10, z=.8, x=.8, curve=1.2); cyl((-.5, 0, .9), (2.4, 0, .9), .15, 'navyd'); box(2.4, 0, 1.3, .5, 2.6, .6, 'gun')
+def sps40(): cyl((0, 0, -.4), (0, 0, 1.0), .5, 'navyd'); grid_ant(6.4, 2.2, 8, z=.7, x=.6, curve=1); cyl((-.4, 0, .8), (2.2, 0, .8), .15, 'navyd'); box(2.2, 0, 1.2, .4, 1.4, .5, 'gun')
+def artisan(): cyl((0, 0, -.5), (0, 0, 1.2), .6, 'navyd'); box(.1, 0, 2.2, 1.0, 3.6, 2.4, 'rn'); box(.65, 0, 2.2, .1, 3.2, 2.0, 'navyd')
+def dome3d(): cyl((0, 0, -.4), (0, 0, 1.0), .7, 'navyd'); box(0, 0, 2.0, 1.1, 3.4, 2.2, 'navyd'); sph(0, 0, 4.0, .9, 'cream')
+def t967(): cyl((0, 0, -.5), (0, 0, 1), .6, 'navyd'); box(.6, 0, 1.6, .5, 4.8, 1.7, 'navyd'); box(-.6, 0, 1.6, .5, 4.8, 1.7, 'gun'); box(0, 0, 1.6, .9, 1.4, 1.2, 'navyd')
+def t993(): cyl((0, 0, -.4), (0, 0, .8), .5, 'navyd'); box(.3, 0, 1.4, .5, 5.0, .8, 'gun')
+def t992(m='navyd'):
+    cyl((0, 0, -.6), (0, 0, .9), .55, m); cyl((0, 0, .9), (0, 0, 1.2), .9, m); body([(-.55, 3.1, .55, 1.8, 3), (.1, 3.2, .7, 1.8, 3), (.6, 3.1, .5, 1.8, 3)], 'rn', 20); box(.66, 0, 1.8, .06, 6.0, .7, 'gun'); [box(-.5, s * 1.6, 1.4, .4, .2, .9, m) for s in S2]
+def t965(double=0, m='navyd'):
+    """The big 'bedstead': one tier of eight elements (AKE-1); double=1 adds the second tier."""
+    cyl((0, 0, -.8), (0, 0, .8), .6, m)
+    for k in range(1 + double): grid_ant(8.2, 2.4, 9, m, curve=0, r=.13, x=-.5, z=.6 + k * 2.6); [cyl((-.5, (i - 3.5) * 1.05, 1.8 + k * 2.6), (1.4, (i - 3.5) * 1.05, 1.8 + k * 2.6), .1, 'gun', n=6) or cyl((1.0, (i - 3.5) * 1.05, 1.1 + k * 2.6), (1.0, (i - 3.5) * 1.05, 2.5 + k * 2.6), .1, 'gun', n=6) for i in range(8)]
+    box(-.8, 0, 1.6, .5, 1.6, .5, m)
+def t909():
+    cyl((0, 0, 0), (0, 0, 1.4), 1.3, 'rn'); cyl((0, 0, 1.4), (0, 0, 1.8), 1.7, 'navyd'); [box(-.2, s * 1.15, 2.9, 1.0, .3, 2.0, 'rn') for s in S2]
+    with at(.3, 0, 3.3, pitch=10): dish(1.25, 'cream', .45); cyl((0, 0, 0), (1.1, 0, 0), .09, 'gun'); box(1.1, 0, 0, .25, .35, .35, 'gun'); box(-.9, 0, 0, 1.0, 1.4, 1.4, 'navyd')
+    # radome lifted off behind the antenna
+    sph(-4.2, 0, 1.9, 1.9, 'cream', 1.9, n=26); cyl((-4.2, 0, 0), (-4.2, 0, .5), 1.4, 'navyd')
+def array(kind):
+    """One fixed phased-array face on its deckhouse corner."""
+    blk(-2.2, 1.6, 6.6, 0, 5.6, 'navy', f=.9, s=.5)
+    with at(1.25, 0, 2.95, pitch=9.2):
+        if kind == 'spy1d': cyl((-.1, 0, 0), (.22, 0, 0), 2.35, 'navyd', n=8); cyl((.2, 0, 0), (.3, 0, 0), 2.0, 'cream', n=8); [box(.31, (i - 3) * .52, 0, .01, .04, 3.4 - abs(i - 3) * .55, 'steel') for i in range(7)]; [box(.31, 0, (i - 3) * .52, .01, 3.4 - abs(i - 3) * .55, .04, 'steel') for i in range(7)]
+        else:
+            rings('navyd', [[(x, 2.45 * a, 2.3 * b) for a, b in ((-1, -.7), (-.7, -1), (.7, -1), (1, -.7), (1, .7), (.7, 1), (-.7, 1), (-1, .7))] for x in (-.1, .25)]); [box(.3, (i - 2.5) * .66, (j - 2.5) * .66, .12, .6, .6, 'cream' if not (abs(i - 2.5) > 2 and abs(j - 2.5) > 2) else 'navyd') for i in range(6) for j in range(6)]
+    box(-.4, 0, 5.75, 3.2, 5.4, .3, 'navyd'); [cyl((-1.2, s * 2, 5.8), (-1.2, s * 2, 7.2), .1, 'navyd') for s in S2]
+def agave():
+    cyl((-1.0, 0, 0), (-.35, 0, 0), .24, 'gun', n=20); [box(-.95 + i * .2, 0, .1, .15, .5, .34, 'army') for i in range(3)]; cyl((-.35, 0, 0), (-.25, 0, 0), .27, 'steel', n=20); cyl((-.25, 0, 0), (-.05, 0, 0), .07, 'steel')
+    with at(.05, 0, 0, pitch=6): body([(-.05, .06, .06), (0, .3, .19), (.03, .34, .22)], 'cream', 22); cyl((.03, 0, 0), (.22, 0, 0), .03, 'copper'); box(.23, 0, 0, .05, .08, .08, 'copper')
+    body([(.75, .27, .27), (1.1, .2, .2), (1.45, .1, .1), (1.7, .01, .01)], 'ednavy', 20)
+def slq32_box(m='navy'): blk(-1.0, 1.0, 1.8, 0, 2.6, m, f=.3); box(.95, 0, 1.9, .12, 1.5, .7, 'gun'); box(.95, 0, .9, .12, 1.5, .5, 'cream')
+def slq32():
+    ring(.7, .5); rings('navy', [[(-1.0, -1.2, .5), (.8, -1.3, .5), (.8, 1.3, .5), (-1.0, 1.2, .5)], [(-1.0, -1.2, 3.0), (.55, -1.3, 3.0), (.55, 1.3, 3.0), (-1.0, 1.2, 3.0)]])
+    for s in S2:
+        with at(.75, s * .62, 2.35, yaw=s * 14, pitch=5): box(0, 0, 0, .3, 1.05, .8, 'gun'); [box(.17, 0, -.3 + i * .15, .04, .96, .07, 'cream') for i in range(5)]
+        with at(.85, s * .62, 1.25, yaw=s * 14, pitch=5): box(0, 0, 0, .3, 1.05, .9, 'cream'); [box(.17, (i - 1.5) * .24, 0, .04, .04, .8, 'navyd') for i in range(4)]
+    cyl((-.3, 0, 3.0), (-.3, 0, 3.4), .25, 'navyd'); sph(-.3, 0, 3.6, .42, 'cream'); box(-1.15, 0, 1.7, .3, 1.6, 1.6, 'navyd')
+def aegis_room():
+    """Combat information centre: large displays and operator consoles."""
+    box(0, 0, -.1, 6.4, 7.2, .2, 'navyd'); box(-3.1, 0, 1.9, .2, 7.2, 3.8, 'ednavy')
+    for i in range(4):
+        y = (i - 1.5) * 1.65; box(-2.95, y, 2.55, .08, 1.5, 1.5, 'black'); box(-2.9, y, 2.55, .04, 1.38, 1.36, 'panel')
+        for k in range(3):
+            with at(-2.87, y, 2.55, roll=0): cyl((0, 0, 0), (.01 + .01 * k, 0, 0), .6 - k * .2, 'screen' if k % 2 == 0 else 'panel', n=20)
+        box(-2.84, y + .25, 2.75, .03, .16, .12, 'orange'); box(-2.84, y - .3, 2.3, .03, .14, .12, 'yellow')
+    for r, x in enumerate((-.9, 1.4)):
+        for i in range(4):
+            y = (i - 1.5) * 1.65; prism([(x - .55, 0), (x - .55, 1.35), (x - .3, 1.4), (x - .1, .85), (x + .4, .75), (x + .4, 0)], y - .7, y + .7, 'steel')
+            with at(x - .19, y, 1.13, pitch=24): box(0, 0, 0, .04, 1.15, .5, 'screen')
+            box(x + .15, y, .82, .4, 1.0, .05, 'black'); cyl((x + .95, y, 0), (x + .95, y, .45), .07, 'gun'); box(x + .95, y, .5, .5, .5, .12, 'gun'); box(x + 1.2, y, .85, .1, .5, .6, 'gun')
+model('type-965', 9, az=-38, el=16)(t965); model('type-992', 7, az=-38, el=16)(t992); model('type-909', 9, **VIEW)(t909); model('spy1d', 7.5, az=-34, el=14)(lambda: array('spy1d')); model('spy6', 7.5, az=-34, el=14)(lambda: array('spy6')); model('agave', 2.8, az=-40, el=16)(agave); model('slq32', 4, az=-34, el=14)(slq32); model('aegis', 8, az=-38, el=30)(aegis_room)
+@model('sqs53', 16, az=-46, el=8)
+def sqs53():
+    """Bow sonar dome under a cutaway forefoot."""
+    prism([(-8, 2.2), (-8, 7.2), (8.6, 8.4), (6.6, 4.4), (5.0, 2.2)], -.9, .9, 'navy'); prism([(-8, 1.2), (-8, 2.2), (5.0, 2.2), (4.4, 1.2)], -1.0, 1.0, 'boot'); prism([(-8, -2.0), (-8, 1.2), (4.4, 1.2), (3.0, -1.0), (0, -2.0)], -1.1, 1.1, 'red')
+    body([(-6, .4, .6, -2.4), (-3.5, 1.6, 1.4, -2.6), (0, 2.4, 1.9, -2.6), (3.2, 2.5, 1.95, -2.6), (5.4, 1.9, 1.5, -2.6), (6.6, .8, .7, -2.6), (6.9, .05, .05, -2.6)], 'black', 26)
+    with at(1.8, 0, -2.6): [box(2.62 * math.cos(a), 2.62 * math.sin(a), z, .3, .42, .34, 'cream') for a in (math.radians(-100 + i * 11) for i in range(13)) for z in (-.8, -.4, 0, .4, .8)]
+@model('towed', 12, az=-50, el=20)
+def towed():
+    """Winch, cable and the acoustic array it streams."""
+    box(3.5, 0, .1, 4.4, 4.2, .2, 'navyd'); [cyl((3.5, s * 1.35, 1.7), (3.5, s * 1.5, 1.7), 1.6, 'navy', n=30) for s in S2]; cyl((3.5, -1.35, 1.7), (3.5, 1.35, 1.7), 1.15, 'black', n=30); [cyl((3.5, -1.2 + i * .3, 1.7), (3.5, -1.08 + i * .3, 1.7), 1.22, 'gun', n=30) for i in range(9)]
+    for s in S2: prism([(2.0, .2), (3.2, 1.9), (3.8, 1.9), (5.0, .2)], s * 1.5, s * 1.68, 'navy')
+    box(5.2, 1.0, .8, .9, 1.1, 1.3, 'navy'); P = [(3.0, 0, 2.8), (1.0, 0, 2.2), (-1, 0, 1.5), (-2.6, -.2, 1.1)]; tube(P, .09, 'black')
+    with at(-2.6, -.2, 1.1, pitch=8): cyl((0, 0, 0), (-3.6, 0, 0), .24, 'orange', n=14); [cyl((-.5 - i * .7, 0, 0), (-.6 - i * .7, 0, 0), .27, 'black', n=14) for i in range(5)]; cyl((-3.6, 0, 0), (-4.4, 0, 0), .24, 'black', .06, n=14)
+@model('lm2500', 6.6, az=-52, el=20)
+def lm2500():
+    for x0, x1, r0, r1, m in ((3.0, 2.6, .95, .62, 'steel'), (2.6, .9, .6, .52, 'steel'), (.9, .5, .52, .62, 'gun'), (.5, -.2, .66, .66, 'copper'), (-.2, -.7, .62, .7, 'gun'), (-.7, -1.9, .72, .92, 'steel'), (-1.9, -2.1, 1.0, 1.0, 'gun'), (-2.1, -2.9, .95, 1.15, 'copper')): cyl((x0, 0, 0), (x1, 0, 0), r0, m, r1, n=30)
+    cyl((3.0, 0, 0), (3.02, 0, 0), .84, 'black', n=30); cyl((2.98, 0, 0), (3.35, 0, 0), .3, 'steel', .04, n=18)
+    for k in range(16):
+        with at(3.03, 0, 0, roll=k * 22.5): box(0, 0, .56, .03, .08, .5, 'steel')
+    for i in range(7): cyl((2.4 - i * .22, 0, 0), (2.34 - i * .22, 0, 0), .66 - i * .015, 'navyd', n=30)
+    for k in range(10):
+        with at(0, 0, 0, roll=k * 36): tube([(.1, 0, .66), (.35, 0, .85), (.7, 0, .7)], .035, 'brass', 6)
+    for s in S2: tube([(2.2, s * .62, -.2), (.5, s * .8, -.4), (-1.6, s * .95, -.4)], .05, 'steel'); box(1.4, s * .3, -.85, .9, .35, .4, 'gun')
+    for x in (1.9, -1.4): [tube([(x, s * .5, -.5), (x, s * .85, -1.55)], .08, 'navy') for s in S2]
+    box(0, 0, -1.6, 6.0, 2.0, .16, 'navy'); cyl((-2.9, 0, 0), (-3.4, 0, 0), .2, 'steel', n=16)
+
+# ---------- missiles, torpedoes, shells ----------
+def msl(l, d, nose=.1, m='white', nm='cream', tail=None, strakes=None, wings_=None, booster=None, bands=(), intake=None, blunt=False, ogive=None):
+    """Generic missile. tail / wings_: (x0 lead, x1 trail, tip lead, tip trail, span, n, a0) as fractions of the length from the tail, span in diameters. booster: (length fraction, diameter ratio, fins)."""
+    r = d / 2; X = lambda u: (u - .5) * l; b = booster[0] if booster else 0; B = r * (booster[1] if booster else 1)
+    cyl((X(b), 0, 0), (X(1 - nose), 0, 0), r, m, n=24); k = [(0, 1), (.35, .88), (.65, .62), (.88, .28), (1, .02)] if not blunt else [(0, 1), (.4, .93), (.75, .7), (.93, .38), (1, .02)]; body([(X(1 - nose) + nose * l * a, r * q, r * q) for a, q in k], nm, 24)
+    if booster:
+        cyl((X(0), 0, 0), (X(b) - r * .8, 0, 0), B, 'white' if len(booster) < 4 else booster[3], n=24); cyl((X(b) - r * .8, 0, 0), (X(b) + .001, 0, 0), B, 'gun', r, n=24)
+        if booster[2]: c, sp = booster[2]; cross(X(c), X(.005), X(c * .55), X(.005), B, sp * d, d * .1, 'navyd')
+    cyl((X(0) - .01 * l, 0, 0), (X(0), 0, 0), B * .7, 'black', n=18)
+    for f in (tail, strakes, wings_):
+        if f: a0, a1, t0, t1, sp, *q = f; q = (q + [4, 45][len(q):]) if len(q) < 2 else q; cross(X(a0), X(a1), X(t0), X(t1), r, sp * d, d * .1, m, n=q[0], a0=q[1])
+    for u, w, c in bands: cyl((X(u), 0, 0), (X(u + w), 0, 0), r * 1.03, c, n=24)
+    if intake: x0, x1, w, h = intake; blk(X(x0), X(x1), w * d, -r - h * d, -r * .6, m, f=.2 * d); box(X(x1) - .01, 0, -r - h * d * .5, .04, w * d * .8, h * d * .7, 'black')
+MS = dict(az=-58, el=14, roll=-16)
+def rec(ids, l, d, plat=None, **k): model(ids, l, plat=plat, **MS)(lambda: msl(l, d, **k))
+T4 = lambda a, t, sp: (a, .01, t, .01, sp)
+# size of thin missiles is exaggerated a little in diameter so the fins stay readable
+rec('sm1', 4.47, .40, plat='sm1', nose=.14, tail=T4(.12, .06, .75), strakes=(.62, .16, .58, .16, .35), bands=((.80, .012, 'yellow'), (.5, .01, 'brick')))
+rec('sm2', 4.72, .40, nose=.14, tail=T4(.12, .06, .75), strakes=(.64, .16, .60, .16, .35), bands=((.80, .012, 'yellow'), (.55, .02, 'gun')))
+rec('sm2er', 6.55, .42, nose=.1, tail=(.38, .30, .345, .30, .75), strakes=(.70, .41, .67, .41, .35), booster=(.27, 1.32, (.09, .55)), bands=((.86, .008, 'yellow'),))
+rec('sm3', 6.55, .42, nose=.17, tail=(.38, .30, .345, .30, .75), strakes=(.62, .41, .60, .41, .3), booster=(.27, 1.5, (.08, .45)), nm='gun', bands=((.80, .015, 'orange'), (.66, .01, 'gun')))
+rec('sm6', 6.55, .42, nose=.12, tail=(.38, .30, .345, .30, .75), strakes=(.70, .41, .67, .41, .35), booster=(.27, 1.5, (.08, .45)), nm='cream', bands=((.84, .012, 'yellow'), (.62, .03, 'navyd')))
+rec('essm', 3.66, .31, nose=.12, tail=T4(.11, .05, .8), strakes=(.6, .2, .57, .2, .28), bands=((.82, .015, 'yellow'),))
+rec('rim7', 3.66, .26, nose=.13, tail=T4(.14, .05, 1.0), wings_=(.60, .43, .50, .43, 1.6), bands=((.75, .015, 'yellow'), (.30, .015, 'brick')))
+rec('sea-cat', 1.48, .22, nose=.2, tail=(.10, .01, .08, .01, .55, 4, 0), wings_=(.62, .30, .42, .30, 1.05), blunt=True, m='cream', nm='brick', bands=((.7, .03, 'orange'),))
+rec('sea-dart', 4.4, .44, nose=.16, booster=(.30, 1.0, (.20, .85)), strakes=(.78, .40, .70, .40, .3), tail=(.42, .33, .38, .33, .75), nm='gun', bands=((.3, .012, 'gun'), (.7, .015, 'orange')))
+@model('sea-slug', 6.1, **MS)
+def sea_slug():
+    msl(6.1, .42, nose=.13, tail=(.16, .02, .11, .02, 1.05), wings_=(.52, .36, .46, .36, 1.05), nm='gun', bands=((.7, .015, 'orange'),))
+    for k in range(4):
+        with at(roll=k * 90): cyl((-.2, 0, .36), (2.1, 0, .36), .14, 'cream', n=14); cyl((2.1, 0, .36), (2.45, 0, .32), .14, 'gun', .02, n=14); cyl((-.2, 0, .36), (-.35, 0, .36), .1, 'black', n=12)
+rec('sea-wolf', 1.9, .19, nose=.16, tail=T4(.10, .05, .7), wings_=(.62, .32, .42, .32, .85), nm='brick', bands=((.72, .02, 'orange'),))
+def am39(): msl(4.7, .36, nose=.12, tail=(.12, .01, .06, .01, .75), wings_=(.60, .38, .46, .38, 1.35), nm='gun', bands=((.76, .012, 'orange'), (.35, .01, 'gun')))
+model('exocet-am39', 4.7, plat='am39 msl', **MS)(am39)
+rec('exocet', 5.8, .37, nose=.1, booster=(.0, 1, None), tail=(.10, .01, .05, .01, .75), wings_=(.62, .42, .50, .42, 1.35), nm='gun', bands=((.80, .01, 'orange'), (.3, .012, 'gun')))
+rec('harpoon', 4.6, .37, plat='antiship', nose=.09, booster=(.19, .95, (.10, .6), 'steel'), tail=(.29, .22, .25, .22, .75), wings_=(.62, .46, .52, .46, 1.15), blunt=True, nm='cream', intake=(.48, .60, .5, .22), bands=((.84, .01, 'yellow'),))
+rec('nsm', 3.96, .36, nose=.14, booster=(.13, .85, (.08, .5), 'gun'), tail=(.22, .15, .18, .15, .8), wings_=(.56, .46, .48, .42, 1.6, 2, 90), m='jet', nm='gun', blunt=True, intake=(.32, .48, .6, .3))
+rec('sea-skua', 2.5, .26, nose=.13, tail=(.12, .01, .08, .01, .6), wings_=(.62, .46, .52, .46, 1.0), nm='gun', blunt=True, bands=((.8, .02, 'orange'), (.3, .02, 'gun')))
+@model('hf3', 6.1, **MS)
+def hf3():
+    msl(6.1, .46, nose=.2, tail=(.12, .01, .06, .01, .7), wings_=(.52, .34, .42, .34, .6), nm='gun', bands=((.78, .012, 'orange'),))
+    for k in range(4):
+        with at(roll=k * 90): box(-.2, 0, .3, 2.4, .2, .2, 'cream'); box(1.02, 0, .3, .05, .16, .16, 'black')
+    for s in S2: cyl((-3.0, s * .42, -.12), (-1.0, s * .42, -.12), .15, 'steel', n=16); cyl((-1.0, s * .42, -.12), (-.6, s * .36, -.12), .15, 'gun', .03, n=16)
+@model('moskit', 9.745, **MS)
+def moskit():
+    msl(9.4, .78, nose=.14, tail=(.11, .01, .06, .01, .75), wings_=(.55, .36, .42, .36, .95), nm='gun', m='jet', bands=((.82, .008, 'orange'),))
+    for k in range(4):
+        with at(roll=45 + 45 + k * 90 - 45): body([(-4.2, .1, .12, .5), (-3.4, .26, .26, .55), (.6, .26, .26, .55), (1.0, .24, .24, .55)], 'jet', 14); cyl((.98, 0, .55), (1.05, 0, .55), .2, 'black', n=14)
+rec('tomahawk', 6.25, .52, nose=.1, booster=(.12, 1.0, None, 'gun'), tail=(.19, .14, .16, .14, .85, 4, 45), wings_=(.56, .49, .53, .48, 2.4, 2, 90), blunt=True, m='jet', nm='jetd', intake=(.28, .38, .5, .4), bands=((.8, .008, 'yellow'),))
+@model('asroc', 4.85, **MS)
+def asroc(): msl(4.85, .36, nose=.05, booster=(.48, .92, (.12, .8), 'white'), blunt=True, m='green', nm='black', bands=((.48, .03, 'gun'), (.93, .02, 'orange'), (.72, .012, 'gun')))
+def torpedo(l, d, m, nm, bands, n=2):
+    r = d / 2; cyl((-l * .34, 0, 0), (l * .44, 0, 0), r, m, n=24); body([(l * .44, r, r), (l * .475, r * .9, r * .9), (l * .495, r * .5, r * .5), (l * .5, .01, .01)], nm, 24); body([(-l * .34, r, r), (-l * .42, r * .75, r * .75), (-l * .47, r * .4, r * .4)], 'gun', 24); cross(-l * .38, -l * .46, -l * .42, -l * .46, r * .5, d * .55, d * .08, m)
+    for j in range(n):
+        for k in range(5):
+            with at(-l * (.478 + j * .014), 0, 0, roll=k * 72 + j * 30): box(0, 0, r * .55, l * .008, d * .22, r * .95, 'brass')
+    for u, w, c in bands: cyl((l * u, 0, 0), (l * (u + w), 0, 0), r * 1.03, c, n=24)
+model('mk46', 2.6, **MS)(lambda: torpedo(2.6, .33, 'green', 'black', ((.2, .02, 'yellow'), (-.05, .015, 'gun'), (-.25, .015, 'gun'))))
+model('_torpedo', 6.6, plat='torpedo', **MS)(lambda: torpedo(6.6, .56, 'steel', 'brass', ((.25, .012, 'gun'), (0, .008, 'gun'), (-.25, .012, 'gun'))))
+@model('_bomb', 3.3, plat='bomb', **MS)
+def bomb(): body([(-1.0, .06, .06), (-.75, .17, .17), (-.2, .23, .23), (.6, .23, .23), (1.1, .17, .17), (1.4, .07, .07), (1.5, .03, .03)], 'army', 26); cyl((-1.6, 0, 0), (-.7, 0, 0), .14, 'army', .15); cross(-.75, -1.6, -1.2, -1.6, .12, .26, .03, 'army'); cyl((.85, 0, 0), (.92, 0, 0), .22, 'yellow', n=24); [box(x, 0, .25, .08, .05, .1, 'gun') for x in (-.1, .35)]
+@model('_sabot', .8, plat='sabot', **MS)
+def sabot():
+    cyl((-.36, 0, 0), (.3, 0, 0), .013, 'gun', n=12); cyl((.3, 0, 0), (.4, 0, 0), .013, 'steel', .001, n=12); cross(-.28, -.38, -.32, -.38, .01, .045, .006, 'steel', n=6, a0=0)
+    for k in range(3):
+        with at(roll=k * 120): body([(-.1, .02, .012, .02), (-.03, .05, .03, .04), (.06, .055, .032, .042), (.1, .03, .02, .028), (.17, .05, .02, .05)], 'cream', 12)
+    cyl((0, 0, 0), (.03, 0, 0), .078, 'black', n=24)
+
+# ---------- scenery and extra units for battles ----------
+@model('_reactor', 78, plat='reactor')
+def reactor():
+    box(0, 0, -.5, 100, 34, 1, 'conc'); cyl((0, 0, 0), (0, 0, 9), 16, 'conc', n=40); sph(0, 0, 9, 16, 'cream', 12, half=True, n=40); [box(16.1 * math.cos(math.radians(a)), 16.1 * math.sin(math.radians(a)), 4.5, 1.2, 1.4, 9, 'sandd') for a in range(-170, 180, 24)]
+    blk(16, 46, 22, 0, 13, 'sand'); blk(-46, -17, 20, 0, 9, 'sand'); [box(18 + i * 3.6 + 1.5, -11.05, z, 2, .3, 1.8, 'glass') for i in range(7) for z in (4, 9)]; [box(-44 + i * 3.6 + 1.5, -10.05, 5, 2, .3, 1.8, 'glass') for i in range(7)]; cyl((-24, 5, 0), (-24, 5, 27), 1.2, 'conc', .9); cyl((-24, 5, 24), (-24, 5, 25.5), 1.15, 'red'); cyl((-24, 5, 20), (-24, 5, 21.5), 1.2, 'red'); [box(22 + i * 8, 2, 13.8, 4, 5, 1.6, 'steel') for i in range(3)]
+@model('_platform', 80, plat='platform')
+def platform():
+    for x in (-24, -8, 8, 24):
+        for y in (-9, 9): cyl((x, y, -4), (x, y, 14), 1.1, 'orange', n=12)
+    for x in (-24, -8, 8):
+        for y in (-9, 9): cyl((x, y, -2), (x + 16, y, 13), .6, 'orange', n=8); cyl((x + 16, y, -2), (x, y, 13), .6, 'orange', n=8)
+    box(0, 0, 15, 58, 26, 2, 'steel'); box(0, 0, 22, 54, 24, 1.4, 'steel'); [box(x, -9, 18.5, 11, 6, 5.4, m) for x, m in ((-19, 'cream'), (-5, 'yellow'), (9, 'cream'), (21, 'steel'))]; blk(-26, -12, 16, 22.7, 29, 'cream'); [box(-25 + i * 3, -8.1, 26.4, 1.8, .3, 1.6, 'glass') for i in range(4)]; box(8, 2, 25, 14, 10, 4.5, 'steel')
+    [cyl((2 + i * 5, -6, 22.7), (2 + i * 5, -6, 28), 1.6, 'cream', n=14) for i in range(3)]
+    with at(20, 3, 22.7): lattice(0, 26, 4.4, 1.4, 'orange', 6, .35)
+    tube([(-10, 4, 23), (-10, 4, 33), (4, -2, 38)], .5, 'yellow'); cyl((-20, 6, 29), (-20, 6, 29.8), 7.5, 'flight', n=24); tube([(28, 0, 21), (44, 0, 31)], .6, 'orange'); sph(44.8, 0, 32.6, 1.6, 'yellow')
+model('_styx', 6.0, plat='styx', **MS)(lambda: msl(6.0, .8, nose=.16, m='jet', nm='gun', blunt=True, tail=(.16, .01, .08, .01, .7, 3, 90), wings_=(.60, .40, .48, .40, .95, 2, 90), bands=((.8, .012, 'orange'),)))
+model('_gabriel', 3.35, plat='gabriel', **MS)(lambda: msl(3.35, .36, nose=.14, nm='gun', tail=(.14, .01, .10, .01, .6, 4, 45), wings_=(.62, .42, .54, .42, 1.1, 4, 45), bands=((.78, .012, 'orange'), (.3, .012, 'gun'))))
+model('_tow', 1.45, plat='tow', **MS)(lambda: msl(1.45, .17, nose=.12, m='olive', nm='gun', blunt=True, tail=(.16, .10, .12, .10, .7, 4, 45), wings_=(.55, .48, .53, .48, 1.0), bands=((.7, .02, 'yellow'),)))
+model('_skipper', 4.3, plat='skipper', **MS)(lambda: msl(4.3, .5, nose=.1, m='army', nm='gun', tail=(.24, .08, .16, .08, .9, 4, 45), strakes=(.86, .80, .83, .80, .6, 4, 45), bands=((.72, .02, 'yellow'), (.78, .02, 'gun'))))
+def soldier(x, y, yaw=0, m='sandd'):
+    with at(x, y, 0, yaw=yaw): box(0, 0, .45, .3, .42, .9, m); box(0, 0, 1.2, .3, .55, .65, m); sph(0, 0, 1.72, .17, 'cream'); sph(0, 0, 1.76, .2, 'army', .15, half=True); cyl((.1, -.1, 1.25), (.95, -.1, 1.35), .04, 'gun')
+def sandbags(x0, y0, x1, y1, rows=3, m='sand'):
+    n = max(2, round(math.dist((x0, y0), (x1, y1)) / .62)); a = math.degrees(math.atan2(y1 - y0, x1 - x0))
+    for r in range(rows):
+        for i in range(n - r % 2):
+            t = (i + .5 + (r % 2) * .5) / n
+            with at(x0 + (x1 - x0) * t, y0 + (y1 - y0) * t, .16 + r * .28, yaw=a): body([(-.3, .1, .08), (-.24, .2, .14), (.24, .2, .14), (.3, .1, .08)], m if (i + r) % 3 else 'sandd', 10)
+@model('_inf', 9, plat='inf')
+def inf(): sandbags(3, -3, 3, 3, 4); sandbags(-2.5, -3, 3, -3, 3); sandbags(-2.5, 3, 3, 3, 3); [soldier(x, y, a) for x, y, a in ((2.2, -1.6, 0), (2.2, .4, 5), (2.2, 2.0, -6), (0, -2.2, -40), (-.6, .8, 10))]; box(-1.6, 1.8, .3, 1.2, .7, .6, 'army'); cyl((2.4, -.6, 1.2), (4.0, -.6, 1.35), .06, 'gun')
+def aagun(m='olive'):
+    [tube([(0, 0, .5), (2.2 * math.cos(a), 2.2 * math.sin(a), .12)], .1, m) for a in (0, 1.57, 3.14, 4.71)]; cyl((0, 0, .2), (0, 0, .9), .5, m); box(-.2, 0, 1.2, 1.2, 1.3, .6, m); [barrel(3.6, .06, 40, 1.5, .1, m='gun', y=s * .35, brake=.3) for s in S2]; box(.35, 0, 1.6, .08, 1.9, 1.0, m); box(-.7, .6, 1.3, .4, .4, .5, 'gun')
+@model('_samsite', 16, plat='samsite')
+def samsite():
+    n = 12; [sandbags(3.4 * math.cos(a) - 2, 3.4 * math.sin(a), 3.4 * math.cos(a + math.tau / n) - 2, 3.4 * math.sin(a + math.tau / n), 2) for a in (i * math.tau / n for i in range(n))]
+    with at(-2, 0, 0): aagun()
+    with at(5.2, 1, 0): box(0, 0, .9, 3, 2, .3, 'olive'); [tyre(x, s * .95, .42, .42, .3, 'olive') for x in (-.9, .9) for s in S2]; box(-.3, 0, 1.8, 2, 1.8, 1.5, 'olive'); cyl((.4, 0, 2.5), (.4, 0, 3.3), .2, 'gun'); dish_at(.7, 0, 4.1, 1.1, 'steel')
+    soldier(-3.6, 1.6, 20, 'army'); soldier(-3.9, -.8, -10, 'army')
+@model('_base', 60, plat='base')
+def base():
+    box(0, 0, -.2, 64, 34, .4, 'conc')
+    for x in (-18, 8):
+        n = 9; A = [(x + 11 * math.cos(math.pi * i / n), 9.5 * math.sin(math.pi * i / n)) for i in range(n + 1)]; prism(A, -4, 14, 'sand'); prism([(x + (a - x) * .8, b * .84) for a, b in A], -4.2, -3.9, 'black')
+    blk(22, 28, 6, 0, 15, 'cream'); blk(20.6, 29.4, 8.8, 15, 19, 'glass', s=-.4); box(25, 0, 19.4, 9.4, 9.4, .8, 'cream'); cyl((25, 0, 19.8), (25, 0, 26), .3, 'red')
+@model('_village', 26, plat='village')
+def village():
+    for x, y, a, b, h in ((-8, 3, 7, 6, 3.4), (0, 4.5, 6, 5, 3), (7, 2.5, 7, 6, 4.4), (-3, -2.5, 5, 4, 2.8), (11, -3, 4, 4, 2.8)): box(x, y, h / 2, a, b, h, 'sand'); box(x, y, h + .15, a + .3, b + .3, .3, 'sandd'); box(x, y - b / 2 - .03, .95, 1, .1, 1.9, 'wood'); [box(x + k * a * .3, y - b / 2 - .03, h * .6, .8, .1, .8, 'black') for k in S2]
+    with at(3.5, -4.5, 0, yaw=-10): aagun()
+    sandbags(1, -6.6, 6.6, -6.6, 2); [soldier(x, -5.4, -60) for x in (-7, 9)]
+@model('_bmp', 6.74, plat='bmp')
+def bmp():
+    G = 'sandd'; prism([(-3.2, .7), (-3.3, 1.3), (-3.0, 1.75), (.9, 1.7), (3.2, 1.0), (3.35, .8), (2.7, .45), (-2.9, .45)], -.95, .95, G)
+    for s in S2: prism([(-3.3, 1.1), (-3.0, 1.7), (.9, 1.65), (3.1, 1.05), (3.1, .95)], s * .95, s * 1.45, G); belt(2.7, -2.75, .7, .66, .3, s * 1.2, .36, [1.95 - i * .78 for i in range(6)], .3, G); [box(-2.6 + i * .5, s * 1.38, 1.45, .2, .1, .14, 'black') for i in range(4)]
+    for i in range(6): box(1.3 + i * .22, -.1, 1.62 - i * .068, .08, 1.5, .06, 'black')
+    cyl((-.3, 0, 1.7), (-.3, 0, 2.15), .85, G, .55, n=24); cyl((.2, 0, 1.92), (1.75, 0, 2.0), .06, 'gun'); cyl((.1, 0, 1.92), (.6, 0, 1.94), .13, G); cyl((-.1, 0, 2.3), (.9, 0, 2.34), .07, 'army', n=12); box(.95, .62, 1.8, .3, .2, .16, 'black')
+def crane(): cyl((0, 0, 0), (0, 0, 6), .5, 'navyd'); tube([(0, 0, 6), (-7, 0, 9.5)], .35, 'navyd'); tube([(0, 0, 1), (-7, 0, 9.5)], .2, 'navyd')

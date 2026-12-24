@@ -2,7 +2,8 @@
 import { loadWeapons, spec as loadSpec, getJSON, esc, country } from '../js/store.js';
 import { validateWeapon } from '../js/validate.js';
 import { adapt } from '../js/adapt.js';
-import { artReady, artTag } from '../js/art.js';
+import { spin } from './spin.js';
+import { artReady, artTag, artFile, shapeOf } from '../js/art.js';
 import { openAdd } from '../js/add.js';
 import { typeLabel, makerIndex, makerCatalog, withUnknown } from '../js/classify.js';
 import { createApp } from './app.js';
@@ -29,7 +30,7 @@ try {
      ${r.todo?.length ? `<p><b>待查證</b> ${r.todo.map(esc).join('；')}</p>` : ''}
      ${r.status === 'verified' ? '' : `<button data-fill="${id}">請 agent 補齊</button>`}</div>`;
   }
-  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), SPIN: spin, MODEL: (id, f) => artFile('spin/' + (id === 'burke' ? 'burke-' + f : id)) || (map[id].class && artFile('spin/' + map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
 
   const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml });
 
@@ -44,7 +45,7 @@ try {
     $('roles').innerHTML = fam === 'all' || Object.keys(rc).length < 2 ? '' : Object.entries(rc).map(([l, n]) => `<button data-role="${esc(l)}" aria-pressed="${l === role}">${esc(l)}<small>${n}</small></button>`).join('');
     const list = inFam.filter(r => !role || typeLabel(r, S) === role).sort((a, b) => sort === 'yr' ? (a.year ?? 9999) - (b.year ?? 9999) : sort === 'low' ? pct(a.id) - pct(b.id) : order.indexOf(g(a)) - order.indexOf(g(b)) || (a.year ?? 9999) - (b.year ?? 9999));
     $('cn').textContent = `${list.length} 項`;
-    $('cards').innerHTML = list.map(r => `<button class="wc" data-e="${r.id}" aria-current="${r.id === cur}"><span class="wpic">${artTag(`weapons/${r.id}`, r.name.zh) || (/ship|carrier|sub/.test(r.category) ? app.pic(D.E[r.id], 44, 12) : app.ico(D.E[r.id].ic, 28))}</span><b>${esc(r.name.zh)}</b><small>${esc(r.name.en)}</small><small>${esc(typeLabel(r, S))}${r.year ? ' · ' + r.year : ''}</small><span class="full"><span class="meter"><i class="${pct(r.id) === 100 ? 'ok' : ''}" style="width:${pct(r.id)}%"></i></span>${r.status === 'demo' ? '展示用' : r.status === 'draft' ? '草稿' : '已查齊'}</span></button>`).join('') || '<p>沒有符合的項目，換個篩選試試。</p>';
+    $('cards').innerHTML = list.map(r => `<button class="wc" data-e="${r.id}" aria-current="${r.id === cur}"><span class="wpic">${artTag(`weapons/${r.id}`, r.name.zh) || app.pic(r.id, 44, 40)}</span><b>${esc(r.name.zh)}</b><small>${esc(r.name.en)}</small><small>${esc(typeLabel(r, S))}${r.year ? ' · ' + r.year : ''}</small><span class="full"><span class="meter"><i class="${pct(r.id) === 100 ? 'ok' : ''}" style="width:${pct(r.id)}%"></i></span>${r.status === 'demo' ? '展示用' : r.status === 'draft' ? '草稿' : '已查齊'}</span></button>`).join('') || '<p>沒有符合的項目，換個篩選試試。</p>';
   }
   const ccs = [...new Set(Object.values(map).flatMap(r => r.countries || []))].sort((a, b) => country(a).localeCompare(country(b), 'zh-Hant'));
   $('cc').innerHTML = '<option value="">所有使用國</option>' + ccs.map(c => `<option value="${c}">${esc(country(c))}</option>`).join('');

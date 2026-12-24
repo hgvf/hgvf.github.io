@@ -132,13 +132,19 @@ export function profView(B, svg, S) {
   };
 }
 
+/** Round blob on the 4-unit pixel grid, for fire and smoke. */
+function pix(x, y, r, fill, op) {
+  const q = v => Math.round(v / 4) * 4, R = Math.max(4, q(r)), k = Math.max(4, q(R * .4)), X = q(x), Y = q(y), m = Math.max(4, q(R * .75));
+  return `<path d="M${X - k} ${Y - R}h${2 * k}v${R - m}h${m - k}v${m - k}h${R - m}v${2 * k}h${m - R}v${m - k}h${k - m}v${R - m}h${-2 * k}v${m - R}h${k - m}v${k - m}h${m - R}v${-2 * k}h${R - m}v${k - m}h${m - k}z" fill="${fill}" opacity="${op.toFixed(2)}" shape-rendering="crispEdges"/>`;
+}
+
 export function hitView(B, svg, S) {
   const V = B.views.hit, u = B.units[V.unit], m = B.units[V.missile], tH = u.hit ?? m?.track?.at(-1)[0], tL = m?.track?.[0][0] ?? tH, tS = u.sunk ?? Infinity, [IX, IY] = V.impact;
-  const file = artFile(`battles/${B.id}/hit`), sea = ['ship', 'sub'].includes(u.kind);
+  const file = artFile(`battles/${B.id}/hit`), sea = ['ship', 'sub'].includes(u.kind), air = ['jet', 'prop', 'heli', 'uav'].includes(u.kind);
   svg.setAttribute('viewBox', '0 0 1000 520');
-  let s = `<rect width="1000" height="520" fill="var(--card)"/><rect y="330" width="1000" height="190" fill="var(--${sea ? 'sea' : 'land'})"/><g data-hull data-u="${V.unit}">`;
+  let s = `<rect width="1000" height="520" fill="var(--card)"/>${air ? '' : `<rect y="330" width="1000" height="190" fill="var(--${sea ? 'sea' : 'land'})"/>`}<g data-hull data-u="${V.unit}">`;
   s += file ? `<image href="${file}" width="1000" height="520"/>` : `<g transform="${V.mirror ? 'translate(940 110) scale(-2.2 2.2)' : 'translate(60 110) scale(2.2)'}">${DRAW[B.drawings?.[u.drawing]?.base || u.drawing]?.svg() || DRAW[GENERIC[u.kind]].svg()}</g>`;
-  s += '<g data-in></g></g>' + (V.labels || []).map(l => T(l[0], l[1], l[2], { a: 'middle', w: 600 })).join('') + T(20, 30, V.title || u.zh, { size: 15, c: 'var(--ink)', w: 800 }) + T(20, 48, V.subtitle || '', { w: 400 });
+  s += '<g data-in></g></g>' + (sea ? '<rect y="330" width="1000" height="190" fill="var(--sea)" opacity=".55" pointer-events="none"/><path d="' + Array.from({ length: 63 }, (_, i) => `M${i * 16} ${i % 2 ? 330 : 326}h16v4h-16z`).join('') + '" fill="#fff" opacity=".55" pointer-events="none"/>' : '') + (V.labels || []).map(l => T(l[0], l[1], l[2], { a: 'middle', w: 600 })).join('') + T(20, 30, V.title || u.zh, { size: 15, c: 'var(--ink)', w: 800 }) + T(20, 48, V.subtitle || '', { w: 400 });
   if (V.topview) s += `<g transform="translate(770 40)">${T(70, -6, '俯視', { size: 11, a: 'middle', w: 400 })}<path d="M0 20L110 20L140 30L110 40L0 40Z" fill="#8e979a"/>${T(120, 56, '艦艏', { size: 10, w: 400 })}${T(56, 64, V.topview, { size: 10, a: 'middle', c: 'var(--hit)' })}<g data-inset></g></g>`;
   s += (V.modules || []).map(q => `<g data-w="${q[0]}" class="mod"><rect x="${q[1]}" y="${q[2]}" width="${q[3]}" height="${q[4]}" rx="6"/></g>`).join('') + '<g data-top></g>';
   svg.innerHTML = s; const $ = q => svg.querySelector(q), hull = $('[data-hull]'), inn = $('[data-in]'), top = $('[data-top]'), ins = $('[data-inset]');
@@ -151,13 +157,13 @@ export function hitView(B, svg, S) {
     }
     if (t >= tH) {
       const age = t - tH, boom = artFile('effects/explosion');
-      if (age < 1.2) { const r = 20 + age * 120; s += boom ? `<image href="${boom}" x="${IX - 150}" y="${IY - 150}" width="300" height="300"/>` : `<circle cx="${IX}" cy="${IY}" r="${r}" fill="#ffd27a" opacity="${clamp(1 - age, 0, 1)}"/><circle cx="${IX}" cy="${IY}" r="${r * .55}" fill="#ff7a2a" opacity="${clamp(1 - age, 0, 1)}"/>`; }
+      if (age < 1.2) { const r = 20 + age * 120; s += boom ? (/\.png$/.test(boom) ? `<svg x="${IX - 150}" y="${IY - 150}" width="300" height="300" viewBox="${Math.min(11, age * 10 | 0)} 0 1 1"><image href="${boom}" width="12" height="1"/></svg>` : `<image href="${boom}" x="${IX - 150}" y="${IY - 150}" width="300" height="300"/>`) : `<circle cx="${IX}" cy="${IY}" r="${r}" fill="#ffd27a" opacity="${clamp(1 - age, 0, 1)}"/><circle cx="${IX}" cy="${IY}" r="${r * .55}" fill="#ff7a2a" opacity="${clamp(1 - age, 0, 1)}"/>`; }
       i += '<use href="#i-boom" x="47" y="31" width="18" height="18" style="color:var(--hit)"/>';
       if (t < tS) {
         const g = clamp(age / 40, 0, 1), ph = performance.now() / 400, [fx, fy, fw, fh] = V.fire || [IX - 85, IY - 32, 150, 90];
         f += `<rect x="${fx}" y="${fy}" width="${fw * g + 20}" height="${fh}" fill="#e8742a" opacity="${.18 + .25 * g}"/>`;
-        for (let n = 0; n < 9; n++) { const k = (ph + n * .37) % 3; f += `<circle cx="${fx + 10 + n * 16 + Math.sin(ph + n) * 5}" cy="${fy + 32 - k * 30 * g}" r="${6 + k * 5 * g}" fill="${n % 3 ? '#f08a3a' : '#ffd27a'}" opacity="${(.75 - k * .22) * Math.min(1, g * 3 + .3)}"/>`; }
-        for (let n = 0; n < 10; n++) { const k = (ph * .6 + n * .3) % 3; s += `<circle cx="${fx - 30 + n * 20 + k * 25}" cy="${fy - 28 - k * 70}" r="${14 + k * 14}" fill="#6b625a" opacity="${(.5 - k * .15) * Math.min(1, g * 2 + .2)}"/>`; }
+        for (let n = 0; n < 9; n++) { const k = (ph + n * .37) % 3; f += pix(fx + 10 + n * 16 + Math.sin(ph + n) * 5, fy + 32 - k * 30 * g, 6 + k * 5 * g, ['#ffd27a', '#f08a3a', '#d5502a'][n % 3], (.95 - k * .22) * Math.min(1, g * 3 + .3)); }
+        for (let n = 0; n < 10; n++) { const k = (ph * .6 + n * .3) % 3; s += pix(fx - 30 + n * 20 + k * 25, fy - 28 - k * 70, 14 + k * 14, n % 2 ? '#4a423e' : '#6b625a', (.6 - k * .17) * Math.min(1, g * 2 + .2)); }
         if (V.callout) { const [cx, cy] = V.callout.at; s += `<line x1="${IX}" y1="${IY}" x2="${cx}" y2="${cy}" stroke="var(--hit)"/><g transform="translate(${cx} ${cy})"><rect width="150" height="${17 + V.callout.lines.length * 19}" rx="10" fill="var(--hit)"/>${V.callout.lines.map((l, n) => T(10, 21 + n * 19, l, { size: n ? 12 : 13, c: 'var(--onhit)', w: n ? 400 : 800 })).join('')}</g>`; }
         let cx = 40; for (const [a, l] of V.chips || []) if (age >= a) { const w = l.length * 14 + 20; s += `<g transform="translate(${cx} 392)"><rect width="${w}" height="28" rx="14" fill="var(--hit)" opacity=".9"/>${T(10, 19, l, { size: 13, c: 'var(--onhit)' })}</g>`; cx += w + 10; }
         for (const n of V.notes || []) if (live(n, t)) {
