@@ -31,6 +31,7 @@ const S = [['戰例', '封面 1600×800；命中特寫 1000×520 去背', B.batt
  ['特效', '12 格橫排 PNG，或正方形動態 WebP／GIF', [['effects/explosion', '命中爆炸']]],
  ['3D 模型', 'GLB，艦艏或機頭朝 +X', [...['ship', 'jet', 'prop', 'heli', 'msl', 'tank'].map(k => [`models/${k}`, `${k} 通用`]), ...Object.keys(label).map(k => [`models/${k}`, label[k]])]],
  ['拆解圖', '1000×300 的倍數，去背', ['I', 'II', 'IIA', 'III'].map(f => [`cutaway/burke-${f}`, `柏克級 Flight ${f}`])],
+ ['武器各視角', '去背並裁到貼邊，機頭或艦艏朝右', ids.flatMap(w => [['side', '側面'], ['front', '正面'], ['rear', '背面'], ['top', '上方'], ['bottom', '底面']].filter(([v]) => v !== 'bottom' || artFile(`views/${w.id}-bottom`)).map(([v, l]) => [`views/${w.id}-${v}`, `${w.zh} ${l}`]))],
  ['武器側視／俯視', '去背並裁到貼邊，用在同比例比較與縮圖', ids.map(w => [`shapes/${w.id}`, w.zh])],
  ['武器', '1200×600，去背', ids.map(w => [`weapons/${w.id}`, w.zh])]];
 let f = 'all'; const draw = () => { let y = 0, n = 0; document.getElementById('out').innerHTML = S.map(([t, h, l]) => { const c = l.map(([p, name, d]) => { const on = !!artFile(p); n++; y += on; if (f === 'yes' && !on || f === 'no' && on) return ''; return `<button class="s${on ? ' y' : ''}" data-p="lets-gooooo/art/${p}"><span class="p">${on && !/\.glb$/.test(artFile(p)) ? artTag(p, name) : on ? 'GLB' : d ? `<svg viewBox="0 0 400 ${d.v === '俯視' ? 130 : 112}">${d.svg()}</svg>` : '內建線稿'}</span><b>${esc(name)}</b><code>art/${p}.*</code></button>`; }).join(''); return c ? `<h2>${t}</h2><p class="lead" style="color:var(--mut);margin:0">${h}</p><div class="g">${c}</div>` : ''; }).join(''); document.getElementById('n').textContent = `已換 ${y} / ${n}`; };

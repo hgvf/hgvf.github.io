@@ -2,7 +2,7 @@
 import { loadWeapons, spec as loadSpec, getJSON, esc, country } from '../js/store.js';
 import { validateWeapon } from '../js/validate.js';
 import { adapt } from '../js/adapt.js';
-import { artReady, artTag, artFile, shapeOf } from '../js/art.js';
+import { artReady, artTag, artFile, shapeOf, viewsOf } from '../js/art.js';
 import { openAdd } from '../js/add.js';
 import { typeLabel, makerIndex, makerCatalog, withUnknown } from '../js/classify.js';
 import { createApp } from './app.js';
@@ -29,7 +29,7 @@ try {
      ${r.todo?.length ? `<p><b>待查證</b> ${r.todo.map(esc).join('；')}</p>` : ''}
      ${r.status === 'verified' ? '' : `<button data-fill="${id}">請 agent 補齊</button>`}</div>`;
   }
-  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), VIEWS: id => { const v = viewsOf(id); return v.length || !map[id].class ? v : viewsOf(map[id].class); }, CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
 
   const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml });
 

@@ -26,6 +26,7 @@ class Ship:
         strip(m, lambda u: (.7 * q, .25), lambda u: (z(u), 1)); strip(belt, lambda u: (-.6 * q, 0), lambda u: (.7 * q, .25))
         if draft:
             R = [[(X(u) - rk * u ** 8, k * half(u, 0) * a * min(1, .35 + u * 4), -draft * b * min(1, .3 + u * 3.2)) for k, a, b in ((-1, 1, .05), (-1, .93, .6), (-1, .5, .95), (1, .02, 1), (1, .5, .95), (1, .93, .6), (1, 1, .05))] for u in us]; add('red', [p for q in R for p in q], [(7 * i + j, 7 * i + j + 1, 7 * i + j + 8, 7 * i + j + 7) for i in range(len(R) - 1) for j in range(6)])
+            P = [ring(u, -.05 * draft, 0) for u in us]; add('red', [p for q in P for p in q], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(P) - 1)]); add('red', R[0], [tuple(range(7))])
         else: strip('red', lambda u: (-keel, 0), lambda u: (-.6 * q, 0))
         R = [ring(u, z(u), 1) for u in us]; add(deck, [p for q in R for p in q], [(2 * i, 2 * i + 1, 2 * i + 3, 2 * i + 2) for i in range(len(R) - 1)])
     def x(s, u): return (u - .5) * s.L
@@ -116,6 +117,18 @@ def underwater(L):
         cyl((X(.30), y, -5.2), (X(.075), y, -6.4), .35, 'gun', n=10); cyl((X(.12), y, -3), (X(.12), y, -6), .3, 'gun', n=8); prism([(X(.03), -2), (X(.056), -2), (X(.052), -7.2), (X(.034), -7.2)], y - .3, y + .3, 'red')
         for k in range(5):
             with at(X(.072), y, -6.4, roll=k * 72): box(0, 0, 1.4, .5, .9, 2.2, 'brass')
+SCREWS = {'perry': (1, 1), 'ara-general-belgrano': (4, 1), 'saar3-class': (4, 2), 'osa-class': (3, 2), 'nimitz-class': (4, 2), 'ford': (4, 2)}  # shafts, rudders; everything else has two of each
+DOME = {'burke', 'kongo', 'atago', 'maya', 'sejong', 'tico', 'spruance', 'type26'}
+def underside(name, L):
+    """Screws, shafts, rudders and bow sonar for the standard views, scaled to the hull drawn when FULL is set."""
+    n, rud = SCREWS.get(name, (2, 2)); L *= .955 if L > 200 else 1; D = L * .042; X = lambda u: (u - .5) * L; r = D * .33
+    for i in range(n):
+        y = (i - (n - 1) / 2) * D * (.95 if n < 3 else .5); out = .05 if n == 4 and i in (0, 3) else 0; x = X(.062 + out)
+        cyl((X(.27 + out), y, -D * .72), (x, y, -D * .86), D * .045, 'gun', n=10); cyl((x + L * .03, y, -D * .4), (x + L * .03, y, -D * .84), D * .04, 'gun', n=8); cyl((x - D * .12, y, -D * .87), (x + D * .12, y, -D * .87), D * .08, 'brass', n=12)
+        for k in range(5):
+            with at(x, y, -D * .87, roll=k * 72): box(0, 0, r * .55, D * .09, r * .42, r, 'brass')
+    for i in range(rud): y = (i - (rud - 1) / 2) * D * .95; prism([(X(.018), -D * .3), (X(.044), -D * .3), (X(.04), -D * 1.0), (X(.022), -D * 1.0)], y - D * .045, y + D * .045, 'red')
+    if name in DOME: k = D / 6.5; body([(X(.865), .2, .2, -6.2 * k), (X(.89), 1.7, 1.2, -6.6 * k), (X(.93), 2.5, 1.9, -6.9 * k), (X(.965), 2.4, 1.8, -6.9 * k), (X(.985), 1.3, 1.1, -6.7 * k), (X(.992), .1, .1, -6.6 * k)], 'black', 24)
 def flight(f):
     old = f in ('I', 'II'); L = 153.9 if old else 155.3; aegis(L, 20.1, hangar=not old, harp=old, ciws=(old or f == 'IIA', 1), spy='spy6' if f == 'III' else 'spy1d', h=9 if f != 'III' else 9.6, park=not old); underwater(L)
 MODELS['_burke-I'] = dict(fn=lambda: flight('I'), ids=['_burke-I'], size=153.9, side='side', az=-50, el=17, roll=0, plat=[]); MODELS['_burke-II'] = {**MODELS['_burke-I'], 'fn': lambda: flight('II'), 'ids': ['_burke-II']}

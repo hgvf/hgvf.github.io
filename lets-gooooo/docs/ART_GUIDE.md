@@ -11,6 +11,7 @@ node lets-gooooo/tools/lets.mjs build
 | 位置（副檔名自選） | 用在 | 建議尺寸 |
 |---|---|---|
 | `weapons/<武器 id>` | 武器卡、詳細面板、每日三張 | 1200×600，去背 |
+| `views/<武器 id>-<side、front、rear、top、bottom>` | 武器頁的視角切換：側面、正面、背面、上方、底面 | 去背，裁到貼邊，左右方向一律機頭／艦艏朝右；有幾張就顯示幾個，缺的不會出現 |
 | `shapes/<武器 id>` | 同比例比較、清單縮圖 | 側視（飛機用俯視、機頭朝右），PNG，去背並**裁到貼邊**：圖寬會對應實際長度 |
 | `cutaway/burke-<I、II、IIA、III>` | 柏克級拆解圖 | 1000×300 的倍數，去背，水線在 y=216 |
 | `battles/<戰例 id>/cover` | 目錄卡片、每日三張、播放頁頁首 | 1600×800 |
@@ -52,13 +53,14 @@ python3.13 -m venv .venv && .venv/bin/pip install bpy==5.3.1 pillow numpy
 | `land_air.py` | 戰車、火砲、防空、飛機、直升機、無人機 |
 | `ships.py` | 水面艦、航艦、潛艦。沿艦身的位置用比例：0 是艦艉，1 是艦艏 |
 | `gear.py` | 飛彈、艦砲、雷達、發射架，以及戰例才會出現的物件（代號以 `_` 開頭） |
-| `build.py` | 產生 `weapons/`、`shapes/`、`platforms/`、`models/` |
+| `build.py` | 產生 `weapons/`、`views/`、`shapes/`、`platforms/`、`models/` |
 | `scenes.py` | 產生戰例封面、命中特寫、爆炸、拆解圖，並印出標籤可以對齊的座標 |
 
 ### 新增武器時補一張圖
 
 1. 依類別在 `land_air.py`、`ships.py` 或 `gear.py` 加一個函式，用 `@model('<武器 id>', 長度公尺, …)` 標記。單位是公尺，機頭／艦艏朝 +X，尺寸照資料庫的長寬高。同型不同名的艦可以共用：`@model('type42 hms-sheffield hms-coventry', …)`。
 2. 會在戰例出現的，加 `plat='<外型代號>'`，會一起產生單位卡圖與 3D 模型。
+   - 視角圖會自動產生。底面預設只畫飛機、直升機和船艦；飛彈底部有進氣口之類的特徵時，把 id 加進 `build.py` 的 `UNDER`。飛機的起落架艙門位置寫在 `DOORS`，船艦的螺旋槳、舵數量與艦艏聲納寫在 `ships.py` 的 `SCREWS`、`DOME`。
 3. 跑 `build.py --only <武器 id>`，**打開圖檢查**，再跑 `lets.mjs build`。
 
 全部重算時可以分四份同時跑：`build.py --part 1/4` 到 `4/4`，四核心約 10 分鐘。

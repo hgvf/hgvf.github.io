@@ -111,17 +111,17 @@ def realise(plain=False):
         if plain: bmesh.ops.triangulate(bm, faces=bm.faces)
         bm.to_mesh(d); bm.free(); d.set_sharp_from_angle(angle=math.radians(38)); d.materials.append(_material(n, plain)); sc.collection.objects.link(bpy.data.objects.new(n, d))
     return sc
-def shoot(az, el, w=200, h=100, ss=5, samples=16, roll=0, path='/tmp/r.png'):
+def shoot(az, el, w=200, h=100, ss=5, samples=16, roll=0, path='/tmp/r.png', sunaz=-115):
     """Orthographic render framed on the model. Returns an RGBA image and a function that projects a 3D point to 0-1 image coordinates."""
     sc = bpy.context.scene
     for o in [o for o in sc.objects if o.type in ('LIGHT', 'CAMERA')]: bpy.data.objects.remove(o)
-    a, e = math.radians(az), math.radians(el); d = V((math.cos(a) * math.cos(e), math.sin(a) * math.cos(e), math.sin(e))); q = (-d).to_track_quat('-Z', 'Y').to_matrix() if el < 89 else Matrix(((1, 0, 0), (0, 1, 0), (0, 0, 1)))
+    a, e = math.radians(az), math.radians(el); d = V((math.cos(a) * math.cos(e), math.sin(a) * math.cos(e), math.sin(e))); q = (-d).to_track_quat('-Z', 'Y').to_matrix() if abs(el) < 89 else Matrix(((1, 0, 0), (0, 1, 0), (0, 0, 1)) if el > 0 else ((1, 0, 0), (0, -1, 0), (0, 0, -1)))  # from below the nose stays on the right
     q = q @ Matrix.Rotation(math.radians(roll), 3, 'Z'); r, u = q @ V((1, 0, 0)), q @ V((0, 1, 0)); P = np.array([p for v, _ in BUF.values() for p in v]); X, Y, Z = P @ np.array(r), P @ np.array(u), P @ np.array(d)
     sx, sy = np.ptp(X), np.ptp(Y); px = max(sx / w, sy / h); gw, gh = math.ceil(sx / px) + 2, math.ceil(sy / px) + 2; cx, cy = (X.max() + X.min()) / 2, (Y.max() + Y.min()) / 2
     cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); sc.collection.objects.link(co); sc.camera = co; cam.type = 'ORTHO'; far = float(np.ptp(Z)) + 20; cam.clip_end = far * 3; co.location = r * cx + u * cy + d * (float(Z.max()) + 10); co.rotation_mode = 'QUATERNION'; co.rotation_quaternion = q.to_quaternion(); cam.ortho_scale = max(gw, gh) * px
     def sun(az, el, en, c):
         l = bpy.data.lights.new('s', 'SUN'); l.energy = en; l.color = c; l.angle = .06; o = bpy.data.objects.new('s', l); g, k = math.radians(az), math.radians(el); o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = V((math.cos(g) * math.cos(k), math.sin(g) * math.cos(k), math.sin(k))).to_track_quat('Z', 'Y'); sc.collection.objects.link(o)
-    sun(-115, 46, 4.4, (1, .94, .84)); sun(15, 25, 1.3, (.75, .85, 1))
+    up = -1 if el < -45 else 1; sun(sunaz, 46 * up, 4.4, (1, .94, .84)); sun(sunaz + 130, 25 * up, 1.3, (.75, .85, 1))
     w_ = bpy.data.worlds.new('w'); sc.world = w_; w_.use_nodes = True; bg = w_.node_tree.nodes['Background']; bg.inputs[0].default_value = (.6, .7, .82, 1); bg.inputs[1].default_value = .6
     sc.render.engine = 'CYCLES'; sc.cycles.samples = samples; sc.render.threads_mode, sc.render.threads = ('FIXED', THREADS) if THREADS else ('AUTO', 1); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 3; sc.render.film_transparent = True; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'
     sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = gw * ss, gh * ss, 100; sc.render.filepath = path; bpy.ops.render.render(write_still=True); im = Image.open(path).convert('RGBA'); im.load()
