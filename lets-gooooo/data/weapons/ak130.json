@@ -1,0 +1,81 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ak130",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "icon": "gun",
+ "name": {
+  "zh": "AK-130 雙聯艦砲",
+  "en": "130 mm/70 AK-130"
+ },
+ "year": 1985,
+ "maker": null,
+ "countries": [
+  "RU"
+ ],
+ "summary": null,
+ "specs": {
+  "range_gun": {
+   "value": 23,
+   "src": "VR"
+  },
+  "rate_of_fire": {
+   "value": 40,
+   "text": "10–40",
+   "src": "VR"
+  },
+  "muzzle_velocity_ms": {
+   "value": 850,
+   "src": "VR"
+  },
+  "shell_kg": {
+   "value": 33.4,
+   "src": "VR"
+  },
+  "weight_t": {
+   "value": 100,
+   "text": "~100",
+   "src": "VR"
+  }
+ },
+ "facts": [
+  [
+   "配置",
+   "雙聯裝",
+   "VR"
+  ]
+ ],
+ "kpi": [
+  [
+   "射速",
+   "10–40",
+   "發/分",
+   "VR"
+  ],
+  [
+   "射程",
+   "23",
+   "km",
+   "VR"
+  ],
+  [
+   "砲塔重",
+   "~100",
+   "t",
+   "VR"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [],
+ "usage": [],
+ "combat": [],
+ "sources": {
+  "VR": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：Russia 130 mm/70 AK-130",
+   "url": "https://www.navweaps.com/Weapons/WNRussian_51-70_ak130.php"
+  }
+ }
+}

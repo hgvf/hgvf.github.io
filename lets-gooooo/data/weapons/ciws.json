@@ -1,0 +1,228 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ciws",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "icon": "ciws",
+ "name": {
+  "zh": "Phalanx 近迫武器系統",
+  "en": "Mk 15 Phalanx CIWS"
+ },
+ "year": 1980,
+ "maker": "Raytheon",
+ "countries": [
+  "US",
+  "JP"
+ ],
+ "hotspot": "ciws",
+ "summary": null,
+ "specs": {
+  "rate_of_fire": {
+   "value": 4500,
+   "src": "NP"
+  },
+  "ready_rounds": {
+   "value": 1550,
+   "src": "NP"
+  },
+  "weight_kg": {
+   "value": 6120,
+   "src": "NP"
+  },
+  "ammo_type": {
+   "value": "脫殼穿甲彈",
+   "src": "NP"
+  }
+ },
+ "facts": [
+  [
+   "砲",
+   "M61A1 加特林",
+   "NP"
+  ],
+  [
+   "對小艇",
+   "3,000 發/分",
+   "NP"
+  ]
+ ],
+ "kpi": [
+  [
+   "射速",
+   "4,500",
+   "發/分",
+   "NP"
+  ],
+  [
+   "彈艙",
+   "1,550",
+   "發",
+   "NP"
+  ],
+  [
+   "口徑",
+   "20",
+   "mm",
+   "NP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block 0",
+   "year": 1980,
+   "note": "",
+   "src": "NP"
+  },
+  {
+   "name": "Block 1",
+   "year": 1988,
+   "note": "",
+   "src": "NP"
+  },
+  {
+   "name": "Block 1B",
+   "year": 1999,
+   "note": "加裝光電感測器",
+   "src": "NP"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "2 座 → DDG-85 起 1 座",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "2 座",
+   "src": "WT"
+  },
+  {
+   "id": "kongo",
+   "note": "2 座",
+   "src": "K"
+  },
+  {
+   "id": "perry",
+   "note": "Block 1B",
+   "src": "NP"
+  },
+  {
+   "id": "atago",
+   "note": "2 座",
+   "src": "WA"
+  },
+  {
+   "id": "maya",
+   "note": "2 座",
+   "src": "WY"
+  },
+  {
+   "id": "sejong",
+   "note": "Batch II 2 座",
+   "src": "WJ"
+  }
+ ],
+ "usage": [
+  {
+   "text": "最後一道防線；約 8 km 起追蹤，約 2 km 自動開火，有效射程 2–9 km，每秒 75 發",
+   "src": "WPX"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1987-05-17",
+   "conflict": "史塔克號",
+   "who": "—",
+   "result": "系統留在待命，未開火；37 人陣亡",
+   "src": "WPX"
+  },
+  {
+   "date": "1991-02-25",
+   "conflict": "波灣戰爭",
+   "who": "傑瑞特號",
+   "result": "誤射密蘇里號的干擾絲，4 發打中密蘇里號，無人受傷",
+   "src": "WPX"
+  },
+  {
+   "date": "1996-06-04",
+   "conflict": "演習",
+   "who": "日艦夕霧",
+   "result": "誤擊美軍 A-6 拖靶機，機組彈射獲救",
+   "src": "WPX"
+  },
+  {
+   "date": "2005 起",
+   "conflict": "伊拉克",
+   "who": "陸基 C-RAM",
+   "result": "至 2008 年廠商稱擋下 105 次攻擊",
+   "src": "WPX"
+  },
+  {
+   "date": "2024-01-30",
+   "conflict": "紅海",
+   "who": "格雷夫利號",
+   "result": "擊落逼近到 1 浬內的胡塞巡弋飛彈",
+   "src": "WPX"
+  }
+ ],
+ "suppliers": [
+  [
+   "主承包",
+   "Raytheon",
+   "NP"
+  ],
+  [
+   "前承包",
+   "Hughes、General Dynamics Pomona",
+   "NP"
+  ]
+ ],
+ "aliases": [
+  "phalanx"
+ ],
+ "sources": {
+  "NP": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：MK 15 Phalanx CIWS",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2167831/mk-15-phalanx-close-in-weapon-system-ciws/"
+  },
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "K": {
+   "type": "維基",
+   "title": "Wikipedia：Kongō-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
+  },
+  "WA": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  },
+  "WY": {
+   "type": "維基",
+   "title": "Wikipedia：Maya-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "WJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  },
+  "WPX": {
+   "type": "維基",
+   "title": "Wikipedia：Phalanx CIWS",
+   "url": "https://en.wikipedia.org/wiki/Phalanx_CIWS"
+  }
+ }
+}

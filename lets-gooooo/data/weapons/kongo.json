@@ -1,0 +1,145 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kongo",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "icon": "ship",
+ "name": {
+  "zh": "金剛級",
+  "en": "Kongō class"
+ },
+ "year": 1993,
+ "maker": null,
+ "countries": [
+  "JP"
+ ],
+ "badge": "以 Burke 為藍本",
+ "count": 4,
+ "count_src": "A",
+ "summary": null,
+ "specs": {
+  "displacement_full_t": {
+   "value": 9500,
+   "src": "K"
+  },
+  "length_ship_m": {
+   "value": 161,
+   "src": "K"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "K"
+  },
+  "vls_cells": {
+   "value": 90,
+   "src": "K"
+  },
+  "crew": {
+   "value": 300,
+   "src": "K"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "VLS",
+   "90",
+   "管",
+   "K"
+  ],
+  [
+   "滿載",
+   "9,500",
+   "t",
+   "K"
+  ],
+  [
+   "艦數",
+   "4",
+   "艘",
+   "K"
+  ]
+ ],
+ "variants": [],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "造艦",
+   "三菱重工（3 艘）",
+   "K"
+  ],
+  [
+   "造艦",
+   "IHI（1 艘）",
+   "K"
+  ],
+  [
+   "主砲",
+   "OTO Melara",
+   "K"
+  ]
+ ],
+ "derived": {
+  "rel": "以 Burke 為藍本",
+  "src": "K",
+  "sw": [
+   [
+    "主砲",
+    "mk45",
+    "oto127c",
+    "Oto 127/54 Compact",
+    "K"
+   ],
+   [
+    "艦艏聲納",
+    "sqs53",
+    null,
+    "OQS-102（等效）",
+    "K"
+   ],
+   [
+    "電戰",
+    "slq32",
+    null,
+    "NOLQ-2",
+    "K"
+   ],
+   [
+    "拖曳聲納",
+    "towed",
+    null,
+    "OQR-2",
+    "K"
+   ],
+   [
+    "VLS",
+    "mk41",
+    "mk41",
+    "90 管（29+61）",
+    "K"
+   ],
+   [
+    "動力",
+    "lm2500",
+    "lm2500",
+    "IHI/GE LM2500-30",
+    "K"
+   ]
+  ]
+ },
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Aegis Combat System",
+   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+  },
+  "K": {
+   "type": "維基",
+   "title": "Wikipedia：Kongō-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
+  }
+ }
+}

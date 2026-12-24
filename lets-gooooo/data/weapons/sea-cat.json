@@ -1,0 +1,188 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-cat",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "海貓防空飛彈",
+  "en": "Seacat"
+ },
+ "year": 1962,
+ "maker": "Short Brothers",
+ "countries": [
+  "GB",
+  "AR",
+  "AU",
+  "SE"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 5,
+   "text": "0.5–5",
+   "src": "FSC"
+  },
+  "speed_mach": {
+   "value": 0.8,
+   "src": "FSC"
+  },
+  "weight_kg": {
+   "value": 68,
+   "src": "FSC"
+  },
+  "length_m": {
+   "value": 1.48,
+   "src": "FSC"
+  },
+  "diameter_cm": {
+   "value": 22,
+   "src": "FSC"
+  },
+  "warhead_kg": {
+   "value": 18,
+   "src": "FSC"
+  },
+  "guidance": {
+   "value": "無線電指令視線導引",
+   "src": "FSC"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "0.5–5",
+   "km",
+   "FSC"
+  ],
+  [
+   "速度",
+   "0.8",
+   "Mach",
+   "FSC"
+  ],
+  [
+   "全重",
+   "68",
+   "kg",
+   "FSC"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "type21",
+   "note": "四聯裝 × 1",
+   "src": "F21"
+  },
+  {
+   "id": "county-class",
+   "note": "GWS-22 × 2",
+   "src": "FCO"
+  },
+  {
+   "id": "hms-hermes",
+   "note": "× 2",
+   "src": "FHE"
+  }
+ ],
+ "usage": [
+  {
+   "text": "取代 40 mm 砲的短程點防禦；操作員目視追蹤，無線電指令導引",
+   "src": "FSC"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭",
+   "who": "多艘英艦",
+   "result": "最初宣稱擊落 8 架，後經查無一架可單獨歸功；可能參與擊落 3 架 A-4C",
+   "src": "FSC"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "指令視線導引 CLOS",
+   "note": "操作員目視同時追蹤飛彈與目標，用搖桿操縱",
+   "src": "FSC"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "low": 1,
+  "v": [
+   {
+    "n": "四聯裝發射器",
+    "src": "FSC",
+    "pts": [
+     [
+      0,
+      8,
+      "發射"
+     ],
+     [
+      0.15,
+      80,
+      "操作員目視追蹤，用無線電操縱",
+      "c"
+     ],
+     [
+      1,
+      150,
+      "0.5–5 km 內攔截"
+     ]
+    ]
+   }
+  ],
+  "alt": []
+ },
+ "sim": {
+  "v": [
+   0.8,
+   "FSC"
+  ],
+  "rmin": [
+   0.5,
+   "FSC"
+  ],
+  "g": [
+   10,
+   "unverified"
+  ],
+  "gd": "CLOS"
+ },
+ "suppliers": [
+  [
+   "原廠",
+   "Short Brothers",
+   "FSC"
+  ]
+ ],
+ "sources": {
+  "FSC": {
+   "type": "維基",
+   "title": "Wikipedia：Seacat",
+   "url": "https://en.wikipedia.org/wiki/Seacat_(missile)"
+  },
+  "F21": {
+   "type": "維基",
+   "title": "Wikipedia：Type 21 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
+  },
+  "FCO": {
+   "type": "維基",
+   "title": "Wikipedia：County-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "FHE": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Hermes (R12)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(R12)"
+  }
+ }
+}

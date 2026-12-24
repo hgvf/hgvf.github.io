@@ -1,0 +1,113 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk8-45in",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "icon": "gun",
+ "name": {
+  "zh": "4.5 吋 Mk 8 艦砲",
+  "en": "4.5\"/55 QF Mark 8"
+ },
+ "year": 1971,
+ "maker": null,
+ "countries": [
+  "GB"
+ ],
+ "summary": null,
+ "specs": {
+  "range_gun": {
+   "value": 27.5,
+   "src": "V8"
+  },
+  "rate_of_fire": {
+   "value": 26,
+   "text": "20–26",
+   "src": "V8"
+  },
+  "muzzle_velocity_ms": {
+   "value": 869,
+   "src": "V8"
+  },
+  "shell_kg": {
+   "value": 20.9,
+   "src": "V8"
+  },
+  "weight_t": {
+   "value": 27.2,
+   "src": "V8"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "20–26",
+   "發/分",
+   "V8"
+  ],
+  [
+   "射程",
+   "27.5",
+   "km",
+   "V8"
+  ],
+  [
+   "砲塔重",
+   "27.2",
+   "t",
+   "V8"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mod 0",
+   "year": 1971,
+   "note": "",
+   "src": "V8"
+  },
+  {
+   "name": "Mod 1",
+   "year": 2001,
+   "note": "",
+   "src": "V8"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type42",
+   "note": "× 1",
+   "src": "F42"
+  },
+  {
+   "id": "type21",
+   "note": "× 1",
+   "src": "F21"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "aliases": [
+  "mk8",
+  "gun-45-mk8",
+  "gun45-mk8"
+ ],
+ "sources": {
+  "F42": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  },
+  "V8": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：4.5\"/55 QF Mark 8",
+   "url": "https://www.navweaps.com/Weapons/WNBR_45-55_mk8.php"
+  },
+  "F21": {
+   "type": "維基",
+   "title": "Wikipedia：Type 21 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
+  }
+ }
+}

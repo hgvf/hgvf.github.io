@@ -1,0 +1,175 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-wolf",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "海狼點防禦飛彈",
+  "en": "Sea Wolf (GWS-25)"
+ },
+ "year": 1979,
+ "maker": "BAC / BAe Dynamics",
+ "countries": [
+  "GB"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 10,
+   "text": "1–10",
+   "src": "FSW"
+  },
+  "speed_mach": {
+   "value": 2,
+   "src": "FSW"
+  },
+  "weight_kg": {
+   "value": 82,
+   "src": "FSW"
+  },
+  "length_m": {
+   "value": 1.9,
+   "src": "FSW"
+  },
+  "diameter_cm": {
+   "value": 18,
+   "src": "FSW"
+  },
+  "warhead_kg": {
+   "value": 14,
+   "src": "FSW"
+  }
+ },
+ "facts": [
+  [
+   "速度",
+   "條目內 Mach 2 與 3 兩說，取低值",
+   "FSW"
+  ],
+  [
+   "發射器",
+   "GWS-25 六聯裝",
+   "FSW"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "1–10",
+   "km",
+   "FSW"
+  ],
+  [
+   "全重",
+   "82",
+   "kg",
+   "FSW"
+  ],
+  [
+   "導引",
+   "ACLOS",
+   "",
+   "FSW"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "type22",
+   "note": "GWS-25 × 2",
+   "src": "F22"
+  }
+ ],
+ "usage": [
+  {
+   "text": "全自動點防禦，專對付貼海與高角度反艦飛彈；試射曾攔下 4.5 吋砲彈",
+   "src": "FSW"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭",
+   "who": "輝煌號、闊劍號",
+   "result": "8 次發射：確認擊落 3 架、另 2 架可能",
+   "src": "FSW"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "福克蘭",
+   "who": "闊劍號",
+   "result": "追蹤器鎖死，其 Lynx 被炸彈擊毀；考文垂號轉向擋住射界後被炸沉",
+   "src": "FSW"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "自動指令視線導引 ACLOS",
+   "note": "追蹤雷達同時看飛彈與目標，算出偏差用無線電修正",
+   "src": "FSW"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "low": 1,
+  "v": [
+   {
+    "n": "六聯裝發射器",
+    "src": "FSW",
+    "pts": [
+     [
+      0,
+      8,
+      "自動發射"
+     ],
+     [
+      0.15,
+      30,
+      "追蹤雷達同時盯住飛彈與目標，無線電修正",
+      "c"
+     ],
+     [
+      1,
+      8,
+      "在 1–6 km 攔下貼海飛彈"
+     ]
+    ]
+   }
+  ],
+  "alt": []
+ },
+ "sim": {
+  "v": [
+   2,
+   "FSW"
+  ],
+  "rmin": [
+   1,
+   "FSW"
+  ],
+  "g": [
+   30,
+   "unverified"
+  ],
+  "gd": "ACLOS"
+ },
+ "sources": {
+  "FSW": {
+   "type": "維基",
+   "title": "Wikipedia：Sea Wolf",
+   "url": "https://en.wikipedia.org/wiki/Sea_Wolf_(missile)"
+  },
+  "F22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  }
+ },
+ "todo": [
+  "速度有 Mach 2 與 Mach 3 兩種說法"
+ ]
+}

@@ -160,6 +160,23 @@ export const PROJECTS = [
     tags: ['Firestore', 'Google 登入', 'ES Modules'],
   },
   {
+    name: "Let's gooooo",
+    group: 'tool',
+    icon: '🚀',
+    url: 'lets-gooooo/index.html',
+    internal: true,
+    tagline: '戰例重播、武器資料庫、戰役地圖集',
+    description: '三個網站的入口。每天各翻一張：一場戰例、一種武器、一場戰役。戰例可以一分鐘一分鐘重播，武器可以查規格、同類比較與模擬攔截。',
+    features: [
+      '每日三張：翻開才看得到，有月曆與連續天數',
+      '戰例重播：全域圖、戰術俯視、側視剖面、3D、命中特寫五個視角',
+      '戰例目錄：世界地圖、國家、年代、戰爭、武器交叉篩選',
+      '武器資料庫：拆解圖、PR 百分位、同類比較、攔截模擬',
+      '新增按鈕附給 agent 的指令，貼上 JSON 會自動檢查',
+    ],
+    tags: ['three.js', 'SVG', 'Firestore', 'LLM Skill', 'GitHub Pages'],
+  },
+  {
     name: 'War Atlas',
     group: 'tool',
     icon: '🗺️',

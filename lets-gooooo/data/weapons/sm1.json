@@ -1,0 +1,171 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sm1",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "標準一型防空飛彈",
+  "en": "RIM-66A/B SM-1 MR"
+ },
+ "year": 1967,
+ "maker": null,
+ "countries": [
+  "US"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 45.7,
+   "src": "VS"
+  },
+  "weight_kg": {
+   "value": 630,
+   "src": "VS"
+  },
+  "length_m": {
+   "value": 4.47,
+   "src": "VS"
+  },
+  "diameter_cm": {
+   "value": 34,
+   "src": "VS"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "45.7",
+   "km",
+   "VS"
+  ],
+  [
+   "全重",
+   "630",
+   "kg",
+   "VS"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block III",
+   "year": 1967,
+   "note": "32 km",
+   "src": "VS"
+  },
+  {
+   "name": "Block IV",
+   "year": 1970,
+   "note": "",
+   "src": "VS"
+  }
+ ],
+ "mounted_on": [],
+ "usage": [
+  {
+   "text": "單脈衝半主動導引，無中段導引；最高 Mach 3.5",
+   "src": "W66"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1970s 初",
+   "conflict": "越戰",
+   "who": "—",
+   "result": "標準一型首次實戰",
+   "src": "W66"
+  },
+  {
+   "date": "1988-04",
+   "conflict": "螳螂行動",
+   "who": "美艦",
+   "result": "與 SM-2 一起打擊伊朗艦艇與飛機，癱瘓 Joshan 號",
+   "src": "W66"
+  },
+  {
+   "date": "2020-04-01",
+   "conflict": "利比亞",
+   "who": "土耳其 G 級巡防艦",
+   "result": "向無人機發射至少 1 枚 SM-1，未命中",
+   "src": "W66"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "單脈衝半主動",
+   "note": "沒有中段指令或慣性導引，艦上要從頭照射到尾",
+   "src": "W66"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "Mk 13 單臂發射",
+    "src": "W66",
+    "pts": [
+     [
+      0,
+      8,
+      "發射臂發射"
+     ],
+     [
+      0.1,
+      1200,
+      "目標被照射，全程半主動追蹤",
+      "s"
+     ],
+     [
+      0.6,
+      7000,
+      ""
+     ],
+     [
+      1,
+      6000,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "升限",
+    "25,000 m 以上",
+    "W66"
+   ]
+  ],
+  "ill": 1
+ },
+ "sim": {
+  "v": [
+   3.5,
+   "W66"
+  ],
+  "rmin": [
+   2,
+   "unverified"
+  ],
+  "g": [
+   30,
+   "unverified"
+  ],
+  "gd": "SARH"
+ },
+ "sources": {
+  "VS": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：Standard 1 MR RIM-66A/B",
+   "url": "https://www.navweaps.com/Weapons/WMUS_Standard-1_MR_RIM66AB.php"
+  },
+  "W66": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-66 Standard",
+   "url": "https://en.wikipedia.org/wiki/RIM-66_Standard"
+  }
+ }
+}

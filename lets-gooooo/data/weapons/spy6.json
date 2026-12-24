@@ -1,0 +1,128 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "spy6",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "icon": "radar",
+ "name": {
+  "zh": "SPY-6 防空反飛彈雷達",
+  "en": "AN/SPY-6 AMDR"
+ },
+ "year": 2020,
+ "maker": "Raytheon (RTX)",
+ "countries": [
+  "US",
+  "DE"
+ ],
+ "hotspot": "spy6",
+ "summary": null,
+ "specs": {
+  "array_width_m": {
+   "value": 4.3,
+   "src": "W6"
+  }
+ },
+ "facts": [
+  [
+   "類型",
+   "主動電子掃描 AESA，氮化鎵模組",
+   "W6"
+  ],
+  [
+   "首次交付",
+   "2020 年 7 月 20 日",
+   "W6"
+  ],
+  [
+   "未來需求",
+   "陣面 6.1 m 以上需新艦型",
+   "W6"
+  ]
+ ],
+ "kpi": [
+  [
+   "頻段",
+   "S",
+   "AESA",
+   "W6"
+  ],
+  [
+   "每面模組",
+   "37",
+   "RMA",
+   "W6"
+  ],
+  [
+   "靈敏度",
+   "+15",
+   "dB vs SPY-1",
+   "W6"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "(V)1",
+   "year": 2020,
+   "note": "37 RMA × 4 面：Burke III、F127",
+   "src": "W6"
+  },
+  {
+   "name": "(V)2",
+   "year": 2022,
+   "note": "9 RMA 旋轉式：兩棲艦、Nimitz 改裝",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)3",
+   "year": 2024,
+   "note": "9 RMA × 3 面：Ford、星座級",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)4",
+   "year": 2025,
+   "note": "24 RMA × 4 面：Burke IIA 改裝",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "(V)1，Flight III",
+   "src": "W6"
+  },
+  {
+   "id": "f127",
+   "note": "(V)1",
+   "src": "W6"
+  },
+  {
+   "id": "const",
+   "note": "(V)3",
+   "src": "W6"
+  },
+  {
+   "id": "ford",
+   "note": "(V)3",
+   "src": "W6"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "主承包",
+   "Raytheon（RTX）",
+   "W6"
+  ]
+ ],
+ "sources": {
+  "W6": {
+   "type": "維基",
+   "title": "Wikipedia：AN/SPY-6",
+   "url": "https://en.wikipedia.org/wiki/AN/SPY-6"
+  }
+ }
+}

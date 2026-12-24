@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>換圖清單 · Let's gooooo</title><link rel="icon" href="art/icon.svg">
+<link rel="stylesheet" href="css/portal.css">
+<style>
+h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.02em}h2{font-size:22px;margin:28px 0 6px}.lead{max-width:62ch;margin:0 0 14px}
+.f{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.f [aria-pressed=true]{background:#f3d3bd;border-color:var(--battle)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:10px}
+.s{border:1px solid var(--line);border-radius:14px;padding:10px;background:var(--card);display:grid;gap:5px;text-align:left;align-content:start}
+.s .p{height:84px;border-radius:9px;background:var(--card2);display:grid;place-items:center;overflow:hidden;color:var(--mut);font-size:13.5px}.s .p img,.s .p video,.s .p svg{width:100%;height:100%;object-fit:contain}
+.s code{font-size:12.5px;overflow-wrap:anywhere;color:var(--mut)}.s.y{border-color:#3f7a5c}.s:hover{border-color:var(--battle)}
+:root{--hit:#b8281c;--a:#c2581f;--b:#2c4f7c}main{padding-bottom:50px}
+</style>
+</head>
+<body>
+<header><a class="back" href="index.html">← Let's gooooo</a><h1>換圖清單</h1></header>
+<main><p class="lead">把檔案放到 <code>lets-gooooo/art/</code> 底下的對應路徑，跑一次 build 就會換掉。點卡片會複製路徑。做法與尺寸見 <a href="https://github.com/hgvf/hgvf.github.io/blob/main/lets-gooooo/docs/ART_GUIDE.md">換圖說明</a>。</p>
+<div class="f"><button class="btn" data-f="all" aria-pressed="true">全部</button><button class="btn" data-f="no" aria-pressed="false">還沒換</button><button class="btn" data-f="yes" aria-pressed="false">已換</button><span id="n"></span></div><div id="out"></div></main>
+<script type="module">
+import { getJSON, esc } from './js/store.js';
+import { artReady, artFile, artTag } from './js/art.js';
+import { DRAW } from './js/engine/drawings.js';
+const [ids, B] = await Promise.all([getJSON('data/generated/weapon-ids.json'), getJSON('data/generated/battles.json'), artReady]);
+const full = await Promise.all(B.battles.map(b => getJSON(`data/battles/${b.id}.json`))), label = {}; for (const b of full) for (const k in b.drawings || {}) label[k] = b.drawings[k].label;
+const S = [['戰例', '封面 1600×800；命中特寫 1000×520 去背', B.battles.flatMap(b => [[`battles/${b.id}/cover`, `${b.title.zh} 封面`], [`battles/${b.id}/hit`, `${b.title.zh} 命中特寫`]])],
+ ['平台外型', '側視 400×112、俯視 400×130 的倍數，去背', Object.keys(DRAW).map(k => [`platforms/${k}`, label[k] || k, DRAW[k]])],
+ ['特效', '正方形去背動畫（動態 WebP 或 GIF）', [['effects/explosion', '命中爆炸']]],
+ ['3D 模型', 'GLB，艦艏或機頭朝 +X', [...['ship', 'jet', 'prop', 'heli', 'msl', 'tank'].map(k => [`models/${k}`, `${k} 通用`]), ...Object.keys(label).map(k => [`models/${k}`, label[k]])]],
+ ['武器', '1200×600，去背', ids.map(w => [`weapons/${w.id}`, w.zh])]];
+let f = 'all'; const draw = () => { let y = 0, n = 0; document.getElementById('out').innerHTML = S.map(([t, h, l]) => { const c = l.map(([p, name, d]) => { const on = !!artFile(p); n++; y += on; if (f === 'yes' && !on || f === 'no' && on) return ''; return `<button class="s${on ? ' y' : ''}" data-p="lets-gooooo/art/${p}"><span class="p">${on && !/\.glb$/.test(artFile(p)) ? artTag(p, name) : on ? 'GLB' : d ? `<svg viewBox="0 0 400 ${d.v === '俯視' ? 130 : 112}">${d.svg()}</svg>` : '內建線稿'}</span><b>${esc(name)}</b><code>art/${p}.*</code></button>`; }).join(''); return c ? `<h2>${t}</h2><p class="lead" style="color:var(--mut);margin:0">${h}</p><div class="g">${c}</div>` : ''; }).join(''); document.getElementById('n').textContent = `已換 ${y} / ${n}`; };
+document.addEventListener('click', async e => { const b = e.target.closest('[data-f]'), s = e.target.closest('[data-p]'); if (b) { f = b.dataset.f; document.querySelectorAll('[data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); } if (s) { const c = s.querySelector('code'), o = c.textContent; try { await navigator.clipboard.writeText(s.dataset.p); c.textContent = '已複製路徑'; } catch { c.textContent = s.dataset.p; } setTimeout(() => { c.textContent = o; }, 1500); } });
+draw(); document.body.dataset.ready = '1';
+</script>
+</body>
+</html>

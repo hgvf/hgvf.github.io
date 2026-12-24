@@ -1,0 +1,206 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk45",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "icon": "gun",
+ "name": {
+  "zh": "Mk 45 五吋艦砲",
+  "en": "5-inch Mk 45 Mod 4（Mod 0–2 見改型）"
+ },
+ "year": 2000,
+ "maker": null,
+ "countries": [
+  "US",
+  "JP",
+  "KR",
+  "DK",
+  "GB",
+  "AU",
+  "NZ",
+  "GR",
+  "ES",
+  "TR",
+  "TH"
+ ],
+ "hotspot": "mk45",
+ "summary": null,
+ "specs": {
+  "range_gun": {
+   "value": 23.66,
+   "src": "V4"
+  },
+  "rate_of_fire": {
+   "value": 20,
+   "text": "16–20",
+   "src": "V4"
+  },
+  "muzzle_velocity_ms": {
+   "value": 831,
+   "src": "V4"
+  },
+  "shell_kg": {
+   "value": 30.7,
+   "src": "V4"
+  },
+  "weight_t": {
+   "value": 22.9,
+   "src": "V4"
+  },
+  "elevation_deg": {
+   "value": "−15° 至 +65°",
+   "src": "V4"
+  }
+ },
+ "facts": [
+  [
+   "增程裝藥射程",
+   "38.4 km（EX-175）",
+   "V4"
+  ],
+  [
+   "Burke 備彈",
+   "680 發",
+   "V4"
+  ],
+  [
+   "砲身",
+   "7.87 m（62 倍徑）",
+   "V4"
+  ],
+  [
+   "操作",
+   "甲板下 6 人",
+   "V4"
+  ]
+ ],
+ "kpi": [
+  [
+   "口徑",
+   "127",
+   "mm",
+   "V4"
+  ],
+  [
+   "射速",
+   "16–20",
+   "發/分",
+   "V4"
+  ],
+  [
+   "射程",
+   "23.7",
+   "km",
+   "V4"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mod 0",
+   "year": 1971,
+   "note": "54 倍徑",
+   "src": "V2"
+  },
+  {
+   "name": "Mod 1",
+   "year": 1980,
+   "note": "54 倍徑",
+   "src": "V2"
+  },
+  {
+   "name": "Mod 2",
+   "year": 1988,
+   "note": "54 倍徑，初速 808 m/s",
+   "src": "V2"
+  },
+  {
+   "name": "Mod 4",
+   "year": 2000,
+   "note": "62 倍徑，DDG-81 起",
+   "src": "V4"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "Mod 1/2 → Mod 4",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "2 門，CG-63 起改 Mod 4",
+   "src": "V4"
+  },
+  {
+   "id": "atago",
+   "note": "Mod 4",
+   "src": "WA"
+  },
+  {
+   "id": "sejong",
+   "note": "Mod 4",
+   "src": "WJ"
+  },
+  {
+   "id": "kdx2",
+   "note": "Mod 4",
+   "src": "V4"
+  },
+  {
+   "id": "absalon",
+   "note": "Mod 4",
+   "src": "V4"
+  },
+  {
+   "id": "type26",
+   "note": "Mod 4",
+   "src": "V4"
+  },
+  {
+   "id": "spruance",
+   "note": "Mod 0–2",
+   "src": "V2"
+  },
+  {
+   "id": "maya",
+   "note": "Mod 4",
+   "src": "WY"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "sources": {
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "V4": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：5\"/62 Mark 45 Mod 4",
+   "url": "https://www.navweaps.com/Weapons/WNUS_5-62_mk45.php"
+  },
+  "V2": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：5\"/54 Mark 45 Mods 0–2",
+   "url": "https://www.navweaps.com/Weapons/WNUS_5-54_mk45.php"
+  },
+  "WA": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  },
+  "WY": {
+   "type": "維基",
+   "title": "Wikipedia：Maya-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "WJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  }
+ }
+}

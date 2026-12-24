@@ -1,0 +1,92 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-965",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "icon": "radar",
+ "name": {
+  "zh": "965 型對空搜索雷達",
+  "en": "Type 965"
+ },
+ "year": 1960,
+ "maker": "Marconi",
+ "countries": [
+  "GB"
+ ],
+ "summary": null,
+ "specs": {
+  "detect_range_km": {
+   "value": 370,
+   "src": "F965"
+  }
+ },
+ "facts": [
+  [
+   "弱點",
+   "無真正的移動目標顯示，難以發現低空目標",
+   "F965"
+  ],
+  [
+   "1982",
+   "未偵測到約 30 m 低飛的超級軍旗",
+   "F965"
+  ]
+ ],
+ "kpi": [
+  [
+   "頻段",
+   "VHF",
+   "216–224 MHz",
+   "F965"
+  ],
+  [
+   "偵測",
+   "370",
+   "km",
+   "F965"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "965M",
+   "year": 1960,
+   "note": "",
+   "src": "F965"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type42",
+   "note": "965R（Batch 1）",
+   "src": "F965"
+  },
+  {
+   "id": "county-class",
+   "note": "965M / 965P",
+   "src": "F965"
+  },
+  {
+   "id": "hms-hermes",
+   "note": "965M",
+   "src": "F965"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "原廠",
+   "Marconi",
+   "F965"
+  ]
+ ],
+ "sources": {
+  "F965": {
+   "type": "維基",
+   "title": "Wikipedia：Type 965 radar",
+   "url": "https://en.wikipedia.org/wiki/Type_965_radar"
+  }
+ }
+}

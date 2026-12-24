@@ -1,0 +1,268 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-dart",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "海標槍防空飛彈",
+  "en": "Sea Dart (GWS-30)"
+ },
+ "year": 1973,
+ "maker": "Hawker Siddeley Dynamics",
+ "countries": [
+  "GB",
+  "AR"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 74,
+   "src": "FSD"
+  },
+  "speed_mach": {
+   "value": 3,
+   "text": "3+",
+   "src": "FSD"
+  },
+  "weight_kg": {
+   "value": 550,
+   "src": "FSD"
+  },
+  "length_m": {
+   "value": 4.4,
+   "src": "FSD"
+  },
+  "diameter_cm": {
+   "value": 42,
+   "src": "FSD"
+  },
+  "warhead_kg": {
+   "value": 11,
+   "src": "FSD"
+  },
+  "propulsion": {
+   "value": "Chow 助推器 + Odin 衝壓發動機",
+   "src": "FSD"
+  },
+  "guidance": {
+   "value": "半主動，909 雷達照射",
+   "src": "FSD"
+  },
+  "launcher_type": {
+   "value": "雙臂旋轉式",
+   "src": "FSD"
+  }
+ },
+ "facts": [
+  [
+   "Type 42 備彈",
+   "22 枚",
+   "F42"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "74",
+   "km",
+   "FSD"
+  ],
+  [
+   "速度",
+   "3+",
+   "Mach",
+   "FSD"
+  ],
+  [
+   "戰果",
+   "7",
+   "架",
+   "FSD"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mod 0",
+   "year": 1973,
+   "note": "74 km",
+   "src": "FSD"
+  },
+  {
+   "name": "Mod 2",
+   "year": 1990,
+   "note": "150 km",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type42",
+   "note": "雙臂 × 1，22 枚",
+   "src": "F42"
+  },
+  {
+   "id": "hms-invincible",
+   "note": "22 枚",
+   "src": "FIN"
+  }
+ ],
+ "usage": [
+  {
+   "text": "42 型、82 型與無敵級搭載；909 雷達照射，半主動導引",
+   "src": "FSD"
+  },
+  {
+   "text": "理論最低接戰高度 30 m，對貼海目標吃力",
+   "src": "FSD"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-09",
+   "conflict": "福克蘭",
+   "who": "考文垂號",
+   "result": "擊落 Puma 直升機",
+   "src": "FSD"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "福克蘭",
+   "who": "考文垂號",
+   "result": "擊落 A-4C 天鷹 2 架",
+   "src": "FSD"
+  },
+  {
+   "date": "1982-05-30",
+   "conflict": "福克蘭",
+   "who": "艾克塞特號",
+   "result": "擊落天鷹 2 架",
+   "src": "FSD"
+  },
+  {
+   "date": "1982-06-06",
+   "conflict": "福克蘭",
+   "who": "艾克塞特號 / 卡地夫號",
+   "result": "擊落 Learjet 35A；卡地夫號誤擊英軍 Gazelle，4 人死亡",
+   "src": "FSD"
+  },
+  {
+   "date": "1982-06-13",
+   "conflict": "福克蘭",
+   "who": "艾克塞特號",
+   "result": "於 12,000 m 擊落坎培拉轟炸機",
+   "src": "FSD"
+  },
+  {
+   "date": "1991-02-24",
+   "conflict": "波灣戰爭",
+   "who": "格洛斯特號",
+   "result": "擊落射向密蘇里號的蠶式飛彈 1 枚",
+   "src": "FSD"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "半主動比例導引",
+   "note": "909 雷達照射目標，965／1022 雷達負責發現與辨識",
+   "src": "FSD"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "雙臂發射架",
+    "src": "FSD",
+    "pts": [
+     [
+      0,
+      8,
+      "Chow 助推器發射"
+     ],
+     [
+      0.08,
+      700,
+      "助推器脫落，Odin 衝壓發動機接手"
+     ],
+     [
+      0.2,
+      3000,
+      "909 雷達照射，半主動比例導引",
+      "s"
+     ],
+     [
+      1,
+      5000,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "最低接戰高度",
+    "理論上 30 m",
+    "FSD"
+   ]
+  ],
+  "ill": 0.2
+ },
+ "sim": {
+  "v": [
+   3,
+   "FSD"
+  ],
+  "rmin": [
+   4,
+   "unverified"
+  ],
+  "g": [
+   25,
+   "unverified"
+  ],
+  "gd": "SARH",
+  "minAlt": [
+   30,
+   "FSD"
+  ]
+ },
+ "suppliers": [
+  [
+   "研製",
+   "Hawker Siddeley Dynamics → BAe Dynamics → MBDA UK",
+   "FSD"
+  ],
+  [
+   "衝壓發動機",
+   "Bristol Siddeley Odin",
+   "FSD"
+  ]
+ ],
+ "aliases": [
+  "sea-dart-missile"
+ ],
+ "sources": {
+  "F42": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  },
+  "FSD": {
+   "type": "維基",
+   "title": "Wikipedia：Sea Dart",
+   "url": "https://en.wikipedia.org/wiki/Sea_Dart"
+  },
+  "FIN": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Invincible (R05)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)"
+  }
+ },
+ "todo": [
+  "Mod 2 的服役年份待查"
+ ]
+}

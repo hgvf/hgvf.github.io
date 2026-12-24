@@ -1,0 +1,138 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "slq32",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "ew",
+ "icon": "ew",
+ "name": {
+  "zh": "SLQ-32 電子作戰系統",
+  "en": "AN/SLQ-32 + SEWIP"
+ },
+ "year": null,
+ "maker": "Raytheon、Hughes",
+ "countries": [
+  "US"
+ ],
+ "hotspot": "slq32",
+ "summary": null,
+ "specs": {
+  "role": {
+   "value": "雷達告警、電子支援、干擾，控制 Mk 36 誘餌",
+   "src": "WS"
+  }
+ },
+ "facts": [
+  [
+   "SEWIP Block 3",
+   "2023 年首裝 USS Pinckney",
+   "WS"
+  ]
+ ],
+ "kpi": [
+  [
+   "可干擾型",
+   "(V)3·(V)7",
+   "",
+   "WS"
+  ],
+  [
+   "Block 3",
+   "2023",
+   "首裝",
+   "WS"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "(V)1",
+   "year": 1979,
+   "note": "只告警",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)2",
+   "year": 1980,
+   "note": "告警 + 火控雷達",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)3",
+   "year": 1980,
+   "note": "加干擾",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)5",
+   "year": 1985,
+   "note": "Perry 用",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)6",
+   "year": 2014,
+   "note": "SEWIP 強化電子支援",
+   "src": "unverified"
+  },
+  {
+   "name": "(V)7",
+   "year": 2023,
+   "note": "SEWIP Block 3 干擾",
+   "src": "WS"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "(V)2/(V)3 → (V)7",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "",
+   "src": "WT"
+  },
+  {
+   "id": "perry",
+   "note": "(V)5",
+   "src": "WS"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "主承包",
+   "Raytheon",
+   "WS"
+  ],
+  [
+   "共同開發",
+   "Hughes Aircraft",
+   "WS"
+  ],
+  [
+   "處理器",
+   "ROLM Mil-Spec Computers",
+   "WS"
+  ]
+ ],
+ "sources": {
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "WS": {
+   "type": "維基",
+   "title": "Wikipedia：AN/SLQ-32",
+   "url": "https://en.wikipedia.org/wiki/AN/SLQ-32_electronic_warfare_suite"
+  }
+ }
+}

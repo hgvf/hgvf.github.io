@@ -1,0 +1,125 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "atago",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "icon": "ship",
+ "name": {
+  "zh": "愛宕級",
+  "en": "Atago class"
+ },
+ "year": 2007,
+ "maker": null,
+ "countries": [
+  "JP"
+ ],
+ "count": 2,
+ "count_src": "A",
+ "summary": null,
+ "specs": {
+  "displacement_full_t": {
+   "value": 10000,
+   "src": "WA"
+  },
+  "length_ship_m": {
+   "value": 165,
+   "src": "WA"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "WA"
+  },
+  "vls_cells": {
+   "value": 96,
+   "src": "WA"
+  },
+  "crew": {
+   "value": 300,
+   "src": "WA"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "VLS",
+   "96",
+   "管",
+   "WA"
+  ],
+  [
+   "滿載",
+   "10,000",
+   "t",
+   "WA"
+  ],
+  [
+   "艦數",
+   "2",
+   "艘",
+   "WA"
+  ]
+ ],
+ "variants": [],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "造艦",
+   "三菱重工",
+   "WA"
+  ]
+ ],
+ "derived": {
+  "rel": "金剛級的後繼",
+  "src": "K",
+  "sw": [
+   [
+    "電戰",
+    "slq32",
+    null,
+    "NOLQ-2B",
+    "WA"
+   ],
+   [
+    "直升機",
+    "mh60r",
+    null,
+    "SH-60K × 1",
+    "WA"
+   ],
+   [
+    "拖曳聲納",
+    "towed",
+    null,
+    "OQR-2 → SQR-20",
+    "WA"
+   ],
+   [
+    "VLS",
+    "mk41",
+    "mk41",
+    "96 管（64+32）",
+    "WA"
+   ]
+  ]
+ },
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Aegis Combat System",
+   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+  },
+  "K": {
+   "type": "維基",
+   "title": "Wikipedia：Kongō-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
+  },
+  "WA": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  }
+ }
+}

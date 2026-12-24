@@ -1,0 +1,187 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sm6",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "標準六型飛彈",
+  "en": "RIM-174 SM-6"
+ },
+ "year": 2011,
+ "maker": null,
+ "countries": [
+  "US"
+ ],
+ "summary": null,
+ "specs": {
+  "weight_kg": {
+   "value": 1497,
+   "src": "NS"
+  },
+  "length_m": {
+   "value": 6.55,
+   "src": "NS"
+  }
+ },
+ "facts": [
+  [
+   "射程",
+   "官方頁未列",
+   "NS"
+  ],
+  [
+   "服役",
+   "2011 或 2013，官方頁前後不一",
+   "NS"
+  ]
+ ],
+ "kpi": [
+  [
+   "全重",
+   "1,497",
+   "kg",
+   "NS"
+  ],
+  [
+   "長度",
+   "6.55",
+   "m",
+   "NS"
+  ],
+  [
+   "導引",
+   "主動/半主動",
+   "雙模",
+   "NS"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block I",
+   "year": 2011,
+   "note": "",
+   "src": "NS"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk41",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "usage": [
+  {
+   "text": "防空、末段反彈道飛彈、反艦三用；中段慣性，末段主動或半主動；最高 Mach 3.5",
+   "src": "W174"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-12-26",
+   "conflict": "紅海",
+   "who": "拉布恩號",
+   "result": "以多枚 SM-6 擊落 3 枚反艦彈道飛彈",
+   "src": "W174"
+  },
+  {
+   "date": "2024-01-30",
+   "conflict": "亞丁灣",
+   "who": "卡尼號",
+   "result": "1 枚 SM-6 擊落 1 枚反艦彈道飛彈，國防部稱首次實戰彈道攔截",
+   "src": "W174"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性",
+   "note": "",
+   "src": "W174"
+  },
+  {
+   "phase": "末段",
+   "method": "主動或半主動雷達",
+   "note": "主動模式不需要艦上照射",
+   "src": "W174"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "Mk 41 垂直發射",
+    "src": "W174",
+    "pts": [
+     [
+      0,
+      8,
+      "垂直發射，助推"
+     ],
+     [
+      0.06,
+      1500,
+      "轉向目標"
+     ],
+     [
+      0.3,
+      10000,
+      "慣性中段"
+     ],
+     [
+      0.78,
+      8000,
+      "飛彈自己的主動雷達開機",
+      "s"
+     ],
+     [
+      1,
+      6000,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": []
+ },
+ "sim": {
+  "v": [
+   3.5,
+   "W174"
+  ],
+  "rmin": [
+   2,
+   "unverified"
+  ],
+  "g": [
+   35,
+   "unverified"
+  ],
+  "gd": "ARH"
+ },
+ "aliases": [
+  "sm-6"
+ ],
+ "sources": {
+  "NS": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Standard Missile",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169011/standard-missile/"
+  },
+  "W174": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-174 Standard ERAM",
+   "url": "https://en.wikipedia.org/wiki/RIM-174_Standard_ERAM"
+  }
+ }
+}

@@ -1,0 +1,197 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk41",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "icon": "vls",
+ "name": {
+  "zh": "Mk 41 垂直發射系統",
+  "en": "Mk 41 Vertical Launching System"
+ },
+ "year": 1986,
+ "maker": null,
+ "countries": [
+  "US",
+  "JP",
+  "KR",
+  "ES",
+  "AU",
+  "NO"
+ ],
+ "hotspot": "mk41",
+ "summary": null,
+ "specs": {},
+ "facts": [
+  [
+   "每格 ESSM",
+   "4 枚",
+   "WE"
+  ],
+  [
+   "任務",
+   "防空、反潛、反彈道飛彈、對地",
+   "NV"
+  ],
+  [
+   "首次部署",
+   "1986 Bunker Hill (CG-52)",
+   "NV"
+  ],
+  [
+   "盟國採購",
+   "54 套",
+   "NV"
+  ]
+ ],
+ "kpi": [
+  [
+   "Burke 管數",
+   "90/96",
+   "管",
+   "W"
+  ],
+  [
+   "美艦套數",
+   "184",
+   "套",
+   "NV"
+  ],
+  [
+   "盟國",
+   "11",
+   "國",
+   "NV"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "90 / 96 管",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "122 管",
+   "src": "WT"
+  },
+  {
+   "id": "kongo",
+   "note": "90 管",
+   "src": "K"
+  },
+  {
+   "id": "atago",
+   "note": "96 管（64+32）",
+   "src": "WA"
+  },
+  {
+   "id": "maya",
+   "note": "96 管",
+   "src": "WY"
+  },
+  {
+   "id": "sejong",
+   "note": "Batch I 80 管 + K-VLS 48",
+   "src": "WJ"
+  },
+  {
+   "id": "alvaro",
+   "note": "—",
+   "src": "unverified"
+  },
+  {
+   "id": "hobart",
+   "note": "—",
+   "src": "unverified"
+  },
+  {
+   "id": "nansen",
+   "note": "—",
+   "src": "unverified"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "sm2",
+   "note": "",
+   "src": "NV"
+  },
+  {
+   "id": "sm6",
+   "note": "",
+   "src": "unverified"
+  },
+  {
+   "id": "sm3",
+   "note": "",
+   "src": "NV"
+  },
+  {
+   "id": "essm",
+   "note": "每格 4 枚",
+   "src": "WE"
+  },
+  {
+   "id": "tomahawk",
+   "note": "",
+   "src": "NV"
+  },
+  {
+   "id": "asroc",
+   "note": "",
+   "src": "VA"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "sources": {
+  "NV": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：MK 41 VLS",
+   "url": "https://www.navy.mil/navydata/fact_display.asp?cid=2100&ct=2&tid=550"
+  },
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "WE": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-162 ESSM",
+   "url": "https://en.wikipedia.org/wiki/RIM-162_ESSM"
+  },
+  "K": {
+   "type": "維基",
+   "title": "Wikipedia：Kongō-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
+  },
+  "VA": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：ASROC",
+   "url": "https://www.navweaps.com/Weapons/WMUS_ASROC.php"
+  },
+  "WA": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  },
+  "WY": {
+   "type": "維基",
+   "title": "Wikipedia：Maya-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "WJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  }
+ }
+}

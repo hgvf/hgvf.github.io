@@ -1,0 +1,96 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-harrier",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "aircraft",
+ "icon": "jet",
+ "name": {
+  "zh": "海獵鷹 FRS.1",
+  "en": "BAe Sea Harrier FRS.1"
+ },
+ "year": 1980,
+ "maker": null,
+ "countries": [
+  "GB",
+  "IN"
+ ],
+ "summary": null,
+ "specs": {
+  "max_speed_kmh": {
+   "value": 1145,
+   "src": "FSH"
+  },
+  "ferry_range_km": {
+   "value": 740,
+   "src": "FSH"
+  },
+  "mtow_kg": {
+   "value": 11884,
+   "src": "FSH"
+  },
+  "length_air_m": {
+   "value": 14.17,
+   "src": "FSH"
+  },
+  "armament": {
+   "value": "ADEN 30 mm × 2，AIM-9L",
+   "src": "FSH"
+  }
+ },
+ "facts": [
+  [
+   "規格",
+   "條目多為 FA2 數值",
+   "FSH"
+  ]
+ ],
+ "kpi": [
+  [
+   "空戰擊落",
+   "20",
+   "架",
+   "FSH"
+  ],
+  [
+   "最大速度",
+   "1,145",
+   "km/h",
+   "FSH"
+  ],
+  [
+   "雷達",
+   "Blue Fox",
+   "",
+   "FSH"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [],
+ "usage": [
+  {
+   "text": "航艦戰鬥空中巡邏，AIM-9L 與 30 mm 機砲",
+   "src": "FSH"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭",
+   "who": "約 20 架",
+   "result": "空戰擊落 20 架，無空戰損失",
+   "src": "FSH"
+  }
+ ],
+ "sources": {
+  "FSH": {
+   "type": "維基",
+   "title": "Wikipedia：Sea Harrier",
+   "url": "https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier"
+  }
+ },
+ "todo": [
+  "多為 FA2 的數值，不是 1982 年的 FRS.1"
+ ]
+}

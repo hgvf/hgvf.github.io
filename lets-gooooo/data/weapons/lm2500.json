@@ -1,0 +1,180 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lm2500",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "icon": "engine",
+ "name": {
+  "zh": "LM2500 燃氣渦輪",
+  "en": "General Electric LM2500"
+ },
+ "year": 1969,
+ "maker": "General Electric",
+ "countries": [
+  "US",
+  "JP",
+  "KR",
+  "TW",
+  "AU",
+  "CA",
+  "DK",
+  "ES",
+  "FR",
+  "GR",
+  "IN",
+  "IT",
+  "TR",
+  "NO",
+  "TH"
+ ],
+ "hotspot": "lm2500",
+ "summary": null,
+ "specs": {
+  "power_shp": {
+   "value": 33600,
+   "src": "WL"
+  }
+ },
+ "facts": [
+  [
+   "衍生自",
+   "CF6-6 航空發動機",
+   "WL"
+  ],
+  [
+   "首次上艦",
+   "1969",
+   "WL"
+  ],
+  [
+   "使用海軍",
+   "27 國以上",
+   "WL"
+  ]
+ ],
+ "kpi": [
+  [
+   "功率",
+   "25",
+   "MW",
+   "WL"
+  ],
+  [
+   "重量",
+   "4.7",
+   "t",
+   "WL"
+  ],
+  [
+   "熱效率",
+   "37",
+   "%",
+   "WL"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "LM2500",
+   "year": 1969,
+   "note": "33,600 shp",
+   "src": "WL"
+  },
+  {
+   "name": "LM2500+",
+   "year": 1998,
+   "note": "40,500 shp",
+   "src": "unverified"
+  },
+  {
+   "name": "LM2500+G4",
+   "year": 2005,
+   "note": "47,370 shp",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "× 4，雙軸",
+   "src": "N"
+  },
+  {
+   "id": "tico",
+   "note": "× 4",
+   "src": "WT"
+  },
+  {
+   "id": "kongo",
+   "note": "LM2500-30 × 4",
+   "src": "K"
+  },
+  {
+   "id": "spruance",
+   "note": "",
+   "src": "WL"
+  },
+  {
+   "id": "perry",
+   "note": "",
+   "src": "WL"
+  },
+  {
+   "id": "atago",
+   "note": "IHI/GE LM2500-30 × 4",
+   "src": "WA"
+  },
+  {
+   "id": "sejong",
+   "note": "× 4",
+   "src": "WJ"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "原廠",
+   "General Electric",
+   "WL"
+  ],
+  [
+   "日本授權生產",
+   "IHI",
+   "K"
+  ]
+ ],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "WL": {
+   "type": "維基",
+   "title": "Wikipedia：General Electric LM2500",
+   "url": "https://en.wikipedia.org/wiki/General_Electric_LM2500"
+  },
+  "K": {
+   "type": "維基",
+   "title": "Wikipedia：Kongō-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
+  },
+  "WA": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  },
+  "WJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  }
+ }
+}

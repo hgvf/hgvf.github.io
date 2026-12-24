@@ -147,6 +147,18 @@ service cloud.firestore {
       allow write: if isWhitelisted();
     }
 
+    // ── Let's gooooo (lets-gooooo/) ────────────────────────────
+    // 戰例重播與武器資料庫 — records added with the 新增 buttons (full record as a
+    // JSON string). Copied into lets-gooooo/data/ daily by sync_lets_gooooo.yml.
+    match /lets_battles/{id} {
+      allow read: if true;
+      allow write: if isWhitelisted();
+    }
+    match /lets_weapons/{id} {
+      allow read: if true;
+      allow write: if isWhitelisted();
+    }
+
     // Editable site content (home 頁 About Me / Interests 等)。公開讀，白名單寫。
     match /site_content/{id} {
       allow read: if true;

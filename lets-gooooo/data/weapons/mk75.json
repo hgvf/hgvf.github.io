@@ -1,0 +1,101 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk75",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "icon": "gun",
+ "name": {
+  "zh": "76 mm Mk 75 艦砲",
+  "en": "76 mm/62 Mark 75 (OTO Compact)"
+ },
+ "year": 1971,
+ "maker": null,
+ "countries": [
+  "US",
+  "IT"
+ ],
+ "summary": null,
+ "specs": {
+  "range_gun": {
+   "value": 18.4,
+   "src": "V7"
+  },
+  "rate_of_fire": {
+   "value": 85,
+   "text": "80–85",
+   "src": "V7"
+  },
+  "muzzle_velocity_ms": {
+   "value": 925,
+   "src": "V7"
+  },
+  "shell_kg": {
+   "value": 6.3,
+   "src": "V7"
+  },
+  "weight_t": {
+   "value": 7.44,
+   "text": "7.4",
+   "src": "V7"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "80–85",
+   "發/分",
+   "V7"
+  ],
+  [
+   "射程",
+   "18.4",
+   "km",
+   "V7"
+  ],
+  [
+   "砲塔重",
+   "7.4",
+   "t",
+   "V7"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Compact",
+   "year": 1964,
+   "note": "",
+   "src": "V7"
+  },
+  {
+   "name": "Mk 75（美）",
+   "year": 1971,
+   "note": "",
+   "src": "V7"
+  },
+  {
+   "name": "Super Rapid",
+   "year": 1988,
+   "note": "120 發/分",
+   "src": "V7"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "perry",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "sources": {
+  "V7": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：76 mm/62 Mark 75",
+   "url": "https://www.navweaps.com/Weapons/WNUS_3-62_mk75.php"
+  }
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "spy1d",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "icon": "radar",
+ "name": {
+  "zh": "SPY-1 相位陣列雷達",
+  "en": "AN/SPY-1 (A/B/D/D(V)/F)"
+ },
+ "year": 1983,
+ "maker": "Lockheed Martin",
+ "countries": [
+  "US",
+  "JP",
+  "KR",
+  "ES",
+  "AU",
+  "NO"
+ ],
+ "hotspot": "spy1d",
+ "summary": null,
+ "specs": {
+  "detect_range_km": {
+   "value": 324,
+   "src": "W1"
+  },
+  "skim_range_km": {
+   "value": 83,
+   "src": "W1"
+  }
+ },
+ "facts": [
+  [
+   "類型",
+   "被動電子掃描 PESA",
+   "W1"
+  ],
+  [
+   "SPY-1A 每面",
+   "4,096 輻射單元",
+   "W1"
+  ],
+  [
+   "首裝",
+   "1973 Norton Sound 測試艦",
+   "W1"
+  ]
+ ],
+ "kpi": [
+  [
+   "頻段",
+   "S",
+   "3–4 GHz",
+   "W1"
+  ],
+  [
+   "峰值功率",
+   "6",
+   "MW",
+   "W1"
+  ],
+  [
+   "陣面",
+   "4",
+   "面",
+   "unverified"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "SPY-1A",
+   "year": 1983,
+   "note": "提康德羅加級 CG-58 以前",
+   "src": "W1"
+  },
+  {
+   "name": "SPY-1B",
+   "year": 1989,
+   "note": "提康德羅加級 CG-59 起",
+   "src": "unverified"
+  },
+  {
+   "name": "SPY-1D",
+   "year": 1991,
+   "note": "Burke、金剛、Álvaro de Bazán",
+   "src": "N"
+  },
+  {
+   "name": "SPY-1D(V)",
+   "year": 2003,
+   "note": "DDG-91 起、愛宕、摩耶、世宗、Hobart",
+   "src": "unverified"
+  },
+  {
+   "name": "SPY-1F",
+   "year": 2006,
+   "note": "Fridtjof Nansen",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "SPY-1D / D(V)",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "SPY-1A / B",
+   "src": "W1"
+  },
+  {
+   "id": "kongo",
+   "note": "SPY-1D",
+   "src": "W1"
+  },
+  {
+   "id": "atago",
+   "note": "SPY-1D(V)",
+   "src": "WA"
+  },
+  {
+   "id": "maya",
+   "note": "SPY-1D(V)",
+   "src": "WY"
+  },
+  {
+   "id": "sejong",
+   "note": "SPY-1D(V)",
+   "src": "W1"
+  },
+  {
+   "id": "alvaro",
+   "note": "SPY-1D / D(V)",
+   "src": "W1"
+  },
+  {
+   "id": "hobart",
+   "note": "SPY-1D(V)",
+   "src": "W1"
+  },
+  {
+   "id": "nansen",
+   "note": "SPY-1F",
+   "src": "W1"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "主承包",
+   "Lockheed Martin",
+   "W1"
+  ]
+ ],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "W1": {
+   "type": "維基",
+   "title": "Wikipedia：AN/SPY-1",
+   "url": "https://en.wikipedia.org/wiki/AN/SPY-1"
+  },
+  "WA": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  },
+  "WY": {
+   "type": "維基",
+   "title": "Wikipedia：Maya-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  }
+ }
+}

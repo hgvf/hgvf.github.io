@@ -1,0 +1,126 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sejong",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "icon": "ship",
+ "name": {
+  "zh": "世宗大王級",
+  "en": "Sejong the Great class (KDX-III)"
+ },
+ "year": 2008,
+ "maker": null,
+ "countries": [
+  "KR"
+ ],
+ "badge": "常被拿來與 Burke 比較，非衍生",
+ "count": 4,
+ "count_src": "A",
+ "summary": null,
+ "specs": {
+  "displacement_full_t": {
+   "value": 10000,
+   "src": "WJ"
+  },
+  "length_ship_m": {
+   "value": 166,
+   "src": "WJ"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "WJ"
+  },
+  "vls_cells": {
+   "value": 128,
+   "src": "WJ"
+  },
+  "crew": {
+   "value": 300,
+   "src": "WJ"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "VLS",
+   "128",
+   "管",
+   "WJ"
+  ],
+  [
+   "滿載",
+   "10,000",
+   "t",
+   "WJ"
+  ],
+  [
+   "艦數",
+   "4+2",
+   "艘",
+   "WJ"
+  ]
+ ],
+ "variants": [],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "造艦",
+   "現代重工",
+   "WJ"
+  ],
+  [
+   "造艦",
+   "大宇造船",
+   "WJ"
+  ]
+ ],
+ "derived": {
+  "rel": "常拿來比較，非衍生",
+  "src": "WJ",
+  "sw": [
+   [
+    "近迫武器",
+    "ciws",
+    "goalkeeper",
+    "Goalkeeper + RAM（Batch I）",
+    "WJ"
+   ],
+   [
+    "艦艏聲納",
+    "sqs53",
+    null,
+    "DSQS-21BZ-M",
+    "WJ"
+   ],
+   [
+    "拖曳聲納",
+    "towed",
+    null,
+    "SQR-220K",
+    "WJ"
+   ],
+   [
+    "VLS",
+    "mk41",
+    "mk41",
+    "80 Mk 41 + 48 K-VLS",
+    "WJ"
+   ]
+  ]
+ },
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Aegis Combat System",
+   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+  },
+  "WJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  }
+ }
+}

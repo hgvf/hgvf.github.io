@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>戰例重播 · Let's gooooo</title>
+<link rel="icon" href="../art/icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;600;700;800&family=LXGW+WenKai+TC:wght@400;700&family=Caveat:wght@700&display=swap">
+<link rel="stylesheet" href="../css/battle.css">
+</head>
+<body>
+<div id="prevbar" hidden>預覽中，還沒有存進網站</div>
+<div id="app"><p class="load">載入戰例中…</p></div>
+<script type="module">
+import { loadBattle, esc } from '../js/store.js';
+import { validateBattle } from '../js/validate.js';
+import { mount } from '../js/engine/player.js';
+const q = new URLSearchParams(location.search), app = document.getElementById('app');
+try {
+  let b;
+  if (q.has('preview')) {
+    b = JSON.parse(sessionStorage.getItem('lets-preview') || 'null'); if (!b) throw new Error('沒有可以預覽的戰例');
+    const v = validateBattle(b); if (v.errors.length) throw new Error(v.errors[0]);
+    document.getElementById('prevbar').hidden = false;
+  } else b = await loadBattle(q.get('id') || 'sheffield-1982');
+  document.title = `${b.title.zh} · 戰例重播`;
+  window.replay = await mount(app, b);
+} catch (e) { console.error(e); app.innerHTML = `<p class="load">${esc(e.message)}<br><a href="index.html">回所有戰例</a></p>`; }
+</script>
+</body>
+</html>

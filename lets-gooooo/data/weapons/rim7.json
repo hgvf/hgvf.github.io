@@ -1,0 +1,143 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rim7",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "海麻雀飛彈",
+  "en": "RIM-7 Sea Sparrow"
+ },
+ "year": 1976,
+ "maker": "Raytheon、General Dynamics",
+ "countries": [
+  "US"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 19,
+   "src": "W7"
+  },
+  "weight_kg": {
+   "value": 230,
+   "src": "W7"
+  },
+  "warhead_kg": {
+   "value": 41,
+   "src": "W7"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "19",
+   "km",
+   "W7"
+  ],
+  [
+   "全重",
+   "230",
+   "kg",
+   "W7"
+  ],
+  [
+   "彈頭",
+   "41",
+   "kg",
+   "W7"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "spruance",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "usage": [
+  {
+   "text": "以反艦飛彈為主要目標的短程艦防空，半主動導引；也可打小艇",
+   "src": "W7"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-01-17",
+   "conflict": "俄烏戰爭",
+   "who": "FrankenSAM（混用海麻雀等）",
+   "result": "9 km 擊落 Shahed 無人機，未說明是哪型飛彈",
+   "src": "W7"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "半主動雷達",
+   "note": "",
+   "src": "W7"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "箱型發射器",
+    "src": "W7",
+    "pts": [
+     [
+      0,
+      8,
+      "發射"
+     ],
+     [
+      0.15,
+      300,
+      "照射目標，全程半主動追蹤",
+      "s"
+     ],
+     [
+      1,
+      500,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": [],
+  "ill": 1
+ },
+ "sim": {
+  "v": [
+   2.5,
+   "unverified"
+  ],
+  "rmin": [
+   1,
+   "unverified"
+  ],
+  "g": [
+   25,
+   "unverified"
+  ],
+  "gd": "SARH"
+ },
+ "suppliers": [
+  [
+   "原廠",
+   "Raytheon、General Dynamics",
+   "W7"
+  ]
+ ],
+ "sources": {
+  "W7": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-7 Sea Sparrow",
+   "url": "https://en.wikipedia.org/wiki/RIM-7_Sea_Sparrow"
+  }
+ }
+}

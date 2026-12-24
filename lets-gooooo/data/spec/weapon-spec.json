@@ -1,0 +1,999 @@
+{
+ "version": 1,
+ "statuses": {
+  "demo": "展示用：從 demo 搬來，數字未逐一查核，不可當成正式資料",
+  "draft": "草稿：已開始查，還有必填規格沒處理",
+  "verified": "完成：每個必填規格都有「數值＋出處」，或註明查過哪些地方仍找不到"
+ },
+ "categories": {
+  "ssm": {
+   "zh": "反艦飛彈",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "strike",
+   "fields": [
+    "range",
+    "speed_mach",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "wingspan_m",
+    "warhead_kg",
+    "warhead_type",
+    "fuze",
+    "guidance",
+    "propulsion",
+    "flight_altitude_m",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "sam": {
+   "zh": "防空飛彈",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "sam",
+   "fields": [
+    "range",
+    "min_range_km",
+    "ceiling_m",
+    "speed_mach",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "warhead_kg",
+    "warhead_type",
+    "guidance",
+    "propulsion",
+    "launcher_type",
+    "fire_control_radar",
+    "reaction_time_s",
+    "unit_cost"
+   ]
+  },
+  "aam": {
+   "zh": "空對空飛彈",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "aam",
+   "fields": [
+    "range",
+    "min_range_km",
+    "speed_mach",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "wingspan_m",
+    "warhead_kg",
+    "warhead_type",
+    "fuze",
+    "guidance",
+    "off_boresight_deg",
+    "propulsion",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "lam": {
+   "zh": "對地飛彈與巡弋飛彈",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "strike",
+   "fields": [
+    "range",
+    "speed_mach",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "warhead_kg",
+    "warhead_type",
+    "guidance",
+    "accuracy_cep_m",
+    "propulsion",
+    "flight_altitude_m",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "ballistic": {
+   "zh": "彈道飛彈與火箭",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "ballistic",
+   "fields": [
+    "range",
+    "speed_mach",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "warhead_kg",
+    "warhead_type",
+    "guidance",
+    "accuracy_cep_m",
+    "apogee_km",
+    "propulsion",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "bomb": {
+   "zh": "炸彈與導引炸彈",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "bomb",
+   "fields": [
+    "range",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "warhead_kg",
+    "warhead_type",
+    "fuze",
+    "guidance",
+    "accuracy_cep_m",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "atgm": {
+   "zh": "反裝甲飛彈",
+   "kind": "munition",
+   "icon": "missile",
+   "group": "atgm",
+   "fields": [
+    "range",
+    "min_range_km",
+    "speed_ms",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "warhead_kg",
+    "warhead_type",
+    "penetration_mm",
+    "guidance",
+    "crew",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "asw": {
+   "zh": "魚雷與反潛武器",
+   "kind": "munition",
+   "icon": "torp",
+   "group": "asw",
+   "fields": [
+    "range",
+    "speed_kn",
+    "depth_m",
+    "weight_kg",
+    "length_m",
+    "diameter_cm",
+    "warhead_kg",
+    "warhead_type",
+    "guidance",
+    "propulsion",
+    "launch_platforms",
+    "unit_cost"
+   ]
+  },
+  "drone": {
+   "zh": "無人機與遊蕩彈藥",
+   "kind": "platform",
+   "icon": "jet",
+   "group": "drone",
+   "fields": [
+    "range",
+    "endurance_h",
+    "max_speed_kmh",
+    "ceiling_m",
+    "mtow_kg",
+    "payload_kg",
+    "length_m",
+    "wingspan_m",
+    "warhead_kg",
+    "guidance",
+    "propulsion",
+    "sensors",
+    "launch_method",
+    "unit_cost"
+   ]
+  },
+  "gun": {
+   "zh": "艦砲與火砲",
+   "kind": "system",
+   "icon": "gun",
+   "group": "gun",
+   "fields": [
+    "caliber_mm",
+    "barrel_calibers",
+    "range_gun",
+    "rate_of_fire",
+    "muzzle_velocity_ms",
+    "shell_kg",
+    "elevation_deg",
+    "ready_rounds",
+    "weight_t",
+    "crew",
+    "fire_control"
+   ]
+  },
+  "ciws": {
+   "zh": "近迫武器",
+   "kind": "system",
+   "icon": "ciws",
+   "group": "ciws",
+   "fields": [
+    "caliber_mm",
+    "range_gun",
+    "rate_of_fire",
+    "muzzle_velocity_ms",
+    "ready_rounds",
+    "weight_kg",
+    "guidance",
+    "reaction_time_s",
+    "ammo_type"
+   ]
+  },
+  "radar": {
+   "zh": "雷達",
+   "kind": "system",
+   "icon": "radar",
+   "group": "radar",
+   "fields": [
+    "band",
+    "detect_range_km",
+    "skim_range_km",
+    "array_width_m",
+    "peak_power",
+    "coverage",
+    "tracks",
+    "weight_t",
+    "radar_type",
+    "role"
+   ]
+  },
+  "sonar": {
+   "zh": "聲納",
+   "kind": "system",
+   "icon": "sonar",
+   "group": "sonar",
+   "fields": [
+    "band",
+    "detect_range_km",
+    "mode",
+    "coverage",
+    "weight_t",
+    "role"
+   ]
+  },
+  "ew": {
+   "zh": "電子作戰與誘餌",
+   "kind": "system",
+   "icon": "ew",
+   "group": "ew",
+   "fields": [
+    "band",
+    "mode",
+    "coverage",
+    "weight_kg",
+    "ready_rounds",
+    "role"
+   ]
+  },
+  "launcher": {
+   "zh": "發射器",
+   "kind": "system",
+   "icon": "vls",
+   "group": "launcher",
+   "fields": [
+    "cells",
+    "munitions",
+    "dimensions",
+    "weight_t",
+    "rate_of_fire_launch",
+    "role"
+   ]
+  },
+  "tube": {
+   "zh": "魚雷發射管",
+   "kind": "system",
+   "icon": "torp",
+   "group": "tube",
+   "fields": [
+    "diameter_cm",
+    "cells",
+    "munitions",
+    "dimensions",
+    "weight_kg"
+   ]
+  },
+  "engine": {
+   "zh": "動力系統",
+   "kind": "system",
+   "icon": "engine",
+   "group": "engine",
+   "fields": [
+    "power_shp",
+    "weight_t",
+    "dimensions",
+    "efficiency",
+    "fuel",
+    "engine_type"
+   ]
+  },
+  "ship": {
+   "zh": "水面艦",
+   "kind": "platform",
+   "icon": "ship",
+   "group": "ship",
+   "fields": [
+    "displacement_full_t",
+    "length_ship_m",
+    "beam_m",
+    "draft_m",
+    "speed_ship_kn",
+    "range_nm",
+    "endurance_days",
+    "crew",
+    "vls_cells",
+    "propulsion",
+    "armament",
+    "sensors",
+    "aviation",
+    "built_count",
+    "unit_cost"
+   ]
+  },
+  "carrier": {
+   "zh": "航空母艦",
+   "kind": "platform",
+   "icon": "ship",
+   "group": "carrier",
+   "fields": [
+    "displacement_full_t",
+    "length_ship_m",
+    "beam_m",
+    "draft_m",
+    "speed_ship_kn",
+    "range_nm",
+    "crew",
+    "air_wing",
+    "deck",
+    "propulsion",
+    "armament",
+    "sensors",
+    "built_count",
+    "unit_cost"
+   ]
+  },
+  "sub": {
+   "zh": "潛艦",
+   "kind": "platform",
+   "icon": "ship",
+   "group": "sub",
+   "fields": [
+    "displacement_sub_t",
+    "length_ship_m",
+    "beam_m",
+    "speed_ship_kn",
+    "speed_sub_kn",
+    "depth_m",
+    "endurance_days",
+    "crew",
+    "tubes",
+    "armament",
+    "sensors",
+    "propulsion",
+    "built_count",
+    "unit_cost"
+   ]
+  },
+  "aircraft": {
+   "zh": "定翼機",
+   "kind": "platform",
+   "icon": "jet",
+   "group": "aircraft",
+   "fields": [
+    "max_speed_kmh",
+    "combat_radius_km",
+    "ferry_range_km",
+    "ceiling_m",
+    "climb_ms",
+    "empty_kg",
+    "mtow_kg",
+    "payload_kg",
+    "hardpoints",
+    "length_air_m",
+    "wingspan_m",
+    "height_m",
+    "crew",
+    "propulsion",
+    "thrust",
+    "radar",
+    "armament",
+    "built_count",
+    "unit_cost"
+   ]
+  },
+  "heli": {
+   "zh": "直升機",
+   "kind": "platform",
+   "icon": "heli",
+   "group": "heli",
+   "fields": [
+    "max_speed_kmh",
+    "ferry_range_km",
+    "endurance_h",
+    "ceiling_m",
+    "empty_kg",
+    "mtow_kg",
+    "payload_kg",
+    "length_air_m",
+    "rotor_m",
+    "height_m",
+    "crew",
+    "propulsion",
+    "radar",
+    "armament",
+    "built_count",
+    "unit_cost"
+   ]
+  },
+  "vehicle": {
+   "zh": "裝甲車與戰車",
+   "kind": "platform",
+   "icon": "gun",
+   "group": "vehicle",
+   "fields": [
+    "weight_t",
+    "length_m",
+    "width_m",
+    "height_m",
+    "crew",
+    "max_speed_kmh",
+    "road_range_km",
+    "power_hp",
+    "main_gun",
+    "secondary_guns",
+    "ready_rounds",
+    "armor",
+    "sensors",
+    "propulsion",
+    "built_count",
+    "unit_cost"
+   ]
+  }
+ },
+ "fields": {
+  "range": {
+   "label": "射程",
+   "unit": "km",
+   "type": "number",
+   "dir": 1,
+   "hint": "最大有效射程；有發射高度或彈種差異時寫進 text 與 note"
+  },
+  "min_range_km": {
+   "label": "最小射程",
+   "unit": "km",
+   "type": "number"
+  },
+  "range_gun": {
+   "label": "最大射程",
+   "unit": "km",
+   "type": "number",
+   "dir": 1,
+   "hint": "註明彈種與仰角"
+  },
+  "ceiling_m": {
+   "label": "升限",
+   "unit": "m",
+   "type": "number",
+   "dir": 1
+  },
+  "speed_mach": {
+   "label": "速度",
+   "unit": "Mach",
+   "type": "number",
+   "dir": 1
+  },
+  "speed_ms": {
+   "label": "飛行速度",
+   "unit": "m/s",
+   "type": "number",
+   "dir": 1
+  },
+  "speed_kn": {
+   "label": "速度",
+   "unit": "節",
+   "type": "number",
+   "dir": 1
+  },
+  "weight_kg": {
+   "label": "全重",
+   "unit": "kg",
+   "type": "number"
+  },
+  "weight_t": {
+   "label": "重量",
+   "unit": "t",
+   "type": "number"
+  },
+  "length_m": {
+   "label": "長度",
+   "unit": "m",
+   "type": "number"
+  },
+  "width_m": {
+   "label": "寬度",
+   "unit": "m",
+   "type": "number"
+  },
+  "diameter_cm": {
+   "label": "彈徑",
+   "unit": "cm",
+   "type": "number"
+  },
+  "wingspan_m": {
+   "label": "翼展",
+   "unit": "m",
+   "type": "number"
+  },
+  "warhead_kg": {
+   "label": "彈頭",
+   "unit": "kg",
+   "type": "number",
+   "dir": 1,
+   "hint": "整個彈頭或裝藥量，note 註明是哪一種"
+  },
+  "warhead_type": {
+   "label": "彈頭種類",
+   "type": "text"
+  },
+  "fuze": {
+   "label": "引信",
+   "type": "text"
+  },
+  "guidance": {
+   "label": "導引",
+   "type": "text",
+   "hint": "分中段與末段寫"
+  },
+  "propulsion": {
+   "label": "動力",
+   "type": "text"
+  },
+  "flight_altitude_m": {
+   "label": "飛行高度",
+   "unit": "m",
+   "type": "number",
+   "hint": "巡航高度；末段高度寫進 text"
+  },
+  "launch_platforms": {
+   "label": "發射平台",
+   "type": "text"
+  },
+  "unit_cost": {
+   "label": "單價",
+   "type": "text",
+   "hint": "幣別＋年份＋來源口徑"
+  },
+  "launcher_type": {
+   "label": "發射架",
+   "type": "text"
+  },
+  "fire_control_radar": {
+   "label": "射控雷達",
+   "type": "text"
+  },
+  "fire_control": {
+   "label": "射控",
+   "type": "text"
+  },
+  "reaction_time_s": {
+   "label": "反應時間",
+   "unit": "秒",
+   "type": "number"
+  },
+  "off_boresight_deg": {
+   "label": "離軸角",
+   "unit": "度",
+   "type": "number",
+   "dir": 1
+  },
+  "accuracy_cep_m": {
+   "label": "圓周誤差 CEP",
+   "unit": "m",
+   "type": "number"
+  },
+  "apogee_km": {
+   "label": "彈道頂點",
+   "unit": "km",
+   "type": "number"
+  },
+  "penetration_mm": {
+   "label": "穿深",
+   "unit": "mm",
+   "type": "number",
+   "dir": 1
+  },
+  "depth_m": {
+   "label": "最大深度",
+   "unit": "m",
+   "type": "number",
+   "dir": 1
+  },
+  "endurance_h": {
+   "label": "滯空時間",
+   "unit": "小時",
+   "type": "number",
+   "dir": 1
+  },
+  "payload_kg": {
+   "label": "酬載",
+   "unit": "kg",
+   "type": "number",
+   "dir": 1
+  },
+  "launch_method": {
+   "label": "發射與回收",
+   "type": "text"
+  },
+  "caliber_mm": {
+   "label": "口徑",
+   "unit": "mm",
+   "type": "number"
+  },
+  "barrel_calibers": {
+   "label": "倍徑",
+   "unit": "倍",
+   "type": "number"
+  },
+  "rate_of_fire": {
+   "label": "射速",
+   "unit": "發/分",
+   "type": "number",
+   "dir": 1
+  },
+  "rate_of_fire_launch": {
+   "label": "發射速率",
+   "type": "text"
+  },
+  "muzzle_velocity_ms": {
+   "label": "初速",
+   "unit": "m/s",
+   "type": "number",
+   "dir": 1
+  },
+  "shell_kg": {
+   "label": "彈重",
+   "unit": "kg",
+   "type": "number"
+  },
+  "elevation_deg": {
+   "label": "仰角",
+   "type": "text"
+  },
+  "ready_rounds": {
+   "label": "待發彈藥",
+   "unit": "發",
+   "type": "number",
+   "dir": 1
+  },
+  "ammo_type": {
+   "label": "彈種",
+   "type": "text"
+  },
+  "crew": {
+   "label": "乘員",
+   "unit": "人",
+   "type": "number"
+  },
+  "band": {
+   "label": "頻段",
+   "type": "text"
+  },
+  "detect_range_km": {
+   "label": "偵測距離",
+   "unit": "km",
+   "type": "number",
+   "dir": 1,
+   "hint": "註明目標種類與高度"
+  },
+  "skim_range_km": {
+   "label": "對掠海飛彈",
+   "unit": "km",
+   "type": "number",
+   "dir": 1,
+   "optional": true
+  },
+  "array_width_m": {
+   "label": "陣面寬度",
+   "unit": "m",
+   "type": "number"
+  },
+  "peak_power": {
+   "label": "峰值功率",
+   "type": "text"
+  },
+  "coverage": {
+   "label": "涵蓋範圍",
+   "type": "text"
+  },
+  "tracks": {
+   "label": "同時追蹤",
+   "type": "text"
+  },
+  "radar_type": {
+   "label": "雷達體制",
+   "type": "text"
+  },
+  "role": {
+   "label": "用途",
+   "type": "text"
+  },
+  "mode": {
+   "label": "工作方式",
+   "type": "text"
+  },
+  "cells": {
+   "label": "管數",
+   "unit": "管",
+   "type": "number",
+   "dir": 1
+  },
+  "munitions": {
+   "label": "可發射彈藥",
+   "type": "text"
+  },
+  "dimensions": {
+   "label": "尺寸",
+   "type": "text"
+  },
+  "power_shp": {
+   "label": "軸馬力",
+   "unit": "shp",
+   "type": "number",
+   "dir": 1
+  },
+  "power_hp": {
+   "label": "引擎馬力",
+   "unit": "hp",
+   "type": "number",
+   "dir": 1
+  },
+  "efficiency": {
+   "label": "熱效率",
+   "type": "text"
+  },
+  "fuel": {
+   "label": "燃料",
+   "type": "text"
+  },
+  "engine_type": {
+   "label": "引擎種類",
+   "type": "text"
+  },
+  "displacement_full_t": {
+   "label": "滿載排水量",
+   "unit": "t",
+   "type": "number"
+  },
+  "displacement_sub_t": {
+   "label": "水下排水量",
+   "unit": "t",
+   "type": "number"
+  },
+  "length_ship_m": {
+   "label": "艦長",
+   "unit": "m",
+   "type": "number"
+  },
+  "beam_m": {
+   "label": "艦寬",
+   "unit": "m",
+   "type": "number"
+  },
+  "draft_m": {
+   "label": "吃水",
+   "unit": "m",
+   "type": "number"
+  },
+  "speed_ship_kn": {
+   "label": "航速",
+   "unit": "節",
+   "type": "number",
+   "dir": 1
+  },
+  "speed_sub_kn": {
+   "label": "水下航速",
+   "unit": "節",
+   "type": "number",
+   "dir": 1
+  },
+  "range_nm": {
+   "label": "續航距離",
+   "unit": "浬",
+   "type": "number",
+   "dir": 1,
+   "hint": "note 註明以幾節航行"
+  },
+  "endurance_days": {
+   "label": "自持力",
+   "unit": "天",
+   "type": "number",
+   "dir": 1
+  },
+  "vls_cells": {
+   "label": "VLS",
+   "unit": "管",
+   "type": "number",
+   "hint": "沒有就填 0"
+  },
+  "tubes": {
+   "label": "魚雷管",
+   "type": "text"
+  },
+  "armament": {
+   "label": "武裝",
+   "type": "text"
+  },
+  "sensors": {
+   "label": "感測器",
+   "type": "text"
+  },
+  "aviation": {
+   "label": "艦載機設施",
+   "type": "text"
+  },
+  "air_wing": {
+   "label": "艦載機",
+   "type": "text"
+  },
+  "deck": {
+   "label": "飛行甲板",
+   "type": "text"
+  },
+  "built_count": {
+   "label": "建造數量",
+   "unit": "",
+   "type": "number"
+  },
+  "max_speed_kmh": {
+   "label": "最大速度",
+   "unit": "km/h",
+   "type": "number",
+   "dir": 1
+  },
+  "combat_radius_km": {
+   "label": "作戰半徑",
+   "unit": "km",
+   "type": "number",
+   "dir": 1,
+   "hint": "note 一定要寫掛載與剖面"
+  },
+  "ferry_range_km": {
+   "label": "航程",
+   "unit": "km",
+   "type": "number",
+   "dir": 1
+  },
+  "climb_ms": {
+   "label": "爬升率",
+   "unit": "m/s",
+   "type": "number",
+   "dir": 1
+  },
+  "empty_kg": {
+   "label": "空重",
+   "unit": "kg",
+   "type": "number"
+  },
+  "mtow_kg": {
+   "label": "最大起飛重量",
+   "unit": "kg",
+   "type": "number"
+  },
+  "hardpoints": {
+   "label": "掛點",
+   "type": "text"
+  },
+  "length_air_m": {
+   "label": "機長",
+   "unit": "m",
+   "type": "number"
+  },
+  "height_m": {
+   "label": "高度",
+   "unit": "m",
+   "type": "number"
+  },
+  "rotor_m": {
+   "label": "主旋翼直徑",
+   "unit": "m",
+   "type": "number"
+  },
+  "thrust": {
+   "label": "推力",
+   "type": "text"
+  },
+  "radar": {
+   "label": "雷達",
+   "type": "text"
+  },
+  "road_range_km": {
+   "label": "公路行程",
+   "unit": "km",
+   "type": "number",
+   "dir": 1
+  },
+  "main_gun": {
+   "label": "主砲",
+   "type": "text"
+  },
+  "secondary_guns": {
+   "label": "副武裝",
+   "type": "text"
+  },
+  "armor": {
+   "label": "裝甲",
+   "type": "text"
+  },
+  "displacement_full_lt": {
+   "label": "滿載排水量",
+   "unit": "長噸",
+   "type": "number",
+   "optional": true
+  }
+ },
+ "common": {
+  "name.zh": "中文名稱（台灣用語）",
+  "name.en": "原文或英文名稱與型號",
+  "year": "服役或首次部署年份",
+  "maker": "製造商",
+  "countries": "使用國 ISO 兩碼，研製國放第一個",
+  "summary": "2–3 句，說明是什麼、強在哪、有名在哪",
+  "variants": "主要改型：名稱、年份、差異",
+  "usage": "怎麼使用：發射或操作流程、戰術",
+  "combat": "實戰紀錄；沒有就填 [] 並在 combat_note 說明"
+ },
+ "source_policy": {
+  "allowed": [
+   "Wikidata（CC0）",
+   "美國政府：navy.mil fact files、CRS、DVIDS、NHHC（公有領域）",
+   "日本防衛省",
+   "Wikipedia（取事實、自己寫文字）",
+   "Radartutorial",
+   "NavWeaps（附連結）",
+   "SIPRI（引用為主）",
+   "Designation-Systems（標出處）",
+   "韓國 KOGL 第 1／2 類（逐頁確認）",
+   "各國官方、博物館與原廠以外的一手文件（逐頁確認授權）"
+  ],
+  "reference_only": {
+   "missilethreat.csis.org": "CSIS Missile Threat",
+   "navsource.org": "NavSource",
+   "navsource.net": "NavSource",
+   "fas.org": "FAS",
+   "man.fas.org": "FAS",
+   "hazegray.org": "Haze Gray"
+  },
+  "banned": {
+   "globalsecurity.org": "GlobalSecurity",
+   "armyrecognition.com": "Army Recognition",
+   "deagel.com": "Deagel",
+   "naval-technology.com": "Naval Technology",
+   "rtx.com": "RTX",
+   "raytheon.com": "RTX",
+   "thalesgroup.com": "Thales",
+   "cmano-db.com": "cmano-db"
+  }
+ },
+ "reserved_ids": [
+  "settings",
+  "sidebar",
+  "customize",
+  "upgrade",
+  "downloads",
+  "add"
+ ]
+}
