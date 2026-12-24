@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-broadsword",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,20 +11,204 @@
   "en": "HMS Broadsword (F88)"
  },
  "year": 1979,
- "maker": null,
+ "maker": "Yarrow，Glasgow",
  "countries": [
   "GB"
  ],
  "class": "type22",
- "summary": null,
- "specs": {},
+ "summary": "22 型首艦。福克蘭戰爭中與 42 型驅逐艦搭配防空；1995 年售予巴西。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 4500,
+   "text": "Batch 1",
+   "src": "T22"
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Brilliant (F90)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "length_ship_m": {
+   "value": 131.2,
+   "src": "BRO"
+  },
+  "beam_m": {
+   "value": 14.8,
+   "src": "BRO"
+  },
+  "draft_m": {
+   "value": 6.1,
+   "src": "BRO"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "text": "最高 30；巡航 18",
+   "src": "BRO"
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "crew": {
+   "value": 222,
+   "src": "BRO"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "BRO"
+  },
+  "propulsion": {
+   "value": "COGOG 雙軸：Olympus TM3B ×2＋Tyne RM1C ×2",
+   "src": "BRO"
+  },
+  "power_shp": {
+   "value": 54600,
+   "text": "Olympus 54,600＋Tyne 9,700",
+   "src": "BRO"
+  },
+  "radar": {
+   "value": "Type 967／968；Type 1006 導航（艦級配置）",
+   "src": "T22"
+  },
+  "fire_control": {
+   "value": "Type 910 ×2（艦級配置）",
+   "src": "T22"
+  },
+  "sonar_suite": {
+   "value": "Type 2016、162M（艦級配置）",
+   "src": "T22"
+  },
+  "ew_suite": {
+   "value": "誘餌發射器（艦級配置，1982 年型號未載）",
+   "src": "T22"
+  },
+  "namesake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "pennant": {
+   "value": "F88",
+   "src": "BRO"
+  },
+  "ordered": {
+   "value": "1974-02-08",
+   "src": "T22"
+  },
+  "laid_down": {
+   "value": "1975-02-07",
+   "src": "BRO"
+  },
+  "launched": {
+   "value": "1976-05-12",
+   "src": "BRO"
+  },
+  "commissioned": {
+   "value": "1979-05-04",
+   "src": "BRO"
+  },
+  "decommissioned": {
+   "value": "1995-03-31",
+   "src": "BRO"
+  },
+  "homeport": {
+   "value": "德文港",
+   "src": "BRO"
+  },
+  "fleet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "fate": {
+   "value": "1995-06-30 售予巴西，改名 Greenhalgh；2024 年作靶艦擊沉",
+   "src": "BRO"
+  },
+  "armament": {
+   "value": "六聯裝 Sea Wolf ×2；飛魚 ×4；40 mm ×2；20 mm ×2；雙聯裝魚雷管 ×2（Mk 46）",
+   "src": "BRO"
+  },
+  "aviation": {
+   "value": "山貓 HAS.2 ×1",
+   "src": "BRO"
+  },
+  "unit_cost": {
+   "value": "£6,860 萬（建造估價）",
+   "src": "T22"
+  }
+ },
  "facts": [],
- "kpi": [],
+ "kpi": [
+  [
+   "標準",
+   "4,500",
+   "噸",
+   "T22"
+  ],
+  [
+   "服役",
+   "1979-05-04",
+   "",
+   "BRO"
+  ],
+  [
+   "救起",
+   "170",
+   "人",
+   "BRO"
+  ]
+ ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "與考文垂號搭配：遠程 Sea Dart 沒打中的目標由 Sea Wolf 補上。",
+   "src": "BRO"
+  },
+  {
+   "text": "1979 年 Fastnet 帆船賽風災時擔任救援指揮艦。",
+   "src": "BRO"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-25",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "Sea Wolf 系統當機，重啟後又因考文垂號轉入射界而無法開火；事後救起考文垂號 170 人",
+   "src": "BRO"
+  }
+ ],
  "aliases": [
   "broadsword"
  ],
- "sources": {}
+ "sources": {
+  "BRO": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Broadsword (F88)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Broadsword_(F88)"
+  },
+  "T22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄，批次差異見所屬艦級"
 }

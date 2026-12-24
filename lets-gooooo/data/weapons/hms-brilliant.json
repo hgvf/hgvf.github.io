@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-brilliant",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,20 +11,217 @@
   "en": "HMS Brilliant (F90)"
  },
  "year": 1981,
- "maker": null,
+ "maker": "Yarrow，Glasgow",
  "countries": [
   "GB"
  ],
  "class": "type22",
- "summary": null,
- "specs": {},
- "facts": [],
- "kpi": [],
+ "summary": "22 型 Batch 1。福克蘭戰爭中以 Sea Wolf 護衛航艦與 42 型。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 4500,
+   "text": "Batch 1",
+   "src": "T22"
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Brilliant (F90)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "length_ship_m": {
+   "value": 131.2,
+   "src": "BRI"
+  },
+  "beam_m": {
+   "value": 14.8,
+   "src": "BRI"
+  },
+  "draft_m": {
+   "value": 6.1,
+   "src": "BRI"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "text": "最高 30；巡航 18",
+   "src": "BRI"
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "crew": {
+   "value": 222,
+   "src": "BRI"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "BRI"
+  },
+  "propulsion": {
+   "value": "COGOG 雙軸：Olympus TM3B ×2＋Tyne RM1C ×2",
+   "src": "BRI"
+  },
+  "power_shp": {
+   "value": 54600,
+   "text": "Olympus 54,600＋Tyne 9,700",
+   "src": "BRI"
+  },
+  "radar": {
+   "value": "Type 967／968；Type 1006 導航（艦級配置）",
+   "src": "T22"
+  },
+  "fire_control": {
+   "value": "Type 910 ×2（艦級配置）",
+   "src": "T22"
+  },
+  "sonar_suite": {
+   "value": "Type 2016、162M（艦級配置）",
+   "src": "T22"
+  },
+  "ew_suite": {
+   "value": "誘餌發射器（艦級配置，1982 年型號未載）",
+   "src": "T22"
+  },
+  "namesake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Brilliant (F90)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "pennant": {
+   "value": "F90",
+   "src": "BRI"
+  },
+  "ordered": {
+   "value": "1976-09-07",
+   "src": "T22"
+  },
+  "laid_down": {
+   "value": "1977-03-25",
+   "src": "BRI"
+  },
+  "launched": {
+   "value": "1978-12-15",
+   "src": "BRI"
+  },
+  "commissioned": {
+   "value": "1981-05-15",
+   "src": "BRI"
+  },
+  "decommissioned": {
+   "value": "1996",
+   "src": "BRI"
+  },
+  "homeport": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Brilliant (F90)",
+    "Wikipedia：Type 22 frigate"
+   ]
+  },
+  "fleet": {
+   "value": "第 2 巡防艦戰隊領艦（1987）",
+   "src": "BRI"
+  },
+  "fate": {
+   "value": "1996-08-31 售予巴西，改名 Dodsworth；2012 年拆解",
+   "src": "BRI"
+  },
+  "armament": {
+   "value": "六聯裝 Sea Wolf ×2；飛魚 ×4；40 mm ×2",
+   "src": "BRI"
+  },
+  "aviation": {
+   "value": "山貓 ×2，雙機庫",
+   "src": "BRI"
+  },
+  "unit_cost": {
+   "value": "£1.022 億（艦級條目；本艦條目作約 £1.1 億）",
+   "src": "T22"
+  }
+ },
+ "facts": [
+  [
+   "日期說法不一",
+   "內文另記 1976-02 下訂、1978-05 下水，與資料框及艦級表不同，本站採後者",
+   "BRI"
+  ]
+ ],
+ "kpi": [
+  [
+   "標準",
+   "4,500",
+   "噸",
+   "T22"
+  ],
+  [
+   "服役",
+   "1981-05-15",
+   "",
+   "BRI"
+  ],
+  [
+   "乘員",
+   "222",
+   "人",
+   "BRI"
+  ]
+ ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "專為反潛設計的護航艦：高航速、聲納與山貓直升機。",
+   "src": "BRI"
+  },
+  {
+   "text": "福克蘭戰爭中以 Sea Wolf 提供近程防空。",
+   "src": "BRI"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-12",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "Sea Wolf 首次實戰發射，擊落 3 架 A-4 天鷹",
+   "src": "BRI"
+  },
+  {
+   "date": "1982-05-21",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "聖卡洛斯灣外遭空襲，機砲輕微擊傷",
+   "src": "BRI"
+  }
+ ],
  "aliases": [
   "brilliant"
  ],
- "sources": {}
+ "sources": {
+  "BRI": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Brilliant (F90)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Brilliant_(F90)"
+  },
+  "T22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄，批次差異見所屬艦級"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-yarmouth",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,30 +10,424 @@
   "zh": "雅茅斯號 F101",
   "en": "HMS Yarmouth (Rothesay class)"
  },
- "year": null,
- "maker": null,
+ "year": 1960,
+ "maker": "John Brown & Company，Clydebank",
  "countries": [
   "GB"
  ],
- "summary": null,
- "specs": {},
- "facts": [
+ "summary": "羅斯西級巡防艦。福克蘭戰爭中擔任護航、反潛掩護與夜間對岸砲擊。",
+ "specs": {
+  "namesake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Yarmouth (F101)",
+    "Wikipedia：Rothesay-class frigate"
+   ]
+  },
+  "pennant": {
+   "value": "F101",
+   "src": "YAR"
+  },
+  "ordered": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Yarmouth (F101)",
+    "Wikipedia：Rothesay-class frigate"
+   ]
+  },
+  "laid_down": {
+   "value": "1957-11-29",
+   "src": "YAR"
+  },
+  "launched": {
+   "value": "1959-03-23",
+   "src": "YAR"
+  },
+  "commissioned": {
+   "value": "1960-03-26（內文另作 03-24）",
+   "src": "YAR"
+  },
+  "decommissioned": {
+   "value": "1986-04-30",
+   "src": "YAR"
+  },
+  "homeport": {
+   "value": "羅賽斯",
+   "src": "YAR"
+  },
+  "fleet": {
+   "value": "第 6、第 20 巡防艦戰隊領艦（1960 年代）",
+   "src": "YAR"
+  },
+  "fate": {
+   "value": "1987-06-16 作靶艦，被 HMS Manchester 擊沉",
+   "src": "YAR"
+  },
+  "displacement_std_t": {
+   "value": 2418,
+   "text": "改裝後 2,380 長噸",
+   "src": "ROT"
+  },
+  "displacement_full_t": {
+   "value": 2845,
+   "text": "2,800 長噸",
+   "src": "YAR"
+  },
+  "length_ship_m": {
+   "value": 113,
+   "text": "370 ft",
+   "src": "ROT"
+  },
+  "beam_m": {
+   "value": 12.5,
+   "text": "41 ft",
+   "src": "ROT"
+  },
+  "draft_m": {
+   "value": 5.3,
+   "text": "17.3 ft",
+   "src": "ROT"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "ROT"
+  },
+  "range_nm": {
+   "value": 5200,
+   "text": "12 節",
+   "src": "ROT"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Yarmouth (F101)",
+    "Wikipedia：Rothesay-class frigate"
+   ]
+  },
+  "crew": {
+   "value": 235,
+   "text": "改裝後",
+   "src": "ROT"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "YAR"
+  },
+  "propulsion": {
+   "value": "Y-100 蒸汽動力：Babcock & Wilcox 鍋爐 ×2、蒸汽輪機 ×2，雙軸",
+   "src": "ROT"
+  },
+  "power_shp": {
+   "value": 30000,
+   "src": "ROT"
+  },
+  "radar": {
+   "value": "Type 993 對海對空搜索；Type 978 導航",
+   "src": "ROT"
+  },
+  "fire_control": {
+   "value": "MRS-3（Type 903 雷達）",
+   "src": "YAR"
+  },
+  "sonar_suite": {
+   "value": "Type 177 搜索、162 目標識別、170 攻擊",
+   "src": "ROT"
+  },
+  "ew_suite": {
+   "value": "Corvus 干擾彈發射器",
+   "src": "YAR"
+  },
+  "armament": {
+   "value": "4.5 吋 Mk 6 雙聯裝 ×1；Seacat 四聯裝 ×1；Limbo 反潛迫擊砲 ×1；20 mm ×2",
+   "src": "YAR"
+  },
+  "aviation": {
+   "value": "Wasp HAS.1 ×1",
+   "src": "ROT"
+  },
+  "unit_cost": {
+   "value": "£350.5 萬（建造估價）",
+   "src": "ROT"
+  }
+ },
+ "facts": [],
+ "kpi": [
   [
-   "艦級",
-   "Rothesay 級，待查證",
-   "unverified"
+   "滿載",
+   "2,800",
+   "長噸",
+   "ROT"
+  ],
+  [
+   "服役",
+   "1960-03-26",
+   "",
+   "YAR"
+  ],
+  [
+   "乘員",
+   "235",
+   "人",
+   "ROT"
   ]
  ],
- "kpi": [],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "夜間對岸砲擊，白天駛回約 200 哩外的艦隊補給彈藥與燃油。",
+   "src": "YAR"
+  },
+  {
+   "text": "為登陸艦隊提供防空與反潛護航。",
+   "src": "YAR"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "謝菲爾德號起火時負責反潛掩護",
+   "src": "YAR"
+  },
+  {
+   "date": "1982-05-19",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "護送登陸艦隊進入聖卡洛斯灣",
+   "src": "YAR"
+  },
+  {
+   "date": "1982-05",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "與輝煌號追擊阿根廷近海船 Monsunen",
+   "src": "BRI"
+  }
+ ],
  "aliases": [
   "yarmouth",
   "rothesay"
  ],
- "sources": {},
- "todo": [
-  "所屬艦級待查"
- ]
+ "sources": {
+  "YAR": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Yarmouth (F101)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Yarmouth_(F101)"
+  },
+  "ROT": {
+   "type": "維基",
+   "title": "Wikipedia：Rothesay-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
+  },
+  "BRI": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Brilliant (F90)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Brilliant_(F90)"
+  }
+ },
+ "single": true,
+ "ships": [
+  {
+   "name": "HMS Yarmouth",
+   "zh": "雅茅斯號",
+   "pennant": "F101",
+   "builder": "John Brown and Co Ltd, Clydebank",
+   "laid_down": "1957-11-29",
+   "launched": "1959-03-23",
+   "commissioned": "1960-03-26",
+   "decommissioned": "1986-04",
+   "status": "target",
+   "note": "1987-06-16 作靶艦擊沉",
+   "country": "GB",
+   "id": "hms-yarmouth",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Rothesay",
+   "zh": "羅斯西號",
+   "pennant": "F107",
+   "builder": "Yarrow & Co Ltd, Glasgow",
+   "laid_down": "1956-11-06",
+   "launched": "1957-12-09",
+   "commissioned": "1960-04-23",
+   "decommissioned": "1988-03-30",
+   "status": "scrapped",
+   "note": "1988 年出售拆解",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Londonderry",
+   "zh": "倫敦德里號",
+   "pennant": "F108",
+   "builder": "JS White & Co Ltd, Cowes, Isle of Wight",
+   "laid_down": "1956-11-15",
+   "launched": "1958-05-20",
+   "commissioned": "1961-10-18",
+   "decommissioned": "1984-03-29",
+   "status": "target",
+   "note": "1989-06-15 作靶艦擊沉",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Rhyl",
+   "zh": "里爾號",
+   "pennant": "F129",
+   "builder": "HM Dockyard, Portsmouth",
+   "laid_down": "1958-01-29",
+   "launched": "1959-04-23",
+   "commissioned": "1960-10-31",
+   "decommissioned": "1982",
+   "status": "target",
+   "note": "1985-09 作靶艦擊沉",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Plymouth",
+   "zh": "普利茅斯號",
+   "pennant": "F126",
+   "builder": "HM Dockyard, Devonport",
+   "laid_down": "1958-07-01",
+   "launched": "1959-07-20",
+   "commissioned": "1961-05-11",
+   "decommissioned": "1988-04-28",
+   "status": "scrapped",
+   "note": "曾為博物館艦，2014-10 於土耳其拆解",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Berwick",
+   "zh": "伯威克號",
+   "pennant": "F115",
+   "builder": "Harland & Wolff Ltd, Belfast",
+   "laid_down": "1958-06-16",
+   "launched": "1959-12-15",
+   "commissioned": "1961-06-01",
+   "decommissioned": "1985",
+   "status": "target",
+   "note": "1986-09 作靶艦擊沉",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Falmouth",
+   "zh": "法爾茅斯號",
+   "pennant": "F113",
+   "builder": "Swan, Hunter & Wigham Richardson Ltd, Wallsend-on-Tyne",
+   "laid_down": "1957-11-23",
+   "launched": "1959-12-15",
+   "commissioned": "1961-07-25",
+   "decommissioned": "1980-07",
+   "status": "scrapped",
+   "note": "1982 年短暫復役，1989 年出售拆解",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Lowestoft",
+   "zh": "洛斯托夫特號",
+   "pennant": "F103",
+   "builder": "Alexander Stephens and Sons Ltd, Linthouse, Glasgow",
+   "laid_down": "1958-06-09",
+   "launched": "1960-06-23",
+   "commissioned": "1961-09-26",
+   "decommissioned": "1985",
+   "status": "target",
+   "note": "1986-06-16 作靶艦擊沉",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMS Brighton",
+   "zh": "布萊頓號",
+   "pennant": "F106",
+   "builder": "Yarrow & Co Ltd, Glasgow",
+   "laid_down": "1957-07-23",
+   "launched": "1959-10-30",
+   "commissioned": "1961-09-28",
+   "decommissioned": "1981-11",
+   "status": "scrapped",
+   "note": "1985-09-16 出售拆解",
+   "country": "GB",
+   "src": "ROT"
+  },
+  {
+   "name": "HMNZS Otago",
+   "zh": "奧塔哥號",
+   "pennant": "F111",
+   "builder": "JI Thornycroft Ltd, Southampton",
+   "ordered": "1956-02",
+   "laid_down": "1957-09-05",
+   "launched": "1958-12-11",
+   "commissioned": "1960-06-22",
+   "decommissioned": "1983",
+   "status": "scrapped",
+   "note": "1987 年拆解",
+   "country": "NZ",
+   "src": "ROT"
+  },
+  {
+   "name": "HMNZS Taranaki",
+   "zh": "塔拉納基號",
+   "pennant": "F148",
+   "builder": "JS White & Co Ltd, Cowes, Isle of Wight",
+   "laid_down": "1958-06-27",
+   "launched": "1959-08-19",
+   "commissioned": "1961-03-28",
+   "decommissioned": "1982",
+   "status": "scrapped",
+   "note": "1988 年拆解",
+   "country": "NZ",
+   "src": "ROT"
+  },
+  {
+   "name": "SAS President Kruger",
+   "zh": "克魯格總統號",
+   "pennant": "F150",
+   "builder": "Yarrow & Co Ltd, Glasgow",
+   "laid_down": "1960-04-06",
+   "launched": "1960-10-21",
+   "commissioned": "1962-10-01",
+   "decommissioned": "1982-02-18",
+   "status": "lost",
+   "note": "與補給艦 Tafelberg 相撞沉沒",
+   "country": "ZA",
+   "src": "ROT"
+  },
+  {
+   "name": "SAS President Steyn",
+   "zh": "史坦總統號",
+   "pennant": "F147",
+   "builder": "Alex Stephen & Sons Ltd, Linthouse, Glasgow",
+   "laid_down": "1960-05-20",
+   "launched": "1961-11-23",
+   "commissioned": "1963-04-26",
+   "decommissioned": "1984",
+   "status": "scrapped",
+   "note": "1990 年出售拆解",
+   "country": "ZA",
+   "src": "ROT"
+  },
+  {
+   "name": "SAS President Pretorius",
+   "zh": "比勒陀利烏斯總統號",
+   "pennant": "F145",
+   "builder": "Yarrow & Co Ltd, Glasgow",
+   "laid_down": "1960-11-21",
+   "launched": "1962-09-28",
+   "commissioned": "1964-03-04",
+   "decommissioned": "1985",
+   "status": "scrapped",
+   "note": "1990 年出售拆解",
+   "country": "ZA",
+   "src": "ROT"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_title": "羅斯西級全部艦艇",
+ "variants_note": "單艦紀錄；1960 年代後期改裝，加裝機庫、Seacat 與 MRS-3"
 }

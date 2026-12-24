@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "county-class",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,65 +10,305 @@
   "zh": "郡級驅逐艦",
   "en": "County class"
  },
- "year": null,
- "maker": null,
+ "year": 1962,
+ "maker": "Cammell Laird、John Brown、Harland & Wolff、Swan Hunter、Fairfields、Vickers-Armstrongs、Upper Clyde",
  "countries": [
-  "GB"
+  "GB",
+  "CL",
+  "PK"
  ],
- "summary": null,
+ "summary": "英國第一批飛彈驅逐艦，為搭載 Seaslug 防空飛彈而設計。",
  "specs": {
   "displacement_full_t": {
-   "value": 6200,
-   "src": "FCO"
+   "value": 6909,
+   "text": "6,800 長噸",
+   "src": "GMG"
   },
   "length_ship_m": {
-   "value": 160,
-   "src": "FCO"
+   "value": 158,
+   "text": "520 ft",
+   "src": "CTY"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "FCO"
+   "src": "CTY"
   },
   "crew": {
    "value": 471,
-   "src": "FCO"
+   "text": "軍官 33＋士兵 438",
+   "src": "CTY"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：County-class destroyer",
+    "Wikipedia：HMS Glamorgan"
+   ]
+  },
+  "beam_m": {
+   "value": 16.5,
+   "text": "54 ft",
+   "src": "CTY"
+  },
+  "draft_m": {
+   "value": 6.4,
+   "text": "21 ft",
+   "src": "CTY"
+  },
+  "range_nm": {
+   "value": 3500,
+   "src": "CTY"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：County-class destroyer",
+    "Wikipedia：HMS Glamorgan"
+   ]
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "CTY"
+  },
+  "propulsion": {
+   "value": "COSAG 雙軸：Babcock & Wilcox 鍋爐 ×2 與蒸汽輪機＋Metrovick G6 燃氣渦輪 ×4",
+   "src": "CTY"
+  },
+  "power_shp": {
+   "value": 60000,
+   "text": "蒸汽 30,000＋燃氣 30,000",
+   "src": "CTY"
+  },
+  "radar": {
+   "value": "Type 965 對空搜索、Type 278 測高、Type 992Q 搜索、Type 978 導航（Glamorgan 的配置）",
+   "src": "GMG"
+  },
+  "fire_control": {
+   "value": "Type 901（Seaslug）、Type 903／MRS-3（火砲）",
+   "src": "GMG"
+  },
+  "sonar_suite": {
+   "value": "Type 184（Glamorgan 的配置）",
+   "src": "GMG"
+  },
+  "ew_suite": {
+   "value": "主桅裝 ECM、前桅裝 ESM 天線陣（型號未載）",
+   "src": "GMG"
+  },
+  "armament": {
+   "value": "Seaslug 雙臂發射架 ×1（備彈 24）；4.5 吋 Mk 6 雙聯裝 ×2；Seacat GWS-22 ×2；20 mm 機砲 ×2；三聯裝魚雷管 ×2。Batch 2 後以 MM38 飛魚 ×4 換掉 B 砲塔",
+   "src": "CTY"
+  },
+  "aviation": {
+   "value": "Wessex HAS Mk 3 ×1",
+   "src": "CTY"
+  },
+  "built_count": {
+   "value": 8,
+   "text": "另取消 2 艘",
+   "src": "CTY"
+  },
+  "unit_cost": {
+   "value": "£1,262.5 萬（Hampshire）至 £1,690 萬（Norfolk），均為建造估價",
+   "src": "CTY"
   }
  },
- "facts": [
-  [
-   "直升機",
-   "Wessex HAS.3 ×1",
-   "FCO"
-  ]
- ],
+ "facts": [],
  "kpi": [
   [
-   "排水量",
-   "6,200",
-   "t",
-   "FCO"
+   "滿載",
+   "6,800",
+   "長噸",
+   "GMG"
+  ],
+  [
+   "建造",
+   "8",
+   "艘",
+   "CTY"
   ],
   [
    "乘員",
    "471",
    "人",
-   "FCO"
-  ],
-  [
-   "航速",
-   "30",
-   "節",
-   "FCO"
+   "CTY"
   ]
  ],
- "variants": [],
- "usage": [],
- "combat": [],
+ "variants": [
+  {
+   "name": "Batch 1",
+   "year": 1962,
+   "note": "4 艘，Seaslug Mk 1",
+   "src": "CTY"
+  },
+  {
+   "name": "Batch 2",
+   "year": 1966,
+   "note": "4 艘，Seaslug Mk 2 與雙層 Type 965 天線；全數轉售智利",
+   "src": "CTY"
+  }
+ ],
+ "usage": [
+  {
+   "text": "以 Seaslug 提供艦隊區域防空；1982 年多用於對岸砲擊。",
+   "src": "CTY"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "HMS Antrim",
+   "result": "在聖卡洛斯與東福克蘭發射約 400 發 4.5 吋砲彈",
+   "src": "CTY"
+  },
+  {
+   "date": "1982-06-12",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "HMS Glamorgan",
+   "result": "被岸射 MM38 飛魚命中，未沉",
+   "src": "GMG"
+  }
+ ],
  "sources": {
-  "FCO": {
+  "CTY": {
    "type": "維基",
    "title": "Wikipedia：County-class destroyer",
    "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "GMG": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Glamorgan",
+   "url": "https://en.wikipedia.org/wiki/HMS_Glamorgan"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "HMS Devonshire",
+   "zh": "德文郡號",
+   "pennant": "D02",
+   "batch": "1",
+   "builder": "Cammell Laird, Birkenhead",
+   "ordered": "1956-01-24",
+   "laid_down": "1959-03-09",
+   "launched": "1960-06-10",
+   "commissioned": "1962-11-15",
+   "status": "target",
+   "note": "1984-07-17 作靶艦擊沉",
+   "country": "GB",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS Hampshire",
+   "zh": "漢普郡號",
+   "pennant": "D06",
+   "batch": "1",
+   "builder": "John Brown & Company, Clydebank",
+   "ordered": "1956-01-27",
+   "laid_down": "1959-03-26",
+   "launched": "1961-03-16",
+   "commissioned": "1963-03-15",
+   "status": "scrapped",
+   "note": "1979 年拆解",
+   "country": "GB",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS Kent",
+   "zh": "肯特號",
+   "pennant": "D12",
+   "batch": "1",
+   "builder": "Harland & Wolff, Belfast",
+   "ordered": "1957-02-06",
+   "laid_down": "1960-03-01",
+   "launched": "1961-09-27",
+   "commissioned": "1963-08-15",
+   "status": "scrapped",
+   "note": "1998 年拆解",
+   "country": "GB",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS London",
+   "zh": "倫敦號",
+   "pennant": "D16",
+   "batch": "1",
+   "builder": "Swan Hunter, Wallsend-on-Tyne",
+   "ordered": "1957-02-06",
+   "laid_down": "1960-02-26",
+   "launched": "1961-12-07",
+   "commissioned": "1963-11-14",
+   "status": "transferred",
+   "note": "1982-03 售予巴基斯坦，改名 Babur",
+   "to": "PK",
+   "country": "GB",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS Fife",
+   "zh": "法夫號",
+   "pennant": "D20",
+   "batch": "2",
+   "builder": "Fairfields, Glasgow",
+   "ordered": "1961-09-26",
+   "laid_down": "1962-06-01",
+   "launched": "1964-07-09",
+   "commissioned": "1966-06-21",
+   "status": "transferred",
+   "note": "1987-08 售予智利，改名 Blanco Encalada",
+   "to": "CL",
+   "country": "GB",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS Glamorgan",
+   "zh": "格拉摩根號",
+   "pennant": "D19",
+   "batch": "2",
+   "builder": "Vickers Shipbuilding, Newcastle",
+   "ordered": "1961-09-26",
+   "laid_down": "1962-09-13",
+   "launched": "1964-07-09",
+   "commissioned": "1966-10-11",
+   "status": "transferred",
+   "note": "1986-09 售予智利，改名 Almirante Latorre；2005-04-11 拖往拆解途中沉沒",
+   "to": "CL",
+   "country": "GB",
+   "id": "hms-glamorgan",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS Norfolk",
+   "zh": "諾福克號",
+   "pennant": "D21",
+   "batch": "2",
+   "builder": "Swan Hunter",
+   "ordered": "1965-01-05",
+   "laid_down": "1966-03-15",
+   "launched": "1967-11-16",
+   "commissioned": "1970-03-07",
+   "status": "transferred",
+   "note": "1982-04 售予智利，改名 Capitán Prat",
+   "to": "CL",
+   "country": "GB",
+   "src": "CTY"
+  },
+  {
+   "name": "HMS Antrim",
+   "zh": "安特里姆號",
+   "pennant": "D18",
+   "batch": "2",
+   "builder": "Upper Clyde Shipbuilders, Govan",
+   "ordered": "1965-01-05",
+   "laid_down": "1966-01-20",
+   "launched": "1967-10-19",
+   "commissioned": "1970-07-14",
+   "status": "transferred",
+   "note": "1984-06 售予智利，改名 Almirante Cochrane",
+   "to": "CL",
+   "country": "GB",
+   "src": "CTY"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

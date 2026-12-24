@@ -332,5 +332,20 @@ body.noscroll{overflow:hidden}
 .toburke{position:absolute;right:10px;top:8px;border:1px solid var(--line);background:#fffaf3;border-radius:10px;min-height:36px;padding:0 12px;font-size:13px;font-weight:600;z-index:1}
 .sib{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}.sib button{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:8px 10px;text-align:left;display:grid;gap:3px;align-content:start;--ink:#4f3a2a;--card:#fffaf3;--card2:#efe4d3;--b:#2c4f7c;--a:#b8562a}.sib button:hover{border-color:var(--acc)}
 .sib .sp{height:52px;display:grid;place-items:center}.sib .sp svg,.sib .sp img{width:100%;height:52px;object-fit:contain}.sib .sp svg.big{width:36px;height:36px;fill:none;stroke:var(--acc);stroke-width:1.6}.sib .shp path{fill:#efe4d3;stroke:#4f3a2a;stroke-width:1.6}.sib b{font-size:14px;line-height:1.3}.sib small{color:var(--mut);font-size:12px}
-#own .box h2{font-size:16px}.gauges:empty{display:none}#own .gauges{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}.stat .vv{padding-left:10px}
+#sibs .box h2{font-size:16px}.gauges:empty{display:none}#own .gauges{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}.stat .vv{padding-left:10px}
 .sec>h4 .chev{order:2}
+/* 規格表 and 逐艦名冊 */
+.main{grid-template-rows:auto 1fr;row-gap:0}#panel{grid-row:1/3;grid-column:2}#more{grid-column:1}@media(max-width:1000px){.main{row-gap:14px}#panel{grid-row:auto;grid-column:1}}
+#rec .box{margin-top:10px}#rec h2{font-size:18px;color:var(--ink);font-weight:700;margin:0 0 12px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px}#rec h2 small{font-size:13px;font-weight:400;color:var(--mut)}
+.sgrid{columns:2 340px;column-gap:28px}.sg{break-inside:avoid;margin-bottom:16px}.sg h3{font-size:14px;color:#9a4419;padding-bottom:6px;border-bottom:1.5px solid #b8562a55}
+.sg dl{margin:0}.sg dl>div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:7px 0;border-bottom:1px solid #dcc8b099}.sg dl>div:last-child{border-bottom:0}
+.sg dt{color:var(--mut);font-size:13.5px}.sg dd{margin:0;overflow-wrap:anywhere}.sg dd small{display:block;color:var(--mut);font-size:13px}.sg dd.no{color:var(--mut)}.sg dd.no small{display:inline;margin-left:8px;font-size:12.5px}
+.rf{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.rf button{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 11px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:13.5px}.rf button b{color:var(--mut);font-weight:600}.rf button[aria-pressed=true]{background:#4f3a2a;border-color:#4f3a2a;color:#fff8f0}.rf button[aria-pressed=true] b{color:#f0d9bd}
+.dot{width:9px;height:9px;border-radius:50%;background:#a08c7a;display:inline-block;flex:none}.dot.ok{background:#3f7a5c}.dot.wip{background:#c98a1e}.dot.mv{background:#3f6585}.dot.hit{background:#b8281c}
+.rt{overflow:auto;max-height:620px;border:1px solid var(--line);border-radius:12px;background:#fffaf3}.rt table{border-collapse:separate;border-spacing:0;width:100%;font-size:13.5px}
+.rt th,.rt td{padding:8px 12px;text-align:left;vertical-align:top;border-bottom:1px solid #dcc8b080;white-space:nowrap}.rt thead th{position:sticky;top:0;z-index:2;background:#efe3d2;font-size:12.5px;font-weight:600;color:var(--mut)}
+.rt th:first-child{position:sticky;left:0;z-index:1;background:#fffaf3;box-shadow:1px 0 0 var(--line)}.rt thead th:first-child{z-index:3;background:#efe3d2}
+.rt .nm{display:flex;gap:9px;align-items:flex-start}.rt .nm .flag{margin-top:3px;flex:none}.rt .nm b{display:block;font-size:14px}.rt .nm small{color:var(--mut);font-weight:400;font-size:12.5px}.rt .nm button{border:0;background:none;padding:0;text-align:left}.rt .nm button b{color:#9a4419;text-decoration:underline;text-underline-offset:3px}
+.rt td.c-note{white-space:normal;min-width:260px}.rt td.c-builder,.rt td.c-fleet,.rt td.c-homeport{white-space:normal;min-width:150px}.rt .stt{display:inline-flex;align-items:center;gap:6px}.rt .to{display:block;color:var(--mut);margin-top:2px}.rt .dash{color:#b7a48f}.rt tr.me th,.rt tr.me td{background:#f8e3cf}
+#rec .none{margin:0;color:var(--mut)}
+@media (max-width:640px){.rt th,.rt td{padding:8px 9px}.rt th:first-child{max-width:172px;white-space:normal}.sg dl>div{grid-template-columns:92px minmax(0,1fr)}}

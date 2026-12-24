@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type22",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,59 +11,174 @@
   "en": "Type 22 (Broadsword class)"
  },
  "year": 1979,
- "maker": null,
+ "maker": "Yarrow、Cammell Laird、Swan Hunter",
  "countries": [
-  "GB"
+  "GB",
+  "BR",
+  "RO",
+  "CL"
  ],
- "summary": null,
+ "summary": "原為反潛設計的英國巡防艦，以 Sea Wolf 近程飛彈自衛；後兩批加長並加裝拖曳聲納。",
  "specs": {
   "displacement_full_t": {
-   "value": 4400,
-   "src": "F22"
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 22 frigate",
+    "Wikipedia：HMS Brilliant (F90)"
+   ]
   },
   "length_ship_m": {
    "value": 131.2,
-   "src": "F22"
+   "text": "Batch 1：131.2；Batch 2：146.5；Batch 3：148.1",
+   "src": "T22"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "F22"
+   "text": "最高 30；巡航 18",
+   "src": "T22"
   },
   "crew": {
    "value": 222,
-   "src": "F22"
+   "text": "Batch 1：222；Batch 2：273；Batch 3：250",
+   "src": "T22"
+  },
+  "displacement_std_t": {
+   "value": 4500,
+   "text": "Batch 1：4,500；Batch 2：4,800；Batch 3：5,300",
+   "src": "T22"
+  },
+  "beam_m": {
+   "value": 14.8,
+   "src": "T22"
+  },
+  "draft_m": {
+   "value": 6.1,
+   "text": "Batch 1：6.1；Batch 2／3：6.4",
+   "src": "T22"
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 22 frigate",
+    "Wikipedia：HMS Broadsword (F88)"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 22 frigate",
+    "Wikipedia：HMS Broadsword (F88)"
+   ]
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "T22"
+  },
+  "propulsion": {
+   "value": "Batch 1：COGOG 雙軸，Olympus TM3B ×2＋Tyne RM1C ×2；後期改 Spey SM1A ×2＋Tyne RM3C ×2",
+   "src": "T22"
+  },
+  "power_shp": {
+   "value": 54000,
+   "text": "Olympus 54,000＋Tyne 9,700；Spey 型 37,400＋9,700",
+   "src": "T22"
+  },
+  "radar": {
+   "value": "Type 967／968 對空與對海搜索；Type 1006／1007 導航",
+   "src": "T22"
+  },
+  "fire_control": {
+   "value": "Type 910 或 911 射控雷達 ×2",
+   "src": "T22"
+  },
+  "sonar_suite": {
+   "value": "Type 2016（Batch 1／2）或 2050（Batch 3）；Type 2031Z 拖曳陣列（Batch 2／3）；Type 162M",
+   "src": "T22"
+  },
+  "ew_suite": {
+   "value": "NATO Seagnat 誘餌發射器",
+   "src": "T22"
+  },
+  "armament": {
+   "value": "六聯裝 Sea Wolf ×2；MM38 飛魚 ×4；STWS-2 三聯裝魚雷管 ×2；40 mm 機砲 ×2。Batch 3 改為魚叉 ×8、4.5 吋 Mk 8 ×1、守門員 ×1",
+   "src": "T22"
+  },
+  "aviation": {
+   "value": "山貓 ×1–2；Brave 起可容納 Sea King 或 Merlin",
+   "src": "T22"
+  },
+  "built_count": {
+   "value": 14,
+   "src": "T22"
+  },
+  "unit_cost": {
+   "value": "£6,860 萬（Broadsword）至 £1.753 億（Chatham），均為建造估價",
+   "src": "T22"
   }
  },
- "facts": [
-  [
-   "造船廠",
-   "Yarrow，Glasgow",
-   "F22"
-  ]
- ],
+ "facts": [],
  "kpi": [
   [
-   "排水量",
-   "4,400",
-   "t",
-   "F22"
+   "標準",
+   "4,500",
+   "噸",
+   "T22"
   ],
   [
-   "Sea Wolf",
-   "2",
-   "組",
-   "F22"
+   "建造",
+   "14",
+   "艘",
+   "T22"
   ],
   [
    "乘員",
    "222",
    "人",
-   "F22"
+   "T22"
   ]
  ],
- "variants": [],
- "usage": [],
- "combat": [],
+ "variants": [
+  {
+   "name": "Batch 1",
+   "year": 1979,
+   "note": "4 艘，全數售予巴西",
+   "src": "T22"
+  },
+  {
+   "name": "Batch 2",
+   "year": 1983,
+   "note": "6 艘，加長並裝拖曳聲納；2 艘轉羅馬尼亞、1 艘轉智利",
+   "src": "T22"
+  },
+  {
+   "name": "Batch 3",
+   "year": 1988,
+   "note": "4 艘，加裝 4.5 吋砲、魚叉與守門員",
+   "src": "T22"
+  }
+ ],
+ "usage": [
+  {
+   "text": "反潛護航，並以 Sea Wolf 保護鄰近艦艇。",
+   "src": "T22"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-12",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "HMS Brilliant",
+   "result": "Sea Wolf 首次實戰，擊落 3 架 A-4 天鷹",
+   "src": "BRI"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "HMS Broadsword",
+   "result": "與考文垂號搭配，Sea Wolf 未能開火",
+   "src": "BRO"
+  }
+ ],
  "suppliers": [
   [
    "造船",
@@ -76,6 +191,257 @@
    "type": "維基",
    "title": "Wikipedia：Type 22 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  },
+  "T22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  },
+  "BRI": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Brilliant (F90)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Brilliant_(F90)"
+  },
+  "BRO": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Broadsword (F88)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Broadsword_(F88)"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "HMS Broadsword",
+   "zh": "闊劍號",
+   "pennant": "F88",
+   "batch": "1",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1974-02-08",
+   "laid_down": "1975-02-07",
+   "launched": "1976-05-12",
+   "commissioned": "1979-05-04",
+   "decommissioned": "1995-06-30",
+   "status": "target",
+   "note": "巴西 Greenhalgh（F46），2021-08-10 除役，2024 年作靶艦擊沉",
+   "to": "BR",
+   "country": "GB",
+   "id": "hms-broadsword",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Battleaxe",
+   "zh": "戰斧號",
+   "pennant": "F89",
+   "batch": "1",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1975-09-05",
+   "laid_down": "1976-02-04",
+   "launched": "1977-05-18",
+   "commissioned": "1980-03-28",
+   "decommissioned": "1997-04-30",
+   "status": "transferred",
+   "note": "巴西 Rademaker（F49），服役中",
+   "to": "BR",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Brilliant",
+   "zh": "輝煌號",
+   "pennant": "F90",
+   "batch": "1",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1976-09-07",
+   "laid_down": "1977-03-25",
+   "launched": "1978-12-15",
+   "commissioned": "1981-05-15",
+   "decommissioned": "1996-08-30",
+   "status": "scrapped",
+   "note": "巴西 Dodsworth（F47），2012 年拆解",
+   "to": "BR",
+   "country": "GB",
+   "id": "hms-brilliant",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Brazen",
+   "zh": "無恥號",
+   "pennant": "F91",
+   "batch": "1",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1977-10-21",
+   "laid_down": "1978-08-18",
+   "launched": "1980-03-04",
+   "commissioned": "1982-07-02",
+   "decommissioned": "1996-08-30",
+   "status": "target",
+   "note": "巴西 Bosísio（F48），2015-09 退役後作靶艦擊沉",
+   "to": "BR",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Boxer",
+   "zh": "拳師號",
+   "pennant": "F92",
+   "batch": "2",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1979-04-25",
+   "laid_down": "1979-11-01",
+   "launched": "1981-06-17",
+   "commissioned": "1983-12-22",
+   "decommissioned": "1999-08-04",
+   "status": "target",
+   "note": "2004 年作靶艦擊沉",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Beaver",
+   "zh": "海狸號",
+   "pennant": "F93",
+   "batch": "2",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1979-04-25",
+   "laid_down": "1980-06-20",
+   "launched": "1982-05-08",
+   "commissioned": "1984-12-13",
+   "decommissioned": "1999-05-01",
+   "status": "scrapped",
+   "note": "2001 年拆解",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Brave",
+   "zh": "勇敢號",
+   "pennant": "F94",
+   "batch": "2",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1981-08-27",
+   "laid_down": "1982-05-24",
+   "launched": "1983-11-19",
+   "commissioned": "1986-07-04",
+   "decommissioned": "1999-03-23",
+   "status": "target",
+   "note": "2004-08 作靶艦擊沉",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS London",
+   "zh": "倫敦號",
+   "pennant": "F95",
+   "batch": "2",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1982-02-23",
+   "laid_down": "1983-02-07",
+   "launched": "1984-10-27",
+   "commissioned": "1987-06-05",
+   "decommissioned": "1999-01-14",
+   "status": "transferred",
+   "note": "羅馬尼亞 Regina Maria（F222），服役中",
+   "to": "RO",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Sheffield",
+   "zh": "謝菲爾德號",
+   "pennant": "F96",
+   "batch": "2",
+   "builder": "Swan Hunter, Wallsend",
+   "ordered": "1982-07-02",
+   "laid_down": "1984-03-29",
+   "launched": "1986-03-26",
+   "commissioned": "1988-07-26",
+   "decommissioned": "2002-11-15",
+   "status": "transferred",
+   "note": "智利 Almirante Williams（FF-19），服役中",
+   "to": "CL",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Coventry",
+   "zh": "考文垂號",
+   "pennant": "F98",
+   "batch": "2",
+   "builder": "Swan Hunter, Wallsend",
+   "ordered": "1982-12-14",
+   "laid_down": "1984-03-29",
+   "launched": "1986-04-08",
+   "commissioned": "1988-10-14",
+   "decommissioned": "2001-12",
+   "status": "transferred",
+   "note": "羅馬尼亞 Regele Ferdinand（F221），服役中",
+   "to": "RO",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Cornwall",
+   "zh": "康瓦爾號",
+   "pennant": "F99",
+   "batch": "3",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1982-12-14",
+   "laid_down": "1983-09-19",
+   "launched": "1985-10-14",
+   "commissioned": "1988-04-23",
+   "decommissioned": "2011-06-30",
+   "status": "scrapped",
+   "note": "2013 年拆解",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Cumberland",
+   "zh": "坎伯蘭號",
+   "pennant": "F85",
+   "batch": "3",
+   "builder": "Yarrow, Glasgow",
+   "ordered": "1984-10-27",
+   "laid_down": "1984-10-12",
+   "launched": "1986-06-21",
+   "commissioned": "1989-06-10",
+   "decommissioned": "2011-06-23",
+   "status": "scrapped",
+   "note": "已拆解",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Campbeltown",
+   "zh": "坎貝爾敦號",
+   "pennant": "F86",
+   "batch": "3",
+   "builder": "Cammell Laird, Birkenhead",
+   "ordered": "1985-01",
+   "laid_down": "1985-12-04",
+   "launched": "1987-10-07",
+   "commissioned": "1989-05-27",
+   "decommissioned": "2011-04",
+   "status": "scrapped",
+   "note": "2013 年拆解",
+   "country": "GB",
+   "src": "T22"
+  },
+  {
+   "name": "HMS Chatham",
+   "zh": "查塔姆號",
+   "pennant": "F87",
+   "batch": "3",
+   "builder": "Swan Hunter, Wallsend",
+   "ordered": "1985-01-28",
+   "laid_down": "1986-05-12",
+   "launched": "1988-01-20",
+   "commissioned": "1990-05-04",
+   "decommissioned": "2011-02-09",
+   "status": "scrapped",
+   "note": "已拆解",
+   "country": "GB",
+   "src": "T22"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

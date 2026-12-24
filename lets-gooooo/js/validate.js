@@ -17,8 +17,10 @@ const noHtml = (rec, errors) => walk(rec, '', (v, p) => {
 });
 
 /** Required spec fields of a category, as [{key,label,unit,type,hint}]. */
-export function weaponFields(spec, category) {
-  return (spec.categories[category]?.fields || [])
+export function weaponFields(spec, category, single) {
+  const c = spec.categories[category] || {}, base = c.fields || [];
+  // one named ship (single: true) needs its career instead of a build count
+  return (single ? [...(c.single_add || []), ...base.filter(k => !(c.single_omit || []).includes(k))] : base)
     .map(key => ({ key, ...spec.fields[key] })).filter(f => !f.optional);
 }
 
@@ -81,7 +83,7 @@ export function validateWeapon(r, spec, { known } = {}) {
     if (f.type === 'number' ? !num(c.value) : !str(c.value)) errors.push(`specs.${k}（${f.label}）：value 要是${f.type === 'number' ? '數字，範圍寫進 text' : '文字'}`);
     checkSrc(c.src, `specs.${k}（${f.label}）`);
   }
-  for (const f of weaponFields(spec, r.category)) need(isObj(specs[f.key]) && 'value' in specs[f.key], `specs.${f.key}`, f.label);
+  for (const f of weaponFields(spec, r.category, r.single)) need(isObj(specs[f.key]) && 'value' in specs[f.key], `specs.${f.key}`, f.label);
 
   const rows = (key, fn) => { if (r[key] == null) return; if (!Array.isArray(r[key])) errors.push(`${key} 要是陣列`); else r[key].forEach((x, i) => fn(x, `${key}[${i}]`)); };
   rows('variants', (v, p) => { if (!str(v?.name) || !num(v?.year)) errors.push(`${p} 需要 name 與 year（數字）`); else checkSrc(v.src, p); });
@@ -92,6 +94,15 @@ export function validateWeapon(r, spec, { known } = {}) {
   for (const key of ['mounted_on', 'fired_by', 'loadout']) rows(key, (v, p) => {
     if (!ID.test(v?.id || '')) errors.push(`${p}.id 要是資料庫裡的 id`);
     else { checkSrc(v.src, p); if (known && !known.has(v.id)) warnings.push(`${p}：「${v.id}」還不在資料庫，頁面會先略過這個連結`); }
+  });
+  if (r.single && !cat.single_add) errors.push('single 只用在艦艇');
+  if (cat.roster && !r.single) need(Array.isArray(r.ships) && r.ships.length > 0, 'ships', '逐艦名冊');
+  if (r.ships?.length && !/^\d{4}-\d{2}/.test(r.ships_asof || '')) errors.push('ships_asof 要填名冊的查核日期，例如 "2026-12"');
+  rows('ships', (v, p) => {
+    if (!str(v?.name) || !/^[A-Z]{2}$/.test(v.country || '')) errors.push(`${p} 需要 name 與 country（ISO 兩碼）`);
+    if (!spec.ship_status[v?.status]) errors.push(`${p}.status 只能是 ${Object.keys(spec.ship_status).join('、')}`);
+    for (const k of ['ordered', 'laid_down', 'launched', 'commissioned', 'decommissioned']) if (v?.[k] != null && !/^\d{4}(-\d{2}){0,2}$/.test(v[k])) errors.push(`${p}.${k} 要寫成 YYYY、YYYY-MM 或 YYYY-MM-DD`);
+    checkSrc(v?.src, p);
   });
   if (r.sim != null) for (const k of ['v', 'alt', 'ta', 'g', 'rmin', 'gd', 'minAlt']) {
     const c = r.sim[k]; if (c != null && k !== 'gd' && !(Array.isArray(c) && num(c[0]))) errors.push(`sim.${k} 要寫成 [數字, 出處]`);

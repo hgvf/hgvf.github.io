@@ -192,7 +192,7 @@ function render(){
  if(e.cc&&e.cc.length)h+='<div class="sec"><h4>使用國 '+e.cc.length+'</h4><div class="ccs">'+e.cc.map(c=>'<span class="ccf">'+flag(c,16)+'<span>'+esc(CC[c]||c)+'</span></span>').join('')+'</div></div>';
  const rows=[...(e.kpi||[]).map(k=>[k[0],k[1]+' '+k[2],k[3]]),...(e.st||[]).map(s=>[s[0],fmt(s[1])+' '+s[2],s[3]]),...(e.facts||[])];
  const used=[...new Set(rows.map(r=>r[2]).concat((e.vars||[]).map(v=>v[3]),(e.on||[]).map(o=>o[2])))].filter(k=>SRC[k]&&SRC[k][2]);
- if(rows.length)h+='<details><summary>全部參數與出處</summary><table>'+rows.map(r=>'<tr><td>'+esc(r[0])+'</td><td>'+esc(r[1])+tag(r[2])+'</td></tr>').join('')+'</table><ul style="padding-left:18px;font-size:12px;color:var(--mut)">'+used.map(k=>'<li><a href="'+SRC[k][2]+'" style="color:var(--mut)">'+esc(SRC[k][1])+'</a></li>').join('')+'</ul></details>';
+ if(used.length)h+='<details><summary>出處 '+used.length+'</summary><ul style="padding-left:18px;font-size:13px;color:var(--mut)">'+used.map(k=>'<li><a href="'+SRC[k][2]+'" style="color:var(--mut)">'+esc(SRC[k][1])+'</a></li>').join('')+'</ul></details>';
  h+='</div>';
  P.innerHTML=h;fold(P);if(PROF[cur])profPlay(cur);
  requestAnimationFrame(()=>requestAnimationFrame(()=>{P.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');P.querySelectorAll('.pc').forEach(f=>f.style.left=f.dataset.w+'%')}));
@@ -219,15 +219,15 @@ function picture(id,big){
  return ['<svg viewBox="0 0 400 '+H+'" role="img" aria-label="'+esc(e.zh)+'">'+shapeSvg(id,L,m.D,20,e.t==='mun'?45:e.cat==='aircraft'?82:e.cat==='heli'?60:62,sc)+'</svg>',m.L&&(m.D||e.t!=='mun')?'通用外型 · 依長度比例':'通用外型'];
 }
 function stage(){
+ const e0=E[cur],g=GRP[e0.cat],sib=Object.keys(E).filter(k=>k!==cur&&GRP[E[k].cat]===g&&!E[k].cls).sort((a,b)=>Math.abs((E[a].yr||9999)-(e0.yr||1980))-Math.abs((E[b].yr||9999)-(e0.yr||1980))).slice(0,8);
+ $('sibs').innerHTML=(sib.length?'<div class="box glass" style="margin-top:10px"><h2>同類：'+esc(NAMES[g]||CAT[e0.cat])+'</h2><div class="sib">'+sib.map(k=>'<button data-e="'+k+'"><span class="sp">'+picture(k)[0]+'</span><b>'+esc(E[k].zh)+'</b><small>'+(E[k].yr||'年份待補')+'</small></button>').join('')+'</div></div>':'');
  const b=onBurke(cur);$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b)return;
- const e=E[cur],[p,kind]=picture(cur,true),cls=e.cls&&E[e.cls],own=(e.st||[]).length?e:cls&&cls.st.length?cls:null,g=GRP[e.cat];
- const gs=own?own.st.map(s=>{const v=Object.keys(E).filter(k=>GRP[E[k].cat]===g).map(k=>(E[k].st.find(x=>x[0]===s[0]&&x[2]===s[2])||[])[1]).filter(x=>x!=null);return [s,Math.max(...v),v.length]}).filter(x=>x[1]>0).sort((a,b)=>b[2]-a[2]).slice(0,5):[];
+ const e=E[cur],[p,kind]=picture(cur,true),cls=e.cls&&E[e.cls],own=(e.st||[]).length?e:cls&&cls.st.length?cls:null;
+ const gs=own?own.st.map(s=>{const v=Object.keys(E).filter(k=>GRP[E[k].cat]===g).map(k=>(E[k].st.find(x=>x[0]===s[0]&&x[2]===s[2])||[])[1]).filter(x=>x!=null);return [s,Math.max(...v),v.length]}).filter(x=>x[1]>0&&x[0][1]>0).sort((a,b)=>b[2]-a[2]).slice(0,5):[];
  const links=[['搭載',[...(e.loads||[]),...(e.t==='plat'?derived(e.cls&&!derived(cur).length?e.cls:cur):[])]],['搭載平台',e.t==='plat'?[]:e.on||[]],['由誰發射',e.by||[]]].map(([t,l])=>[t,[...new Set(l.map(o=>o[0]))].filter(k=>E[k])]).filter(x=>x[1].length);
- const sib=Object.keys(E).filter(k=>k!==cur&&GRP[E[k].cat]===g&&!E[k].cls).sort((a,b)=>Math.abs((E[a].yr||9999)-(e.yr||1980))-Math.abs((E[b].yr||9999)-(e.yr||1980))).slice(0,8);
  $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span><button class="toburke" data-e="burke">柏克級拆解圖</button>'+p+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
   (links.length?'<div class="rail glass">'+links.map(([t,ids])=>'<div class="grp"><span>'+t+'</span><div>'+ids.map(k=>'<button class="chipb" data-e="'+k+'">'+ico(icOf(k)==='ship'&&!isShip(E[k])?E[k].ic:icOf(k),18)+esc(shortName(k))+'</button>').join('')+'</div></div>').join('')+'</div>':'')+
-  (gs.length?'<div class="gauges">'+gs.map(([s,mx])=>gauge(s[1],mx,s[0]+(s[2]?' '+s[2]:''),fmt(s[1]))).join('')+'</div><p class="vs" style="margin:6px 4px 0">'+(own===cls?'所屬艦級「'+esc(cls.zh)+'」的數值。':'')+'滿格是同類最大值</p>':'')+
-  (sib.length?'<div class="box glass" style="margin-top:10px"><h2>同類：'+esc(NAMES[g]||CAT[e.cat])+'</h2><div class="sib">'+sib.map(k=>'<button data-e="'+k+'"><span class="sp">'+picture(k)[0]+'</span><b>'+esc(E[k].zh)+'</b><small>'+(E[k].yr||'年份待補')+'</small></button>').join('')+'</div></div>':'');
+  (gs.length?'<div class="gauges">'+gs.map(([s,mx])=>gauge(s[1],mx,s[0]+(s[2]?' '+s[2]:''),fmt(s[1]))).join('')+'</div><p class="vs" style="margin:6px 4px 0">'+(own===cls?'所屬艦級「'+esc(cls.zh)+'」的數值。':'')+'滿格是同類最大值</p>':'');
 }
 function setFlight(f){fl=f;drawShip();rail();gauges();timeline();render()}
 function timeline(){
@@ -239,7 +239,6 @@ function timeline(){
  $('mini').innerHTML=Object.keys(F).map(k=>'<button data-f="'+k+'" aria-pressed="'+(k===fl)+'"><svg viewBox="20 0 980 280">'+parts(k).replace(/data-c="/g,'data-x="')+'</svg><b>'+k+'</b><div class="chg">'+CHG[k].map(([t,m])=>'<span class="'+(m?'':'o')+'">'+esc(t)+'</span>').join('')+'</div></button>').join('');
 }
 function ops(){
- $('usq').innerHTML=Array.from({length:93},(_,i)=>'<i class="'+(i<74?'':'p')+'"></i>').join('');
  $('der').innerHTML=['tico','kongo','atago','maya','sejong','alvaro','hobart','nansen'].map(k=>'<button data-e="'+k+'"><b>'+esc(E[k].zh)+'</b><span class="sq">'+Array.from({length:E[k].n||0},()=>'<i class="s"></i>').join('')+'</span></button>').join('');
 }
 // palette
@@ -493,5 +492,5 @@ addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^sim-/.tes
 
 const start=d=>{const hk=location.hash.slice(1);if(d&&F[d.fl])fl=d.fl;if(d&&Array.isArray(d.pins))pins=d.pins.filter(k=>E[k]);if(d&&d.coh==='era')coh='era';if(d&&Array.isArray(d.folded))d.folded.forEach(k=>folded.add(k));const c=rid(hk.replace(/^add$/,''))||(d&&E[d.cur]?d.cur:'mk41');gauges();timeline();ops();tray();open(c);if(/^vs-/.test(hk))vsOpen(c);if(/^sim-/.test(hk))simFromHash(hk)};
 const snapshot=()=>({fl,cur,pins,coh,folded:[...folded]});
-return {start,open,snapshot,flag,pic,ico,shortName};
+return {start,open,snapshot,flag,pic,ico,shortName,tag};
 }

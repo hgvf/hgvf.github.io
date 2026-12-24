@@ -327,6 +327,7 @@
    "icon": "ship",
    "group": "ship",
    "fields": [
+    "displacement_std_t",
     "displacement_full_t",
     "length_ship_m",
     "beam_m",
@@ -337,11 +338,31 @@
     "crew",
     "vls_cells",
     "propulsion",
+    "power_shp",
+    "radar",
+    "fire_control",
+    "sonar_suite",
+    "ew_suite",
     "armament",
-    "sensors",
     "aviation",
     "built_count",
     "unit_cost"
+   ],
+   "roster": true,
+   "single_add": [
+    "namesake",
+    "pennant",
+    "ordered",
+    "laid_down",
+    "launched",
+    "commissioned",
+    "decommissioned",
+    "homeport",
+    "fleet",
+    "fate"
+   ],
+   "single_omit": [
+    "built_count"
    ]
   },
   "carrier": {
@@ -350,20 +371,42 @@
    "icon": "ship",
    "group": "carrier",
    "fields": [
+    "displacement_std_t",
     "displacement_full_t",
     "length_ship_m",
     "beam_m",
     "draft_m",
     "speed_ship_kn",
     "range_nm",
+    "endurance_days",
     "crew",
+    "propulsion",
+    "power_shp",
+    "radar",
+    "fire_control",
+    "sonar_suite",
+    "ew_suite",
+    "armament",
     "air_wing",
     "deck",
-    "propulsion",
-    "armament",
-    "sensors",
     "built_count",
     "unit_cost"
+   ],
+   "roster": true,
+   "single_add": [
+    "namesake",
+    "pennant",
+    "ordered",
+    "laid_down",
+    "launched",
+    "commissioned",
+    "decommissioned",
+    "homeport",
+    "fleet",
+    "fate"
+   ],
+   "single_omit": [
+    "built_count"
    ]
   },
   "sub": {
@@ -386,6 +429,22 @@
     "propulsion",
     "built_count",
     "unit_cost"
+   ],
+   "roster": true,
+   "single_add": [
+    "namesake",
+    "pennant",
+    "ordered",
+    "laid_down",
+    "launched",
+    "commissioned",
+    "decommissioned",
+    "homeport",
+    "fleet",
+    "fate"
+   ],
+   "single_omit": [
+    "built_count"
    ]
   },
   "aircraft": {
@@ -394,6 +453,8 @@
    "icon": "jet",
    "group": "aircraft",
    "fields": [
+    "first_flight",
+    "retired",
     "max_speed_kmh",
     "combat_radius_km",
     "ferry_range_km",
@@ -421,6 +482,8 @@
    "icon": "heli",
    "group": "heli",
    "fields": [
+    "first_flight",
+    "retired",
     "max_speed_kmh",
     "ferry_range_km",
     "endurance_h",
@@ -943,6 +1006,71 @@
    "unit": "長噸",
    "type": "number",
    "optional": true
+  },
+  "namesake": {
+   "label": "艦名出處",
+   "type": "text"
+  },
+  "pennant": {
+   "label": "舷號",
+   "type": "text"
+  },
+  "ordered": {
+   "label": "下訂",
+   "type": "text",
+   "hint": "YYYY-MM-DD；只知年月就寫到年月"
+  },
+  "laid_down": {
+   "label": "動工",
+   "type": "text"
+  },
+  "launched": {
+   "label": "下水",
+   "type": "text"
+  },
+  "commissioned": {
+   "label": "服役",
+   "type": "text"
+  },
+  "decommissioned": {
+   "label": "除役",
+   "type": "text",
+   "hint": "還在服役就寫「服役中」；沉沒寫沉沒日期"
+  },
+  "homeport": {
+   "label": "母港",
+   "type": "text"
+  },
+  "fleet": {
+   "label": "所屬部隊",
+   "type": "text",
+   "hint": "艦隊、戰隊或任務編組；歷史艦寫當時編制與日期"
+  },
+  "fate": {
+   "label": "結局",
+   "type": "text",
+   "hint": "現役寫「服役中」"
+  },
+  "displacement_std_t": {
+   "label": "標準排水量",
+   "unit": "t",
+   "type": "number"
+  },
+  "sonar_suite": {
+   "label": "聲納",
+   "type": "text"
+  },
+  "ew_suite": {
+   "label": "電子戰系統",
+   "type": "text"
+  },
+  "first_flight": {
+   "label": "首飛",
+   "type": "text"
+  },
+  "retired": {
+   "label": "除役",
+   "type": "text"
   }
  },
  "common": {
@@ -954,7 +1082,8 @@
   "summary": "2–3 句，說明是什麼、強在哪、有名在哪",
   "variants": "主要改型：名稱、年份、差異",
   "usage": "怎麼使用：發射或操作流程、戰術",
-  "combat": "實戰紀錄；沒有就填 [] 並在 combat_note 說明"
+  "combat": "實戰紀錄；沒有就填 [] 並在 combat_note 說明",
+  "ships（艦級必填）": "逐艦名冊：每一艘的 name、zh、pennant、country、builder、ordered、laid_down、launched、commissioned、decommissioned、status、homeport、fleet（第幾艦隊／戰隊）、note、src；另填 ships_asof"
  },
  "source_policy": {
   "allowed": [
@@ -995,5 +1124,177 @@
   "upgrade",
   "downloads",
   "add"
- ]
+ ],
+ "sheet": [
+  [
+   "艦歷",
+   [
+    "namesake",
+    "pennant",
+    "ordered",
+    "laid_down",
+    "launched",
+    "commissioned",
+    "decommissioned",
+    "homeport",
+    "fleet",
+    "fate"
+   ]
+  ],
+  [
+   "年代",
+   [
+    "first_flight",
+    "retired"
+   ]
+  ],
+  [
+   "尺寸與排水量",
+   [
+    "displacement_std_t",
+    "displacement_full_t",
+    "displacement_sub_t",
+    "length_ship_m",
+    "length_air_m",
+    "length_m",
+    "width_m",
+    "beam_m",
+    "draft_m",
+    "wingspan_m",
+    "rotor_m",
+    "height_m",
+    "diameter_cm",
+    "dimensions",
+    "weight_t",
+    "weight_kg",
+    "empty_kg",
+    "mtow_kg",
+    "payload_kg"
+   ]
+  ],
+  [
+   "性能",
+   [
+    "range",
+    "min_range_km",
+    "range_gun",
+    "combat_radius_km",
+    "ferry_range_km",
+    "road_range_km",
+    "range_nm",
+    "ceiling_m",
+    "apogee_km",
+    "flight_altitude_m",
+    "depth_m",
+    "speed_mach",
+    "speed_ms",
+    "speed_kn",
+    "speed_ship_kn",
+    "speed_sub_kn",
+    "max_speed_kmh",
+    "climb_ms",
+    "endurance_h",
+    "endurance_days",
+    "accuracy_cep_m",
+    "reaction_time_s",
+    "off_boresight_deg",
+    "penetration_mm",
+    "detect_range_km",
+    "skim_range_km",
+    "coverage",
+    "tracks",
+    "rate_of_fire",
+    "rate_of_fire_launch",
+    "muzzle_velocity_ms",
+    "elevation_deg"
+   ]
+  ],
+  [
+   "動力",
+   [
+    "propulsion",
+    "power_shp",
+    "power_hp",
+    "thrust",
+    "engine_type",
+    "fuel",
+    "efficiency"
+   ]
+  ],
+  [
+   "感測與電子戰",
+   [
+    "radar",
+    "sensors",
+    "fire_control",
+    "fire_control_radar",
+    "sonar_suite",
+    "ew_suite",
+    "guidance",
+    "band",
+    "array_width_m",
+    "peak_power",
+    "radar_type",
+    "mode"
+   ]
+  ],
+  [
+   "武裝與酬載",
+   [
+    "armament",
+    "main_gun",
+    "secondary_guns",
+    "vls_cells",
+    "tubes",
+    "cells",
+    "munitions",
+    "hardpoints",
+    "warhead_kg",
+    "warhead_type",
+    "fuze",
+    "caliber_mm",
+    "barrel_calibers",
+    "shell_kg",
+    "ready_rounds",
+    "ammo_type",
+    "armor"
+   ]
+  ],
+  [
+   "航空",
+   [
+    "aviation",
+    "air_wing",
+    "deck"
+   ]
+  ],
+  [
+   "使用與採購",
+   [
+    "crew",
+    "role",
+    "launch_platforms",
+    "launcher_type",
+    "launch_method",
+    "built_count",
+    "unit_cost"
+   ]
+  ]
+ ],
+ "ship_status": {
+  "active": "服役中",
+  "trials": "海試",
+  "building": "建造中",
+  "ordered": "已訂購",
+  "planned": "規劃中",
+  "reserve": "封存",
+  "decommissioned": "已除役",
+  "sunk": "戰沉",
+  "target": "靶艦擊沉",
+  "scrapped": "已拆解",
+  "transferred": "移交他國",
+  "museum": "博物館",
+  "lost": "事故損失",
+  "cancelled": "取消"
+ }
 }

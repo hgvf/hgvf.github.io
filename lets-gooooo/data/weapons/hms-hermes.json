@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-hermes",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "icon": "ship",
@@ -11,55 +11,177 @@
   "en": "HMS Hermes (R12)"
  },
  "year": 1959,
- "maker": null,
+ "maker": "Vickers-Armstrongs，Barrow-in-Furness",
  "countries": [
   "GB",
   "IN"
  ],
- "summary": null,
+ "summary": "半人馬級航艦，福克蘭戰爭的特遣艦隊旗艦；1987 年轉入印度海軍為 Viraat，2017 年除役。",
  "specs": {
   "displacement_full_t": {
-   "value": 29200,
-   "src": "FHE"
+   "value": 29161,
+   "text": "28,700 長噸",
+   "src": "HER"
   },
   "length_ship_m": {
    "value": 226.9,
-   "src": "FHE"
+   "text": "含滑躍甲板",
+   "src": "HER"
   },
   "speed_ship_kn": {
    "value": 28,
-   "src": "FHE"
+   "src": "HER"
   },
   "crew": {
    "value": 2100,
-   "src": "FHE"
+   "src": "HER"
+  },
+  "namesake": {
+   "value": "希臘神話的赫密士",
+   "src": "HER"
+  },
+  "pennant": {
+   "value": "R12；印度時期 R22",
+   "src": "HER"
+  },
+  "ordered": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Hermes (R12)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "laid_down": {
+   "value": "1944-06-21",
+   "src": "HER"
+  },
+  "launched": {
+   "value": "1953-02-16",
+   "src": "HER"
+  },
+  "commissioned": {
+   "value": "1959-11-25（內文另作 11-18）",
+   "src": "HER"
+  },
+  "decommissioned": {
+   "value": "1984（英國）；2017-03-06（印度）",
+   "src": "HER"
+  },
+  "homeport": {
+   "value": "樸茨茅斯",
+   "src": "HER"
+  },
+  "fleet": {
+   "value": "福克蘭特遣艦隊航艦（1982）",
+   "src": "HER"
+  },
+  "fate": {
+   "value": "1986 年售予印度；2020–2021 年拆解",
+   "src": "HER"
+  },
+  "displacement_std_t": {
+   "value": 24283,
+   "text": "23,900 長噸",
+   "src": "HER"
+  },
+  "beam_m": {
+   "value": 27.43,
+   "text": "水線；飛行甲板 43.9",
+   "src": "HER"
+  },
+  "draft_m": {
+   "value": 8.5,
+   "src": "HER"
+  },
+  "range_nm": {
+   "value": 7000,
+   "text": "18 節",
+   "src": "HER"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Hermes (R12)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "propulsion": {
+   "value": "Admiralty 三鼓式鍋爐 ×4、蒸汽輪機 ×2，雙軸",
+   "src": "HER"
+  },
+  "power_shp": {
+   "value": 76000,
+   "src": "HER"
+  },
+  "radar": {
+   "value": "1959 年建成時為 Type 984 三維雷達；1982 年型號本頁未載",
+   "src": "HER"
+  },
+  "fire_control": {
+   "value": "MRS-3",
+   "src": "HER"
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Hermes (R12)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Hermes (R12)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "armament": {
+   "value": "1970 年後：Sea Cat 發射架 ×2（建成時 40 mm 機砲 ×10）",
+   "src": "HER"
+  },
+  "air_wing": {
+   "value": "1980 年後最多海獵鷹 28＋Sea King 9",
+   "src": "HER"
+  },
+  "deck": {
+   "value": "建成時為斜角甲板與蒸汽彈射器；後改滑躍甲板",
+   "src": "HER"
+  },
+  "unit_cost": {
+   "value": "£1,800 萬，另電子裝備 £100 萬（1959）",
+   "src": "HER"
   }
  },
  "facts": [
   [
-   "後續",
-   "1987 年成為印度 Viraat",
-   "FHE"
+   "核深彈",
+   "出發時艦上有 16 枚核深彈，1982-06 在南大西洋卸下",
+   "HER"
+  ],
+  [
+   "保存失敗",
+   "印度除役後有人募款 £10 萬保存，只募得 £9,303",
+   "HER"
   ]
  ],
  "kpi": [
   [
    "滿載",
-   "29,200",
-   "t",
-   "FHE"
+   "28,700",
+   "長噸",
+   "HER"
+  ],
+  [
+   "服役",
+   "1959-11-25",
+   "",
+   "HER"
   ],
   [
    "海獵鷹",
-   "15–16",
+   "最多 28",
    "架",
-   "FHE"
-  ],
-  [
-   "乘員",
-   "2,100",
-   "人",
-   "FHE"
+   "HER"
   ]
  ],
  "variants": [],
@@ -70,8 +192,21 @@
    "src": "FHE"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "福克蘭戰爭特遣艦隊旗艦；因價值太高，部署在離群島較遠處。",
+   "src": "HER"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-04",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "載海獵鷹 12 架與 Sea King 18 架出發，任旗艦",
+   "src": "HER"
+  }
+ ],
  "aliases": [
   "hermes"
  ],
@@ -80,6 +215,13 @@
    "type": "維基",
    "title": "Wikipedia：HMS Hermes (R12)",
    "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(R12)"
+  },
+  "HER": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Hermes (R12)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(R12)"
   }
- }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄；由傳統彈射航艦改為直升機航艦，再改為滑躍甲板"
 }
