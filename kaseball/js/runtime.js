@@ -2,7 +2,7 @@
 import * as d3 from './vendor/d3.js';
 import {parquetReadObjects} from './vendor/hyparquet.js';
 
-const VERSION = '1'; // bump when the files in data/ change, so browsers fetch them again
+const VERSION = '2'; // bump when the files in data/ change, so browsers fetch them again
 // data/ holds what four seasons taught us; data/<season>/ holds the players, their plate appearances and the rankings of one season
 const SHARED = ['facts', 'signals', 'factors', 'wind', 'climate', 'alarm', 'opening', 'asks', 'traits', 'traitmeta', 'slump', 'exam', 'memory', 'patterns', 'luckafter', 'nextyear'];
 const PER_SEASON = ['season', 'players', 'teams', 'tags', 'player_tags', 'boards', 'boardmeta', 'games', 'parks', 'foes'];
@@ -18,7 +18,7 @@ try {
 } catch (e) { console.warn('kaseball-live:', e.message); }
 seasons.sort((a, b) => b.season - a.season);
 
-const DEFAULTS = {season: seasons[0].season, side: 'bat', player: 660271, metric: 'idx', fac: 'tohrpawdfl', period: 'd', range: 'auto', pat: 'none', tag: '', board: 'luck'};
+const DEFAULTS = {season: seasons[0].season, side: 'bat', player: 660271, metric: 'idx', fac: 'tohrpawdfl', period: 'd', range: 'auto', pat: 'none', tag: '', sit: '', board: 'luck'};
 const sets = new Map(), makers = new Map(), calcs = new Map(), draws = new Map(), hooks = [];
 let reading = null, queued = false, dirty = new Set();
 

@@ -93,7 +93,7 @@ dash.draw('climate', (box) => {
     tipOf: (t, r) => { t.append(el('strong', '', r.label)); KL.line(t, '每隊每場', `${f(r.runs)} 分（${f(r.lo)} 到 ${f(r.hi)}）`); KL.line(t, '比賽', d3.format(',')(r.games)); }});
 });
 // ranked rows with a logo and a track, used for parks, opponents and players
-const track = (v, [a, b], mid, tone) => { const h = el('span', 'kl-track'); requestAnimationFrame(() => { const W = h.clientWidth; if (W < 24) return; const x = d3.scaleLinear([a, b], [6, W - 6]), s = d3.create('svg').attr('width', W).attr('height', 14).attr('aria-hidden', 'true'); s.append('line').attr('class', 'kl-axis').attr('x1', 0).attr('x2', W).attr('y1', 7).attr('y2', 7); s.append('line').attr('class', 'kl-avg').attr('x1', x(mid)).attr('x2', x(mid)).attr('y1', 2).attr('y2', 12).attr('opacity', .45); s.append('line').attr('class', `kl-stem ${tone}`).attr('x1', x(mid)).attr('x2', x(v)).attr('y1', 7).attr('y2', 7); s.append('circle').attr('class', `kl-dot ${tone}`).attr('cx', x(v)).attr('cy', 7).attr('r', 4.5); h.replaceChildren(s.node()); }); return h; };
+const {track} = KL;
 const tone = (v, e = .005) => (v >= e ? 'is-up' : v <= -e ? 'is-dn' : '');
 let foe = 'sp', hand = 'runs';
 pickBy('[data-foe]', 'foe', (k, b) => { foe = k; press('[data-foe]', (n) => n === b); dash.draw('foes'); });
@@ -171,14 +171,16 @@ dash.draw('year', (box) => {
 // ---------- 排行榜
 const SIGNED = new Set(['luck', 'ctx', 'ump', 'all', 'hot', 'clutch', 'late', 'dd', 'k_fps', 'li_chase', 'vdrop', 'risp_velo', 'hr_velo', 'homey', 'ace', 'heat']);
 const meta = () => rowsOf('boardmeta', P().side).find((r) => r.board === P().board), show = (m, v) => (SIGNED.has(m.board) ? sign : num)(v, m.dec), nowTag = () => String(P().tag ?? '');
-const field = (m) => { const mem = nowTag() ? KL.members(nowTag()) : null, d = m.first === 'lo' ? 1 : -1; return rowsOf('boards', P().side).filter((r) => r[m.board] != null && (!mem || mem.has(r.key))).sort((a, b) => d * (a[m.board] - b[m.board]) || b.pa - a.pa); };
+// only players with enough plate appearances are ranked
+const ranked = () => { const n = KL.least(); return rowsOf('boards', P().side).filter((r) => r.pa >= n); };
+const field = (m) => { const mem = nowTag() ? KL.members(nowTag()) : null, d = m.first === 'lo' ? 1 : -1; return ranked().filter((r) => r[m.board] != null && (!mem || mem.has(r.key))).sort((a, b) => d * (a[m.board] - b[m.board]) || b.pa - a.pa); };
 dash.draw('boardpick', (box) => {
   const R = rowsOf('boardmeta', P().side).sort((a, b) => a.ord - b.ord); box.replaceChildren();
   d3.groups(R, (r) => r.group).forEach(([g, S]) => { const row = el('div', 'kl-pickrow'), d = el('div'); row.append(el('span', '', g), d); S.forEach((r) => { const b = el('button', 'kl-t', r.question); b.type = 'button'; b.setAttribute('aria-pressed', String(r.board === P().board)); b.addEventListener('click', () => dash.setParams({board: r.board})); d.append(b); }); box.append(row); });
 });
 dash.draw('teamstrip', (box) => { box.replaceChildren(); rowsOf('teams').slice().sort((a, b) => a.division.localeCompare(b.division) || a.zh.localeCompare(b.zh)).forEach((t) => { const b = el('button', 'kl-lb'); b.type = 'button'; b.setAttribute('aria-label', t.zh); b.setAttribute('aria-pressed', String(nowTag() === `team-${t.team}`)); b.append(KL.badge(t.team)); b.addEventListener('click', () => KL.setTag(`team-${t.team}`)); box.append(b); }); });
 dash.draw('tagsel', (sel) => {
-  const side = P().side; sel.replaceChildren(new Option('全部球員', '')); d3.groups(rowsOf('tags').filter((t) => t[side] > 0 && t.dim !== '球隊'), (t) => t.dim).forEach(([d, T]) => { const g = document.createElement('optgroup'); g.label = d; T.forEach((t) => g.append(new Option(`${t.label}（${t[side]}）`, t.tag))); sel.append(g); }); sel.value = nowTag(); if (sel.selectedIndex < 0) sel.selectedIndex = 0;
+  const up = new Set(ranked().map((r) => r.key)); sel.replaceChildren(new Option('全部球員', '')); d3.groups(rowsOf('tags').map((t) => ({...t, n: [...(KL.members(t.tag) ?? [])].filter((k) => up.has(k)).length})).filter((t) => (t.n > 0 || t.tag === nowTag()) && t.dim !== '球隊'), (t) => t.dim).forEach(([d, T]) => { const g = document.createElement('optgroup'); g.label = d; T.forEach((t) => g.append(new Option(`${t.label}（${t.n}）`, t.tag))); sel.append(g); }); sel.value = nowTag(); if (sel.selectedIndex < 0) sel.selectedIndex = 0;
 });
 document.querySelectorAll('#kl-tagsel').forEach((s) => s.addEventListener('change', () => dash.setParams({tag: s.value})));
 dash.draw('boardhead', (box) => {
@@ -188,7 +190,7 @@ dash.draw('boardhead', (box) => {
 });
 dash.draw('board', (box) => {
   if (KL.wait(box, 'boards', 'boardmeta', 'teams')) return; const m = meta(); box.replaceChildren(); if (!m) return;
-  const R = field(m), first = box.dataset.end === 'first', S = first ? R.slice(0, 10) : R.slice(10).slice(-10).reverse(), V = rowsOf('boards', P().side).map((r) => r[m.board]).filter((v) => v != null).sort(d3.ascending), ext = d3.extent(V), mid = SIGNED.has(m.board) && ext[0] < 0 && ext[1] > 0 ? 0 : d3.median(V), cur = KL.player();
+  const R = field(m), first = box.dataset.end === 'first', S = first ? R.slice(0, 10) : R.slice(10).slice(-10).reverse(), V = ranked().map((r) => r[m.board]).filter((v) => v != null).sort(d3.ascending), ext = d3.extent(V), mid = SIGNED.has(m.board) && ext[0] < 0 && ext[1] > 0 ? 0 : d3.median(V), cur = KL.player();
   if (!S.length) { if (first) box.append(el('p', 'kl-empty', P().tag ? '這個標籤裡沒有人符合這個榜的場次門檻。' : '這一季還沒有人符合這個榜的場次門檻。')); return; }
   const ol = el('ol', 'kl-board'); box.append(el('h3', '', first === (m.first === 'hi') ? m.hi_word : m.lo_word), ol);
   S.forEach((r) => { const v = r[m.board], c = SIGNED.has(m.board) ? tone(v, .5 / 10 ** m.dec) : '', li = el('li', r.key === cur?.key ? 'is-cur' : ''); li.append(el('span', 'kl-no', String(R.indexOf(r) + 1)), KL.badge(r.team), link(r.label, () => KL.open(P().side, r.id)), track(v, ext, mid, c), cell(el('b', c, show(m, v)), 'boards', m.board, `key=${r.key}`)); ol.append(li); });
@@ -202,7 +204,7 @@ document.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('clic
 document.querySelectorAll('#rank-more').forEach((b) => b.addEventListener('click', () => { full = !full; document.querySelectorAll('[data-when="rank-few"]').forEach((n) => { n.hidden = full; }); document.querySelectorAll('[data-when="rank-all"]').forEach((n) => { n.hidden = !full; }); dash.draw('rank'); }));
 dash.draw('rank', (tb) => {
   const g = dash.data('players'); tb.replaceChildren(); if (g.status !== 'ok') return; const side = P().side, cur = KL.player(), mem = nowTag() ? KL.members(nowTag()) : null;
-  const R = g.data.filter((r) => r.side === side && (!mem || mem.has(r.key))).sort((a, b) => (sort.up ? 1 : -1) * (a[sort.k] - b[sort.k]) || b.pa - a.pa);
+  const least = KL.least(), R = g.data.filter((r) => r.side === side && r.pa >= least && (!mem || mem.has(r.key))).sort((a, b) => (sort.up ? 1 : -1) * (a[sort.k] - b[sort.k]) || b.pa - a.pa);
   R.slice(0, full ? R.length : 20).forEach((r) => {
     const tr = el('tr', r.key === cur?.key ? 'is-cur' : ''); tr.dataset.key = r.key; const td = el('td', 'is-text'), d = el('span', 'kl-pname'); d.append(KL.badge(r.team, 'is-s'), link(r.label, () => KL.open(side, r.id))); td.append(d); tr.append(td);
     ['luck', 'ctx', 'form', 'tal', 'all', 'woba', 'xwoba', 'pa', 'ump'].forEach((k) => { const c = el('td', FMT[k] ? '' : r[k] >= .05 ? 'is-up' : r[k] <= -.05 ? 'is-dn' : ''); c.textContent = FMT[k] ? FMT[k](r[k]) : sign(r[k], 1); if (k === sort.k) c.classList.add('kl-luck'); tr.append(c); }); tb.append(tr);
@@ -211,7 +213,7 @@ dash.draw('rank', (tb) => {
 
 // ---------- 公式: the player's unluckiest plate appearance, worked through
 const worst = () => { const f = KL.file(); if (!f) return null; const s = dash.data(`sum_${f}`), g = dash.data(`pa_${f}`); if (s.status !== 'ok' || g.status !== 'ok' || !s.data[0]) return null; const r = g.data.find((x) => x.id === s.data[0].worst); return r ? [r, `pa_${f}`] : null; };
-const EX = {ev: (v) => num(v, 1), la: (v) => num(v, 0), xwoba: (v) => num(v, 3), woba: (v) => num(v, 3), league: (v) => num(v, 3), total: (v) => sign(v, 2), event: (v) => v};
+const EX = {ev: (v) => num(v, 1), la: (v) => num(v, 0), xwoba: (v) => num(v, 3), woba: (v) => num(v, 3), league: (v) => num(v, 3), total: (v) => sign(v, 2), event: KL.ending};
 dash.draw('ex', (n) => {
   const w = worst(), k = n.dataset.k; if (!w) { n.textContent = '—'; return; } const [r, src] = w, bat = P().side === 'bat';
   if (k === 'scene') { n.textContent = `${KL.day(r.date)} ${r.home ? '主場' : '客場'}對${r.opp}第 ${r.inning} 局，${bat ? `對上${r.hand}投 ${r.vs}` : `面對${r.hand}打 ${r.vs}`}`; return; }

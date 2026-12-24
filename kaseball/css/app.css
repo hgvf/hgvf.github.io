@@ -33,7 +33,6 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl h3{font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium);color:var(--mut);margin-bottom:.25rem}
 .kl b{font-weight:600;font-variant-numeric:tabular-nums}
 .kl-head{display:grid;gap:.5rem}
-.kl-lead{font-size:var(--cds-font-size-heading);text-wrap:pretty}
 .kl-note{font-size:var(--cds-font-size-caption);color:var(--mut);line-height:1.6;max-width:70em}
 .kl-panel{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg);min-width:0}
 .kl-card{display:grid;grid-template-columns:minmax(0,1fr);gap:.75rem;align-content:start;min-width:0;background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg)}
@@ -56,6 +55,7 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl ul.kl-hits{padding:.25rem}
 .kl-hit{display:flex;gap:.6rem;align-items:center;padding:.35rem .5rem;border-radius:.35rem;cursor:pointer}
 .kl-hit span:not(.kl-logo){flex:1 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kl-hitn{position:sticky;top:-.25rem;z-index:1;padding:.35rem .5rem;background:var(--cds-surface-popover);color:var(--mut);font-size:var(--cds-font-size-caption)}
 .kl-hit small{color:var(--mut);white-space:nowrap;font-size:var(--cds-font-size-caption)}
 .kl-hit.is-on,.kl-hit:hover{background:color-mix(in srgb,var(--color-fg) 8%,transparent)}
 .kl-seg{display:inline-flex;border:1px solid color-mix(in srgb,var(--color-fg) 20%,transparent);border-radius:var(--cds-radius);overflow:hidden;flex:none}
@@ -284,6 +284,24 @@ button.kl-t:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transparent
 .kl-parts.is-wide li{grid-template-columns:6rem minmax(0,1fr) 3rem}
 .kl .kl-board.is-park li{grid-template-columns:1.4rem 1.9rem minmax(0,10.5rem) minmax(3rem,1fr) 3rem}
 .kl .kl-board.is-foe li{grid-template-columns:1.6rem 1.9rem minmax(0,9.5rem) minmax(3rem,1fr) 3rem 2.6rem}
+/* players under the same conditions */
+.kl-same{display:grid;gap:.75rem;margin-bottom:1rem;padding:.75rem .9rem;border:1px solid var(--color-border-line);border-radius:var(--cds-radius)}
+.kl-same[hidden]{display:none}
+.kl-samehead{display:flex;flex-wrap:wrap;gap:.5rem .75rem;align-items:center}
+.kl-samehead>.kl-tags{flex:1 1 16rem}
+.kl-sameme{margin:0}
+.kl .kl-board.is-same li{grid-template-columns:1.6rem 1.9rem minmax(0,9.5rem) minmax(3rem,1fr) 3.4rem 2.8rem}
+.kl-board.is-same small{color:var(--mut);text-align:right;white-space:nowrap}
+.kl .kl-peers li.kl-more{display:block;color:var(--mut);font-size:var(--cds-font-size-caption);text-align:center}
+/* Barrel, HardHit and the shorthand for results: the name shows on hover */
+.kl-ic{color:var(--ma2);fill:currentColor}
+.kl-ic.is-hard{color:var(--ma1)}
+span.kl-ic{position:relative;display:inline-block;margin-left:.35rem;vertical-align:-.15em}
+.kl-ic svg{display:block;fill:currentColor}
+.kl-hoop{fill:none;stroke:var(--color-panel);stroke-width:1.8}
+.kl-ev{position:relative;display:inline-block;min-width:2.4rem}
+.kl-flip{display:inline-block;transform:scaleX(-1)}
+[data-tip]:hover::after{content:attr(data-tip);position:absolute;z-index:5;left:calc(100% + .3rem);top:50%;transform:translateY(-50%);padding:.1rem .45rem;border-radius:.3rem;background:var(--ink);color:var(--color-panel);font-size:var(--cds-font-size-caption);line-height:1.5;white-space:nowrap;pointer-events:none}
 .kl-pname{display:flex;gap:.4rem;align-items:center;min-width:0}
 .kl-pname>span:first-child:not(.kl-logo){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .kl-pr{font-size:var(--cds-font-size-caption);text-align:center;font-variant-numeric:tabular-nums;border-radius:.3rem;background:color-mix(in srgb,var(--color-fg) 8%,transparent);line-height:1.7}
@@ -380,6 +398,8 @@ button.kl-tile:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transpar
   .kl .kl-board.is-park li{grid-template-columns:1.3rem 1.9rem minmax(0,9.5rem) minmax(2rem,1fr) 2.8rem;gap:.45rem}
   .kl .kl-board.is-foe li{grid-template-columns:1.6rem 1.9rem minmax(0,1fr) 3rem 2.6rem;gap:.45rem}
   .kl .is-foe .kl-track{display:none}
+  .kl .kl-board.is-same li{grid-template-columns:1.6rem 1.9rem minmax(0,1fr) 3rem 2.6rem;gap:.45rem}
+  .kl .is-same .kl-track{display:none}
   .kl-pickrow{grid-template-columns:minmax(0,1fr);gap:.2rem}
   .kl-tiles{grid-template-columns:repeat(auto-fill,minmax(4.5rem,1fr))}
 }

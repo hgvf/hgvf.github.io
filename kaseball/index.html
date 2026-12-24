@@ -20,9 +20,8 @@
 <header class="kl-head">
   <div class="kl-brand">
     <a class="kl-home" href="../index.html#side-project" aria-label="回到首頁"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a>
-    <h1 id="title">Kaseball</h1><small>MLB 球員 K 線</small><small class="kl-asof" data-draw="asof"></small>
+    <h1 id="title">Kaseball</h1><small class="kl-asof" data-draw="asof"></small>
   </div>
-  <div class="kl-h"><p class="kl-lead" id="lead">能預告下一場的是對手、球場、天氣和球速，不是手氣、心情或 K 線型態。</p><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-lead">?</button><span class="kl-qt" role="tooltip" id="h-lead">一個打席是一次成交，一場球是一根 K 棒：比聯盟平均多拿分就漲，少拿就跌。結論來自 2023–2026 年 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席；前三季找出來的訊號，要在 2026 年再成立一次才算數。</span></span></div>
 </header>
 
 <div class="kl-top">
@@ -171,7 +170,8 @@
   </div>
 
   <div class="kl-card" id="one">
-    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
+    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。點標題旁的標籤，可以和同樣條件下的其他球員比。明細的結果是記錄縮寫，左右相反的 K 是沒揮棒的三振；<span data-draw="icon" data-k="barrel"></span> 是 Barrel（初速和仰角都理想的擊球），<span data-draw="icon" data-k="hard"></span> 是 HardHit（初速 95 mph 以上）。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
+    <div class="kl-same" data-draw="same" hidden></div>
     <div class="kl-three">
       <div class="kl-box kl-sbox" id="steps" data-draw="steps"></div>
       <div><h3>漲跌拆解</h3><div id="parts" data-draw="parts"></div></div>
@@ -337,7 +337,7 @@
   </div>
 
   <div class="kl-card" id="team-card">
-    <div class="kl-h"><h2 id="team-h">球隊排名</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-team">?</button><span class="kl-qt" role="tooltip" id="h-team">同一個榜，每隊取球員的平均。只算當季滿 200 個打席（或面對 200 名打者）的球員，季初門檻按比例降低。球員算在最近一場的球隊。</span></span></div>
+    <div class="kl-h"><h2 id="team-h">球隊排名</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-team">?</button><span class="kl-qt" role="tooltip" id="h-team">同一個榜，每隊取上榜球員的平均。排行榜和總表只列當季滿 200 個打席（或面對 200 名打者）的球員，季初門檻按比例降低。球員算在最近一場的球隊。</span></span></div>
     <div class="kl-tiles" data-draw="teamboard"></div>
   </div>
 
@@ -355,7 +355,7 @@
   </div>
 
   <div class="kl-card" id="rank-card">
-    <div class="kl-h"><h2 id="rank-h">總表</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-rank">?</button><span class="kl-qt" role="tooltip" id="h-rank">除了 wOBA、xwOBA 和打席，單位都是分，正數對球員有利。賽程是對手、左右手、輪次、球場、主客場、天氣、守備相加。主審是誤判讓他多得或少得的分數，已經含在其他欄裡。點欄位可排序。</span></span></div>
+    <div class="kl-h"><h2 id="rank-h">總表</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-rank">?</button><span class="kl-qt" role="tooltip" id="h-rank">除了 wOBA、xwOBA 和打席，單位都是分，正數對球員有利。賽程是對手、左右手、輪次、球場、主客場、天氣、守備相加。主審是誤判讓他多得或少得的分數，已經含在其他欄裡。只列當季滿 200 個打席（或面對 200 名打者）的球員。點欄位可排序。</span></span></div>
     <div class="kl-scroll"><table class="kl-table kl-rank" data-source="players" data-row-key="key">
       <thead><tr>
         <th class="is-text" scope="col" data-field="label">球員</th>
@@ -448,7 +448,7 @@
   <details class="kl-card kl-text" id="f-test">
     <summary><h2 id="f-test-h">六、怎麼確認不是巧合</h2></summary>
     <dl class="kl-defs">
-      <div><dt>資料</dt><dd>Baseball Savant 的 Statcast，2023 到 2026 年例行賽 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=games">—</span> 場、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pitches">—</span>球、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席。可查的球員是當季打席（投手為面對打者）滿 200 的人，季初門檻按比例降低，另外加收鄭宗哲。逐人算出的 wOBA、xwOBA 和官方排行榜比對，誤差的標準差是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_w">—</span> 和 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_x">—</span>。</dd></div>
+      <div><dt>資料</dt><dd>Baseball Savant 的 Statcast，2023 到 2026 年例行賽 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=games">—</span> 場、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pitches">—</span>球、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席。可查的球員是當季打席（投手為面對打者）滿 50 的人，滿 200 才列入排行榜；季初兩個門檻都按比例降低，另外加收鄭宗哲。逐人算出的 wOBA、xwOBA 和官方排行榜比對，誤差的標準差是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_w">—</span> 和 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_x">—</span>。</dd></div>
       <div><dt>型態</dt><dd>型態出現後的比賽，減掉同一球員當季平均，再減掉把該季場次順序隨機打散也會出現的部分。q 值用 Benjamini–Hochberg 校正。看得分（之後 1、5、10 場，<span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests">—</span> 組）沒有一組過關；看下一場是不是紅 K，過關的打者 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_bat">—</span> 種、投手 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_pit">—</span> 種，但差距都小。</dd></div>
       <div><dt>心理反應</dt><dd>「剛發生某件事」的題目，拿下一個打席和同一人同一場的其他打席比，事件那個打席本身不算。把每場打席順序隨機打散重算，所有題目的差距都回到 0，代表這個比法不會自己變出訊號。「某種場面」的題目和他自己的當季平均或相反場面比。</dd></div>
       <div><dt>個人特質</dt><dd>場次分兩半各算一次，兩半的相關換算成可信度。0.6 以上標「準」，0.3 到 0.6 標「看看就好」，更低代表測不到個人差異。數字已往聯盟平均收縮。</dd></div>
