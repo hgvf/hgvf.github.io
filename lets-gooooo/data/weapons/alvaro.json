@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "alvaro",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "frigate",
  "icon": "ship",
  "name": {
   "zh": "阿爾瓦羅·德巴贊級",
@@ -106,6 +107,22 @@
   "unit_cost": {
    "value": "F101–104 每艘約 €4.53 億；F105 €8.34 億",
    "src": "AB"
+  },
+  "combat_system": {
+   "value": "神盾（Aegis）",
+   "src": "AB"
+  },
+  "launchers": {
+   "value": "Mk 41 ×48 管；魚叉 4 聯裝 ×2；Mk 32 雙聯裝魚雷管 ×2",
+   "src": "AB"
+  },
+  "integration": {
+   "value": "神盾可同時追蹤數百個空中目標；直接採用美國海軍的神盾，不另外開發防空系統",
+   "src": "AB"
+  },
+  "datalink": {
+   "value": "Link 16（西班牙巡防艦）",
+   "src": "L16"
   }
  },
  "facts": [],
@@ -142,6 +159,11 @@
    "type": "維基",
    "title": "Wikipedia：Álvaro de Bazán-class frigate",
    "url": "https://en.wikipedia.org/wiki/Álvaro_de_Bazán-class_frigate"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
   }
  },
  "ships": [

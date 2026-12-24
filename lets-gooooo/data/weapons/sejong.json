@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "sejong",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "destroyer",
  "icon": "ship",
  "name": {
   "zh": "世宗大王級",
@@ -104,6 +105,22 @@
   "unit_cost": {
    "value": "每艘 9.23 億美元",
    "src": "SJ"
+  },
+  "combat_system": {
+   "value": "神盾；第一批 Baseline 7 Phase 1，第二批 Baseline 9.C2（韓國稱 KII）",
+   "src": "SJ"
+  },
+  "launchers": {
+   "value": "第一批：Mk 41 ×80、K-VLS ×48、海星反艦飛彈 ×16；第二批：Mk 41 ×48、K-VLS ×16、K-VLS II ×24、海星 ×8",
+   "src": "SJ"
+  },
+  "integration": {
+   "value": "美製 Mk 41 與韓製 K-VLS 並存，後者裝紅鯊反潛飛彈與玄武巡弋飛彈；第二批加入彈道飛彈防禦",
+   "src": "SJ"
+  },
+  "datalink": {
+   "value": "Link 16",
+   "src": "L16"
   }
  },
  "facts": [],
@@ -209,6 +226,11 @@
    "type": "維基",
    "title": "Wikipedia：Republic of Korea Navy",
    "url": "https://en.wikipedia.org/wiki/Republic_of_Korea_Navy"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
   }
  },
  "ships": [

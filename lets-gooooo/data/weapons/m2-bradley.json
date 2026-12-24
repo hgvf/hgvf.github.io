@@ -1,0 +1,319 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m2-bradley",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "ifv",
+ "icon": "tank",
+ "name": {
+  "zh": "M2 布萊德雷步兵戰鬥車",
+  "en": "M2 Bradley"
+ },
+ "year": 1981,
+ "maker": "FMC、United Defense（今 BAE Systems）",
+ "countries": [
+  "US",
+  "SA",
+  "UA",
+  "HR",
+  "LB"
+ ],
+ "summary": "載步兵上戰場並能打戰車的履帶車：25 mm 鏈砲打輕裝甲，拖式飛彈打主力戰車。1991 年波灣戰爭擊毀的伊拉克裝甲車比 M1 戰車還多。",
+ "specs": {
+  "weight_t": {
+   "value": 25,
+   "src": "WP",
+   "note": "早期型；後期約 30 公噸（33 短噸）"
+  },
+  "length_m": {
+   "value": 6.55,
+   "src": "WP"
+  },
+  "width_m": {
+   "value": 3.6,
+   "src": "WP"
+  },
+  "height_m": {
+   "value": 2.98,
+   "src": "WP"
+  },
+  "crew": {
+   "value": 3,
+   "src": "WP"
+  },
+  "max_speed_kmh": {
+   "value": 64,
+   "src": "WP"
+  },
+  "road_range_km": {
+   "value": 480,
+   "src": "WP"
+  },
+  "power_hp": {
+   "value": 600,
+   "src": "WP"
+  },
+  "pwr": {
+   "value": 21.7,
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "Cummins VTA-903T 柴油機",
+   "src": "WP"
+  },
+  "engine_maker": {
+   "value": "Cummins",
+   "src": "WP"
+  },
+  "main_gun": {
+   "value": "M242 25 mm 鏈砲",
+   "src": "WP"
+  },
+  "secondary_guns": {
+   "value": "M240C 7.62 mm 並列機槍；拖式飛彈雙聯裝",
+   "src": "WP"
+  },
+  "ready_rounds": {
+   "value": 300,
+   "src": "WP",
+   "note": "待發；全車 900 發，另帶拖式 7 枚"
+  },
+  "fire_control": {
+   "value": "整合瞄準系統；A3 型換數位射控與車長獨立熱像儀",
+   "src": "WP"
+  },
+  "sensors": {
+   "value": "日夜熱像瞄準鏡",
+   "src": "WP"
+  },
+  "stabilizer": {
+   "value": "砲塔穩定，可行進間射擊機砲；拖式須停車發射",
+   "src": "WP"
+  },
+  "bms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M2 Bradley",
+    "網路搜尋：M2 Bradley 規格"
+   ]
+  },
+  "armor": {
+   "value": "鋁合金車體加間隔鋼板；全周抗 14.5 mm 穿甲彈，A2 起加 32 mm 鋼板與克維拉內襯",
+   "src": "WP"
+  },
+  "era": {
+   "value": "可加裝反應裝甲套件",
+   "src": "WP"
+  },
+  "aps": {
+   "value": "M2A4E1 裝 Iron Fist（2024 年）",
+   "src": "WP"
+  },
+  "soft_kill": {
+   "value": "M257 煙幕彈發射器",
+   "src": "WP"
+  },
+  "fording_m": {
+   "value": 1,
+   "src": "WP",
+   "note": "早期型裝浮幕可浮渡，後期取消；搜尋或摘要取得，待核對原文"
+  },
+  "obstacle": {
+   "value": "越壕 2.5 m、垂直牆 0.76–0.9 m",
+   "src": "BAE",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "built_count": {
+   "value": 6785,
+   "src": "WP",
+   "note": "M2 與 M3 合計"
+  },
+  "unit_cost": {
+   "value": "316.6 萬美元（1998 年）",
+   "src": "WP"
+  },
+  "caliber_mm_main": {
+   "value": 25,
+   "src": "WP"
+  },
+  "troops": {
+   "value": 6,
+   "src": "WP",
+   "text": "6–7"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "機砲",
+   "25",
+   "mm",
+   "WP"
+  ],
+  [
+   "拖式飛彈",
+   "7",
+   "枚",
+   "WP"
+  ],
+  [
+   "載員",
+   "6",
+   "人",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M2A1",
+   "year": 1986,
+   "note": "拖式 2",
+   "src": "WP"
+  },
+  {
+   "name": "M2A2",
+   "year": 1988,
+   "note": "加強裝甲與 600 馬力發動機",
+   "src": "WP"
+  },
+  {
+   "name": "M2A3",
+   "year": 2000,
+   "note": "數位射控與車長熱像",
+   "src": "WP"
+  },
+  {
+   "name": "M2A4",
+   "year": 2022,
+   "note": "新動力與供電",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "掩護 M1 戰車並運步兵；遇敵戰車時停車發射拖式。",
+   "src": "WP"
+  },
+  {
+   "text": "偵察型 M3 走在前面找敵人，再交給戰車攻擊。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-02-26",
+   "conflict": "東經 73 線戰役",
+   "who": "美國",
+   "result": "第 2 裝甲騎兵團的 M3 以拖式與機砲擊毀 T-72",
+   "src": "WP"
+  },
+  {
+   "date": "1991",
+   "conflict": "沙漠風暴",
+   "who": "美國",
+   "result": "損失 20 輛，其中 17 輛是友軍誤擊",
+   "src": "WP"
+  },
+  {
+   "date": "2003 起",
+   "conflict": "伊拉克",
+   "who": "美國",
+   "result": "約損失 150 輛，多為路邊炸彈",
+   "src": "WP"
+  },
+  {
+   "date": "2023 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "截至 2025-11 約損失 185 輛（待核對）",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "US Army armored brigades",
+   "zh": "美國陸軍裝甲旅戰鬥隊",
+   "country": "US",
+   "status": "active",
+   "note": "換裝 A4 中",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Saudi Arabian Army",
+   "zh": "沙烏地陸軍",
+   "country": "SA",
+   "status": "active",
+   "qty": 400,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Ukrainian Ground Forces",
+   "zh": "烏克蘭陸軍",
+   "country": "UA",
+   "status": "active",
+   "qty": 300,
+   "note": "美援 300 輛以上",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Croatian Army",
+   "zh": "克羅埃西亞陸軍",
+   "country": "HR",
+   "status": "active",
+   "qty": 89,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Lebanese Army",
+   "zh": "黎巴嫩陸軍",
+   "country": "LB",
+   "status": "active",
+   "qty": 32,
+   "branch": "陸軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "車體",
+   "FMC、United Defense、BAE Systems",
+   "WP"
+  ],
+  [
+   "發動機",
+   "Cummins",
+   "WP"
+  ],
+  [
+   "拖式飛彈",
+   "Hughes、Raytheon",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：M2 Bradley",
+   "url": "https://en.wikipedia.org/wiki/M2_Bradley"
+  },
+  "BAE": {
+   "type": "官方",
+   "title": "BAE Systems：Bradley 規格",
+   "url": "https://www.baesystems.com/dam/jcr:219114d9-37b5-4f62-a3ae-278cf2945eb9"
+  }
+ },
+ "aliases": [
+  "bradley",
+  "m3",
+  "布萊德雷"
+ ],
+ "count": 6785,
+ "count_src": "WP"
+}

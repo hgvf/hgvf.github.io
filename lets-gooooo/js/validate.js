@@ -16,9 +16,9 @@ const noHtml = (rec, errors) => walk(rec, '', (v, p) => {
   if (typeof v === 'string' && /<\/?[a-z!]|javascript:/i.test(v)) errors.push(`${p}：不可放 HTML，只收純文字`);
 });
 
-/** Required spec fields of a category, as [{key,label,unit,type,hint}]. */
-export function weaponFields(spec, category, single) {
-  const c = spec.categories[category] || {}, base = c.fields || [];
+/** Required spec fields as [{key,label,unit,type,hint}]: the category's own, plus what the role adds. */
+export function weaponFields(spec, category, single, role) {
+  const c = spec.categories[category] || {}, base = [...new Set([...(c.fields || []), ...(c.roles?.[role]?.add || [])])];
   // one named ship (single: true) needs its career instead of a build count
   return (single ? [...(c.single_add || []), ...base.filter(k => !(c.single_omit || []).includes(k))] : base)
     .map(key => ({ key, ...spec.fields[key] })).filter(f => !f.optional);
@@ -32,7 +32,7 @@ export function validateWeapon(r, spec, { known } = {}) {
   if (!isObj(r)) { errors.push('不是一個 JSON 物件'); return out(); }
   if (r.schema !== 'lets-weapon/1') errors.push('schema 必須是 "lets-weapon/1"');
   if (!ID.test(r.id || '')) errors.push('id 只能用小寫英數與連字號，例如 "rim-116-ram"');
-  if (spec.reserved_ids?.includes(r.id) || /^(?:vs|sim|comment)-/.test(r.id || '')) errors.push(`id「${r.id}」是保留字`);
+  if (spec.reserved_ids?.includes(r.id) || /^(?:vs|sim|maker|comment)-/.test(r.id || '')) errors.push(`id「${r.id}」是保留字`);
   if (!spec.statuses[r.status]) errors.push('status 必須是 draft 或 verified');
   const cat = spec.categories[r.category];
   if (!cat) { errors.push(`category 不認得「${r.category}」，可用：${Object.keys(spec.categories).join('、')}`); return out(); }
@@ -60,6 +60,14 @@ export function validateWeapon(r, spec, { known } = {}) {
 
   need(str(r.name?.zh) && str(r.name?.en), 'name', '中英文名稱');
   if (!str(r.name?.zh) || !str(r.name?.en)) errors.push('name.zh 與 name.en 都要填');
+  const role = cat.roles?.[r.role];
+  if (r.role != null && !role) errors.push(`role 不認得「${r.role}」，${r.category} 可用：${Object.entries(cat.roles || {}).map(([k, v]) => `${k}（${v.zh}）`).join('、')}`);
+  if (cat.roles) need(!!role, 'role', '用途分類');
+  if (role?.gen) {
+    need(role.gen.includes(r.generation?.value), 'generation', '第幾代');
+    if (r.generation != null && !role.gen.includes(r.generation?.value)) errors.push(`generation.value 只能是 ${role.gen.join('、')}`);
+    else if (r.generation) checkSrc(r.generation.src, 'generation');
+  } else if (r.generation != null) errors.push('generation 只用在戰鬥機');
   need(Number.isInteger(r.year), 'year', '服役年份');
   if (r.year != null && !Number.isInteger(r.year)) errors.push('year 要是整數或 null');
   need(str(r.maker), 'maker', '製造商');
@@ -83,7 +91,7 @@ export function validateWeapon(r, spec, { known } = {}) {
     if (f.type === 'number' ? !num(c.value) : !str(c.value)) errors.push(`specs.${k}（${f.label}）：value 要是${f.type === 'number' ? '數字，範圍寫進 text' : '文字'}`);
     checkSrc(c.src, `specs.${k}（${f.label}）`);
   }
-  for (const f of weaponFields(spec, r.category, r.single)) need(isObj(specs[f.key]) && 'value' in specs[f.key], `specs.${f.key}`, f.label);
+  for (const f of weaponFields(spec, r.category, r.single, r.role)) need(isObj(specs[f.key]) && 'value' in specs[f.key], `specs.${f.key}`, f.label);
 
   const rows = (key, fn) => { if (r[key] == null) return; if (!Array.isArray(r[key])) errors.push(`${key} 要是陣列`); else r[key].forEach((x, i) => fn(x, `${key}[${i}]`)); };
   rows('variants', (v, p) => { if (!str(v?.name) || !num(v?.year)) errors.push(`${p} 需要 name 與 year（數字）`); else checkSrc(v.src, p); });
@@ -104,6 +112,14 @@ export function validateWeapon(r, spec, { known } = {}) {
     for (const k of ['ordered', 'laid_down', 'launched', 'commissioned', 'decommissioned']) if (v?.[k] != null && !/^\d{4}(-\d{2}){0,2}$/.test(v[k])) errors.push(`${p}.${k} 要寫成 YYYY、YYYY-MM 或 YYYY-MM-DD`);
     if (v?.to != null && !/^[A-Z]{2}$/.test(v.to)) errors.push(`${p}.to 要是 ISO 兩碼國家`);
     checkSrc(v?.src, p); if (v?.fleet_src) checkSrc(v.fleet_src, `${p}.fleet`);
+  });
+  if (cat.units) need(Array.isArray(r.units) && r.units.length > 0 || str(r.units_note), 'units', '部隊編制');
+  if (r.units?.length && !/^\d{4}-\d{2}/.test(r.units_asof || '')) errors.push('units_asof 要填編制的查核日期，例如 "2026-12"');
+  rows('units', (v, p) => {
+    if (!str(v?.name) || !/^[A-Z]{2}$/.test(v.country || '')) errors.push(`${p} 需要 name 與 country（ISO 兩碼）`);
+    if (!spec.unit_status[v?.status]) errors.push(`${p}.status 只能是 ${Object.keys(spec.unit_status).join('、')}`);
+    if (v?.qty != null && !num(v.qty)) errors.push(`${p}.qty 要是數字`);
+    checkSrc(v?.src, p);
   });
   if (r.sim != null) for (const k of ['v', 'alt', 'ta', 'g', 'rmin', 'gd', 'minAlt']) {
     const c = r.sim[k]; if (c != null && k !== 'gd' && !(Array.isArray(c) && num(c[0]))) errors.push(`sim.${k} 要寫成 [數字, 出處]`);

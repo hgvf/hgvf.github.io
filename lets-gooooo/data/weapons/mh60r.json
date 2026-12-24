@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "mh60r",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "heli",
+ "role": "maritime",
  "icon": "heli",
  "name": {
   "zh": "MH-60R 海鷹直升機",
@@ -98,6 +99,53 @@
     "Wikipedia：Sikorsky SH-60 Seahawk",
     "中文維基百科：SH-60 海鷹直升機"
    ]
+  },
+  "engine_maker": {
+   "value": "General Electric T700-GE-401C ×2",
+   "src": "T700"
+  },
+  "avionics": {
+   "value": "洛克希德馬丁玻璃座艙，多功能彩色顯示器可配夜視鏡",
+   "src": "WSH"
+  },
+  "datalink": {
+   "value": "SRQ-4 Hawklink，與母艦共享資料",
+   "src": "WSH"
+  },
+  "ew_suite": {
+   "value": "ALQ-210 電子支援、AAR-47 飛彈預警、ALQ-144 紅外線干擾",
+   "src": "WSH"
+  },
+  "compat_weapons": {
+   "value": "地獄火 ×4、APKWS 雷射火箭；Mk 46／50／54 魚雷；門邊機槍",
+   "src": "WSH"
+  },
+  "flares": {
+   "value": "ALE-39 投放器",
+   "src": "WSH"
+  },
+  "chaff": {
+   "value": "ALE-39 投放器，與熱焰彈共用",
+   "src": "WSH"
+  },
+  "refuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sikorsky SH-60 Seahawk",
+    "Wikipedia：General Electric T700"
+   ]
+  },
+  "mission_sensors": {
+   "value": "APS-147／153 雷達、AQS-22 吊放聲納、AAS-44 光電；2020 年起加 MAD-XR 磁探儀",
+   "src": "WSH"
+  },
+  "sonobuoys": {
+   "value": "AN/SSQ-53G、SSQ-62F 等（印度 2024 年採購案）",
+   "src": "WSH"
+  },
+  "shipborne": {
+   "value": "旋翼與尾桿可折疊，能上驅逐艦、巡防艦與航艦",
+   "src": "WSH"
   }
  },
  "facts": [
@@ -186,8 +234,139 @@
    "type": "維基",
    "title": "Wikipedia：Sikorsky SH-60 Seahawk",
    "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk"
+  },
+  "T700": {
+   "type": "維基",
+   "title": "Wikipedia：General Electric T700",
+   "url": "https://en.wikipedia.org/wiki/General_Electric_T700"
+  },
+  "CNIC": {
+   "type": "官方",
+   "title": "US Navy：Helicopter Maritime Strike Wing Atlantic（NAS Jacksonville）",
+   "url": "https://cnrse.cnic.navy.mil/Installations/NAS-Jacksonville/About/Tenant-Commands/Squadrons/Helicopter-Maritime-Strike-Wing/"
+  },
+  "H46": {
+   "type": "官方",
+   "title": "US Navy：HSM-46",
+   "url": "https://www.airlant.usff.navy.mil/hsm46"
+  },
+  "H49": {
+   "type": "維基",
+   "title": "Wikipedia：HSM-49",
+   "url": "https://en.wikipedia.org/wiki/HSM-49"
+  },
+  "H50": {
+   "type": "官方",
+   "title": "US Navy：Navy Establishes New Helicopter Squadron",
+   "url": "https://www.navy.mil/Press-Office/News-Stories/Article/2795925/us-navy-establishes-new-helicopter-squadron/"
   }
  },
  "variants_note": "由 SH-60B 改裝的 YSH-60R 發展而來；MH-60S 為運補與通用型",
- "combat_note": "所讀來源沒有寫 MH-60R 的個別戰果"
+ "combat_note": "所讀來源沒有寫 MH-60R 的個別戰果",
+ "units": [
+  {
+   "name": "HSM-41",
+   "zh": "海上打擊直升機第 41 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "WSH",
+   "branch": "美國海軍",
+   "note": "訓練單位，2005-12 接收第一批"
+  },
+  {
+   "name": "HSM-46",
+   "zh": "海上打擊直升機第 46 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "H46",
+   "branch": "美國海軍",
+   "base": "佛州 Jacksonville",
+   "note": "第 7 艦載機聯隊；2012-03 換裝"
+  },
+  {
+   "name": "HSM-49",
+   "zh": "海上打擊直升機第 49 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "H49",
+   "branch": "美國海軍",
+   "base": "加州 North Island"
+  },
+  {
+   "name": "HSM-50",
+   "zh": "海上打擊直升機第 50 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "H50",
+   "branch": "美國海軍",
+   "base": "佛州 Mayport"
+  },
+  {
+   "name": "HSM-51",
+   "zh": "海上打擊直升機第 51 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "WSH",
+   "branch": "美國海軍",
+   "base": "日本厚木",
+   "note": "2012-10 換裝，前進部署"
+  },
+  {
+   "name": "HSM-60",
+   "zh": "海上打擊直升機第 60 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "CNIC",
+   "branch": "美國海軍",
+   "base": "佛州 Jacksonville",
+   "note": "後備"
+  },
+  {
+   "name": "HSM-70",
+   "zh": "海上打擊直升機第 70 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "CNIC",
+   "branch": "美國海軍",
+   "base": "佛州 Jacksonville"
+  },
+  {
+   "name": "HSM-71",
+   "zh": "海上打擊直升機第 71 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "WSH",
+   "branch": "美國海軍",
+   "note": "2008-08 第一個可作戰單位"
+  },
+  {
+   "name": "HSM-72",
+   "zh": "海上打擊直升機第 72 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "CNIC",
+   "branch": "美國海軍",
+   "base": "佛州 Jacksonville"
+  },
+  {
+   "name": "HSM-74",
+   "zh": "海上打擊直升機第 74 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "CNIC",
+   "branch": "美國海軍",
+   "base": "佛州 Jacksonville"
+  },
+  {
+   "name": "HSM-77",
+   "zh": "海上打擊直升機第 77 中隊",
+   "country": "US",
+   "status": "active",
+   "src": "WSH",
+   "branch": "美國海軍",
+   "base": "日本厚木"
+  }
+ ],
+ "units_asof": "2026-12",
+ "units_note": "只列查到來源的美國海軍單位，不是完整名單；其他使用國待補。"
 }

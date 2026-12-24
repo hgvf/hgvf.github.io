@@ -1,0 +1,275 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m109a6",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "spg",
+ "icon": "gun",
+ "name": {
+  "zh": "M109A6 帕拉丁自走砲",
+  "en": "M109A6 Paladin"
+ },
+ "year": 1994,
+ "maker": "BAE Systems",
+ "countries": [
+  "US",
+  "TW",
+  "UA"
+ ],
+ "summary": "美國陸軍履帶自走砲，1963 年 M109 的大改版。自動定位與射控讓單車能在停車一分鐘內開火；台灣現役的是較舊的 A2／A5，新購 A7 交期延後。",
+ "specs": {
+  "caliber_mm": {
+   "value": 155,
+   "src": "WP"
+  },
+  "barrel_calibers": {
+   "value": 39,
+   "src": "WP"
+  },
+  "base_range_km": {
+   "value": 21,
+   "src": "WP",
+   "note": "一般高爆彈"
+  },
+  "ext_range": {
+   "value": "火箭增程彈 30 km、神劍 40 km",
+   "src": "WP"
+  },
+  "rate_of_fire": {
+   "value": 4,
+   "src": "WP",
+   "note": "最大，維持 3 分鐘；持續 1 發"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M109A6 Paladin",
+    "網路搜尋：M109A6 Paladin 規格"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆、火箭增程、照明、煙幕、M982 神劍",
+   "src": "WP"
+  },
+  "elevation_deg": {
+   "value": "−3 至 +75",
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "loader": {
+   "value": "人工裝填，液壓輔助推彈",
+   "src": "WP"
+  },
+  "ready_rounds": {
+   "value": 39,
+   "src": "WP"
+  },
+  "emplace_min": {
+   "value": 1,
+   "src": "WP",
+   "text": "1 分鐘內",
+   "note": "停車到首發；搜尋或摘要取得，待核對原文"
+  },
+  "fire_control": {
+   "value": "車載自動射控：定位定向、彈道計算、初速測量、砲身自動瞄準",
+   "src": "WP",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "mobility": {
+   "value": "履帶",
+   "src": "WP"
+  },
+  "weight_t": {
+   "value": 28.9,
+   "src": "WP"
+  },
+  "length_m": {
+   "value": 9.75,
+   "src": "WP",
+   "note": "砲管朝前"
+  },
+  "crew": {
+   "value": 4,
+   "src": "WP"
+  },
+  "built_count": {
+   "value": 950,
+   "src": "WP",
+   "note": "A6 訂購數"
+  },
+  "unit_cost": {
+   "value": "A7 為 1,440 萬美元（2014 會計年度）",
+   "src": "WP"
+  },
+  "max_speed_kmh": {
+   "value": 56,
+   "src": "WP"
+  },
+  "road_range_km": {
+   "value": 350,
+   "src": "WP"
+  },
+  "power_hp": {
+   "value": 440,
+   "src": "WP"
+  },
+  "armor": {
+   "value": "鋁合金裝甲，防破片與輕兵器",
+   "src": "WP"
+  }
+ },
+ "facts": [
+  [
+   "台灣 A7 進度",
+   "40 門採購案一度取消後恢復；2026-05 報告指約 2030 年才開始交付",
+   "TSM"
+  ]
+ ],
+ "kpi": [
+  [
+   "口徑",
+   "155",
+   "mm",
+   "WP"
+  ],
+  [
+   "神劍射程",
+   "40",
+   "km",
+   "WP"
+  ],
+  [
+   "攜彈",
+   "39",
+   "發",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M109A2",
+   "year": 1979,
+   "note": "加長砲管、備彈增加",
+   "src": "WP"
+  },
+  {
+   "name": "M109A5",
+   "year": 1990,
+   "note": "M284 砲管（年份待核對）",
+   "src": "WP"
+  },
+  {
+   "name": "M109A6",
+   "year": 1994,
+   "note": "自動定位射控，乘員不必下車",
+   "src": "WP"
+  },
+  {
+   "name": "M109A7",
+   "year": 2015,
+   "note": "換布萊德雷底盤與動力",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "打一輪就換位置，避開對手反砲兵雷達。",
+   "src": "WP"
+  },
+  {
+   "text": "跟著裝甲旅前進，提供持續火力支援。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1960–70 年代",
+   "conflict": "越戰",
+   "who": "美國",
+   "result": "M109 初型首次實戰",
+   "src": "WP"
+  },
+  {
+   "date": "1973",
+   "conflict": "贖罪日戰爭",
+   "who": "以色列",
+   "result": "M109 家族參戰",
+   "src": "WP"
+  },
+  {
+   "date": "2003",
+   "conflict": "伊拉克",
+   "who": "美國",
+   "result": "A6 隨裝甲部隊推進到巴格達",
+   "src": "WP"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "各型 M109 可查證損失約 70 門",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "US Army",
+   "zh": "美國陸軍",
+   "country": "US",
+   "status": "active",
+   "qty": 370,
+   "note": "A6 約 370 門，另有 A7 300 門",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Republic of China Army",
+   "zh": "中華民國陸軍",
+   "country": "TW",
+   "status": "active",
+   "qty": 225,
+   "note": "A2／A5 型，不是 A6",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Ukrainian Ground Forces",
+   "zh": "烏克蘭陸軍",
+   "country": "UA",
+   "status": "active",
+   "qty": 18,
+   "note": "A6 型援贈數",
+   "branch": "陸軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "車體",
+   "BAE Systems（United Defense）",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：M109 howitzer",
+   "url": "https://en.wikipedia.org/wiki/M109_howitzer"
+  },
+  "TSM": {
+   "type": "智庫",
+   "title": "Taiwan Security Monitor：對台軍售積壓",
+   "url": "https://tsm.schar.gmu.edu/taiwan-arms-sale-backlog-may-2026-update/"
+  }
+ },
+ "aliases": [
+  "paladin",
+  "m109",
+  "帕拉丁"
+ ],
+ "count": 950,
+ "count_src": "WP"
+}

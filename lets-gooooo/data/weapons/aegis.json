@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "draft",
+ "revision": "2026-12-24T14:30:00Z",
+ "id": "aegis",
+ "kind": "system",
+ "category": "cms",
+ "role": "naval",
+ "icon": "radar",
+ "name": {
+  "zh": "神盾戰鬥系統",
+  "en": "Aegis Combat System"
+ },
+ "year": 1983,
+ "maker": "Lockheed Martin（原 RCA）",
+ "countries": [
+  "US",
+  "JP",
+  "ES",
+  "NO",
+  "KR",
+  "AU",
+  "CA"
+ ],
+ "summary": "把雷達、指揮決策、射控、垂直發射器與飛彈接成一套的艦載戰鬥系統。1983 年隨提康德羅加號服役，到 2022 年已裝上 110 艘軍艦，並延伸出彈道飛彈防禦與陸基型。",
+ "specs": {
+  "functions": {
+   "value": "艦隊防空、反潛、反艦、對地與彈道飛彈防禦",
+   "src": "AE"
+  },
+  "architecture": {
+   "value": "SPY-1 雷達、Mk 99 射控、武器控制系統（WCS）、指揮決策（C&D）四大部分；C&D 源自 NTDS。運算從 UYK-43/44 軍規電腦走向開放架構",
+   "src": "AE"
+  },
+  "baselines": {
+   "value": "Baseline 7：世宗大王級第一批；Baseline 9：雷達可同時防空與反彈道飛彈，世宗大王級第二批使用",
+   "src": "AE"
+  },
+  "integrated_sensors": {
+   "value": "SPY-1／SPY-6／SPY-7 雷達、SPG-62 照射雷達、反潛與火砲系統",
+   "src": "AE"
+  },
+  "integrated_weapons": {
+   "value": "標準飛彈系列（SM-2／SM-3／SM-6）、Mk 41 垂直發射器、密集陣、魚雷與艦砲；PAC-3 MSE 整合中（2026-04 簽約）",
+   "src": "AE"
+  },
+  "datalink": {
+   "value": "Link 16；CEC 讓多艘神盾艦共享雷達航跡",
+   "src": "CEC"
+  },
+  "tracks": {
+   "value": "100 個以上，距離超過 190 km",
+   "src": "AE"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aegis Combat System",
+    "Wikipedia：AN/SPY-1"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aegis Combat System",
+    "Wikipedia：AN/SPY-1"
+   ]
+  },
+  "users": {
+   "value": "提康德羅加級、柏克級、金剛／愛宕／摩耶級、世宗大王級、荷伯特級、阿爾瓦羅·巴贊級、南森級；陸基神盾（羅馬尼亞、波蘭）",
+   "src": "AE"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aegis Combat System",
+    "Wikipedia：AN/SPY-1"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "名稱",
+   "取自希臘神話宙斯的盾牌，1969 年命名",
+   "AE"
+  ],
+  [
+   "導引方式",
+   "雷達先傳中途修正指令，只有末段才用照射雷達，因此能同時接戰多個目標",
+   "AE"
+  ]
+ ],
+ "kpi": [
+  [
+   "追蹤目標",
+   "100+",
+   "個",
+   "AE"
+  ],
+  [
+   "裝備艦艇",
+   "110",
+   "艘（2022）",
+   "AE"
+  ],
+  [
+   "首艦",
+   "1983",
+   "",
+   "AE"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "EDM-1",
+   "year": 1973,
+   "note": "工程原型，裝在 USS Norton Sound 測試",
+   "src": "AE"
+  },
+  {
+   "name": "首艦",
+   "year": 1983,
+   "note": "提康德羅加號，配 Mk 26 發射架",
+   "src": "AE"
+  },
+  {
+   "name": "陸基神盾",
+   "year": 2016,
+   "note": "Aegis Ashore：羅馬尼亞 Deveselu；波蘭 Redzikowo 隨後",
+   "src": "AE"
+  }
+ ],
+ "variants_note": "Aegis BMD 是反彈道飛彈型，使用 SM-3；Baseline 9 起防空與反彈道飛彈可同時進行。",
+ "usage": [
+  {
+   "text": "雷達連續搜索與追蹤，指揮決策系統排出威脅順序並分配武器。",
+   "src": "AE"
+  },
+  {
+   "text": "透過 CEC，一艘艦可以用另一艘艦的雷達資料發射飛彈。",
+   "src": "CEC"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1988-07-03",
+   "conflict": "波斯灣",
+   "who": "USS Vincennes",
+   "result": "誤擊伊朗航空 655 號民航機",
+   "src": "AE"
+  },
+  {
+   "date": "2024-12-22",
+   "conflict": "紅海",
+   "who": "USS Gettysburg",
+   "result": "誤擊美國海軍 F/A-18F",
+   "src": "AE"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "tico",
+   "note": "第一種神盾艦",
+   "src": "AE"
+  },
+  {
+   "id": "burke",
+   "note": "美國海軍主力",
+   "src": "AE"
+  },
+  {
+   "id": "kongo",
+   "note": "日本",
+   "src": "AE"
+  },
+  {
+   "id": "atago",
+   "note": "日本",
+   "src": "AE"
+  },
+  {
+   "id": "maya",
+   "note": "日本",
+   "src": "AE"
+  },
+  {
+   "id": "sejong",
+   "note": "韓國，Baseline 7／9",
+   "src": "AE"
+  },
+  {
+   "id": "hobart",
+   "note": "澳洲",
+   "src": "AE"
+  },
+  {
+   "id": "alvaro",
+   "note": "西班牙",
+   "src": "AE"
+  },
+  {
+   "id": "nansen",
+   "note": "挪威",
+   "src": "AE"
+  },
+  {
+   "id": "const",
+   "note": "美國，配 SPY-6",
+   "src": "AE"
+  }
+ ],
+ "suppliers": [
+  [
+   "系統整合",
+   "Lockheed Martin",
+   "AE"
+  ],
+  [
+   "最初開發",
+   "RCA",
+   "AE"
+  ]
+ ],
+ "sources": {
+  "AE": {
+   "type": "維基",
+   "title": "Wikipedia：Aegis Combat System",
+   "url": "https://en.wikipedia.org/wiki/Aegis_Combat_System"
+  },
+  "CEC": {
+   "type": "維基",
+   "title": "Wikipedia：Cooperative Engagement Capability",
+   "url": "https://en.wikipedia.org/wiki/Cooperative_Engagement_Capability"
+  }
+ }
+}

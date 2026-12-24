@@ -4,18 +4,22 @@ import { validateWeapon } from '../js/validate.js';
 import { adapt } from '../js/adapt.js';
 import { artReady, artTag } from '../js/art.js';
 import { openAdd } from '../js/add.js';
+import { typeLabel, makerIndex, makerCatalog, withUnknown } from '../js/classify.js';
 import { createApp } from './app.js';
 import { createSheet } from './sheet.js';
 
 const $ = i => document.getElementById(i);
-const GROUP = { strike: '反艦／對地飛彈', sam: '防空飛彈', aam: '空對空飛彈', ballistic: '彈道飛彈與火箭', bomb: '炸彈', atgm: '反裝甲飛彈', asw: '反潛武器', drone: '無人機', gun: '艦砲與火砲', ciws: '近迫武器', radar: '雷達', sonar: '聲納', ew: '電子作戰', launcher: '發射器', tube: '魚雷管', engine: '動力', ship: '水面艦', carrier: '航艦', sub: '潛艦', aircraft: '固定翼飛機', heli: '直升機', vehicle: '裝甲車' };
+const GROUP = { strike: '反艦／對地飛彈', sam: '防空飛彈', airdefense: '防空系統', aam: '空對空飛彈', ballistic: '彈道飛彈與火箭', bomb: '炸彈', atgm: '反裝甲飛彈', infantry: '步兵武器', mine: '地雷與工兵', asw: '反潛武器', drone: '無人機', gun: '艦砲與機砲', artillery: '陸上火砲', ciws: '近迫武器', radar: '雷達', sonar: '聲納', ew: '電子作戰', cms: '戰鬥系統', launcher: '發射器', tube: '魚雷管', engine: '動力', ship: '水面艦', carrier: '航艦', sub: '潛艦', aircraft: '定翼機', heli: '直升機', vehicle: '裝甲車' };
 
 try {
-  const [S, map, terms, wish] = await Promise.all([loadSpec(), loadWeapons(), getJSON('data/spec/terms.json'), getJSON('data/spec/backlog.json'), artReady]);
+  const [S, map, terms, wish, makers] = await Promise.all([loadSpec(), loadWeapons(), getJSON('data/spec/terms.json'), getJSON('data/spec/backlog.json'), getJSON('data/spec/makers.json'), artReady]);
   const D = adapt(map, S, terms), check = Object.fromEntries(Object.values(map).map(r => [r.id, validateWeapon(r, S)]));
+  const MKALL = withUnknown(map, makers.makers), ix = makerIndex(MKALL);
+  for (const m of Object.values(MKALL)) { m.country_zh = m.country && country(m.country); for (const p of m.products || []) p.type = typeLabel(p, S); }
+  const MK = { all: MKALL, of: makerCatalog(map, ix), split: ix.split };
   const backlog = wish.filter(b => !map[b.id]);
   const pct = id => Math.round(check[id].done / check[id].total * 100);
-  let cur = null, fam = 'all', q = '', cc = '', sort = 'cat';
+  let cur = null, fam = 'all', role = '', mk = '', q = '', cc = '', sort = 'cat';
 
   function specBox(id) {
     const r = map[id], v = check[id], p = pct(id), n = v.missing.length;
@@ -25,25 +29,31 @@ try {
      ${r.todo?.length ? `<p><b>待查證</b> ${r.todo.map(esc).join('；')}</p>` : ''}
      ${r.status === 'verified' ? '' : `<button data-fill="${id}">請 agent 補齊</button>`}</div>`;
   }
-  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), specBox, onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
 
-  const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country });
+  const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml });
 
   function cards() {
-    const all = Object.values(map), hay = r => [r.name.zh, r.name.en, S.categories[r.category].zh, ...(r.countries || []).map(country), ...(r.aliases || [])].join(' ').toLowerCase();
-    const base = all.filter(r => (!cc || r.countries?.includes(cc)) && q.split(/\s+/).every(w => hay(r).includes(w)));
+    const all = Object.values(map), hay = r => [r.name.zh, r.name.en, S.categories[r.category].zh, typeLabel(r, S), r.maker, ...(r.countries || []).map(country), ...(r.aliases || [])].join(' ').toLowerCase();
+    const base = all.filter(r => (!cc || r.countries?.includes(cc)) && (!mk || MK.of[mk].some(x => x.id === r.id)) && q.split(/\s+/).every(w => hay(r).includes(w)));
     const g = r => S.categories[r.category].group, order = Object.keys(GROUP);
     const cnt = {}; base.forEach(r => { cnt[g(r)] = (cnt[g(r)] || 0) + 1; });
     $('cats').innerHTML = [['all', '全部', base.length], ...order.filter(k => cnt[k]).map(k => [k, GROUP[k], cnt[k]])].map(([k, l, n]) => `<button data-fam="${k}" aria-pressed="${k === fam}">${l}<small>${n}</small></button>`).join('');
-    const list = base.filter(r => fam === 'all' || g(r) === fam).sort((a, b) => sort === 'yr' ? (a.year ?? 9999) - (b.year ?? 9999) : sort === 'low' ? pct(a.id) - pct(b.id) : order.indexOf(g(a)) - order.indexOf(g(b)) || (a.year ?? 9999) - (b.year ?? 9999));
+    // second row: 用途／世代 inside the chosen family
+    const inFam = base.filter(r => fam === 'all' || g(r) === fam), rc = {}; inFam.forEach(r => { const l = typeLabel(r, S); rc[l] = (rc[l] || 0) + 1; }); if (!rc[role]) role = '';
+    $('roles').innerHTML = fam === 'all' || Object.keys(rc).length < 2 ? '' : Object.entries(rc).map(([l, n]) => `<button data-role="${esc(l)}" aria-pressed="${l === role}">${esc(l)}<small>${n}</small></button>`).join('');
+    const list = inFam.filter(r => !role || typeLabel(r, S) === role).sort((a, b) => sort === 'yr' ? (a.year ?? 9999) - (b.year ?? 9999) : sort === 'low' ? pct(a.id) - pct(b.id) : order.indexOf(g(a)) - order.indexOf(g(b)) || (a.year ?? 9999) - (b.year ?? 9999));
     $('cn').textContent = `${list.length} 項`;
-    $('cards').innerHTML = list.map(r => `<button class="wc" data-e="${r.id}" aria-current="${r.id === cur}"><span class="wpic">${artTag(`weapons/${r.id}`, r.name.zh) || (/ship|carrier|sub/.test(r.category) ? app.pic(D.E[r.id], 44, 12) : app.ico(D.E[r.id].ic, 28))}</span><b>${esc(r.name.zh)}</b><small>${esc(r.name.en)}</small><small>${esc(S.categories[r.category].zh)}${r.year ? ' · ' + r.year : ''}</small><span class="full"><span class="meter"><i class="${pct(r.id) === 100 ? 'ok' : ''}" style="width:${pct(r.id)}%"></i></span>${r.status === 'demo' ? '展示用' : r.status === 'draft' ? '草稿' : '已查齊'}</span></button>`).join('') || '<p>沒有符合的項目，換個篩選試試。</p>';
+    $('cards').innerHTML = list.map(r => `<button class="wc" data-e="${r.id}" aria-current="${r.id === cur}"><span class="wpic">${artTag(`weapons/${r.id}`, r.name.zh) || (/ship|carrier|sub/.test(r.category) ? app.pic(D.E[r.id], 44, 12) : app.ico(D.E[r.id].ic, 28))}</span><b>${esc(r.name.zh)}</b><small>${esc(r.name.en)}</small><small>${esc(typeLabel(r, S))}${r.year ? ' · ' + r.year : ''}</small><span class="full"><span class="meter"><i class="${pct(r.id) === 100 ? 'ok' : ''}" style="width:${pct(r.id)}%"></i></span>${r.status === 'demo' ? '展示用' : r.status === 'draft' ? '草稿' : '已查齊'}</span></button>`).join('') || '<p>沒有符合的項目，換個篩選試試。</p>';
   }
   const ccs = [...new Set(Object.values(map).flatMap(r => r.countries || []))].sort((a, b) => country(a).localeCompare(country(b), 'zh-Hant'));
   $('cc').innerHTML = '<option value="">所有使用國</option>' + ccs.map(c => `<option value="${c}">${esc(country(c))}</option>`).join('');
+  $('cm').innerHTML = '<option value="">所有廠商</option>' + Object.keys(MK.of).sort((a, b) => MK.of[b].length - MK.of[a].length || MKALL[a].en.localeCompare(MKALL[b].en)).map(m => `<option value="${m}">${esc(MKALL[m].en)}（${MK.of[m].length}）</option>`).join('');
+  $('cm').addEventListener('change', e => { mk = e.target.value; fam = 'all'; cards(); });
+  $('roles').addEventListener('click', e => { const b = e.target.closest('[data-role]'); if (b) { role = b.dataset.role === role ? '' : b.dataset.role; cards(); } });
   const view = v => { $('vCat').hidden = v !== 'cat'; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v))); };
   $('views').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (b) view(b.dataset.view); });
-  $('cats').addEventListener('click', e => { const b = e.target.closest('[data-fam]'); if (b) { fam = b.dataset.fam; cards(); } });
+  $('cats').addEventListener('click', e => { const b = e.target.closest('[data-fam]'); if (b) { fam = b.dataset.fam; role = ''; cards(); } });
   $('cq').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); fam = 'all'; cards(); });
   $('cc').addEventListener('change', e => { cc = e.target.value; fam = 'all'; cards(); });
   $('cs').addEventListener('change', e => { sort = e.target.value; cards(); });

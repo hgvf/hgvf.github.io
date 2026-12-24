@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "tico",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "cruiser",
  "icon": "ship",
  "name": {
   "zh": "提康德羅加級",
@@ -110,6 +111,22 @@
   "unit_cost": {
    "value": "末艦約 10 億美元（1994）",
    "src": "WT"
+  },
+  "combat_system": {
+   "value": "神盾（Aegis），第一種裝備的艦級",
+   "src": "WT"
+  },
+  "launchers": {
+   "value": "前 5 艘：Mk 26 雙臂發射架 ×2（共 88 枚）；其餘：Mk 41 ×2，共 122 管",
+   "src": "WT"
+  },
+  "integration": {
+   "value": "升級後換新神盾電腦、SPQ-9B 雷達，可用 SM-6 並支援 NIFC-CA（整合射控）；反潛用 SQQ-89A(V)15",
+   "src": "WT"
+  },
+  "datalink": {
+   "value": "Link 16（美國海軍水面戰艦）",
+   "src": "L16"
   }
  },
  "facts": [],
@@ -196,6 +213,11 @@
    "type": "維基",
    "title": "中文維基百科：提康德羅加級飛彈巡洋艦",
    "url": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%BA%B7%E5%BE%B7%E7%BD%97%E5%8A%A0%E7%BA%A7%E5%AF%BC%E5%BC%B9%E5%B7%A1%E6%B4%8B%E8%88%B0"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
   }
  },
  "ships": [

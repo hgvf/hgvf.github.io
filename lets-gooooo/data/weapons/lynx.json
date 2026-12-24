@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "lynx",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "heli",
+ "role": "maritime",
  "icon": "heli",
  "name": {
   "zh": "山貓直升機",
@@ -98,6 +99,59 @@
     "Wikipedia：Westland Lynx",
     "中文維基百科：韋斯特蘭山貓直升機"
    ]
+  },
+  "engine_maker": {
+   "value": "Rolls-Royce Gem 42 ×2",
+   "src": "GEM"
+  },
+  "avionics": {
+   "value": "Seaspray 搜索雷達、抬頭顯示器；可選頭盔瞄具",
+   "src": "FLY"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Westland Lynx",
+    "Wikipedia：Rolls-Royce Gem"
+   ]
+  },
+  "ew_suite": {
+   "value": "HAS.3：Orange Crop 電子支援；波斯灣改裝型加紅外線干擾器",
+   "src": "FLY"
+  },
+  "compat_weapons": {
+   "value": "海賊鷗 ×4；魚雷 ×2；深水炸彈 ×2；7.62 mm 或 12.7 mm 機槍",
+   "src": "FLY"
+  },
+  "flares": {
+   "value": "M130 投放器（後期改裝）",
+   "src": "FLY"
+  },
+  "chaff": {
+   "value": "M130 投放器（與熱焰彈共用）",
+   "src": "FLY"
+  },
+  "refuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Westland Lynx",
+    "Wikipedia：Rolls-Royce Gem"
+   ]
+  },
+  "mission_sensors": {
+   "value": "Seaspray 雷達；部分型號有吊放聲納或拖曳磁探儀",
+   "src": "FLY"
+  },
+  "sonobuoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Westland Lynx",
+    "Wikipedia：Rolls-Royce Gem"
+   ]
+  },
+  "shipborne": {
+   "value": "主旋翼與尾桿可折疊，有甲板鎖定裝置；摺疊後長 10.85 m",
+   "src": "FLY"
   }
  },
  "facts": [],
@@ -193,7 +247,43 @@
    "type": "維基",
    "title": "Wikipedia：Type 21 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
+  },
+  "GEM": {
+   "type": "維基",
+   "title": "Wikipedia：Rolls-Royce Gem",
+   "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Gem"
   }
  },
- "variants_note": "海軍 HAS.2（1982 年參戰型）、HAS.3、HMA.8 與外銷 Super Lynx；規格多為 Super Lynx 100"
+ "variants_note": "海軍 HAS.2（1982 年參戰型）、HAS.3、HMA.8 與外銷 Super Lynx；規格多為 Super Lynx 100",
+ "units": [
+  {
+   "name": "815 Naval Air Squadron",
+   "zh": "第 815 中隊",
+   "country": "GB",
+   "status": "retired",
+   "src": "FLY",
+   "branch": "皇家海軍艦隊航空隊",
+   "base": "Yeovilton",
+   "note": "2017-03 最後一次飛行，已換野貓式"
+  },
+  {
+   "name": "847 Naval Air Squadron",
+   "zh": "第 847 中隊",
+   "country": "GB",
+   "status": "retired",
+   "src": "FLY",
+   "branch": "皇家海軍艦隊航空隊",
+   "note": "支援突擊隊的陸用型"
+  },
+  {
+   "name": "657 Squadron AAC",
+   "zh": "陸航第 657 中隊",
+   "country": "GB",
+   "status": "disbanded",
+   "src": "FLY",
+   "branch": "英國陸軍航空兵",
+   "note": "2018 年隨陸軍型除役裁撤"
+  }
+ ],
+ "units_asof": "2026-12"
 }

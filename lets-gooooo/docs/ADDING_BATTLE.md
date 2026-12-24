@@ -40,3 +40,13 @@ node lets-gooooo/tools/lets.mjs import 我的戰例.json
 ## 換這一場的圖
 
 封面放 `art/battles/<id>/cover.webp`，命中特寫的艦體放 `art/battles/<id>/hit.svg`。詳見 [換圖說明](ART_GUIDE.md)。
+
+## 陸戰、空襲與潛艦的額外欄位
+
+- 船艦要在重播中轉向：`units.*.headings`。
+- 潛艦戰：`views.prof.depth_max`；命中左舷時 `views.hit.mirror`；魚雷 `approach.straight`。範例：`data/battles/belgrano-1982.json`。
+- 陸戰：`views.prof.unit:"km"`、`no_horizon`、`overlays` 的 `terrain`。範例：`data/battles/73-easting-1991.json`。
+- 空襲固定目標：`units.*.pos` 加 `label_prof`。範例：`data/battles/opera-1981.json`。
+- 戰報圖例擋到交戰點：`report.legend_at`。
+
+欄位說明以 [skill 規格](../../skills/lets-battle-json/SKILL.md) 為準。

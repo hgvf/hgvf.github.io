@@ -1,0 +1,287 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bayraktar-tb2",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "ucav",
+ "icon": "jet",
+ "name": {
+  "zh": "旗手 TB2 攻擊無人機",
+  "en": "Bayraktar TB2"
+ },
+ "year": 2014,
+ "maker": "Baykar",
+ "countries": [
+  "TR",
+  "UA",
+  "AZ",
+  "PL",
+  "RO",
+  "MA",
+  "PK",
+  "QA",
+  "LT"
+ ],
+ "summary": "土耳其中空長航時攻擊無人機，便宜、能帶 4 枚雷射導引小炸彈。2020 年在納戈爾諾-卡拉巴赫大量擊毀防空車與戰車，2022 年烏克蘭開戰初期也打出名號。",
+ "specs": {
+  "range": {
+   "value": 300,
+   "src": "WP",
+   "note": "視距資料鏈控制距離上限"
+  },
+  "endurance_h": {
+   "value": 20,
+   "src": "WP",
+   "text": "20+"
+  },
+  "max_speed_kmh": {
+   "value": 222,
+   "src": "WP",
+   "note": "巡航 130"
+  },
+  "ceiling_m": {
+   "value": 7620,
+   "src": "WP"
+  },
+  "mtow_kg": {
+   "value": 700,
+   "src": "WP"
+  },
+  "payload_kg": {
+   "value": 150,
+   "src": "WP"
+  },
+  "length_m": {
+   "value": 6.5,
+   "src": "WP"
+  },
+  "wingspan_m": {
+   "value": 12,
+   "src": "WP"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bayraktar TB2",
+    "網路搜尋：Bayraktar TB2 規格"
+   ]
+  },
+  "guidance": {
+   "value": "地面站操控，自動滑行、起降與巡航",
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "活塞發動機 ×1，後推式螺旋槳（約 100 hp）",
+   "src": "WP"
+  },
+  "sensors": {
+   "value": "CATS、ASELFLIR-500 或 MX-15D 光電球，含雷射標定",
+   "src": "WP"
+  },
+  "launch_method": {
+   "value": "跑道滑跑起降",
+   "src": "WP"
+  },
+  "unit_cost": {
+   "value": "約 500 萬美元",
+   "src": "WP"
+  },
+  "engine_maker": {
+   "value": "Rotax 912；後改 TM100、PD170（土耳其）",
+   "src": "WP"
+  },
+  "datalink": {
+   "value": "視距與衛星（TB2S）兩種",
+   "src": "BK",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "autonomy": {
+   "value": "三重備援飛控，可自動起降；武器由操作員發射",
+   "src": "WP"
+  },
+  "compat_weapons": {
+   "value": "MAM-C、MAM-L 雷射導引微型彈，Cirit 火箭；4 個掛點",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "續航",
+   "20+",
+   "小時",
+   "WP"
+  ],
+  [
+   "掛彈",
+   "150",
+   "kg",
+   "WP"
+  ],
+  [
+   "產量",
+   "800+",
+   "架",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "TB2",
+   "year": 2014,
+   "note": "視距控制",
+   "src": "WP"
+  },
+  {
+   "name": "TB2S",
+   "year": 2020,
+   "note": "加衛星通訊",
+   "src": "WP"
+  },
+  {
+   "name": "TB2T-AI",
+   "year": 2025,
+   "note": "渦輪增壓發動機與 AI 功能",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "在防空火力空隙間盤旋，找到車輛後自己標定、自己投彈。",
+   "src": "WP"
+  },
+  {
+   "text": "替火砲修正彈著，並拍攝戰果影片。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2020-02",
+   "conflict": "敘利亞伊德利卜",
+   "who": "土耳其",
+   "result": "春之盾行動攻擊敘利亞地面部隊",
+   "src": "WP"
+  },
+  {
+   "date": "2020",
+   "conflict": "第二次納卡戰爭",
+   "who": "亞塞拜然",
+   "result": "大量擊毀防空系統與裝甲車",
+   "src": "WP"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "初期成效大；到 2025-02 可查證損失 26 架",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "Turkish Armed Forces",
+   "zh": "土耳其三軍與憲兵",
+   "country": "TR",
+   "status": "active",
+   "qty": 200,
+   "note": "200 架以上",
+   "branch": "跨軍種",
+   "src": "WP"
+  },
+  {
+   "name": "Polish Armed Forces",
+   "zh": "波蘭軍隊",
+   "country": "PL",
+   "status": "active",
+   "qty": 24,
+   "note": "採購數",
+   "branch": "空軍",
+   "src": "WP"
+  },
+  {
+   "name": "Pakistan Armed Forces",
+   "zh": "巴基斯坦軍隊",
+   "country": "PK",
+   "status": "active",
+   "qty": 24,
+   "branch": "跨軍種",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Moroccan Armed Forces",
+   "zh": "摩洛哥皇家軍隊",
+   "country": "MA",
+   "status": "active",
+   "qty": 19,
+   "branch": "跨軍種",
+   "src": "WP"
+  },
+  {
+   "name": "Romanian Army",
+   "zh": "羅馬尼亞陸軍",
+   "country": "RO",
+   "status": "active",
+   "qty": 18,
+   "note": "採購數",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Qatari Armed Forces",
+   "zh": "卡達軍隊",
+   "country": "QA",
+   "status": "active",
+   "qty": 6,
+   "branch": "跨軍種",
+   "src": "WP"
+  },
+  {
+   "name": "Ukrainian Armed Forces",
+   "zh": "烏克蘭軍隊",
+   "country": "UA",
+   "status": "active",
+   "note": "數量未公開",
+   "branch": "空軍、海軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "機體",
+   "Baykar",
+   "WP"
+  ],
+  [
+   "彈藥",
+   "Roketsan（MAM 系列）",
+   "WP"
+  ],
+  [
+   "光電球",
+   "Aselsan；早期 L3Harris Wescam",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：Baykar Bayraktar TB2",
+   "url": "https://en.wikipedia.org/wiki/Baykar_Bayraktar_TB2"
+  },
+  "BK": {
+   "type": "官方",
+   "title": "Baykar：Bayraktar TB2",
+   "url": "https://baykartech.com/en/uav/bayraktar-tb2/"
+  }
+ },
+ "aliases": [
+  "tb2",
+  "bayraktar"
+ ],
+ "count": 800,
+ "count_src": "WP"
+}

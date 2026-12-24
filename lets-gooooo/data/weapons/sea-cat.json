@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "sea-cat",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "munition",
  "category": "sam",
+ "role": "point",
  "icon": "missile",
  "name": {
   "zh": "海貓防空飛彈",
@@ -81,6 +82,10 @@
   "unit_cost": {
    "value": "約 13.4 萬美元（1989 財政年度）",
    "src": "ZC"
+  },
+  "combat_system": {
+   "value": "GWS.20（手動）／21（雷達輔助）／22（半自動）／24（全自動）",
+   "src": "FSC"
   }
  },
  "facts": [],
@@ -120,6 +125,14 @@
    "id": "hms-hermes",
    "note": "× 2",
    "src": "FHE"
+  },
+  {
+   "id": "alvand-class",
+   "src": "P_ALVANDCLAS"
+  },
+  {
+   "id": "ara-general-belgrano",
+   "src": "P_ARAGENERAL"
   }
  ],
  "usage": [
@@ -221,6 +234,16 @@
    "type": "維基",
    "title": "中文維基百科：海貓飛彈",
    "url": "https://zh.wikipedia.org/wiki/海貓飛彈"
+  },
+  "P_ALVANDCLAS": {
+   "type": "維基",
+   "title": "Wikipedia：Alvand-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Alvand-class_frigate"
+  },
+  "P_ARAGENERAL": {
+   "type": "維基",
+   "title": "Wikipedia：ARA General Belgrano",
+   "url": "https://en.wikipedia.org/wiki/ARA_General_Belgrano"
   }
  },
  "variants_note": "陸用型 Tigercat 用三聯裝拖車；瑞典編號 Rb 07"

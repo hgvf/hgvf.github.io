@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "learjet-35",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "aircraft",
+ "role": "bizjet",
  "icon": "jet",
  "name": {
   "zh": "Learjet 35",
@@ -117,6 +118,78 @@
   "unit_cost": {
    "value": "310 萬美元（1996 年幣值）",
    "src": "ZL"
+  },
+  "engine_maker": {
+   "value": "Garrett（今 Honeywell）TFE731-2-2B ×2",
+   "src": "TFE"
+  },
+  "seats": {
+   "value": "雙駕駛，客艙 6–8 人",
+   "src": "FLJ"
+  },
+  "avionics": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "Wikipedia：Garrett TFE731"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "Wikipedia：Garrett TFE731"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "Wikipedia：Garrett TFE731"
+   ]
+  },
+  "compat_weapons": {
+   "value": "不掛武器",
+   "src": "FLJ"
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "Wikipedia：Garrett TFE731"
+   ]
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "Wikipedia：Garrett TFE731"
+   ]
+  },
+  "takeoff_m": {
+   "value": 1458,
+   "src": "FLJ",
+   "note": "原文 4,784 ft"
+  },
+  "landing_m": {
+   "value": 879,
+   "src": "FLJ",
+   "note": "原文 2,884 ft"
+  },
+  "stol": {
+   "value": "可在地區機場的短跑道降落",
+   "src": "FLJ"
+  },
+  "refuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "Wikipedia：Garrett TFE731"
+   ]
+  },
+  "cabin": {
+   "value": "6–8 名乘客",
+   "src": "FLJ"
   }
  },
  "facts": [
@@ -182,7 +255,26 @@
    "type": "維基",
    "title": "中文維基百科：里爾35",
    "url": "https://zh.wikipedia.org/wiki/里爾35"
+  },
+  "TFE": {
+   "type": "維基",
+   "title": "Wikipedia：Garrett TFE731",
+   "url": "https://en.wikipedia.org/wiki/Garrett_TFE731"
   }
  },
- "variants_note": "35A 為換裝發動機的主力型；Model 36 加大油箱；美軍編號 C-21A"
+ "variants_note": "35A 為換裝發動機的主力型；Model 36 加大油箱；美軍編號 C-21A",
+ "units": [
+  {
+   "name": "Escuadrón Fénix",
+   "zh": "鳳凰中隊",
+   "country": "AR",
+   "status": "disbanded",
+   "src": "FLJ",
+   "branch": "阿根廷空軍",
+   "period": "1982",
+   "note": "徵用民用機，做佯動與偵察"
+  }
+ ],
+ "units_asof": "2026-12",
+ "units_note": "只列有參戰紀錄的單位，其他操作國沒有逐一整理。"
 }

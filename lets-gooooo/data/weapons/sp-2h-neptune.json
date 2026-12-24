@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "sp-2h-neptune",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "aircraft",
+ "role": "patrol",
  "icon": "jet",
  "name": {
   "zh": "SP-2H 海王星巡邏機",
@@ -114,6 +115,90 @@
     "Wikipedia：Lockheed P-2 Neptune",
     "中文維基百科：P-2 海王星巡邏機"
    ]
+  },
+  "engine_maker": {
+   "value": "Wright R-3350-32W 活塞 ×2；Westinghouse J34-WE-34 噴射 ×2",
+   "src": "FNP"
+  },
+  "seats": {
+   "value": "多人機組；機首有觀測員席",
+   "src": "FNP"
+  },
+  "avionics": {
+   "value": "搜索雷達、磁探儀、聲標監聽台",
+   "src": "FNP"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：HMS Sheffield (D80)"
+   ]
+  },
+  "compat_weapons": {
+   "value": "魚雷、深水炸彈、2.75 吋火箭，合計約 3,630 kg",
+   "src": "FNP"
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
+  },
+  "takeoff_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
+  },
+  "landing_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
+  },
+  "stol": {
+   "value": "需跑道；起飛時開噴射發動機加力，巡航時關掉",
+   "src": "FNP"
+  },
+  "refuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
+  },
+  "mission_sensors": {
+   "value": "AN/APS-20 搜索雷達（機腹）、AN/ASQ-8 磁探儀（尾桿）、機首觀測艙",
+   "src": "FNP"
+  },
+  "sonobuoys": {
+   "value": "由後機身投放，以無線電監聽",
+   "src": "FNP"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+   ]
   }
  },
  "facts": [
@@ -164,11 +249,6 @@
    "原廠",
    "Lockheed",
    "FNP"
-  ],
-  [
-   "雷達",
-   "AN/APS-20",
-   "FNP"
   ]
  ],
  "aliases": [
@@ -181,5 +261,19 @@
    "url": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune"
   }
  },
- "variants_note": "SP-2H 是 P-2H 的反潛升級型；日本另有川崎 P-2J"
+ "variants_note": "SP-2H 是 P-2H 的反潛升級型；日本另有川崎 P-2J",
+ "units": [
+  {
+   "name": "Escuadrilla Aeronaval de Exploración",
+   "zh": "海航偵察中隊",
+   "country": "AR",
+   "status": "retired",
+   "src": "FNP",
+   "branch": "阿根廷海軍航空兵",
+   "period": "1958–1982",
+   "qty": 16,
+   "note": "歷年各型合計至少 16 架；1982 年追蹤雪菲爾號"
+  }
+ ],
+ "units_asof": "2026-12"
 }

@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "perry",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "frigate",
  "icon": "ship",
  "name": {
   "zh": "派里級",
@@ -118,6 +119,22 @@
   "unit_cost": {
    "value": "約 1.22 億美元",
    "src": "PE"
+  },
+  "combat_system": {
+   "value": "海軍戰術資料系統（NTDS）＋ Mk 92 射控",
+   "src": "PE"
+  },
+  "launchers": {
+   "value": "Mk 13 單臂發射架（40 枚，SM-1 與魚叉共用），2003–05 年美軍拆除；台灣成功級另裝雄二／雄三箱型發射器",
+   "src": "PE"
+  },
+  "integration": {
+   "value": "Mk 92 射控把搜索、追蹤與照射合在同一套（源自荷蘭 WM-25），配 STIR 照射雷達；土耳其 G 級換 GENESIS 系統並加 Mk 41",
+   "src": "M92"
+  },
+  "datalink": {
+   "value": "LAMPS 直升機系統；土耳其升級型有 Link 16／22",
+   "src": "PE"
   }
  },
  "facts": [],
@@ -204,6 +221,11 @@
    "type": "維基",
    "title": "維基百科（zh）：中華民國海軍一四六艦隊",
    "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%B5%B7%E8%BB%8D%E4%B8%80%E5%9B%9B%E5%85%AD%E8%89%A6%E9%9A%8A"
+  },
+  "M92": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 92 Fire Control System",
+   "url": "https://en.wikipedia.org/wiki/Mark_92_Guided_Missile_Fire_Control_System"
   }
  },
  "ships": [

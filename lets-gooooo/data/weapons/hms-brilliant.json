@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "hms-brilliant",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "frigate",
  "icon": "ship",
  "name": {
   "zh": "輝煌號 F90",
@@ -151,6 +152,25 @@
   "unit_cost": {
    "value": "£1.022 億（艦級條目；本艦條目作約 £1.1 億）",
    "src": "T22"
+  },
+  "combat_system": {
+   "value": "CAAIS",
+   "src": "T22"
+  },
+  "launchers": {
+   "value": "海狼 6 聯裝 ×2；飛魚 ×4；STWS-2 三聯裝魚雷管 ×2",
+   "src": "T22"
+  },
+  "integration": {
+   "value": "海狼自動偵測、追蹤並接戰，不必人工瞄準",
+   "src": "T22"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 22 frigate",
+    "Wikipedia：Link 16"
+   ]
   }
  },
  "facts": [

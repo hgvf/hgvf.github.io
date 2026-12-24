@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "hms-hermes",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "carrier",
+ "role": "stovl",
  "icon": "ship",
  "name": {
   "zh": "赫密士號航艦",
@@ -150,6 +151,41 @@
   "unit_cost": {
    "value": "£1,800 萬，另電子裝備 £100 萬（1959）",
    "src": "HER"
+  },
+  "combat_system": {
+   "value": "1959 年：綜合顯示系統（CDS）；1980 年後加 Ferranti 1600E 電腦",
+   "src": "CEN"
+  },
+  "launchers": {
+   "value": "海貓 4 聯裝 ×2（GWS.22）",
+   "src": "HER"
+  },
+  "integration": {
+   "value": "984 型 3D 雷達的航跡送進 CDS 顯示；1971–73 年拆除 984 型雷達",
+   "src": "HER"
+  },
+  "datalink": {
+   "value": "原構想把 984 型雷達航跡傳給郡級驅逐艦",
+   "src": "CTY"
+  },
+  "catapult": {
+   "value": "建成時蒸汽彈射器 ×2，1971–73 年拆除；1981 年改 12° 滑躍甲板",
+   "src": "HER"
+  },
+  "arresting": {
+   "value": "建成時有攔阻索，1971–73 年拆除；海獵鷹垂直降落，不需要",
+   "src": "HER"
+  },
+  "elevators": {
+   "value": "有 1 部舷側升降機",
+   "src": "HER"
+  },
+  "sortie_rate": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Hermes (R12)",
+    "Wikipedia：Centaur-class aircraft carrier"
+   ]
   }
  },
  "facts": [
@@ -220,6 +256,16 @@
    "type": "維基",
    "title": "Wikipedia：HMS Hermes (R12)",
    "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(R12)"
+  },
+  "CEN": {
+   "type": "維基",
+   "title": "Wikipedia：Centaur-class aircraft carrier",
+   "url": "https://en.wikipedia.org/wiki/Centaur-class_aircraft_carrier"
+  },
+  "CTY": {
+   "type": "維基",
+   "title": "Wikipedia：County-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
   }
  },
  "single": true,

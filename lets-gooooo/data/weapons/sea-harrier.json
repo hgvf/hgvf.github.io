@@ -2,9 +2,15 @@
  "schema": "lets-weapon/1",
  "id": "sea-harrier",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "aircraft",
+ "role": "fighter",
+ "generation": {
+  "value": 3,
+  "src": "FSH",
+  "note": "維基百科分類：第三代噴射戰鬥機"
+ },
  "icon": "jet",
  "name": {
   "zh": "海獵鷹 FRS.1",
@@ -101,6 +107,109 @@
   "unit_cost": {
    "value": "約 1,200 萬英鎊（FA2 新造，1990）",
    "src": "FSH"
+  },
+  "engine_maker": {
+   "value": "Rolls-Royce（Bristol 設計）Pegasus Mk 104",
+   "src": "PEG"
+  },
+  "seats": {
+   "value": "單座；印度另購 T.60 雙座教練機",
+   "src": "FSH"
+  },
+  "avionics": {
+   "value": "Blue Fox 雷達（FA2 換 Blue Vixen）、AD2770 戰術導航、MADGE 微波進場輔助",
+   "src": "FSH"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "ew_suite": {
+   "value": "FA2 有雷達預警接收器",
+   "src": "FSH"
+  },
+  "compat_weapons": {
+   "value": "空對空：AIM-9 響尾蛇、Magic（印度）、AMRAAM（FA2）；反艦：海鷹；反輻射：ALARM、Martel；對地：炸彈、集束彈、68 mm 火箭；30 mm ADEN 機砲莢艙",
+   "src": "FSH"
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "takeoff_m": {
+   "value": 137,
+   "src": "FSH",
+   "text": "137（空戰巡邏）／107（偵察）",
+   "note": "甲板滑跑距離，配滑躍甲板；原文 450／350 ft"
+  },
+  "landing_m": {
+   "value": 0,
+   "src": "FSH",
+   "text": "垂直降落"
+  },
+  "stol": {
+   "value": "短場起飛、垂直降落（STOVL）；滑躍甲板可多帶重量起飛，也可垂直起飛（最重約 7,990 kg）",
+   "src": "FSH"
+  },
+  "refuel": {
+   "value": "可受油，外掛受油管",
+   "src": "FSH"
+  },
+  "afterburner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "intake": {
+   "value": "單發動機配兩側進氣口，由 4 個可轉向噴嘴排氣",
+   "src": "FSH"
+  },
+  "hobs": {
+   "value": "AIM-9L 能追蹤大角度目標，但沒有頭盔瞄具可指向",
+   "src": "AIM9"
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "twr": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "g_limit": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
+  },
+  "stealth": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia：Rolls-Royce Pegasus"
+   ]
   }
  },
  "facts": [
@@ -178,10 +287,93 @@
    "type": "維基",
    "title": "Wikipedia：HMS Invincible (R05)",
    "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)"
+  },
+  "PEG": {
+   "type": "維基",
+   "title": "Wikipedia：Rolls-Royce Pegasus",
+   "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Pegasus"
+  },
+  "AIM9": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
   }
  },
  "todo": [
   "多為 FA2 的數值，不是 1982 年的 FRS.1"
  ],
- "variants_note": "FRS.1（1982 年參戰型）、印度 FRS.51、FA2（藍雌狐雷達與 AMRAAM）"
+ "variants_note": "FRS.1（1982 年參戰型）、印度 FRS.51、FA2（藍雌狐雷達與 AMRAAM）",
+ "units": [
+  {
+   "name": "800 Naval Air Squadron",
+   "zh": "第 800 中隊",
+   "country": "GB",
+   "status": "retired",
+   "src": "FSH",
+   "branch": "皇家海軍艦隊航空隊",
+   "period": "1980–2004",
+   "note": "1982 年上赫姆斯號"
+  },
+  {
+   "name": "801 Naval Air Squadron",
+   "zh": "第 801 中隊",
+   "country": "GB",
+   "status": "retired",
+   "src": "FSH",
+   "branch": "皇家海軍艦隊航空隊",
+   "period": "1981–2006",
+   "note": "1982 年上無敵號；最後一個使用單位"
+  },
+  {
+   "name": "809 Naval Air Squadron",
+   "zh": "第 809 中隊",
+   "country": "GB",
+   "status": "retired",
+   "src": "FSH",
+   "branch": "皇家海軍艦隊航空隊",
+   "period": "1982",
+   "note": "為福克蘭戰爭臨時成軍"
+  },
+  {
+   "name": "899 Naval Air Squadron",
+   "zh": "第 899 中隊",
+   "country": "GB",
+   "status": "retired",
+   "src": "FSH",
+   "branch": "皇家海軍艦隊航空隊",
+   "period": "1980–2005",
+   "note": "換裝訓練與總部單位"
+  },
+  {
+   "name": "INAS 300 “White Tigers”",
+   "zh": "第 300 中隊「白虎」",
+   "country": "IN",
+   "status": "retired",
+   "src": "FSH",
+   "branch": "印度海軍航空兵",
+   "base": "果亞 Hansa 基地",
+   "period": "1983–2016",
+   "note": "後來改用 MiG-29K"
+  },
+  {
+   "name": "INAS 551",
+   "zh": "第 551 中隊",
+   "country": "IN",
+   "status": "retired",
+   "branch": "印度海軍航空兵",
+   "period": "1990–2005",
+   "src": "FSH"
+  },
+  {
+   "name": "INAS 552",
+   "zh": "第 552 中隊",
+   "country": "IN",
+   "status": "retired",
+   "src": "FSH",
+   "branch": "印度海軍航空兵",
+   "period": "2005–2016",
+   "note": "訓練單位"
+  }
+ ],
+ "units_asof": "2026-12"
 }

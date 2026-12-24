@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "maya",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "destroyer",
  "icon": "ship",
  "name": {
   "zh": "摩耶級",
@@ -104,6 +105,22 @@
   "unit_cost": {
    "value": "¥1,648 億",
    "src": "MC"
+  },
+  "combat_system": {
+   "value": "神盾 Baseline 9C（日本稱 J7）",
+   "src": "MC"
+  },
+  "launchers": {
+   "value": "Mk 41 ×96 管（64＋32）；17 式反艦飛彈 4 聯裝 ×2；三聯裝魚雷管 ×2",
+   "src": "MC"
+  },
+  "integration": {
+   "value": "可用別艘艦或預警機的目標資料發射 SM-6；兩艘摩耶級做過一艘追蹤、另一艘擊落的試驗",
+   "src": "CEC"
+  },
+  "datalink": {
+   "value": "CEC（日本第一級）",
+   "src": "MC"
   }
  },
  "facts": [
@@ -193,6 +210,11 @@
    "type": "維基",
    "title": "Wikipedia：Maya-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "CEC": {
+   "type": "維基",
+   "title": "Wikipedia：Cooperative Engagement Capability",
+   "url": "https://en.wikipedia.org/wiki/Cooperative_Engagement_Capability"
   }
  },
  "ships": [

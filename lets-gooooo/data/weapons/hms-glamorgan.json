@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "hms-glamorgan",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "destroyer",
  "icon": "ship",
  "name": {
   "zh": "格拉摩根號 D19",
@@ -145,6 +146,22 @@
   },
   "unit_cost": {
    "value": "£1,410 萬（建造估價）；1977–80 年改裝另花 £6,300 萬",
+   "src": "CTY"
+  },
+  "combat_system": {
+   "value": "ADAWS；智利接手後換 SISDEF-100",
+   "src": "GMG"
+  },
+  "launchers": {
+   "value": "海蛞蝓雙臂發射架 ×1；海貓 ×2；飛魚 ×4",
+   "src": "GMG"
+  },
+  "integration": {
+   "value": "ADAWS 協助指揮全艦武器，配海蛞蝓 Mk 2",
+   "src": "GMG"
+  },
+  "datalink": {
+   "value": "原構想由裝 984 型雷達的航艦用資料鏈傳送目標",
    "src": "CTY"
   }
  },

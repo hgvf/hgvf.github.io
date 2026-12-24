@@ -21,7 +21,7 @@ export async function mount(root, raw) {
   const now = () => TL.sToT(s);
 
   const glyph = (u, c) => u.kind === 'ship' ? `<svg class="ti" viewBox="-12 -6 24 12"><path d="${shipPath(u.size, u.size === 'CV' ? 11 : u.size === 'FF' || u.size === 'PC' ? 7 : 10)}" fill="${c}"/></svg>` : `<svg class="ti" viewBox="${VBOX[u.kind] || VBOX.base}"><path d="${PATH[u.kind] || PATH.base}" fill="${c}"/></svg>`;
-  const legend = () => { const seen = {}; for (const u of Object.values(U)) seen[u.kind === 'ship' ? { CV: '航艦', FF: '巡防艦', PC: '巡邏艇', AUX: '輔助艦' }[u.size] || '驅逐艦' : { jet: '戰鬥／攻擊機', prop: '慢速機', heli: '直升機', drone: '無人機', msl: '飛彈', sub: '潛艦', tank: '裝甲', sam: '防空陣地', inf: '地面部隊', base: '基地' }[u.kind]] ??= u; return `<div class="legend">${Object.entries(seen).map(([n, u]) => `<span class="chip">${glyph(u, '#2b1f14')} ${n}</span>`).join('')}<span class="chip">位置示意</span></div>`; };
+  const legend = () => { const seen = {}; for (const u of Object.values(U)) seen[u.kind_zh ? u.kind_zh : u.kind === 'ship' ? { CV: '航艦', FF: '巡防艦', PC: '巡邏艇', AUX: '輔助艦' }[u.size] || '驅逐艦' : { jet: '戰鬥／攻擊機', prop: '慢速機', heli: '直升機', drone: '無人機', msl: '飛彈', sub: '潛艦', tank: '裝甲', sam: '防空陣地', inf: '地面部隊', base: '基地' }[u.kind]] ??= u; return `<div class="legend">${Object.entries(seen).map(([n, u]) => `<span class="chip">${glyph(u, '#2b1f14')} ${n}</span>`).join('')}<span class="chip">位置示意</span></div>`; };
   const cover = artTag(`battles/${B.id}/cover`, plain(B.title.zh)).replace('<img', '<img class="cover"').replace('<video', '<video class="cover"');
 
   root.innerHTML = `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${SYMBOLS}</defs></svg><div class="wrap">

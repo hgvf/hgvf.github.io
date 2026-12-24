@@ -26,8 +26,8 @@
  <div class="wrap main">
   <div>
    <section class="catalog glass" id="vCat" aria-label="全部武器" hidden>
-    <div class="filters"><div class="chips" id="cats"></div>
-     <div class="frow"><input id="cq" type="search" placeholder="名稱、型號、國家" aria-label="篩選"><select id="cc" aria-label="使用國"></select><select id="cs" aria-label="排序"><option value="cat">依分類</option><option value="yr">依年份</option><option value="low">缺最多規格的先</option></select><span id="cn"></span></div></div>
+    <div class="filters"><div class="chips" id="cats"></div><div class="chips sub" id="roles"></div>
+     <div class="frow"><input id="cq" type="search" placeholder="名稱、型號、國家" aria-label="篩選"><select id="cc" aria-label="使用國"></select><select id="cm" aria-label="廠商"></select><select id="cs" aria-label="排序"><option value="cat">依分類</option><option value="yr">依年份</option><option value="low">缺最多規格的先</option></select><span id="cn"></span></div></div>
     <div class="cards" id="cards"></div>
     <div id="todo"></div>
    </section>
@@ -54,6 +54,7 @@
 
 <div class="ov" id="palOv"><div class="pal glass" role="dialog" aria-label="搜尋"><input id="q" placeholder="搜尋元件、彈藥、載台…（中英文、型號）" autocomplete="off" aria-label="搜尋"><div id="pres"></div></div></div>
 <div class="ov" id="vsOv"><div class="vsm" role="dialog" aria-label="同類完整比較"><div id="vsBody"></div></div></div>
+<div class="ov" id="mkOv"><div class="vsm" role="dialog" aria-label="廠商武器列表"><div id="mkBody"></div></div></div>
 <div class="ov" id="simOv"><div class="vsm" role="dialog" aria-label="攔截模擬"><div id="simBody"></div></div></div>
 <div class="ov" id="cmpOv"><div class="cmpm glass" role="dialog" aria-label="並排比較"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h3 style="font-size:24px">並排比較</h3><button class="ib" id="cmpX" aria-label="關閉">✕</button></div><div id="cmpBody"></div></div></div>
 <div class="tray glass" id="tray"></div>

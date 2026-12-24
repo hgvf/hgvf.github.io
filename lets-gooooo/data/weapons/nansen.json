@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "nansen",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
+ "role": "frigate",
  "icon": "ship",
  "name": {
   "zh": "南森級",
@@ -106,6 +107,22 @@
   "unit_cost": {
    "value": "5 艘共約 210 億挪威克朗，平均每艘約 42 億",
    "src": "FN"
+  },
+  "combat_system": {
+   "value": "神盾；反潛用 Kongsberg MSI 2005F",
+   "src": "FN"
+  },
+  "launchers": {
+   "value": "Mk 41 ×8 管（預留第二組）；NSM ×8；魚雷管 ×4",
+   "src": "FN"
+  },
+  "integration": {
+   "value": "防空由神盾負責，反潛由 MSI 2005F 負責，兩者分工",
+   "src": "FN"
+  },
+  "datalink": {
+   "value": "Link 16（挪威巡防艦）",
+   "src": "L16"
   }
  },
  "facts": [],
@@ -162,6 +179,11 @@
    "type": "維基",
    "title": "中文維基百科：南森級巡防艦",
    "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%A3%AE%E7%B4%9A%E5%B7%A1%E9%98%B2%E8%89%A6"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
   }
  },
  "ships": [

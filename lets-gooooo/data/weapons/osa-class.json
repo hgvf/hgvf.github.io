@@ -1,0 +1,300 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "osa-class",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "fast-attack",
+ "icon": "ship",
+ "name": {
+  "zh": "黃蜂級飛彈快艇（205 型）",
+  "en": "Osa-class missile boat"
+ },
+ "year": 1960,
+ "maker": "蘇聯多家船廠（205 型）",
+ "countries": [
+  "RU",
+  "SY",
+  "EG",
+  "IN",
+  "CN",
+  "CU",
+  "PL",
+  "DE",
+  "FI",
+  "DZ",
+  "VN",
+  "KP",
+  "IQ"
+ ],
+ "summary": "史上造最多的飛彈快艇，蘇聯造 400 艘以上，中國另造約 120 艘。200 噸小艇裝 4 枚冥河反艦飛彈，1971 年讓印度火燒喀拉蚩，1973 年卻在電子干擾下打不中以色列快艇。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 171.5,
+   "src": "WP",
+   "note": "Osa I；Osa II 192 噸"
+  },
+  "displacement_full_t": {
+   "value": 209,
+   "src": "WP",
+   "note": "Osa I；Osa II 235 噸"
+  },
+  "length_ship_m": {
+   "value": 38.6,
+   "src": "WP"
+  },
+  "beam_m": {
+   "value": 7.64,
+   "src": "WP"
+  },
+  "draft_m": {
+   "value": 1.73,
+   "src": "WP"
+  },
+  "speed_ship_kn": {
+   "value": 38.5,
+   "src": "WP",
+   "note": "Osa I；Osa II 42 節"
+  },
+  "range_nm": {
+   "value": 1800,
+   "src": "WP",
+   "note": "14 節；30 節 800 浬、35 節 500 浬"
+  },
+  "endurance_days": {
+   "value": 5,
+   "src": "WP"
+  },
+  "crew": {
+   "value": 28,
+   "src": "WP"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "WP"
+  },
+  "propulsion": {
+   "value": "M-503G 星型柴油機 ×3（Osa II 為 M-504B），3 軸",
+   "src": "WP"
+  },
+  "power_shp": {
+   "value": 12000,
+   "src": "WP",
+   "note": "4,000 馬力 ×3；Osa II 15,000 馬力"
+  },
+  "radar": {
+   "value": "Rangout 對海搜索與目標指示",
+   "src": "WP"
+  },
+  "fire_control": {
+   "value": "Klyon（P-15 飛彈）；MR-104 Rys（AK-230 機砲）",
+   "src": "WP"
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Osa-class missile boat",
+    "網路搜尋：Osa-class missile boat 規格"
+   ]
+  },
+  "ew_suite": {
+   "value": "Nikhrom 敵我識別與電子支援",
+   "src": "WP"
+  },
+  "armament": {
+   "value": "P-15 白蟻（SS-N-2 冥河）×4；AK-230 雙管 30 mm 砲 ×2（2,000 發）；部分加 Strela-2 肩射防空飛彈",
+   "src": "WP"
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Osa-class missile boat",
+    "網路搜尋：Osa-class missile boat 規格"
+   ]
+  },
+  "built_count": {
+   "value": 400,
+   "src": "WP",
+   "text": "400+",
+   "note": "蘇聯；中國另造約 120 艘"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Osa-class missile boat",
+    "網路搜尋：Osa-class missile boat 規格"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Osa-class missile boat",
+    "網路搜尋：Osa-class missile boat 規格"
+   ]
+  },
+  "launchers": {
+   "value": "P-15 密閉式發射箱 ×4；沒有垂直發射系統",
+   "src": "WP"
+  },
+  "integration": {
+   "value": "Rangout 雷達測得目標距離方位，Klyon 算出發射諸元給 P-15",
+   "src": "WP"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Osa-class missile boat",
+    "網路搜尋：Osa-class missile boat 規格"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "反艦飛彈",
+   "4",
+   "枚",
+   "WP"
+  ],
+  [
+   "極速",
+   "42",
+   "節",
+   "WP"
+  ],
+  [
+   "蘇聯產量",
+   "400+",
+   "艘",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "205 型（Osa I）",
+   "year": 1960,
+   "note": "160 艘；P-15 飛彈、M-503G 主機",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "成對出動，在 40 公里外齊射冥河飛彈後高速脫離。",
+   "src": "WP"
+  },
+  {
+   "text": "飛彈尋標器抗干擾弱，對手用干擾絲與電子干擾可大量騙偏。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1971-12",
+   "conflict": "第三次印巴戰爭",
+   "who": "印度",
+   "result": "三叉戟與蟒蛇行動攻擊喀拉蚩，擊沉巴基斯坦軍艦與商船",
+   "src": "WP"
+  },
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭",
+   "who": "敘利亞、埃及",
+   "result": "在拉塔基亞、巴爾提姆海戰遭以色列快艇擊沉多艘",
+   "src": "WP"
+  },
+  {
+   "date": "1980-11-29",
+   "conflict": "兩伊戰爭",
+   "who": "伊拉克",
+   "result": "多艘遭伊朗 F-4 的小牛飛彈擊沉",
+   "src": "WP"
+  },
+  {
+   "date": "2024-12-10",
+   "conflict": "敘利亞政權垮台後",
+   "who": "敘利亞",
+   "result": "停泊在港內的黃蜂級遭以色列擊沉",
+   "src": "WP"
+  }
+ ],
+ "ships": [
+  {
+   "name": "Osa II (India)",
+   "zh": "印度艇隊",
+   "pennant": "",
+   "country": "IN",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "共 8–9 艘，1971 年攻擊喀拉蚩；逐艦名稱尚未查到",
+   "src": "WP"
+  },
+  {
+   "name": "Osa I (Syria)",
+   "zh": "敘利亞 Osa I",
+   "pennant": "",
+   "country": "SY",
+   "builder": "蘇聯",
+   "status": "lost",
+   "note": "8 艘，1973 年參戰；現況未逐艘查證",
+   "src": "WP"
+  },
+  {
+   "name": "Osa II (Syria)",
+   "zh": "敘利亞 Osa II",
+   "pennant": "",
+   "country": "SY",
+   "builder": "蘇聯",
+   "status": "sunk",
+   "note": "10 艘，部分於 2024-12-10 遭擊沉",
+   "src": "WP"
+  },
+  {
+   "name": "Osa (Egypt)",
+   "zh": "埃及艇隊",
+   "pennant": "",
+   "country": "EG",
+   "builder": "蘇聯",
+   "status": "active",
+   "note": "共 13 艘；逐艦現況未查",
+   "src": "WP"
+  },
+  {
+   "name": "Osa I (Poland)",
+   "zh": "波蘭艇隊",
+   "pennant": "",
+   "country": "PL",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "共 13 艘",
+   "src": "WP"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "suppliers": [
+  [
+   "設計",
+   "蘇聯 Almaz 設計局",
+   "WP"
+  ],
+  [
+   "砲",
+   "AK-230",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：Osa-class missile boat",
+   "url": "https://en.wikipedia.org/wiki/Osa-class_missile_boat"
+  }
+ },
+ "variants_note": "後續有 205U（Osa II，32 艘）、205mod（19 艘）與外銷 205ER，主機換 M-504B；各型起始年份還沒查到。",
+ "ships_note": "500 艘以上分散在十多國，先以各國艇隊列出，不是逐艦名冊。",
+ "aliases": [
+  "osa",
+  "205",
+  "styx boat"
+ ]
+}

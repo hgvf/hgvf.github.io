@@ -1,0 +1,364 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "caesar",
+ "status": "draft",
+ "revision": "2026-12-24T16:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "spg",
+ "icon": "gun",
+ "name": {
+  "zh": "凱撒自走砲（6×6）",
+  "en": "CAESAR self-propelled howitzer"
+ },
+ "year": 2008,
+ "maker": "KNDS France（原 Nexter、GIAT）",
+ "countries": [
+  "FR",
+  "SA",
+  "ID",
+  "TH",
+  "UA",
+  "CZ",
+  "MA",
+  "BE",
+  "LT",
+  "AM",
+  "EE",
+  "DK"
+ ],
+ "summary": "法國卡車底盤自走砲，155 mm 52 倍徑長砲管。18 噸比履帶砲輕一半，60 秒放列、40 秒撤收，靠機動存活；烏克蘭用得最多。",
+ "specs": {
+  "caliber_mm": {
+   "value": 155,
+   "src": "WP"
+  },
+  "barrel_calibers": {
+   "value": 52,
+   "src": "WP"
+  },
+  "base_range_km": {
+   "value": 40,
+   "src": "WP",
+   "text": "4.5–40",
+   "note": "ERFB 增程彈"
+  },
+  "ext_range": {
+   "value": "火箭增程彈 55 km、神劍 46 km",
+   "src": "WP"
+  },
+  "rate_of_fire": {
+   "value": 6,
+   "src": "WP"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAESAR self-propelled howitzer",
+    "KNDS 型錄搜尋摘要"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆、增程、BONUS 反裝甲、神劍、Katana",
+   "src": "WP"
+  },
+  "elevation_deg": {
+   "value": "最大約 67°（1,200 mils）",
+   "src": "KNDS",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "loader": {
+   "value": "半自動裝彈",
+   "src": "KNDS",
+   "note": "搜尋或摘要取得，待核對原文"
+  },
+  "ready_rounds": {
+   "value": 18,
+   "src": "WP"
+  },
+  "emplace_min": {
+   "value": 1,
+   "src": "WP",
+   "note": "放列 60 秒、撤收 40 秒"
+  },
+  "fire_control": {
+   "value": "SIGMA 30 慣性定位、ATLAS 射控網",
+   "src": "WP"
+  },
+  "mobility": {
+   "value": "6×6 卡車；C-130、A400M 可載",
+   "src": "WP"
+  },
+  "weight_t": {
+   "value": 17.7,
+   "src": "WP"
+  },
+  "length_m": {
+   "value": 10,
+   "src": "WP"
+  },
+  "crew": {
+   "value": 5,
+   "src": "WP",
+   "note": "最少 3 人"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAESAR self-propelled howitzer",
+    "KNDS 型錄搜尋摘要"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAESAR self-propelled howitzer",
+    "KNDS 型錄搜尋摘要"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": 100,
+   "src": "WP",
+   "note": "越野 50"
+  },
+  "road_range_km": {
+   "value": 600,
+   "src": "WP"
+  },
+  "power_hp": {
+   "value": null,
+   "src": "WP",
+   "searched": [
+    "Wikipedia：CAESAR（只寫 Mk 2 為 460 hp）",
+    "KNDS 型錄搜尋摘要"
+   ]
+  },
+  "armor": {
+   "value": "裝甲駕駛室；砲班操砲時沒有掩護",
+   "src": "WP"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "40",
+   "km",
+   "WP"
+  ],
+  [
+   "放列",
+   "60",
+   "秒",
+   "WP"
+  ],
+  [
+   "射速",
+   "6",
+   "發/分",
+   "WP"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "CAESAR 6×6",
+   "year": 2008,
+   "note": "最早服役型",
+   "src": "WP"
+  },
+  {
+   "name": "CAESAR 8×8",
+   "year": 2015,
+   "note": "攜彈 36 發，防護較好",
+   "src": "WP"
+  },
+  {
+   "name": "CAESAR Mk 2",
+   "year": 2024,
+   "note": "460 hp 新動力、強化裝甲；法國訂 109 門（年份為首展年）",
+   "src": "WP"
+  }
+ ],
+ "usage": [
+  {
+   "text": "公路快速轉移，停車一分鐘內開火，打完立刻走。",
+   "src": "WP"
+  },
+  {
+   "text": "靠長射程待在對手多數火砲射程外。",
+   "src": "WP"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2009",
+   "conflict": "阿富汗",
+   "who": "法國",
+   "result": "首次實戰",
+   "src": "WP"
+  },
+  {
+   "date": "2011",
+   "conflict": "泰柬邊境衝突",
+   "who": "泰國",
+   "result": "對柬埔寨砲兵射擊",
+   "src": "WP"
+  },
+  {
+   "date": "2013",
+   "conflict": "馬利",
+   "who": "法國",
+   "result": "藪貓行動火力支援",
+   "src": "WP"
+  },
+  {
+   "date": "2016–2017",
+   "conflict": "摩蘇爾",
+   "who": "法國",
+   "result": "支援伊拉克部隊",
+   "src": "WP"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "可查證 25 門被毀、4 門受損",
+   "src": "WP"
+  }
+ ],
+ "units": [
+  {
+   "name": "French Army",
+   "zh": "法國陸軍",
+   "country": "FR",
+   "status": "active",
+   "note": "法軍現有數未列",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Saudi Arabian National Guard",
+   "zh": "沙烏地國民兵",
+   "country": "SA",
+   "status": "active",
+   "qty": 80,
+   "branch": "國民兵",
+   "src": "WP"
+  },
+  {
+   "name": "Indonesian Army",
+   "zh": "印尼陸軍",
+   "country": "ID",
+   "status": "active",
+   "qty": 37,
+   "note": "另追加 18 門",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Thai Army",
+   "zh": "泰國皇家陸軍",
+   "country": "TH",
+   "status": "active",
+   "qty": 6,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Czech Land Forces",
+   "zh": "捷克陸軍",
+   "country": "CZ",
+   "status": "planned",
+   "qty": 62,
+   "note": "8×8 型採購數",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Royal Moroccan Army",
+   "zh": "摩洛哥皇家陸軍",
+   "country": "MA",
+   "status": "active",
+   "qty": 36,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Belgian Land Component",
+   "zh": "比利時陸軍",
+   "country": "BE",
+   "status": "planned",
+   "qty": 28,
+   "note": "採購數",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Lithuanian Land Force",
+   "zh": "立陶宛陸軍",
+   "country": "LT",
+   "status": "planned",
+   "qty": 48,
+   "note": "採購數",
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Armenian Army",
+   "zh": "亞美尼亞陸軍",
+   "country": "AM",
+   "status": "active",
+   "qty": 36,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Estonian Land Forces",
+   "zh": "愛沙尼亞陸軍",
+   "country": "EE",
+   "status": "active",
+   "qty": 12,
+   "branch": "陸軍",
+   "src": "WP"
+  },
+  {
+   "name": "Danish Army",
+   "zh": "丹麥陸軍",
+   "country": "DK",
+   "status": "retired",
+   "qty": 19,
+   "note": "8×8 型，全數轉贈烏克蘭",
+   "branch": "陸軍",
+   "src": "WP"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "火砲與整合",
+   "KNDS France",
+   "WP"
+  ],
+  [
+   "底盤",
+   "Arquus；8×8 為 Tatra",
+   "WP"
+  ]
+ ],
+ "sources": {
+  "WP": {
+   "type": "維基",
+   "title": "Wikipedia：CAESAR self-propelled howitzer",
+   "url": "https://en.wikipedia.org/wiki/CAESAR_self-propelled_howitzer"
+  },
+  "KNDS": {
+   "type": "官方",
+   "title": "KNDS：CAESAR 6×6 型錄",
+   "url": "https://knds.com/fileadmin/user_upload/content/Newsroom/PressAreas/2024_Eurosatory/ceasar_6x6/CAESAR_6X6_EN.pdf"
+  }
+ },
+ "aliases": [
+  "caesar",
+  "凱撒"
+ ]
+}

@@ -2,9 +2,10 @@
  "schema": "lets-weapon/1",
  "id": "harpoon",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "munition",
  "category": "ssm",
+ "role": "subsonic",
  "icon": "missile",
  "name": {
   "zh": "魚叉反艦飛彈",
@@ -94,6 +95,10 @@
   "unit_cost": {
    "value": "140.7 萬美元（Block II，2020）",
    "src": "WH"
+  },
+  "datalink": {
+   "value": "Block II+ 有網路化資料鏈，飛行中可更新目標；早期型沒有",
+   "src": "WH"
   }
  },
  "facts": [
@@ -158,6 +163,26 @@
    "id": "tico",
    "note": "8 枚",
    "src": "WT"
+  },
+  {
+   "id": "a-6e",
+   "src": "P_A6E"
+  },
+  {
+   "id": "saar3-class",
+   "src": "P_SAAR3CLASS"
+  },
+  {
+   "id": "soryu-class",
+   "src": "P_SORYUCLASS"
+  },
+  {
+   "id": "hai-kun-class",
+   "src": "P_HAIKUNCLAS"
+  },
+  {
+   "id": "churchill",
+   "src": "P_CHURCHILL"
   }
  ],
  "fired_by": [
@@ -373,6 +398,31 @@
    "type": "公開資料",
    "title": "Designation-Systems：Boeing AGM/RGM/UGM-84 Harpoon",
    "url": "http://www.designation-systems.net/dusrm/m-84.html"
+  },
+  "P_A6E": {
+   "type": "維基",
+   "title": "Wikipedia：Grumman A-6 Intruder",
+   "url": "https://en.wikipedia.org/wiki/Grumman_A-6_Intruder"
+  },
+  "P_SAAR3CLASS": {
+   "type": "維基",
+   "title": "Wikipedia：Sa'ar 3-class missile boat",
+   "url": "https://en.wikipedia.org/wiki/Sa%27ar_3-class_missile_boat"
+  },
+  "P_SORYUCLASS": {
+   "type": "維基",
+   "title": "Wikipedia：Sōryū-class submarine",
+   "url": "https://en.wikipedia.org/wiki/S%C5%8Dry%C5%AB-class_submarine"
+  },
+  "P_HAIKUNCLAS": {
+   "type": "維基",
+   "title": "Wikipedia：Hai Kun-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Hai_Kun-class_submarine"
+  },
+  "P_CHURCHILL": {
+   "type": "維基",
+   "title": "Wikipedia：Churchill-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Churchill-class_submarine"
   }
  }
 }

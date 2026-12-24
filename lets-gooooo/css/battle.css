@@ -137,7 +137,7 @@ h2{font-size:clamp(24px,3vw,34px);line-height:1.1;margin:34px 0 12px;font-weight
 .d b{display:block;margin-bottom:4px}
 .d .vs{display:flex;gap:6px;flex-wrap:wrap}
 footer{margin:34px 0 40px;font-size:13px;color:var(--mut)}
-footer a{margin-right:12px;white-space:nowrap}
+footer a{margin-right:12px;overflow-wrap:anywhere}
 .legend{position:absolute;right:10px;bottom:10px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .legend .chip{background:#f8f0e3e6;color:#2b1f14;display:inline-flex;align-items:center;gap:4px;font-size:11.5px}
 @media(max-width:700px){.legend .chip:not(:last-child){display:none}}
