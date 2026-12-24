@@ -42,6 +42,13 @@ export const FLG=(()=>{
   EG:H(['#CE1126','#fff','#000'])+'<path d="M15,7.4l2.6,1v2.6l-1.4-.6v1.8h-2.4v-1.8l-1.4.6V8.4z" fill="#C09300"/>',
   BH:R(0,0,30,20,'#DA291C')+'<path d="M0,0H8'+Array.from({length:5},(_,i)=>'L12,'+(i*4+2)+'L8,'+(i*4+4)).join('')+'H0Z" fill="#fff"/>',
   ZA:R(0,0,30,10,'#E03C31')+R(0,10,30,10,'#001489')+'<path d="M0,0L12.5,10L0,20M12.5,10H30" fill="none" stroke="#fff" stroke-width="6.6"/><path d="M0,3L8.7,10L0,17Z" fill="#000" stroke="#FFB81C" stroke-width="1.6"/><path d="M0,0L12.5,10L0,20M12.5,10H30" fill="none" stroke="#007749" stroke-width="4"/>',
-  IR:H(['#239F40','#fff','#DA0000'])+'<circle cx="15" cy="10" r="1.8" fill="none" stroke="#DA0000" stroke-width=".6"/>'
+  IR:H(['#239F40','#fff','#DA0000'])+'<circle cx="15" cy="10" r="1.8" fill="none" stroke="#DA0000" stroke-width=".6"/>',
+  ID:H(['#CE1126','#fff']),UA:H(['#0057B7','#FFD700']),BG:H(['#fff','#00966E','#D62612']),
+  JO:H(['#000','#fff','#007A3D'])+'<path d="M0,0L15,10L0,20Z" fill="#CE1126"/>'+S(5,10,1.6,'#fff'),
+  OM:H(['#fff','#DB161B','#008000'])+R(0,0,8,20,'#DB161B')+'<path d="M2.6,2l3,3.4M5.6,2l-3,3.4" stroke="#fff" stroke-width=".8"/>',
+  MA:R(0,0,30,20,'#C1272D')+'<path d="M15,5.2L17.9,14.1L10.3,8.6H19.7L12.1,14.1Z" fill="none" stroke="#006233" stroke-width="1"/>',
+  IQ:H(['#CE1126','#fff','#000'])+R(9,9,3,2,'#007A3D')+R(13.5,9,3,2,'#007A3D')+R(18,9,3,2,'#007A3D'),
+  VE:H(['#FFCC00','#00247D','#CF142B'])+[[9.5,11.6],[11.2,10],[13.6,9],[16.4,9],[18.8,10],[20.5,11.6]].map(([x,y])=>S(x,y,.9,'#fff')).join(''),
+  SK:H(['#fff','#0B4EA2','#EE1C25'])+'<path d="M5,5h8v5q0,4-4,6q-4-2-4-6z" fill="#EE1C25" stroke="#fff" stroke-width=".8"/><path d="M9,6.6v6.6M7.2,8.4h3.6M6.6,10.4h4.8" stroke="#fff" stroke-width=".9"/>'
  };D.IN2=D.IN;return D})();
 export const flag = (c, h = 14) => FLG[c] ? `<svg class="flag" width="${h * 1.5}" height="${h}" viewBox="0 0 30 20" role="img" aria-label="${esc(country(c))}">${FLG[c]}</svg>` : `<span class="cc">${esc(c)}</span>`;

@@ -8,6 +8,8 @@ const SITE = 'https://hgvf.github.io/lets-gooooo/';
 const CSS = new URL('../css/add.css', import.meta.url).href;
 let auth = { user: null, isAdmin: false }, spec, dlg, tab, kind, focus = null, ready = null;
 
+/** Without a chosen role, says which fields each role adds on top of the common list. */
+const roleExtra = (spec, c) => { const l = Object.values(c.roles || {}).filter(v => v.add); return l.length ? `有些用途要多查幾項：${l.map(v => `${v.zh}＋${v.add.map(k => spec.fields[k].label).join('、')}`).join('；')}。\n` : ''; };
 export function weaponPrompt(spec, category, name, rec, role) {
   const c = spec.categories[category];
   const miss = rec ? validateWeapon(rec, spec).missing : null;
@@ -16,9 +18,9 @@ export function weaponPrompt(spec, category, name, rec, role) {
 （如果你能存取 repo hgvf/hgvf.github.io，改用 skills/lets-gooooo/SKILL.md 的流程直接寫檔。）
 
 分類：${category}（${c.zh}）${role ? `，role 用 "${role}"（${c.roles[role].zh}）` : ''}${rec ? `，id 沿用 "${rec.id}"，原始資料在 ${SITE}data/weapons/${rec.id}.json` : ''}
-role 必填，照實際用途選一個：${Object.entries(c.roles || {}).map(([k, v]) => `${k}＝${v.zh}`).join('、')}。${Object.values(c.roles || {}).some(v => v.gen) ? '戰鬥機另外要填 generation（第幾代）與出處。' : ''}
+${role ? '' : roleExtra(spec, c)}role 必填，照實際用途選一個：${Object.entries(c.roles || {}).map(([k, v]) => `${k}＝${v.zh}`).join('、')}。${Object.values(c.roles || {}).some(v => v.gen) ? '戰鬥機另外要填 generation（第幾代）與出處。' : ''}
 必須找齊的規格（每一項都要有數值＋出處；真的查不到就填 null 並列出至少 2 個查過的地方，不可以省略或猜）：
-${weaponFields(spec, category, rec?.single).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
+${weaponFields(spec, category, rec?.single, role).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
 出處規則：可用 ${spec.source_policy.allowed.join('、')}。不可用 ${[...new Set(Object.values(spec.source_policy.banned))].join('、')}；${[...new Set(Object.values(spec.source_policy.reference_only))].join('、')} 只能參考，不能當出處。
 另外要有：${Object.values(spec.common).join('；')}。
 ${rec ? `目前缺：${miss.map(m => m.label).join('、') || '無'}。原本標 unverified 或 status 是 demo 的數字也要重新查核。\n` : ''}全部處理完 status 才能填 "verified"，否則填 "draft"。

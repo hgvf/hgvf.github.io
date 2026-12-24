@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "county-class",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -112,6 +112,22 @@
   "unit_cost": {
    "value": "£1,262.5 萬（Hampshire）至 £1,690 萬（Norfolk），均為建造估價",
    "src": "CTY"
+  },
+  "combat_system": {
+   "value": "第二批：ADAWS；第一批用綜合顯示系統（CDS）的簡化版",
+   "src": "SEAS"
+  },
+  "launchers": {
+   "value": "海蛞蝓雙臂發射架 ×1；海貓 ×2；第二批後來加飛魚 ×4",
+   "src": "CTY"
+  },
+  "integration": {
+   "value": "第二批靠 ADAWS 才能用射程更長的海蛞蝓 Mk 2；901 雷達專責導引",
+   "src": "SEAS"
+  },
+  "datalink": {
+   "value": "原構想由裝 984 型雷達的航艦用資料鏈傳送目標",
+   "src": "CTY"
   }
  },
  "facts": [],
@@ -181,6 +197,11 @@
    "type": "維基",
    "title": "Wikipedia：HMS Glamorgan",
    "url": "https://en.wikipedia.org/wiki/HMS_Glamorgan"
+  },
+  "SEAS": {
+   "type": "維基",
+   "title": "Wikipedia：Seaslug",
+   "url": "https://en.wikipedia.org/wiki/Seaslug_(missile)"
   }
  },
  "ships": [

@@ -26,7 +26,7 @@ export function adapt(map, spec, terms) {
     e.vars = (r.variants || []).map(v => [v.name, v.year, v.note || '', sk(v.src)]);
     const L = a => a.filter(o => map[o.id]).map(o => [o.id, o.note || '', sk(o.src)]);
     if (r.mounted_on) e.on = L(r.mounted_on); if (r.fired_by) e.by = L(r.fired_by); if (r.loadout) e.loads = L(r.loadout);
-    if (r.usage?.length || r.combat?.length || r.combat_note) D.USE[r.id] = { use: (r.usage || []).map(u => [u.text, sk(u.src)]), war: (r.combat || []).map(w => [w.date, w.conflict, w.who || '', w.result, sk(w.src)]) };
+    if (r.usage?.length || r.combat?.length || r.combat_note) D.USE[r.id] = { use: (r.usage || []).map(u => [u.text, sk(u.src)]), war: (r.combat || []).map(w => [w.date, w.conflict, w.who || '', w.result, sk(w.src)]), note: r.combat_note || '' };
     if (r.guidance) D.GUIDE[r.id] = r.guidance.map(g => [g.phase, g.method, g.note || '', sk(g.src)]);
     if (r.profile) D.PROF[r.id] = rekey(r.profile);
     if (r.sim) D.SIM[r.id] = rekey(r.sim);

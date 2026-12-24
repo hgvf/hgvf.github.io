@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-invincible",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "stovl",
@@ -152,6 +152,44 @@
     "Wikipedia：HMS Invincible (R05)",
     "Wikipedia：Invincible-class aircraft carrier"
    ]
+  },
+  "combat_system": {
+   "value": "ADAWS",
+   "src": "FINNA"
+  },
+  "launchers": {
+   "value": "海鏢雙臂發射架 ×1（後來拆除）",
+   "src": "INV"
+  },
+  "integration": {
+   "value": "海鏢與 909 雷達、搜索雷達同屬 ADAWS",
+   "src": "FINNA"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Invincible (R05)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "catapult": {
+   "value": "無彈射器；滑躍甲板 7°，後來加到 12°",
+   "src": "INV"
+  },
+  "arresting": {
+   "value": "無，海獵鷹垂直降落",
+   "src": "INV"
+  },
+  "elevators": {
+   "value": "2 部，16.7 × 9.7 m",
+   "src": "HI"
+  },
+  "sortie_rate": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Invincible (R05)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
   }
  },
  "facts": [
@@ -236,6 +274,11 @@
    "type": "維基",
    "title": "Wikipedia：HMS Sheffield (D80)",
    "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
+  },
+  "FINNA": {
+   "type": "文獻",
+   "title": "Finna：New life for ADAWS（期刊文章摘要）",
+   "url": "https://www.finna.fi/Record/arto.014233109"
   }
  },
  "single": true,

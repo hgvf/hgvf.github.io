@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type26",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -114,6 +114,22 @@
   "unit_cost": {
    "value": "英國 Batch 1 每艘約 £13.1 億；Batch 2 五艘共約 £42 億",
    "src": "T26"
+  },
+  "combat_system": {
+   "value": "INTeACT ＋ Shared Infrastructure（BAE）",
+   "src": "BAE"
+  },
+  "launchers": {
+   "value": "海受體 ×48（疑為 12 管 ExLS，每管 4 枚）；Mk 41 ×24 管",
+   "src": "T26"
+  },
+  "integration": {
+   "value": "作戰軟體跑在共用伺服器上，介面開放，新武器用軟體接入",
+   "src": "BAE"
+  },
+  "datalink": {
+   "value": "Link 16（英國巡防艦）",
+   "src": "L16"
   }
  },
  "facts": [],
@@ -163,6 +179,16 @@
    "type": "維基",
    "title": "Wikipedia：Type 26 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_26_frigate"
+  },
+  "BAE": {
+   "type": "廠商",
+   "title": "BAE Systems：INTeACT Combat Management System",
+   "url": "https://www.baesystems.com/en/product/combat-management-systems"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
   }
  },
  "ships": [

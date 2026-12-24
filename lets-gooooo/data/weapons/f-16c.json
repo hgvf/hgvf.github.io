@@ -1,0 +1,484 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "draft",
+ "revision": "2026-12-24T14:30:00Z",
+ "id": "f-16c",
+ "kind": "platform",
+ "category": "aircraft",
+ "role": "fighter",
+ "generation": {
+  "value": 4,
+  "src": "F16"
+ },
+ "icon": "jet",
+ "name": {
+  "zh": "F-16C 戰隼（Block 50/52）",
+  "en": "F-16C Fighting Falcon Block 50/52"
+ },
+ "year": 1980,
+ "maker": "General Dynamics（今 Lockheed Martin）",
+ "countries": [
+  "US",
+  "TW",
+  "KR",
+  "SG",
+  "TR",
+  "GR",
+  "IL",
+  "PL",
+  "EG",
+  "PK",
+  "AE",
+  "CL",
+  "PT",
+  "RO",
+  "TH",
+  "ID",
+  "JO",
+  "BH",
+  "OM",
+  "MA",
+  "IQ",
+  "VE",
+  "UA",
+  "AR",
+  "SK",
+  "BG",
+  "PE",
+  "BE"
+ ],
+ "summary": "單發多用途戰鬥機，第一種採用線傳飛控與放寬靜穩定性的量產戰機，可承受 9G。1976 年以來造了 4,600 架以上，台灣把既有機隊升級成 F-16V，並另購 66 架 Block 70。",
+ "specs": {
+  "first_flight": {
+   "value": "1974-02-02（YF-16）",
+   "src": "F16"
+  },
+  "retired": {
+   "value": "使用中",
+   "src": "F16"
+  },
+  "max_speed_kmh": {
+   "value": 2178,
+   "src": "F16",
+   "note": "2.05 馬赫，12,200 m，無外掛；海平面 1,482 km/h"
+  },
+  "combat_radius_km": {
+   "value": 546,
+   "src": "F16",
+   "note": "4 枚 1,000 磅炸彈，高低高剖面"
+  },
+  "ferry_range_km": {
+   "value": 4217,
+   "src": "F16",
+   "note": "3 具副油箱"
+  },
+  "ceiling_m": {
+   "value": 15240,
+   "src": "F16"
+  },
+  "climb_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-16 Fighting Falcon",
+    "Wikipedia：F-16 variants"
+   ]
+  },
+  "empty_kg": {
+   "value": 8573,
+   "src": "F16"
+  },
+  "mtow_kg": {
+   "value": 19187,
+   "src": "F16"
+  },
+  "payload_kg": {
+   "value": 7711,
+   "src": "F16"
+  },
+  "hardpoints": {
+   "value": "11 處：翼尖 2、翼下 6、機身下 3",
+   "src": "F16"
+  },
+  "length_air_m": {
+   "value": 15.06,
+   "src": "F16"
+  },
+  "wingspan_m": {
+   "value": 9.96,
+   "src": "F16"
+  },
+  "height_m": {
+   "value": 4.88,
+   "src": "F16"
+  },
+  "crew": {
+   "value": 1,
+   "src": "F16",
+   "note": "F-16D 為 2 人"
+  },
+  "propulsion": {
+   "value": "F110-GE-129（Block 50）或 F100-PW-229（Block 52）渦輪扇 ×1",
+   "src": "F16"
+  },
+  "thrust": {
+   "value": "131.2 kN（F110，開後燃）；129.7 kN（F100）",
+   "src": "F16"
+  },
+  "radar": {
+   "value": "AN/APG-68；F-16V 換 APG-83 主動陣列雷達",
+   "src": "F16"
+  },
+  "armament": {
+   "value": "M61A1 20 mm 機砲 ×1（500 發）＋ 外掛",
+   "src": "F16"
+  },
+  "built_count": {
+   "value": 4604,
+   "src": "F16",
+   "note": "F-16 全系列"
+  },
+  "unit_cost": {
+   "value": "1,880 萬美元（C/D 型，1998 年）",
+   "src": "F16"
+  },
+  "engine_maker": {
+   "value": "General Electric（Block 50）／Pratt & Whitney（Block 52）",
+   "src": "F16"
+  },
+  "seats": {
+   "value": "C 型單座、D 型雙座（A／B、E／F 同樣前單後雙）",
+   "src": "F16"
+  },
+  "avionics": {
+   "value": "線傳飛控、抬頭顯示器、MIL-STD-1553 匯流排；LANTIRN、Sniper 或 Litening 瞄準莢艙；F-16V 加新任務電腦與防撞地系統（Auto GCAS）",
+   "src": "F16"
+  },
+  "datalink": {
+   "value": "Link 16",
+   "src": "L16"
+  },
+  "ew_suite": {
+   "value": "ALR-56M 雷達預警、ALQ-213 電戰管理（美軍換 ALR-69A 與 ALQ-257）；ALQ-131／184 干擾莢艙",
+   "src": "F16"
+  },
+  "compat_weapons": {
+   "value": "空對空：AIM-9、AIM-120、AIM-7、IRIS-T、Python 4/5；對地：小牛、JASSM、JDAM、JSOW、寶石路、SDB；反輻射：AGM-88；反艦：魚叉、企鵝；核彈：B61",
+   "src": "F16"
+  },
+  "flares": {
+   "value": "AN/ALE-47 投放器",
+   "src": "F16"
+  },
+  "chaff": {
+   "value": "AN/ALE-47 投放器，與熱焰彈共用；ADM-160 MALD 誘餌",
+   "src": "F16"
+  },
+  "takeoff_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-16 Fighting Falcon",
+    "Wikipedia：F-16 variants"
+   ]
+  },
+  "landing_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-16 Fighting Falcon",
+    "Wikipedia：F-16 variants"
+   ]
+  },
+  "stol": {
+   "value": "部分機尾裝減速傘，縮短落地滑行",
+   "src": "F16"
+  },
+  "refuel": {
+   "value": "可受油：座艙後方有硬管受油口",
+   "src": "F16"
+  },
+  "afterburner": {
+   "value": "有；不開 76.3 kN，開後燃 131.2 kN（F110）",
+   "src": "F16"
+  },
+  "intake": {
+   "value": "機腹固定式進氣口，有邊界層分隔板；曾試裝 DSI 但沒有量產",
+   "src": "F16"
+  },
+  "hobs": {
+   "value": "可；頭盔瞄具配 AIM-9X，尋標器離軸約 90°",
+   "src": "AIM9"
+  },
+  "helmet": {
+   "value": "JHMCS（Block 40 起）；後續換 Scorpion",
+   "src": "F16"
+  },
+  "twr": {
+   "value": 1.095,
+   "src": "F16",
+   "text": "1.095（一般）／1.24（半油）"
+  },
+  "g_limit": {
+   "value": 9,
+   "src": "F16"
+  },
+  "stealth": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F-16 Fighting Falcon",
+    "Wikipedia：F-16 variants"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "座椅",
+   "彈射椅後傾 30 度，減輕 G 力影響",
+   "F16"
+  ],
+  [
+   "飛行控制",
+   "第一種採用放寬靜穩定性與線傳飛控的戰機",
+   "F16"
+  ],
+  [
+   "首個作戰單位",
+   "1980-10-01，美國空軍第 388 聯隊第 34 中隊，猶他州 Hill 基地",
+   "F16"
+  ]
+ ],
+ "kpi": [
+  [
+   "全系列產量",
+   "4,604",
+   "架",
+   "F16"
+  ],
+  [
+   "過載上限",
+   "9",
+   "G",
+   "F16"
+  ],
+  [
+   "推重比",
+   "1.095",
+   "",
+   "F16"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "F-16A/B",
+   "year": 1978,
+   "note": "APG-66 雷達、F100 發動機；台灣 Block 20 共 150 架",
+   "src": "F16V"
+  },
+  {
+   "name": "F-16C/D Block 50/52",
+   "year": 1991,
+   "note": "F110-GE-129 或 F100-PW-229，可用 HARM 與 JDAM",
+   "src": "F16V"
+  },
+  {
+   "name": "F-16V／Block 70",
+   "year": 2015,
+   "note": "APG-83 主動陣列雷達、新任務電腦；台灣 139 架升級，另購 66 架新機",
+   "src": "F16V"
+  }
+ ],
+ "variants_note": "F-16E/F Block 60 是阿聯專用型，換 F110-GE-132 發動機與 APG-80 主動陣列雷達。",
+ "usage": [
+  {
+   "text": "空戰、對地攻擊與防空壓制都能執行；美軍主要用它打地面目標與雷達。",
+   "src": "F16"
+  },
+  {
+   "text": "頭盔瞄具對準敵機即可鎖定 AIM-9X，不必把機頭轉向目標。",
+   "src": "AIM9"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1981-06",
+   "conflict": "歌劇院行動",
+   "who": "以色列",
+   "result": "轟炸伊拉克歐西拉克反應爐",
+   "src": "F16"
+  },
+  {
+   "date": "1982-06",
+   "conflict": "黎巴嫩戰爭",
+   "who": "以色列",
+   "result": "F-16 記錄空戰擊落 44 架",
+   "src": "F16"
+  },
+  {
+   "date": "1986–1989",
+   "conflict": "阿富汗邊境",
+   "who": "巴基斯坦",
+   "result": "擊落 4 架 Su-22、2 架 MiG-23、1 架 Su-25、1 架 An-26",
+   "src": "F16"
+  },
+  {
+   "date": "1991",
+   "conflict": "沙漠風暴",
+   "who": "美國",
+   "result": "執行對地攻擊",
+   "src": "F16"
+  },
+  {
+   "date": "1999-05-02",
+   "conflict": "聯盟力量行動",
+   "who": "美國",
+   "result": "1 架在塞爾維亞西部遭防空飛彈擊落",
+   "src": "F16"
+  },
+  {
+   "date": "2024 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "截至 2026-07 烏克蘭證實損失 5 架、3 名飛行員",
+   "src": "F16"
+  }
+ ],
+ "units": [
+  {
+   "name": "Republic of China Air Force",
+   "zh": "中華民國空軍（全機隊）",
+   "country": "TW",
+   "status": "active",
+   "src": "F16",
+   "branch": "空軍",
+   "qty": 139,
+   "note": "由 Block 20 升級的 F-16V；另有 66 架 Block 70 交機中"
+  },
+  {
+   "name": "4th Tactical Fighter Wing",
+   "zh": "第四戰術戰鬥機聯隊",
+   "country": "TW",
+   "status": "active",
+   "src": "JANES",
+   "branch": "空軍",
+   "base": "嘉義",
+   "note": "第一批 42 架升級型 F-16V 在此成軍"
+  },
+  {
+   "name": "20th Fighter Wing",
+   "zh": "第 20 戰鬥機聯隊",
+   "country": "US",
+   "status": "active",
+   "src": "F16",
+   "branch": "美國空軍",
+   "base": "南卡羅來納州 Shaw"
+  },
+  {
+   "name": "480th Fighter Squadron",
+   "zh": "第 480 戰鬥機中隊",
+   "country": "US",
+   "status": "active",
+   "src": "F16",
+   "branch": "美國空軍",
+   "base": "德國 Spangdahlem"
+  },
+  {
+   "name": "Argentine Air Force",
+   "zh": "阿根廷空軍",
+   "country": "AR",
+   "status": "active",
+   "src": "F16",
+   "branch": "空軍",
+   "qty": 12,
+   "note": "Block 15 MLU，丹麥 2024 年售出；另有 12 架"
+  },
+  {
+   "name": "Royal Bahraini Air Force",
+   "zh": "巴林皇家空軍",
+   "country": "BH",
+   "status": "active",
+   "src": "F16",
+   "branch": "空軍",
+   "qty": 20,
+   "note": "C 型 16 架、D 型 4 架（Block 40）"
+  },
+  {
+   "name": "Hellenic Air Force",
+   "zh": "希臘空軍",
+   "country": "GR",
+   "status": "active",
+   "src": "F16",
+   "branch": "空軍",
+   "qty": 120,
+   "note": "升級為 F-16V 中"
+  },
+  {
+   "name": "Polish Air Force",
+   "zh": "波蘭空軍",
+   "country": "PL",
+   "status": "active",
+   "src": "F16",
+   "branch": "空軍",
+   "qty": 48,
+   "note": "Block 52+，升級為 F-16V 中"
+  },
+  {
+   "name": "Royal Moroccan Air Force",
+   "zh": "摩洛哥皇家空軍",
+   "country": "MA",
+   "status": "active",
+   "src": "F16",
+   "branch": "空軍",
+   "qty": 23,
+   "note": "Block 52+，升級為 F-16V 中"
+  }
+ ],
+ "units_asof": "2026-12",
+ "units_note": "數量是全機隊的公開數字，含各批次。只列來源寫明的單位，中隊層級還不完整。",
+ "suppliers": [
+  [
+   "機體",
+   "General Dynamics，1993 年起 Lockheed",
+   "F16"
+  ],
+  [
+   "發動機",
+   "General Electric、Pratt & Whitney",
+   "F16"
+  ],
+  [
+   "APG-83 雷達",
+   "Northrop Grumman",
+   "F16"
+  ],
+  [
+   "頭盔瞄具",
+   "Boeing",
+   "F16"
+  ]
+ ],
+ "sources": {
+  "F16": {
+   "type": "維基",
+   "title": "Wikipedia：General Dynamics F-16 Fighting Falcon",
+   "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon"
+  },
+  "F16V": {
+   "type": "維基",
+   "title": "Wikipedia：F-16 Fighting Falcon variants",
+   "url": "https://en.wikipedia.org/wiki/General_Dynamics_F-16_Fighting_Falcon_variants"
+  },
+  "AIM9": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
+  },
+  "JANES": {
+   "type": "媒體",
+   "title": "Janes：Taiwan’s first 42 upgraded F-16Vs in service at Chiayi Air Base",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/taiwans-first-42-upgraded-f-16vs-in-service-at-chiayi-air-base"
+  }
+ }
+}

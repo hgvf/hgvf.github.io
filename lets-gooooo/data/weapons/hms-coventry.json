@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-coventry",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -148,6 +148,25 @@
   "unit_cost": {
    "value": "£3,790 萬",
    "src": "COV"
+  },
+  "combat_system": {
+   "value": "ADAWS（自動化作戰資料武器系統）",
+   "src": "FINNA"
+  },
+  "launchers": {
+   "value": "GWS.30 海鏢雙臂發射架 ×1（22 枚）；STWS 魚雷管 ×2",
+   "src": "T42"
+  },
+  "integration": {
+   "value": "搜索雷達找目標，2 部 909 雷達照射，同時接戰 2 個目標",
+   "src": "SEAD"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 42 destroyer",
+    "Wikipedia：HMS Sheffield (D80)"
+   ]
   }
  },
  "facts": [
@@ -218,6 +237,16 @@
    "type": "維基",
    "title": "Wikipedia：HMS Broadsword (F88)",
    "url": "https://en.wikipedia.org/wiki/HMS_Broadsword_(F88)"
+  },
+  "FINNA": {
+   "type": "文獻",
+   "title": "Finna：New life for ADAWS（期刊文章摘要）",
+   "url": "https://www.finna.fi/Record/arto.014233109"
+  },
+  "SEAD": {
+   "type": "維基",
+   "title": "Wikipedia：Sea Dart",
+   "url": "https://en.wikipedia.org/wiki/Sea_Dart"
   }
  },
  "single": true,

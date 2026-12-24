@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "super-etendard",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -104,6 +104,119 @@
    "searched": [
     "Wikipedia：Dassault-Breguet Super Étendard",
     "中文維基百科：超級軍旗攻擊機"
+   ]
+  },
+  "engine_maker": {
+   "value": "Snecma Atar 8K-50",
+   "src": "ATAR"
+  },
+  "seats": {
+   "value": "單座",
+   "src": "FSE"
+  },
+  "avionics": {
+   "value": "UAT-40 中央電腦，整合導航、雷達、顯示與武器；升級型 UAT-90",
+   "src": "FSE"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "compat_weapons": {
+   "value": "AM39 飛魚、Magic 空對空飛彈、AS-30L 雷射導引飛彈、雷射導引炸彈；法軍另有 ASMP 核飛彈",
+   "src": "FSE"
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "takeoff_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "landing_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "stol": {
+   "value": null,
+   "searched": [
+    "Dassault-Breguet Super Étendard",
+    "Snecma Atar"
+   ]
+  },
+  "refuel": {
+   "value": "可受油；加掛夥伴加油莢艙後能替同型機加油",
+   "src": "FSE"
+  },
+  "afterburner": {
+   "value": "無；推力 49 kN",
+   "src": "FSE"
+  },
+  "intake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "hobs": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "twr": {
+   "value": 0.42,
+   "src": "FSE",
+   "text": "0.42（最大起飛重量）／0.77（空重）"
+  },
+  "g_limit": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
+   ]
+  },
+  "stealth": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "Wikipedia：Snecma Atar"
    ]
   }
  },
@@ -209,7 +322,70 @@
    "type": "維基",
    "title": "Wikipedia：Exocet",
    "url": "https://en.wikipedia.org/wiki/Exocet"
+  },
+  "ATAR": {
+   "type": "維基",
+   "title": "Wikipedia：Snecma Atar",
+   "url": "https://en.wikipedia.org/wiki/Snecma_Atar"
   }
  },
- "variants_note": "法國後期升級為 SEM（現代化型），換裝 Anémone 雷達並可夜間攻擊"
+ "variants_note": "法國後期升級為 SEM（現代化型），換裝 Anémone 雷達並可夜間攻擊",
+ "units": [
+  {
+   "name": "2da Escuadrilla Aeronaval de Caza y Ataque",
+   "zh": "海航第 2 戰鬥攻擊中隊",
+   "country": "AR",
+   "status": "retired",
+   "src": "FSE",
+   "branch": "阿根廷海軍航空兵",
+   "period": "1981–2023",
+   "qty": 19,
+   "note": "14 架原購，加 5 架 SEM"
+  },
+  {
+   "name": "Flottille 11F",
+   "zh": "第 11F 艦載機隊",
+   "country": "FR",
+   "status": "retired",
+   "src": "FSE",
+   "branch": "法國海軍航空兵",
+   "note": "1979 年 2 月首先成軍"
+  },
+  {
+   "name": "Flottille 14F",
+   "zh": "第 14F 艦載機隊",
+   "country": "FR",
+   "status": "retired",
+   "src": "FSE",
+   "branch": "法國海軍航空兵"
+  },
+  {
+   "name": "Flottille 17F",
+   "zh": "第 17F 艦載機隊",
+   "country": "FR",
+   "status": "retired",
+   "src": "FSE",
+   "branch": "法國海軍航空兵",
+   "note": "最後一個使用單位，2016-07 除役"
+  },
+  {
+   "name": "Escadrille 59S",
+   "zh": "第 59S 中隊",
+   "country": "FR",
+   "status": "retired",
+   "src": "FSE",
+   "branch": "法國海軍航空兵"
+  },
+  {
+   "name": "Iraqi Air Force",
+   "zh": "伊拉克空軍",
+   "country": "IQ",
+   "status": "retired",
+   "src": "FSE",
+   "period": "1983–1985",
+   "qty": 5,
+   "note": "向法國借用"
+  }
+ ],
+ "units_asof": "2026-12"
 }

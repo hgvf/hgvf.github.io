@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-yarmouth",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -149,6 +149,22 @@
   "unit_cost": {
    "value": "£350.5 萬（建造估價）",
    "src": "ROT"
+  },
+  "combat_system": {
+   "value": "沒有電腦化戰鬥系統；4.5 吋砲用 MRS 3 射控，海貓用 GWS.20",
+   "src": "ROT"
+  },
+  "launchers": {
+   "value": "海貓 4 聯裝 ×1；Limbo 反潛迫擊砲 ×1",
+   "src": "ROT"
+  },
+  "integration": {
+   "value": "各武器獨立操作，海貓靠射手目視操控",
+   "src": "SEAC"
+  },
+  "datalink": {
+   "value": "無 Link 10",
+   "src": "ROT"
   }
  },
  "facts": [],
@@ -225,6 +241,11 @@
    "type": "維基",
    "title": "Wikipedia：HMS Brilliant (F90)",
    "url": "https://en.wikipedia.org/wiki/HMS_Brilliant_(F90)"
+  },
+  "SEAC": {
+   "type": "維基",
+   "title": "Wikipedia：Seacat",
+   "url": "https://en.wikipedia.org/wiki/Seacat_(missile)"
   }
  },
  "single": true,

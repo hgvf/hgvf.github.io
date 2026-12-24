@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ford",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -132,6 +132,39 @@
   "deck": {
    "value": "飛行甲板 333 × 77 m；電磁彈射（EMALS）與先進攔阻索（AAG）",
    "src": "FO"
+  },
+  "combat_system": {
+   "value": "SSDS Mk 2 Mod 6（艦艇自衛系統）",
+   "src": "SSDS"
+  },
+  "launchers": {
+   "value": "Mk 29 發射架 ×2（各 8 枚 ESSM）；RAM 21 聯裝 ×2",
+   "src": "FO"
+  },
+  "integration": {
+   "value": "SSDS 融合多部雷達航跡，指揮 ESSM、RAM、誘餌與電戰，縮短反應時間",
+   "src": "SSDS"
+  },
+  "datalink": {
+   "value": "Link 16（美國海軍航艦打擊群）",
+   "src": "L16"
+  },
+  "catapult": {
+   "value": "EMALS 電磁彈射 ×4，用線性馬達取代蒸汽；儲能 484 MJ，每次充能約 45 秒",
+   "src": "EM"
+  },
+  "arresting": {
+   "value": "AAG 先進攔阻裝置：水渦輪吸能，感應馬達微調，可收的機型比舊式廣，包括無人機",
+   "src": "AAG"
+  },
+  "elevators": {
+   "value": "先進武器升降機用線性馬達，直接送到集中掛彈區，不必穿過飛機動線",
+   "src": "FO"
+  },
+  "sortie_rate": {
+   "value": "設計值每天 160 架次，緊急 270 架次",
+   "src": "FO",
+   "note": "五角大廈測試單位曾質疑這個目標"
   }
  },
  "facts": [],
@@ -173,6 +206,26 @@
    "type": "維基",
    "title": "Wikipedia：Carrier Strike Group 12",
    "url": "https://en.wikipedia.org/wiki/Carrier_Strike_Group_12"
+  },
+  "SSDS": {
+   "type": "維基",
+   "title": "Wikipedia：Ship Self-Defense System",
+   "url": "https://en.wikipedia.org/wiki/Ship_Self-Defense_System"
+  },
+  "L16": {
+   "type": "維基",
+   "title": "Wikipedia：Link 16",
+   "url": "https://en.wikipedia.org/wiki/Link_16"
+  },
+  "EM": {
+   "type": "維基",
+   "title": "Wikipedia：EMALS",
+   "url": "https://en.wikipedia.org/wiki/Electromagnetic_Aircraft_Launch_System"
+  },
+  "AAG": {
+   "type": "維基",
+   "title": "Wikipedia：Advanced Arresting Gear",
+   "url": "https://en.wikipedia.org/wiki/Advanced_Arresting_Gear"
   }
  },
  "ships": [

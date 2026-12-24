@@ -9,7 +9,7 @@ import { createApp } from './app.js';
 import { createSheet } from './sheet.js';
 
 const $ = i => document.getElementById(i);
-const GROUP = { strike: '反艦／對地飛彈', sam: '防空飛彈', aam: '空對空飛彈', ballistic: '彈道飛彈與火箭', bomb: '炸彈', atgm: '反裝甲飛彈', asw: '反潛武器', drone: '無人機', gun: '艦砲與火砲', ciws: '近迫武器', radar: '雷達', sonar: '聲納', ew: '電子作戰', launcher: '發射器', tube: '魚雷管', engine: '動力', ship: '水面艦', carrier: '航艦', sub: '潛艦', aircraft: '定翼機', heli: '直升機', vehicle: '裝甲車' };
+const GROUP = { strike: '反艦／對地飛彈', sam: '防空飛彈', airdefense: '防空系統', aam: '空對空飛彈', ballistic: '彈道飛彈與火箭', bomb: '炸彈', atgm: '反裝甲飛彈', infantry: '步兵武器', mine: '地雷與工兵', asw: '反潛武器', drone: '無人機', gun: '艦砲與機砲', artillery: '陸上火砲', ciws: '近迫武器', radar: '雷達', sonar: '聲納', ew: '電子作戰', cms: '戰鬥系統', launcher: '發射器', tube: '魚雷管', engine: '動力', ship: '水面艦', carrier: '航艦', sub: '潛艦', aircraft: '定翼機', heli: '直升機', vehicle: '裝甲車' };
 
 try {
   const [S, map, terms, wish, makers] = await Promise.all([loadSpec(), loadWeapons(), getJSON('data/spec/terms.json'), getJSON('data/spec/backlog.json'), getJSON('data/spec/makers.json'), artReady]);

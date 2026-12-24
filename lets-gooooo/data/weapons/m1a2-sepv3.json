@@ -1,0 +1,374 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "draft",
+ "revision": "2026-12-24T14:30:00Z",
+ "id": "m1a2-sepv3",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "mbt",
+ "icon": "tank",
+ "name": {
+  "zh": "M1A2 SEPv3 艾布蘭主力戰車",
+  "en": "M1A2 SEPv3 Abrams"
+ },
+ "year": 2020,
+ "maker": "General Dynamics Land Systems",
+ "countries": [
+  "US",
+  "PL",
+  "AU",
+  "TW"
+ ],
+ "summary": "美軍目前的主力戰車，1,500 馬力燃氣渦輪、120 mm 滑膛砲、貧鈾複合裝甲。SEPv3 加強發電與網路、可程式化彈藥與正面裝甲，也能加裝戰利品主動防禦。台灣的 M1A2T 以它為基礎，但改用外銷裝甲。",
+ "specs": {
+  "weight_t": {
+   "value": 66.8,
+   "src": "M1",
+   "note": "73.6 短噸"
+  },
+  "length_m": {
+   "value": 9.77,
+   "src": "M1",
+   "note": "砲口朝前；車體 7.93 m"
+  },
+  "width_m": {
+   "value": 3.66,
+   "src": "M1"
+  },
+  "height_m": {
+   "value": 2.44,
+   "src": "M1"
+  },
+  "crew": {
+   "value": 4,
+   "src": "M1",
+   "note": "車長、砲手、裝填手、駕駛"
+  },
+  "max_speed_kmh": {
+   "value": 67,
+   "src": "M1",
+   "note": "公路，有限速器；越野約 48"
+  },
+  "road_range_km": {
+   "value": 426,
+   "src": "M1"
+  },
+  "power_hp": {
+   "value": 1500,
+   "src": "M1"
+  },
+  "pwr": {
+   "value": 22.5,
+   "src": "M1",
+   "note": "1,500 hp ÷ 66.8 t"
+  },
+  "propulsion": {
+   "value": "AGT1500 多燃料燃氣渦輪；Allison X-1100-3B 變速箱（前進 4、倒退 2）",
+   "src": "M1"
+  },
+  "engine_maker": {
+   "value": "Honeywell（原 Lycoming）AGT1500",
+   "src": "M1"
+  },
+  "main_gun": {
+   "value": "M256 120 mm 滑膛砲 ×1",
+   "src": "M1"
+  },
+  "secondary_guns": {
+   "value": "M2HB 12.7 mm ×1（900 發）；M240 7.62 mm ×2（10,400 發）",
+   "src": "M1"
+  },
+  "ready_rounds": {
+   "value": 40,
+   "src": "M1",
+   "note": "全車主砲彈數"
+  },
+  "fire_control": {
+   "value": "數位彈道電腦，自動納入雷射測距、側風、傾斜、彈種、彈溫與砲口下垂；彈藥資料鏈（ADL）可設定引信模式",
+   "src": "M1"
+  },
+  "sensors": {
+   "value": "IFLIR 長波＋中波熱像，砲手主瞄具與車長獨立熱像儀（CITV）各一",
+   "src": "M1"
+  },
+  "stabilizer": {
+   "value": "車長用 CITV 找下一個目標時，砲手可同時射擊，能快速連打兩個目標",
+   "src": "M1"
+  },
+  "bms": {
+   "value": "FBCB2 戰場指揮系統、數位地圖",
+   "src": "M1"
+  },
+  "armor": {
+   "value": "複合裝甲（源自英國喬巴姆），砲塔內含貧鈾層；SEPv3 加厚砲塔與車體正面。外銷型改用不含貧鈾的裝甲",
+   "src": "M1"
+  },
+  "era": {
+   "value": "可加裝 ARAT 反應裝甲：車側 M19 ×32 塊，外層再加弧形 M32",
+   "src": "M1"
+  },
+  "aps": {
+   "value": "戰利品（Trophy）硬殺系統，選配；4 面平板雷達、2 具旋轉發射器，用自鍛破片攔截來襲彈",
+   "src": "APS",
+   "note": "美軍先裝在 SEPv2，2021-01 完成 4 個旅"
+  },
+  "soft_kill": {
+   "value": "M250 六聯裝煙幕彈 ×2，引擎也能噴煙；陸戰隊的 M1 曾裝 VLQ-6／VLQ-8A 光電干擾器",
+   "src": "M1"
+  },
+  "fording_m": {
+   "value": 1.22,
+   "src": "AFV",
+   "note": "基本型 M1 數值，不做準備"
+  },
+  "obstacle": {
+   "value": "爬坡 60%、側坡 40%；越牆 1.24 m、越壕 2.74 m",
+   "src": "AFV",
+   "note": "基本型 M1 數值"
+  },
+  "built_count": {
+   "value": 10300,
+   "src": "M1",
+   "note": "M1 全系列，2017 年；美軍現役 SEPv3 約 690 輛（2025-01）"
+  },
+  "unit_cost": {
+   "value": "2,400 萬美元（外銷價，2022 會計年度）",
+   "src": "M1"
+  },
+  "caliber_mm_main": {
+   "value": 120,
+   "src": "M1"
+  },
+  "gun_type": {
+   "value": "M256 滑膛砲，44 倍徑（萊茵金屬設計）",
+   "src": "M1"
+  },
+  "main_round": {
+   "value": "M829A4 貧鈾尾翼穩定脫殼穿甲彈；M830A1 多用途高爆彈；M1028 霰彈；M1147 AMP 可程式化彈",
+   "src": "M1",
+   "note": "穿深沒有可靠的公開數字"
+  },
+  "loader": {
+   "value": "人工裝填",
+   "src": "M1"
+  },
+  "armor_ke_mm": {
+   "value": 940,
+   "src": "M1",
+   "text": "940–960",
+   "note": "砲塔正面估計值，M1A2 SEP；車體上斜板 560–590、下車體 580–650。SEPv3 加厚後的數字未公開"
+  },
+  "armor_ce_mm": {
+   "value": 1320,
+   "src": "M1",
+   "text": "1,320–1,620",
+   "note": "砲塔正面估計值，M1A2 SEP；車體下部 800–970"
+  }
+ },
+ "facts": [
+  [
+   "輔助動力",
+   "車內 APU 讓戰車熄火時仍可供電，減少耗油與熱訊號",
+   "M1"
+  ]
+ ],
+ "kpi": [
+  [
+   "主砲",
+   "120",
+   "mm",
+   "M1"
+  ],
+  [
+   "重量",
+   "66.8",
+   "t",
+   "M1"
+  ],
+  [
+   "砲塔正面抗穿甲",
+   "940–960",
+   "mm",
+   "M1"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M1",
+   "year": 1980,
+   "note": "105 mm 線膛砲",
+   "src": "M1"
+  },
+  {
+   "name": "M1A1",
+   "year": 1986,
+   "note": "120 mm 滑膛砲；HA 型加入貧鈾裝甲",
+   "src": "M1"
+  },
+  {
+   "name": "M1A2",
+   "year": 1991,
+   "note": "車長獨立熱像儀、數位資料匯流排；後續 SEPv2 美軍現役約 1,410 輛",
+   "src": "M1"
+  },
+  {
+   "name": "M1A2T（台灣）",
+   "year": 2022,
+   "note": "108 輛；大致等同 SEPv3，改用外銷裝甲，未提到主動防禦",
+   "src": "M1"
+  },
+  {
+   "name": "M1E3",
+   "year": 2025,
+   "note": "下一代原型車，2025-12 交付",
+   "src": "M1"
+  }
+ ],
+ "usage": [
+  {
+   "text": "車長與砲手分工獵殲：車長搜索、砲手射擊，射控自動算提前量。",
+   "src": "M1"
+  },
+  {
+   "text": "戰車排 4 輛，編在聯兵營的戰車連，常和機步連混編。",
+   "src": "M1"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-02",
+   "conflict": "沙漠風暴",
+   "who": "美國 M1A1",
+   "result": "23 輛受損或損失；9 輛全毀中 7 輛是友軍誤擊、2 輛自毀",
+   "src": "M1"
+  },
+  {
+   "date": "2003",
+   "conflict": "伊拉克戰爭",
+   "who": "美國 M1A1／A2",
+   "result": "在 Mahmoudiyah 不到 50 公尺處擊毀 7 輛 T-72，自身無損失",
+   "src": "M1"
+  },
+  {
+   "date": "2014–2015",
+   "conflict": "對伊斯蘭國作戰",
+   "who": "伊拉克 M1A1",
+   "result": "3 個月內約三分之一的 M1 受損或損失",
+   "src": "M1"
+  },
+  {
+   "date": "2015 起",
+   "conflict": "葉門內戰",
+   "who": "沙烏地 M1A2S",
+   "result": "對抗胡塞武裝；2016 年美國核准 20 輛補充戰損",
+   "src": "M1"
+  },
+  {
+   "date": "2024 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭 M1A1SA",
+   "result": "截至 2026-03-31，31 輛中有 25 輛經影像確認損失（Oryx 統計）",
+   "src": "M1"
+  }
+ ],
+ "combat_note": "以上都是早期型號，SEPv3 還沒有查到參戰紀錄。",
+ "units": [
+  {
+   "name": "3rd Battalion, 8th Cavalry Regiment",
+   "zh": "第 1 騎兵師第 3 裝甲旅戰鬥隊，第 8 騎兵團第 3 營",
+   "country": "US",
+   "status": "active",
+   "src": "GW",
+   "branch": "美國陸軍",
+   "base": "德州 Fort Hood",
+   "period": "2020-07 起",
+   "note": "第一個接收 SEPv3 的部隊"
+  },
+  {
+   "name": "US Army",
+   "zh": "美國陸軍（全車隊）",
+   "country": "US",
+   "status": "active",
+   "src": "M1",
+   "branch": "陸軍",
+   "qty": 690,
+   "note": "2025-01 的 SEPv3 估計數；目標採購 2,204 輛"
+  },
+  {
+   "name": "Polish Land Forces",
+   "zh": "波蘭陸軍",
+   "country": "PL",
+   "status": "active",
+   "src": "M1",
+   "branch": "陸軍",
+   "qty": 217,
+   "note": "SEPv3，訂購 250 輛"
+  },
+  {
+   "name": "Australian Army",
+   "zh": "澳洲陸軍",
+   "country": "AU",
+   "status": "active",
+   "src": "M1",
+   "branch": "陸軍",
+   "qty": 27,
+   "note": "SEPv3，訂購 75 輛"
+  },
+  {
+   "name": "ROC Army",
+   "zh": "中華民國陸軍",
+   "country": "TW",
+   "status": "converting",
+   "src": "M1",
+   "branch": "陸軍",
+   "qty": 108,
+   "note": "M1A2T 訂購數；2024-12 前到貨 40 輛。取代 CM11 與 M60A3"
+  }
+ ],
+ "units_asof": "2026-12",
+ "units_note": "旅、營層級目前只查到第一個接收的單位，其餘是各國總數。",
+ "suppliers": [
+  [
+   "總承包",
+   "General Dynamics Land Systems",
+   "M1"
+  ],
+  [
+   "發動機",
+   "Honeywell",
+   "M1"
+  ],
+  [
+   "主動防禦",
+   "Rafael、Leonardo DRS",
+   "M1"
+  ],
+  [
+   "主砲設計",
+   "Rheinmetall",
+   "M1"
+  ]
+ ],
+ "sources": {
+  "M1": {
+   "type": "維基",
+   "title": "Wikipedia：M1 Abrams",
+   "url": "https://en.wikipedia.org/wiki/M1_Abrams"
+  },
+  "AFV": {
+   "type": "資料庫",
+   "title": "AFV Database：105mm Gun Tank M1 Abrams",
+   "url": "https://afvdatabase.com/usa/m1abrams.html"
+  },
+  "GW": {
+   "type": "官方",
+   "title": "US Army：GREYWOLF Brigade First to Receive New Abrams Tanks",
+   "url": "https://www.army.mil/article/238575/greywolf_brigade_first_to_receive_new_abrams_tanks"
+  },
+  "APS": {
+   "type": "維基",
+   "title": "Wikipedia：Trophy (countermeasure)",
+   "url": "https://en.wikipedia.org/wiki/Trophy_(countermeasure)"
+  }
+ }
+}

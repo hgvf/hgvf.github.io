@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-arrow",
  "status": "draft",
- "revision": "2026-12-24T06:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -150,6 +150,25 @@
   "unit_cost": {
    "value": "£2,020 萬（建造估價）",
    "src": "T21"
+  },
+  "combat_system": {
+   "value": "CAAIS（電腦輔助作戰情報系統）",
+   "src": "T21"
+  },
+  "launchers": {
+   "value": "GWS.24 海貓 4 聯裝 ×1；飛魚 ×4；STWS-1 三聯裝魚雷管 ×2",
+   "src": "T21"
+  },
+  "integration": {
+   "value": "CAAIS 把武器與感測器接在一起，讓少量艦員在作戰室掌握全部資訊",
+   "src": "T21"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 21 frigate",
+    "Wikipedia：Link 16"
+   ]
   }
  },
  "facts": [],

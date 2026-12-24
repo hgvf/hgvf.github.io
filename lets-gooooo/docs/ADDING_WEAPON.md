@@ -22,6 +22,7 @@
 ```bash
 node lets-gooooo/tools/lets.mjs spec          # 所有分類
 node lets-gooooo/tools/lets.mjs spec radar    # 雷達要查什麼
+node lets-gooooo/tools/lets.mjs spec sub ssp  # AIP 潛艦要查什麼（含用途專屬欄位）
 node lets-gooooo/tools/lets.mjs spec ship single   # 單一艘艦要查什麼
 node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 ```
@@ -49,5 +50,20 @@ node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 ## 艦級要附逐艦名冊
 
 艦級的 `ships` 要列出每個使用國的每一艘：艦名、舷號、狀態、所屬艦隊、母港、服役與除役日期。編制只寫來源載明的，查不到就留空。欄位與範例在 `skills/lets-weapon-json/SKILL.md` 的「艦艇：逐艦名冊與單艦」。
+
+## 陸海空與飛彈部隊
+
+飛機、直升機、無人機、戰車、火砲、防空系統與彈道飛彈要附 `units`（部隊編制）：部隊名稱、軍種、駐地、數量、狀態。欄位與範例在 skill 的「部隊編制」。
+
+| 想加的東西 | 分類 |
+|---|---|
+| 戰車、裝甲車、自走防空車 | `vehicle` |
+| 榴彈砲、自走砲、多管火箭、迫擊砲 | `artillery` |
+| 步槍、狙擊槍、火箭筒等 | `infantry` |
+| 地雷、水雷、工兵裝備 | `mine` |
+| 整套防空系統（愛國者、天弓） | `airdefense`；單一飛彈用 `sam` |
+| 神盾、迅聯等戰鬥系統 | `cms` |
+
+用途（`role`）會多出專屬欄位：戰鬥機要填進氣道、頭盔瞄具、離軸發射；戰車要填主動防禦、反應裝甲與正面防護；AIP 潛艦要填燃料電池與充電方式。做好的範例：`type-212a`、`f-16c`、`m1a2-sepv3`、`aegis`。
 
 要增加分類或必填規格，改 `data/spec/weapon-spec.json` 後跑 `build`，網站、指令與 skill 會一起更新。

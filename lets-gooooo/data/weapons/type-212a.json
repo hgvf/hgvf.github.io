@@ -1,0 +1,385 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "draft",
+ "revision": "2026-12-24T14:30:00Z",
+ "id": "type-212a",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssp",
+ "icon": "ship",
+ "name": {
+  "zh": "212A 型潛艦",
+  "en": "Type 212A submarine"
+ },
+ "year": 2005,
+ "maker": "TKMS（原 HDW）",
+ "countries": [
+  "DE",
+  "IT"
+ ],
+ "count": 10,
+ "count_src": "T212",
+ "summary": "德國與義大利共用的 AIP 潛艦，第一種用氫氧燃料電池推進的量產潛艦。不靠呼吸管可潛航約 3 週，2013 年 U-32 創下 18 天連續潛航紀錄。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 1524,
+   "src": "T212"
+  },
+  "displacement_sub_t": {
+   "value": 1830,
+   "src": "T212"
+  },
+  "length_ship_m": {
+   "value": 56,
+   "src": "T212",
+   "note": "第二批 57.2 m"
+  },
+  "beam_m": {
+   "value": 6.8,
+   "src": "T212"
+  },
+  "speed_ship_kn": {
+   "value": 12,
+   "src": "T212"
+  },
+  "speed_sub_kn": {
+   "value": 20,
+   "src": "T212",
+   "note": "柴電模式；燃料電池模式 8 節"
+  },
+  "depth_m": {
+   "value": 250,
+   "src": "T212",
+   "note": "試驗深度"
+  },
+  "range_nm": {
+   "value": 8000,
+   "src": "T212",
+   "note": "水面 8 節"
+  },
+  "submerged_range_nm": {
+   "value": 1500,
+   "src": "T212",
+   "note": "U-32 於 2006 年實際航程，全程不浮出、不用呼吸管"
+  },
+  "submerged_days": {
+   "value": 21,
+   "src": "T212",
+   "text": "約 3 週",
+   "note": "不用呼吸管；實測紀錄 18 天（U-32，2013）"
+  },
+  "endurance_days": {
+   "value": 84,
+   "src": "T212",
+   "text": "12 週"
+  },
+  "crew": {
+   "value": 28,
+   "src": "T212",
+   "note": "德國；義大利約 27 人"
+  },
+  "drive_type": {
+   "value": "柴電 ＋ AIP（氫氧燃料電池）",
+   "src": "T212"
+  },
+  "propulsion": {
+   "value": "MTU 16V 396 柴油機 ×1（2,150 kW）；Siemens Permasyn 永磁馬達（2,850 kW），單軸 7 葉螺旋槳",
+   "src": "T212"
+  },
+  "how_it_works": {
+   "value": "要跑快時用柴油機和電池，要潛伏時切到燃料電池。燃料電池把氫和氧直接變成電，幾乎沒有機械噪音和廢熱。氫、氧存在耐壓殼外，艙內只有極少量氣體，降低爆炸風險。",
+   "src": "T212"
+  },
+  "quieting": {
+   "value": "燃料電池慢速潛航、7 葉大側斜螺旋槳、非磁性不鏽鋼船體",
+   "src": "T212"
+  },
+  "combat_system": {
+   "value": "Kongsberg MSI-90U；第二批義大利艇為 Mk 2",
+   "src": "T212"
+  },
+  "integration": {
+   "value": "MSI-90U 接收各聲納與潛望鏡資料，負責目標追蹤與魚雷射控",
+   "src": "T212"
+  },
+  "datalink": {
+   "value": "第二批：TADAS-ML（Link 11／Link 16）",
+   "src": "T212"
+  },
+  "sensors": {
+   "value": "Zeiss SERO 14 搜索與 SERO 15 攻擊潛望鏡（第一批）；導航雷達",
+   "src": "T212"
+  },
+  "sonar_suite": {
+   "value": "CSU 90 系列：TAS 83／DTA 50 拖曳陣列、PRS 3-15 被動測距、FMS-52 避雷聲納、AN5039 攔截聲納",
+   "src": "T212"
+  },
+  "ew_suite": {
+   "value": "FL 1800U 電子支援；C303/S 魚雷反制（40 枚誘餌）",
+   "src": "T212"
+  },
+  "tubes": {
+   "value": "533 mm ×6，水壓發射",
+   "src": "T212"
+  },
+  "armament": {
+   "value": "重型魚雷 ×13：DM2A4（德）、Black Shark 或 A184（義）；外掛水雷 24 枚；IDAS 短程飛彈（開發中）",
+   "src": "T212"
+  },
+  "built_count": {
+   "value": 10,
+   "src": "T212"
+  },
+  "unit_cost": {
+   "value": "2.8–5.6 億歐元（依批次）",
+   "src": "T212"
+  },
+  "aip": {
+   "value": "Siemens PEM 燃料電池：U-31 為 34 kW ×9，其餘 120 kW ×2",
+   "src": "T212"
+  },
+  "battery": {
+   "value": "鉛酸電池，共 216 個電池模組；2024 年公布鋰離子電池測試",
+   "src": "T212"
+  },
+  "recharge": {
+   "value": "呼吸管深度開柴油機充電（發電機 3,120 kW ×1）；AIP 可慢速供電，延後充電時間",
+   "src": "T212"
+  }
+ },
+ "facts": [
+  [
+   "作戰環境",
+   "設計時兼顧波羅的海淺水與地中海深水兩種需求",
+   "T212"
+  ]
+ ],
+ "kpi": [
+  [
+   "不用呼吸管",
+   "約 3",
+   "週",
+   "T212"
+  ],
+  [
+   "魚雷管",
+   "6",
+   "管",
+   "T212"
+  ],
+  [
+   "服役中",
+   "10",
+   "艘",
+   "T212"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "第一批",
+   "year": 2005,
+   "note": "德國 U-31～U-34、義大利 S526～S527",
+   "src": "T212"
+  },
+  {
+   "name": "第二批",
+   "year": 2015,
+   "note": "德國 U-35～U-36、義大利 S528～S529，加資料鏈與特戰潛水艙",
+   "src": "T212"
+  }
+ ],
+ "usage": [
+  {
+   "text": "先用柴電航行到任務區，再切燃料電池，以 8 節以下慢速潛伏監視或伏擊。",
+   "src": "T212"
+  }
+ ],
+ "combat": [],
+ "combat_note": "沒有實戰紀錄。參加過美國海軍的 CONUS 2008、2009 演習，以及亞丁灣反海盜部署。",
+ "ships": [
+  {
+   "name": "U-31",
+   "pennant": "S181",
+   "country": "DE",
+   "builder": "Nordseewerke、HDW",
+   "ordered": "1996-04-22",
+   "laid_down": "1998-07-01",
+   "launched": "2002-03-20",
+   "commissioned": "2005-10-19",
+   "status": "active",
+   "src": "T212",
+   "batch": "I"
+  },
+  {
+   "name": "U-32",
+   "pennant": "S182",
+   "country": "DE",
+   "builder": "Nordseewerke、HDW",
+   "ordered": "1996-04-22",
+   "laid_down": "2000-07-11",
+   "launched": "2003-12-04",
+   "commissioned": "2005-10-19",
+   "status": "active",
+   "note": "2013 年連續潛航 18 天",
+   "src": "T212",
+   "batch": "I"
+  },
+  {
+   "name": "U-33",
+   "pennant": "S183",
+   "country": "DE",
+   "builder": "Nordseewerke、HDW",
+   "ordered": "1996-04-22",
+   "laid_down": "2001-04-30",
+   "launched": "2004-09",
+   "commissioned": "2006-06-13",
+   "status": "active",
+   "src": "T212",
+   "batch": "I"
+  },
+  {
+   "name": "U-34",
+   "pennant": "S184",
+   "country": "DE",
+   "builder": "Nordseewerke、HDW",
+   "ordered": "1996-04-22",
+   "laid_down": "2001-12",
+   "launched": "2005-05",
+   "commissioned": "2007-05-03",
+   "status": "active",
+   "src": "T212",
+   "batch": "I"
+  },
+  {
+   "name": "U-35",
+   "pennant": "S185",
+   "country": "DE",
+   "builder": "HDW，基爾",
+   "ordered": "2006-09-22",
+   "laid_down": "2007-08-21",
+   "launched": "2011-11-15",
+   "commissioned": "2015-03-23",
+   "status": "active",
+   "batch": "II",
+   "note": "2017-10 潛航時傷到舵",
+   "src": "T212"
+  },
+  {
+   "name": "U-36",
+   "pennant": "S186",
+   "country": "DE",
+   "builder": "HDW，基爾",
+   "ordered": "2006-09-22",
+   "laid_down": "2008-08-19",
+   "launched": "2013-02-06",
+   "commissioned": "2016-10-10",
+   "status": "active",
+   "batch": "II",
+   "src": "T212"
+  },
+  {
+   "name": "Salvatore Todaro",
+   "zh": "薩爾瓦托雷·托達羅號",
+   "pennant": "S526",
+   "country": "IT",
+   "builder": "Fincantieri，Muggiano",
+   "ordered": "1996-04-22",
+   "laid_down": "1999-07-03",
+   "launched": "2003-11-06",
+   "commissioned": "2006-03-29",
+   "status": "active",
+   "note": "2008 年赴美演習；2012–13 年部署亞丁灣",
+   "src": "T212",
+   "batch": "I"
+  },
+  {
+   "name": "Scirè",
+   "zh": "希雷號",
+   "pennant": "S527",
+   "country": "IT",
+   "builder": "Fincantieri，Muggiano",
+   "ordered": "1996-04-22",
+   "laid_down": "2000-07-27",
+   "launched": "2004-12-18",
+   "commissioned": "2007-02-19",
+   "status": "active",
+   "note": "2009 年赴美演習",
+   "src": "T212",
+   "batch": "I"
+  },
+  {
+   "name": "Pietro Venuti",
+   "zh": "彼得羅·韋努蒂號",
+   "pennant": "S528",
+   "country": "IT",
+   "builder": "Fincantieri，Muggiano",
+   "ordered": "2008-07-08",
+   "laid_down": "2009-09-01",
+   "launched": "2014-10-09",
+   "commissioned": "2016-07-06",
+   "status": "active",
+   "batch": "II",
+   "src": "T212"
+  },
+  {
+   "name": "Romeo Romei",
+   "zh": "羅密歐·羅梅伊號",
+   "pennant": "S529",
+   "country": "IT",
+   "builder": "Fincantieri，Muggiano",
+   "ordered": "2008-07-08",
+   "laid_down": "2010-09-09",
+   "launched": "2015-07-06",
+   "commissioned": "2017-05-11",
+   "status": "active",
+   "batch": "II",
+   "src": "T212"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "所屬艦隊還沒查到來源，先留白。",
+ "suppliers": [
+  [
+   "造艦",
+   "HDW（今 TKMS）",
+   "T212"
+  ],
+  [
+   "造艦",
+   "Nordseewerke",
+   "T212"
+  ],
+  [
+   "義大利建造",
+   "Fincantieri",
+   "T212"
+  ],
+  [
+   "燃料電池與馬達",
+   "Siemens",
+   "T212"
+  ],
+  [
+   "柴油機",
+   "MTU",
+   "T212"
+  ],
+  [
+   "戰鬥系統",
+   "Kongsberg",
+   "T212"
+  ],
+  [
+   "聲納",
+   "Atlas Elektronik",
+   "T212"
+  ]
+ ],
+ "sources": {
+  "T212": {
+   "type": "維基",
+   "title": "Wikipedia：Type 212A submarine",
+   "url": "https://en.wikipedia.org/wiki/Type_212A_submarine"
+  }
+ }
+}

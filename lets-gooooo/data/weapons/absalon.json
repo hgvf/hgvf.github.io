@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "absalon",
  "status": "draft",
- "revision": "2026-12-24T08:00:00Z",
+ "revision": "2026-12-24T14:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -104,6 +104,22 @@
   },
   "unit_cost": {
    "value": "兩艘共 25 億丹麥克朗，不含武器模組",
+   "src": "AC"
+  },
+  "combat_system": {
+   "value": "Terma C-Flex",
+   "src": "AC"
+  },
+  "launchers": {
+   "value": "StanFlex 模組槽 ×5：Mk 56 垂直發射（每組 ESSM ×12）、Mk 141 魚叉（每組 ×8），任務前選裝",
+   "src": "AC"
+  },
+  "integration": {
+   "value": "武器做成 StanFlex 標準模組，各級丹麥軍艦可共用；C-Flex 配 20 座多功能顯控台",
+   "src": "AC"
+  },
+  "datalink": {
+   "value": "Link 11、Link 16、Link 22",
    "src": "AC"
   }
  },

@@ -74,11 +74,12 @@ function build() {
   skillTables();
   console.log(`已更新 data/generated：武器 ${W.length}、戰例 ${B.length}、圖檔 ${Object.keys(files).length}`);
 }
-const roles = c => Object.entries(c.roles || {}).map(([k, v]) => `\`${k}\` ${v.zh}${v.gen ? `（另填 \`generation\`：${v.gen.join('、')}）` : ''}`).join('、');
+const roles = c => Object.entries(c.roles || {}).map(([k, v]) => `\`${k}\` ${v.zh}${v.gen ? `（另填 \`generation\`：${v.gen.join('、')}）` : ''}${v.add ? '（要多填，見下）' : ''}`).join('、');
+const line = x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`;
 /** Keeps the spec tables inside the skill in step with weapon-spec.json. */
 function skillTables() {
   const f = P('../skills/lets-weapon-json/SKILL.md'); if (!fs.existsSync(f)) return;
-  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n\`role\` 選一個：${roles(c)}\n\n${weaponFields(SPEC, k).map(x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`).join('\n')}`).join('\n\n');
+  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n\`role\` 選一個：${roles(c)}\n\n${weaponFields(SPEC, k).map(line).join('\n')}${Object.entries(c.roles || {}).filter(([, v]) => v.add).map(([r, v]) => `\n\n\`${r}\` ${v.zh}另外要填：\n\n${v.add.map(x => line({ key: x, ...SPEC.fields[x] })).join('\n')}`).join('')}${c.units ? '\n\n還要附 `units` 部隊編制。' : ''}${c.roster ? '\n\n艦級還要附 `ships` 逐艦名冊。' : ''}`).join('\n\n');
   const s = fs.readFileSync(f, 'utf8');
   fs.writeFileSync(f, s.replace(/(<!-- SPEC:BEGIN[^\n]*-->)[\s\S]*(<!-- SPEC:END -->)/, (_, a, b) => `${a}\n\n${t}\n\n${b}`));
 }
@@ -122,7 +123,7 @@ else if (cmd === 'import') {
 else if (cmd === 'pull') await pull();
 else if (cmd === 'spec') {
   const c = SPEC.categories[args[0]]; if (!c) { console.log(Object.entries(SPEC.categories).map(([k, v]) => `${k}\t${v.zh}`).join('\n')); process.exit(args[0] ? 1 : 0); }
-  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); console.log(`- role\t用途分類\t擇一\t${roles(c).replaceAll('`', '')}`); weaponFields(SPEC, args[0], args[1] === 'single').forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
+  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); console.log(`- role\t用途分類\t擇一\t${roles(c).replaceAll('`', '')}`); weaponFields(SPEC, args[0], args.includes('single'), args.slice(1).find(x => c.roles?.[x])).forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
   console.log('共通：'); for (const k in SPEC.common) console.log(`- ${k}\t${SPEC.common[k]}`);
 } else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
 else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 8).map(l => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(2); }

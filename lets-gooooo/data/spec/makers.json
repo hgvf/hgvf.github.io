@@ -142,7 +142,7 @@
     },
     {
      "zh": "F-16 戰隼戰鬥機",
-     "en": "F-16 Fighting Falcon",
+     "en": "F-16C Fighting Falcon",
      "category": "aircraft",
      "role": "fighter"
     },
@@ -167,13 +167,13 @@
     {
      "zh": "薩德反飛彈系統",
      "en": "THAAD",
-     "category": "sam",
+     "category": "airdefense",
      "role": "bmd"
     },
     {
      "zh": "海馬斯多管火箭",
      "en": "M142 HIMARS",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "mlrs"
     },
     {
@@ -492,7 +492,7 @@
     },
     {
      "zh": "F-16 戰隼戰鬥機",
-     "en": "F-16 Fighting Falcon",
+     "en": "F-16C Fighting Falcon",
      "category": "aircraft",
      "role": "fighter"
     },
@@ -504,7 +504,7 @@
     },
     {
      "zh": "M1 艾布蘭主力戰車",
-     "en": "M1 Abrams",
+     "en": "M1A2 SEPv3 Abrams",
      "category": "vehicle",
      "role": "mbt"
     },
@@ -532,6 +532,9 @@
      "category": "sub",
      "role": "ssbn"
     }
+   ],
+   "aliases": [
+    "General Dynamics Land Systems"
    ]
   },
   "bath-iron-works": {
@@ -864,14 +867,14 @@
     {
      "zh": "M109 自走砲",
      "en": "M109",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "spg"
     },
     {
      "zh": "M777 榴彈砲",
      "en": "M777",
-     "category": "gun",
-     "role": "howitzer"
+     "category": "artillery",
+     "role": "towed"
     }
    ]
   },
@@ -1156,7 +1159,7 @@
     {
      "zh": "M109 帕拉丁自走砲",
      "en": "M109 Paladin",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "spg"
     },
     {
@@ -1169,7 +1172,7 @@
      "zh": "M8 裝甲火砲系統（取消）",
      "en": "M8 Armored Gun System",
      "category": "vehicle",
-     "role": "mbt"
+     "role": "light-tank"
     },
     {
      "zh": "先進艦砲系統",
@@ -1209,7 +1212,7 @@
     {
      "zh": "弓箭手自走砲",
      "en": "Archer",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "spg"
     },
     {
@@ -1760,8 +1763,8 @@
     {
      "zh": "Mod 56 105 mm 山砲",
      "en": "OTO Melara Mod 56",
-     "category": "gun",
-     "role": "howitzer"
+     "category": "artillery",
+     "role": "towed"
     },
     {
      "zh": "奧托馬特反艦飛彈",
@@ -1871,8 +1874,8 @@
     {
      "zh": "NASAMS 防空系統",
      "en": "NASAMS",
-     "category": "sam",
-     "role": "area"
+     "category": "airdefense",
+     "role": "mrad"
     },
     {
      "zh": "3SM 超音速打擊飛彈（開發中）",
@@ -1963,13 +1966,13 @@
     {
      "zh": "雷霆 2000 多管火箭",
      "en": "Thunderbolt-2000",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "mlrs"
     },
     {
      "zh": "工蜂六型多管火箭",
      "en": "Kung Feng 6",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "mlrs"
     },
     {
@@ -2086,12 +2089,12 @@
      "zh": "16 式機動戰鬥車",
      "en": "Type 16 maneuver combat vehicle",
      "category": "vehicle",
-     "role": "mbt"
+     "role": "light-tank"
     },
     {
      "zh": "99 式自走砲",
      "en": "Type 99 155 mm self-propelled howitzer",
-     "category": "vehicle",
+     "category": "artillery",
      "role": "spg"
     },
     {
@@ -2341,15 +2344,15 @@
    "products": [
     {
      "zh": "212 型潛艦",
-     "en": "Type 212 submarine",
+     "en": "Type 212A submarine",
      "category": "sub",
-     "role": "ssk"
+     "role": "ssp"
     },
     {
      "zh": "214 型潛艦",
      "en": "Type 214 submarine",
      "category": "sub",
-     "role": "ssk"
+     "role": "ssp"
     },
     {
      "zh": "達卡級潛艦",
