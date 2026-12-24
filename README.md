@@ -388,3 +388,17 @@ python earnings-guess/pipeline/cli.py plan --credentials scripts/serviceAccount.
 ```bash
 firebase deploy --only firestore:rules
 ```
+
+## 17. Side Project：Kaseball（`kaseball/`）
+
+把 MLB 球員的每一場比賽畫成 K 線的靜態頁面，直接在瀏覽器讀 Parquet，不需要後端。
+
+| 路徑 | 說明 |
+|---|---|
+| `kaseball/data/g_<bat\|pit>_<分區>.parquet` | 每位球員每場一列：各指標的開高低收、十個因素、盤前風向。數值存成整數，換算在 `js/core.js` |
+| `kaseball/data/` 其他檔 | 球員、標籤、排行榜、球場與統計檢定結果等小表 |
+| `kaseball/js/runtime.js` | 讀檔、網址參數與重畫。換資料時把 `VERSION` 加 1，瀏覽器才會重抓 |
+| `kaseball/js/core.js`、`chart.js`、`evidence.js` | 算 K 線、看盤分頁、其他分頁 |
+| `kaseball/js/vendor/` | D3（ISC）與 hyparquet（MIT）的打包檔 |
+
+這個 repo 只放到「每場一列」的彙整資料。逐球與逐打席資料、計算程式不要放進來。資料來自 MLB Statcast（Baseball Savant），僅供個人、非商業使用。
