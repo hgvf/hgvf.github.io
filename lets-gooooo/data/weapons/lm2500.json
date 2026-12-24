@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "lm2500",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "engine",
  "icon": "engine",
@@ -30,10 +30,39 @@
   "TH"
  ],
  "hotspot": "lm2500",
- "summary": null,
+ "summary": "由 CF6 航空發動機改成的艦用燃氣渦輪，美國與另外至少 29 國海軍採用。",
  "specs": {
   "power_shp": {
    "value": 33600,
+   "src": "WL"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：General Electric LM2500",
+    "中文維基百科：通用電氣 LM2500 燃氣輪機"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "Wikipedia：General Electric LM2500",
+    "中文維基百科：通用電氣 LM2500 燃氣輪機"
+   ]
+  },
+  "efficiency": {
+   "value": "37%（ISO 條件）",
+   "src": "WL"
+  },
+  "fuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：General Electric LM2500",
+    "中文維基百科：通用電氣 LM2500 燃氣輪機"
+   ]
+  },
+  "engine_type": {
+   "value": "航改型燃氣渦輪，源自 CF6",
    "src": "WL"
   }
  },
@@ -82,16 +111,10 @@
    "src": "WL"
   },
   {
-   "name": "LM2500+",
-   "year": 1998,
-   "note": "40,500 shp",
-   "src": "unverified"
-  },
-  {
    "name": "LM2500+G4",
    "year": 2005,
-   "note": "47,370 shp",
-   "src": "unverified"
+   "note": "47,370 shp，效率 39.3%",
+   "src": "WL"
   }
  ],
  "mounted_on": [
@@ -131,7 +154,12 @@
    "src": "WJ"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "柏克級裝 4 具，經減速齒輪帶動雙軸；可與柴油機或電動機搭配",
+   "src": "WL"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -176,5 +204,6 @@
    "title": "Wikipedia：Sejong the Great-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
   }
- }
+ },
+ "combat_note": "動力系統，不適用"
 }

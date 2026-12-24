@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm1",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -11,11 +11,11 @@
   "en": "RIM-66A/B SM-1 MR"
  },
  "year": 1967,
- "maker": null,
+ "maker": "Raytheon（原 General Dynamics）",
  "countries": [
   "US"
  ],
- "summary": null,
+ "summary": "標準飛彈的第一代艦隊防空型，取代韃靼飛彈，由 Mk 13／Mk 26 發射架發射。",
  "specs": {
   "range": {
    "value": 45.7,
@@ -32,6 +32,66 @@
   "diameter_cm": {
    "value": 34,
    "src": "VS"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "ceiling_m": {
+   "value": 24400,
+   "src": "D66",
+   "text": "RIM-66B；66A 為 19,800"
+  },
+  "speed_mach": {
+   "value": 3.5,
+   "src": "D66"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "warhead_type": {
+   "value": "Mk 90 爆破破片；66A 為 Mk 51 連續桿",
+   "src": "D66"
+  },
+  "guidance": {
+   "value": "全程半主動雷達，無中段指令",
+   "src": "W66"
+  },
+  "propulsion": {
+   "value": "Mk 56 雙推力固體火箭",
+   "src": "D66"
+  },
+  "launcher_type": {
+   "value": "Mk 13 等韃靼飛彈發射架",
+   "src": "W66"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
   }
  },
  "facts": [],
@@ -166,6 +226,11 @@
    "type": "維基",
    "title": "Wikipedia：RIM-66 Standard",
    "url": "https://en.wikipedia.org/wiki/RIM-66_Standard"
+  },
+  "D66": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Raytheon RIM-66 Standard MR",
+   "url": "http://www.designation-systems.net/dusrm/m-66.html"
   }
  }
 }

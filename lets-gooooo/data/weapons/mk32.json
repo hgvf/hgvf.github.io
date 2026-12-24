@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk32",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "tube",
  "icon": "torp",
@@ -10,14 +10,40 @@
   "zh": "Mk 32 魚雷發射管",
   "en": "Mk 32 SVTT"
  },
- "year": null,
- "maker": null,
+ "year": 1960,
+ "maker": "Ordnance Technology Service",
  "countries": [
   "US"
  ],
  "hotspot": "mk32",
- "summary": null,
- "specs": {},
+ "summary": "美國艦用輕型魚雷發射管，多為三聯裝，可旋轉瞄準，盟國大量採用。",
+ "specs": {
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "W32"
+  },
+  "cells": {
+   "value": 3,
+   "src": "W32",
+   "text": "Mod 9 為 2 管"
+  },
+  "munitions": {
+   "value": "Mk 44、Mk 46、Mk 50、Mk 54；改裝後可用 MU90、Sting Ray",
+   "src": "W32"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 32 surface vessel torpedo tubes",
+    "中文維基百科：Mk 32 型水面船艦魚雷管"
+   ]
+  },
+  "weight_kg": {
+   "value": 1012,
+   "src": "W32",
+   "text": "每座三聯裝約 2,230 lb，未裝填"
+  }
+ },
  "facts": [],
  "kpi": [
   [
@@ -53,7 +79,12 @@
    "src": "N"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "以壓縮空氣推出魚雷；平時遙控，多數型號可人工發射",
+   "src": "W32"
+  }
+ ],
  "combat": [],
  "sources": {
   "N": {
@@ -70,6 +101,13 @@
    "type": "維基",
    "title": "Wikipedia：Ticonderoga-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "W32": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 32 surface vessel torpedo tubes",
+   "url": "https://en.wikipedia.org/wiki/Mark_32_surface_vessel_torpedo_tubes"
   }
- }
+ },
+ "variants_note": "Mod 5／7 三聯裝，Mod 9 雙聯裝固定式，Mod 15 裝柏克級，Mod 17 起可用 Mk 50",
+ "combat_note": "發射管本身，實戰見所發射的魚雷"
 }

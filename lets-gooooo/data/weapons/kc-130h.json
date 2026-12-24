@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kc-130h",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "icon": "jet",
@@ -11,32 +11,159 @@
   "en": "Lockheed KC-130H Hercules"
  },
  "year": null,
- "maker": null,
+ "maker": "Lockheed",
  "countries": [
   "AR",
   "BR",
   "IL"
  ],
- "summary": null,
- "specs": {},
+ "summary": "以 C-130H 運輸機改成的空中加油機，翼下兩具加油莢艙。阿根廷 2 架在 1982 年替天鷹與超級軍旗加油。",
+ "specs": {
+  "first_flight": {
+   "value": "1954-08-23（C-130 原型）",
+   "src": "WC"
+  },
+  "retired": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "中文維基百科：C-130 運輸機"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": 593,
+   "src": "WC"
+  },
+  "combat_radius_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "中文維基百科：C-130 運輸機"
+   ]
+  },
+  "ferry_range_km": {
+   "value": 7400,
+   "src": "WC"
+  },
+  "ceiling_m": {
+   "value": 10060,
+   "src": "WC",
+   "text": "空載"
+  },
+  "climb_ms": {
+   "value": 9.3,
+   "src": "WC"
+  },
+  "empty_kg": {
+   "value": 34382,
+   "src": "WC"
+  },
+  "mtow_kg": {
+   "value": 70307,
+   "src": "WC"
+  },
+  "payload_kg": {
+   "value": 19051,
+   "src": "WC"
+  },
+  "hardpoints": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "中文維基百科：C-130 運輸機"
+   ]
+  },
+  "length_air_m": {
+   "value": 29.8,
+   "src": "WC"
+  },
+  "wingspan_m": {
+   "value": 40.4,
+   "src": "WC"
+  },
+  "height_m": {
+   "value": 11.66,
+   "src": "WC"
+  },
+  "crew": {
+   "value": 5,
+   "src": "WC"
+  },
+  "propulsion": {
+   "value": "T56-A-15 渦輪螺旋槳 × 4",
+   "src": "WC"
+  },
+  "thrust": {
+   "value": "4 × 4,590 shp",
+   "src": "WC"
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "中文維基百科：C-130 運輸機"
+   ]
+  },
+  "armament": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "中文維基百科：C-130 運輸機"
+   ]
+  },
+  "built_count": {
+   "value": 33,
+   "src": "FKC",
+   "text": "KC-130H"
+  },
+  "unit_cost": {
+   "value": "3,010 萬美元（C-130H）",
+   "src": "ZT"
+  }
+ },
  "facts": [
   [
    "規格",
-   "條目只列 KC-130J，待補",
-   "FKC"
+   "性能為 C-130H 數值",
+   "WC"
   ]
  ],
  "kpi": [
   [
-   "阿根廷單位",
-   "第 1 運輸大隊",
-   "",
-   "FKC"
+   "加油點",
+   "2",
+   "處",
+   "WC"
+  ],
+  [
+   "最大起飛重量",
+   "70,307",
+   "kg",
+   "WC"
+  ],
+  [
+   "轉場航程",
+   "7,400",
+   "km",
+   "WC"
   ]
  ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "軟管浮錨式，可同時為 2 架飛機加油，也能載運人員與貨物",
+   "src": "WC"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭",
+   "who": "阿根廷 KC-130 × 2",
+   "result": "為 A-4 天鷹與超級軍旗加油，使其能攻擊英國艦隊",
+   "src": "WC"
+  }
+ ],
  "aliases": [
   "kc-130"
  ],
@@ -45,9 +172,20 @@
    "type": "維基",
    "title": "Wikipedia：Lockheed Martin KC-130",
    "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_KC-130"
+  },
+  "WC": {
+   "type": "維基",
+   "title": "Wikipedia：Lockheed C-130 Hercules",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+  },
+  "ZT": {
+   "type": "維基",
+   "title": "中文維基百科：C-130運輸機",
+   "url": "https://zh.wikipedia.org/wiki/C-130運輸機"
   }
  },
  "todo": [
   "還沒有規格"
- ]
+ ],
+ "variants_note": "KC-130 系列另有 F、R、T、J 型；H 型為外銷"
 }

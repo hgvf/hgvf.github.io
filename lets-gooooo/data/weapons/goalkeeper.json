@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "goalkeeper",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "ciws",
  "icon": "ciws",
@@ -21,7 +21,7 @@
   "QA",
   "KR"
  ],
- "summary": null,
+ "summary": "荷蘭的 30 mm 近迫武器，用 A-10 攻擊機的 GAU-8 機砲，威力大於密集陣。",
  "specs": {
   "rate_of_fire": {
    "value": 4200,
@@ -33,6 +33,33 @@
   },
   "weight_kg": {
    "value": 9902,
+   "src": "WG"
+  },
+  "caliber_mm": {
+   "value": 30,
+   "src": "WG"
+  },
+  "range_gun": {
+   "value": 2,
+   "src": "WG",
+   "text": "有效 1.5–2.0，依彈種"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1109,
+   "src": "WG",
+   "text": "MPDS 彈"
+  },
+  "guidance": {
+   "value": "自主搜索與追蹤雷達",
+   "src": "WG"
+  },
+  "reaction_time_s": {
+   "value": 5.5,
+   "src": "WG",
+   "text": "對 Mach 2 目標，從偵測到擊毀"
+  },
+  "ammo_type": {
+   "value": "TP、HEI、MPDS、FMPDS",
    "src": "WG"
   }
  },
@@ -104,5 +131,6 @@
    "title": "Wikipedia：Sejong the Great-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
   }
- }
+ },
+ "variants_note": "條目沒有列出分型；近年有升級案"
 }

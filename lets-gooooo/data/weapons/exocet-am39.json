@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "exocet-am39",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -16,7 +16,7 @@
   "FR",
   "AR"
  ],
- "summary": null,
+ "summary": "飛魚的空射型。阿根廷以超級軍旗發射，1982 年擊中謝菲爾德號與大西洋運送者號，兩艦都沉沒。",
  "specs": {
   "range": {
    "value": 50,
@@ -46,6 +46,35 @@
   "propulsion": {
    "value": "固體火箭",
    "src": "FX"
+  },
+  "diameter_cm": {
+   "value": 34.8,
+   "src": "WX"
+  },
+  "wingspan_m": {
+   "value": 1.35,
+   "src": "WX"
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "ZX"
+  },
+  "fuze": {
+   "value": "延遲觸發與近炸",
+   "src": "ZX"
+  },
+  "flight_altitude_m": {
+   "value": 2,
+   "src": "WX",
+   "text": "貼海 1–2"
+  },
+  "launch_platforms": {
+   "value": "戰機、海上巡邏機、直升機，共 14 種機型",
+   "src": "WX"
+  },
+  "unit_cost": {
+   "value": "約 65 萬美元（外銷，年份未載）",
+   "src": "JX"
   }
  },
  "facts": [
@@ -208,9 +237,20 @@
    "type": "維基",
    "title": "Wikipedia：Exocet",
    "url": "https://en.wikipedia.org/wiki/Exocet"
+  },
+  "ZX": {
+   "type": "維基",
+   "title": "中文維基百科：飛魚反艦飛彈",
+   "url": "https://zh.wikipedia.org/wiki/飞鱼反舰导弹"
+  },
+  "JX": {
+   "type": "維基",
+   "title": "日文維基百科：エグゾセ",
+   "url": "https://ja.wikipedia.org/wiki/エグゾセ"
   }
  },
  "todo": [
   "重量與長度用的是整個飛魚家族的數值"
- ]
+ ],
+ "variants_note": "同家族有艦射 MM38、MM40 與潛射 SM39；AM39 現行版為 Block 2 Mod 2"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-slug",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -11,11 +11,11 @@
   "en": "Seaslug Mk 2"
  },
  "year": 1961,
- "maker": null,
+ "maker": "Armstrong Whitworth",
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英國第一代艦隊防空飛彈，體積很大，裝在郡級驅逐艦。1982 年福克蘭戰爭曾對空、對岸發射。",
  "specs": {
   "range": {
    "value": 32,
@@ -35,7 +35,56 @@
   },
   "warhead_kg": {
    "value": 25,
+   "src": "FSS",
+   "text": "Mk 2 炸藥重 56 lb"
+  },
+  "min_range_km": {
+   "value": 9.1,
+   "src": "JS"
+  },
+  "ceiling_m": {
+   "value": 19800,
+   "src": "FSS",
+   "text": "Mk 2：65,000 ft"
+  },
+  "speed_mach": {
+   "value": 1.8,
+   "src": "FSS",
+   "text": "Mk 2：1,370 mph"
+  },
+  "warhead_type": {
+   "value": "連續桿，紅外線近炸引信（Mk 2）",
    "src": "FSS"
+  },
+  "guidance": {
+   "value": "波束導引",
+   "src": "FSS"
+  },
+  "propulsion": {
+   "value": "固體主發動機＋4 具外掛固體助推器",
+   "src": "FSS"
+  },
+  "launcher_type": {
+   "value": "雙臂發射架",
+   "src": "FSS"
+  },
+  "fire_control_radar": {
+   "value": "901M 型",
+   "src": "FSS"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Seaslug",
+    "日文維基百科：シースラグ"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Seaslug",
+    "日文維基百科：シースラグ"
+   ]
   }
  },
  "facts": [],
@@ -63,14 +112,8 @@
   {
    "name": "Mk 1",
    "year": 1961,
-   "note": "27 km",
+   "note": "27 km，爆破彈頭 91 kg",
    "src": "FSS"
-  },
-  {
-   "name": "Mk 2",
-   "year": 1970,
-   "note": "32 km",
-   "src": "unverified"
   }
  ],
  "mounted_on": [
@@ -80,8 +123,28 @@
    "src": "FCO"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "郡級艦艉雙臂發射架，由雷達波束導引；也能對海與對岸",
+   "src": "FSS"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-21",
+   "conflict": "福克蘭",
+   "who": "安特里姆號",
+   "result": "對短劍戰機發射，未命中",
+   "src": "FSS"
+  },
+  {
+   "date": "1982-05-26",
+   "conflict": "福克蘭",
+   "who": "格拉摩根號",
+   "result": "攻擊史坦利港附近的雷達站",
+   "src": "FSS"
+  }
+ ],
  "guidance": [
   {
    "phase": "全程",
@@ -121,7 +184,7 @@
  "sim": {
   "v": [
    1.8,
-   "unverified"
+   "FSS"
   ],
   "rmin": [
    5,
@@ -143,6 +206,11 @@
    "type": "維基",
    "title": "Wikipedia：County-class destroyer",
    "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "JS": {
+   "type": "維基",
+   "title": "日文維基百科：シースラグ (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/シースラグ_(ミサイル)"
   }
  }
 }

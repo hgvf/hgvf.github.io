@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "super-etendard",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "icon": "jet",
@@ -11,12 +11,12 @@
   "en": "Dassault-Breguet Super Étendard"
  },
  "year": 1978,
- "maker": null,
+ "maker": "Dassault-Breguet",
  "countries": [
   "FR",
   "AR"
  ],
- "summary": null,
+ "summary": "法國艦載攻擊機。阿根廷 1982 年只有 4 架可用，掛飛魚擊中謝菲爾德號與大西洋運送者號。",
  "specs": {
   "max_speed_kmh": {
    "value": 1205,
@@ -41,6 +41,69 @@
   "radar": {
    "value": "Thomson-CSF Agave",
    "src": "FSE"
+  },
+  "first_flight": {
+   "value": "1974-10-28",
+   "src": "FSE"
+  },
+  "retired": {
+   "value": "2016-07-12（法國）",
+   "src": "FSE"
+  },
+  "ferry_range_km": {
+   "value": 1820,
+   "src": "FSE"
+  },
+  "ceiling_m": {
+   "value": 13700,
+   "src": "FSE"
+  },
+  "climb_ms": {
+   "value": 100,
+   "src": "FSE"
+  },
+  "empty_kg": {
+   "value": 6500,
+   "src": "FSE"
+  },
+  "payload_kg": {
+   "value": 2100,
+   "src": "FSE"
+  },
+  "hardpoints": {
+   "value": "6 處：翼下 4、機身下 2",
+   "src": "FSE"
+  },
+  "wingspan_m": {
+   "value": 9.6,
+   "src": "FSE"
+  },
+  "height_m": {
+   "value": 3.86,
+   "src": "FSE"
+  },
+  "crew": {
+   "value": 1,
+   "src": "FSE"
+  },
+  "thrust": {
+   "value": "49 kN",
+   "src": "FSE"
+  },
+  "armament": {
+   "value": "DEFA 552 30 mm × 2（各 125 發）；飛魚、炸彈、火箭",
+   "src": "FSE"
+  },
+  "built_count": {
+   "value": 85,
+   "src": "FSE"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dassault-Breguet Super Étendard",
+    "中文維基百科：超級軍旗攻擊機"
+   ]
   }
  },
  "facts": [
@@ -146,5 +209,6 @@
    "title": "Wikipedia：Exocet",
    "url": "https://en.wikipedia.org/wiki/Exocet"
   }
- }
+ },
+ "variants_note": "法國後期升級為 SEM（現代化型），換裝 Anémone 雷達並可夜間攻擊"
 }

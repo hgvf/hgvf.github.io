@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk46",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "asw",
  "icon": "torp",
@@ -11,12 +11,12 @@
   "en": "Mk 46 Lightweight Torpedo"
  },
  "year": 1966,
- "maker": null,
+ "maker": "Aerojet、Honeywell、Raytheon",
  "countries": [
   "US",
   "AU"
  ],
- "summary": null,
+ "summary": "北約標準輕型反潛魚雷，水面艦、直升機、巡邏機和反潛火箭都能投放。",
  "specs": {
   "range": {
    "value": 7.3,
@@ -45,6 +45,31 @@
   "guidance": {
    "value": "主動或被動/主動聲學",
    "src": "VT"
+  },
+  "depth_m": {
+   "value": 366,
+   "src": "W46",
+   "text": "超過 1,200 ft"
+  },
+  "warhead_kg": {
+   "value": 43.9,
+   "src": "W46",
+   "text": "96.8 lb；NavWeaps 記 44.5"
+  },
+  "warhead_type": {
+   "value": "PBXN-103 高爆",
+   "src": "W46"
+  },
+  "launch_platforms": {
+   "value": "Mk 32 發射管、反潛機與直升機、VL-ASROC",
+   "src": "W46"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 46 torpedo",
+    "中文維基百科：Mk 46 型魚雷"
+   ]
   }
  },
  "facts": [
@@ -131,10 +156,15 @@
   {
    "id": "mh60r",
    "note": "",
-   "src": "unverified"
+   "src": "WSH"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "由 Mk 32 發射管、飛機或 ASROC 投放，入水後以主動或被動聲學搜索",
+   "src": "W46"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -168,6 +198,17 @@
    "type": "維基",
    "title": "Wikipedia：Type 22 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  },
+  "W46": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 46 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_46_torpedo"
+  },
+  "WSH": {
+   "type": "維基",
+   "title": "Wikipedia：Sikorsky SH-60 Seahawk",
+   "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk"
   }
- }
+ },
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

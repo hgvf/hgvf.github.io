@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sp-2h-neptune",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "icon": "jet",
@@ -11,12 +11,12 @@
   "en": "Lockheed SP-2H Neptune"
  },
  "year": 1947,
- "maker": null,
+ "maker": "Lockheed",
  "countries": [
   "AR",
   "US"
  ],
- "summary": null,
+ "summary": "美國製海上巡邏機，活塞加噴射雙動力。阿根廷 2-P-112 號追蹤英艦，引導超級軍旗攻擊謝菲爾德號。",
  "specs": {
   "max_speed_kmh": {
    "value": 584,
@@ -37,6 +37,83 @@
   "propulsion": {
    "value": "R-3350 活塞 × 2 + J34 噴射 × 2",
    "src": "FNP"
+  },
+  "first_flight": {
+   "value": "1945-05-17",
+   "src": "FNP"
+  },
+  "retired": {
+   "value": "1984",
+   "src": "FNP"
+  },
+  "combat_radius_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "中文維基百科：P-2 海王星巡邏機"
+   ]
+  },
+  "ceiling_m": {
+   "value": 6800,
+   "src": "FNP"
+  },
+  "climb_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "中文維基百科：P-2 海王星巡邏機"
+   ]
+  },
+  "empty_kg": {
+   "value": 22650,
+   "src": "FNP"
+  },
+  "payload_kg": {
+   "value": 3629,
+   "src": "FNP"
+  },
+  "hardpoints": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "中文維基百科：P-2 海王星巡邏機"
+   ]
+  },
+  "wingspan_m": {
+   "value": 31.65,
+   "src": "FNP"
+  },
+  "height_m": {
+   "value": 8.94,
+   "src": "FNP"
+  },
+  "crew": {
+   "value": 7,
+   "src": "FNP",
+   "text": "7–9"
+  },
+  "thrust": {
+   "value": "2 × 3,700 hp＋2 × 15.1 kN",
+   "src": "FNP"
+  },
+  "radar": {
+   "value": "APS-20",
+   "src": "FNP"
+  },
+  "armament": {
+   "value": "魚雷、水雷、深水炸彈、炸彈與火箭，共 3,629 kg",
+   "src": "FNP"
+  },
+  "built_count": {
+   "value": 1177,
+   "src": "FNP"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed P-2 Neptune",
+    "中文維基百科：P-2 海王星巡邏機"
+   ]
   }
  },
  "facts": [
@@ -103,5 +180,6 @@
    "title": "Wikipedia：Lockheed P-2 Neptune",
    "url": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune"
   }
- }
+ },
+ "variants_note": "SP-2H 是 P-2H 的反潛升級型；日本另有川崎 P-2J"
 }

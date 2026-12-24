@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "spy1d",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "radar",
  "icon": "radar",
@@ -21,7 +21,7 @@
   "NO"
  ],
  "hotspot": "spy1d",
- "summary": null,
+ "summary": "神盾系統的核心雷達，四面固定天線同時搜索、追蹤並導引飛彈。",
  "specs": {
   "detect_range_km": {
    "value": 324,
@@ -29,6 +29,39 @@
   },
   "skim_range_km": {
    "value": 83,
+   "src": "W1"
+  },
+  "band": {
+   "value": "S 波段 3–4 GHz",
+   "src": "W1"
+  },
+  "array_width_m": {
+   "value": 3.65,
+   "src": "R1"
+  },
+  "peak_power": {
+   "value": "4–6 MW",
+   "src": "R1"
+  },
+  "coverage": {
+   "value": "360°（四面固定），地平線至天頂",
+   "src": "W1"
+  },
+  "tracks": {
+   "value": "每面 200，共 800",
+   "src": "W1"
+  },
+  "weight_t": {
+   "value": 5.9,
+   "src": "W1",
+   "text": "甲板上每面 13,030 lb；甲板下 59.7 t"
+  },
+  "radar_type": {
+   "value": "被動相位陣列（PESA）",
+   "src": "W1"
+  },
+  "role": {
+   "value": "對空搜索、追蹤與飛彈中段導引",
    "src": "W1"
   }
  },
@@ -63,10 +96,10 @@
    "W1"
   ],
   [
-   "陣面",
-   "4",
-   "面",
-   "unverified"
+   "同時追蹤",
+   "800",
+   "個",
+   "W1"
   ]
  ],
  "variants": [
@@ -77,28 +110,10 @@
    "src": "W1"
   },
   {
-   "name": "SPY-1B",
-   "year": 1989,
-   "note": "提康德羅加級 CG-59 起",
-   "src": "unverified"
-  },
-  {
    "name": "SPY-1D",
    "year": 1991,
-   "note": "Burke、金剛、Álvaro de Bazán",
+   "note": "柏克、金剛、巴贊級",
    "src": "N"
-  },
-  {
-   "name": "SPY-1D(V)",
-   "year": 2003,
-   "note": "DDG-91 起、愛宕、摩耶、世宗、Hobart",
-   "src": "unverified"
-  },
-  {
-   "name": "SPY-1F",
-   "year": 2006,
-   "note": "Fridtjof Nansen",
-   "src": "unverified"
   }
  ],
  "mounted_on": [
@@ -148,7 +163,12 @@
    "src": "W1"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "四面天線各涵蓋一個象限，同時搜索、追蹤並給標準飛彈中段指令",
+   "src": "W1"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -182,6 +202,12 @@
    "type": "維基",
    "title": "Wikipedia：Maya-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "R1": {
+   "type": "公開資料",
+   "title": "Radartutorial：AN/SPY-1",
+   "url": "https://www.radartutorial.eu/19.kartei/07.naval/en/karte003.en.html"
   }
- }
+ },
+ "combat_note": "雷達本身，實戰見標準二型與各艦"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sqs53",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "sonar",
  "icon": "sonar",
@@ -10,14 +10,44 @@
   "zh": "SQS-53 艦艏聲納",
   "en": "AN/SQS-53"
  },
- "year": null,
- "maker": null,
+ "year": 1975,
+ "maker": "General Electric",
  "countries": [
   "US"
  ],
  "hotspot": "sonar",
- "summary": null,
- "specs": {},
+ "summary": "美國巡洋艦與驅逐艦的艦艏大型聲納，由 SQS-26 發展而來，是 SQQ-89 反潛系統的核心。",
+ "specs": {
+  "band": {
+   "value": "低頻，3 kHz",
+   "src": "WS5"
+  },
+  "detect_range_km": {
+   "value": 18,
+   "src": "WS5",
+   "text": "前身 SQS-26：18–64，依聲波路徑"
+  },
+  "mode": {
+   "value": "主動與被動",
+   "src": "WS5"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/SQS-26 與 SQS-53",
+    "Wikipedia：Arleigh Burke-class destroyer"
+   ]
+  },
+  "weight_t": {
+   "value": 27.2,
+   "src": "WS5",
+   "text": "前身 SQS-26；53C 比 53B 減半"
+  },
+  "role": {
+   "value": "艦殼反潛搜索與追蹤",
+   "src": "WS5"
+  }
+ },
  "facts": [],
  "kpi": [
   [
@@ -33,26 +63,7 @@
    "W"
   ]
  ],
- "variants": [
-  {
-   "name": "SQS-53B",
-   "year": 1980,
-   "note": "",
-   "src": "unverified"
-  },
-  {
-   "name": "SQS-53C",
-   "year": 1990,
-   "note": "",
-   "src": "unverified"
-  },
-  {
-   "name": "SQS-53D",
-   "year": 2005,
-   "note": "",
-   "src": "unverified"
-  }
- ],
+ "variants": [],
  "mounted_on": [
   {
    "id": "burke",
@@ -80,7 +91,12 @@
    "src": "WY"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "主動或被動搜索潛艦，結果交給 Mk 116 反潛射控；可加裝 Kingfisher 避雷",
+   "src": "WS5"
+  }
+ ],
  "combat": [],
  "sources": {
   "W": {
@@ -107,6 +123,13 @@
    "type": "維基",
    "title": "Wikipedia：Maya-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "WS5": {
+   "type": "維基",
+   "title": "Wikipedia：AN/SQS-26（含 SQS-53）",
+   "url": "https://en.wikipedia.org/wiki/AN/SQS-53"
   }
- }
+ },
+ "variants_note": "53A 類比式（CG-47 至 55）；53B 數位化（CG-56 至 67）；53C 體積重量減半（CG-68 至 73、柏克級）",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

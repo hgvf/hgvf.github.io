@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ciws",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "ciws",
  "icon": "ciws",
@@ -17,7 +17,7 @@
   "JP"
  ],
  "hotspot": "ciws",
- "summary": null,
+ "summary": "美國的雷達自動近迫武器，自行搜索、追蹤並開火，是艦上對付飛彈的最後防線。",
  "specs": {
   "rate_of_fire": {
    "value": 4500,
@@ -34,6 +34,29 @@
   "ammo_type": {
    "value": "脫殼穿甲彈",
    "src": "NP"
+  },
+  "caliber_mm": {
+   "value": 20,
+   "src": "WPX"
+  },
+  "range_gun": {
+   "value": 5.5,
+   "src": "WPX",
+   "text": "最大 6,000 yd；有效 1,625 yd"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1100,
+   "src": "WPX",
+   "text": "3,600 ft/s"
+  },
+  "guidance": {
+   "value": "Ku 波段搜索與追蹤雷達；1B 加前視紅外線",
+   "src": "WPX"
+  },
+  "reaction_time_s": {
+   "value": 2,
+   "text": "設計要求：偵測到捕捉",
+   "src": "ZP"
   }
  },
  "facts": [
@@ -223,6 +246,11 @@
    "type": "維基",
    "title": "Wikipedia：Phalanx CIWS",
    "url": "https://en.wikipedia.org/wiki/Phalanx_CIWS"
+  },
+  "ZP": {
+   "type": "維基",
+   "title": "中文維基百科：方陣近迫武器系統",
+   "url": "https://zh.wikipedia.org/wiki/方陣近迫武器系統"
   }
  }
 }

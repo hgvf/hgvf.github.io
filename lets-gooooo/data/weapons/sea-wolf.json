@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-wolf",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -15,7 +15,7 @@
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英國全自動點防禦飛彈，用來攔截貼海反艦飛彈，福克蘭戰爭首次參戰。",
  "specs": {
   "range": {
    "value": 10,
@@ -41,6 +41,48 @@
   "warhead_kg": {
    "value": 14,
    "src": "FSW"
+  },
+  "min_range_km": {
+   "value": 1,
+   "src": "FSW"
+  },
+  "ceiling_m": {
+   "value": 3000,
+   "src": "FSW"
+  },
+  "warhead_type": {
+   "value": "高爆破片，觸發與近炸引信",
+   "src": "FSW"
+  },
+  "guidance": {
+   "value": "自動指令視線導引（ACLOS）",
+   "src": "FSW"
+  },
+  "propulsion": {
+   "value": "Blackcap 固體火箭",
+   "src": "FSW"
+  },
+  "launcher_type": {
+   "value": "六聯裝旋轉式，人工裝填；後有垂直發射型",
+   "src": "FSW"
+  },
+  "fire_control_radar": {
+   "value": "910 型；後期改 911 型",
+   "src": "FSW"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Wolf",
+    "日文維基百科：シーウルフ"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Wolf",
+    "日文維基百科：シーウルフ"
+   ]
   }
  },
  "facts": [
@@ -171,5 +213,6 @@
  },
  "todo": [
   "速度有 Mach 2 與 Mach 3 兩種說法"
- ]
+ ],
+ "variants_note": "GWS-25 六聯裝旋轉發射架；GWS-26 垂直發射；另有四聯裝輕量型"
 }

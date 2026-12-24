@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk141",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "launcher",
  "icon": "missile",
@@ -15,8 +15,43 @@
  "countries": [
   "US"
  ],
- "summary": null,
- "specs": {},
+ "summary": "美國艦用魚叉飛彈發射架，一組 4 具抗震發射箱，多半兩組交叉擺放。",
+ "specs": {
+  "cells": {
+   "value": 4,
+   "src": "D84",
+   "text": "每組"
+  },
+  "munitions": {
+   "value": "RGM-84 魚叉",
+   "src": "D84"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Designation-Systems：AGM/RGM/UGM-84"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Designation-Systems：AGM/RGM/UGM-84"
+   ]
+  },
+  "rate_of_fire_launch": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Designation-Systems：AGM/RGM/UGM-84"
+   ]
+  },
+  "role": {
+   "value": "反艦飛彈發射",
+   "src": "D84"
+  }
+ },
  "facts": [],
  "kpi": [
   [
@@ -46,7 +81,12 @@
    "src": "W"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "飛彈平時封在發射箱內，發射後彈翼展開",
+   "src": "D84"
+  }
+ ],
  "combat": [],
  "sources": {
   "W": {
@@ -58,6 +98,13 @@
    "type": "維基",
    "title": "Wikipedia：Ticonderoga-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "D84": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Boeing AGM/RGM/UGM-84 Harpoon",
+   "url": "http://www.designation-systems.net/dusrm/m-84.html"
   }
- }
+ },
+ "variants_note": "Mk 140 為輕量型，Mk 141 為抗震型",
+ "combat_note": "發射架本身，實戰見魚叉飛彈"
 }

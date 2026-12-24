@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ak630",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "ciws",
  "icon": "ciws",
@@ -16,7 +16,7 @@
   "RU",
   "IN"
  ],
- "summary": null,
+ "summary": "蘇聯 30 mm 六管近迫砲，射速高，俄系艦艇普遍裝備。",
  "specs": {
   "rate_of_fire": {
    "value": 5000,
@@ -25,6 +25,40 @@
   },
   "ready_rounds": {
    "value": 2000,
+   "src": "WK"
+  },
+  "caliber_mm": {
+   "value": 30,
+   "src": "WK"
+  },
+  "range_gun": {
+   "value": 4,
+   "src": "WK",
+   "text": "對空；對海 5"
+  },
+  "muzzle_velocity_ms": {
+   "value": 880,
+   "src": "WK",
+   "text": "880–900"
+  },
+  "weight_kg": {
+   "value": 1800,
+   "src": "WK",
+   "text": "630M 砲座，不含彈藥與射控"
+  },
+  "guidance": {
+   "value": "MR-123 雷達與 SP-521 光電追蹤",
+   "src": "WK"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-630",
+    "中文維基百科：AK-630 近迫武器系統"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆燃燒破片、曳光破片",
    "src": "WK"
   }
  },
@@ -55,9 +89,21 @@
    "WK"
   ]
  ],
- "variants": [],
+ "variants": [
+  {
+   "name": "AK-630",
+   "year": 1976,
+   "note": "基本型",
+   "src": "WK"
+  }
+ ],
  "mounted_on": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "由雷達或光電指揮儀引導，對付反艦飛彈、飛機與小艇",
+   "src": "WK"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -72,5 +118,6 @@
    "title": "Wikipedia：AK-630",
    "url": "https://en.wikipedia.org/wiki/AK-630"
   }
- }
+ },
+ "combat_note": "所讀來源沒有寫確認的攔截戰果"
 }

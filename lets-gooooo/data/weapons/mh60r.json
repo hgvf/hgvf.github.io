@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mh60r",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "heli",
  "icon": "heli",
@@ -16,7 +16,7 @@
   "US"
  ],
  "hotspot": "heli",
- "summary": null,
+ "summary": "美國海軍現役艦載反潛直升機，結合 SH-60B 與 SH-60F 的功能，柏克級可搭載 2 架。",
  "specs": {
   "length_air_m": {
    "value": 19.76,
@@ -37,6 +37,67 @@
   "propulsion": {
    "value": "2 × T700-GE-401C/D",
    "src": "NM"
+  },
+  "first_flight": {
+   "value": "1999-12-22",
+   "src": "WSH"
+  },
+  "retired": {
+   "value": "現役",
+   "src": "WSH"
+  },
+  "max_speed_kmh": {
+   "value": 270,
+   "src": "WSH"
+  },
+  "ferry_range_km": {
+   "value": 833,
+   "src": "WSH"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sikorsky SH-60 Seahawk",
+    "中文維基百科：SH-60 海鷹直升機"
+   ]
+  },
+  "ceiling_m": {
+   "value": 3660,
+   "src": "WSH"
+  },
+  "payload_kg": {
+   "value": 2722,
+   "src": "WSH",
+   "text": "吊掛"
+  },
+  "rotor_m": {
+   "value": 16.36,
+   "src": "WSH"
+  },
+  "crew": {
+   "value": 3,
+   "src": "WSH",
+   "text": "3–4"
+  },
+  "radar": {
+   "value": "APS-147／APS-153 多模式雷達",
+   "src": "WSH"
+  },
+  "armament": {
+   "value": "Mk 54 魚雷、地獄火飛彈",
+   "src": "WSH"
+  },
+  "built_count": {
+   "value": 358,
+   "src": "WSH",
+   "text": "條目統計"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sikorsky SH-60 Seahawk",
+    "中文維基百科：SH-60 海鷹直升機"
+   ]
   }
  },
  "facts": [
@@ -83,10 +144,15 @@
   {
    "id": "mk46",
    "note": "",
-   "src": "unverified"
+   "src": "WSH"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "以吊放聲納與聲納浮標找潛艦，用雷達與光電找水面目標",
+   "src": "WSH"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -115,6 +181,13 @@
    "type": "維基",
    "title": "Wikipedia：Ticonderoga-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "WSH": {
+   "type": "維基",
+   "title": "Wikipedia：Sikorsky SH-60 Seahawk",
+   "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk"
   }
- }
+ },
+ "variants_note": "由 SH-60B 改裝的 YSH-60R 發展而來；MH-60S 為運補與通用型",
+ "combat_note": "所讀來源沒有寫 MH-60R 的個別戰果"
 }

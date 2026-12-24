@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "towed",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "sonar",
  "icon": "sonar",
@@ -16,8 +16,45 @@
   "US"
  ],
  "hotspot": "towed",
- "summary": null,
- "specs": {},
+ "summary": "艦艉拖放的長條聲納，離開艦艇噪音，專門被動監聽遠處潛艦。柏克級先用 SQR-19，後換 TB-37U。",
+ "specs": {
+  "band": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Wikipedia：Kongō-class destroyer"
+   ]
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Wikipedia：Kongō-class destroyer"
+   ]
+  },
+  "mode": {
+   "value": "被動；TB-37U 為多功能陣列",
+   "src": "W"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Wikipedia：Kongō-class destroyer"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Wikipedia：Kongō-class destroyer"
+   ]
+  },
+  "role": {
+   "value": "遠距離反潛偵測",
+   "src": "W"
+  }
+ },
  "facts": [],
  "kpi": [
   [
@@ -33,20 +70,7 @@
    "W"
   ]
  ],
- "variants": [
-  {
-   "name": "SQR-19 TACTAS",
-   "year": 1985,
-   "note": "Flight I–IIA",
-   "src": "unverified"
-  },
-  {
-   "name": "TB-37U MFTA",
-   "year": 2012,
-   "note": "DDG-113 起",
-   "src": "unverified"
-  }
- ],
+ "variants": [],
  "mounted_on": [
   {
    "id": "burke",
@@ -59,7 +83,12 @@
    "src": "K"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "慢速拖航時監聽，與艦艏聲納 SQS-53 和直升機配合定位潛艦",
+   "src": "W"
+  }
+ ],
  "combat": [],
  "sources": {
   "W": {
@@ -72,5 +101,7 @@
    "title": "Wikipedia：Kongō-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
   }
- }
+ },
+ "variants_note": "AN/SQR-19 TACTAS；TB-37U MFTA（DDG-113 起，並回裝舊艦）；金剛級用 OQR-2",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

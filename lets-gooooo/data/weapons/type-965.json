@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-965",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "radar",
  "icon": "radar",
@@ -15,11 +15,48 @@
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英國海軍的遠程對空預警雷達，床架形天線。對低空目標很弱，福克蘭戰爭時沒有發現來襲的超級軍旗。",
  "specs": {
   "detect_range_km": {
    "value": 370,
    "src": "F965"
+  },
+  "band": {
+   "value": "VHF 216–224 MHz",
+   "src": "R5"
+  },
+  "array_width_m": {
+   "value": 7.9,
+   "src": "R5",
+   "text": "雙層天線寬 26 ft"
+  },
+  "peak_power": {
+   "value": "450 kW",
+   "src": "R5"
+  },
+  "coverage": {
+   "value": "360° 旋轉，每分鐘 10 轉",
+   "src": "R5"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Type 965",
+    "Wikipedia：Type 965 radar"
+   ]
+  },
+  "weight_t": {
+   "value": 2.5,
+   "text": "雙層天線",
+   "src": "R5"
+  },
+  "radar_type": {
+   "value": "機械旋轉，二維",
+   "src": "R5"
+  },
+  "role": {
+   "value": "遠程對空預警",
+   "src": "R5"
   }
  },
  "facts": [
@@ -73,8 +110,21 @@
    "src": "F965"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "遠程對空預警，再把目標交給 992 型與 909 型",
+   "src": "R5"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭",
+   "who": "謝菲爾德號",
+   "result": "對 30 m 以下低飛目標幾乎無法偵測，是超級軍旗能接近的原因之一",
+   "src": "Z965"
+  }
+ ],
  "suppliers": [
   [
    "原廠",
@@ -87,6 +137,16 @@
    "type": "維基",
    "title": "Wikipedia：Type 965 radar",
    "url": "https://en.wikipedia.org/wiki/Type_965_radar"
+  },
+  "R5": {
+   "type": "公開資料",
+   "title": "Radartutorial：Type 965",
+   "url": "https://www.radartutorial.eu/19.kartei/11.ancient2/en/karte099.en.html"
+  },
+  "Z965": {
+   "type": "維基",
+   "title": "中文維基百科：965型雷達",
+   "url": "https://zh.wikipedia.org/wiki/965型雷達"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ak130",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -11,11 +11,11 @@
   "en": "130 mm/70 AK-130"
  },
  "year": 1985,
- "maker": null,
+ "maker": "Ametist／Frunze 兵工廠",
  "countries": [
   "RU"
  ],
- "summary": null,
+ "summary": "俄羅斯 130 mm 雙聯裝自動艦砲，水冷砲管，裝在現代級等大型艦。",
  "specs": {
   "range_gun": {
    "value": 23,
@@ -38,6 +38,34 @@
    "value": 100,
    "text": "~100",
    "src": "VR"
+  },
+  "caliber_mm": {
+   "value": 130,
+   "src": "VR"
+  },
+  "barrel_calibers": {
+   "value": 70,
+   "src": "VR"
+  },
+  "elevation_deg": {
+   "value": "−12° 至 +80°",
+   "src": "VR"
+  },
+  "ready_rounds": {
+   "value": 150,
+   "src": "VR",
+   "text": "150–180"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "NavWeaps：130 mm/70 AK-130",
+    "中文維基百科：AK-130 艦砲"
+   ]
+  },
+  "fire_control": {
+   "value": "MR-184 雙波段雷達、電視、雷射測距",
+   "src": "W130"
   }
  },
  "facts": [
@@ -69,13 +97,25 @@
  ],
  "variants": [],
  "mounted_on": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海、對岸、對空；砲座三軸穩定",
+   "src": "VR"
+  }
+ ],
  "combat": [],
  "sources": {
   "VR": {
    "type": "NavWeaps",
    "title": "NavWeaps：Russia 130 mm/70 AK-130",
    "url": "https://www.navweaps.com/Weapons/WNRussian_51-70_ak130.php"
+  },
+  "W130": {
+   "type": "維基",
+   "title": "Wikipedia：AK-130",
+   "url": "https://en.wikipedia.org/wiki/AK-130"
   }
- }
+ },
+ "variants_note": "中國仿製為單管 H/PJ-38，裝在 052D 型",
+ "combat_note": "所讀來源沒有寫實戰紀錄"
 }

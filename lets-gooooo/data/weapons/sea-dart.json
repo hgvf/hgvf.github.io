@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-dart",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -16,7 +16,7 @@
   "GB",
   "AR"
  ],
- "summary": null,
+ "summary": "英國中程艦隊防空飛彈，用衝壓發動機。福克蘭戰爭擊落多架阿根廷軍機，1991 年擊落蠶式飛彈。",
  "specs": {
   "range": {
    "value": 74,
@@ -54,6 +54,39 @@
   "launcher_type": {
    "value": "雙臂旋轉式",
    "src": "FSD"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Dart",
+    "日文維基百科：シーダート"
+   ]
+  },
+  "ceiling_m": {
+   "value": 18300,
+   "src": "FSD"
+  },
+  "warhead_type": {
+   "value": "高爆破片，近炸與觸發引信",
+   "src": "FSD"
+  },
+  "fire_control_radar": {
+   "value": "909 型",
+   "src": "FSD"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Dart",
+    "日文維基百科：シーダート"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Dart",
+    "日文維基百科：シーダート"
+   ]
   }
  },
  "facts": [
@@ -89,12 +122,6 @@
    "year": 1973,
    "note": "74 km",
    "src": "FSD"
-  },
-  {
-   "name": "Mod 2",
-   "year": 1990,
-   "note": "150 km",
-   "src": "unverified"
   }
  ],
  "mounted_on": [

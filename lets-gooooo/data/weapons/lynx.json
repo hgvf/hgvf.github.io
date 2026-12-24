@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "lynx",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "heli",
  "icon": "heli",
@@ -11,11 +11,11 @@
   "en": "Westland Lynx HAS"
  },
  "year": 1978,
- "maker": null,
+ "maker": "Westland",
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英法合作的艦載直升機，42 型、21 型與 22 型都搭載，可反潛也可發射海鷗飛彈。",
  "specs": {
   "max_speed_kmh": {
    "value": 324,
@@ -36,6 +36,68 @@
   "armament": {
    "value": "魚雷 × 2、海鷗 × 4 或深水炸彈 × 2",
    "src": "FLY"
+  },
+  "first_flight": {
+   "value": "1971-03-21",
+   "src": "FLY"
+  },
+  "retired": {
+   "value": "2017-03-23（英國海軍）",
+   "src": "FLY"
+  },
+  "endurance_h": {
+   "value": 5.3,
+   "src": "FLY",
+   "text": "加副油箱"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Westland Lynx",
+    "中文維基百科：韋斯特蘭山貓直升機"
+   ]
+  },
+  "empty_kg": {
+   "value": 3277,
+   "src": "FLY"
+  },
+  "payload_kg": {
+   "value": 1361,
+   "src": "FLY",
+   "text": "吊掛"
+  },
+  "rotor_m": {
+   "value": 12.8,
+   "src": "FLY"
+  },
+  "height_m": {
+   "value": 3.67,
+   "src": "FLY"
+  },
+  "crew": {
+   "value": 2,
+   "src": "FLY",
+   "text": "2–3"
+  },
+  "propulsion": {
+   "value": "Gem 渦輪軸發動機 × 2",
+   "src": "FLY"
+  },
+  "radar": {
+   "value": "Sea Spray",
+   "src": "FLY"
+  },
+  "built_count": {
+   "value": 400,
+   "src": "FLY",
+   "text": "2002 年近 400 架；中文條目記 450（2009）"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Westland Lynx",
+    "中文維基百科：韋斯特蘭山貓直升機"
+   ]
   }
  },
  "facts": [],
@@ -132,5 +194,6 @@
    "title": "Wikipedia：Type 21 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
   }
- }
+ },
+ "variants_note": "海軍 HAS.2（1982 年參戰型）、HAS.3、HMA.8 與外銷 Super Lynx；規格多為 Super Lynx 100"
 }
