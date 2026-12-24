@@ -338,7 +338,7 @@ def platform():
     tube([(-10, 4, 23), (-10, 4, 33), (4, -2, 38)], .5, 'yellow'); cyl((-20, 6, 29), (-20, 6, 29.8), 7.5, 'flight', n=24); tube([(28, 0, 21), (44, 0, 31)], .6, 'orange'); sph(44.8, 0, 32.6, 1.6, 'yellow')
 model('p-15-termit', 6.0, plat='styx', **MS)(lambda: msl(6.0, .8, nose=.16, m='jet', nm='gun', blunt=True, tail=(.16, .01, .08, .01, .7, 3, 90), wings_=(.60, .40, .48, .40, .95, 2, 90), bands=((.8, .012, 'orange'),)))
 model('gabriel', 3.35, plat='gabriel', **MS)(lambda: msl(3.35, .36, nose=.14, nm='gun', tail=(.14, .01, .10, .01, .6, 4, 45), wings_=(.62, .42, .54, .42, 1.1, 4, 45), bands=((.78, .012, 'orange'), (.3, .012, 'gun'))))
-model('_tow', 1.45, plat='tow', **MS)(lambda: msl(1.45, .17, nose=.12, m='olive', nm='gun', blunt=True, tail=(.16, .10, .12, .10, .7, 4, 45), wings_=(.55, .48, .53, .48, 1.0), bands=((.7, .02, 'yellow'),)))
+model('tow', 1.45, plat='tow', **MS)(lambda: msl(1.45, .17, nose=.12, m='olive', nm='gun', blunt=True, tail=(.16, .10, .12, .10, .7, 4, 45), wings_=(.55, .48, .53, .48, 1.0), bands=((.7, .02, 'yellow'),)))
 model('_skipper', 4.3, plat='skipper', **MS)(lambda: msl(4.3, .5, nose=.1, m='army', nm='gun', tail=(.24, .08, .16, .08, .9, 4, 45), strakes=(.86, .80, .83, .80, .6, 4, 45), bands=((.72, .02, 'yellow'), (.78, .02, 'gun'))))
 def soldier(x, y, yaw=0, m='sandd'):
     with at(x, y, 0, yaw=yaw): box(0, 0, .45, .3, .42, .9, m); box(0, 0, 1.2, .3, .55, .65, m); sph(0, 0, 1.72, .17, 'cream'); sph(0, 0, 1.76, .2, 'army', .15, half=True); cyl((.1, -.1, 1.25), (.95, -.1, 1.35), .04, 'gun')
@@ -369,7 +369,7 @@ def village():
     for x, y, a, b, h in ((-8, 3, 7, 6, 3.4), (0, 4.5, 6, 5, 3), (7, 2.5, 7, 6, 4.4), (-3, -2.5, 5, 4, 2.8), (11, -3, 4, 4, 2.8)): box(x, y, h / 2, a, b, h, 'sand'); box(x, y, h + .15, a + .3, b + .3, .3, 'sandd'); box(x, y - b / 2 - .03, .95, 1, .1, 1.9, 'wood'); [box(x + k * a * .3, y - b / 2 - .03, h * .6, .8, .1, .8, 'black') for k in S2]
     with at(3.5, -4.5, 0, yaw=-10): aagun()
     sandbags(1, -6.6, 6.6, -6.6, 2); [soldier(x, -5.4, -60) for x in (-7, 9)]
-@model('_bmp', 6.74, plat='bmp')
+@model('bmp-1', 6.74, plat='bmp')
 def bmp():
     G = 'sandd'; prism([(-3.2, .7), (-3.3, 1.3), (-3.0, 1.75), (.9, 1.7), (3.2, 1.0), (3.35, .8), (2.7, .45), (-2.9, .45)], -.95, .95, G)
     for s in S2: prism([(-3.3, 1.1), (-3.0, 1.7), (.9, 1.65), (3.1, 1.05), (3.1, .95)], s * .95, s * 1.45, G); belt(2.7, -2.75, .7, .66, .3, s * 1.2, .36, [1.95 - i * .78 for i in range(6)], .3, G); [box(-2.6 + i * .5, s * 1.38, 1.45, .2, .1, .14, 'black') for i in range(4)]

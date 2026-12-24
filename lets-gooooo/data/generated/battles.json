@@ -84,6 +84,90 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "u2-1960",
+   "title": {
+    "zh": "U-2 擊落事件",
+    "en": "1960 U-2 incident"
+   },
+   "date": "1960-05-01",
+   "date_label": "1960-05-01",
+   "war": {
+    "id": "cold-war",
+    "zh": "冷戰",
+    "en": "Cold War"
+   },
+   "location": {
+    "lat": 56.73,
+    "lng": 60.99,
+    "name": "蘇聯 · 斯維爾德洛夫斯克（今葉卡捷琳堡）附近"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國中央情報局",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "蘇聯國土防空軍",
+     "countries": [
+      "RU"
+     ]
+    }
+   },
+   "domain": "高空偵察 · 防空飛彈",
+   "summary": "CIA 飛行員鮑爾斯駕駛 U-2 從巴基斯坦起飛，打算縱貫蘇聯降落挪威。蘇聯戰鬥機飛不到那麼高，但 S-75 防空飛彈打得到。飛了四個半小時後，他在兩萬一千公尺被飛彈震落，跳傘被俘；蘇聯也誤擊了自己的一架 MiG-19。",
+   "result": "U-2 墜毀、鮑爾斯被俘；蘇聯誤擊己方 MiG-19，薩夫羅諾夫喪生；巴黎高峰會破局",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "21,500 m",
+     "label": "U-2 中彈時高度",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "13",
+     "label": "蘇聯發射飛彈總數",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "4.5 小時",
+     "label": "中彈前飛行時間",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "1",
+     "label": "蘇聯飛行員被誤擊身亡",
+     "side": "b"
+    },
+    {
+     "icon": "sat",
+     "value": "6,100 km",
+     "label": "預定全程",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "u-2",
+    "s-75",
+    "su-9",
+    "mig-19"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "dongshan-1965",
    "title": {
     "zh": "八六海戰",
@@ -1150,6 +1234,100 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "bekaa-1982",
+   "title": {
+    "zh": "貝卡谷地防空壓制戰",
+    "en": "Operation Mole Cricket 19"
+   },
+   "date": "1982-06-09",
+   "date_label": "1982-06-09",
+   "war": {
+    "id": "lebanon-war-1982",
+    "zh": "1982 年黎巴嫩戰爭",
+    "en": "1982 Lebanon War"
+   },
+   "location": {
+    "lat": 33.8,
+    "lng": 35.95,
+    "name": "黎巴嫩 · 貝卡谷地"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列空軍",
+     "countries": [
+      "IL"
+     ]
+    },
+    "b": {
+     "zh": "敘利亞",
+     "countries": [
+      "SY"
+     ]
+    }
+   },
+   "domain": "防空壓制 · 空戰",
+   "summary": "以色列用無人機騙敘利亞的防空雷達開機，再用反輻射飛彈一座一座打掉。敘利亞派出約一百架戰鬥機來救，地面管制卻被干擾，飛行員形同瞎子。約兩個小時，30 個防空飛彈連毀了 29 個，八十多架敘利亞飛機被擊落。",
+   "result": "30 個防空飛彈連摧毀 29 個；敘利亞損失 82–86 架飛機，以色列空戰零損失",
+   "tiles": [
+    {
+     "icon": "sam",
+     "value": "29／30",
+     "label": "摧毀防空連",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "82–86",
+     "label": "擊落敘利亞飛機",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "以色列空戰損失",
+     "side": "a"
+    },
+    {
+     "icon": "msl",
+     "value": "57",
+     "label": "薩姆-6 發射，全部落空",
+     "side": "b"
+    },
+    {
+     "icon": "esm",
+     "value": "2 小時",
+     "label": "全程",
+     "side": "n"
+    }
+   ],
+   "weapons": [
+    "agm-45",
+    "agm-78",
+    "aim-7",
+    "aim-9l",
+    "2k12-kub",
+    "k-13",
+    "tadiran-mastiff",
+    "e-2",
+    "f-15",
+    "f-4c",
+    "p-18",
+    "s-125",
+    "s-75",
+    "mig-23"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "glamorgan-1982",
    "title": {
     "zh": "格拉摩根號遭岸置飛魚擊中",
@@ -1404,6 +1582,100 @@
     "zu-23",
     "rpg-7",
     "spruance"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "khafji-1991",
+   "title": {
+    "zh": "卡夫吉之戰",
+    "en": "Battle of Khafji"
+   },
+   "date": "1991-01-29",
+   "date_label": "1991-01-29 ～ 02-01",
+   "war": {
+    "id": "gulf-war",
+    "zh": "波斯灣戰爭",
+    "en": "Gulf War"
+   },
+   "location": {
+    "lat": 28.43,
+    "lng": 48.49,
+    "name": "沙烏地阿拉伯 · 卡夫吉"
+   },
+   "sides": {
+    "a": {
+     "zh": "聯軍",
+     "countries": [
+      "SA",
+      "QA",
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "陸戰 · 密接空中支援",
+   "summary": "海珊想把聯軍拖進地面戰，派三個師夜襲沙烏地邊境，占領了卡夫吉。沙烏地與卡達部隊在美軍空中與砲兵支援下，打了兩天街巷戰把城奪回來。美軍的陣亡者有將近一半死在自己人手裡，另有一架 AC-130 砲艇機因天亮後仍不肯離開而被肩射飛彈擊落。",
+   "result": "聯軍 2 月 1 日奪回卡夫吉；聯軍陣亡 43 人，伊拉克後續增援遭空中攻擊擊潰",
+   "tiles": [
+    {
+     "icon": "skull",
+     "value": "43",
+     "label": "聯軍陣亡",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "11",
+     "label": "其中死於友軍誤擊",
+     "side": "hit"
+    },
+    {
+     "icon": "jet",
+     "value": "14",
+     "label": "AC-130 機組員陣亡",
+     "side": "a"
+    },
+    {
+     "icon": "tank",
+     "value": "3 + 1",
+     "label": "T-55 擊毀＋擄獲（卡達）",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "2 天",
+     "label": "卡夫吉被占領",
+     "side": "n"
+    }
+   ],
+   "weapons": [
+    "tow",
+    "lav-25",
+    "t-62",
+    "t-55",
+    "rpg-7",
+    "strela-2",
+    "m2-browning",
+    "amx-30",
+    "agm-65",
+    "ac-130",
+    "v-150",
+    "a-10"
    ],
    "views": [
     "map",
@@ -1757,6 +2029,93 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "hanit-2006",
+   "title": {
+    "zh": "哈尼特號遇襲",
+    "en": "Attack on INS Hanit"
+   },
+   "date": "2006-07-14",
+   "date_label": "2006-07-14",
+   "war": {
+    "id": "lebanon-war-2006",
+    "zh": "2006 年黎巴嫩戰爭",
+    "en": "2006 Lebanon War"
+   },
+   "location": {
+    "lat": 33.93,
+    "lng": 35.31,
+    "name": "黎巴嫩 · 貝魯特外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列海軍",
+     "countries": [
+      "IL"
+     ]
+    },
+    "b": {
+     "zh": "真主黨（伊朗顧問協助）",
+     "countries": [
+      "LB",
+      "IR"
+     ]
+    }
+   },
+   "domain": "岸對艦飛彈 · 海上封鎖",
+   "summary": "以色列最先進的軍艦在貝魯特外海 16 公里封鎖海岸，防空系統卻關著，因為沒人認為真主黨有反艦飛彈。兩枚中國設計、伊朗改良的飛彈從岸上射來，一枚打中艦艉的大吊車，另一枚飛過頭，擊沉了一艘路過的商船。",
+   "result": "哈尼特號艦艉起火、4 名官兵死亡，自力返港；商船月光號被另一枚飛彈擊沉",
+   "tiles": [
+    {
+     "icon": "skull",
+     "value": "4",
+     "label": "以色列官兵死亡",
+     "side": "a"
+    },
+    {
+     "icon": "msl",
+     "value": "2–3",
+     "label": "反艦飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "esm",
+     "value": "待命",
+     "label": "防空系統狀態",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "16 km",
+     "label": "離岸距離",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "4 小時",
+     "label": "滅火時間",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "barak-1",
+    "ciws",
+    "harpoon",
+    "c-802",
+    "mk75",
+    "saar5-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "cheonan-2010",
    "title": {
     "zh": "天安艦沉沒事件",
@@ -1914,6 +2273,89 @@
     "oerlikon-gdf",
     "patriot",
     "crotale"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "al-asad-2020",
+   "title": {
+    "zh": "艾因阿薩德基地飛彈攻擊",
+    "en": "Al-Asad missile strike"
+   },
+   "date": "2020-01-08",
+   "date_label": "2020-01-08",
+   "war": {
+    "id": "us-iran-crisis-2020",
+    "zh": "2020 年美伊衝突",
+    "en": "2020 US–Iran crisis"
+   },
+   "location": {
+    "lat": 33.79,
+    "lng": 42.44,
+    "name": "伊拉克安巴省 · 艾因阿薩德空軍基地"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國與聯軍",
+     "countries": [
+      "US",
+      "IQ"
+     ]
+    },
+    "b": {
+     "zh": "伊朗革命衛隊",
+     "countries": [
+      "IR"
+     ]
+    }
+   },
+   "domain": "彈道飛彈 · 早期預警",
+   "summary": "美軍擊殺蘇萊曼尼將軍五天後，伊朗向伊拉克境內的美軍基地發射十多枚彈道飛彈，是美軍海外遭遇過最大的一次彈道飛彈攻擊。基地沒有飛彈防禦，但衛星預警讓人員先躲進掩體，無人死亡，事後有 110 人診斷出腦部創傷。",
+   "result": "11 枚飛彈落在基地，至少 5 棟建築受損；無人死亡，110 名美軍腦震盪",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "11",
+     "label": "落在基地的飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "0",
+     "label": "死亡",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "110",
+     "label": "腦部創傷",
+     "side": "a"
+    },
+    {
+     "icon": "sat",
+     "value": "有",
+     "label": "衛星預警",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "0",
+     "label": "攔截彈",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "qiam-1",
+    "fateh-313"
    ],
    "views": [
     "map",
@@ -2085,6 +2527,90 @@
     "ak-176",
     "moskit",
     "tarantul-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "spiderweb-2025",
+   "title": {
+    "zh": "蛛網行動",
+    "en": "Operation Spiderweb"
+   },
+   "date": "2025-06-01",
+   "date_label": "2025-06-01",
+   "war": {
+    "id": "russo-ukrainian-war",
+    "zh": "俄烏戰爭",
+    "en": "Russo-Ukrainian War"
+   },
+   "location": {
+    "lat": 52.915,
+    "lng": 103.575,
+    "name": "俄羅斯 · 別拉亞、奧列尼亞等五座空軍基地"
+   },
+   "sides": {
+    "a": {
+     "zh": "烏克蘭安全局",
+     "countries": [
+      "UA"
+     ]
+    },
+    "b": {
+     "zh": "俄羅斯",
+     "countries": [
+      "RU"
+     ]
+    }
+   },
+   "domain": "無人機 · 遠程突襲",
+   "summary": "烏克蘭安全局把一百多架小型無人機藏在貨車載運的木屋屋頂下，開進俄羅斯境內，再從基地旁邊放飛。最遠的別拉亞基地離烏克蘭 4,300 公里。美方估計約 20 架軍機中彈、10 架全毀，烏方宣稱超過 40 架。",
+   "result": "多架 Tu-95、Tu-22M3 轟炸機與 A-50 預警機受損或全毀；烏克蘭塔基地的貨車起火，攻擊失敗",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "117",
+     "label": "參戰無人機",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "約 20",
+     "label": "美方估計中彈軍機",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "41",
+     "label": "烏方宣稱擊中",
+     "side": "a"
+    },
+    {
+     "icon": "heli",
+     "value": "4,300 km",
+     "label": "最遠目標離烏克蘭",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "失敗的目標：烏克蘭塔",
+     "side": "n"
+    }
+   ],
+   "weapons": [
+    "osa-fpv",
+    "tu-95",
+    "tu-22m",
+    "a-50"
    ],
    "views": [
     "map",
