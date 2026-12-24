@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-invincible",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "icon": "ship",
@@ -11,48 +11,178 @@
   "en": "HMS Invincible (R05)"
  },
  "year": 1980,
- "maker": null,
+ "maker": "Vickers，Barrow-in-Furness",
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "輕型航艦。福克蘭戰爭中搭載海獵鷹，並負責特遣艦隊的防空協調。",
  "specs": {
   "displacement_full_t": {
-   "value": 19800,
-   "src": "FIN"
+   "value": 22353,
+   "text": "22,000 長噸",
+   "src": "HI"
   },
   "length_ship_m": {
-   "value": 206,
-   "src": "FIN"
+   "value": 210,
+   "text": "689 ft",
+   "src": "HI"
   },
   "speed_ship_kn": {
    "value": 28,
-   "src": "FIN"
+   "src": "HI"
   },
   "crew": {
    "value": 1051,
-   "src": "FIN"
+   "text": "艦員 726，另航空人員；條目兩數相加不等於總數",
+   "src": "HI"
+  },
+  "namesake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Invincible (R05)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "pennant": {
+   "value": "R05",
+   "src": "HI"
+  },
+  "ordered": {
+   "value": "1973-04-17",
+   "src": "HI"
+  },
+  "laid_down": {
+   "value": "1973-07（艦級條目作 07-20）",
+   "src": "HI"
+  },
+  "launched": {
+   "value": "1977-05-03（伊莉莎白二世主持）",
+   "src": "HI"
+  },
+  "commissioned": {
+   "value": "1980-07-11",
+   "src": "HI"
+  },
+  "decommissioned": {
+   "value": "2005-08-03",
+   "src": "HI"
+  },
+  "homeport": {
+   "value": "樸茨茅斯",
+   "src": "HI"
+  },
+  "fleet": {
+   "value": "福克蘭特遣艦隊航艦（1982）",
+   "src": "HI"
+  },
+  "fate": {
+   "value": "2011 年於土耳其 Aliağa 拆解",
+   "src": "HI"
+  },
+  "displacement_std_t": {
+   "value": 16000,
+   "text": "輕載 16,000",
+   "src": "HI"
+  },
+  "beam_m": {
+   "value": 36,
+   "text": "118.1 ft",
+   "src": "HI"
+  },
+  "draft_m": {
+   "value": 8.8,
+   "text": "28.9 ft",
+   "src": "HI"
+  },
+  "range_nm": {
+   "value": 7000,
+   "text": "18 節",
+   "src": "HI"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Invincible (R05)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "propulsion": {
+   "value": "COGAG 雙軸：Olympus TM3B ×4；Paxman Valenta 柴油發電機 ×8",
+   "src": "HI"
+  },
+  "power_shp": {
+   "value": 97000,
+   "src": "HI"
+  },
+  "radar": {
+   "value": "Type 1022 對空搜索、Type 992 對空對海搜索、Type 1006 導航；後改 Type 996",
+   "src": "HI"
+  },
+  "fire_control": {
+   "value": "Type 909 ×2（Sea Dart）",
+   "src": "HI"
+  },
+  "sonar_suite": {
+   "value": "Type 184，後改 Type 2016",
+   "src": "HI"
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Invincible (R05)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
+  },
+  "armament": {
+   "value": "Sea Dart ×1（1990 年代後期拆除）；後期守門員 ×3、20 mm ×2",
+   "src": "INV"
+  },
+  "air_wing": {
+   "value": "1982 年：801 中隊海獵鷹、820 中隊 Sea King；後期約 22 架",
+   "src": "HI"
+  },
+  "deck": {
+   "value": "斜曲甲板 12°，飛行甲板約 168 m",
+   "src": "INV"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Invincible (R05)",
+    "Wikipedia：Invincible-class aircraft carrier"
+   ]
   }
  },
- "facts": [],
+ "facts": [
+  [
+   "核深彈",
+   "出發時艦上有 10 枚核深彈，5 月初在南大西洋卸下",
+   "HI"
+  ],
+  [
+   "差點賣給澳洲",
+   "1982-02-25 澳洲宣布以 £1.75 億購買，1983-07 取消",
+   "HI"
+  ]
+ ],
  "kpi": [
   [
    "滿載",
-   "19,800",
-   "t",
-   "FIN"
+   "22,000",
+   "長噸",
+   "HI"
   ],
   [
-   "海獵鷹",
-   "8",
-   "架",
-   "FIN"
+   "服役",
+   "1980-07-11",
+   "",
+   "HI"
   ],
   [
-   "Sea Dart",
-   "22",
-   "枚",
-   "FIN"
+   "乘員",
+   "1,051",
+   "人",
+   "HI"
   ]
  ],
  "variants": [],
@@ -63,8 +193,25 @@
    "src": "FIN"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "1982 年負責特遣艦隊的防空作戰協調。",
+   "src": "SHF"
+  },
+  {
+   "text": "原定為反潛航艦，福克蘭戰爭時改當航空母艦使用。",
+   "src": "HI"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-04-23",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "誤將巴西 VARIG 的 DC-10 當成阿根廷偵察機鎖定，未開火",
+   "src": "HI"
+  }
+ ],
  "aliases": [
   "invincible"
  ],
@@ -73,6 +220,71 @@
    "type": "維基",
    "title": "Wikipedia：HMS Invincible (R05)",
    "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)"
+  },
+  "HI": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Invincible (R05)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)"
+  },
+  "INV": {
+   "type": "維基",
+   "title": "Wikipedia：Invincible-class aircraft carrier",
+   "url": "https://en.wikipedia.org/wiki/Invincible-class_aircraft_carrier"
+  },
+  "SHF": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
   }
- }
+ },
+ "single": true,
+ "ships": [
+  {
+   "name": "HMS Invincible",
+   "zh": "無敵號",
+   "pennant": "R05",
+   "builder": "Vickers Armstrong, Barrow",
+   "ordered": "1973-04-17",
+   "laid_down": "1973-07-20",
+   "launched": "1977-05-03",
+   "commissioned": "1980-07-11",
+   "decommissioned": "2005-08-03",
+   "status": "scrapped",
+   "note": "2011 年於土耳其拆解",
+   "country": "GB",
+   "id": "hms-invincible",
+   "src": "INV"
+  },
+  {
+   "name": "HMS Illustrious",
+   "zh": "光輝號",
+   "pennant": "R06",
+   "builder": "Swan Hunter, Wallsend",
+   "ordered": "1976-05-14",
+   "laid_down": "1976-10-07",
+   "launched": "1978-12-01",
+   "commissioned": "1982-06-20",
+   "status": "scrapped",
+   "note": "2017 年於土耳其拆解",
+   "country": "GB",
+   "src": "INV"
+  },
+  {
+   "name": "HMS Ark Royal",
+   "zh": "皇家方舟號",
+   "pennant": "R07",
+   "builder": "Swan Hunter, Wallsend",
+   "ordered": "1978-12",
+   "laid_down": "1978-12-14",
+   "launched": "1981-06-02",
+   "commissioned": "1985-11-01",
+   "status": "scrapped",
+   "note": "2013 年於土耳其拆解",
+   "country": "GB",
+   "src": "INV"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_title": "無敵級全部艦艇",
+ "variants_note": "單艦紀錄；1982 年 9 月後加裝密集陣 ×2，後來換成守門員 ×3"
 }

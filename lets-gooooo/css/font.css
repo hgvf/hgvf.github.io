@@ -1,0 +1,4 @@
+/* One type stack for every page. Inter is served from here, so numbers and Latin look the same offline
+   or when Google Fonts is blocked; Chinese uses Noto Sans TC, then the system's own font. */
+@font-face{font-family:"Inter";src:url(../vendor/inter/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--sans:"Inter","Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif}

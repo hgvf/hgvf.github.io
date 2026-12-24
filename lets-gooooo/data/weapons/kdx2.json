@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kdx2",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,17 +10,244 @@
   "zh": "忠武公李舜臣級",
   "en": "Chungmugong Yi Sun-sin class (KDX-II)"
  },
- "year": null,
- "maker": null,
+ "year": 2003,
+ "maker": "現代重工、大宇造船",
  "countries": [
   "KR"
  ],
- "summary": null,
- "specs": {},
- "facts": [],
- "kpi": [],
+ "summary": "韓國海軍遠洋派遣的主力驅逐艦，常輪派清海部隊。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 5500,
+   "src": "CY"
+  },
+  "displacement_full_t": {
+   "value": 6520,
+   "src": "CY"
+  },
+  "length_ship_m": {
+   "value": 150,
+   "src": "CY"
+  },
+  "beam_m": {
+   "value": 17.4,
+   "src": "CY"
+  },
+  "draft_m": {
+   "value": 9.5,
+   "src": "CY",
+   "text": "含聲納罩；中文版記 5.0"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "CY"
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
+    "中文維基百科：忠武公李舜臣級驅逐艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
+    "中文維基百科：忠武公李舜臣級驅逐艦"
+   ]
+  },
+  "crew": {
+   "value": 300,
+   "src": "CY"
+  },
+  "vls_cells": {
+   "value": 56,
+   "src": "CY",
+   "text": "Mk 41 32＋K-VLS 24"
+  },
+  "propulsion": {
+   "value": "CODOG：LM2500 燃氣渦輪＋MTU 956 柴油機",
+   "src": "CY"
+  },
+  "power_shp": {
+   "value": 58200,
+   "src": "KZ"
+  },
+  "radar": {
+   "value": "SPS-49 對空搜索；MW-08 三維",
+   "src": "KZ"
+  },
+  "fire_control": {
+   "value": "STIR-240 照射雷達 ×2",
+   "src": "KZ"
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
+    "中文維基百科：忠武公李舜臣級驅逐艦"
+   ]
+  },
+  "ew_suite": {
+   "value": "SLQ-200(V)5K Sonata",
+   "src": "KZ"
+  },
+  "armament": {
+   "value": "Mk 41 32 管（SM-2 Block IIIA）；K-VLS 24 管（紅鯊、玄武三）；海星反艦飛彈 ×8；Mk 45 Mod 4 ×1；守門員 ×1；RAM ×1",
+   "src": "CY"
+  },
+  "aviation": {
+   "value": "Super Lynx ×2",
+   "src": "CY"
+  },
+  "built_count": {
+   "value": 6,
+   "src": "CY"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
+    "中文維基百科：忠武公李舜臣級驅逐艦"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "外交任務",
+   "2015-04 王建號在葉門外海待命，擔任臨時外交任務",
+   "CY"
+  ]
+ ],
+ "kpi": [
+  [
+   "滿載",
+   "6,520",
+   "t",
+   "CY"
+  ],
+  [
+   "VLS",
+   "56",
+   "管",
+   "CY"
+  ],
+  [
+   "服役中",
+   "6",
+   "艘",
+   "CY"
+  ]
+ ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "索馬利亞外海反海盜與護航，以清海部隊輪派。",
+   "src": "CY"
+  }
+ ],
  "combat": [],
- "sources": {}
+ "sources": {
+  "CY": {
+   "type": "維基",
+   "title": "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Chungmugong_Yi_Sun-sin-class_destroyer"
+  },
+  "KN": {
+   "type": "維基",
+   "title": "Wikipedia：Republic of Korea Navy",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Korea_Navy"
+  },
+  "KZ": {
+   "type": "維基",
+   "title": "中文維基百科：忠武公李舜臣級驅逐艦",
+   "url": "https://zh.wikipedia.org/wiki/%E5%BF%A0%E6%AD%A6%E5%85%AC%E6%9D%8E%E8%88%9C%E8%87%A3%E7%B4%9A%E9%A9%85%E9%80%90%E8%89%A6"
+  }
+ },
+ "ships": [
+  {
+   "name": "ROKS Chungmugong Yi Sun-sin",
+   "zh": "忠武公李舜臣號",
+   "pennant": "DDH-975",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2003-11-30",
+   "builder": "大宇造船",
+   "launched": "2002-05-15",
+   "src": "CY",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Munmu the Great",
+   "zh": "文武大王號",
+   "pennant": "DDH-976",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2004-09-30",
+   "builder": "現代重工",
+   "launched": "2003-04-11",
+   "src": "CY",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Dae Jo-yeong",
+   "zh": "大祚榮號",
+   "pennant": "DDH-977",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2005-06-30",
+   "builder": "大宇造船",
+   "launched": "2003-11-12",
+   "src": "CY",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Wang Geon",
+   "zh": "王建號",
+   "pennant": "DDH-978",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2006-11-10",
+   "builder": "現代重工",
+   "launched": "2005-05-04",
+   "src": "CY",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Gang Gam-chan",
+   "zh": "姜邯贊號",
+   "pennant": "DDH-979",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2007-10-01",
+   "builder": "大宇造船",
+   "launched": "2006-03-16",
+   "src": "CY",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Choe Yeong",
+   "zh": "崔瑩號",
+   "pennant": "DDH-981",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2008-09-04",
+   "builder": "現代重工",
+   "launched": "2006-10-20",
+   "src": "CY",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "機動艦隊 2025-02-01 由第七機動戰團擴編。來源只說這 9 艘編入第 71–73 戰隊，沒有逐艦對應；Batch II 的編制未載。",
+ "count": 6,
+ "count_src": "CY",
+ "variants_note": "沒有分批",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

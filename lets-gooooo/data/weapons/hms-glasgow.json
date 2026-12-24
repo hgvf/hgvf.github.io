@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-glasgow",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,21 +10,200 @@
   "zh": "格拉斯哥號 D88",
   "en": "HMS Glasgow (D88)"
  },
- "year": null,
- "maker": null,
+ "year": 1979,
+ "maker": "Swan Hunter，Wallsend-on-Tyne",
  "countries": [
   "GB"
  ],
  "class": "type42",
- "summary": null,
- "specs": {},
- "facts": [],
- "kpi": [],
+ "summary": "42 型。1982 年 5 月 4 日發現來襲的超級軍旗與飛魚並向艦隊發出警報。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 3556,
+   "text": "3,500 長噸",
+   "src": "T42"
+  },
+  "displacement_full_t": {
+   "value": 4166,
+   "text": "4,100 長噸（艦級條目）；本艦條目另記 4,820 噸",
+   "src": "T42"
+  },
+  "length_ship_m": {
+   "value": 125,
+   "src": "GLA"
+  },
+  "beam_m": {
+   "value": 14.3,
+   "src": "GLA"
+  },
+  "draft_m": {
+   "value": 5.8,
+   "src": "GLA"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "GLA"
+  },
+  "range_nm": {
+   "value": 4200,
+   "text": "13.8 節",
+   "src": "T42"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "GLA"
+  },
+  "propulsion": {
+   "value": "COGOG 雙軸：Olympus TM3B ×2＋Tyne ×2",
+   "src": "GLA"
+  },
+  "power_shp": {
+   "value": 50000,
+   "text": "Olympus 50,000＋Tyne 5,340",
+   "src": "T42"
+  },
+  "fire_control": {
+   "value": "Type 909 照射雷達 ×2（GWS-30）",
+   "src": "T42"
+  },
+  "namesake": {
+   "value": "蘇格蘭格拉斯哥市；第 8 艘用此名的艦艇",
+   "src": "GLA"
+  },
+  "pennant": {
+   "value": "D88",
+   "src": "GLA"
+  },
+  "ordered": {
+   "value": "1971-11-11",
+   "src": "T42"
+  },
+  "laid_down": {
+   "value": "1974-05-16（艦級條目作 04-16）",
+   "src": "GLA"
+  },
+  "launched": {
+   "value": "1976-04-14",
+   "src": "GLA"
+  },
+  "commissioned": {
+   "value": "1979-05-25（艦級條目作 05-24）",
+   "src": "GLA"
+  },
+  "decommissioned": {
+   "value": "2005-02-01",
+   "src": "GLA"
+  },
+  "homeport": {
+   "value": "羅賽斯，後移樸茨茅斯",
+   "src": "GLA"
+  },
+  "fleet": {
+   "value": "第 3 驅逐艦戰隊（1980 年代）",
+   "src": "GLA"
+  },
+  "fate": {
+   "value": "2009 年拆解",
+   "src": "GLA"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Glasgow (D88)",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "crew": {
+   "value": 287,
+   "src": "GLA"
+  },
+  "radar": {
+   "value": "Type 965 對空搜索；Type 992Q 目標指示（艦級配置）",
+   "src": "T42"
+  },
+  "sonar_suite": {
+   "value": "Type 2016／2050；Type 162（艦級配置）",
+   "src": "T42"
+  },
+  "ew_suite": {
+   "value": "UAA 系列電子支援（艦級配置）",
+   "src": "T42"
+  },
+  "armament": {
+   "value": "Sea Dart 雙臂發射架 ×1；4.5 吋 Mk 8 ×1；20 mm 機砲 ×2；STWS Mk 2 三聯裝魚雷管 ×2；1989 年起加密集陣 ×2",
+   "src": "GLA"
+  },
+  "aviation": {
+   "value": "山貓 ×1，機庫 1",
+   "src": "GLA"
+  },
+  "unit_cost": {
+   "value": "£3,690 萬（建造估價）",
+   "src": "T42"
+  }
+ },
+ "facts": [
+  [
+   "日期說法不一",
+   "艦級條目的名冊表另列服役日 1977-05-25，與建造表的 1979-05-24 矛盾，本站採本艦條目",
+   "T42"
+  ]
+ ],
+ "kpi": [
+  [
+   "滿載",
+   "4,100",
+   "長噸",
+   "T42"
+  ],
+  [
+   "服役",
+   "1979-05-25",
+   "",
+   "GLA"
+  ],
+  [
+   "乘員",
+   "287",
+   "人",
+   "GLA"
+  ]
+ ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "與 22 型巡防艦搭配：Sea Dart 管遠程，Sea Wolf 管近程。謝菲爾德號沉沒後採用這個戰術。",
+   "src": "GLA"
+  },
+  {
+   "text": "1999 年 9 月隨 INTERFET 部署東帝汶。",
+   "src": "GLA"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "偵測到來襲的飛魚並向艦隊發出警報",
+   "src": "GLA"
+  }
+ ],
  "aliases": [
   "glasgow"
  ],
- "sources": {}
+ "sources": {
+  "GLA": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Glasgow (D88)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Glasgow_(D88)"
+  },
+  "T42": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄，批次差異見所屬艦級"
 }

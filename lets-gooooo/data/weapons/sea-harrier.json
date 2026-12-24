@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-harrier",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "icon": "jet",
@@ -11,19 +11,19 @@
   "en": "BAe Sea Harrier FRS.1"
  },
  "year": 1980,
- "maker": null,
+ "maker": "British Aerospace",
  "countries": [
   "GB",
   "IN"
  ],
- "summary": null,
+ "summary": "鷂式的艦載戰鬥型，可短場起飛、垂直降落。1982 年空戰擊落 20 架，自己沒有空戰損失。",
  "specs": {
   "max_speed_kmh": {
    "value": 1145,
    "src": "FSH"
   },
   "ferry_range_km": {
-   "value": 740,
+   "value": 3222,
    "src": "FSH"
   },
   "mtow_kg": {
@@ -37,12 +37,76 @@
   "armament": {
    "value": "ADEN 30 mm × 2，AIM-9L",
    "src": "FSH"
+  },
+  "first_flight": {
+   "value": "1978-08-20",
+   "src": "FSH"
+  },
+  "retired": {
+   "value": "2006-03（英國）",
+   "src": "FSH"
+  },
+  "combat_radius_km": {
+   "value": 740,
+   "src": "FSH"
+  },
+  "ceiling_m": {
+   "value": 15500,
+   "src": "FSH"
+  },
+  "climb_ms": {
+   "value": 254,
+   "src": "FSH"
+  },
+  "empty_kg": {
+   "value": 6616,
+   "src": "FSH"
+  },
+  "payload_kg": {
+   "value": 3630,
+   "src": "FSH"
+  },
+  "hardpoints": {
+   "value": "翼下與機身共 5 處，另有 2 具機砲莢艙",
+   "src": "FSH"
+  },
+  "wingspan_m": {
+   "value": 7.7,
+   "src": "FSH"
+  },
+  "height_m": {
+   "value": 3.71,
+   "src": "FSH"
+  },
+  "crew": {
+   "value": 1,
+   "src": "FSH"
+  },
+  "propulsion": {
+   "value": "Pegasus 106 向量推力渦輪扇",
+   "src": "FSH"
+  },
+  "thrust": {
+   "value": "95.6 kN",
+   "src": "FSH"
+  },
+  "radar": {
+   "value": "Blue Fox（FRS.1）；Blue Vixen（FA2）",
+   "src": "R7"
+  },
+  "built_count": {
+   "value": 98,
+   "src": "FSH"
+  },
+  "unit_cost": {
+   "value": "約 1,200 萬英鎊（FA2 新造，1990）",
+   "src": "FSH"
   }
  },
  "facts": [
   [
    "規格",
-   "條目多為 FA2 數值",
+   "性能多為 FA2 數值",
    "FSH"
   ]
  ],
@@ -67,7 +131,18 @@
   ]
  ],
  "variants": [],
- "mounted_on": [],
+ "mounted_on": [
+  {
+   "id": "hms-hermes",
+   "note": "1982 年載機",
+   "src": "L_hms-hermes"
+  },
+  {
+   "id": "hms-invincible",
+   "note": "1982 年載機",
+   "src": "L_hms-invincible"
+  }
+ ],
  "usage": [
   {
    "text": "航艦戰鬥空中巡邏，AIM-9L 與 30 mm 機砲",
@@ -88,9 +163,25 @@
    "type": "維基",
    "title": "Wikipedia：Sea Harrier",
    "url": "https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier"
+  },
+  "R7": {
+   "type": "公開資料",
+   "title": "Radartutorial：Blue Fox",
+   "url": "https://www.radartutorial.eu/19.kartei/11.ancient7/en/karte067.en.html"
+  },
+  "L_hms-hermes": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Hermes (R12)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(R12)"
+  },
+  "L_hms-invincible": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Invincible (R05)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)"
   }
  },
  "todo": [
   "多為 FA2 的數值，不是 1982 年的 FRS.1"
- ]
+ ],
+ "variants_note": "FRS.1（1982 年參戰型）、印度 FRS.51、FA2（藍雌狐雷達與 AMRAAM）"
 }

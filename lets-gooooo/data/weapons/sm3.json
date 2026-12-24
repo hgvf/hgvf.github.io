@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm3",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -10,27 +10,118 @@
   "zh": "標準三型飛彈",
   "en": "RIM-161 SM-3"
  },
- "year": null,
- "maker": null,
+ "year": 2005,
+ "maker": "Raytheon、三菱重工（Block IIA）",
  "countries": [
   "US",
   "JP"
  ],
- "summary": null,
- "specs": {},
+ "summary": "專門攔截彈道飛彈的標準飛彈，在大氣層外以動能彈頭直接撞毀目標。2008 年也擊中過衛星。",
+ "specs": {
+  "range": {
+   "value": 500,
+   "src": "D161",
+   "text": "Block I：500 以上；Block IIA：1,200 以上"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-161 Standard Missile 3",
+    "Designation-Systems：RIM-161"
+   ]
+  },
+  "ceiling_m": {
+   "value": 900000,
+   "src": "W161",
+   "text": "IIA：900–1,050 km，依目標而定"
+  },
+  "speed_mach": {
+   "value": 8.8,
+   "src": "W161",
+   "text": "IA／IB 3 km/s；IIA 4.5 km/s（Mach 13.2）"
+  },
+  "weight_kg": {
+   "value": 1500,
+   "src": "W161"
+  },
+  "length_m": {
+   "value": 6.55,
+   "src": "D161"
+  },
+  "diameter_cm": {
+   "value": 34,
+   "src": "D161",
+   "text": "Block IIA：53"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-161 Standard Missile 3",
+    "Designation-Systems：RIM-161"
+   ]
+  },
+  "warhead_type": {
+   "value": "動能撞擊（LEAP），無炸藥",
+   "src": "D161"
+  },
+  "guidance": {
+   "value": "GPS／慣性＋半主動雷達，末段紅外線導引頭",
+   "src": "W161"
+  },
+  "propulsion": {
+   "value": "Mk 72 助推器、Mk 104、Mk 136 三節固體火箭；彈頭有姿態控制",
+   "src": "D161"
+  },
+  "launcher_type": {
+   "value": "Mk 41 垂直發射；陸基神盾",
+   "src": "D161"
+  },
+  "fire_control_radar": {
+   "value": "SPY-1",
+   "src": "D161"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-161 Standard Missile 3",
+    "Designation-Systems：RIM-161"
+   ]
+  },
+  "unit_cost": {
+   "value": "1,183 萬美元（FY2021）；1,840 萬（FY2018）",
+   "src": "W161"
+  }
+ },
  "facts": [
   [
-   "參數",
-   "待補",
-   "unverified"
+   "首批交付",
+   "2004 年 10 月（Block I）",
+   "WAB"
+  ],
+  [
+   "形成戰力",
+   "2005 年（Block I）；IB 為 2014 年",
+   "MD"
   ]
  ],
  "kpi": [
   [
-   "用途",
-   "反彈道",
+   "射程",
+   "500+",
+   "km",
+   "D161"
+  ],
+  [
+   "速度",
+   "3",
+   "km/s",
+   "D161"
+  ],
+  [
+   "彈頭",
+   "動能撞擊",
    "",
-   "NV"
+   "D161"
   ]
  ],
  "variants": [],
@@ -48,13 +139,47 @@
    "src": "NV"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "神盾艦偵測或接收外部航跡後發射，四節推進，末段紅外線導引撞擊",
+   "src": "D161"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024",
+   "conflict": "中東",
+   "who": "2 艘神盾驅逐艦",
+   "result": "以 SM-3 Block IB 成功攔截射向以色列的伊朗彈道飛彈",
+   "src": "W161"
+  }
+ ],
  "sources": {
   "NV": {
    "type": "官方",
    "title": "美國海軍 Fact File：MK 41 VLS",
    "url": "https://www.navy.mil/navydata/fact_display.asp?cid=2100&ct=2&tid=550"
+  },
+  "D161": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Raytheon RIM-161 Standard SM-3",
+   "url": "http://www.designation-systems.net/dusrm/m-161.html"
+  },
+  "W161": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-161 Standard Missile 3",
+   "url": "https://en.wikipedia.org/wiki/RIM-161_Standard_Missile_3"
+  },
+  "WAB": {
+   "type": "維基",
+   "title": "Wikipedia：Aegis Ballistic Missile Defense System",
+   "url": "https://en.wikipedia.org/wiki/Aegis_Ballistic_Missile_Defense_System"
+  },
+  "MD": {
+   "type": "公開資料",
+   "title": "Missile Defense Advocacy Alliance：Standard Missile-3",
+   "url": "https://missiledefenseadvocacy.org/standard-missile-3/"
   }
- }
+ },
+ "variants_note": "Block IA、IB、IIA；IIA 由美日合作，彈徑加大到 53 cm"
 }

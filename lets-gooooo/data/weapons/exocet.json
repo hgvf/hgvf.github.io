@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "exocet",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -15,7 +15,7 @@
  "countries": [
   "FR"
  ],
- "summary": null,
+ "summary": "法國反艦飛彈，貼海 1–2 m 飛行。1982 年福克蘭與 1987 年史塔克號事件後成為最知名的反艦飛彈。",
  "specs": {
   "range": {
    "value": 42,
@@ -32,6 +32,47 @@
   "warhead_kg": {
    "value": 165,
    "src": "WX"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "WX"
+  },
+  "diameter_cm": {
+   "value": 34.8,
+   "src": "WX"
+  },
+  "wingspan_m": {
+   "value": 1.35,
+   "src": "WX"
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "ZX"
+  },
+  "fuze": {
+   "value": "延遲觸發與近炸",
+   "src": "ZX"
+  },
+  "guidance": {
+   "value": "慣性中段，主動雷達末段（Block 3 加 GPS）",
+   "src": "WX"
+  },
+  "propulsion": {
+   "value": "固體火箭；Block 3 改渦輪噴射加助推器",
+   "src": "WX"
+  },
+  "flight_altitude_m": {
+   "value": 2,
+   "src": "WX",
+   "text": "貼海 1–2"
+  },
+  "launch_platforms": {
+   "value": "水面艦與岸基（MM38、MM40）、潛艦（SM39）、飛機與直升機（AM39）",
+   "src": "WX"
+  },
+  "unit_cost": {
+   "value": "MM38 約 45 萬美元，MM40 約 60 萬美元（外銷，年份未載）",
+   "src": "JX"
   }
  },
  "facts": [],
@@ -231,6 +272,16 @@
    "type": "維基",
    "title": "Wikipedia：County-class destroyer",
    "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "ZX": {
+   "type": "維基",
+   "title": "中文維基百科：飛魚反艦飛彈",
+   "url": "https://zh.wikipedia.org/wiki/飞鱼反舰导弹"
+  },
+  "JX": {
+   "type": "維基",
+   "title": "日文維基百科：エグゾセ",
+   "url": "https://ja.wikipedia.org/wiki/エグゾセ"
   }
  }
 }

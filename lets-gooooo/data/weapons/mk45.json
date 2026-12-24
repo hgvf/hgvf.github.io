@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk45",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -11,7 +11,7 @@
   "en": "5-inch Mk 45 Mod 4（Mod 0–2 見改型）"
  },
  "year": 2000,
- "maker": null,
+ "maker": "United Defense（今 BAE Systems）",
  "countries": [
   "US",
   "JP",
@@ -26,7 +26,7 @@
   "TH"
  ],
  "hotspot": "mk45",
- "summary": null,
+ "summary": "美國海軍標準五吋艦砲，自動裝填、砲塔無人，日韓與多國採用。",
  "specs": {
   "range_gun": {
    "value": 23.66,
@@ -52,6 +52,32 @@
   "elevation_deg": {
    "value": "−15° 至 +65°",
    "src": "V4"
+  },
+  "caliber_mm": {
+   "value": 127,
+   "src": "V4"
+  },
+  "barrel_calibers": {
+   "value": 62,
+   "src": "V4",
+   "text": "Mod 4；Mod 0–2 為 54"
+  },
+  "ready_rounds": {
+   "value": 20,
+   "text": "自動裝填鼓",
+   "src": "Z45"
+  },
+  "crew": {
+   "value": 6,
+   "src": "V4",
+   "text": "甲板下裝填；砲塔無人"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：5-inch/54-caliber Mark 45 gun",
+    "NavWeaps：5\"/62 Mark 45 Mod 4"
+   ]
   }
  },
  "facts": [
@@ -169,7 +195,12 @@
    "src": "WY"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海、對岸、對空，16–20 發／分；近年試射高速彈丸用於防空",
+   "src": "V4"
+  }
+ ],
  "combat": [],
  "sources": {
   "W": {
@@ -201,6 +232,12 @@
    "type": "維基",
    "title": "Wikipedia：Sejong the Great-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  },
+  "Z45": {
+   "type": "維基",
+   "title": "中文維基百科：Mk 45艦砲",
+   "url": "https://zh.wikipedia.org/wiki/Mk_45艦砲"
   }
- }
+ },
+ "combat_note": "所讀來源沒有整理實戰紀錄"
 }

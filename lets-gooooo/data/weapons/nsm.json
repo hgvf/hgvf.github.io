@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "nsm",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -16,7 +16,7 @@
   "NO",
   "US"
  ],
- "summary": null,
+ "summary": "挪威的隱形反艦與對地飛彈，用紅外線成像辨識目標，不發射雷達波。美國海軍陸戰隊與多國採用。",
  "specs": {
   "range": {
    "value": 200,
@@ -33,6 +33,51 @@
   },
   "warhead_kg": {
    "value": 120,
+   "src": "WN"
+  },
+  "length_m": {
+   "value": 3.96,
+   "src": "WN",
+   "text": "含助推器；彈體 3.48"
+  },
+  "diameter_cm": {
+   "value": 70,
+   "src": "WN",
+   "text": "收翼寬 700 mm，非圓形彈體"
+  },
+  "wingspan_m": {
+   "value": 1.36,
+   "src": "WN"
+  },
+  "warhead_type": {
+   "value": "鈦合金外殼侵徹爆破，可調破片",
+   "src": "WN"
+  },
+  "fuze": {
+   "value": "可程式智慧引信，可辨識穿入空腔",
+   "src": "WN"
+  },
+  "guidance": {
+   "value": "中段 GPS／慣性、雷射測高與地形比對，末段紅外線成像",
+   "src": "WN"
+  },
+  "propulsion": {
+   "value": "TRI-40 渦輪噴射＋固體助推器",
+   "src": "WN"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Naval Strike Missile",
+    "中文維基百科：海軍打擊導彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "水面艦、岸基車輛；直升機型為提案",
+   "src": "WN"
+  },
+  "unit_cost": {
+   "value": "219.4 萬美元（FY2021）",
    "src": "WN"
   }
  },
@@ -61,21 +106,15 @@
   {
    "name": "NSM",
    "year": 2012,
-   "note": "200 km+",
+   "note": "200 km 以上",
    "src": "WN"
-  },
-  {
-   "name": "NSM 1A",
-   "year": 2025,
-   "note": "250 km",
-   "src": "unverified"
   }
  ],
  "mounted_on": [
   {
    "id": "const",
    "note": "",
-   "src": "unverified"
+   "src": "L_const"
   }
  ],
  "usage": [
@@ -180,6 +219,12 @@
    "type": "維基",
    "title": "Wikipedia：Naval Strike Missile",
    "url": "https://en.wikipedia.org/wiki/Naval_Strike_Missile"
+  },
+  "L_const": {
+   "type": "維基",
+   "title": "Wikipedia：Constellation-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate"
   }
- }
+ },
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

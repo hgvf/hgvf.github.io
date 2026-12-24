@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk41",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "launcher",
  "icon": "vls",
@@ -11,7 +11,7 @@
   "en": "Mk 41 Vertical Launching System"
  },
  "year": 1986,
- "maker": null,
+ "maker": "Martin Marietta（今 Lockheed Martin）",
  "countries": [
   "US",
   "JP",
@@ -21,8 +21,35 @@
   "NO"
  ],
  "hotspot": "mk41",
- "summary": null,
- "specs": {},
+ "summary": "美國的模組化垂直發射系統，防空、反潛、對地飛彈共用同一組發射管，盟國廣泛採用。",
+ "specs": {
+  "cells": {
+   "value": 8,
+   "src": "W41",
+   "text": "每組模組 8 管，可組成 61、96 管等"
+  },
+  "munitions": {
+   "value": "SM-2、SM-3、SM-6、ESSM（一管 4 枚）、戰斧、VL-ASROC、PAC-3 MSE、聯合打擊飛彈",
+   "src": "W41"
+  },
+  "dimensions": {
+   "value": "每管 63.5 × 63.5 cm；長 5.2／6.76／7.6 m（自衛／戰術／打擊型）",
+   "src": "ZM"
+  },
+  "weight_t": {
+   "value": 14.5,
+   "text": "8 管打擊型；戰術 13.5、自衛 12.2",
+   "src": "ZM"
+  },
+  "rate_of_fire_launch": {
+   "value": "每秒 1 發",
+   "src": "ZM"
+  },
+  "role": {
+   "value": "防空、反潛、反彈道飛彈、對地",
+   "src": "NV"
+  }
+ },
  "facts": [
   [
    "每格 ESSM",
@@ -100,17 +127,17 @@
   {
    "id": "alvaro",
    "note": "—",
-   "src": "unverified"
+   "src": "L_alvaro"
   },
   {
    "id": "hobart",
    "note": "—",
-   "src": "unverified"
+   "src": "L_hobart"
   },
   {
    "id": "nansen",
    "note": "—",
-   "src": "unverified"
+   "src": "L_nansen"
   }
  ],
  "loadout": [
@@ -122,7 +149,7 @@
   {
    "id": "sm6",
    "note": "",
-   "src": "unverified"
+   "src": "W41"
   },
   {
    "id": "sm3",
@@ -145,7 +172,12 @@
    "src": "VA"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "飛彈預裝在發射箱，在管內點火；廢氣由每組共用的排焰道向上排出",
+   "src": "W41"
+  }
+ ],
  "combat": [],
  "sources": {
   "NV": {
@@ -192,6 +224,33 @@
    "type": "維基",
    "title": "Wikipedia：Sejong the Great-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  },
+  "W41": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 41 vertical launching system",
+   "url": "https://en.wikipedia.org/wiki/Mark_41_vertical_launching_system"
+  },
+  "ZM": {
+   "type": "維基",
+   "title": "中文維基百科：Mark 41垂直發射系統",
+   "url": "https://zh.wikipedia.org/wiki/Mark_41垂直發射系統"
+  },
+  "L_alvaro": {
+   "type": "維基",
+   "title": "Wikipedia：Álvaro de Bazán-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Álvaro_de_Bazán-class_frigate"
+  },
+  "L_hobart": {
+   "type": "維基",
+   "title": "Wikipedia：Hobart-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Hobart-class_destroyer"
+  },
+  "L_nansen": {
+   "type": "維基",
+   "title": "Wikipedia：Fridtjof Nansen-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen-class_frigate"
   }
- }
+ },
+ "variants_note": "依長度分自衛、戰術、打擊三型；Mod 0 為提康德羅加級 61 管 ×2，Mod 2 為柏克級前期 29＋61 管",
+ "combat_note": "發射器本身，實戰見各型飛彈"
 }

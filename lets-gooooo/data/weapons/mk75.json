@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk75",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -11,34 +11,62 @@
   "en": "76 mm/62 Mark 75 (OTO Compact)"
  },
  "year": 1971,
- "maker": null,
+ "maker": "OTO Melara（今 Leonardo）",
  "countries": [
   "US",
   "IT"
  ],
- "summary": null,
+ "summary": "義大利 OTO 76 mm 艦砲的美國版，裝在派里級與海岸防衛隊艦艇，同系列全球使用最廣。",
  "specs": {
   "range_gun": {
-   "value": 18.4,
-   "src": "V7"
+   "value": 16,
+   "text": "HE-PFF 彈",
+   "src": "W76"
   },
   "rate_of_fire": {
    "value": 85,
-   "text": "80–85",
-   "src": "V7"
+   "src": "W76"
   },
   "muzzle_velocity_ms": {
-   "value": 925,
-   "src": "V7"
+   "value": 915,
+   "src": "W76"
   },
   "shell_kg": {
    "value": 6.3,
-   "src": "V7"
+   "src": "W76"
   },
   "weight_t": {
-   "value": 7.44,
-   "text": "7.4",
-   "src": "V7"
+   "value": 7.5,
+   "text": "空重",
+   "src": "W76"
+  },
+  "caliber_mm": {
+   "value": 76.2,
+   "src": "W76"
+  },
+  "barrel_calibers": {
+   "value": 62,
+   "src": "W76"
+  },
+  "elevation_deg": {
+   "value": "−15° 至 +85°",
+   "src": "W76"
+  },
+  "ready_rounds": {
+   "value": 80,
+   "src": "W76"
+  },
+  "crew": {
+   "value": 0,
+   "src": "W76",
+   "text": "遙控，砲塔無人"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：OTO Melara 76 mm",
+    "中文維基百科：奧托梅萊拉 76 公釐艦炮"
+   ]
   }
  },
  "facts": [],
@@ -66,36 +94,52 @@
   {
    "name": "Compact",
    "year": 1964,
-   "note": "",
-   "src": "V7"
-  },
-  {
-   "name": "Mk 75（美）",
-   "year": 1971,
-   "note": "",
-   "src": "V7"
+   "note": "85 發／分",
+   "src": "W76"
   },
   {
    "name": "Super Rapid",
-   "year": 1988,
-   "note": "120 發/分",
-   "src": "V7"
+   "year": 1985,
+   "note": "120 發／分",
+   "src": "W76"
+  },
+  {
+   "name": "Strales",
+   "year": 2008,
+   "note": "可射導引彈",
+   "src": "W76"
   }
  ],
  "mounted_on": [
   {
    "id": "perry",
    "note": "",
-   "src": "unverified"
+   "src": "L_perry"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海與對空兩用，小型艦艇主砲",
+   "src": "W76"
+  }
+ ],
  "combat": [],
  "sources": {
   "V7": {
    "type": "NavWeaps",
    "title": "NavWeaps：76 mm/62 Mark 75",
    "url": "https://www.navweaps.com/Weapons/WNUS_3-62_mk75.php"
+  },
+  "W76": {
+   "type": "維基",
+   "title": "Wikipedia：OTO Melara 76 mm",
+   "url": "https://en.wikipedia.org/wiki/OTO_Melara_76_mm"
+  },
+  "L_perry": {
+   "type": "維基",
+   "title": "Wikipedia：Oliver Hazard Perry-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Oliver_Hazard_Perry-class_frigate"
   }
- }
+ },
+ "combat_note": "所讀來源沒有整理美國 Mk 75 的實戰紀錄"
 }

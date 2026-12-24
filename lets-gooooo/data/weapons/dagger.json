@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "dagger",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "icon": "jet",
@@ -11,12 +11,12 @@
   "en": "IAI Dagger"
  },
  "year": 1978,
- "maker": null,
+ "maker": "IAI",
  "countries": [
   "AR",
   "IL"
  ],
- "summary": null,
+ "summary": "以色列仿幻象 5 製造的戰機，轉售阿根廷後稱為短劍。1982 年低空以炸彈和機砲攻擊英艦。",
  "specs": {
   "mtow_kg": {
    "value": 13500,
@@ -33,6 +33,81 @@
   "armament": {
    "value": "DEFA 552 × 2，Shafrir",
    "src": "FDG"
+  },
+  "first_flight": {
+   "value": "1971-09",
+   "src": "FDG"
+  },
+  "retired": {
+   "value": "2015（阿根廷）",
+   "src": "FDG"
+  },
+  "max_speed_kmh": {
+   "value": 2230,
+   "src": "FDG",
+   "text": "高空 Mach 2.1 換算"
+  },
+  "combat_radius_km": {
+   "value": 1186,
+   "src": "FDG"
+  },
+  "ferry_range_km": {
+   "value": 1300,
+   "src": "FDG"
+  },
+  "ceiling_m": {
+   "value": 17680,
+   "src": "FDG"
+  },
+  "climb_ms": {
+   "value": 83,
+   "src": "FDG"
+  },
+  "empty_kg": {
+   "value": 6600,
+   "src": "FDG"
+  },
+  "payload_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Nesher",
+    "中文維基百科：幻象 5 型戰鬥機"
+   ]
+  },
+  "hardpoints": {
+   "value": "7 處",
+   "src": "FDG"
+  },
+  "wingspan_m": {
+   "value": 8.22,
+   "src": "FDG"
+  },
+  "height_m": {
+   "value": 4.25,
+   "src": "FDG"
+  },
+  "crew": {
+   "value": 1,
+   "src": "FDG"
+  },
+  "thrust": {
+   "value": "60.9 kN（後燃）",
+   "src": "FDG"
+  },
+  "radar": {
+   "value": "無主雷達（為增加掛載與航程而取消）",
+   "src": "FDG"
+  },
+  "built_count": {
+   "value": 61,
+   "src": "FDG"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Nesher",
+    "中文維基百科：幻象 5 型戰鬥機"
+   ]
   }
  },
  "facts": [],
@@ -85,5 +160,6 @@
    "title": "Wikipedia：IAI Nesher / Dagger",
    "url": "https://en.wikipedia.org/wiki/IAI_Dagger"
   }
- }
+ },
+ "variants_note": "原名鷹（Nesher）；阿根廷購入 Dagger A 35 架、雙座 Dagger B 4 架，後升級為 Finger"
 }

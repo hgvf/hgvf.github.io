@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm2",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -11,7 +11,7 @@
   "en": "RIM-66 / RIM-67 SM-2"
  },
  "year": 1981,
- "maker": null,
+ "maker": "Raytheon",
  "countries": [
   "US",
   "JP",
@@ -19,7 +19,7 @@
   "ES",
   "AU"
  ],
- "summary": null,
+ "summary": "神盾艦的主力區域防空飛彈，中段由艦上指令修正，末段才需要照射，可同時對付多個目標。",
  "specs": {
   "range": {
    "value": 167,
@@ -40,6 +40,59 @@
   "propulsion": {
    "value": "雙推力固體火箭",
    "src": "NS"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "ceiling_m": {
+   "value": 24400,
+   "src": "D66",
+   "text": "超過 24,400"
+  },
+  "speed_mach": {
+   "value": 3.5,
+   "src": "D66"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "warhead_type": {
+   "value": "Mk 115 爆破破片，雷達與觸發引信",
+   "src": "D66"
+  },
+  "guidance": {
+   "value": "慣性加指令中段，末段半主動雷達；IIIB 加紅外線",
+   "src": "W66"
+  },
+  "launcher_type": {
+   "value": "Mk 41 垂直發射；早期用 Mk 26",
+   "src": "W66"
+  },
+  "fire_control_radar": {
+   "value": "SPG-62（神盾艦）",
+   "src": "R62"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-66 Standard",
+    "Designation-Systems：RIM-66"
+   ]
   }
  },
  "facts": [
@@ -236,6 +289,16 @@
    "type": "維基",
    "title": "Wikipedia：RIM-66 Standard",
    "url": "https://en.wikipedia.org/wiki/RIM-66_Standard"
+  },
+  "D66": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Raytheon RIM-66 Standard MR",
+   "url": "http://www.designation-systems.net/dusrm/m-66.html"
+  },
+  "R62": {
+   "type": "公開資料",
+   "title": "Radartutorial：AN/SPG-62",
+   "url": "https://www.radartutorial.eu/19.kartei/07.naval/en/karte047.en.html"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "moskit",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -16,7 +16,7 @@
   "RU",
   "CN"
  ],
- "summary": null,
+ "summary": "蘇聯超音速反艦飛彈，用衝壓發動機貼海飛行，留給防空的反應時間很短。",
  "specs": {
   "range": {
    "value": 120,
@@ -35,6 +35,53 @@
   "warhead_kg": {
    "value": 300,
    "src": "WM"
+  },
+  "length_m": {
+   "value": 9.745,
+   "src": "WM"
+  },
+  "diameter_cm": {
+   "value": 80,
+   "src": "WM"
+  },
+  "wingspan_m": {
+   "value": 2.1,
+   "src": "WM"
+  },
+  "warhead_type": {
+   "value": "侵徹爆破（裝藥 150 kg）或 120 kt 核彈頭",
+   "src": "WM"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-270 Moskit",
+    "中文維基百科：P-270 蚊子導彈"
+   ]
+  },
+  "guidance": {
+   "value": "慣性中段，主動雷達末段",
+   "src": "WM"
+  },
+  "propulsion": {
+   "value": "衝壓發動機 ×4（空射型用固體火箭）",
+   "src": "WM"
+  },
+  "flight_altitude_m": {
+   "value": 20,
+   "src": "WM",
+   "text": "末段降到 7 m 以下"
+  },
+  "launch_platforms": {
+   "value": "水面艦、定翼機、岸基車輛",
+   "src": "WM"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-270 Moskit",
+    "中文維基百科：P-270 蚊子導彈"
+   ]
   }
  },
  "facts": [
@@ -183,5 +230,7 @@
    "title": "Wikipedia：P-270 Moskit",
    "url": "https://en.wikipedia.org/wiki/P-270_Moskit"
   }
- }
+ },
+ "variants_note": "條目列艦射、空射與岸基型，未列各型年份",
+ "combat_note": "條目沒有寫對艦實戰戰果"
 }

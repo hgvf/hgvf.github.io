@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type21",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,66 +10,275 @@
   "zh": "21 型巡防艦",
   "en": "Type 21 (Amazon class)"
  },
- "year": null,
- "maker": null,
+ "year": 1974,
+ "maker": "Yarrow Shipbuilders、Vosper Thornycroft",
  "countries": [
   "GB",
   "PK"
  ],
- "summary": null,
+ "summary": "1970 年代的英國通用巡防艦。福克蘭戰爭損失 2 艘，其餘 6 艘售予巴基斯坦。",
  "specs": {
   "displacement_full_t": {
-   "value": 3250,
-   "src": "F21"
+   "value": 3302,
+   "text": "建成時 3,250 噸；補強後 3,360 噸（長噸換算）",
+   "src": "T21"
   },
   "length_ship_m": {
    "value": 117,
-   "src": "F21"
+   "text": "384 ft",
+   "src": "T21"
   },
   "speed_ship_kn": {
    "value": 32,
-   "src": "F21"
+   "text": "Olympus 32；Tyne 18",
+   "src": "T21"
   },
   "crew": {
    "value": 177,
-   "src": "F21"
+   "text": "軍官 13＋士兵 164",
+   "src": "T21"
+  },
+  "displacement_std_t": {
+   "value": 2794,
+   "text": "建成時 2,750 噸；補強後 2,860 噸（長噸換算）",
+   "src": "T21"
+  },
+  "beam_m": {
+   "value": 12.7,
+   "text": "41.8 ft",
+   "src": "T21"
+  },
+  "draft_m": {
+   "value": 5.8,
+   "text": "19 ft",
+   "src": "T21"
+  },
+  "range_nm": {
+   "value": 4000,
+   "text": "17 節；30 節時 1,200",
+   "src": "T21"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 21 frigate",
+    "Wikipedia：HMS Arrow (F173)"
+   ]
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "T21"
+  },
+  "propulsion": {
+   "value": "COGOG 雙軸：Tyne ×2（巡航）＋Olympus ×2（高速）",
+   "src": "T21"
+  },
+  "power_shp": {
+   "value": 50000,
+   "text": "Olympus 50,000＋Tyne 8,500",
+   "src": "T21"
+  },
+  "radar": {
+   "value": "Type 992Q 低空搜索；Type 978 導航",
+   "src": "T21"
+  },
+  "fire_control": {
+   "value": "Type 912 射控雷達 ×2",
+   "src": "T21"
+  },
+  "sonar_suite": {
+   "value": "Type 184M、Type 162M",
+   "src": "T21"
+  },
+  "ew_suite": {
+   "value": "Corvus 八管干擾彈發射器 ×2",
+   "src": "T21"
+  },
+  "armament": {
+   "value": "4.5 吋 Mk 8 ×1；GWS-24 Sea Cat 四聯裝 ×1；20 mm 機砲 ×2；後加 MM38 飛魚 ×4、STWS-1 三聯裝魚雷管 ×2",
+   "src": "T21"
+  },
+  "aviation": {
+   "value": "Wasp 或山貓 ×1",
+   "src": "T21"
+  },
+  "built_count": {
+   "value": 8,
+   "src": "T21"
+  },
+  "unit_cost": {
+   "value": "£1,440 萬（Antelope）至 £2,770 萬（Avenger），均為建造估價",
+   "src": "T21"
   }
  },
- "facts": [
-  [
-   "戰損",
-   "Ardent、Antelope 於 1982 沉沒",
-   "F21"
-  ]
- ],
+ "facts": [],
  "kpi": [
   [
    "滿載",
    "3,250",
-   "t",
-   "F21"
+   "噸",
+   "T21"
   ],
   [
-   "航速",
-   "32",
-   "節",
-   "F21"
+   "建造",
+   "8",
+   "艘",
+   "T21"
   ],
   [
    "乘員",
    "177",
    "人",
-   "F21"
+   "T21"
   ]
  ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "海外警備與反潛護航；福克蘭戰爭中多用於對岸砲擊與登陸護航。",
+   "src": "T21"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍 7 艘",
+   "result": "除 Amazon 外全數參戰，編為第 4 巡防艦戰隊；Ardent 與 Antelope 沉沒",
+   "src": "T21"
+  }
+ ],
  "sources": {
-  "F21": {
+  "T21": {
    "type": "維基",
    "title": "Wikipedia：Type 21 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "HMS Amazon",
+   "zh": "女戰士號",
+   "pennant": "F169",
+   "builder": "Vosper Thornycroft, Woolston",
+   "ordered": "1969-03-26",
+   "laid_down": "1969-11-06",
+   "launched": "1971-04-26",
+   "commissioned": "1974-05-11",
+   "status": "transferred",
+   "note": "巴基斯坦 Babur，2014-12 除役",
+   "to": "PK",
+   "country": "GB",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Antelope",
+   "zh": "羚羊號",
+   "pennant": "F170",
+   "builder": "Vosper Thornycroft",
+   "ordered": "1970-05-11",
+   "laid_down": "1971-03-23",
+   "launched": "1972-03-16",
+   "commissioned": "1975-07-16",
+   "decommissioned": "1982-05-24",
+   "status": "sunk",
+   "note": "5 月 23 日遭 A-4 轟炸，隔天沉於聖卡洛斯灣",
+   "country": "GB",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Active",
+   "zh": "活躍號",
+   "pennant": "F171",
+   "builder": "Vosper Thornycroft",
+   "ordered": "1970-05-11",
+   "laid_down": "1971-07-21",
+   "launched": "1972-11-23",
+   "commissioned": "1977-06-17",
+   "status": "target",
+   "note": "巴基斯坦 Shah Jahan，2021-01 作靶艦擊沉",
+   "to": "PK",
+   "country": "GB",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Ambuscade",
+   "zh": "伏擊號",
+   "pennant": "F172",
+   "builder": "Yarrow Shipbuilders, Scotstoun",
+   "ordered": "1971-11-11",
+   "laid_down": "1971-09-01",
+   "launched": "1973-01-18",
+   "commissioned": "1975-09-05",
+   "status": "transferred",
+   "note": "巴基斯坦 Tariq",
+   "to": "PK",
+   "country": "GB",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Arrow",
+   "zh": "箭號",
+   "pennant": "F173",
+   "builder": "Yarrow Shipbuilders, Scotstoun",
+   "ordered": "1971-11-11",
+   "laid_down": "1972-09-28",
+   "launched": "1974-02-05",
+   "commissioned": "1976-07-29",
+   "decommissioned": "1994-03-01",
+   "status": "target",
+   "note": "巴基斯坦 Khaibar，2022 年 SEASPARK 演習作靶艦擊沉",
+   "to": "PK",
+   "country": "GB",
+   "id": "hms-arrow",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Alacrity",
+   "zh": "敏捷號",
+   "pennant": "F174",
+   "builder": "Yarrow Shipbuilders, Scotstoun",
+   "ordered": "1971-11-11",
+   "laid_down": "1973-03-05",
+   "launched": "1974-09-18",
+   "commissioned": "1977-07-02",
+   "status": "transferred",
+   "note": "巴基斯坦 Badr，2014 年除役",
+   "to": "PK",
+   "country": "GB",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Ardent",
+   "zh": "熱情號",
+   "pennant": "F184",
+   "builder": "Yarrow Shipbuilders, Scotstoun",
+   "ordered": "1971-11-11",
+   "laid_down": "1974-02-26",
+   "launched": "1975-05-09",
+   "commissioned": "1977-10-14",
+   "decommissioned": "1982-05-22",
+   "status": "sunk",
+   "note": "5 月 21 日遭 A-4 轟炸，隔天沉沒",
+   "country": "GB",
+   "src": "T21"
+  },
+  {
+   "name": "HMS Avenger",
+   "zh": "復仇者號",
+   "pennant": "F185",
+   "builder": "Yarrow Shipbuilders, Scotstoun",
+   "ordered": "1971-11-11",
+   "laid_down": "1974-10-30",
+   "launched": "1975-11-20",
+   "commissioned": "1978-04-15",
+   "status": "target",
+   "note": "巴基斯坦 Tippu Sultan，2020 年作靶艦擊沉",
+   "to": "PK",
+   "country": "GB",
+   "src": "T21"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "沒有正式分批；1980 年代全級補強艦體，巴基斯坦接收後改裝魚叉或 LY-60N"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "oto127lw",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -17,7 +17,7 @@
   "DE",
   "NL"
  ],
- "summary": null,
+ "summary": "義大利輕量型五吋艦砲，64 倍徑，可發射 Vulcano 增程導引彈。",
  "specs": {
   "range_gun": {
    "value": 23.13,
@@ -38,6 +38,37 @@
   "weight_t": {
    "value": 33,
    "src": "VL"
+  },
+  "caliber_mm": {
+   "value": 127,
+   "src": "VL"
+  },
+  "barrel_calibers": {
+   "value": 64,
+   "src": "VL"
+  },
+  "elevation_deg": {
+   "value": "−12° 至 +70°",
+   "src": "VL"
+  },
+  "ready_rounds": {
+   "value": 56,
+   "src": "VL",
+   "text": "彈鼓"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otobreda 127/64",
+    "NavWeaps：127 mm/64 LW"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otobreda 127/64",
+    "NavWeaps：127 mm/64 LW"
+   ]
   }
  },
  "facts": [
@@ -69,7 +100,12 @@
  ],
  "variants": [],
  "mounted_on": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海、對岸與對空，發射 Vulcano 可遠距離精準對岸打擊",
+   "src": "VL"
+  }
+ ],
  "combat": [],
  "sources": {
   "VL": {
@@ -77,5 +113,7 @@
    "title": "NavWeaps：Italy 127 mm/64 LW",
    "url": "https://www.navweaps.com/Weapons/WNIT_5-64_LW.php"
   }
- }
+ },
+ "variants_note": "由 54 倍徑輕量型改進而來",
+ "combat_note": "所讀來源沒有寫實戰紀錄"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hf3",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -15,7 +15,7 @@
  "countries": [
   "TW"
  ],
- "summary": null,
+ "summary": "臺灣自製的超音速反艦飛彈，用衝壓發動機，艦載與車載都有。",
  "specs": {
   "range": {
    "value": 100,
@@ -28,11 +28,60 @@
   },
   "weight_kg": {
    "value": 1450,
-   "src": "WF"
+   "src": "WF",
+   "text": "資訊框記 3,000–3,300 lb"
   },
   "warhead_kg": {
    "value": 225,
    "src": "WF"
+  },
+  "length_m": {
+   "value": 6.1,
+   "src": "WF"
+  },
+  "diameter_cm": {
+   "value": 46,
+   "src": "WF",
+   "text": "彈體，不含助推器"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng III",
+    "中文維基百科：雄風三型反艦飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "自鍛破片",
+   "src": "WF"
+  },
+  "fuze": {
+   "value": "智慧引信",
+   "src": "WF"
+  },
+  "guidance": {
+   "value": "慣性中段，主動雷達末段（X 波段）",
+   "src": "WF"
+  },
+  "propulsion": {
+   "value": "液體燃料衝壓發動機，固體主助推器＋2 具側助推器",
+   "src": "WF"
+  },
+  "flight_altitude_m": {
+   "value": 125,
+   "src": "WF",
+   "text": "巡航 125–250；末段貼海"
+  },
+  "launch_platforms": {
+   "value": "成功、錦江、沱江、安平級艦艇，陸上陣地與發射車",
+   "src": "ZF"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng III",
+    "中文維基百科：雄風三型反艦飛彈"
+   ]
   }
  },
  "facts": [
@@ -172,6 +221,12 @@
    "type": "維基",
    "title": "Wikipedia：Hsiung Feng III",
    "url": "https://en.wikipedia.org/wiki/Hsiung_Feng_III"
+  },
+  "ZF": {
+   "type": "維基",
+   "title": "中文維基百科：雄風三型反艦飛彈",
+   "url": "https://zh.wikipedia.org/wiki/雄風三型反艦飛彈"
   }
- }
+ },
+ "variants_note": "另有增程型，條目沒有完整數據"
 }

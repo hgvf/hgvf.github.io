@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk42",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -10,40 +10,74 @@
   "zh": "Mk 42 五吋艦砲",
   "en": "5\"/54 Mark 42"
  },
- "year": 1954,
- "maker": null,
+ "year": 1953,
+ "maker": "FMC（今 BAE Systems）",
  "countries": [
   "US"
  ],
- "summary": null,
+ "summary": "美國第一代高射速自動五吋艦砲，冷戰期間裝在多型驅逐艦與巡防艦，後由 Mk 45 取代。",
  "specs": {
   "range_gun": {
-   "value": 23.69,
-   "src": "VG"
+   "value": 23.7,
+   "text": "仰角 45°",
+   "src": "W42"
   },
   "rate_of_fire": {
-   "value": 40,
-   "src": "VG"
+   "value": 28,
+   "text": "原設計 40，1968 年降為 28",
+   "src": "W42"
   },
   "muzzle_velocity_ms": {
    "value": 808,
-   "src": "VG"
+   "src": "W42"
   },
   "shell_kg": {
-   "value": 31.4,
-   "src": "VG"
+   "value": 31.75,
+   "src": "W42"
   },
   "weight_t": {
-   "value": 66.2,
-   "text": "66",
-   "src": "VG"
+   "value": 61.4,
+   "src": "W42"
+  },
+  "caliber_mm": {
+   "value": 127,
+   "src": "W42"
+  },
+  "barrel_calibers": {
+   "value": 54,
+   "src": "W42"
+  },
+  "elevation_deg": {
+   "value": "−15° 至 +85°",
+   "src": "W42"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：5-inch/54-caliber Mark 42 gun",
+    "中文維基百科：Mk 42 艦砲"
+   ]
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：5-inch/54-caliber Mark 42 gun",
+    "中文維基百科：Mk 42 艦砲"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：5-inch/54-caliber Mark 42 gun",
+    "中文維基百科：Mk 42 艦砲"
+   ]
   }
  },
  "facts": [
   [
-   "射速變化",
-   "1968 後 28 發/分",
-   "VG"
+   "製造",
+   "FMC，後併入 United Defense（今 BAE Systems）",
+   "SF"
   ]
  ],
  "kpi": [
@@ -51,30 +85,42 @@
    "射速",
    "40",
    "發/分",
-   "VG"
+   "W42"
   ],
   [
    "射程",
    "23.7",
    "km",
-   "VG"
+   "W42"
   ],
   [
-   "砲塔重",
-   "66",
+   "砲座重",
+   "61.4",
    "t",
-   "VG"
+   "W42"
   ]
  ],
  "variants": [],
  "mounted_on": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海、對岸、對空",
+   "src": "W42"
+  }
+ ],
  "combat": [],
  "sources": {
-  "VG": {
-   "type": "NavWeaps",
-   "title": "NavWeaps：5\"/54 Mark 42",
-   "url": "https://www.navweaps.com/Weapons/WNUS_5-54_mk42.php"
+  "W42": {
+   "type": "維基",
+   "title": "Wikipedia：5-inch/54-caliber Mark 42 gun",
+   "url": "https://en.wikipedia.org/wiki/5-inch/54-caliber_Mark_42_gun"
+  },
+  "SF": {
+   "type": "公開資料",
+   "title": "Seaforces：Mk 42 gun",
+   "url": "https://www.seaforces.org/wpnsys/SURFACE/Mk-42-gun.htm"
   }
- }
+ },
+ "variants_note": "1968 年起射速由 40 降為 28 發／分",
+ "combat_note": "所讀來源沒有整理實戰紀錄"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-glamorgan",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,45 +11,199 @@
   "en": "HMS Glamorgan (D19)"
  },
  "year": 1966,
- "maker": null,
+ "maker": "Vickers-Armstrongs，Newcastle upon Tyne",
  "countries": [
   "GB"
  ],
  "class": "county-class",
- "summary": null,
- "specs": {},
- "facts": [
+ "summary": "郡級 Batch 2。1982 年 4 月曾任伍德沃德少將旗艦；6 月 12 日清晨被岸射飛魚擊中，14 人陣亡，仍自力脫離。",
+ "specs": {
+  "namesake": {
+   "value": "威爾斯格拉摩根郡",
+   "src": "GMG"
+  },
+  "pennant": {
+   "value": "D19",
+   "src": "GMG"
+  },
+  "ordered": {
+   "value": "1961-09-26",
+   "src": "CTY"
+  },
+  "laid_down": {
+   "value": "1962-09-13",
+   "src": "GMG"
+  },
+  "launched": {
+   "value": "1964-07-09",
+   "src": "GMG"
+  },
+  "commissioned": {
+   "value": "1966-10-14（艦級另一表作 10-11）",
+   "src": "GMG"
+  },
+  "decommissioned": {
+   "value": "1986",
+   "src": "GMG"
+  },
+  "homeport": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Glamorgan",
+    "Wikipedia：County-class destroyer"
+   ]
+  },
+  "fleet": {
+   "value": "1982 年 4 月任第 1 支隊司令旗艦，屬航艦戰鬥群",
+   "src": "GMG"
+  },
+  "fate": {
+   "value": "1986-09 售予智利改名 Almirante Latorre，1998 年除役，2005-04-11 拖往拆解途中沉沒",
+   "src": "GMG"
+  },
+  "displacement_std_t": {
+   "value": 6299,
+   "text": "6,200 長噸",
+   "src": "GMG"
+  },
+  "displacement_full_t": {
+   "value": 6909,
+   "text": "6,800 長噸",
+   "src": "GMG"
+  },
+  "length_ship_m": {
+   "value": 158,
+   "text": "520 ft",
+   "src": "GMG"
+  },
+  "beam_m": {
+   "value": 16.2,
+   "text": "53 ft",
+   "src": "GMG"
+  },
+  "draft_m": {
+   "value": 6.2,
+   "text": "20 ft 5 in",
+   "src": "GMG"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "GMG"
+  },
+  "range_nm": {
+   "value": 4000,
+   "text": "28 節",
+   "src": "GMG"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Glamorgan",
+    "Wikipedia：County-class destroyer"
+   ]
+  },
+  "crew": {
+   "value": 471,
+   "src": "GMG"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "GMG"
+  },
+  "propulsion": {
+   "value": "COSAG 雙軸：蒸汽輪機 ×2 組＋G6 燃氣渦輪 ×4",
+   "src": "GMG"
+  },
+  "power_shp": {
+   "value": 60000,
+   "text": "蒸汽 30,000＋燃氣 30,000",
+   "src": "CTY"
+  },
+  "radar": {
+   "value": "Type 965 對空搜索、Type 278 測高、Type 992Q 搜索、Type 978 導航",
+   "src": "GMG"
+  },
+  "fire_control": {
+   "value": "Type 901（Seaslug）",
+   "src": "GMG"
+  },
+  "sonar_suite": {
+   "value": "Type 184",
+   "src": "GMG"
+  },
+  "ew_suite": {
+   "value": "主桅 ECM、前桅 ESM 天線陣（型號未載）",
+   "src": "GMG"
+  },
+  "armament": {
+   "value": "4.5 吋 Mk 6 雙聯裝 ×1；MM38 飛魚 ×4；Seaslug GWS.2 ×1（備彈 24）；Seacat GWS-22 ×2；20 mm ×2；三聯裝魚雷管 ×2",
+   "src": "GMG"
+  },
+  "aviation": {
+   "value": "Wessex HAS Mk 3 ×1",
+   "src": "GMG"
+  },
+  "unit_cost": {
+   "value": "£1,410 萬（建造估價）；1977–80 年改裝另花 £6,300 萬",
+   "src": "CTY"
+  }
+ },
+ "facts": [],
+ "kpi": [
   [
-   "1982-06-12",
-   "遭岸基飛魚命中，14 人陣亡，未沉",
-   "FCO"
+   "滿載",
+   "6,800",
+   "長噸",
+   "GMG"
+  ],
+  [
+   "服役",
+   "1966-10-14",
+   "",
+   "GMG"
+  ],
+  [
+   "陣亡",
+   "14",
+   "人",
+   "GMG"
   ]
  ],
- "kpi": [],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "以 4.5 吋砲對岸轟擊，支援史坦利港周邊的英軍。",
+   "src": "CTY"
+  },
+  {
+   "text": "1982 年 4 月任伍德沃德少將旗艦。",
+   "src": "GMG"
+  }
+ ],
  "combat": [
   {
    "date": "1982-06-12",
-   "conflict": "福克蘭",
-   "who": "—",
-   "result": "被岸基 MM38 命中，直升機爆炸，14 人陣亡",
-   "src": "WX"
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "清晨 06:37 被岸射 MM38 飛魚命中左舷機庫旁；命中前已高速轉向。14 人陣亡、30 餘人受傷，艦體保住",
+   "src": "GMG"
   }
  ],
  "aliases": [
   "glamorgan"
  ],
  "sources": {
-  "WX": {
+  "GMG": {
    "type": "維基",
-   "title": "Wikipedia：Exocet",
-   "url": "https://en.wikipedia.org/wiki/Exocet"
+   "title": "Wikipedia：HMS Glamorgan",
+   "url": "https://en.wikipedia.org/wiki/HMS_Glamorgan"
   },
-  "FCO": {
+  "CTY": {
    "type": "維基",
    "title": "Wikipedia：County-class destroyer",
    "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
   }
- }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄；1974 年以 MM38 飛魚 ×4 換下 B 砲塔，1977–80 年加裝 ADAWS"
 }

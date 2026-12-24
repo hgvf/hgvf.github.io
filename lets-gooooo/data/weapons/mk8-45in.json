@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk8-45in",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -11,15 +11,16 @@
   "en": "4.5\"/55 QF Mark 8"
  },
  "year": 1971,
- "maker": null,
+ "maker": "Vickers（今 BAE Systems）",
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英國 4.5 吋自動艦砲，砲塔無人，從 21 型、42 型一直用到 45 型。",
  "specs": {
   "range_gun": {
    "value": 27.5,
-   "src": "V8"
+   "src": "V8",
+   "text": "增程彈；一般彈 22"
   },
   "rate_of_fire": {
    "value": 26,
@@ -36,6 +37,32 @@
   },
   "weight_t": {
    "value": 27.2,
+   "src": "V8"
+  },
+  "caliber_mm": {
+   "value": 114,
+   "src": "V8",
+   "text": "4.5 吋"
+  },
+  "barrel_calibers": {
+   "value": 55,
+   "src": "V8"
+  },
+  "elevation_deg": {
+   "value": "−10° 至 +55°",
+   "src": "V8"
+  },
+  "ready_rounds": {
+   "value": 16,
+   "src": "V8"
+  },
+  "crew": {
+   "value": 0,
+   "src": "V8",
+   "text": "砲塔無人"
+  },
+  "fire_control": {
+   "value": "Sea Archer 30（GSA 8）光電射控",
    "src": "V8"
   }
  },
@@ -86,8 +113,21 @@
    "src": "F21"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "對海與對岸射擊為主，兼防空；從關機狀態 10 秒內可開火",
+   "src": "V8"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭",
+   "who": "21 型 Arrow、Avenger",
+   "result": "多次因故障停火，可靠性不如舊型 Mk 6",
+   "src": "V8"
+  }
+ ],
  "aliases": [
   "mk8",
   "gun-45-mk8",

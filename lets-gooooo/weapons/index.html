@@ -7,7 +7,8 @@
 <meta name="description" content="武器、感測器與載台的規格、同類比較、實戰紀錄與攔截模擬。">
 <link rel="icon" href="../art/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Saira+Condensed:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="../css/font.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
 <link rel="stylesheet" href="../css/weapons.css">
 <!-- 給 agent：新增或補齊武器資料，請讀 ../AGENTS.md（規格：../data/spec/weapon-spec.json） -->
 <link rel="help" type="text/markdown" href="../AGENTS.md" title="給 agent：如何新增資料">
@@ -31,16 +32,19 @@
     <div id="todo"></div>
    </section>
    <div id="vCut">
+    <div id="own" hidden></div>
+    <div id="burke">
     <div class="stage glass"><span class="cap" id="cap"></span><svg id="ship" viewBox="0 0 1000 300" role="img" aria-label="Arleigh Burke 級側面線稿"></svg></div>
     <div class="rail glass" id="rail"></div>
     <div class="gauges" id="gauges"></div>
     <div class="tl glass"><svg id="tl" viewBox="0 0 1000 120" aria-label="艦體編號與改型時間軸"></svg></div>
     <div class="mini" id="mini"></div>
     <div class="box glass"><h2>同用 Aegis 的艦級</h2><div class="der" id="der"></div></div>
-    <div class="box glass"><h2>服役數量</h2><div class="sq" id="usq"></div><div class="lg"><span><b>74</b>現役</span><span><b>19</b>計畫中</span><span><b>US</b>唯一使用國</span></div></div>
+    </div>
    </div>
   </div>
   <aside class="glass" id="panel" aria-live="polite"><p style="padding:20px">載入中…</p></aside>
+  <div id="more"><div id="rec"></div><div id="sibs"></div></div>
  </div>
 </div>
 

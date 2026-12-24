@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "spy6",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "radar",
  "icon": "radar",
@@ -17,10 +17,51 @@
   "DE"
  ],
  "hotspot": "spy6",
- "summary": null,
+ "summary": "SPY-1 的後繼雷達，用氮化鎵主動陣列，由相同模組拼成不同大小，柏克級 Flight III 首裝。",
  "specs": {
   "array_width_m": {
    "value": 4.3,
+   "src": "W6"
+  },
+  "band": {
+   "value": "S 波段",
+   "src": "W6"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/SPY-6",
+    "Radartutorial：AN/SPY-6(V)"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/SPY-6",
+    "Radartutorial：AN/SPY-6(V)"
+   ]
+  },
+  "coverage": {
+   "value": "360°（四面），地平線至天頂",
+   "src": "W6"
+  },
+  "tracks": {
+   "value": "可處理目標數為 SPY-1D(V) 的 30 倍以上",
+   "src": "W6"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/SPY-6",
+    "Radartutorial：AN/SPY-6(V)"
+   ]
+  },
+  "radar_type": {
+   "value": "主動相位陣列（AESA），氮化鎵",
+   "src": "W6"
+  },
+  "role": {
+   "value": "防空、反彈道飛彈、對海搜索",
    "src": "W6"
   }
  },
@@ -65,26 +106,8 @@
   {
    "name": "(V)1",
    "year": 2020,
-   "note": "37 RMA × 4 面：Burke III、F127",
+   "note": "37 組模組 × 4 面：柏克 III、F127",
    "src": "W6"
-  },
-  {
-   "name": "(V)2",
-   "year": 2022,
-   "note": "9 RMA 旋轉式：兩棲艦、Nimitz 改裝",
-   "src": "unverified"
-  },
-  {
-   "name": "(V)3",
-   "year": 2024,
-   "note": "9 RMA × 3 面：Ford、星座級",
-   "src": "unverified"
-  },
-  {
-   "name": "(V)4",
-   "year": 2025,
-   "note": "24 RMA × 4 面：Burke IIA 改裝",
-   "src": "unverified"
   }
  ],
  "mounted_on": [
@@ -109,7 +132,12 @@
    "src": "W6"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "同時防空與反彈道飛彈，並可電子攻擊；陣列以 0.6 m 見方模組拼裝",
+   "src": "W6"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -124,5 +152,6 @@
    "title": "Wikipedia：AN/SPY-6",
    "url": "https://en.wikipedia.org/wiki/AN/SPY-6"
   }
- }
+ },
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

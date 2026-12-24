@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-coventry",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,34 +10,215 @@
   "zh": "考文垂號 D118",
   "en": "HMS Coventry (D118)"
  },
- "year": null,
- "maker": null,
+ "year": 1978,
+ "maker": "Cammell Laird，Birkenhead",
  "countries": [
   "GB"
  ],
  "class": "type42",
  "badge": "1982 戰沒",
- "summary": null,
- "specs": {},
+ "summary": "42 型。1982 年 5 月 25 日在福克蘭群島遭阿根廷飛機轟炸沉沒。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 3556,
+   "text": "3,500 長噸",
+   "src": "T42"
+  },
+  "displacement_full_t": {
+   "value": 4166,
+   "text": "4,100 長噸（艦級條目）；本艦條目另記 4,820 噸",
+   "src": "T42"
+  },
+  "length_ship_m": {
+   "value": 125,
+   "src": "COV"
+  },
+  "beam_m": {
+   "value": 14.3,
+   "src": "COV"
+  },
+  "draft_m": {
+   "value": 5.8,
+   "src": "COV"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "COV"
+  },
+  "range_nm": {
+   "value": 4200,
+   "text": "13.8 節",
+   "src": "T42"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "COV"
+  },
+  "propulsion": {
+   "value": "COGOG 雙軸：Olympus TM3B ×2＋Tyne ×2",
+   "src": "COV"
+  },
+  "power_shp": {
+   "value": 50000,
+   "text": "Olympus 50,000＋Tyne 5,340",
+   "src": "T42"
+  },
+  "fire_control": {
+   "value": "Type 909 照射雷達 ×2（GWS-30）",
+   "src": "T42"
+  },
+  "namesake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Coventry (D118)",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "pennant": {
+   "value": "D118",
+   "src": "COV"
+  },
+  "ordered": {
+   "value": "1971-05-21",
+   "src": "T42"
+  },
+  "laid_down": {
+   "value": "1973-01-29",
+   "src": "COV"
+  },
+  "launched": {
+   "value": "1974-06-21",
+   "src": "COV"
+  },
+  "commissioned": {
+   "value": "1978-11-10",
+   "src": "COV"
+  },
+  "decommissioned": {
+   "value": "未除役；1982-05-25 沉沒",
+   "src": "COV"
+  },
+  "homeport": {
+   "value": "樸茨茅斯",
+   "src": "T42"
+  },
+  "fleet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Coventry (D118)",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "fate": {
+   "value": "1982-05-25 遭阿根廷飛機擊沉",
+   "src": "COV"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Coventry (D118)",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "crew": {
+   "value": 287,
+   "src": "COV"
+  },
+  "radar": {
+   "value": "Type 965 對空搜索；Type 992Q 目標指示（艦級配置）",
+   "src": "T42"
+  },
+  "sonar_suite": {
+   "value": "Type 2016／2050；Type 162（艦級配置）",
+   "src": "T42"
+  },
+  "ew_suite": {
+   "value": "Corvus 干擾彈發射器 ×2",
+   "src": "COV"
+  },
+  "armament": {
+   "value": "Sea Dart 雙臂發射架 ×1；4.5 吋 Mk 8 ×1；20 mm 機砲 ×2；STWS Mk 2 魚雷管 ×2",
+   "src": "COV"
+  },
+  "aviation": {
+   "value": "山貓 HAS.1／2 ×1",
+   "src": "COV"
+  },
+  "unit_cost": {
+   "value": "£3,790 萬",
+   "src": "COV"
+  }
+ },
  "facts": [
   [
-   "965 雷達弱點",
-   "與本艦損失有關",
-   "F965"
+   "後續死亡",
+   "一名傷者於 1983-03-29 因併發症過世",
+   "COV"
   ]
  ],
- "kpi": [],
+ "kpi": [
+  [
+   "滿載",
+   "4,100",
+   "長噸",
+   "T42"
+  ],
+  [
+   "服役",
+   "1978-11-10",
+   "",
+   "COV"
+  ],
+  [
+   "陣亡",
+   "19",
+   "人",
+   "COV"
+  ]
+ ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "福克蘭戰爭中與闊劍號組成防空對，在聖卡洛斯登陸區外引開阿根廷飛機。",
+   "src": "BRO"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-03",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "艦載山貓 HAS.2",
+   "result": "對阿根廷拖船 Alférez Sobral 發射 2 枚 Sea Skua",
+   "src": "COV"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "遭 2 架 A-4 天鷹轟炸，前後機艙隔艙被炸穿進水沉沒，19 人陣亡、30 人受傷",
+   "src": "COV"
+  }
+ ],
  "aliases": [
   "coventry"
  ],
  "sources": {
-  "F965": {
+  "COV": {
    "type": "維基",
-   "title": "Wikipedia：Type 965 radar",
-   "url": "https://en.wikipedia.org/wiki/Type_965_radar"
+   "title": "Wikipedia：HMS Coventry (D118)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Coventry_(D118)"
+  },
+  "T42": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  },
+  "BRO": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Broadsword (F88)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Broadsword_(F88)"
   }
- }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄，批次差異見所屬艦級"
 }

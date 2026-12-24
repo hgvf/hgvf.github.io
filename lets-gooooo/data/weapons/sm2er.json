@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm2er",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -11,11 +11,11 @@
   "en": "RIM-156 SM-2 Block IV ER"
  },
  "year": 1998,
- "maker": null,
+ "maker": "Raytheon",
  "countries": [
   "US"
  ],
- "summary": null,
+ "summary": "標準二型的增程型，加 Mk 72 助推器並從 Mk 41 發射，是標準三型與六型的基礎。",
  "specs": {
   "range": {
    "value": 370,
@@ -29,6 +29,76 @@
   "length_m": {
    "value": 6.55,
    "src": "NS"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
+  },
+  "ceiling_m": {
+   "value": 33000,
+   "src": "D156"
+  },
+  "speed_mach": {
+   "value": 3.5,
+   "src": "D156"
+  },
+  "diameter_cm": {
+   "value": 34,
+   "src": "D156",
+   "text": "助推器 53"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
+  },
+  "warhead_type": {
+   "value": "Mk 125 爆破破片",
+   "src": "D156"
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
+  },
+  "propulsion": {
+   "value": "Mk 72 固體助推器＋Mk 104 雙推力主發動機",
+   "src": "D156"
+  },
+  "launcher_type": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Designation-Systems：RIM-156",
+    "Designation-Systems：RIM-67"
+   ]
   }
  },
  "facts": [
@@ -60,20 +130,25 @@
    "src": "NS"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "由神盾艦的 Mk 41 發射，對付遠距離飛機與飛彈",
+   "src": "D156"
+  }
+ ],
  "combat": [],
  "guidance": [
   {
    "phase": "中段",
    "method": "慣性＋指令",
    "note": "",
-   "src": "unverified"
+   "src": "NS"
   },
   {
    "phase": "末段",
    "method": "半主動雷達",
    "note": "",
-   "src": "unverified"
+   "src": "NS"
   }
  ],
  "profile": {
@@ -81,7 +156,7 @@
   "v": [
    {
     "n": "Mk 41 垂直發射",
-    "src": "unverified",
+    "src": "D156",
     "pts": [
      [
       0,
@@ -118,7 +193,7 @@
  "sim": {
   "v": [
    3.5,
-   "unverified"
+   "D156"
   ],
   "rmin": [
    4,
@@ -135,6 +210,13 @@
    "type": "官方",
    "title": "美國海軍 Fact File：Standard Missile",
    "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169011/standard-missile/"
+  },
+  "D156": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Raytheon RIM-156 Standard SM-2ER Block IV",
+   "url": "http://www.designation-systems.net/dusrm/m-156.html"
   }
- }
+ },
+ "variants_note": "本頁只列 RIM-156A（Block IV）",
+ "combat_note": "查到的來源沒有寫這一型的實戰紀錄"
 }

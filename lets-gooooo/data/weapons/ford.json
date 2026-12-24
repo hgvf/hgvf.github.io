@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ford",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,17 +10,265 @@
   "zh": "福特級航艦",
   "en": "Gerald R. Ford class"
  },
- "year": null,
- "maker": null,
+ "year": 2017,
+ "maker": "Newport News Shipbuilding",
  "countries": [
   "US"
  ],
- "summary": null,
- "specs": {},
+ "summary": "美國新一代核動力航艦，用電磁彈射取代蒸汽彈射。",
+ "specs": {
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gerald R. Ford-class aircraft carrier",
+    "中文維基百科：福特級核動力航空母艦"
+   ]
+  },
+  "displacement_full_t": {
+   "value": 101605,
+   "src": "FO",
+   "text": "約 100,000 長噸"
+  },
+  "length_ship_m": {
+   "value": 337,
+   "src": "FO",
+   "text": "1,106 ft；另記 1,092 ft"
+  },
+  "beam_m": {
+   "value": 78,
+   "src": "FO",
+   "text": "飛行甲板；水線 40.8"
+  },
+  "draft_m": {
+   "value": 11.9,
+   "src": "FO",
+   "text": "39 ft"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "FO",
+   "text": "超過 30 節"
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gerald R. Ford-class aircraft carrier（只寫無限）",
+    "Wikipedia：各艦條目"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gerald R. Ford-class aircraft carrier",
+    "中文維基百科：福特級核動力航空母艦"
+   ]
+  },
+  "crew": {
+   "value": 4297,
+   "src": "FO",
+   "text": "軍官 508＋士兵 3,789（含航空聯隊）；艦員約 2,600"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "FO",
+   "text": "無 VLS"
+  },
+  "propulsion": {
+   "value": "Bechtel A1B 壓水反應爐 ×2，四軸",
+   "src": "FO"
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gerald R. Ford-class aircraft carrier",
+    "中文維基百科：福特級核動力航空母艦"
+   ]
+  },
+  "radar": {
+   "value": "CVN-78：SPY-3＋SPY-4；CVN-79 起：SPY-6(V)3＋SPQ-9B",
+   "src": "FO"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gerald R. Ford-class aircraft carrier",
+    "中文維基百科：福特級核動力航空母艦"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gerald R. Ford-class aircraft carrier",
+    "中文維基百科：福特級核動力航空母艦"
+   ]
+  },
+  "ew_suite": {
+   "value": "SLQ-32(V)6；SLQ-25C Nixie",
+   "src": "FO"
+  },
+  "armament": {
+   "value": "Mk 29 發射架 ×2（各 8 枚 ESSM）；RAM 21 管 ×2；密集陣 ×3；25 mm ×4；12.7 mm ×4",
+   "src": "FO"
+  },
+  "aviation": {
+   "value": "75 架以上；電磁彈射與先進攔阻裝置",
+   "src": "FO"
+  },
+  "built_count": {
+   "value": 2,
+   "src": "FO",
+   "text": "已完工 2；計畫 10"
+  },
+  "unit_cost": {
+   "value": "約 130 億美元（FY2018）",
+   "src": "FO"
+  }
+ },
  "facts": [],
- "kpi": [],
+ "kpi": [
+  [
+   "滿載",
+   "100,000",
+   "長噸",
+   "FO"
+  ],
+  [
+   "艦載機",
+   "75+",
+   "架",
+   "FO"
+  ],
+  [
+   "服役中",
+   "1",
+   "艘",
+   "FO"
+  ]
+ ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "設計目標每日 160 架次持續 30 天以上，尖峰 270 架次。",
+   "src": "FO"
+  }
+ ],
  "combat": [],
- "sources": {}
+ "sources": {
+  "FO": {
+   "type": "維基",
+   "title": "Wikipedia：Gerald R. Ford-class aircraft carrier",
+   "url": "https://en.wikipedia.org/wiki/Gerald_R._Ford-class_aircraft_carrier"
+  },
+  "CSG12": {
+   "type": "維基",
+   "title": "Wikipedia：Carrier Strike Group 12",
+   "url": "https://en.wikipedia.org/wiki/Carrier_Strike_Group_12"
+  }
+ },
+ "ships": [
+  {
+   "name": "USS Gerald R. Ford",
+   "zh": "傑拉德·R·福特號",
+   "pennant": "CVN-78",
+   "country": "US",
+   "status": "active",
+   "commissioned": "2017-07-22",
+   "note": "接替企業號 CVN-65",
+   "laid_down": "2009-11-14",
+   "launched": "2013-11-17",
+   "src": "FO",
+   "fleet": "第 12 航艦打擊群旗艦",
+   "fleet_src": "CSG12"
+  },
+  {
+   "name": "USS John F. Kennedy",
+   "zh": "約翰·F·甘迺迪號",
+   "pennant": "CVN-79",
+   "country": "US",
+   "status": "building",
+   "note": "接替尼米茲號；預計 2027 年服役",
+   "laid_down": "2015-07-20",
+   "launched": "2019-10-29",
+   "src": "FO"
+  },
+  {
+   "name": "USS Enterprise",
+   "zh": "企業號",
+   "pennant": "CVN-80",
+   "country": "US",
+   "status": "building",
+   "note": "接替艾森豪號；預計 2031 年服役",
+   "laid_down": "2022-08-27",
+   "src": "FO"
+  },
+  {
+   "name": "USS Doris Miller",
+   "zh": "多里斯·米勒號",
+   "pennant": "CVN-81",
+   "country": "US",
+   "status": "building",
+   "note": "接替卡爾文森號；預計 2034 年服役",
+   "laid_down": "2026-12-05",
+   "src": "FO"
+  },
+  {
+   "name": "USS William J. Clinton",
+   "zh": "威廉·J·柯林頓號",
+   "pennant": "CVN-82",
+   "country": "US",
+   "status": "planned",
+   "note": "接替羅斯福號",
+   "src": "FO"
+  },
+  {
+   "name": "USS George W. Bush",
+   "zh": "喬治·W·布希號",
+   "pennant": "CVN-83",
+   "country": "US",
+   "status": "planned",
+   "note": "接替林肯號",
+   "src": "FO"
+  },
+  {
+   "name": "未命名",
+   "zh": "CVN-84 未命名",
+   "pennant": "CVN-84",
+   "country": "US",
+   "status": "planned",
+   "note": "未命名",
+   "src": "FO"
+  },
+  {
+   "name": "未命名",
+   "zh": "CVN-85 未命名",
+   "pennant": "CVN-85",
+   "country": "US",
+   "status": "planned",
+   "note": "未命名",
+   "src": "FO"
+  },
+  {
+   "name": "未命名",
+   "zh": "CVN-86 未命名",
+   "pennant": "CVN-86",
+   "country": "US",
+   "status": "planned",
+   "note": "未命名",
+   "src": "FO"
+  },
+  {
+   "name": "未命名",
+   "zh": "CVN-87 未命名",
+   "pennant": "CVN-87",
+   "country": "US",
+   "status": "planned",
+   "note": "未命名",
+   "src": "FO"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "count": 1,
+ "count_src": "FO",
+ "variants_note": "CVN-79 起改用 SPY-6(V)3 與 SPQ-9B",
+ "combat_note": "所用的艦級條目沒有列實戰紀錄"
 }

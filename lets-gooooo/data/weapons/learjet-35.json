@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "learjet-35",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "icon": "jet",
@@ -10,29 +10,179 @@
   "zh": "Learjet 35",
   "en": "Learjet 35A"
  },
- "year": null,
- "maker": null,
+ "year": 1974,
+ "maker": "Learjet",
  "countries": [
   "AR"
  ],
- "summary": null,
- "specs": {},
+ "summary": "民用噴射商務機。阿根廷徵用後組成鳳凰中隊，1982 年飛誘敵與偵察任務，一架被海標槍擊落。",
+ "specs": {
+  "first_flight": {
+   "value": "1973-08-22",
+   "src": "FLJ"
+  },
+  "retired": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "中文維基百科：里爾 35"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": 872,
+   "src": "FLJ"
+  },
+  "combat_radius_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "中文維基百科：里爾 35"
+   ]
+  },
+  "ferry_range_km": {
+   "value": 4490,
+   "src": "FLJ"
+  },
+  "ceiling_m": {
+   "value": 13716,
+   "src": "FLJ"
+  },
+  "climb_ms": {
+   "value": 23,
+   "src": "FLJ"
+  },
+  "empty_kg": {
+   "value": 4152,
+   "src": "FLJ"
+  },
+  "mtow_kg": {
+   "value": 8165,
+   "src": "FLJ"
+  },
+  "payload_kg": {
+   "value": 1433,
+   "src": "ZL",
+   "text": "貨物"
+  },
+  "hardpoints": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "中文維基百科：里爾 35"
+   ]
+  },
+  "length_air_m": {
+   "value": 14.83,
+   "src": "FLJ"
+  },
+  "wingspan_m": {
+   "value": 12.04,
+   "src": "FLJ"
+  },
+  "height_m": {
+   "value": 3.73,
+   "src": "FLJ"
+  },
+  "crew": {
+   "value": 2,
+   "src": "FLJ",
+   "text": "另載 6–8 人"
+  },
+  "propulsion": {
+   "value": "TFE731-2-2B 渦輪扇 × 2",
+   "src": "FLJ"
+  },
+  "thrust": {
+   "value": "2 × 15.6 kN",
+   "src": "FLJ"
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "中文維基百科：里爾 35"
+   ]
+  },
+  "armament": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Learjet 35",
+    "中文維基百科：里爾 35"
+   ]
+  },
+  "built_count": {
+   "value": 738,
+   "src": "FLJ"
+  },
+  "unit_cost": {
+   "value": "310 萬美元（1996 年幣值）",
+   "src": "ZL"
+  }
+ },
  "facts": [
   [
    "1982",
    "一架被海標槍擊落",
    "FSD"
+  ],
+  [
+   "服役年份",
+   "1974 年 7 月取得 FAA 適航認證",
+   "FLJ"
   ]
  ],
- "kpi": [],
+ "kpi": [
+  [
+   "航程",
+   "4,490",
+   "km",
+   "FLJ"
+  ],
+  [
+   "最大速度",
+   "872",
+   "km/h",
+   "FLJ"
+  ],
+  [
+   "升限",
+   "13,700",
+   "m",
+   "FLJ"
+  ]
+ ],
  "variants": [],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "鳳凰中隊以高速接近英艦引開戰機，並做高空照相偵察",
+   "src": "FLJ"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-06-07",
+   "conflict": "福克蘭",
+   "who": "阿根廷鳳凰中隊",
+   "result": "被艾克塞特號以海標槍擊落",
+   "src": "FLJ"
+  }
+ ],
  "sources": {
   "FSD": {
    "type": "維基",
    "title": "Wikipedia：Sea Dart",
    "url": "https://en.wikipedia.org/wiki/Sea_Dart"
+  },
+  "FLJ": {
+   "type": "維基",
+   "title": "Wikipedia：Learjet 35",
+   "url": "https://en.wikipedia.org/wiki/Learjet_35"
+  },
+  "ZL": {
+   "type": "維基",
+   "title": "中文維基百科：里爾35",
+   "url": "https://zh.wikipedia.org/wiki/里爾35"
   }
- }
+ },
+ "variants_note": "35A 為換裝發動機的主力型；Model 36 加大油箱；美軍編號 C-21A"
 }

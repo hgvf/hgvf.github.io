@@ -5,6 +5,7 @@ import { adapt } from '../js/adapt.js';
 import { artReady, artTag } from '../js/art.js';
 import { openAdd } from '../js/add.js';
 import { createApp } from './app.js';
+import { createSheet } from './sheet.js';
 
 const $ = i => document.getElementById(i);
 const GROUP = { strike: '反艦／對地飛彈', sam: '防空飛彈', aam: '空對空飛彈', ballistic: '彈道飛彈與火箭', bomb: '炸彈', atgm: '反裝甲飛彈', asw: '反潛武器', drone: '無人機', gun: '艦砲與火砲', ciws: '近迫武器', radar: '雷達', sonar: '聲納', ew: '電子作戰', launcher: '發射器', tube: '魚雷管', engine: '動力', ship: '水面艦', carrier: '航艦', sub: '潛艦', aircraft: '固定翼飛機', heli: '直升機', vehicle: '裝甲車' };
@@ -24,7 +25,9 @@ try {
      ${r.todo?.length ? `<p><b>待查證</b> ${r.todo.map(esc).join('；')}</p>` : ''}
      ${r.status === 'verified' ? '' : `<button data-fill="${id}">請 agent 補齊</button>`}</div>`;
   }
-  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), specBox, onOpen: id => { cur = id; document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), specBox, onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+
+  const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country });
 
   function cards() {
     const all = Object.values(map), hay = r => [r.name.zh, r.name.en, S.categories[r.category].zh, ...(r.countries || []).map(country), ...(r.aliases || [])].join(' ').toLowerCase();
@@ -38,7 +41,7 @@ try {
   }
   const ccs = [...new Set(Object.values(map).flatMap(r => r.countries || []))].sort((a, b) => country(a).localeCompare(country(b), 'zh-Hant'));
   $('cc').innerHTML = '<option value="">所有使用國</option>' + ccs.map(c => `<option value="${c}">${esc(country(c))}</option>`).join('');
-  const view = v => { $('vCat').hidden = v !== 'cat'; $('vCut').hidden = v !== 'cut'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v))); };
+  const view = v => { $('vCat').hidden = v !== 'cat'; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v))); };
   $('views').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (b) view(b.dataset.view); });
   $('cats').addEventListener('click', e => { const b = e.target.closest('[data-fam]'); if (b) { fam = b.dataset.fam; cards(); } });
   $('cq').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); fam = 'all'; cards(); });

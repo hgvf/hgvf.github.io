@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "maya",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,58 +11,135 @@
   "en": "Maya class"
  },
  "year": 2020,
- "maker": null,
+ "maker": "Japan Marine United",
  "countries": [
   "JP"
  ],
  "count": 2,
- "count_src": "A",
- "summary": null,
+ "count_src": "MC",
+ "summary": "日本最新的神盾驅逐艦，服役時就具備彈道飛彈防禦能力，並改用燃氣渦輪與電動混合動力。",
  "specs": {
+  "displacement_std_t": {
+   "value": 8200,
+   "src": "MC"
+  },
   "displacement_full_t": {
    "value": 10250,
-   "src": "WY"
+   "src": "MC"
   },
   "length_ship_m": {
    "value": 170,
-   "src": "WY"
+   "src": "MC"
+  },
+  "beam_m": {
+   "value": 21,
+   "src": "MC"
+  },
+  "draft_m": {
+   "value": 6.4,
+   "src": "MC"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "WY"
+   "src": "MC"
   },
-  "vls_cells": {
-   "value": 96,
-   "src": "WY"
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Maya-class destroyer",
+    "日文維基百科：まや型護衛艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Maya-class destroyer",
+    "日文維基百科：まや型護衛艦"
+   ]
   },
   "crew": {
    "value": 300,
-   "src": "WY"
+   "src": "MC"
+  },
+  "vls_cells": {
+   "value": 96,
+   "src": "MC"
+  },
+  "propulsion": {
+   "value": "LM2500-30 燃氣渦輪 ×2＋電動機 ×2（M7A-05 燃氣渦輪與柴油發電機各 2），雙軸",
+   "src": "MC"
+  },
+  "power_shp": {
+   "value": 68010,
+   "src": "MC"
+  },
+  "radar": {
+   "value": "SPY-1D(V)；SPQ-9B 對海搜索",
+   "src": "MC"
+  },
+  "fire_control": {
+   "value": "SPG-62 照射雷達 ×3；Mk 46 光電",
+   "src": "MC"
+  },
+  "sonar_suite": {
+   "value": "SQQ-89 與 SQS-53C",
+   "src": "MC"
+  },
+  "ew_suite": {
+   "value": "NOLQ-2C 偵收；Mk 137 誘餌發射器 ×4",
+   "src": "MC"
+  },
+  "armament": {
+   "value": "Mk 41 垂直發射 64＋32 管（SM-2MR、SM-3、SM-6、07 式 VL-ASROC、ESSM）；Mk 45 Mod 4 5 吋 ×1；17 式反艦飛彈 ×8；密集陣 ×2；HOS-303 三聯裝魚雷管 ×2",
+   "src": "MC"
+  },
+  "aviation": {
+   "value": "SH-60K ×1，附機庫",
+   "src": "MC"
+  },
+  "built_count": {
+   "value": 2,
+   "src": "MC"
+  },
+  "unit_cost": {
+   "value": "¥1,648 億",
+   "src": "MC"
   }
  },
- "facts": [],
- "kpi": [
+ "facts": [
   [
-   "VLS",
-   "96",
-   "管",
-   "WY"
-  ],
+   "SM-3 Block IIA",
+   "2022-11-16 摩耶號首次由日本軍艦發射，在大氣層外命中目標",
+   "MC"
+  ]
+ ],
+ "kpi": [
   [
    "滿載",
    "10,250",
    "t",
-   "WY"
+   "MC"
   ],
   [
-   "動力",
-   "COGLAG",
-   "",
-   "WY"
+   "VLS",
+   "96",
+   "管",
+   "MC"
+  ],
+  [
+   "服役中",
+   "2",
+   "艘",
+   "MC"
   ]
  ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "艦隊防空與彈道飛彈防禦，Aegis BMD 5.1。",
+   "src": "MC"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -73,20 +150,13 @@
  ],
  "derived": {
   "rel": "愛宕級改良",
-  "src": "unverified",
+  "src": "WY",
   "sw": [
    [
     "動力",
     "lm2500",
     null,
     "COGLAG 電力推進",
-    "WY"
-   ],
-   [
-    "直升機",
-    "mh60r",
-    null,
-    "SH-60K × 1",
     "WY"
    ],
    [
@@ -99,15 +169,66 @@
   ]
  },
  "sources": {
-  "A": {
-   "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
-  },
   "WY": {
    "type": "維基",
    "title": "Wikipedia：Maya-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  },
+  "JMA": {
+   "type": "維基",
+   "title": "Wikipedia：JS Maya",
+   "url": "https://en.wikipedia.org/wiki/JS_Maya"
+  },
+  "JF": {
+   "type": "維基",
+   "title": "維基百科（ja）：水上艦隊",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%B8%8A%E8%89%A6%E9%9A%8A"
+  },
+  "JHA": {
+   "type": "維基",
+   "title": "Wikipedia：JS Haguro",
+   "url": "https://en.wikipedia.org/wiki/JS_Haguro"
+  },
+  "MC": {
+   "type": "維基",
+   "title": "Wikipedia：Maya-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "JS Maya",
+   "zh": "摩耶號",
+   "pennant": "DDG-179",
+   "country": "JP",
+   "status": "active",
+   "homeport": "橫須賀",
+   "fleet": "水上艦隊 第 1 水上戰群 第 1 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "2020-03-19",
+   "builder": "JMU 橫濱",
+   "laid_down": "2017-04-17",
+   "launched": "2018-07-30",
+   "src": "JMA"
+  },
+  {
+   "name": "JS Haguro",
+   "zh": "羽黑號",
+   "pennant": "DDG-180",
+   "country": "JP",
+   "status": "active",
+   "homeport": "佐世保",
+   "fleet": "水上艦隊 第 2 水上戰群 第 5 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "2021-03-19",
+   "builder": "JMU 橫濱",
+   "laid_down": "2018-01-23",
+   "launched": "2019-07-17",
+   "src": "JHA"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "海上自衛隊 2026-03-23 大改編，護衛隊群改為水上戰群。編制為改編當日的狀態。",
+ "variants_note": "沒有分批",
+ "combat_note": "沒有實戰，只有攔截試射"
 }

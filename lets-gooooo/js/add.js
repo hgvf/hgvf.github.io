@@ -17,7 +17,7 @@ export function weaponPrompt(spec, category, name, rec) {
 
 分類：${category}（${c.zh}）${rec ? `，id 沿用 "${rec.id}"，原始資料在 ${SITE}data/weapons/${rec.id}.json` : ''}
 必須找齊的規格（每一項都要有數值＋出處；真的查不到就填 null 並列出至少 2 個查過的地方，不可以省略或猜）：
-${weaponFields(spec, category).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
+${weaponFields(spec, category, rec?.single).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
 出處規則：可用 ${spec.source_policy.allowed.join('、')}。不可用 ${[...new Set(Object.values(spec.source_policy.banned))].join('、')}；${[...new Set(Object.values(spec.source_policy.reference_only))].join('、')} 只能參考，不能當出處。
 另外要有：${Object.values(spec.common).join('；')}。
 ${rec ? `目前缺：${miss.map(m => m.label).join('、') || '無'}。原本標 unverified 或 status 是 demo 的數字也要重新查核。\n` : ''}全部處理完 status 才能填 "verified"，否則填 "draft"。

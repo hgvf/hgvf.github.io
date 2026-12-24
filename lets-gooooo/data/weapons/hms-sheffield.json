@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-sheffield",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,82 +11,228 @@
   "en": "HMS Sheffield (D80)"
  },
  "year": 1975,
- "maker": null,
+ "maker": "Vickers，Barrow-in-Furness",
  "countries": [
   "GB"
  ],
  "class": "type42",
  "badge": "1982-05-10 沉沒",
- "summary": null,
- "specs": {},
+ "summary": "42 型首艦。1982 年 5 月 4 日在福克蘭群島外海被 AM39 飛魚命中起火，5 月 10 日拖帶途中沉沒，20 人陣亡。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 3556,
+   "text": "3,500 長噸",
+   "src": "T42"
+  },
+  "displacement_full_t": {
+   "value": 4166,
+   "text": "4,100 長噸（艦級條目）；本艦條目另記 4,820 噸",
+   "src": "T42"
+  },
+  "length_ship_m": {
+   "value": 125,
+   "src": "SHF"
+  },
+  "beam_m": {
+   "value": 14.3,
+   "src": "SHF"
+  },
+  "draft_m": {
+   "value": 5.8,
+   "src": "SHF"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "SHF"
+  },
+  "range_nm": {
+   "value": 4200,
+   "text": "13.8 節",
+   "src": "T42"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "SHF"
+  },
+  "propulsion": {
+   "value": "COGOG 雙軸：Olympus TM3B ×2＋Tyne ×2",
+   "src": "SHF"
+  },
+  "power_shp": {
+   "value": 50000,
+   "text": "Olympus 50,000＋Tyne 5,340",
+   "src": "T42"
+  },
+  "fire_control": {
+   "value": "Type 909 照射雷達 ×2（GWS-30）",
+   "src": "T42"
+  },
+  "namesake": {
+   "value": "約克郡雪菲爾市；第二艘用此名的皇家海軍艦艇",
+   "src": "SHF"
+  },
+  "pennant": {
+   "value": "D80",
+   "src": "SHF"
+  },
+  "ordered": {
+   "value": "1968-11-14",
+   "src": "SHF"
+  },
+  "laid_down": {
+   "value": "1970-01-15",
+   "src": "SHF"
+  },
+  "launched": {
+   "value": "1971-06-10（伊莉莎白二世主持）",
+   "src": "SHF"
+  },
+  "commissioned": {
+   "value": "1975-02-16",
+   "src": "SHF"
+  },
+  "decommissioned": {
+   "value": "未除役；1982-05-10 沉沒",
+   "src": "SHF"
+  },
+  "homeport": {
+   "value": "樸茨茅斯",
+   "src": "T42"
+  },
+  "fleet": {
+   "value": "第 317 特遣艦隊（1982 年福克蘭）",
+   "src": "SHF"
+  },
+  "fate": {
+   "value": "1982-05-04 中彈起火，05-10 拖帶途中沉沒",
+   "src": "SHF"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Sheffield (D80)",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "crew": {
+   "value": 270,
+   "text": "軍官 21＋士兵 249",
+   "src": "SHF"
+  },
+  "radar": {
+   "value": "Type 965 對空搜索；Type 992Q 目標指示（艦級配置）",
+   "src": "T42"
+  },
+  "sonar_suite": {
+   "value": "Type 162 海底測繪；搜索聲納型號依艦級條目為 Type 2016 系列，本艦 1982 年實際型號未載",
+   "src": "T42"
+  },
+  "ew_suite": {
+   "value": "UAA-1 Abbey Hill 電子支援（1980 年時僅部分安裝）；SCOT 衛星通訊會干擾它",
+   "src": "SHF"
+  },
+  "armament": {
+   "value": "Sea Dart 雙臂發射架 ×1（備彈 22）；4.5 吋 Mk 8 ×1",
+   "src": "SHF"
+  },
+  "aviation": {
+   "value": "山貓 HAS.1 ×1",
+   "src": "SHF"
+  },
+  "unit_cost": {
+   "value": "£2,320 萬（建造估價）",
+   "src": "SHF"
+  }
+ },
  "facts": [
   [
-   "造船廠",
-   "Vickers，Barrow-in-Furness",
-   "F42"
+   "排水量說法不一",
+   "本艦條目記 4,820 噸；艦級條目記標準 3,500、滿載 4,100 長噸",
+   "SHF"
   ],
   [
-   "42 型首艦",
-   "是",
-   "F42"
+   "航速說法不一",
+   "英文條目 30 節；中文維基記 28 節，尚未找到第三方佐證",
+   "SHF"
+  ],
+  [
+   "後期裝備不適用",
+   "艦級條目列的 Type 996、2050、1007 是全級歷年裝備的總表，密集陣註明 1982 年後才裝；沒有資料說本艦沉沒前裝過",
+   "T42"
+  ],
+  [
+   "艦體拼接",
+   "建造中曾發生爆炸，2 名船廠工人死亡；受損段改用阿根廷 Hércules 號的艦段",
+   "SHF"
+  ],
+  [
+   "戰後重估",
+   "國防部 2015 年的重新評估認為飛魚彈頭確實有引爆",
+   "SHF"
   ]
  ],
  "kpi": [
   [
+   "滿載",
+   "4,100",
+   "長噸",
+   "T42"
+  ],
+  [
    "服役",
-   "1975",
+   "1975-02-16",
    "",
-   "F42"
+   "SHF"
   ],
   [
-   "命中",
-   "AM39 ×1",
-   "1982-05-04",
-   "FX"
-  ],
-  [
-   "結局",
-   "沉沒",
-   "5/10",
-   "unverified"
+   "陣亡",
+   "20",
+   "人",
+   "SHF"
   ]
  ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "艦隊外圍的防空警戒哨：1982 年 5 月 4 日與格拉斯哥號、考文垂號部署在主隊前方約 18 浬處。",
+   "src": "SHF"
+  },
+  {
+   "text": "以 Sea Dart 攔截中高空目標；Type 965 雷達看不到低飛的來襲機。",
+   "src": "SHF"
+  }
+ ],
  "combat": [
   {
    "date": "1982-05-04",
-   "conflict": "福克蘭",
-   "who": "—",
-   "result": "被 AM39 命中，起火",
-   "src": "WX"
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "AM39 飛魚命中右舷第 2 甲板，撞出約 1.2 × 3 m 的破口並起火；艦上 281 人中 20 人陣亡，至少 26 人受傷",
+   "src": "SHF"
   },
   {
    "date": "1982-05-10",
-   "conflict": "福克蘭",
-   "who": "—",
-   "result": "拖帶中沉沒，20 人陣亡",
-   "src": "WX"
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍",
+   "result": "拖帶途中沉沒",
+   "src": "SHF"
   }
  ],
  "aliases": [
   "sheffield"
  ],
  "sources": {
-  "WX": {
+  "SHF": {
    "type": "維基",
-   "title": "Wikipedia：Exocet",
-   "url": "https://en.wikipedia.org/wiki/Exocet"
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
   },
-  "F42": {
+  "T42": {
    "type": "維基",
    "title": "Wikipedia：Type 42 destroyer",
    "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
-  },
-  "FX": {
-   "type": "維基",
-   "title": "Wikipedia：Exocet",
-   "url": "https://en.wikipedia.org/wiki/Exocet"
   }
- }
+ },
+ "single": true,
+ "variants_note": "單艦紀錄，批次差異見所屬艦級"
 }

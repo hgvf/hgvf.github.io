@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "fr100",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -11,11 +11,11 @@
   "en": "100 mm/55 Model 1968"
  },
  "year": 1971,
- "maker": null,
+ "maker": "Naval Group（原 DCNS）",
  "countries": [
   "FR"
  ],
- "summary": null,
+ "summary": "法國海軍的標準 100 mm 自動艦砲，裝在多型護衛艦與巡防艦。",
  "specs": {
   "range_gun": {
    "value": 17.26,
@@ -36,6 +36,33 @@
   "weight_t": {
    "value": 22,
    "src": "VF"
+  },
+  "caliber_mm": {
+   "value": 100,
+   "src": "VF"
+  },
+  "barrel_calibers": {
+   "value": 55,
+   "src": "VF"
+  },
+  "elevation_deg": {
+   "value": "−5° 至 +80°",
+   "src": "VF"
+  },
+  "ready_rounds": {
+   "value": 35,
+   "src": "VF"
+  },
+  "crew": {
+   "value": 2,
+   "src": "W100"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：French 100 mm naval gun",
+    "NavWeaps：100 mm/55 Model 1968"
+   ]
   }
  },
  "facts": [],
@@ -59,15 +86,33 @@
    "VF"
   ]
  ],
- "variants": [],
+ "variants": [
+  {
+   "name": "Model 1968",
+   "year": 1971,
+   "note": "60 發／分",
+   "src": "VF"
+  }
+ ],
  "mounted_on": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海、對岸與對空，砲塔左側有單人控制艙",
+   "src": "VF"
+  }
+ ],
  "combat": [],
  "sources": {
   "VF": {
    "type": "NavWeaps",
    "title": "NavWeaps：France 100 mm/55 Model 1968",
    "url": "https://www.navweaps.com/Weapons/WNFR_39-55_m1968.php"
+  },
+  "W100": {
+   "type": "維基",
+   "title": "Wikipedia：French 100 mm naval gun",
+   "url": "https://en.wikipedia.org/wiki/French_100_mm_naval_gun"
   }
- }
+ },
+ "combat_note": "所讀來源沒有寫實戰紀錄"
 }

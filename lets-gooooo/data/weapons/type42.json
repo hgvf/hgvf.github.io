@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type42",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T06:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,74 +11,185 @@
   "en": "Type 42 (Sheffield class)"
  },
  "year": 1975,
- "maker": null,
+ "maker": "Vickers、Cammell Laird、Swan Hunter、Vosper Thornycroft；AFNE（阿根廷）",
  "countries": [
   "GB",
   "AR"
  ],
- "summary": null,
+ "summary": "英國皇家海軍的防空驅逐艦，以 Sea Dart 飛彈保護艦隊。福克蘭戰爭中有 2 艘沉沒。",
  "specs": {
   "displacement_full_t": {
-   "value": 4350,
-   "src": "F42"
+   "value": 4166,
+   "text": "Batch 1／2：4,100 長噸；Batch 3：4,775 長噸",
+   "src": "T42"
   },
   "length_ship_m": {
    "value": 125,
-   "src": "F42"
+   "text": "Batch 1／2：125；Batch 3：141.1",
+   "src": "T42"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "F42"
+   "text": "雙 Olympus 30；雙 Tyne 18",
+   "src": "T42"
   },
   "crew": {
    "value": 253,
-   "src": "F42"
+   "text": "Batch 1／2：253，住艙 312；Batch 3：269–301",
+   "src": "T42"
   },
   "propulsion": {
-   "value": "COGOG：Olympus TM3B ×2 + Tyne RM1C ×2",
-   "src": "F42"
+   "value": "COGOG 雙軸：Olympus TM3B ×2（高速）＋Tyne RM1C ×2（巡航）",
+   "src": "T42"
+  },
+  "power_shp": {
+   "value": 50000,
+   "text": "Olympus 50,000＋Tyne 5,340",
+   "src": "T42"
+  },
+  "range_nm": {
+   "value": 4200,
+   "text": "13.8 節，單軸 Tyne",
+   "src": "T42"
+  },
+  "displacement_std_t": {
+   "value": 3556,
+   "text": "3,500 長噸（Batch 1／2／3 相同）",
+   "src": "T42"
+  },
+  "beam_m": {
+   "value": 14.3,
+   "text": "Batch 1／2：14.3；Batch 3：14.9",
+   "src": "T42"
+  },
+  "draft_m": {
+   "value": 5.8,
+   "text": "含螺旋槳；龍骨 4.2",
+   "src": "T42"
+  },
+  "vls_cells": {
+   "value": 0,
+   "src": "T42"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 42 destroyer",
+    "Wikipedia：HMS Sheffield (D80)"
+   ]
+  },
+  "radar": {
+   "value": "Type 965／1022 對空搜索；Type 992Q／996 目標指示；Type 1007、1008 導航",
+   "src": "T42"
+  },
+  "fire_control": {
+   "value": "Type 909 照射雷達 ×2（GWS-30）",
+   "src": "T42"
+  },
+  "sonar_suite": {
+   "value": "Type 2016／2050 搜索；Type 162 海底測繪",
+   "src": "T42"
+  },
+  "ew_suite": {
+   "value": "UAA-1／UAA-2／UAF 電子支援；DLH 誘餌",
+   "src": "T42"
+  },
+  "armament": {
+   "value": "Sea Dart 雙臂發射架 ×1（備彈 22）；4.5 吋 Mk 8 艦砲 ×1；STWS 三聯裝魚雷管 ×2；20 mm 機砲 ×2；1982 年後加裝密集陣 ×2。阿根廷艦另有 MM38 飛魚 ×4",
+   "src": "T42"
+  },
+  "aviation": {
+   "value": "山貓直升機 ×1，飛行甲板與機庫",
+   "src": "T42"
+  },
+  "built_count": {
+   "value": 16,
+   "text": "英國 14、阿根廷 2",
+   "src": "T42"
+  },
+  "unit_cost": {
+   "value": "£2,320 萬（Sheffield，Batch 1）至 £1.306 億（Edinburgh，Batch 3），均為建造估價",
+   "src": "T42"
   }
  },
  "facts": [
   [
-   "航程",
-   "4,200 浬 @13.8 節",
-   "F42"
+   "內文排水量",
+   "內文另記 Batch 1／2 為 4,820 噸、Batch 3 為 5,200 噸，與資料框不同",
+   "T42"
   ],
   [
-   "阿根廷",
-   "Hércules、Santísima Trinidad",
-   "F42"
-  ],
-  [
-   "1982 後",
-   "加裝 Phalanx",
-   "F42"
+   "山貓直升機",
+   "可帶反艦飛彈 ×4 或反潛魚雷 ×2",
+   "T42"
   ]
  ],
  "kpi": [
   [
    "滿載",
-   "4,350",
-   "t",
-   "F42"
+   "4,100",
+   "長噸",
+   "T42"
   ],
   [
    "建造",
-   "14+2",
+   "16",
    "艘",
-   "F42"
+   "T42"
   ],
   [
    "乘員",
    "253",
    "人",
-   "F42"
+   "T42"
   ]
  ],
- "variants": [],
- "usage": [],
- "combat": [],
+ "variants": [
+  {
+   "name": "Batch 1",
+   "year": 1975,
+   "note": "首批 6 艘，另 2 艘給阿根廷",
+   "src": "T42"
+  },
+  {
+   "name": "Batch 2",
+   "year": 1980,
+   "note": "4 艘，改良感測器與內部配置",
+   "src": "T42"
+  },
+  {
+   "name": "Batch 3",
+   "year": 1982,
+   "note": "4 艘，加長到 141.1 m，納入福克蘭戰訓",
+   "src": "T42"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦隊區域防空，以 Sea Dart 攔截飛機與飛彈。",
+   "src": "T42"
+  },
+  {
+   "text": "1982 年後也執行加勒比緝毒、福克蘭巡邏與波斯灣巡邏。",
+   "src": "T42"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "1982 福克蘭戰爭",
+   "who": "英國皇家海軍 5 艘",
+   "result": "謝菲爾德、考文垂、格拉斯哥、埃克塞特、卡地夫參戰，前兩艘沉沒",
+   "src": "T42"
+  },
+  {
+   "date": "1991-02-25",
+   "conflict": "波斯灣戰爭",
+   "who": "HMS Gloucester",
+   "result": "擊落一枚飛向 USS Missouri 的伊拉克蠶式飛彈",
+   "src": "T42"
+  }
+ ],
  "suppliers": [
   [
    "首艦造船",
@@ -99,6 +210,288 @@
    "type": "維基",
    "title": "Wikipedia：Type 42 destroyer",
    "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  },
+  "T42": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "HMS Sheffield",
+   "zh": "謝菲爾德號",
+   "pennant": "D80",
+   "batch": "1",
+   "builder": "Vickers Shipbuilders Ltd, Barrow-in-Furness",
+   "ordered": "1968-11-14",
+   "laid_down": "1970-01-15",
+   "launched": "1971-06-10",
+   "commissioned": "1975-02-16",
+   "homeport": "樸茨茅斯",
+   "status": "sunk",
+   "note": "福克蘭戰爭中5 月 4 日中彈，5 月 10 日沉沒",
+   "decommissioned": "1982-05-10",
+   "country": "GB",
+   "id": "hms-sheffield",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Birmingham",
+   "zh": "伯明罕號",
+   "pennant": "D86",
+   "batch": "1",
+   "builder": "Cammell Laird & Co, Birkenhead",
+   "ordered": "1971-05-21",
+   "laid_down": "1972-03-28",
+   "launched": "1973-07-30",
+   "commissioned": "1976-12-03",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "1999-12-31",
+   "note": "2000 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Newcastle",
+   "zh": "紐卡索號",
+   "pennant": "D87",
+   "batch": "1",
+   "builder": "Swan Hunter Ltd, Wallsend-on-Tyne",
+   "ordered": "1971-11-11",
+   "laid_down": "1973-02-21",
+   "launched": "1975-04-24",
+   "commissioned": "1978-03-23",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2005-02-01",
+   "note": "2008 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Coventry",
+   "zh": "考文垂號",
+   "pennant": "D118",
+   "batch": "1",
+   "builder": "Cammell Laird & Co, Birkenhead",
+   "ordered": "1971-05-21",
+   "laid_down": "1973-01-29",
+   "launched": "1974-06-21",
+   "commissioned": "1978-11-10",
+   "homeport": "樸茨茅斯",
+   "status": "sunk",
+   "note": "福克蘭戰爭中5 月 25 日遭轟炸沉沒",
+   "decommissioned": "1982-05-25",
+   "country": "GB",
+   "id": "hms-coventry",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Glasgow",
+   "zh": "格拉斯哥號",
+   "pennant": "D88",
+   "batch": "1",
+   "builder": "Swan Hunter Ltd, Wallsend-on-Tyne",
+   "ordered": "1971-11-11",
+   "laid_down": "1974-04-16",
+   "launched": "1976-04-14",
+   "commissioned": "1979-05-24",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2005-02-01",
+   "note": "2009 年拆解",
+   "country": "GB",
+   "id": "hms-glasgow",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Cardiff",
+   "zh": "卡地夫號",
+   "pennant": "D108",
+   "batch": "1",
+   "builder": "Vickers Shipbuilders Ltd, Barrow-in-Furness",
+   "ordered": "1971-06-10",
+   "laid_down": "1972-11-06",
+   "launched": "1974-02-22",
+   "commissioned": "1979-09-24",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2005-07-14",
+   "note": "2008 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Exeter",
+   "zh": "埃克塞特號",
+   "pennant": "D89",
+   "batch": "2",
+   "builder": "Swan Hunter Ltd, Wallsend-on-Tyne",
+   "ordered": "1976-01-22",
+   "laid_down": "1976-07-22",
+   "launched": "1978-04-25",
+   "commissioned": "1980-09-19",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2009-05-27",
+   "note": "2011 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Southampton",
+   "zh": "南安普敦號",
+   "pennant": "D90",
+   "batch": "2",
+   "builder": "Vosper Thornycroft Ltd, Woolston",
+   "ordered": "1976-03-17",
+   "laid_down": "1976-10-21",
+   "launched": "1979-01-29",
+   "commissioned": "1981-10-31",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2009-02-12",
+   "note": "2011 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Liverpool",
+   "zh": "利物浦號",
+   "pennant": "D92",
+   "batch": "2",
+   "builder": "Cammell Laird & Co, Birkenhead",
+   "ordered": "1977-05-27",
+   "laid_down": "1978-07-05",
+   "launched": "1980-09-25",
+   "commissioned": "1982-07-01",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2012-03-30",
+   "note": "2014 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Nottingham",
+   "zh": "諾丁漢號",
+   "pennant": "D91",
+   "batch": "2",
+   "builder": "Vosper Thornycroft Ltd, Woolston",
+   "ordered": "1977-03-01",
+   "laid_down": "1978-02-06",
+   "launched": "1980-02-18",
+   "commissioned": "1983-04-14",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2010-02-11",
+   "note": "2011 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Manchester",
+   "zh": "曼徹斯特號",
+   "pennant": "D95",
+   "batch": "3",
+   "builder": "Vickers Shipbuilders Ltd, Barrow-in-Furness",
+   "ordered": "1978-11-10",
+   "laid_down": "1978-05-19",
+   "launched": "1980-11-24",
+   "commissioned": "1982-12-16",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2011-02-24",
+   "note": "2014 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS York",
+   "zh": "約克號",
+   "pennant": "D98",
+   "batch": "3",
+   "builder": "Swan Hunter Ltd, Wallsend-on-Tyne",
+   "ordered": "1979-04-25",
+   "laid_down": "1980-01-18",
+   "launched": "1982-06-21",
+   "commissioned": "1985-08-09",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2012-09-27",
+   "note": "2015 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Gloucester",
+   "zh": "格洛斯特號",
+   "pennant": "D96",
+   "batch": "3",
+   "builder": "Vosper Thornycroft Ltd, Woolston",
+   "ordered": "1979-03-27",
+   "laid_down": "1979-10-29",
+   "launched": "1982-11-02",
+   "commissioned": "1985-09-11",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2011-06-30",
+   "note": "2015 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "HMS Edinburgh",
+   "zh": "愛丁堡號",
+   "pennant": "D97",
+   "batch": "3",
+   "builder": "Cammell Laird & Co, Birkenhead",
+   "ordered": "1979-04-25",
+   "laid_down": "1980-09-08",
+   "launched": "1983-04-13",
+   "commissioned": "1985-12-17",
+   "homeport": "樸茨茅斯",
+   "status": "scrapped",
+   "decommissioned": "2013-06-06",
+   "note": "2015 年拆解",
+   "country": "GB",
+   "src": "T42"
+  },
+  {
+   "name": "ARA Hércules",
+   "zh": "海克力斯號",
+   "pennant": "B-52（原 D-1）",
+   "batch": "1",
+   "builder": "Vickers Shipbuilders Ltd, Barrow-in-Furness",
+   "ordered": "1970-05-18",
+   "laid_down": "1971-06-16",
+   "launched": "1972-10-24",
+   "commissioned": "1976-07-12",
+   "homeport": "貝爾格拉諾港",
+   "status": "decommissioned",
+   "note": "2000 年起改裝為多用途運輸艦；艦級條目列阿根廷使用至 2024 年",
+   "country": "AR",
+   "src": "T42"
+  },
+  {
+   "name": "ARA Santísima Trinidad",
+   "zh": "聖三位一體號",
+   "pennant": "D-2",
+   "batch": "1",
+   "builder": "AFNE, Rio Santiago, Argentina",
+   "ordered": "1970-05-18",
+   "laid_down": "1971-10-11",
+   "launched": "1974-11-09",
+   "commissioned": "1981-07-01",
+   "homeport": "貝爾格拉諾港",
+   "status": "scrapped",
+   "decommissioned": "2004",
+   "note": "2025 年拆解",
+   "country": "AR",
+   "src": "T42"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

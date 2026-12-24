@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "essm",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -30,7 +30,7 @@
   "TR",
   "AE"
  ],
- "summary": null,
+ "summary": "海麻雀的後繼型，一個 Mk 41 管可裝 4 枚，是神盾艦近中程防空的主力。",
  "specs": {
   "range": {
    "value": 50,
@@ -60,6 +60,50 @@
   "propulsion": {
    "value": "Mk 134 固體火箭",
    "src": "WE"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-162 ESSM",
+    "Designation-Systems：RIM-162"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-162 ESSM",
+    "Designation-Systems：RIM-162"
+   ]
+  },
+  "warhead_type": {
+   "value": "爆破破片，近炸引信",
+   "src": "WE"
+  },
+  "guidance": {
+   "value": "中段資料鏈；末段半主動（Block 1）或主動／半主動雙模（Block 2）",
+   "src": "WE"
+  },
+  "launcher_type": {
+   "value": "Mk 41（一管 4 枚）、Mk 29、Mk 48、Mk 56",
+   "src": "WE"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-162 ESSM",
+    "Designation-Systems：RIM-162"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-162 ESSM",
+    "Designation-Systems：RIM-162"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 80 萬美元",
+   "src": "ZE"
   }
  },
  "facts": [
@@ -93,14 +137,8 @@
   {
    "name": "Block 1",
    "year": 2004,
-   "note": "半主動雷達終端",
+   "note": "末段半主動雷達",
    "src": "WE"
-  },
-  {
-   "name": "Block 2",
-   "year": 2021,
-   "note": "主動/半主動雙模",
-   "src": "unverified"
   }
  ],
  "mounted_on": [
@@ -220,6 +258,11 @@
    "type": "維基",
    "title": "Wikipedia：RIM-162 ESSM",
    "url": "https://en.wikipedia.org/wiki/RIM-162_ESSM"
+  },
+  "ZE": {
+   "type": "維基",
+   "title": "中文維基百科：RIM-162導彈",
+   "url": "https://zh.wikipedia.org/wiki/RIM-162导弹"
   }
  }
 }

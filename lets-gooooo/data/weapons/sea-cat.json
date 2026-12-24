@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-cat",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -18,7 +18,7 @@
   "AU",
   "SE"
  ],
- "summary": null,
+ "summary": "英國短程防空飛彈，用來取代 40 mm 砲，操作員以搖桿導引。便宜好裝，外銷很廣。",
  "specs": {
   "range": {
    "value": 5,
@@ -48,6 +48,39 @@
   "guidance": {
    "value": "無線電指令視線導引",
    "src": "FSC"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "FSC"
+  },
+  "ceiling_m": {
+   "value": 4600,
+   "src": "ZC"
+  },
+  "warhead_type": {
+   "value": "連續桿，觸發與紅外線近炸引信",
+   "src": "ZC"
+  },
+  "propulsion": {
+   "value": "兩段式固體火箭",
+   "src": "FSC"
+  },
+  "launcher_type": {
+   "value": "四聯裝旋轉式，人工裝填；另有三聯裝輕型",
+   "src": "FSC"
+  },
+  "fire_control_radar": {
+   "value": "GWS-20／21 手動，22 半自動，24 自動導引",
+   "src": "ZC"
+  },
+  "reaction_time_s": {
+   "value": 7,
+   "src": "FSC",
+   "text": "發射後約 7 秒取得飛彈並開始導引"
+  },
+  "unit_cost": {
+   "value": "約 13.4 萬美元（1989 財政年度）",
+   "src": "ZC"
   }
  },
  "facts": [],
@@ -183,6 +216,12 @@
    "type": "維基",
    "title": "Wikipedia：HMS Hermes (R12)",
    "url": "https://en.wikipedia.org/wiki/HMS_Hermes_(R12)"
+  },
+  "ZC": {
+   "type": "維基",
+   "title": "中文維基百科：海貓飛彈",
+   "url": "https://zh.wikipedia.org/wiki/海貓飛彈"
   }
- }
+ },
+ "variants_note": "陸用型 Tigercat 用三聯裝拖車；瑞典編號 Rb 07"
 }

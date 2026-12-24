@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "oto127c",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -20,27 +20,57 @@
   "NL",
   "NG"
  ],
- "summary": null,
+ "summary": "義大利五吋自動艦砲，射速 40 發／分，日本金剛級也採用。",
  "specs": {
   "range_gun": {
-   "value": 23.13,
-   "src": "VO"
+   "value": 30,
+   "src": "WO"
   },
   "rate_of_fire": {
    "value": 40,
-   "src": "VO"
+   "src": "WO"
   },
   "muzzle_velocity_ms": {
    "value": 808,
    "src": "VO"
   },
   "shell_kg": {
-   "value": 30.7,
-   "src": "VO"
+   "value": 31,
+   "text": "29–31",
+   "src": "WO"
   },
   "weight_t": {
    "value": 37.5,
-   "src": "VO"
+   "text": "不含彈藥",
+   "src": "ZO"
+  },
+  "caliber_mm": {
+   "value": 127,
+   "src": "WO"
+  },
+  "barrel_calibers": {
+   "value": 54,
+   "src": "WO"
+  },
+  "elevation_deg": {
+   "value": "−15° 至 +83°",
+   "src": "WO"
+  },
+  "ready_rounds": {
+   "value": 66,
+   "src": "WO"
+  },
+  "crew": {
+   "value": 0,
+   "src": "WO",
+   "text": "遙控，砲塔無人"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otobreda 127/54 Compact",
+    "中文維基百科：奧托布雷達 127 公厘艦炮"
+   ]
   }
  },
  "facts": [],
@@ -72,7 +102,12 @@
    "src": "VO"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "對海、對岸、對空",
+   "src": "WO"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -86,6 +121,18 @@
    "type": "NavWeaps",
    "title": "NavWeaps：Italy 127 mm/54 Compact",
    "url": "https://www.navweaps.com/Weapons/WNIT_5-54_LW.php"
+  },
+  "WO": {
+   "type": "維基",
+   "title": "Wikipedia：Otobreda 127/54 Compact",
+   "url": "https://en.wikipedia.org/wiki/Otobreda_127/54_Compact"
+  },
+  "ZO": {
+   "type": "維基",
+   "title": "中文維基百科：奧托布雷達127公厘艦炮",
+   "url": "https://zh.wikipedia.org/wiki/奧托布雷達127公厘艦炮"
   }
- }
+ },
+ "variants_note": "後續有輕量型與 127/64",
+ "combat_note": "所讀來源沒有寫實戰紀錄"
 }

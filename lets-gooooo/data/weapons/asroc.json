@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "asroc",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "asw",
  "icon": "missile",
@@ -11,15 +11,16 @@
   "en": "RUM-139 VL-ASROC"
  },
  "year": 1993,
- "maker": null,
+ "maker": "Lockheed Martin（原 Goodyear Aerospace）",
  "countries": [
   "US"
  ],
- "summary": null,
+ "summary": "用火箭把輕型魚雷送到遠處入水的反潛武器，從 Mk 41 垂直發射。",
  "specs": {
   "range": {
    "value": 13.7,
-   "src": "VA"
+   "src": "VA",
+   "text": "Wikipedia 記 22、Designation-Systems 記 28"
   },
   "weight_kg": {
    "value": 633,
@@ -32,6 +33,44 @@
   "diameter_cm": {
    "value": 42.2,
    "src": "VA"
+  },
+  "speed_kn": {
+   "value": 601,
+   "text": "飛行段 Mach 1（309 m/s）；入水後依魚雷",
+   "src": "W139"
+  },
+  "depth_m": {
+   "value": 366,
+   "src": "W46",
+   "text": "Mk 46 魚雷，超過 1,200 ft"
+  },
+  "warhead_kg": {
+   "value": 44,
+   "src": "D139",
+   "text": "魚雷裝藥"
+  },
+  "warhead_type": {
+   "value": "Mk 46 或 Mk 54 魚雷",
+   "src": "D139"
+  },
+  "guidance": {
+   "value": "慣性與數位自動駕駛；入水後聲學歸向",
+   "src": "W139"
+  },
+  "propulsion": {
+   "value": "Mk 114 固體火箭",
+   "src": "D139"
+  },
+  "launch_platforms": {
+   "value": "水面艦 Mk 41 垂直發射",
+   "src": "W139"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RUM-139 VL-ASROC",
+    "Designation-Systems：RUM-139"
+   ]
   }
  },
  "facts": [
@@ -96,7 +135,12 @@
    "src": "VA"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "垂直發射，由慣性與自動駕駛導引到目標海域，放出魚雷後自行搜索",
+   "src": "W139"
+  }
+ ],
  "combat": [],
  "sources": {
   "N": {
@@ -108,6 +152,22 @@
    "type": "NavWeaps",
    "title": "NavWeaps：ASROC",
    "url": "https://www.navweaps.com/Weapons/WMUS_ASROC.php"
+  },
+  "D139": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Lockheed Martin RUM-139 VLA",
+   "url": "http://www.designation-systems.net/dusrm/m-139.html"
+  },
+  "W139": {
+   "type": "維基",
+   "title": "Wikipedia：RUM-139 VL-ASROC",
+   "url": "https://en.wikipedia.org/wiki/RUM-139_VL-ASROC"
+  },
+  "W46": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 46 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_46_torpedo"
   }
- }
+ },
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

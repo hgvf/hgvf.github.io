@@ -38,6 +38,10 @@ export const FLG=(()=>{
   CN:R(0,0,30,20,'#EE1C25')+S(5,5,3,'#FFFF00')+S(10,2,1,'#FFFF00')+S(12,4,1,'#FFFF00')+S(12,7,1,'#FFFF00')+S(10,9,1,'#FFFF00'),
   IL:R(0,0,30,20,'#fff')+R(0,2,30,2.6,'#0038B8')+R(0,15.4,30,2.6,'#0038B8')+'<path d="M15,6.4L18.3,12.2H11.7ZM15,13.6L11.7,7.8H18.3Z" fill="none" stroke="#0038B8" stroke-width=".9"/>',
   BR:R(0,0,30,20,'#009C3B')+'<path d="M15,2.4L27.4,10L15,17.6L2.6,10Z" fill="#FEDF00"/><circle cx="15" cy="10" r="4.6" fill="#002776"/><path d="M10.6,9.2Q15,8 19.4,11.4" stroke="#fff" stroke-width=".7" fill="none"/>',
+  PL:H(['#fff','#DC143C']),RO:V(['#002B7F','#FCD116','#CE1126']),
+  EG:H(['#CE1126','#fff','#000'])+'<path d="M15,7.4l2.6,1v2.6l-1.4-.6v1.8h-2.4v-1.8l-1.4.6V8.4z" fill="#C09300"/>',
+  BH:R(0,0,30,20,'#DA291C')+'<path d="M0,0H8'+Array.from({length:5},(_,i)=>'L12,'+(i*4+2)+'L8,'+(i*4+4)).join('')+'H0Z" fill="#fff"/>',
+  ZA:R(0,0,30,10,'#E03C31')+R(0,10,30,10,'#001489')+'<path d="M0,0L12.5,10L0,20M12.5,10H30" fill="none" stroke="#fff" stroke-width="6.6"/><path d="M0,3L8.7,10L0,17Z" fill="#000" stroke="#FFB81C" stroke-width="1.6"/><path d="M0,0L12.5,10L0,20M12.5,10H30" fill="none" stroke="#007749" stroke-width="4"/>',
   IR:H(['#239F40','#fff','#DA0000'])+'<circle cx="15" cy="10" r="1.8" fill="none" stroke="#DA0000" stroke-width=".6"/>'
  };D.IN2=D.IN;return D})();
 export const flag = (c, h = 14) => FLG[c] ? `<svg class="flag" width="${h * 1.5}" height="${h}" viewBox="0 0 30 20" role="img" aria-label="${esc(country(c))}">${FLG[c]}</svg>` : `<span class="cc">${esc(c)}</span>`;

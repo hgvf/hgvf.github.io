@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "harpoon",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -32,7 +32,7 @@
   "AE"
  ],
  "hotspot": "harp",
- "summary": null,
+ "summary": "美國的主力反艦飛彈，艦、潛艦、飛機和岸基都能發射，超過 7,000 枚，外銷很廣。",
  "specs": {
   "range": {
    "value": 143,
@@ -40,8 +40,9 @@
    "src": "WH"
   },
   "speed_mach": {
-   "value": 0.71,
-   "src": "WH"
+   "value": 0.85,
+   "src": "DH",
+   "text": "Wikipedia 資訊框記 0.71"
   },
   "weight_kg": {
    "value": 691,
@@ -66,6 +67,33 @@
   "guidance": {
    "value": "中段慣性、主動雷達終端",
    "src": "NH"
+  },
+  "wingspan_m": {
+   "value": 0.914,
+   "src": "DH"
+  },
+  "warhead_type": {
+   "value": "侵徹爆破破片，WDU-18/B",
+   "src": "DH"
+  },
+  "fuze": {
+   "value": "觸發引信",
+   "src": "WH"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harpoon",
+    "中文維基百科：魚叉反艦飛彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "水面艦、潛艦、飛機、岸基",
+   "src": "WH"
+  },
+  "unit_cost": {
+   "value": "140.7 萬美元（Block II，2020）",
+   "src": "WH"
   }
  },
  "facts": [
@@ -116,14 +144,8 @@
   {
    "name": "Block II",
    "year": 1998,
-   "note": "艦射 124 km+",
+   "note": "艦射 124 km 以上",
    "src": "NH"
-  },
-  {
-   "name": "Block II+ ER",
-   "year": 2020,
-   "note": "310 km",
-   "src": "unverified"
   }
  ],
  "mounted_on": [
@@ -346,6 +368,11 @@
    "type": "維基",
    "title": "Wikipedia：Harpoon (missile)",
    "url": "https://en.wikipedia.org/wiki/Harpoon_(missile)"
+  },
+  "DH": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Boeing AGM/RGM/UGM-84 Harpoon",
+   "url": "http://www.designation-systems.net/dusrm/m-84.html"
   }
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "rim7",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "sam",
  "icon": "missile",
@@ -15,7 +15,7 @@
  "countries": [
   "US"
  ],
- "summary": null,
+ "summary": "麻雀空對空飛彈的艦載型，北約多國用作短程防空，ESSM 由它發展而來。",
  "specs": {
   "range": {
    "value": 19,
@@ -27,6 +27,63 @@
   },
   "warhead_kg": {
    "value": 41,
+   "src": "W7"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-7 Sea Sparrow",
+    "Designation-Systems：AIM/RIM-7"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-7 Sea Sparrow",
+    "Designation-Systems：AIM/RIM-7"
+   ]
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "D7"
+  },
+  "length_m": {
+   "value": 3.66,
+   "src": "D7"
+  },
+  "diameter_cm": {
+   "value": 20.3,
+   "src": "D7"
+  },
+  "warhead_type": {
+   "value": "爆破破片，近炸引信",
+   "src": "W7"
+  },
+  "guidance": {
+   "value": "半主動雷達",
+   "src": "W7"
+  },
+  "propulsion": {
+   "value": "Mk 58 雙推力固體火箭",
+   "src": "W7"
+  },
+  "launcher_type": {
+   "value": "Mk 29 八聯裝；早期 Mk 25",
+   "src": "W7"
+  },
+  "fire_control_radar": {
+   "value": "Mk 95；早期為手動瞄準的 Mk 115",
+   "src": "W7"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-7 Sea Sparrow",
+    "Designation-Systems：AIM/RIM-7"
+   ]
+  },
+  "unit_cost": {
+   "value": "16.54 萬美元（年份未載）",
    "src": "W7"
   }
  },
@@ -56,7 +113,7 @@
   {
    "id": "spruance",
    "note": "",
-   "src": "unverified"
+   "src": "L_spr"
   }
  ],
  "usage": [
@@ -113,8 +170,8 @@
  },
  "sim": {
   "v": [
-   2.5,
-   "unverified"
+   4,
+   "D7"
   ],
   "rmin": [
    1,
@@ -138,6 +195,17 @@
    "type": "維基",
    "title": "Wikipedia：RIM-7 Sea Sparrow",
    "url": "https://en.wikipedia.org/wiki/RIM-7_Sea_Sparrow"
+  },
+  "D7": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Raytheon AIM/RIM-7 Sparrow",
+   "url": "http://www.designation-systems.net/dusrm/m-7.html"
+  },
+  "L_spr": {
+   "type": "維基",
+   "title": "Wikipedia：Spruance-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Spruance-class_destroyer"
   }
- }
+ },
+ "variants_note": "RIM-7M／P 為後期型，彈頭改爆破破片"
 }

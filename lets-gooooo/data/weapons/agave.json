@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "agave",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "radar",
  "icon": "radar",
@@ -10,22 +10,82 @@
   "zh": "Agave 雷達",
   "en": "Thomson-CSF Agave"
  },
- "year": null,
+ "year": 1978,
  "maker": "Thomson-CSF",
  "countries": [
   "FR",
   "AR"
  ],
- "summary": null,
- "specs": {},
- "facts": [
+ "summary": "超級軍旗的機載雷達，專為導引飛魚飛彈設計，1990 年起由 Anémone 取代。",
+ "specs": {
+  "band": {
+   "value": "X 波段",
+   "src": "RA"
+  },
+  "detect_range_km": {
+   "value": 74,
+   "src": "RA",
+   "text": "儀表量程 40 浬"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Agave",
+    "Wikipedia：Dassault-Breguet Super Étendard"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Agave",
+    "Wikipedia：Dassault-Breguet Super Étendard"
+   ]
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Agave",
+    "Wikipedia：Dassault-Breguet Super Étendard"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Agave",
+    "Wikipedia：Dassault-Breguet Super Étendard"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Agave",
+    "Wikipedia：Dassault-Breguet Super Étendard"
+   ]
+  },
+  "radar_type": {
+   "value": "單脈衝，卡塞格倫天線",
+   "src": "RA"
+  },
+  "role": {
+   "value": "對海搜索、導引飛魚；兼導航與空戰",
+   "src": "RA"
+  }
+ },
+ "facts": [],
+ "kpi": [
   [
-   "1982",
-   "爬升短暫開機掃描定位英艦",
-   "unverified"
+   "頻段",
+   "X",
+   "",
+   "RA"
+  ],
+  [
+   "顯示距離",
+   "74",
+   "km",
+   "RA"
   ]
  ],
- "kpi": [],
  "variants": [],
  "mounted_on": [
   {
@@ -34,16 +94,35 @@
    "src": "FSE"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "飛機低空接近後短暫爬升開機，找到目標再把位置交給飛魚",
+   "src": "RA"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭",
+   "who": "阿根廷超級軍旗",
+   "result": "找到英艦後發射飛魚，命中謝菲爾德號",
+   "src": "FSE"
+  }
+ ],
  "sources": {
   "FSE": {
    "type": "維基",
    "title": "Wikipedia：Super Étendard",
    "url": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard"
+  },
+  "RA": {
+   "type": "公開資料",
+   "title": "Radartutorial：Agave",
+   "url": "https://www.radartutorial.eu/19.kartei/11.ancient4/en/karte009.en.html"
   }
  },
  "todo": [
   "開機定位的說法待查"
- ]
+ ],
+ "variants_note": "所讀來源沒有列出分型"
 }

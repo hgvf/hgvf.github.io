@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk141",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "launcher",
  "icon": "missile",
@@ -10,14 +10,50 @@
   "zh": "Mk 141 魚叉發射架",
   "en": "Mk 141 Harpoon launcher"
  },
- "year": null,
+ "year": 1978,
  "maker": null,
  "countries": [
   "US"
  ],
- "summary": null,
- "specs": {},
- "facts": [],
+ "summary": "美國艦用魚叉飛彈發射架，一組 4 具抗震發射箱，多半兩組交叉擺放。",
+ "specs": {
+  "cells": {
+   "value": 4,
+   "src": "D84",
+   "text": "每組"
+  },
+  "munitions": {
+   "value": "RGM-84 魚叉",
+   "src": "D84"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arleigh Burke-class destroyer",
+    "Designation-Systems：AGM/RGM/UGM-84"
+   ]
+  },
+  "weight_t": {
+   "value": 5.9,
+   "text": "含 4 具發射箱",
+   "src": "JH"
+  },
+  "rate_of_fire_launch": {
+   "value": "每 2 秒 1 發",
+   "src": "JH"
+  },
+  "role": {
+   "value": "反艦飛彈發射",
+   "src": "D84"
+  }
+ },
+ "facts": [
+  [
+   "發射角",
+   "固定 35°",
+   "RU"
+  ]
+ ],
  "kpi": [
   [
    "Burke",
@@ -46,7 +82,12 @@
    "src": "W"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "飛彈平時封在發射箱內，發射後彈翼展開",
+   "src": "D84"
+  }
+ ],
  "combat": [],
  "sources": {
   "W": {
@@ -58,6 +99,26 @@
    "type": "維基",
    "title": "Wikipedia：Ticonderoga-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "D84": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Boeing AGM/RGM/UGM-84 Harpoon",
+   "url": "http://www.designation-systems.net/dusrm/m-84.html"
+  },
+  "RU": {
+   "type": "維基",
+   "title": "俄文維基百科：Mk 141",
+   "url": "https://ru.wikipedia.org/wiki/Mk_141_(%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)"
+  },
+  "JH": {
+   "type": "維基",
+   "title": "日文維基百科：ハープーン (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%97%E3%83%BC%E3%83%B3_(%E3%83%9F%E3%82%B5%E3%82%A4%E3%83%AB)"
   }
- }
+ },
+ "variants_note": "Mk 140 為輕量型，Mk 141 為抗震型",
+ "combat_note": "發射架本身，實戰見魚叉飛彈",
+ "todo": [
+  "製造商：英、日、俄文維基、Designation-Systems 與 FAS 都沒有寫"
+ ]
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kongo",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,59 +11,137 @@
   "en": "Kongō class"
  },
  "year": 1993,
- "maker": null,
+ "maker": "三菱重工（3 艘）、石川島播磨 IHI（1 艘）",
  "countries": [
   "JP"
  ],
  "badge": "以 Burke 為藍本",
  "count": 4,
- "count_src": "A",
- "summary": null,
+ "count_src": "KC",
+ "summary": "日本第一級神盾驅逐艦，由柏克級衍生，後來改裝成可攔截彈道飛彈。",
  "specs": {
+  "displacement_std_t": {
+   "value": 7250,
+   "src": "KC"
+  },
   "displacement_full_t": {
    "value": 9500,
-   "src": "K"
+   "src": "KC"
   },
   "length_ship_m": {
    "value": 161,
-   "src": "K"
+   "src": "KC"
+  },
+  "beam_m": {
+   "value": 21,
+   "src": "KC"
+  },
+  "draft_m": {
+   "value": 6.2,
+   "src": "KC"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "K"
+   "src": "KC"
   },
-  "vls_cells": {
-   "value": 90,
-   "src": "K"
+  "range_nm": {
+   "value": 4500,
+   "src": "KC",
+   "text": "20 節；日文版記 6,000"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kongō-class destroyer",
+    "日文維基百科：こんごう型護衛艦"
+   ]
   },
   "crew": {
    "value": 300,
-   "src": "K"
+   "src": "KC"
+  },
+  "vls_cells": {
+   "value": 90,
+   "src": "KC"
+  },
+  "propulsion": {
+   "value": "IHI／GE LM2500-30 燃氣渦輪 ×4，雙軸",
+   "src": "KC"
+  },
+  "power_shp": {
+   "value": 100000,
+   "src": "KC"
+  },
+  "radar": {
+   "value": "SPY-1D；OPS-28 對海搜索；OPS-20 導航",
+   "src": "KC"
+  },
+  "fire_control": {
+   "value": "SPG-62 照射雷達 ×3",
+   "src": "KC"
+  },
+  "sonar_suite": {
+   "value": "OQS-102 艦艏；OQR-2 拖曳陣列",
+   "src": "KC"
+  },
+  "ew_suite": {
+   "value": "NOLQ-2 偵收與干擾；Mk 36 SRBOC ×4；四式拖曳誘餌",
+   "src": "KC"
+  },
+  "armament": {
+   "value": "Mk 41 垂直發射 90 管（SM-2MR、SM-3、VL-ASROC、ESSM、戰斧）；OTO 127 mm／54 ×1；魚叉 ×8；密集陣 ×2；HOS-302 三聯裝魚雷管 ×2",
+   "src": "KC"
+  },
+  "aviation": {
+   "value": "SH-60J／K 起降甲板，無機庫",
+   "src": "KC"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "KC"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kongō-class destroyer",
+    "日文維基百科：こんごう型護衛艦"
+   ]
   }
  },
- "facts": [],
- "kpi": [
+ "facts": [
   [
-   "VLS",
-   "90",
-   "管",
-   "K"
-  ],
+   "攔截試射",
+   "日本艦艇首次發射 SM-3 後，Myōkō（2009-10）與 Kirishima（2010-10）試射成功；Chōkai（2008-11）未命中",
+   "KC"
+  ]
+ ],
+ "kpi": [
   [
    "滿載",
    "9,500",
    "t",
-   "K"
+   "KC"
   ],
   [
-   "艦數",
+   "VLS",
+   "90",
+   "管",
+   "KC"
+  ],
+  [
+   "服役中",
    "4",
    "艘",
-   "K"
+   "KC"
   ]
  ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "艦隊防空與彈道飛彈防禦；以 SM-3 在大氣層外攔截。",
+   "src": "KC"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -131,15 +209,106 @@
   ]
  },
  "sources": {
-  "A": {
-   "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
-  },
   "K": {
    "type": "維基",
    "title": "Wikipedia：Kongō-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Kongo-class_destroyer"
+  },
+  "JKO": {
+   "type": "維基",
+   "title": "Wikipedia：JS Kongō",
+   "url": "https://en.wikipedia.org/wiki/JS_Kong%C5%8D"
+  },
+  "JF": {
+   "type": "維基",
+   "title": "維基百科（ja）：水上艦隊",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%B8%8A%E8%89%A6%E9%9A%8A"
+  },
+  "JKI": {
+   "type": "維基",
+   "title": "Wikipedia：JS Kirishima",
+   "url": "https://en.wikipedia.org/wiki/JS_Kirishima"
+  },
+  "JMY": {
+   "type": "維基",
+   "title": "Wikipedia：JS Myōkō",
+   "url": "https://en.wikipedia.org/wiki/JS_My%C5%8Dk%C5%8D"
+  },
+  "JCH": {
+   "type": "維基",
+   "title": "Wikipedia：JS Chōkai",
+   "url": "https://en.wikipedia.org/wiki/JS_Ch%C5%8Dkai"
+  },
+  "KC": {
+   "type": "維基",
+   "title": "Wikipedia：Kongō-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kong%C5%8D-class_destroyer"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "JS Kongō",
+   "zh": "金剛號",
+   "pennant": "DDG-173",
+   "country": "JP",
+   "status": "active",
+   "homeport": "佐世保",
+   "fleet": "水上艦隊 第 1 水上戰群 第 7 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "1993-03-25",
+   "builder": "三菱重工",
+   "laid_down": "1990-05-08",
+   "launched": "1991-09-26",
+   "src": "JKO"
+  },
+  {
+   "name": "JS Kirishima",
+   "zh": "霧島號",
+   "pennant": "DDG-174",
+   "country": "JP",
+   "status": "active",
+   "homeport": "橫須賀",
+   "fleet": "水上艦隊 第 2 水上戰群 第 8 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "1995-03-16",
+   "builder": "三菱重工",
+   "laid_down": "1992-04-07",
+   "launched": "1993-08-19",
+   "src": "JKI"
+  },
+  {
+   "name": "JS Myōkō",
+   "zh": "妙高號",
+   "pennant": "DDG-175",
+   "country": "JP",
+   "status": "active",
+   "homeport": "舞鶴",
+   "fleet": "水上艦隊 第 3 水上戰群 第 3 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "1996-03-14",
+   "builder": "三菱重工",
+   "laid_down": "1993-04-08",
+   "launched": "1994-10-05",
+   "src": "JMY"
+  },
+  {
+   "name": "JS Chōkai",
+   "zh": "鳥海號",
+   "pennant": "DDG-176",
+   "country": "JP",
+   "status": "active",
+   "homeport": "佐世保",
+   "fleet": "水上艦隊 第 3 水上戰群 第 6 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "1998-03-20",
+   "builder": "IHI",
+   "laid_down": "1995-05-29",
+   "launched": "1996-08-27",
+   "src": "JCH"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "海上自衛隊 2026-03-23 大改編，護衛隊群改為水上戰群。編制為改編當日的狀態。",
+ "variants_note": "沒有分批；2003 年 12 月決定改裝彈道飛彈防禦能力",
+ "combat_note": "沒有實戰，只有攔截試射"
 }

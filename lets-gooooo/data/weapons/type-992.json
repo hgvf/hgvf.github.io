@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-992",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "radar",
  "icon": "radar",
@@ -10,20 +10,90 @@
   "zh": "992Q 型目標指示雷達",
   "en": "Type 992Q"
  },
- "year": null,
- "maker": null,
+ "year": 1952,
+ "maker": "Marconi（992Q 改良）",
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英國海軍的目標指示雷達，轉速快，負責把目標交給射控雷達。",
  "specs": {
   "role": {
    "value": "42 型、21 型、郡級的目標指示雷達",
    "src": "F42"
+  },
+  "band": {
+   "value": "S 波段 2,940–3,060 MHz",
+   "src": "R2"
+  },
+  "detect_range_km": {
+   "value": 55,
+   "src": "R2",
+   "text": "儀表量程 30 浬"
+  },
+  "array_width_m": {
+   "value": 6.4,
+   "src": "R2",
+   "text": "992Q"
+  },
+  "peak_power": {
+   "value": "2 MW",
+   "src": "R2"
+  },
+  "coverage": {
+   "value": "360° 旋轉，每分鐘 30 轉",
+   "src": "R2"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Type 992",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Radartutorial：Type 992",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "radar_type": {
+   "value": "機械旋轉，二維，磁控管",
+   "src": "R2"
   }
  },
- "facts": [],
- "kpi": [],
+ "facts": [
+  [
+   "服役年份",
+   "以研製完成年 1952 為準；首艘裝艦年份未查到",
+   "R2"
+  ],
+  [
+   "992Q",
+   "1970 年前收發機全面換成 Marconi SR1000 衍生設備",
+   "MB"
+  ]
+ ],
+ "kpi": [
+  [
+   "頻段",
+   "S",
+   "3 GHz",
+   "R2"
+  ],
+  [
+   "峰值功率",
+   "2",
+   "MW",
+   "R2"
+  ],
+  [
+   "量程",
+   "55",
+   "km",
+   "R2"
+  ]
+ ],
  "variants": [],
  "mounted_on": [
   {
@@ -42,7 +112,12 @@
    "src": "FCO"
   }
  ],
- "usage": [],
+ "usage": [
+  {
+   "text": "快速更新目標位置並指示武器，也能中程對空對海警戒",
+   "src": "R2"
+  }
+ ],
  "combat": [],
  "aliases": [
   "type-992q"
@@ -62,6 +137,18 @@
    "type": "維基",
    "title": "Wikipedia：County-class destroyer",
    "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "R2": {
+   "type": "公開資料",
+   "title": "Radartutorial：Type 992",
+   "url": "https://www.radartutorial.eu/19.kartei/11.ancient3/en/karte019.en.html"
+  },
+  "MB": {
+   "type": "公開資料",
+   "title": "Marconi Radar History：1948–1984",
+   "url": "https://marconiradarhistory.pbworks.com/w/page/60598736/Marconi%20in%20Radar%201948%20to%201984"
   }
- }
+ },
+ "variants_note": "原型用起司形天線，992Q 改 6.4 m 裂縫陣列並固態化",
+ "combat_note": "所讀來源沒有寫個別戰果"
 }

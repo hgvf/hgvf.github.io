@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hobart",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,25 +10,187 @@
   "zh": "荷巴特級",
   "en": "Hobart class"
  },
- "year": null,
- "maker": null,
+ "year": 2017,
+ "maker": "ASC（主造）、Navantia（設計）",
  "countries": [
   "AU"
  ],
  "count": 3,
- "count_src": "A",
- "summary": null,
- "specs": {},
- "facts": [],
- "kpi": [],
+ "count_src": "HB",
+ "summary": "澳洲防空驅逐艦，由西班牙 F100 設計衍生。",
+ "specs": {
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hobart-class destroyer",
+    "中文維基百科：霍巴特級驅逐艦"
+   ]
+  },
+  "displacement_full_t": {
+   "value": 7000,
+   "src": "HB"
+  },
+  "length_ship_m": {
+   "value": 147.2,
+   "src": "HB"
+  },
+  "beam_m": {
+   "value": 18.6,
+   "src": "HB"
+  },
+  "draft_m": {
+   "value": 5.17,
+   "src": "HB"
+  },
+  "speed_ship_kn": {
+   "value": 28,
+   "src": "HB"
+  },
+  "range_nm": {
+   "value": 5000,
+   "src": "HB",
+   "text": "18 節"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hobart-class destroyer",
+    "中文維基百科：霍巴特級驅逐艦"
+   ]
+  },
+  "crew": {
+   "value": 202,
+   "src": "HB",
+   "text": "艦員 186＋空勤 16；住艙 234"
+  },
+  "vls_cells": {
+   "value": 48,
+   "src": "HB"
+  },
+  "propulsion": {
+   "value": "CODOG：LM2500 17,500 kW ×2＋Caterpillar 柴油機 5,650 kW ×2",
+   "src": "HB"
+  },
+  "power_shp": {
+   "value": 46936,
+   "src": "HB",
+   "text": "燃氣渦輪 35,000 kW 換算"
+  },
+  "radar": {
+   "value": "SPY-1D(V)；SPQ-9B；X 波段導航 ×2",
+   "src": "HB"
+  },
+  "fire_control": {
+   "value": "Mk 99／SPG-62 ×2",
+   "src": "HB"
+  },
+  "sonar_suite": {
+   "value": "Ultra 整合聲納：艦殼與拖曳",
+   "src": "HB"
+  },
+  "ew_suite": {
+   "value": "ES-3701 電子支援；MBS-567A 通訊偵收；Nulka 四聯裝 ×4；SRBOC ×4",
+   "src": "HB"
+  },
+  "armament": {
+   "value": "Mk 41 48 管（SM-2、SM-6、ESSM、戰斧）；NSM 四聯裝 ×2；Mk 45 Mod 4 ×1；Mk 32 雙聯裝魚雷管 ×2（MU90）；25 mm ×2；密集陣 ×1",
+   "src": "HB"
+  },
+  "aviation": {
+   "value": "MH-60R ×1",
+   "src": "HB"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "HB"
+  },
+  "unit_cost": {
+   "value": "3 艘共約 A$91 億，平均每艘約 A$30.3 億",
+   "src": "HB"
+  }
+ },
+ "facts": [
+  [
+   "進度延誤",
+   "2014-06 被列入政府「重點關切」專案",
+   "HB"
+  ]
+ ],
+ "kpi": [
+  [
+   "滿載",
+   "7,000",
+   "t",
+   "HB"
+  ],
+  [
+   "VLS",
+   "48",
+   "管",
+   "HB"
+  ],
+  [
+   "服役中",
+   "3",
+   "艘",
+   "HB"
+  ]
+ ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "艦隊區域防空，可發射戰斧對地攻擊。",
+   "src": "HB"
+  }
+ ],
  "combat": [],
  "sources": {
-  "A": {
+  "HB": {
    "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+   "title": "Wikipedia：Hobart-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Hobart-class_destroyer"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "HMAS Hobart",
+   "zh": "荷巴特號",
+   "pennant": "DDG 39",
+   "country": "AU",
+   "status": "active",
+   "laid_down": "2012-09-06",
+   "launched": "2015-05-23",
+   "commissioned": "2017-09-23",
+   "builder": "Navantia／ASC，奧斯本",
+   "src": "HB"
+  },
+  {
+   "name": "HMAS Brisbane",
+   "zh": "布里斯本號",
+   "pennant": "DDG 41",
+   "country": "AU",
+   "status": "active",
+   "laid_down": "2014-02-03",
+   "launched": "2016-12-15",
+   "commissioned": "2018-10-27",
+   "builder": "Navantia／ASC，奧斯本",
+   "src": "HB"
+  },
+  {
+   "name": "HMAS Sydney",
+   "zh": "雪梨號",
+   "pennant": "DDG 42",
+   "country": "AU",
+   "status": "active",
+   "laid_down": "2015-11-19",
+   "launched": "2018-05-19",
+   "commissioned": "2020-05-18",
+   "builder": "Navantia／ASC，奧斯本",
+   "src": "HB"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "來源沒有寫所屬戰隊。",
+ "variants_note": "沒有分批；規劃中升級最多花 A$51 億",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "defa-552",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "system",
  "category": "gun",
  "icon": "gun",
@@ -10,14 +10,74 @@
   "zh": "DEFA 552 30 mm 機砲",
   "en": "DEFA 552"
  },
- "year": null,
- "maker": null,
+ "year": 1954,
+ "maker": "DEFA",
  "countries": [
   "FR",
   "AR"
  ],
- "summary": null,
- "specs": {},
+ "summary": "法國 30 mm 轉膛機砲，幻象與超級軍旗等戰機使用，外銷很廣。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "WD"
+  },
+  "barrel_calibers": {
+   "value": 46.7,
+   "src": "WD",
+   "text": "砲管 1.4 m 換算"
+  },
+  "range_gun": {
+   "value": 1.5,
+   "text": "有效；最大 4.5（553 型數據）",
+   "src": "ZD"
+  },
+  "rate_of_fire": {
+   "value": 1100,
+   "src": "WD",
+   "text": "1,100–1,500"
+  },
+  "muzzle_velocity_ms": {
+   "value": 765,
+   "src": "WD",
+   "text": "765–815"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DEFA cannon",
+    "中文維基百科：德發轉輪式機炮"
+   ]
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DEFA cannon",
+    "中文維基百科：德發轉輪式機炮"
+   ]
+  },
+  "ready_rounds": {
+   "value": 125,
+   "src": "FSE",
+   "text": "超級軍旗每門；短劍 140"
+  },
+  "weight_t": {
+   "value": 0.08,
+   "src": "WD"
+  },
+  "crew": {
+   "value": 0,
+   "src": "WD",
+   "text": "飛行員操作"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DEFA cannon",
+    "中文維基百科：德發轉輪式機炮"
+   ]
+  }
+ },
  "facts": [],
  "kpi": [
   [
@@ -46,8 +106,21 @@
    "src": "FDG"
   }
  ],
- "usage": [],
- "combat": [],
+ "usage": [
+  {
+   "text": "機載機砲，用於空戰與對地、對艦掃射",
+   "src": "WD"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭",
+   "who": "阿根廷短劍戰機",
+   "result": "以機砲掃射安特里姆、闊劍、箭號等英艦",
+   "src": "FDG"
+  }
+ ],
  "sources": {
   "FSE": {
    "type": "維基",
@@ -58,6 +131,17 @@
    "type": "維基",
    "title": "Wikipedia：IAI Nesher / Dagger",
    "url": "https://en.wikipedia.org/wiki/IAI_Dagger"
+  },
+  "WD": {
+   "type": "維基",
+   "title": "Wikipedia：DEFA cannon",
+   "url": "https://en.wikipedia.org/wiki/DEFA_cannon"
+  },
+  "ZD": {
+   "type": "維基",
+   "title": "中文維基百科：德發轉輪式機炮",
+   "url": "https://zh.wikipedia.org/wiki/德發轉輪式機炮"
   }
- }
+ },
+ "variants_note": "552 之後有 553（83 kg）與 554（85 kg，雙射速）"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "tomahawk",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "lam",
  "icon": "missile",
@@ -11,20 +11,21 @@
   "en": "BGM-109 Tomahawk"
  },
  "year": 1984,
- "maker": "Raytheon",
+ "maker": "Raytheon（原 General Dynamics）",
  "countries": [
   "US",
   "GB"
  ],
- "summary": null,
+ "summary": "美國長程巡弋飛彈，由水面艦與潛艦發射，1991 年起參與歷次對地打擊。",
  "specs": {
   "range": {
    "value": 1600,
    "src": "NT"
   },
   "warhead_kg": {
-   "value": 454,
-   "src": "NT"
+   "value": 340,
+   "src": "DT",
+   "text": "109E／Block III WDU-36/B；早期 450"
   },
   "propulsion": {
    "value": "Williams F415 渦扇 + 固體助推器",
@@ -33,6 +34,49 @@
   "guidance": {
    "value": "INS、TERCOM、DSMAC、GPS",
    "src": "NT"
+  },
+  "speed_mach": {
+   "value": 0.74,
+   "src": "WTH",
+   "text": "約 880 km/h"
+  },
+  "weight_kg": {
+   "value": 1490,
+   "src": "DT",
+   "text": "109C／E 含助推器；不含 1,220"
+  },
+  "length_m": {
+   "value": 6.25,
+   "src": "DT",
+   "text": "含助推器；不含 5.56"
+  },
+  "diameter_cm": {
+   "value": 53.1,
+   "src": "DT"
+  },
+  "warhead_type": {
+   "value": "單一爆破破片；109D 為 166 枚子彈藥",
+   "src": "DT"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tomahawk",
+    "Designation-Systems：BGM-109"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": 30,
+   "src": "WTH",
+   "text": "30–50 m"
+  },
+  "launch_platforms": {
+   "value": "水面艦與潛艦；另有陸基型",
+   "src": "NT"
+  },
+  "unit_cost": {
+   "value": "約 250 萬美元（Block V，FY2026）；外銷約 400 萬（FY2023）",
+   "src": "WTH"
   }
  },
  "facts": [
@@ -295,6 +339,11 @@
    "type": "維基",
    "title": "Wikipedia：Tomahawk missile",
    "url": "https://en.wikipedia.org/wiki/Tomahawk_missile"
+  },
+  "DT": {
+   "type": "公開資料",
+   "title": "Designation-Systems：Raytheon (General Dynamics) AGM/BGM/RGM/UGM-109 Tomahawk",
+   "url": "http://www.designation-systems.net/dusrm/m-109.html"
   }
  }
 }

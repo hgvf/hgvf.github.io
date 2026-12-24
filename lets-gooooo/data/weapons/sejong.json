@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sejong",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,59 +11,142 @@
   "en": "Sejong the Great class (KDX-III)"
  },
  "year": 2008,
- "maker": null,
+ "maker": "現代重工、大宇造船",
  "countries": [
   "KR"
  ],
  "badge": "常被拿來與 Burke 比較，非衍生",
  "count": 4,
- "count_src": "A",
- "summary": null,
+ "count_src": "SJ",
+ "summary": "韓國的神盾驅逐艦，VLS 數量多於柏克級；第二批改為更大艦體並加裝彈道飛彈。",
  "specs": {
+  "displacement_std_t": {
+   "value": 7650,
+   "src": "SJ",
+   "text": "Batch I：7,650；Batch II：8,200"
+  },
   "displacement_full_t": {
    "value": 10000,
-   "src": "WJ"
+   "src": "SJ",
+   "text": "Batch I：10,000；Batch II：12,000"
   },
   "length_ship_m": {
    "value": 166,
-   "src": "WJ"
+   "src": "SJ",
+   "text": "Batch I：166；Batch II：170"
+  },
+  "beam_m": {
+   "value": 21.4,
+   "src": "SJ"
+  },
+  "draft_m": {
+   "value": 6.25,
+   "src": "SJ"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "WJ"
+   "src": "SJ"
   },
-  "vls_cells": {
-   "value": 128,
-   "src": "WJ"
+  "range_nm": {
+   "value": 5500,
+   "src": "SJ"
+  },
+  "endurance_days": {
+   "value": 30,
+   "src": "SJ"
   },
   "crew": {
    "value": 300,
-   "src": "WJ"
+   "src": "SJ"
+  },
+  "vls_cells": {
+   "value": 128,
+   "src": "SJ",
+   "text": "Batch I：Mk 41 80＋K-VLS 48；Batch II：Mk 41 48＋K-VLS 16＋K-VLS II 24＝88"
+  },
+  "propulsion": {
+   "value": "COGAG：LM2500 ×4，雙軸",
+   "src": "SJ"
+  },
+  "power_shp": {
+   "value": 100000,
+   "src": "SJ"
+  },
+  "radar": {
+   "value": "SPY-1D(V)；Sagem 紅外線搜索追蹤",
+   "src": "SJ"
+  },
+  "fire_control": {
+   "value": "SPG-62 照射雷達",
+   "src": "SJ"
+  },
+  "sonar_suite": {
+   "value": "DSQS-21BZ-M 艦艏；SQR-220K 拖曳陣列",
+   "src": "SJ"
+  },
+  "ew_suite": {
+   "value": "LIG Nex1 SLQ-200K Sonata",
+   "src": "SJ"
+  },
+  "armament": {
+   "value": "Batch I：SM-2、紅鯊反潛飛彈、玄武三、K-SAAM、海星反艦飛彈 ×16、Mk 45 Mod 4 ×1、守門員 ×1、RAM ×1、青鯊魚雷。Batch II：加 SM-3、SM-6、L-SAM、玄武四之二，海星改 8 枚，密集陣 ×2",
+   "src": "SJ"
+  },
+  "aviation": {
+   "value": "Super Lynx 或 SH-60 ×2，附機庫",
+   "src": "SJ"
+  },
+  "built_count": {
+   "value": 5,
+   "src": "SJ",
+   "text": "完工 5，計畫 6"
+  },
+  "unit_cost": {
+   "value": "每艘 9.23 億美元",
+   "src": "SJ"
   }
  },
  "facts": [],
  "kpi": [
   [
-   "VLS",
-   "128",
-   "管",
-   "WJ"
-  ],
-  [
    "滿載",
    "10,000",
    "t",
-   "WJ"
+   "SJ"
   ],
   [
-   "艦數",
-   "4+2",
+   "VLS",
+   "128",
+   "管",
+   "SJ"
+  ],
+  [
+   "服役中",
+   "4",
    "艘",
-   "WJ"
+   "SJ"
   ]
  ],
- "variants": [],
- "usage": [],
+ "variants": [
+  {
+   "name": "Batch I",
+   "note": "3 艘，VLS 80＋48 管",
+   "src": "SJ",
+   "year": 2008
+  },
+  {
+   "name": "Batch II",
+   "note": "3 艘，滿載 12,000 噸，VLS 48＋16＋24 管",
+   "src": "SJ",
+   "year": 2024
+  }
+ ],
+ "usage": [
+  {
+   "text": "機動艦隊的防空主力；第二批規劃用 SM-3 與 SM-6 攔截彈道飛彈。",
+   "src": "SJ"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -112,15 +195,104 @@
   ]
  },
  "sources": {
-  "A": {
-   "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
-  },
   "WJ": {
    "type": "維基",
    "title": "Wikipedia：Sejong the Great-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  },
+  "SJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  },
+  "KN": {
+   "type": "維基",
+   "title": "Wikipedia：Republic of Korea Navy",
+   "url": "https://en.wikipedia.org/wiki/Republic_of_Korea_Navy"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "ROKS Sejong the Great",
+   "zh": "世宗大王號",
+   "pennant": "DDG-991",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2008-12-22",
+   "batch": "Batch I",
+   "builder": "現代重工",
+   "launched": "2007-05-25",
+   "src": "SJ",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Yulgok Yi I",
+   "zh": "栗谷李珥號",
+   "pennant": "DDG-992",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2010-08-31",
+   "batch": "Batch I",
+   "builder": "大宇造船",
+   "launched": "2008-11-14",
+   "src": "SJ",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Seoae Ryu Seong-ryong",
+   "zh": "西厓柳成龍號",
+   "pennant": "DDG-993",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2012-08-30",
+   "batch": "Batch I",
+   "builder": "現代重工",
+   "launched": "2011-03-24",
+   "src": "SJ",
+   "fleet": "機動艦隊（第 71–73 機動戰隊之一）",
+   "fleet_src": "KN"
+  },
+  {
+   "name": "ROKS Jeongjo the Great",
+   "zh": "正祖大王號",
+   "pennant": "DDG-995",
+   "country": "KR",
+   "status": "active",
+   "commissioned": "2024-11-27",
+   "batch": "Batch II",
+   "builder": "現代重工",
+   "launched": "2022-07-28",
+   "src": "SJ"
+  },
+  {
+   "name": "ROKS Dasan Jeong Yak-yong",
+   "zh": "茶山丁若鏞號",
+   "pennant": "DDG-996",
+   "country": "KR",
+   "status": "trials",
+   "commissioned": "2026-12-22",
+   "note": "已交艦；表列 2026-12-22 成軍",
+   "batch": "Batch II",
+   "builder": "現代重工",
+   "launched": "2025-09-17",
+   "src": "SJ"
+  },
+  {
+   "name": "ROKS Daeho Kim Jong-seo",
+   "zh": "大虎金宗瑞號",
+   "pennant": "DDG-997",
+   "country": "KR",
+   "status": "building",
+   "note": "已下水，預計 2027 年服役",
+   "batch": "Batch II",
+   "builder": "現代重工",
+   "launched": "2026-09-30",
+   "src": "SJ"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "機動艦隊 2025-02-01 由第七機動戰團擴編。來源只說這 9 艘編入第 71–73 戰隊，沒有逐艦對應；Batch II 的編制未載。",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

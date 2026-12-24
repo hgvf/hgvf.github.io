@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-skua",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T10:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "icon": "missile",
@@ -15,7 +15,7 @@
  "countries": [
   "GB"
  ],
- "summary": null,
+ "summary": "英國輕型空射反艦飛彈，山貓直升機可掛 4 枚，福克蘭與波灣戰爭都有戰果。",
  "specs": {
   "range": {
    "value": 25,
@@ -40,6 +40,45 @@
   "guidance": {
    "value": "半主動雷達",
    "src": "FSK"
+  },
+  "speed_mach": {
+   "value": 0.85,
+   "src": "JK",
+   "text": "英文條目記 Mach 1 以上與高次音速兩說"
+  },
+  "wingspan_m": {
+   "value": 0.72,
+   "src": "FSK"
+  },
+  "warhead_type": {
+   "value": "半穿甲，含 9 kg RDX",
+   "src": "FSK"
+  },
+  "fuze": {
+   "value": "觸發延遲",
+   "src": "FSK"
+  },
+  "propulsion": {
+   "value": "固體助推器＋固體主發動機",
+   "src": "FSK"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Skua",
+    "日文維基百科：シースクア"
+   ]
+  },
+  "launch_platforms": {
+   "value": "山貓直升機；科威特岸基與快艇",
+   "src": "FSK"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Skua",
+    "日文維基百科：シースクア"
+   ]
   }
  },
  "facts": [
@@ -163,8 +202,8 @@
  },
  "sim": {
   "v": [
-   0.8,
-   "unverified"
+   0.85,
+   "JK"
   ],
   "alt": [
    5,
@@ -189,6 +228,12 @@
    "type": "維基",
    "title": "Wikipedia：Sea Skua",
    "url": "https://en.wikipedia.org/wiki/Sea_Skua"
+  },
+  "JK": {
+   "type": "維基",
+   "title": "日文維基百科：シースクア (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/シースクア_(ミサイル)"
   }
- }
+ },
+ "variants_note": "空射為主；科威特另有岸射與快艇發射型"
 }
