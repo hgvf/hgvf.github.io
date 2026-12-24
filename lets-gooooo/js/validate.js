@@ -32,7 +32,7 @@ export function validateWeapon(r, spec, { known } = {}) {
   if (!isObj(r)) { errors.push('不是一個 JSON 物件'); return out(); }
   if (r.schema !== 'lets-weapon/1') errors.push('schema 必須是 "lets-weapon/1"');
   if (!ID.test(r.id || '')) errors.push('id 只能用小寫英數與連字號，例如 "rim-116-ram"');
-  if (spec.reserved_ids?.includes(r.id) || /^(?:vs|sim|comment)-/.test(r.id || '')) errors.push(`id「${r.id}」是保留字`);
+  if (spec.reserved_ids?.includes(r.id) || /^(?:vs|sim|maker|comment)-/.test(r.id || '')) errors.push(`id「${r.id}」是保留字`);
   if (!spec.statuses[r.status]) errors.push('status 必須是 draft 或 verified');
   const cat = spec.categories[r.category];
   if (!cat) { errors.push(`category 不認得「${r.category}」，可用：${Object.keys(spec.categories).join('、')}`); return out(); }
@@ -60,6 +60,14 @@ export function validateWeapon(r, spec, { known } = {}) {
 
   need(str(r.name?.zh) && str(r.name?.en), 'name', '中英文名稱');
   if (!str(r.name?.zh) || !str(r.name?.en)) errors.push('name.zh 與 name.en 都要填');
+  const role = cat.roles?.[r.role];
+  if (r.role != null && !role) errors.push(`role 不認得「${r.role}」，${r.category} 可用：${Object.entries(cat.roles || {}).map(([k, v]) => `${k}（${v.zh}）`).join('、')}`);
+  if (cat.roles) need(!!role, 'role', '用途分類');
+  if (role?.gen) {
+    need(role.gen.includes(r.generation?.value), 'generation', '第幾代');
+    if (r.generation != null && !role.gen.includes(r.generation?.value)) errors.push(`generation.value 只能是 ${role.gen.join('、')}`);
+    else if (r.generation) checkSrc(r.generation.src, 'generation');
+  } else if (r.generation != null) errors.push('generation 只用在戰鬥機');
   need(Number.isInteger(r.year), 'year', '服役年份');
   if (r.year != null && !Number.isInteger(r.year)) errors.push('year 要是整數或 null');
   need(str(r.maker), 'maker', '製造商');

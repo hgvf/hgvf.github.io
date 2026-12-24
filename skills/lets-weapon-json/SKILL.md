@@ -43,6 +43,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
   "revision": "2026-12-24T08:00:00Z",
   "kind": "munition",
   "category": "sam",
+  "role": "point",
   "icon": "missile",
   "name": {"zh": "公羊飛彈", "en": "RIM-116 Rolling Airframe Missile"},
   "aliases": ["ram"],
@@ -66,6 +67,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 （上面的數值只示範格式，不要照抄。）
 
+- `role`：用途分類，**必填**，從下方規格表該分類的 `role` 選一個，照實際用途選（加油機選 `tanker`，不要因為機體是運輸機就選 `transport`）。同類比較只跟同用途的比。
+- `generation`：戰鬥機必填，寫成 `{"value":3,"src":"s1","note":"…"}`；要有來源寫明第幾代，說法不一就寫在 `note`。噴射以前的戰鬥機用 `prop-fighter`，不填世代。
+- `maker`：寫公司正式名稱，多家用「、」分開，改名寫成「舊名（今 新名）」。網站會用它做廠商頁。
 - `status`：全部處理完填 `verified`，還有沒查的填 `draft`。`demo` 只給網站原本的展示資料用。
 - `id`：小寫英數與連字號，發出後不改；改名把舊的加進 `aliases`。個別艦用 `hms-`、`uss-` 前綴。不可用 `settings sidebar customize upgrade downloads add`，也不可用 `vs-`、`sim-`、`comment-` 開頭。
 - `kind` 跟著分類（表內有寫）。`icon`：`missile torp gun ciws vls radar sonar ew engine ship heli jet`。
@@ -104,6 +108,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `ssm` 反艦飛彈（kind: `munition`）
 
+`role` 選一個：`subsonic` 次音速反艦飛彈、`supersonic` 超音速反艦飛彈、`hypersonic` 極音速反艦飛彈、`light` 輕型反艦飛彈
+
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `speed_mach` 速度：數字，Mach
 - `weight_kg` 全重：數字，kg
@@ -120,6 +126,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `sam` 防空飛彈（kind: `munition`）
+
+`role` 選一個：`point` 近程防空飛彈（自衛）、`area` 區域防空飛彈、`bmd` 彈道飛彈防禦攔截彈、`manpads` 肩射防空飛彈
 
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `min_range_km` 最小射程：數字，km
@@ -139,6 +147,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `aam` 空對空飛彈（kind: `munition`）
 
+`role` 選一個：`wvr` 短程空對空飛彈、`bvr` 中長程空對空飛彈
+
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `min_range_km` 最小射程：數字，km
 - `speed_mach` 速度：數字，Mach
@@ -157,6 +167,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `lam` 對地飛彈與巡弋飛彈（kind: `munition`）
 
+`role` 選一個：`cruise` 巡弋飛彈、`agm` 空對地飛彈、`arm` 反輻射飛彈
+
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `speed_mach` 速度：數字，Mach
 - `weight_kg` 全重：數字，kg
@@ -172,6 +184,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `ballistic` 彈道飛彈與火箭（kind: `munition`）
+
+`role` 選一個：`rocket` 多管火箭、`srbm` 短程彈道飛彈、`mrbm` 中程彈道飛彈、`icbm` 洲際彈道飛彈、`slbm` 潛射彈道飛彈
 
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `speed_mach` 速度：數字，Mach
@@ -189,6 +203,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `bomb` 炸彈與導引炸彈（kind: `munition`）
 
+`role` 選一個：`guided` 導引炸彈、`glide` 滑翔炸彈、`unguided` 無導引炸彈、`penetrator` 鑽地彈、`cluster` 集束炸彈
+
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `weight_kg` 全重：數字，kg
 - `length_m` 長度：數字，m
@@ -202,6 +218,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `atgm` 反裝甲飛彈（kind: `munition`）
+
+`role` 選一個：`infantry` 步兵反裝甲飛彈、`vehicle` 車載／直升機反裝甲飛彈
 
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `min_range_km` 最小射程：數字，km
@@ -219,6 +237,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `asw` 魚雷與反潛武器（kind: `munition`）
 
+`role` 選一個：`torpedo-light` 輕型魚雷、`torpedo-heavy` 重型魚雷、`rocket` 反潛火箭、`mortar` 反潛迫砲與深水炸彈
+
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `speed_kn` 速度：數字，節
 - `depth_m` 最大深度：數字，m
@@ -233,6 +253,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `drone` 無人機與遊蕩彈藥（kind: `platform`）
+
+`role` 選一個：`recon` 偵察無人機、`ucav` 攻擊無人機、`loitering` 遊蕩彈藥
 
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `endurance_h` 滯空時間：數字，小時
@@ -251,6 +273,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `gun` 艦砲與火砲（kind: `system`）
 
+`role` 選一個：`naval-large` 大口徑艦砲（100 mm 以上）、`naval-medium` 中口徑艦砲（57–76 mm）、`naval-small` 小口徑艦砲、`aircraft` 機砲、`howitzer` 榴彈砲與野戰砲、`aa` 高射砲
+
 - `caliber_mm` 口徑：數字，mm
 - `barrel_calibers` 倍徑：數字，倍
 - `range_gun` 最大射程：數字，km。註明彈種與仰角
@@ -265,6 +289,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `ciws` 近迫武器（kind: `system`）
 
+`role` 選一個：`gun` 近迫砲、`missile` 近迫飛彈、`laser` 雷射近迫武器
+
 - `caliber_mm` 口徑：數字，mm
 - `range_gun` 最大射程：數字，km。註明彈種與仰角
 - `rate_of_fire` 射速：數字，發/分
@@ -276,6 +302,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `ammo_type` 彈種：文字
 
 ### `radar` 雷達（kind: `system`）
+
+`role` 選一個：`multifunction` 相位陣列多功能雷達、`search` 艦載搜索雷達、`fire-control` 射控雷達、`airborne` 機載雷達、`ground` 地面雷達
 
 - `band` 頻段：文字
 - `detect_range_km` 偵測距離：數字，km。註明目標種類與高度
@@ -289,6 +317,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `sonar` 聲納（kind: `system`）
 
+`role` 選一個：`hull` 艦體聲納、`towed` 拖曳陣列聲納、`dipping` 吊放聲納
+
 - `band` 頻段：文字
 - `detect_range_km` 偵測距離：數字，km。註明目標種類與高度
 - `mode` 工作方式：文字
@@ -297,6 +327,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `role` 用途：文字
 
 ### `ew` 電子作戰與誘餌（kind: `system`）
+
+`role` 選一個：`suite` 電子支援與干擾系統、`esm` 電子支援（偵收）、`jammer` 干擾機、`decoy` 誘餌與干擾絲
 
 - `band` 頻段：文字
 - `mode` 工作方式：文字
@@ -307,6 +339,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `launcher` 發射器（kind: `system`）
 
+`role` 選一個：`vls` 垂直發射系統、`canister` 固定式發射箱、`rail` 旋臂發射架
+
 - `cells` 管數：數字，管
 - `munitions` 可發射彈藥：文字
 - `dimensions` 尺寸：文字
@@ -316,6 +350,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `tube` 魚雷發射管（kind: `system`）
 
+`role` 選一個：`light` 輕型魚雷發射管、`heavy` 重型魚雷發射管
+
 - `diameter_cm` 彈徑：數字，cm
 - `cells` 管數：數字，管
 - `munitions` 可發射彈藥：文字
@@ -323,6 +359,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `weight_kg` 全重：數字，kg
 
 ### `engine` 動力系統（kind: `system`）
+
+`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐、`jet` 噴射發動機、`turboprop` 渦輪螺旋槳發動機
 
 - `power_shp` 軸馬力：數字，shp
 - `weight_t` 重量：數字，t
@@ -332,6 +370,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `engine_type` 引擎種類：文字
 
 ### `ship` 水面艦（kind: `platform`）
+
+`role` 選一個：`cruiser` 巡洋艦、`destroyer` 驅逐艦、`frigate` 巡防艦、`corvette` 巡邏艦與護衛艇、`fast-attack` 飛彈快艇、`battleship` 戰艦、`amphibious` 兩棲艦、`auxiliary` 輔助艦、`mine` 水雷作戰艦
 
 - `displacement_std_t` 標準排水量：數字，t
 - `displacement_full_t` 滿載排水量：數字，t
@@ -356,6 +396,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `carrier` 航空母艦（kind: `platform`）
 
+`role` 選一個：`catobar` 彈射起降航艦、`stobar` 滑躍起飛攔阻降落航艦、`stovl` 短場起飛垂直降落航艦、`helicopter` 直升機航艦
+
 - `displacement_std_t` 標準排水量：數字，t
 - `displacement_full_t` 滿載排水量：數字，t
 - `length_ship_m` 艦長：數字，m
@@ -379,6 +421,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `sub` 潛艦（kind: `platform`）
 
+`role` 選一個：`ssn` 核動力攻擊潛艦、`ssbn` 彈道飛彈潛艦、`ssgn` 巡弋飛彈潛艦、`ssk` 柴電潛艦
+
 - `displacement_sub_t` 水下排水量：數字，t
 - `length_ship_m` 艦長：數字，m
 - `beam_m` 艦寬：數字，m
@@ -395,6 +439,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `aircraft` 定翼機（kind: `platform`）
+
+`role` 選一個：`fighter` 戰鬥機（另填 `generation`：1、2、3、4、4.5、5、6）、`prop-fighter` 螺旋槳戰鬥機、`attack` 攻擊機、`bomber` 轟炸機、`tanker` 空中加油機、`patrol` 海上巡邏／反潛機、`aew` 空中預警機、`ew` 電子作戰機、`recon` 偵察機、`transport` 運輸機、`bizjet` 商務噴射機（軍用改裝）、`trainer` 教練機
 
 - `first_flight` 首飛：文字
 - `retired` 除役：文字
@@ -420,6 +466,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `heli` 直升機（kind: `platform`）
 
+`role` 選一個：`maritime` 海上／反潛直升機、`attack` 攻擊直升機、`utility` 通用直升機、`transport` 運輸直升機
+
 - `first_flight` 首飛：文字
 - `retired` 除役：文字
 - `max_speed_kmh` 最大速度：數字，km/h
@@ -440,6 +488,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `vehicle` 裝甲車與戰車（kind: `platform`）
+
+`role` 選一個：`mbt` 主力戰車、`ifv` 步兵戰鬥車、`apc` 裝甲運兵車、`spg` 自走砲、`mlrs` 多管火箭車、`spaa` 自走防空車
 
 - `weight_t` 重量：數字，t
 - `length_m` 長度：數字，m

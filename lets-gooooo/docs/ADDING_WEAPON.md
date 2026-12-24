@@ -26,6 +26,26 @@ node lets-gooooo/tools/lets.mjs spec ship single   # 單一艘艦要查什麼
 node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 ```
 
+## 分類要選到「用途」
+
+同類比較、性能 PR 與排行只跟**同用途**的比，所以每一筆都要填 `role`（加油機、海上巡邏／反潛機、驅逐艦、區域防空飛彈…）。戰鬥機還要填 `generation`（第幾代）並附出處，不同世代不會排在一起。
+
+可選的用途寫在 `data/spec/weapon-spec.json` 每個分類的 `roles`，也可以用 `lets.mjs spec aircraft` 查。清單裡沒有的，加一行 `"代號": {"zh": "名稱"}` 再跑 `build`；要分世代的加 `"gen": [1, 2, …]`。
+
+## 廠商
+
+網站會從 `maker` 與 `suppliers` 認出公司，做成可以點的廠商頁，列出那家的全部武器。公司表在 `data/spec/makers.json`：
+
+| 欄位 | 內容 |
+|---|---|
+| `en`、`zh`、`country` | 名稱與國家 |
+| `aliases` | 資料裡可能出現的其他寫法 |
+| `into` | 現在屬於哪一家（填那家的代號） |
+| `about`、`url`、`url_title` | 一句介紹與出處 |
+| `products` | 還沒收錄、但要列出來的主要產品：`zh`、`en`、`category`、`role` |
+
+表上沒有的公司也會有廠商頁，只是沒有介紹；`validate` 會提醒。武器收錄後，同名的 `products` 會自動不再列為「尚未收錄」。
+
 ## 艦級要附逐艦名冊
 
 艦級的 `ships` 要列出每個使用國的每一艘：艦名、舷號、狀態、所屬艦隊、母港、服役與除役日期。編制只寫來源載明的，查不到就留空。欄位與範例在 `skills/lets-weapon-json/SKILL.md` 的「艦艇：逐艦名冊與單艦」。

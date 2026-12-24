@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateWeapon, validateBattle, splitBundle, weaponFields } from '../js/validate.js';
+import { makerIndex } from '../js/classify.js';
 import { battleSummary } from '../js/store.js';
 import { extendSchedule, twDay } from '../js/daily.js';
 
@@ -45,6 +46,8 @@ function validateAll(files, quiet) {
 /** mounted_on / fired_by on the part and loadout on the carrier should agree. */
 function links(W) {
   const m = Object.fromEntries(W.map(w => [w.id, w])), has = (r, k, id) => (r[k] || []).some(x => x.id === id);
+  const ix = makerIndex(read(P('data/spec/makers.json')).makers), unk = W.filter(w => w.maker && !ix.ids(w.maker).length);
+  if (unk.length) console.log(`    提醒：製造商不在 data/spec/makers.json，廠商頁只會有名字：${unk.map(w => `${w.id}「${w.maker}」`).join('、')}`);
   let n = 0; const say = t => { if (n++ < 40) console.log('    提醒：' + t); };
   for (const w of W) {
     for (const x of w.loadout || []) if (m[x.id] && !has(m[x.id], 'mounted_on', w.id) && !has(m[x.id], 'fired_by', w.id)) say(`${w.id} 搭載 ${x.id}，但 ${x.id} 沒有寫回來（mounted_on 或 fired_by）`);
@@ -71,10 +74,11 @@ function build() {
   skillTables();
   console.log(`已更新 data/generated：武器 ${W.length}、戰例 ${B.length}、圖檔 ${Object.keys(files).length}`);
 }
+const roles = c => Object.entries(c.roles || {}).map(([k, v]) => `\`${k}\` ${v.zh}${v.gen ? `（另填 \`generation\`：${v.gen.join('、')}）` : ''}`).join('、');
 /** Keeps the spec tables inside the skill in step with weapon-spec.json. */
 function skillTables() {
   const f = P('../skills/lets-weapon-json/SKILL.md'); if (!fs.existsSync(f)) return;
-  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n${weaponFields(SPEC, k).map(x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`).join('\n')}`).join('\n\n');
+  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n\`role\` 選一個：${roles(c)}\n\n${weaponFields(SPEC, k).map(x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`).join('\n')}`).join('\n\n');
   const s = fs.readFileSync(f, 'utf8');
   fs.writeFileSync(f, s.replace(/(<!-- SPEC:BEGIN[^\n]*-->)[\s\S]*(<!-- SPEC:END -->)/, (_, a, b) => `${a}\n\n${t}\n\n${b}`));
 }
@@ -118,7 +122,7 @@ else if (cmd === 'import') {
 else if (cmd === 'pull') await pull();
 else if (cmd === 'spec') {
   const c = SPEC.categories[args[0]]; if (!c) { console.log(Object.entries(SPEC.categories).map(([k, v]) => `${k}\t${v.zh}`).join('\n')); process.exit(args[0] ? 1 : 0); }
-  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); weaponFields(SPEC, args[0], args[1] === 'single').forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
+  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); console.log(`- role\t用途分類\t擇一\t${roles(c).replaceAll('`', '')}`); weaponFields(SPEC, args[0], args[1] === 'single').forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
   console.log('共通：'); for (const k in SPEC.common) console.log(`- ${k}\t${SPEC.common[k]}`);
 } else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
 else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 8).map(l => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(2); }

@@ -1,4 +1,5 @@
 // portal.js — front page: one battle, one weapon and one 戰役地圖集 entry a day, face down until turned over.
+import { typeLabel } from './classify.js';
 import { getJSON, loadBattleIndex, loadWeapons, spec as loadSpec, esc, country, ROOT } from './store.js';
 import { artReady, artTag, artFile } from './art.js';
 import { twDay, addDays, pick } from './daily.js';
@@ -21,8 +22,8 @@ try {
   const face = {
     battle(id) { const b = battles[id]; if (!b) return null; const y = +day.slice(0, 4) - +b.date.slice(0, 4); return { href: `replay/battle.html?id=${id}`, go: '播放', title: b.title.zh, sub: `${b.date_label} · ${b.war.zh}`, pic: artTag(`battles/${id}/cover`, b.title.zh) || artTag(`battles/${id}/hit`, b.title.zh) || `<img src="${artFile('icon') || 'art/icon.svg'}" alt="">`, badge: b.date.slice(5) === day.slice(5) ? `${y} 週年` : '', body: `<div class="vs">${Object.values(b.sides).map(s => `<span>${s.countries.map(c => flag(c, 13)).join('')} ${esc(s.zh)}</span>`).join('<i>對</i>')}</div><p>${esc(b.result)}</p>${kpi(b.tiles.slice(0, 3).map(t => [t.value, t.label.split(' ')[0]]))}` }; },
     weapon(id) {
-      const r = weapons[id]; if (!r) return null; const c = S.categories[r.category], k = (r.kpi || []).slice(0, 3).map(h => [`${h[1]}${h[2] ? ' ' + h[2] : ''}`, h[0]]);
-      return { href: `weapons/index.html#${id}`, go: '看規格', title: r.name.zh, sub: `${r.name.en} · ${c.zh}`, pic: artTag(`weapons/${id}`, r.name.zh) || glyph(r.category), body: `<div class="vs">${(r.countries || []).slice(0, 6).map(x => flag(x, 15)).join('')}${r.countries?.length > 6 ? `<i>+${r.countries.length - 6}</i>` : ''}</div>${r.summary ? `<p>${esc(r.summary)}</p>` : ''}${kpi(k)}` };
+      const r = weapons[id]; if (!r) return null; const k = (r.kpi || []).slice(0, 3).map(h => [`${h[1]}${h[2] ? ' ' + h[2] : ''}`, h[0]]);
+      return { href: `weapons/index.html#${id}`, go: '看規格', title: r.name.zh, sub: `${r.name.en} · ${typeLabel(r, S)}`, pic: artTag(`weapons/${id}`, r.name.zh) || glyph(r.category), body: `<div class="vs">${(r.countries || []).slice(0, 6).map(x => flag(x, 15)).join('')}${r.countries?.length > 6 ? `<i>+${r.countries.length - 6}</i>` : ''}</div>${r.summary ? `<p>${esc(r.summary)}</p>` : ''}${kpi(k)}` };
     },
     atlas(id) { const b = atlas[id]; return b && { href: `../war-atlas/index.html#${id}`, go: '開地圖', title: b.title, sub: b.date?.label || '', pic: `<div class="pinpic"><svg viewBox="0 0 200 100" preserveAspectRatio="xMidYMid slice">${worldBits(b)}</svg></div>`, body: `<div class="vs">${b.sides.map(s => `<span style="color:${/^#[0-9a-f]{3,8}$/i.test(s.color) ? s.color : 'inherit'}">${esc(s.name)}</span>`).join('<i>對</i>')}</div><p>${esc((b.summary || '').slice(0, 96))}…</p>` }; },
   };

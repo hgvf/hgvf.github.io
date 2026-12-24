@@ -11,6 +11,20 @@
    "kind": "munition",
    "icon": "missile",
    "group": "strike",
+   "roles": {
+    "subsonic": {
+     "zh": "次音速反艦飛彈"
+    },
+    "supersonic": {
+     "zh": "超音速反艦飛彈"
+    },
+    "hypersonic": {
+     "zh": "極音速反艦飛彈"
+    },
+    "light": {
+     "zh": "輕型反艦飛彈"
+    }
+   },
    "fields": [
     "range",
     "speed_mach",
@@ -33,6 +47,20 @@
    "kind": "munition",
    "icon": "missile",
    "group": "sam",
+   "roles": {
+    "point": {
+     "zh": "近程防空飛彈（自衛）"
+    },
+    "area": {
+     "zh": "區域防空飛彈"
+    },
+    "bmd": {
+     "zh": "彈道飛彈防禦攔截彈"
+    },
+    "manpads": {
+     "zh": "肩射防空飛彈"
+    }
+   },
    "fields": [
     "range",
     "min_range_km",
@@ -56,6 +84,14 @@
    "kind": "munition",
    "icon": "missile",
    "group": "aam",
+   "roles": {
+    "wvr": {
+     "zh": "短程空對空飛彈"
+    },
+    "bvr": {
+     "zh": "中長程空對空飛彈"
+    }
+   },
    "fields": [
     "range",
     "min_range_km",
@@ -79,6 +115,17 @@
    "kind": "munition",
    "icon": "missile",
    "group": "strike",
+   "roles": {
+    "cruise": {
+     "zh": "巡弋飛彈"
+    },
+    "agm": {
+     "zh": "空對地飛彈"
+    },
+    "arm": {
+     "zh": "反輻射飛彈"
+    }
+   },
    "fields": [
     "range",
     "speed_mach",
@@ -100,6 +147,23 @@
    "kind": "munition",
    "icon": "missile",
    "group": "ballistic",
+   "roles": {
+    "rocket": {
+     "zh": "多管火箭"
+    },
+    "srbm": {
+     "zh": "短程彈道飛彈"
+    },
+    "mrbm": {
+     "zh": "中程彈道飛彈"
+    },
+    "icbm": {
+     "zh": "洲際彈道飛彈"
+    },
+    "slbm": {
+     "zh": "潛射彈道飛彈"
+    }
+   },
    "fields": [
     "range",
     "speed_mach",
@@ -121,6 +185,23 @@
    "kind": "munition",
    "icon": "missile",
    "group": "bomb",
+   "roles": {
+    "guided": {
+     "zh": "導引炸彈"
+    },
+    "glide": {
+     "zh": "滑翔炸彈"
+    },
+    "unguided": {
+     "zh": "無導引炸彈"
+    },
+    "penetrator": {
+     "zh": "鑽地彈"
+    },
+    "cluster": {
+     "zh": "集束炸彈"
+    }
+   },
    "fields": [
     "range",
     "weight_kg",
@@ -140,6 +221,14 @@
    "kind": "munition",
    "icon": "missile",
    "group": "atgm",
+   "roles": {
+    "infantry": {
+     "zh": "步兵反裝甲飛彈"
+    },
+    "vehicle": {
+     "zh": "車載／直升機反裝甲飛彈"
+    }
+   },
    "fields": [
     "range",
     "min_range_km",
@@ -161,6 +250,20 @@
    "kind": "munition",
    "icon": "torp",
    "group": "asw",
+   "roles": {
+    "torpedo-light": {
+     "zh": "輕型魚雷"
+    },
+    "torpedo-heavy": {
+     "zh": "重型魚雷"
+    },
+    "rocket": {
+     "zh": "反潛火箭"
+    },
+    "mortar": {
+     "zh": "反潛迫砲與深水炸彈"
+    }
+   },
    "fields": [
     "range",
     "speed_kn",
@@ -181,6 +284,17 @@
    "kind": "platform",
    "icon": "jet",
    "group": "drone",
+   "roles": {
+    "recon": {
+     "zh": "偵察無人機"
+    },
+    "ucav": {
+     "zh": "攻擊無人機"
+    },
+    "loitering": {
+     "zh": "遊蕩彈藥"
+    }
+   },
    "fields": [
     "range",
     "endurance_h",
@@ -203,6 +317,26 @@
    "kind": "system",
    "icon": "gun",
    "group": "gun",
+   "roles": {
+    "naval-large": {
+     "zh": "大口徑艦砲（100 mm 以上）"
+    },
+    "naval-medium": {
+     "zh": "中口徑艦砲（57–76 mm）"
+    },
+    "naval-small": {
+     "zh": "小口徑艦砲"
+    },
+    "aircraft": {
+     "zh": "機砲"
+    },
+    "howitzer": {
+     "zh": "榴彈砲與野戰砲"
+    },
+    "aa": {
+     "zh": "高射砲"
+    }
+   },
    "fields": [
     "caliber_mm",
     "barrel_calibers",
@@ -222,6 +356,17 @@
    "kind": "system",
    "icon": "ciws",
    "group": "ciws",
+   "roles": {
+    "gun": {
+     "zh": "近迫砲"
+    },
+    "missile": {
+     "zh": "近迫飛彈"
+    },
+    "laser": {
+     "zh": "雷射近迫武器"
+    }
+   },
    "fields": [
     "caliber_mm",
     "range_gun",
@@ -239,6 +384,23 @@
    "kind": "system",
    "icon": "radar",
    "group": "radar",
+   "roles": {
+    "multifunction": {
+     "zh": "相位陣列多功能雷達"
+    },
+    "search": {
+     "zh": "艦載搜索雷達"
+    },
+    "fire-control": {
+     "zh": "射控雷達"
+    },
+    "airborne": {
+     "zh": "機載雷達"
+    },
+    "ground": {
+     "zh": "地面雷達"
+    }
+   },
    "fields": [
     "band",
     "detect_range_km",
@@ -257,6 +419,17 @@
    "kind": "system",
    "icon": "sonar",
    "group": "sonar",
+   "roles": {
+    "hull": {
+     "zh": "艦體聲納"
+    },
+    "towed": {
+     "zh": "拖曳陣列聲納"
+    },
+    "dipping": {
+     "zh": "吊放聲納"
+    }
+   },
    "fields": [
     "band",
     "detect_range_km",
@@ -271,6 +444,20 @@
    "kind": "system",
    "icon": "ew",
    "group": "ew",
+   "roles": {
+    "suite": {
+     "zh": "電子支援與干擾系統"
+    },
+    "esm": {
+     "zh": "電子支援（偵收）"
+    },
+    "jammer": {
+     "zh": "干擾機"
+    },
+    "decoy": {
+     "zh": "誘餌與干擾絲"
+    }
+   },
    "fields": [
     "band",
     "mode",
@@ -285,6 +472,17 @@
    "kind": "system",
    "icon": "vls",
    "group": "launcher",
+   "roles": {
+    "vls": {
+     "zh": "垂直發射系統"
+    },
+    "canister": {
+     "zh": "固定式發射箱"
+    },
+    "rail": {
+     "zh": "旋臂發射架"
+    }
+   },
    "fields": [
     "cells",
     "munitions",
@@ -299,6 +497,14 @@
    "kind": "system",
    "icon": "torp",
    "group": "tube",
+   "roles": {
+    "light": {
+     "zh": "輕型魚雷發射管"
+    },
+    "heavy": {
+     "zh": "重型魚雷發射管"
+    }
+   },
    "fields": [
     "diameter_cm",
     "cells",
@@ -312,6 +518,23 @@
    "kind": "system",
    "icon": "engine",
    "group": "engine",
+   "roles": {
+    "gas-turbine": {
+     "zh": "艦用燃氣渦輪"
+    },
+    "diesel": {
+     "zh": "柴油機"
+    },
+    "nuclear": {
+     "zh": "核反應爐"
+    },
+    "jet": {
+     "zh": "噴射發動機"
+    },
+    "turboprop": {
+     "zh": "渦輪螺旋槳發動機"
+    }
+   },
    "fields": [
     "power_shp",
     "weight_t",
@@ -326,6 +549,36 @@
    "kind": "platform",
    "icon": "ship",
    "group": "ship",
+   "roster": true,
+   "roles": {
+    "cruiser": {
+     "zh": "巡洋艦"
+    },
+    "destroyer": {
+     "zh": "驅逐艦"
+    },
+    "frigate": {
+     "zh": "巡防艦"
+    },
+    "corvette": {
+     "zh": "巡邏艦與護衛艇"
+    },
+    "fast-attack": {
+     "zh": "飛彈快艇"
+    },
+    "battleship": {
+     "zh": "戰艦"
+    },
+    "amphibious": {
+     "zh": "兩棲艦"
+    },
+    "auxiliary": {
+     "zh": "輔助艦"
+    },
+    "mine": {
+     "zh": "水雷作戰艦"
+    }
+   },
    "fields": [
     "displacement_std_t",
     "displacement_full_t",
@@ -348,7 +601,6 @@
     "built_count",
     "unit_cost"
    ],
-   "roster": true,
    "single_add": [
     "namesake",
     "pennant",
@@ -370,6 +622,21 @@
    "kind": "platform",
    "icon": "ship",
    "group": "carrier",
+   "roster": true,
+   "roles": {
+    "catobar": {
+     "zh": "彈射起降航艦"
+    },
+    "stobar": {
+     "zh": "滑躍起飛攔阻降落航艦"
+    },
+    "stovl": {
+     "zh": "短場起飛垂直降落航艦"
+    },
+    "helicopter": {
+     "zh": "直升機航艦"
+    }
+   },
    "fields": [
     "displacement_std_t",
     "displacement_full_t",
@@ -392,7 +659,6 @@
     "built_count",
     "unit_cost"
    ],
-   "roster": true,
    "single_add": [
     "namesake",
     "pennant",
@@ -414,6 +680,21 @@
    "kind": "platform",
    "icon": "ship",
    "group": "sub",
+   "roster": true,
+   "roles": {
+    "ssn": {
+     "zh": "核動力攻擊潛艦"
+    },
+    "ssbn": {
+     "zh": "彈道飛彈潛艦"
+    },
+    "ssgn": {
+     "zh": "巡弋飛彈潛艦"
+    },
+    "ssk": {
+     "zh": "柴電潛艦"
+    }
+   },
    "fields": [
     "displacement_sub_t",
     "length_ship_m",
@@ -430,7 +711,6 @@
     "built_count",
     "unit_cost"
    ],
-   "roster": true,
    "single_add": [
     "namesake",
     "pennant",
@@ -452,6 +732,53 @@
    "kind": "platform",
    "icon": "jet",
    "group": "aircraft",
+   "roles": {
+    "fighter": {
+     "zh": "戰鬥機",
+     "gen": [
+      1,
+      2,
+      3,
+      4,
+      4.5,
+      5,
+      6
+     ]
+    },
+    "prop-fighter": {
+     "zh": "螺旋槳戰鬥機"
+    },
+    "attack": {
+     "zh": "攻擊機"
+    },
+    "bomber": {
+     "zh": "轟炸機"
+    },
+    "tanker": {
+     "zh": "空中加油機"
+    },
+    "patrol": {
+     "zh": "海上巡邏／反潛機"
+    },
+    "aew": {
+     "zh": "空中預警機"
+    },
+    "ew": {
+     "zh": "電子作戰機"
+    },
+    "recon": {
+     "zh": "偵察機"
+    },
+    "transport": {
+     "zh": "運輸機"
+    },
+    "bizjet": {
+     "zh": "商務噴射機（軍用改裝）"
+    },
+    "trainer": {
+     "zh": "教練機"
+    }
+   },
    "fields": [
     "first_flight",
     "retired",
@@ -481,6 +808,20 @@
    "kind": "platform",
    "icon": "heli",
    "group": "heli",
+   "roles": {
+    "maritime": {
+     "zh": "海上／反潛直升機"
+    },
+    "attack": {
+     "zh": "攻擊直升機"
+    },
+    "utility": {
+     "zh": "通用直升機"
+    },
+    "transport": {
+     "zh": "運輸直升機"
+    }
+   },
    "fields": [
     "first_flight",
     "retired",
@@ -507,6 +848,26 @@
    "kind": "platform",
    "icon": "gun",
    "group": "vehicle",
+   "roles": {
+    "mbt": {
+     "zh": "主力戰車"
+    },
+    "ifv": {
+     "zh": "步兵戰鬥車"
+    },
+    "apc": {
+     "zh": "裝甲運兵車"
+    },
+    "spg": {
+     "zh": "自走砲"
+    },
+    "mlrs": {
+     "zh": "多管火箭車"
+    },
+    "spaa": {
+     "zh": "自走防空車"
+    }
+   },
    "fields": [
     "weight_t",
     "length_m",
@@ -1076,6 +1437,8 @@
  "common": {
   "name.zh": "中文名稱（台灣用語）",
   "name.en": "原文或英文名稱與型號",
+  "role": "用途分類：一律照「實際用途」從該分類的 roles 選一個，同類比較只跟同用途的比",
+  "generation（戰鬥機必填）": "第幾代：{\"value\":3,\"src\":\"…\"}，要有來源寫明；教科書說法不一就寫進 note",
   "year": "服役或首次部署年份",
   "maker": "製造商",
   "countries": "使用國 ISO 兩碼，研製國放第一個",

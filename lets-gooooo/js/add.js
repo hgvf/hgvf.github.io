@@ -8,14 +8,15 @@ const SITE = 'https://hgvf.github.io/lets-gooooo/';
 const CSS = new URL('../css/add.css', import.meta.url).href;
 let auth = { user: null, isAdmin: false }, spec, dlg, tab, kind, focus = null, ready = null;
 
-export function weaponPrompt(spec, category, name, rec) {
+export function weaponPrompt(spec, category, name, rec, role) {
   const c = spec.categories[category];
   const miss = rec ? validateWeapon(rec, spec).missing : null;
   return `請幫「Let's gooooo 武器資料庫」${rec ? `補齊「${rec.name.zh}（${rec.name.en}）」` : `新增一筆：${name || '〔填武器名稱與型號〕'}`}。
 先讀規格書並照做：${RAW}lets-weapon-json/SKILL.md
 （如果你能存取 repo hgvf/hgvf.github.io，改用 skills/lets-gooooo/SKILL.md 的流程直接寫檔。）
 
-分類：${category}（${c.zh}）${rec ? `，id 沿用 "${rec.id}"，原始資料在 ${SITE}data/weapons/${rec.id}.json` : ''}
+分類：${category}（${c.zh}）${role ? `，role 用 "${role}"（${c.roles[role].zh}）` : ''}${rec ? `，id 沿用 "${rec.id}"，原始資料在 ${SITE}data/weapons/${rec.id}.json` : ''}
+role 必填，照實際用途選一個：${Object.entries(c.roles || {}).map(([k, v]) => `${k}＝${v.zh}`).join('、')}。${Object.values(c.roles || {}).some(v => v.gen) ? '戰鬥機另外要填 generation（第幾代）與出處。' : ''}
 必須找齊的規格（每一項都要有數值＋出處；真的查不到就填 null 並列出至少 2 個查過的地方，不可以省略或猜）：
 ${weaponFields(spec, category, rec?.single).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
 出處規則：可用 ${spec.source_policy.allowed.join('、')}。不可用 ${[...new Set(Object.values(spec.source_policy.banned))].join('、')}；${[...new Set(Object.values(spec.source_policy.reference_only))].join('、')} 只能參考，不能當出處。
@@ -48,7 +49,11 @@ function draw() {
 }
 function prompt_() {
   const n = $('#ga-name')?.value.trim();
-  $('#ga-prompt').value = kind === 'weapons' ? weaponPrompt(spec, focus?.category || $('#ga-cat').value, n, focus) : battlePrompt(n);
+  $('#ga-prompt').value = kind === 'weapons' ? weaponPrompt(spec, focus?.category || $('#ga-cat').value, n, focus, focus?.role || $('#ga-role')?.value) : battlePrompt(n);
+}
+function roles(v = '') {
+  const s = $('#ga-role'); if (!s) return;
+  s.innerHTML = '<option value="">讓 agent 判斷</option>' + Object.entries(spec.categories[$('#ga-cat').value].roles || {}).map(([k, x]) => `<option value="${k}">${esc(x.zh)}</option>`).join(''); s.value = v;
 }
 function login() {
   $('#ga-auth').innerHTML = auth.isAdmin ? `<span>已登入，可以儲存</span>` : auth.user
@@ -101,15 +106,16 @@ export async function openAdd(k, { record = null, preset = null, start = 'agent'
   dlg.innerHTML = `<div class="ga-in"><header><h3>${record ? '補齊 ' + esc(record.name.zh) : '新增' + what}</h3><button type="button" class="ga-x" data-act="close" aria-label="關閉">✕</button></header>
   <div class="ga-tabs" role="tablist"><button type="button" role="tab" data-tab="agent">1 請 agent 找資料</button><button type="button" role="tab" data-tab="paste">2 貼上 JSON</button></div>
   <div id="ga-agent"><div class="ga-row">${record ? '' : `<label>名稱<input id="ga-name" placeholder="${k === 'weapons' ? 'RIM-116 RAM' : '貝爾格拉諾將軍號擊沉 1982-05-02'}"></label>`}
-   ${k === 'weapons' && !record ? `<label>分類<select id="ga-cat">${Object.entries(spec.categories).map(([i, c]) => `<option value="${i}">${c.zh}</option>`).join('')}</select></label>` : ''}</div>
+   ${k === 'weapons' && !record ? `<label>分類<select id="ga-cat">${Object.entries(spec.categories).map(([i, c]) => `<option value="${i}">${c.zh}</option>`).join('')}</select></label><label>用途<select id="ga-role"></select></label>` : ''}</div>
    <textarea id="ga-prompt" readonly rows="14" aria-label="給 agent 的指令"></textarea>
    <footer><button type="button" class="ga-b pri" data-act="copy">複製指令</button><span>貼給任何能上網的 agent，再把它給的 JSON 貼到第 2 步</span></footer></div>
   <div id="ga-paste"><textarea id="ga-json" rows="10" placeholder='{"schema":"lets-${k === 'weapons' ? 'weapon' : 'battle'}/1", …}' aria-label="貼上 JSON"></textarea><div id="ga-out" aria-live="polite"></div>
    <footer><button type="button" class="ga-b" data-act="check">檢查</button><button type="button" class="ga-b" data-act="preview" hidden>預覽</button><button type="button" class="ga-b" data-act="download" hidden>下載</button><button type="button" class="ga-b pri" data-act="save" disabled>儲存</button><span id="ga-auth"></span></footer></div></div>`;
   document.body.append(dlg); dlg.addEventListener('click', act);
-  $('#ga-agent').addEventListener('input', e => { if (e.target.id !== 'ga-prompt') prompt_(); });
+  $('#ga-agent').addEventListener('input', e => { if (e.target.id === 'ga-cat') roles(); if (e.target.id !== 'ga-prompt') prompt_(); });
   let h; $('#ga-json').addEventListener('input', () => { clearTimeout(h); h = setTimeout(check, 350); });
-  if (preset) { $('#ga-name').value = `${preset.zh}（${preset.en}）${preset.date ? '，' + preset.date : ''}，id 用 ${preset.id}`; if (preset.category) $('#ga-cat').value = preset.category; }
+  if (preset) { if (preset.zh) $('#ga-name').value = `${preset.zh}（${preset.en}）${preset.date ? '，' + preset.date : ''}${preset.id ? `，id 用 ${preset.id}` : ''}`; if (preset.category) $('#ga-cat').value = preset.category; }
+  roles(preset?.role);
   draw(); prompt_(); login(); dlg.showModal();
   remote().then(r => r?.onAuth(a => { auth = a; if (dlg.open) login(); }));
 }

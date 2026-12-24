@@ -1,11 +1,12 @@
 // sheet.js — the full record under the picture: grouped 規格表 (every required field, sourced, not
 // found, or still missing) and the ship-by-ship 逐艦名冊. Reads the raw records, not the compact tables.
 import { weaponFields } from '../js/validate.js';
+import { typeLabel } from '../js/classify.js';
 
 const COLS = [['pennant', '舷號'], ['fleet', '所屬部隊'], ['homeport', '母港'], ['commissioned', '服役'], ['decommissioned', '除役'], ['note', '結局與備註'], ['batch', '批次'], ['builder', '建造'], ['ordered', '下訂'], ['laid_down', '動工'], ['launched', '下水']];
 const TONE = { active: 'ok', trials: 'wip', building: 'wip', ordered: 'wip', planned: 'wip', reserve: 'old', decommissioned: 'old', scrapped: 'old', target: 'old', cancelled: 'old', transferred: 'mv', museum: 'mv', sunk: 'hit', lost: 'hit' };
 
-export function createSheet(root, { map, spec, esc, tag, flag, country }) {
+export function createSheet(root, { map, spec, esc, tag, flag, country, mkHtml }) {
   let rec = null, cc = '', st = '';
   const n = v => typeof v === 'number' ? v.toLocaleString('en-US') : v;
   // a source key belongs to the record it is written in
@@ -25,7 +26,7 @@ export function createSheet(root, { map, spec, esc, tag, flag, country }) {
     const used = new Set(), blocks = spec.sheet.map(([t, keys]) => [t, keys.filter(k => by[k] && !used.has(k) && used.add(k))]);
     blocks.push(['其他', Object.keys(by).filter(k => !used.has(k))]);
     const facts = (r.facts || []).map(f => `<div><dt>${esc(f[0])}</dt><dd>${esc(f[1])}${src(r, f[2])}</dd></div>`).join('');
-    const head = [['艦種／分類', spec.categories[r.category].zh], ['建造／製造', r.maker], ['使用國', (r.countries || []).map(country).join('、')]].filter(x => x[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${esc(b)}</dd></div>`).join('');
+    const head = [['分類', esc(typeLabel(r, spec)) + (r.generation?.src ? src(r, r.generation.src) + (r.generation.note ? `<small>${esc(r.generation.note)}</small>` : '') : '')], ['建造／製造', r.maker && mkHtml(r.maker)], ['使用國', esc((r.countries || []).map(country).join('、'))]].filter(x => x[1]).map(([a, b]) => `<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
     return `<section class="box glass sheet"><h2>規格表</h2><div class="sgrid">` +
       `<div class="sg"><h3>基本</h3><dl>${head}</dl></div>` +
       blocks.filter(b => b[1].length).map(([t, ks]) => `<div class="sg"><h3>${t}</h3><dl>${ks.map(k => `<div><dt>${esc(by[k].label)}</dt>${cell(r, by[k])}</div>`).join('')}</dl></div>`).join('') +

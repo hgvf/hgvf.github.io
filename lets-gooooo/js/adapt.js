@@ -1,3 +1,4 @@
+import { tiers } from './classify.js';
 // adapt.js — turns data/weapons/*.json records into the compact tables weapons/app.js draws from.
 export function adapt(map, spec, terms) {
   const D = { SRC: { Q: ['?', '尚未對照來源', ''] }, E: {}, CC: {}, CAT: {}, DER: {}, SUP: {}, GRP: {}, DIR: {}, ALIAS: {}, USE: {}, SIM: {}, PROF: {}, GUIDE: {}, GTERM: terms };
@@ -11,7 +12,7 @@ export function adapt(map, spec, terms) {
     // the demo's profile / sim / supplier tables carry source keys in fixed places
     const rekey = v => Array.isArray(v) ? v.map((x, i) => i === v.length - 1 && typeof x === 'string' && (x === 'unverified' || r.sources?.[x]) ? sk(x) : rekey(x))
       : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'src' ? sk(x) : rekey(x)])) : v;
-    const e = D.E[r.id] = { t: T[r.kind], cat: r.category, ic: r.icon || spec.categories[r.category].icon, zh: r.name.zh, en: r.name.en, yr: r.year, mk: r.maker || '', cc: r.countries || [], note: r.badge || '', st: [], facts: [], rec: r };
+    const e = D.E[r.id] = { t: T[r.kind], cat: r.category, ic: r.icon || spec.categories[r.category].icon, zh: r.name.zh, en: r.name.en, yr: r.year, mk: r.maker || '', cc: r.countries || [], note: r.badge || '', st: [], facts: [], tiers: tiers(r, spec), rec: r };
     [...e.cc, ...(r.ships || []).flatMap(s => [s.country, s.to].filter(Boolean))].forEach(c => { D.CC[c] ??= names.of(c); });
     if (r.class) e.cls = r.class; if (r.hotspot) e.hs = r.hotspot; if (r.count) { e.n = r.count; e.ns = sk(r.count_src); }
     for (const [k, c] of Object.entries(r.specs || {})) {
