@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "tico",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,29 +11,104 @@
   "en": "Ticonderoga class (CG-47)"
  },
  "year": 1983,
- "maker": null,
+ "maker": "Ingalls Shipbuilding、Bath Iron Works",
  "countries": [
   "US"
  ],
  "badge": "現役數兩個條目不同：Aegis 條目 5 艘、本級條目 7 艘",
  "count": 5,
- "count_src": "A",
- "summary": null,
+ "count_src": "WT",
+ "summary": "第一級裝神盾系統的軍艦，艦體沿用史普魯恩斯級。",
  "specs": {
-  "displacement_full_lt": {
-   "value": 9600,
-   "src": "WT"
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ticonderoga-class cruiser",
+    "中文維基百科：提康德羅加級"
+   ]
+  },
+  "displacement_full_t": {
+   "value": 9754,
+   "src": "WT",
+   "text": "約 9,600 長噸"
   },
   "length_ship_m": {
    "value": 173,
    "src": "WT"
   },
+  "beam_m": {
+   "value": 16.8,
+   "src": "WT"
+  },
+  "draft_m": {
+   "value": 10.2,
+   "src": "WT",
+   "text": "34 ft"
+  },
   "speed_ship_kn": {
    "value": 32.5,
    "src": "WT"
   },
+  "range_nm": {
+   "value": 6000,
+   "src": "WT",
+   "text": "20 節；30 節時 3,300"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ticonderoga-class cruiser",
+    "中文維基百科：提康德羅加級"
+   ]
+  },
+  "crew": {
+   "value": 330,
+   "src": "WT",
+   "text": "軍官 30＋士兵 300"
+  },
   "vls_cells": {
    "value": 122,
+   "src": "WT",
+   "text": "CG-52 起；前 5 艘無 VLS"
+  },
+  "propulsion": {
+   "value": "LM2500 燃氣渦輪 ×4，可變距螺旋槳 ×2",
+   "src": "WT"
+  },
+  "power_shp": {
+   "value": 80000,
+   "src": "TZ"
+  },
+  "radar": {
+   "value": "SPY-1A／B；SPS-49（部分拆除）；SPS-73",
+   "src": "WT"
+  },
+  "fire_control": {
+   "value": "SPG-62；SPQ-9 砲瞄",
+   "src": "WT"
+  },
+  "sonar_suite": {
+   "value": "SQQ-89：SQS-53、SQR-19 拖曳陣列、SQQ-28",
+   "src": "WT"
+  },
+  "ew_suite": {
+   "value": "SLQ-32；Mk 36 SRBOC；SLQ-25 Nixie",
+   "src": "WT"
+  },
+  "armament": {
+   "value": "CG-52 起：Mk 41 122 管（戰斧、SM-2、SM-3、SM-6、ESSM、VL-ASROC）；魚叉 ×8；Mk 45 5 吋 ×2；密集陣 ×2；25 mm ×2；Mk 32 三聯裝魚雷管 ×2",
+   "src": "WT"
+  },
+  "aviation": {
+   "value": "MH-60R ×2",
+   "src": "WT"
+  },
+  "built_count": {
+   "value": 27,
+   "src": "WT"
+  },
+  "unit_cost": {
+   "value": "末艦約 10 億美元（1994）",
    "src": "WT"
   }
  },
@@ -52,25 +127,497 @@
    "WT"
   ],
   [
-   "首艦",
-   "1983",
-   "",
+   "服役中",
+   "5",
+   "艘",
    "WT"
   ]
  ],
- "variants": [],
- "usage": [],
- "combat": [],
+ "variants": [
+  {
+   "name": "CG-47 至 CG-51",
+   "note": "Mk 26 雙臂發射架 ×2，無 VLS",
+   "src": "WT",
+   "year": 1983
+  },
+  {
+   "name": "CG-52 至 CG-73",
+   "note": "改 Mk 41 VLS 122 管",
+   "src": "WT",
+   "year": 1986
+  }
+ ],
+ "usage": [
+  {
+   "text": "航艦打擊群的防空指揮艦，也能發射戰斧對地攻擊。",
+   "src": "WT"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1988",
+   "conflict": "兩伊戰爭・波斯灣",
+   "who": "Vincennes",
+   "result": "與伊朗快艇交火時誤擊伊朗航空 655 號班機，290 名平民死亡",
+   "src": "WT"
+  },
+  {
+   "date": "2008-02-20",
+   "conflict": "攔截失效衛星 USA-193",
+   "who": "Lake Erie",
+   "result": "以 SM-3 擊中軌道上的衛星",
+   "src": "WT"
+  },
+  {
+   "date": "2024-12-22",
+   "conflict": "紅海",
+   "who": "Gettysburg",
+   "result": "誤擊落美軍 1 架 F/A-18F",
+   "src": "WT"
+  }
+ ],
  "sources": {
   "WT": {
    "type": "維基",
    "title": "Wikipedia：Ticonderoga-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
   },
-  "A": {
+  "TL": {
    "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "CSG1": {
+   "type": "維基",
+   "title": "Wikipedia：Carrier Strike Group 1",
+   "url": "https://en.wikipedia.org/wiki/Carrier_Strike_Group_1"
+  },
+  "TZ": {
+   "type": "維基",
+   "title": "中文維基百科：提康德羅加級飛彈巡洋艦",
+   "url": "https://zh.wikipedia.org/wiki/%E6%8F%90%E5%BA%B7%E5%BE%B7%E7%BD%97%E5%8A%A0%E7%BA%A7%E5%AF%BC%E5%BC%B9%E5%B7%A1%E6%B4%8B%E8%88%B0"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "USS Ticonderoga",
+   "zh": "提康德羅加號",
+   "pennant": "CG-47",
+   "country": "US",
+   "status": "scrapped",
+   "commissioned": "1983-01-22",
+   "decommissioned": "2004-09-30",
+   "note": "2022 年拆解",
+   "batch": "Mk 26 發射臂",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1980-01-21",
+   "launched": "1981-04-25",
+   "src": "TL"
+  },
+  {
+   "name": "USS Yorktown",
+   "zh": "約克鎮號",
+   "pennant": "CG-48",
+   "country": "US",
+   "status": "scrapped",
+   "commissioned": "1984-07-04",
+   "decommissioned": "2004-12-10",
+   "note": "2024 年拆解",
+   "batch": "Mk 26 發射臂",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1981-10-19",
+   "launched": "1983-01-17",
+   "src": "TL"
+  },
+  {
+   "name": "USS Vincennes",
+   "zh": "文森尼斯號",
+   "pennant": "CG-49",
+   "country": "US",
+   "status": "scrapped",
+   "commissioned": "1985-07-06",
+   "decommissioned": "2005-06-29",
+   "note": "2011 年拆解",
+   "batch": "Mk 26 發射臂",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1982-10-19",
+   "launched": "1984-01-14",
+   "src": "TL"
+  },
+  {
+   "name": "USS Valley Forge",
+   "zh": "福治谷號",
+   "pennant": "CG-50",
+   "country": "US",
+   "status": "target",
+   "commissioned": "1986-01-18",
+   "decommissioned": "2004-08-30",
+   "note": "2006 年作靶艦擊沉",
+   "batch": "Mk 26 發射臂",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1983-04-14",
+   "launched": "1984-06-23",
+   "src": "TL"
+  },
+  {
+   "name": "USS Thomas S. Gates",
+   "zh": "湯馬斯·S·蓋茨號",
+   "pennant": "CG-51",
+   "country": "US",
+   "status": "scrapped",
+   "commissioned": "1987-08-22",
+   "decommissioned": "2005-12-16",
+   "note": "2017 年拆解",
+   "batch": "Mk 26 發射臂",
+   "builder": "Bath Iron Works",
+   "laid_down": "1984-08-31",
+   "launched": "1985-12-14",
+   "src": "TL"
+  },
+  {
+   "name": "USS Bunker Hill",
+   "zh": "碉堡山號",
+   "pennant": "CG-52",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "華盛頓州布雷默頓",
+   "commissioned": "1986-09-20",
+   "decommissioned": "2023-09-22",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1984-01-11",
+   "launched": "1985-03-11",
+   "src": "TL"
+  },
+  {
+   "name": "USS Mobile Bay",
+   "zh": "莫比爾灣號",
+   "pennant": "CG-53",
+   "country": "US",
+   "status": "target",
+   "commissioned": "1987-02-21",
+   "decommissioned": "2023-08-10",
+   "note": "2026 年作靶艦擊沉",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1984-06-06",
+   "launched": "1985-08-22",
+   "src": "TL"
+  },
+  {
+   "name": "USS Antietam",
+   "zh": "安提頓號",
+   "pennant": "CG-54",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "夏威夷珍珠港",
+   "commissioned": "1987-06-06",
+   "decommissioned": "2024-09-27",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1984-11-15",
+   "launched": "1986-02-14",
+   "src": "TL"
+  },
+  {
+   "name": "USS Leyte Gulf",
+   "zh": "雷伊泰灣號",
+   "pennant": "CG-55",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1987-09-26",
+   "decommissioned": "2024-09-20",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1985-03-18",
+   "launched": "1986-06-20",
+   "src": "TL"
+  },
+  {
+   "name": "USS San Jacinto",
+   "zh": "聖哈辛托號",
+   "pennant": "CG-56",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1988-01-23",
+   "decommissioned": "2023-09-15",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1985-07-24",
+   "launched": "1986-11-14",
+   "src": "TL"
+  },
+  {
+   "name": "USS Lake Champlain",
+   "zh": "尚普蘭湖號",
+   "pennant": "CG-57",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "華盛頓州布雷默頓",
+   "commissioned": "1988-08-12",
+   "decommissioned": "2023-09-01",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1986-03-03",
+   "launched": "1987-04-03",
+   "src": "TL"
+  },
+  {
+   "name": "USS Philippine Sea",
+   "zh": "菲律賓海號",
+   "pennant": "CG-58",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1989-03-18",
+   "decommissioned": "2025-09-25",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1986-04-08",
+   "launched": "1987-07-12",
+   "src": "TL"
+  },
+  {
+   "name": "USS Princeton",
+   "zh": "普林斯頓號",
+   "pennant": "CG-59",
+   "country": "US",
+   "status": "active",
+   "homeport": "加州聖地牙哥",
+   "commissioned": "1989-02-11",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1986-10-15",
+   "launched": "1987-10-02",
+   "src": "TL",
+   "fleet": "第 1 航艦打擊群",
+   "fleet_src": "CSG1"
+  },
+  {
+   "name": "USS Normandy",
+   "zh": "諾曼第號",
+   "pennant": "CG-60",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1989-12-09",
+   "decommissioned": "2025-09-25",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1987-04-07",
+   "launched": "1988-03-19",
+   "src": "TL"
+  },
+  {
+   "name": "USS Monterey",
+   "zh": "蒙特利號",
+   "pennant": "CG-61",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1990-06-16",
+   "decommissioned": "2022-09-16",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1987-08-19",
+   "launched": "1988-10-23",
+   "src": "TL"
+  },
+  {
+   "name": "USS Robert Smalls",
+   "zh": "羅伯特·斯莫斯號",
+   "pennant": "CG-62",
+   "country": "US",
+   "status": "active",
+   "homeport": "加州聖地牙哥",
+   "commissioned": "1989-11-04",
+   "note": "原名 USS Chancellorsville",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1987-06-24",
+   "launched": "1988-07-15",
+   "src": "TL"
+  },
+  {
+   "name": "USS Cowpens",
+   "zh": "科本斯號",
+   "pennant": "CG-63",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "夏威夷珍珠港",
+   "commissioned": "1991-03-09",
+   "decommissioned": "2024-08-27",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1987-12-23",
+   "launched": "1989-03-11",
+   "src": "TL"
+  },
+  {
+   "name": "USS Gettysburg",
+   "zh": "蓋茨堡號",
+   "pennant": "CG-64",
+   "country": "US",
+   "status": "active",
+   "homeport": "維吉尼亞州諾福克",
+   "commissioned": "1991-06-22",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1988-08-17",
+   "launched": "1989-07-22",
+   "src": "TL"
+  },
+  {
+   "name": "USS Chosin",
+   "zh": "長津號",
+   "pennant": "CG-65",
+   "country": "US",
+   "status": "active",
+   "homeport": "加州聖地牙哥",
+   "commissioned": "1991-01-12",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1988-07-22",
+   "launched": "1989-09-01",
+   "src": "TL"
+  },
+  {
+   "name": "USS Hué City",
+   "zh": "順化市號",
+   "pennant": "CG-66",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1991-09-14",
+   "decommissioned": "2022-09-23",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1989-02-20",
+   "launched": "1990-06-01",
+   "src": "TL"
+  },
+  {
+   "name": "USS Shiloh",
+   "zh": "夏洛號",
+   "pennant": "CG-67",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "夏威夷珍珠港",
+   "commissioned": "1992-07-18",
+   "decommissioned": "2026-09-30",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1989-08-01",
+   "launched": "1990-09-08",
+   "src": "TL"
+  },
+  {
+   "name": "USS Anzio",
+   "zh": "安濟奧號",
+   "pennant": "CG-68",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1992-05-02",
+   "decommissioned": "2022-09-22",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1989-08-21",
+   "launched": "1990-11-02",
+   "src": "TL"
+  },
+  {
+   "name": "USS Vicksburg",
+   "zh": "維克斯堡號",
+   "pennant": "CG-69",
+   "country": "US",
+   "status": "decommissioned",
+   "commissioned": "1992-11-14",
+   "decommissioned": "2024-06-28",
+   "note": "2026 年出售拆解",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1990-05-30",
+   "launched": "1991-08-02",
+   "src": "TL"
+  },
+  {
+   "name": "USS Lake Erie",
+   "zh": "伊利湖號",
+   "pennant": "CG-70",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "加州聖地牙哥",
+   "commissioned": "1993-05-10",
+   "decommissioned": "2026-09-25",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Bath Iron Works",
+   "laid_down": "1990-03-06",
+   "launched": "1991-07-13",
+   "src": "TL"
+  },
+  {
+   "name": "USS Cape St. George",
+   "zh": "聖喬治角號",
+   "pennant": "CG-71",
+   "country": "US",
+   "status": "active",
+   "homeport": "加州聖地牙哥",
+   "commissioned": "1993-06-12",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1990-11-19",
+   "launched": "1992-01-10",
+   "src": "TL"
+  },
+  {
+   "name": "USS Vella Gulf",
+   "zh": "維拉灣號",
+   "pennant": "CG-72",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "賓州費城",
+   "commissioned": "1993-09-18",
+   "decommissioned": "2022-08-04",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1991-04-22",
+   "launched": "1992-06-13",
+   "src": "TL"
+  },
+  {
+   "name": "USS Port Royal",
+   "zh": "羅亞爾港號",
+   "pennant": "CG-73",
+   "country": "US",
+   "status": "reserve",
+   "homeport": "夏威夷珍珠港",
+   "commissioned": "1994-07-09",
+   "decommissioned": "2022-09-29",
+   "note": "封存於後備艦隊",
+   "batch": "Mk 41 垂直發射",
+   "builder": "Ingalls Shipbuilding",
+   "laid_down": "1991-10-18",
+   "launched": "1992-11-20",
+   "src": "TL"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "封存艦的母港欄寫停放地點。"
 }

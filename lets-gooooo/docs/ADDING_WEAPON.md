@@ -22,7 +22,12 @@
 ```bash
 node lets-gooooo/tools/lets.mjs spec          # 所有分類
 node lets-gooooo/tools/lets.mjs spec radar    # 雷達要查什麼
+node lets-gooooo/tools/lets.mjs spec ship single   # 單一艘艦要查什麼
 node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 ```
+
+## 艦級要附逐艦名冊
+
+艦級的 `ships` 要列出每個使用國的每一艘：艦名、舷號、狀態、所屬艦隊、母港、服役與除役日期。編制只寫來源載明的，查不到就留空。欄位與範例在 `skills/lets-weapon-json/SKILL.md` 的「艦艇：逐艦名冊與單艦」。
 
 要增加分類或必填規格，改 `data/spec/weapon-spec.json` 後跑 `build`，網站、指令與 skill 會一起更新。

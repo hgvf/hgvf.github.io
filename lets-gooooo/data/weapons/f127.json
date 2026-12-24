@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f127",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,18 +10,215 @@
   "zh": "F127 型",
   "en": "Type F127 frigate"
  },
- "year": null,
- "maker": null,
+ "year": 2034,
+ "maker": "TKMS、NVL",
  "countries": [
   "DE"
  ],
  "badge": "計畫中",
- "summary": null,
- "specs": {},
+ "summary": "德國規劃中的防空巡防艦，採神盾系統與 SPY-6，接替 F124 薩克森級，預計 2034 年前後服役。",
+ "specs": {
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type F127 frigate",
+    "中文維基百科：F127 型巡防艦"
+   ]
+  },
+  "displacement_full_t": {
+   "value": 12000,
+   "src": "F7"
+  },
+  "length_ship_m": {
+   "value": 178,
+   "src": "F7"
+  },
+  "beam_m": {
+   "value": 24,
+   "src": "F7"
+  },
+  "draft_m": {
+   "value": 7.8,
+   "src": "F7"
+  },
+  "speed_ship_kn": {
+   "value": 32,
+   "src": "F7"
+  },
+  "range_nm": {
+   "value": 4000,
+   "src": "F7"
+  },
+  "endurance_days": {
+   "value": 30,
+   "src": "F7"
+  },
+  "crew": {
+   "value": 156,
+   "src": "DF",
+   "text": "約 156；另可容 76"
+  },
+  "vls_cells": {
+   "value": 96,
+   "src": "F7"
+  },
+  "propulsion": {
+   "value": "CODLOG",
+   "src": "DF"
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type F127 frigate",
+    "中文維基百科：F127 型巡防艦"
+   ]
+  },
+  "radar": {
+   "value": "SPY-6(V)1 ×4；Spexer 2000",
+   "src": "F7"
+  },
+  "fire_control": {
+   "value": "神盾系統（可能加裝 X 波段相位陣列 ×4）",
+   "src": "F7"
+  },
+  "sonar_suite": {
+   "value": "Atlas 艦艏與拖曳聲納",
+   "src": "F7"
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type F127 frigate",
+    "中文維基百科：F127 型巡防艦"
+   ]
+  },
+  "armament": {
+   "value": "Mk 41 96 管（SM-2 IIIC、SM-6、ESSM II、戰斧、HYDEF）；RAM Mk 49 ×2；NSM ×8；3SM Tyrfing ×8；Mk 45 Mod 4 ×1；30 mm ×2；100 kW 雷射；MU90 魚雷",
+   "src": "F7"
+  },
+  "aviation": {
+   "value": "NH90 ×2，附機庫",
+   "src": "F7"
+  },
+  "built_count": {
+   "value": 0,
+   "src": "F7",
+   "text": "計畫 8"
+  },
+  "unit_cost": {
+   "value": "全案估計為兩位數的十億歐元",
+   "src": "DF"
+  }
+ },
  "facts": [],
- "kpi": [],
+ "kpi": [
+  [
+   "滿載",
+   "12,000",
+   "t",
+   "F7"
+  ],
+  [
+   "VLS",
+   "96",
+   "管",
+   "F7"
+  ],
+  [
+   "計畫",
+   "8",
+   "艘",
+   "F7"
+  ]
+ ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "規劃任務為區域防空與彈道飛彈防禦。",
+   "src": "F7"
+  }
+ ],
  "combat": [],
- "sources": {}
+ "sources": {
+  "F7": {
+   "type": "維基",
+   "title": "Wikipedia：Type F127 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_F127_frigate"
+  },
+  "DF": {
+   "type": "維基",
+   "title": "德文維基百科：Fregatte 127",
+   "url": "https://de.wikipedia.org/wiki/Fregatte_127"
+  }
+ },
+ "ships": [
+  {
+   "name": "F127 1 號艦",
+   "zh": "第 1 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 2 號艦",
+   "zh": "第 2 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 3 號艦",
+   "zh": "第 3 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 4 號艦",
+   "zh": "第 4 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 5 號艦",
+   "zh": "第 5 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 6 號艦",
+   "zh": "第 6 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 7 號艦",
+   "zh": "第 7 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  },
+  {
+   "name": "F127 8 號艦",
+   "zh": "第 8 艘（未命名）",
+   "country": "DE",
+   "status": "planned",
+   "note": "2034 年前後開始服役",
+   "src": "F7"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "2025-09 計畫為 8 艘，尚未命名與簽約。",
+ "variants_note": "尚未開工",
+ "combat_note": "尚未服役"
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "atago",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -11,58 +11,129 @@
   "en": "Atago class"
  },
  "year": 2007,
- "maker": null,
+ "maker": "三菱重工",
  "countries": [
   "JP"
  ],
  "count": 2,
- "count_src": "A",
- "summary": null,
+ "count_src": "AC",
+ "summary": "金剛級的改良型，加上機庫並把 VLS 增為 96 管。",
  "specs": {
+  "displacement_std_t": {
+   "value": 7700,
+   "src": "AC"
+  },
   "displacement_full_t": {
    "value": 10000,
-   "src": "WA"
+   "src": "AC"
   },
   "length_ship_m": {
    "value": 165,
-   "src": "WA"
+   "src": "AC"
+  },
+  "beam_m": {
+   "value": 21,
+   "src": "AC"
+  },
+  "draft_m": {
+   "value": 6.1,
+   "src": "AC"
   },
   "speed_ship_kn": {
    "value": 30,
-   "src": "WA"
+   "src": "AC"
   },
-  "vls_cells": {
-   "value": 96,
-   "src": "WA"
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Atago-class destroyer",
+    "日文維基百科：あたご型護衛艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Atago-class destroyer",
+    "日文維基百科：あたご型護衛艦"
+   ]
   },
   "crew": {
    "value": 300,
-   "src": "WA"
+   "src": "AC"
+  },
+  "vls_cells": {
+   "value": 96,
+   "src": "AC"
+  },
+  "propulsion": {
+   "value": "IHI／GE LM2500-30 燃氣渦輪 ×4，雙軸可變距螺旋槳",
+   "src": "AC"
+  },
+  "power_shp": {
+   "value": 100000,
+   "src": "AC"
+  },
+  "radar": {
+   "value": "SPY-1D(V)；OPS-28E 對海搜索（後換 SPQ-9B）",
+   "src": "AC"
+  },
+  "fire_control": {
+   "value": "SPG-62 照射雷達 ×3；Mk 46 光電指揮儀",
+   "src": "AC"
+  },
+  "sonar_suite": {
+   "value": "SQQ-89：SQS-53C 艦艏＋OQR-2 拖曳（後換 SQR-20）",
+   "src": "AC"
+  },
+  "ew_suite": {
+   "value": "NOLQ-2B 偵收與干擾；Mk 36 SRBOC ×4",
+   "src": "AC"
+  },
+  "armament": {
+   "value": "Mk 41 垂直發射 96 管（SM-2MR、SM-3、VL-ASROC、ESSM）；Mk 45 Mod 4 5 吋 ×1；90 式反艦飛彈 ×8；密集陣 ×2；HOS-302 三聯裝魚雷管 ×2",
+   "src": "AC"
+  },
+  "aviation": {
+   "value": "SH-60K ×1，附機庫",
+   "src": "AC"
+  },
+  "built_count": {
+   "value": 2,
+   "src": "AC"
+  },
+  "unit_cost": {
+   "value": "¥1,400 億（約 14.8 億美元，2009 年幣值）",
+   "src": "AC"
   }
  },
  "facts": [],
  "kpi": [
   [
-   "VLS",
-   "96",
-   "管",
-   "WA"
-  ],
-  [
    "滿載",
    "10,000",
    "t",
-   "WA"
+   "AC"
   ],
   [
-   "艦數",
+   "VLS",
+   "96",
+   "管",
+   "AC"
+  ],
+  [
+   "服役中",
    "2",
    "艘",
-   "WA"
+   "AC"
   ]
  ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "艦隊防空與彈道飛彈防禦。",
+   "src": "AC"
+  }
+ ],
  "combat": [],
  "suppliers": [
   [
@@ -106,11 +177,6 @@
   ]
  },
  "sources": {
-  "A": {
-   "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
-  },
   "K": {
    "type": "維基",
    "title": "Wikipedia：Kongō-class destroyer",
@@ -120,6 +186,62 @@
    "type": "維基",
    "title": "Wikipedia：Atago-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
+  },
+  "JAT": {
+   "type": "維基",
+   "title": "Wikipedia：JS Atago",
+   "url": "https://en.wikipedia.org/wiki/JS_Atago"
+  },
+  "JF": {
+   "type": "維基",
+   "title": "維基百科（ja）：水上艦隊",
+   "url": "https://ja.wikipedia.org/wiki/%E6%B0%B4%E4%B8%8A%E8%89%A6%E9%9A%8A"
+  },
+  "JAS": {
+   "type": "維基",
+   "title": "Wikipedia：JS Ashigara",
+   "url": "https://en.wikipedia.org/wiki/JS_Ashigara"
+  },
+  "AC": {
+   "type": "維基",
+   "title": "Wikipedia：Atago-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Atago-class_destroyer"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "JS Atago",
+   "zh": "愛宕號",
+   "pennant": "DDG-177",
+   "country": "JP",
+   "status": "active",
+   "homeport": "舞鶴",
+   "fleet": "水上艦隊 第 3 水上戰群 第 3 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "2007-03-15",
+   "builder": "三菱重工",
+   "laid_down": "2004-04-05",
+   "launched": "2005-08-24",
+   "src": "JAT"
+  },
+  {
+   "name": "JS Ashigara",
+   "zh": "足柄號",
+   "pennant": "DDG-178",
+   "country": "JP",
+   "status": "active",
+   "homeport": "佐世保",
+   "fleet": "水上艦隊 第 3 水上戰群 第 6 水上戰隊",
+   "fleet_src": "JF",
+   "commissioned": "2008-03-13",
+   "builder": "三菱重工",
+   "laid_down": "2005-04-06",
+   "launched": "2006-08-30",
+   "src": "JAS"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "海上自衛隊 2026-03-23 大改編，護衛隊群改為水上戰群。編制為改編當日的狀態。",
+ "variants_note": "沒有分批",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

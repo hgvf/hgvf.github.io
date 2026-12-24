@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "absalon",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,17 +10,186 @@
   "zh": "阿布薩隆級",
   "en": "Absalon class"
  },
- "year": null,
- "maker": null,
+ "year": 2004,
+ "maker": "Odense Staalskibsværft",
  "countries": [
   "DK"
  ],
- "summary": null,
- "specs": {},
- "facts": [],
- "kpi": [],
+ "summary": "丹麥的多用途艦，有可載車輛與人員的彈性甲板；原屬支援艦，後改列巡防艦。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 4500,
+   "src": "AC",
+   "text": "輕載"
+  },
+  "displacement_full_t": {
+   "value": 6600,
+   "src": "AC"
+  },
+  "length_ship_m": {
+   "value": 137,
+   "src": "AC"
+  },
+  "beam_m": {
+   "value": 19.5,
+   "src": "AC"
+  },
+  "draft_m": {
+   "value": 6.3,
+   "src": "AC"
+  },
+  "speed_ship_kn": {
+   "value": 24,
+   "src": "AC"
+  },
+  "range_nm": {
+   "value": 9000,
+   "src": "AC",
+   "text": "15 節"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Absalon-class frigate",
+    "中文維基百科：阿布薩隆級巡防艦"
+   ]
+  },
+  "crew": {
+   "value": 100,
+   "src": "AC",
+   "text": "編制 100；住艙約 300"
+  },
+  "vls_cells": {
+   "value": 36,
+   "src": "AC",
+   "text": "StanFlex Mk 56 ×3，每組 12 枚 ESSM"
+  },
+  "propulsion": {
+   "value": "CODAD：MTU 20V 8000 M70 柴油機 ×2，雙軸",
+   "src": "AC"
+  },
+  "power_shp": {
+   "value": 43990,
+   "src": "AC",
+   "text": "32.8 MW 換算"
+  },
+  "radar": {
+   "value": "SMART-S Mk 2 三維；Scanter 對海；FR-2135 導航 ×2",
+   "src": "AC"
+  },
+  "fire_control": {
+   "value": "CEROS 200 Mk 3 ×4",
+   "src": "AC"
+  },
+  "sonar_suite": {
+   "value": "ASO 94-01 艦殼；ACTAS 拖曳陣列（2025 年簽約）",
+   "src": "AC"
+  },
+  "ew_suite": {
+   "value": "ES-3701；Terma DL-12T ×2、DL-6T ×2 誘餌",
+   "src": "AC"
+  },
+  "armament": {
+   "value": "Mk 45 Mod 4 5 吋 ×1；千禧砲 35 mm ×2；MU90 雙聯裝魚雷管 ×2；ESSM 最多 36、魚叉最多 16（模組）",
+   "src": "AC"
+  },
+  "aviation": {
+   "value": "MH-60R 或 EH-101，機庫可容 2 架",
+   "src": "AC"
+  },
+  "built_count": {
+   "value": 2,
+   "src": "AC"
+  },
+  "unit_cost": {
+   "value": "兩艘共 25 億丹麥克朗，不含武器模組",
+   "src": "AC"
+  }
+ },
+ "facts": [
+  [
+   "艦名",
+   "取自 12 世紀的兄弟阿布薩隆與埃斯本·斯納勒",
+   "AC"
+  ]
+ ],
+ "kpi": [
+  [
+   "滿載",
+   "6,600",
+   "t",
+   "AC"
+  ],
+  [
+   "航程",
+   "9,000",
+   "浬",
+   "AC"
+  ],
+  [
+   "服役中",
+   "2",
+   "艘",
+   "AC"
+  ]
+ ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "以 StanFlex 模組換裝武器；可載最多約 200 名人員執行指揮或人道任務。",
+   "src": "AC"
+  }
+ ],
  "combat": [],
- "sources": {}
+ "sources": {
+  "AS": {
+   "type": "維基",
+   "title": "Wikipedia：HDMS Absalon (F341)",
+   "url": "https://en.wikipedia.org/wiki/HDMS_Absalon_(F341)"
+  },
+  "ES": {
+   "type": "維基",
+   "title": "Wikipedia：HDMS Esbern Snare (F342)",
+   "url": "https://en.wikipedia.org/wiki/HDMS_Esbern_Snare_(F342)"
+  },
+  "AC": {
+   "type": "維基",
+   "title": "Wikipedia：Absalon-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Absalon-class_frigate"
+  }
+ },
+ "ships": [
+  {
+   "name": "HDMS Absalon",
+   "zh": "阿布薩隆號",
+   "pennant": "F341（原 L16）",
+   "country": "DK",
+   "status": "active",
+   "homeport": "腓特烈港",
+   "laid_down": "2003-11-28",
+   "launched": "2004-02-25",
+   "commissioned": "2004-10-19",
+   "builder": "Odense Staalskibsværft",
+   "src": "AS"
+  },
+  {
+   "name": "HDMS Esbern Snare",
+   "zh": "埃斯本·斯納勒號",
+   "pennant": "F342（原 L17）",
+   "country": "DK",
+   "status": "active",
+   "homeport": "腓特烈港",
+   "laid_down": "2004-06",
+   "launched": "2005-04-18",
+   "commissioned": "2007",
+   "builder": "Odense Staalskibsværft",
+   "src": "ES"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "來源沒有寫所屬戰隊。",
+ "count": 2,
+ "count_src": "AC",
+ "variants_note": "沒有分批；2020 年雷達換為 Scanter 6002",
+ "combat_note": "各艦條目有反海盜任務，沒有交戰列入本欄"
 }

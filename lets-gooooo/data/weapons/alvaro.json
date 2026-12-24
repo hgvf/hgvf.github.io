@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "alvaro",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,25 +10,213 @@
   "zh": "阿爾瓦羅·德巴贊級",
   "en": "Álvaro de Bazán class"
  },
- "year": null,
- "maker": null,
+ "year": 2002,
+ "maker": "Navantia（費羅爾）",
  "countries": [
   "ES"
  ],
  "count": 5,
- "count_src": "A",
- "summary": null,
- "specs": {},
+ "count_src": "AB",
+ "summary": "西班牙把神盾系統裝進巡防艦尺寸的艦體，挪威與澳洲都採用衍生設計。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 5893,
+   "src": "AB",
+   "text": "5,800 長噸"
+  },
+  "displacement_full_t": {
+   "value": 6494,
+   "src": "AB",
+   "text": "6,391 長噸"
+  },
+  "length_ship_m": {
+   "value": 146.7,
+   "src": "AB"
+  },
+  "beam_m": {
+   "value": 18.6,
+   "src": "AB"
+  },
+  "draft_m": {
+   "value": 4.75,
+   "src": "AB"
+  },
+  "speed_ship_kn": {
+   "value": 28,
+   "src": "AB"
+  },
+  "range_nm": {
+   "value": 4500,
+   "src": "AB",
+   "text": "18 節"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Álvaro de Bazán-class frigate",
+    "中文維基百科：阿爾瓦羅·巴贊級巡防艦"
+   ]
+  },
+  "crew": {
+   "value": 201,
+   "src": "AB"
+  },
+  "vls_cells": {
+   "value": 48,
+   "src": "AB"
+  },
+  "propulsion": {
+   "value": "CODOG：LM2500 ×2＋Caterpillar 3600 柴油機 ×2",
+   "src": "AB"
+  },
+  "power_shp": {
+   "value": 46650,
+   "src": "AB",
+   "text": "燃氣渦輪 46,650；柴油機 12,000"
+  },
+  "radar": {
+   "value": "SPY-1D；SPS-67(V)4 對海搜索；ARIES 導航 ×2",
+   "src": "AB"
+  },
+  "fire_control": {
+   "value": "SPG-62／Mk 99 照射雷達 ×2",
+   "src": "AB"
+  },
+  "sonar_suite": {
+   "value": "DE1160 LF 主被動聲納",
+   "src": "AB"
+  },
+  "ew_suite": {
+   "value": "Indra SLQ-380；Mk 9500 偵收；SRBOC Mk 36 ×4；SLQ-25A 誘餌",
+   "src": "AB"
+  },
+  "armament": {
+   "value": "Mk 41 48 管（SM-2MR ×32、ESSM ×64）；Mk 45 Mod 2 5 吋 ×1；魚叉 ×8；Mk 32 雙聯裝魚雷管 ×2；20 mm（F105 為 25 mm）機砲 ×2",
+   "src": "AB"
+  },
+  "aviation": {
+   "value": "SH-60 ×1",
+   "src": "AB"
+  },
+  "built_count": {
+   "value": 5,
+   "src": "AB",
+   "text": "第 6 艘取消"
+  },
+  "unit_cost": {
+   "value": "F101–104 每艘約 €4.53 億；F105 €8.34 億",
+   "src": "AB"
+  }
+ },
  "facts": [],
- "kpi": [],
+ "kpi": [
+  [
+   "滿載",
+   "6,391",
+   "長噸",
+   "AB"
+  ],
+  [
+   "VLS",
+   "48",
+   "管",
+   "AB"
+  ],
+  [
+   "服役中",
+   "5",
+   "艘",
+   "AB"
+  ]
+ ],
  "variants": [],
- "usage": [],
+ "usage": [
+  {
+   "text": "艦隊防空護航。",
+   "src": "AB"
+  }
+ ],
  "combat": [],
  "sources": {
-  "A": {
+  "AB": {
    "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+   "title": "Wikipedia：Álvaro de Bazán-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Álvaro_de_Bazán-class_frigate"
   }
- }
+ },
+ "ships": [
+  {
+   "name": "ESPS Álvaro de Bazán",
+   "zh": "阿爾瓦羅·德巴贊號",
+   "pennant": "F101",
+   "country": "ES",
+   "status": "active",
+   "commissioned": "2002-09",
+   "builder": "Navantia，費羅爾",
+   "launched": "2000-10",
+   "src": "AB"
+  },
+  {
+   "name": "ESPS Almirante Juan de Borbón",
+   "zh": "胡安·德波旁海軍上將號",
+   "pennant": "F102",
+   "country": "ES",
+   "status": "active",
+   "commissioned": "2003-12-03",
+   "builder": "Navantia，費羅爾",
+   "laid_down": "2001-10",
+   "launched": "2002-02-28",
+   "src": "AB"
+  },
+  {
+   "name": "ESPS Blas de Lezo",
+   "zh": "布拉斯·德萊索號",
+   "pennant": "F103",
+   "country": "ES",
+   "status": "active",
+   "commissioned": "2004-12-16",
+   "builder": "Navantia，費羅爾",
+   "launched": "2003-05-16",
+   "src": "AB"
+  },
+  {
+   "name": "ESPS Méndez Núñez",
+   "zh": "門德斯·努涅斯號",
+   "pennant": "F104",
+   "country": "ES",
+   "status": "active",
+   "commissioned": "2006-03-21",
+   "builder": "Navantia，費羅爾",
+   "laid_down": "2003-05-16",
+   "launched": "2004-11-12",
+   "src": "AB"
+  },
+  {
+   "name": "ESPS Cristóbal Colón",
+   "zh": "克里斯多福·哥倫布號",
+   "pennant": "F105",
+   "country": "ES",
+   "status": "active",
+   "commissioned": "2012-10-23",
+   "note": "原名 Roger de Lauria",
+   "builder": "Navantia，費羅爾",
+   "laid_down": "2007-06-29",
+   "launched": "2010-11-04",
+   "src": "AB"
+  },
+  {
+   "name": "ESPS Juan de Austria",
+   "zh": "奧地利的胡安號",
+   "pennant": "F106",
+   "country": "ES",
+   "status": "cancelled",
+   "note": "未開工即取消",
+   "builder": "Navantia，費羅爾",
+   "src": "AB"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "澳洲荷巴特級由本級衍生，另列一筆。來源沒有寫所屬戰隊。",
+ "variants_note": "F105 為改良型，機砲改 25 mm，並延後到 2012 年服役",
+ "combat_note": "查到的來源沒有寫實戰紀錄"
 }

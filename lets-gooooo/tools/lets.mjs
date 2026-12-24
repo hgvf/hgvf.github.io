@@ -3,7 +3,7 @@
 //   node lets-gooooo/tools/lets.mjs validate [file.json …]   check files (default: everything in data/)
 //   node lets-gooooo/tools/lets.mjs import file.json …       validate, split into data/, rebuild
 //   node lets-gooooo/tools/lets.mjs build                    regenerate data/generated/ + skill tables
-//   node lets-gooooo/tools/lets.mjs spec <category>          print the specs a category needs
+//   node lets-gooooo/tools/lets.mjs spec <category> [single]  print the specs a category (or one ship) needs
 //   node lets-gooooo/tools/lets.mjs gaps [category]          list what each weapon still lacks
 //   node lets-gooooo/tools/lets.mjs pull                     copy records added on the site (Firestore) into data/
 import fs from 'node:fs';
@@ -118,7 +118,7 @@ else if (cmd === 'import') {
 else if (cmd === 'pull') await pull();
 else if (cmd === 'spec') {
   const c = SPEC.categories[args[0]]; if (!c) { console.log(Object.entries(SPEC.categories).map(([k, v]) => `${k}\t${v.zh}`).join('\n')); process.exit(args[0] ? 1 : 0); }
-  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); weaponFields(SPEC, args[0]).forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
+  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); weaponFields(SPEC, args[0], args[1] === 'single').forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
   console.log('共通：'); for (const k in SPEC.common) console.log(`- ${k}\t${SPEC.common[k]}`);
 } else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
 else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 8).map(l => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(2); }

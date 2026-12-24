@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type26",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,17 +10,332 @@
   "zh": "26 型",
   "en": "Type 26 frigate"
  },
- "year": null,
- "maker": null,
+ "year": 2028,
+ "maker": "BAE Systems",
  "countries": [
-  "GB"
+  "GB",
+  "AU",
+  "CA"
  ],
- "summary": null,
- "specs": {},
+ "summary": "英國的反潛巡防艦，澳洲、加拿大與挪威都採用同一設計。預計 2028 年起服役。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 7700,
+   "src": "T26",
+   "text": "輕載"
+  },
+  "displacement_full_t": {
+   "value": 8000,
+   "src": "T26"
+  },
+  "length_ship_m": {
+   "value": 149.9,
+   "src": "T26"
+  },
+  "beam_m": {
+   "value": 20.8,
+   "src": "T26"
+  },
+  "draft_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 26 frigate",
+    "中文維基百科：26 型巡防艦"
+   ]
+  },
+  "speed_ship_kn": {
+   "value": 26,
+   "src": "T26"
+  },
+  "range_nm": {
+   "value": 7000,
+   "src": "T26",
+   "text": "電動機巡航"
+  },
+  "endurance_days": {
+   "value": 60,
+   "src": "T26",
+   "text": "最多 60 天"
+  },
+  "crew": {
+   "value": 157,
+   "src": "T26",
+   "text": "編制 157；住艙 208"
+  },
+  "vls_cells": {
+   "value": 24,
+   "src": "T26",
+   "text": "Mk 41 24 管；另有 12 管 Sea Ceptor 裝 48 枚 CAMM"
+  },
+  "propulsion": {
+   "value": "CODLOG：MT30 燃氣渦輪 ×1、MTU 柴油發電機 ×4、電動機 ×2",
+   "src": "T26"
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 26 frigate",
+    "中文維基百科：26 型巡防艦"
+   ]
+  },
+  "radar": {
+   "value": "Type 997 Artisan；SharpEye 與 Scanter 6000 導航",
+   "src": "T26"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 26 frigate",
+    "中文維基百科：26 型巡防艦"
+   ]
+  },
+  "sonar_suite": {
+   "value": "Type 2150 艦艏；Sonar 2087 拖曳陣列",
+   "src": "T26"
+  },
+  "ew_suite": {
+   "value": "MEWSIC；Ancilia 誘餌；IDS300；反魚雷防禦 SSTD",
+   "src": "T26"
+  },
+  "armament": {
+   "value": "CAMM ×48；Mk 41 24 管（未來巡弋／反艦武器）；Mk 45 5 吋 ×1；30 mm ×2；密集陣 ×2",
+   "src": "T26"
+  },
+  "aviation": {
+   "value": "Wildcat 或 Merlin ×2，機庫；甲板可起降 Chinook",
+   "src": "T26"
+  },
+  "built_count": {
+   "value": 0,
+   "src": "T26",
+   "text": "英 8、澳 6、加 15、挪威至少 5"
+  },
+  "unit_cost": {
+   "value": "英國 Batch 1 每艘約 £13.1 億；Batch 2 五艘共約 £42 億",
+   "src": "T26"
+  }
+ },
  "facts": [],
- "kpi": [],
- "variants": [],
- "usage": [],
+ "kpi": [
+  [
+   "滿載",
+   "8,000",
+   "t",
+   "T26"
+  ],
+  [
+   "VLS",
+   "24＋48",
+   "管",
+   "T26"
+  ],
+  [
+   "建造中",
+   "7",
+   "艘",
+   "T26"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "英國城市級",
+   "note": "8 艘，預計 2028 年起服役",
+   "src": "T26",
+   "year": 2028
+  },
+  {
+   "name": "加拿大河川級",
+   "note": "計畫 15 艘，2030 年代初服役；澳洲獵人級另計 6 艘，原訂 9 艘",
+   "src": "T26",
+   "year": 2030
+  }
+ ],
+ "usage": [
+  {
+   "text": "反潛為主，艦艉任務艙可放無人載具與小艇。",
+   "src": "T26"
+  }
+ ],
  "combat": [],
- "sources": {}
+ "sources": {
+  "T26": {
+   "type": "維基",
+   "title": "Wikipedia：Type 26 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_26_frigate"
+  }
+ },
+ "ships": [
+  {
+   "name": "HMS Glasgow",
+   "zh": "格拉斯哥號",
+   "pennant": "F88",
+   "country": "GB",
+   "status": "building",
+   "batch": "城市級 Batch 1",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2017-07-02",
+   "launched": "2022-12-03",
+   "note": "舾裝中；預計 2028 年服役；2017-07-20 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMS Cardiff",
+   "zh": "卡地夫號",
+   "pennant": "F89",
+   "country": "GB",
+   "status": "building",
+   "batch": "城市級 Batch 1",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2017-07-02",
+   "launched": "2024-09-05",
+   "note": "舾裝中；預計 2028 年服役；2019-08-14 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMS Belfast",
+   "zh": "貝爾法斯特號",
+   "pennant": "F90",
+   "country": "GB",
+   "status": "building",
+   "batch": "城市級 Batch 1",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2017-07-02",
+   "note": "建造中；預計 2029 年服役；2021-06-29 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMS Birmingham",
+   "zh": "伯明罕號",
+   "pennant": "F91",
+   "country": "GB",
+   "status": "building",
+   "batch": "城市級 Batch 2",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2022-11-15",
+   "note": "建造中；預計 2030 年後服役；2023-04-04 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMS Sheffield",
+   "zh": "謝菲爾德號",
+   "pennant": "F92",
+   "country": "GB",
+   "status": "building",
+   "batch": "城市級 Batch 2",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2022-11-15",
+   "note": "建造中；2024-11-28 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMS Newcastle",
+   "zh": "紐卡索號",
+   "pennant": "F93",
+   "country": "GB",
+   "status": "ordered",
+   "batch": "城市級 Batch 2",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2022-11-15",
+   "note": "已訂購",
+   "src": "T26"
+  },
+  {
+   "name": "HMS Edinburgh",
+   "zh": "愛丁堡號",
+   "pennant": "F94",
+   "country": "GB",
+   "status": "ordered",
+   "batch": "城市級 Batch 2",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2022-11-15",
+   "note": "已訂購",
+   "src": "T26"
+  },
+  {
+   "name": "HMS London",
+   "zh": "倫敦號",
+   "pennant": "F95",
+   "country": "GB",
+   "status": "ordered",
+   "batch": "城市級 Batch 2",
+   "builder": "BAE，格拉斯哥",
+   "ordered": "2022-11-15",
+   "note": "已訂購；預計 2037 年服役",
+   "src": "T26"
+  },
+  {
+   "name": "HMAS Hunter",
+   "zh": "獵人號",
+   "country": "AU",
+   "status": "building",
+   "batch": "獵人級 Batch 1",
+   "builder": "BAE，奧斯本",
+   "ordered": "2018-12-14",
+   "laid_down": "2026-08-24",
+   "note": "建造中；預計 2032 年服役；2024-06-21 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMAS Flinders",
+   "zh": "弗林德斯號",
+   "country": "AU",
+   "status": "ordered",
+   "batch": "獵人級 Batch 1",
+   "builder": "BAE，奧斯本",
+   "ordered": "2018-12-14",
+   "note": "已訂購",
+   "src": "T26"
+  },
+  {
+   "name": "HMAS Tasman",
+   "zh": "塔斯曼號",
+   "country": "AU",
+   "status": "ordered",
+   "batch": "獵人級 Batch 1",
+   "builder": "BAE，奧斯本",
+   "ordered": "2018-12-14",
+   "note": "已訂購",
+   "src": "T26"
+  },
+  {
+   "name": "HMCS Fraser",
+   "zh": "弗雷澤號",
+   "pennant": "DDGH 1",
+   "country": "CA",
+   "status": "building",
+   "batch": "河川級 Batch 1",
+   "builder": "Irving，哈利法克斯",
+   "ordered": "2025-03-03",
+   "laid_down": "2026-06-12",
+   "note": "建造中；預計 2030 年代初服役；2024-06-28 切割首塊鋼板",
+   "src": "T26"
+  },
+  {
+   "name": "HMCS Saint-Laurent",
+   "zh": "聖羅倫斯號",
+   "pennant": "DDGH 2",
+   "country": "CA",
+   "status": "ordered",
+   "batch": "河川級 Batch 1",
+   "builder": "Irving，哈利法克斯",
+   "ordered": "2025-03-03",
+   "note": "已訂購",
+   "src": "T26"
+  },
+  {
+   "name": "HMCS Mackenzie",
+   "zh": "麥肯齊號",
+   "pennant": "DDGH 3",
+   "country": "CA",
+   "status": "ordered",
+   "batch": "河川級 Batch 1",
+   "builder": "Irving，哈利法克斯",
+   "ordered": "2025-03-03",
+   "note": "已訂購",
+   "src": "T26"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "只列已命名的艦。澳洲另規劃 3 艘；加拿大計畫共 15 艘，其餘未命名。挪威另向英國訂購至少 5 艘，艦名未載。",
+ "combat_note": "尚未服役"
 }

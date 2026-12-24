@@ -102,7 +102,8 @@ export function validateWeapon(r, spec, { known } = {}) {
     if (!str(v?.name) || !/^[A-Z]{2}$/.test(v.country || '')) errors.push(`${p} 需要 name 與 country（ISO 兩碼）`);
     if (!spec.ship_status[v?.status]) errors.push(`${p}.status 只能是 ${Object.keys(spec.ship_status).join('、')}`);
     for (const k of ['ordered', 'laid_down', 'launched', 'commissioned', 'decommissioned']) if (v?.[k] != null && !/^\d{4}(-\d{2}){0,2}$/.test(v[k])) errors.push(`${p}.${k} 要寫成 YYYY、YYYY-MM 或 YYYY-MM-DD`);
-    checkSrc(v?.src, p);
+    if (v?.to != null && !/^[A-Z]{2}$/.test(v.to)) errors.push(`${p}.to 要是 ISO 兩碼國家`);
+    checkSrc(v?.src, p); if (v?.fleet_src) checkSrc(v.fleet_src, `${p}.fleet`);
   });
   if (r.sim != null) for (const k of ['v', 'alt', 'ta', 'g', 'rmin', 'gd', 'minAlt']) {
     const c = r.sim[k]; if (c != null && k !== 'gd' && !(Array.isArray(c) && num(c[0]))) errors.push(`sim.${k} 要寫成 [數字, 出處]`);

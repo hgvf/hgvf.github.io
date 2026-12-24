@@ -41,14 +41,14 @@ export function createSheet(root, { map, spec, esc, tag, flag, country }) {
     const cs = tally(s => [...new Set([s.country, s.to].filter(Boolean))], all), ss = tally(s => [s.status], all.filter(inCc));
     const rows = all.filter(s => inCc(s) && inSt(s)), cols = COLS.filter(([k]) => all.some(s => s[k]));
     const chip = (a, v, on, html) => `<button data-${a}="${v}" aria-pressed="${on}">${html}</button>`;
-    return `<section class="box glass ros"><h2>逐艦名冊<small>${esc(L.ships_title || L.name.zh)} · ${all.length} 艘${L.ships_asof ? ` · 查核至 ${esc(L.ships_asof)}` : ''}</small></h2>` +
+    return `<section class="box glass ros"><h2>逐艦名冊<small>${esc(L.ships_title || L.name.zh)} · ${all.length} 艘${L.ships_asof ? ` · 查核至 ${esc(L.ships_asof)}` : ''}</small></h2>${L.ships_note ? `<p class="rn">${esc(L.ships_note)}</p>` : ''}` +
       (Object.keys(cs).length > 1 ? `<div class="rf" role="group" aria-label="國家">${chip('rcc', '', !cc, `全部國家<b>${all.length}</b>`)}${Object.entries(cs).map(([k, c]) => chip('rcc', k, k === cc, `${flag(k, 13)} ${esc(country(k))}<b>${c}</b>`)).join('')}</div>` : '') +
       `<div class="rf" role="group" aria-label="狀態">${Object.keys(spec.ship_status).filter(k => ss[k]).map(k => chip('rst', k, k === st, `<i class="dot ${TONE[k]}"></i>${spec.ship_status[k]}<b>${ss[k]}</b>`)).join('')}</div>` +
       `<div class="rt" tabindex="0" role="region" aria-label="逐艦名冊表格"><table><thead><tr><th>艦名</th><th>狀態</th>${cols.map(c => `<th>${c[1]}</th>`).join('')}</tr></thead><tbody>` +
       rows.map(s => {
         const name = `<b>${esc(s.zh || s.name)}</b><small>${esc(s.name)}</small>`, me = s.id && s.id === rec.id;
         return `<tr${me ? ' class="me" aria-current="true"' : ''}><th scope="row"><span class="nm">${flag(s.country, 13)}${s.id && map[s.id] && !me ? `<button data-e="${esc(s.id)}">${name}</button>` : `<span>${name}</span>`}</span></th><td><span class="stt"><i class="dot ${TONE[s.status]}"></i>${spec.ship_status[s.status]}</span>${s.to ? `<span class="to">→ ${flag(s.to, 12)}</span>` : ''}</td>` +
-          cols.map(([k]) => `<td class="c-${k}">${s[k] ? esc(s[k]) : '<span class="dash">—</span>'}${k === cols[cols.length - 1][0] ? src(L, s.src) : ''}</td>`).join('') + '</tr>';
+          cols.map(([k]) => `<td class="c-${k}">${s[k] ? esc(s[k]) + (k === 'fleet' && s.fleet_src ? src(L, s.fleet_src) : '') : '<span class="dash">—</span>'}${k === cols[cols.length - 1][0] ? src(L, s.src) : ''}</td>`).join('') + '</tr>';
       }).join('') + `</tbody></table></div></section>`;
   }
   function draw() { root.innerHTML = rec ? specs(rec) + roster(rec) : ''; }

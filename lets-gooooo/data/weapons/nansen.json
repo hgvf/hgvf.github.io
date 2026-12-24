@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "nansen",
- "status": "demo",
- "revision": "2026-12-24T00:00:00Z",
+ "status": "draft",
+ "revision": "2026-12-24T08:00:00Z",
  "kind": "platform",
  "category": "ship",
  "icon": "ship",
@@ -10,25 +10,225 @@
   "zh": "南森級",
   "en": "Fridtjof Nansen class"
  },
- "year": null,
- "maker": null,
+ "year": 2006,
+ "maker": "Navantia（費羅爾）",
  "countries": [
   "NO"
  ],
  "count": 4,
- "count_src": "A",
- "summary": null,
- "specs": {},
- "facts": [],
- "kpi": [],
- "variants": [],
- "usage": [],
- "combat": [],
- "sources": {
-  "A": {
-   "type": "維基",
-   "title": "Wikipedia：Aegis Combat System",
-   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+ "count_src": "FN",
+ "summary": "挪威的神盾巡防艦，雷達用較小的 SPY-1F。2018 年損失 1 艘。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 4100,
+   "src": "NZ"
+  },
+  "displacement_full_t": {
+   "value": 5290,
+   "src": "FN"
+  },
+  "length_ship_m": {
+   "value": 134,
+   "src": "FN"
+  },
+  "beam_m": {
+   "value": 16.8,
+   "src": "FN"
+  },
+  "draft_m": {
+   "value": 7.6,
+   "src": "FN",
+   "text": "中文版記 4.6"
+  },
+  "speed_ship_kn": {
+   "value": 27,
+   "src": "FN"
+  },
+  "range_nm": {
+   "value": 4500,
+   "src": "FN",
+   "text": "16 節"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Fridtjof Nansen-class frigate",
+    "中文維基百科：南森級巡防艦"
+   ]
+  },
+  "crew": {
+   "value": 120,
+   "src": "FN",
+   "text": "編制 120；住艙 146"
+  },
+  "vls_cells": {
+   "value": 8,
+   "src": "FN",
+   "text": "8 管模組 1 或 2 組"
+  },
+  "propulsion": {
+   "value": "CODAG：BAZAN BRAVO 柴油機 4.5 MW ×2＋LM2500 21.5 MW ×1，雙軸",
+   "src": "FN"
+  },
+  "power_shp": {
+   "value": 40900,
+   "src": "FN",
+   "text": "合計 30.5 MW 換算"
+  },
+  "radar": {
+   "value": "SPY-1F；RSR 210N 對空對海監視",
+   "src": "FN"
+  },
+  "fire_control": {
+   "value": "SPG-62／Mk 82 ×2；Vigy 20 光電",
+   "src": "FN"
+  },
+  "sonar_suite": {
+   "value": "MRS 2000 艦殼；CAPTAS Mk II V1 拖曳陣列",
+   "src": "FN"
+  },
+  "ew_suite": {
+   "value": "CS-3701；Terma DL-12T 誘餌；Loki 反魚雷",
+   "src": "FN"
+  },
+  "armament": {
+   "value": "Mk 41（ESSM 最多 32）；NSM ×8；OTO 76 mm Super Rapid ×1；魚雷管 ×4（Sting Ray）；深水炸彈",
+   "src": "FN"
+  },
+  "aviation": {
+   "value": "中型反潛直升機 ×1",
+   "src": "FN"
+  },
+  "built_count": {
+   "value": 5,
+   "src": "FN"
+  },
+  "unit_cost": {
+   "value": "5 艘共約 210 億挪威克朗，平均每艘約 42 億",
+   "src": "FN"
   }
- }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載",
+   "5,290",
+   "t",
+   "FN"
+  ],
+  [
+   "VLS",
+   "8–16",
+   "管",
+   "FN"
+  ],
+  [
+   "服役中",
+   "4",
+   "艘",
+   "FN"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "反潛與多用途護航；曾赴亞丁灣參加歐盟反海盜任務。",
+   "src": "FN"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2009",
+   "conflict": "亞丁灣反海盜",
+   "who": "Fridtjof Nansen",
+   "result": "參加歐盟亞特蘭大行動",
+   "src": "FN"
+  },
+  {
+   "date": "2018-11-08",
+   "conflict": "事故",
+   "who": "Helge Ingstad",
+   "result": "三叉戟接點演習返航時與油輪 Sola TS 相撞後沉沒，打撈後除役拆解",
+   "src": "FN"
+  }
+ ],
+ "sources": {
+  "FN": {
+   "type": "維基",
+   "title": "Wikipedia：Fridtjof Nansen-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Fridtjof_Nansen-class_frigate"
+  },
+  "NZ": {
+   "type": "維基",
+   "title": "中文維基百科：南森級巡防艦",
+   "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E6%A3%AE%E7%B4%9A%E5%B7%A1%E9%98%B2%E8%89%A6"
+  }
+ },
+ "ships": [
+  {
+   "name": "HNoMS Fridtjof Nansen",
+   "zh": "弗里喬夫·南森號",
+   "pennant": "F310",
+   "country": "NO",
+   "status": "active",
+   "ordered": "2000-06-23",
+   "laid_down": "2003-04-09",
+   "launched": "2004-06-03",
+   "commissioned": "2006-04-05",
+   "src": "FN"
+  },
+  {
+   "name": "HNoMS Roald Amundsen",
+   "zh": "羅阿爾·阿蒙森號",
+   "pennant": "F311",
+   "country": "NO",
+   "status": "active",
+   "ordered": "2000-06-23",
+   "laid_down": "2004-06-03",
+   "launched": "2005-05-25",
+   "commissioned": "2007-05-21",
+   "src": "FN"
+  },
+  {
+   "name": "HNoMS Otto Sverdrup",
+   "zh": "奧托·斯維德魯普號",
+   "pennant": "F312",
+   "country": "NO",
+   "status": "active",
+   "ordered": "2000-06-23",
+   "laid_down": "2005-05-25",
+   "launched": "2006-04-28",
+   "commissioned": "2008-04-30",
+   "src": "FN"
+  },
+  {
+   "name": "HNoMS Helge Ingstad",
+   "zh": "海爾格·英斯塔號",
+   "pennant": "F313",
+   "country": "NO",
+   "status": "lost",
+   "ordered": "2000-06-23",
+   "laid_down": "2006-04-28",
+   "launched": "2007-11-23",
+   "commissioned": "2009-09-29",
+   "decommissioned": "2019-06-24",
+   "note": "2018 年與油輪相撞後沉沒，2021-01 拆解",
+   "src": "FN"
+  },
+  {
+   "name": "HNoMS Thor Heyerdahl",
+   "zh": "索爾·海爾達號",
+   "pennant": "F314",
+   "country": "NO",
+   "status": "active",
+   "ordered": "2000-06-23",
+   "laid_down": "2007-11-23",
+   "launched": "2009-02-11",
+   "commissioned": "2011-01-18",
+   "src": "FN"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "來源沒有寫母港與所屬戰隊。",
+ "variants_note": "沒有分批"
 }

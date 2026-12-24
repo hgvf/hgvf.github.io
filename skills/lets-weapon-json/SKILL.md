@@ -53,7 +53,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
   "specs": {"range": {"value": 9, "src": "s1"}},
   "facts": [["項目", "說明", "s1"]],
   "kpi": [["射程", "9", "km", "s1"]],
-  "variants": [{"name": "Block 1", "year": 1999, "desc": "差異", "src": "s1"}],
+  "variants": [{"name": "Block 1", "year": 1999, "note": "差異", "src": "s1"}],
   "usage": [{"text": "通常怎麼用", "src": "s1"}],
   "combat": [{"date": "1982-05-04", "conflict": "福克蘭戰爭", "who": "發射方", "result": "結果", "src": "s2"}],
   "guidance": [{"phase": "末段", "method": "紅外線", "note": "", "src": "s1"}],
@@ -75,6 +75,28 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - 關聯要**雙向**：平台的 `loadout` 列了某飛彈，飛彈的 `mounted_on` 或 `fired_by` 也要列回去。對方也需要更新時，整包輸出 `{"weapons":[…]}`。
 - `mounted_on`／`fired_by`／`loadout` 的 `id` 必須是資料庫裡有的，或同一包新增的。
 - 更新既有資料時，`revision` 要比原本新；原本出處是 `unverified` 的數字要重新查。
+
+## 艦艇：逐艦名冊與單艦
+
+艦級（有逐艦名冊的分類）一定要有 `ships`，**每個使用國的每一艘都要列**，包含建造中、取消、移交與沉沒的艦：
+
+```json
+"ships_asof": "2026-12",
+"ships_note": "名冊的限制，例如哪一欄查不到（選填）",
+"ships": [{
+  "name": "JS Kongō", "zh": "金剛號", "pennant": "DDG-173", "country": "JP",
+  "status": "active", "fleet": "水上艦隊 第 1 水上戰群", "fleet_src": "s3",
+  "homeport": "佐世保", "commissioned": "1993-03-25", "src": "s1"
+}]
+```
+
+- `status`：`active` 服役中、`trials` 海試、`building` 建造中、`ordered` 已訂購、`planned` 規劃中、`reserve` 封存、`decommissioned` 已除役、`sunk` 戰沉、`lost` 事故損失、`target` 靶艦擊沉、`scrapped` 已拆解、`transferred` 移交他國、`museum` 博物館、`cancelled` 取消。
+- `country` 是建造或首先服役的國家；移交後的國家寫 `to`，新艦名與日期寫 `note`。
+- `fleet` 寫來源載明的**現行**編制（第幾艦隊、戰隊、打擊群）。查不到就不寫這個欄位，不要用母港推測。編制的出處跟艦名不同時，另填 `fleet_src`。
+- 其他選填欄位：`batch builder ordered laid_down launched decommissioned id`。日期寫 `YYYY`、`YYYY-MM` 或 `YYYY-MM-DD`。資料庫有單艦資料時，`id` 填它的 id。
+- `kpi`、`count` 的艘數要跟名冊一致。
+
+單一艘艦（例如 `hms-sheffield`）加上 `"single": true` 與 `"class": "艦級 id"`，不用自己的名冊，但要改填單艦履歷。該填哪些欄位用 `node lets-gooooo/tools/lets.mjs spec ship single` 查。
 
 ## 規格表
 
@@ -311,6 +333,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `ship` 水面艦（kind: `platform`）
 
+- `displacement_std_t` 標準排水量：數字，t
 - `displacement_full_t` 滿載排水量：數字，t
 - `length_ship_m` 艦長：數字，m
 - `beam_m` 艦寬：數字，m
@@ -321,26 +344,36 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `crew` 乘員：數字，人
 - `vls_cells` VLS：數字，管。沒有就填 0
 - `propulsion` 動力：文字
+- `power_shp` 軸馬力：數字，shp
+- `radar` 雷達：文字
+- `fire_control` 射控：文字
+- `sonar_suite` 聲納：文字
+- `ew_suite` 電子戰系統：文字
 - `armament` 武裝：文字
-- `sensors` 感測器：文字
 - `aviation` 艦載機設施：文字
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 ### `carrier` 航空母艦（kind: `platform`）
 
+- `displacement_std_t` 標準排水量：數字，t
 - `displacement_full_t` 滿載排水量：數字，t
 - `length_ship_m` 艦長：數字，m
 - `beam_m` 艦寬：數字，m
 - `draft_m` 吃水：數字，m
 - `speed_ship_kn` 航速：數字，節
 - `range_nm` 續航距離：數字，浬。note 註明以幾節航行
+- `endurance_days` 自持力：數字，天
 - `crew` 乘員：數字，人
+- `propulsion` 動力：文字
+- `power_shp` 軸馬力：數字，shp
+- `radar` 雷達：文字
+- `fire_control` 射控：文字
+- `sonar_suite` 聲納：文字
+- `ew_suite` 電子戰系統：文字
+- `armament` 武裝：文字
 - `air_wing` 艦載機：文字
 - `deck` 飛行甲板：文字
-- `propulsion` 動力：文字
-- `armament` 武裝：文字
-- `sensors` 感測器：文字
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
@@ -363,6 +396,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `aircraft` 定翼機（kind: `platform`）
 
+- `first_flight` 首飛：文字
+- `retired` 除役：文字
 - `max_speed_kmh` 最大速度：數字，km/h
 - `combat_radius_km` 作戰半徑：數字，km。note 一定要寫掛載與剖面
 - `ferry_range_km` 航程：數字，km
@@ -385,6 +420,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `heli` 直升機（kind: `platform`）
 
+- `first_flight` 首飛：文字
+- `retired` 除役：文字
 - `max_speed_kmh` 最大速度：數字，km/h
 - `ferry_range_km` 航程：數字，km
 - `endurance_h` 滯空時間：數字，小時
