@@ -1,0 +1,225 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "essm",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "改良型海麻雀飛彈",
+  "en": "RIM-162 ESSM"
+ },
+ "year": 2004,
+ "maker": "Raytheon",
+ "countries": [
+  "US",
+  "AU",
+  "CA",
+  "CL",
+  "DK",
+  "FI",
+  "DE",
+  "GR",
+  "JP",
+  "MX",
+  "NL",
+  "NO",
+  "ES",
+  "TH",
+  "TR",
+  "AE"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 50,
+   "src": "WE"
+  },
+  "speed_mach": {
+   "value": 4,
+   "text": "4+",
+   "src": "WE"
+  },
+  "weight_kg": {
+   "value": 280,
+   "src": "WE"
+  },
+  "length_m": {
+   "value": 3.66,
+   "src": "WE"
+  },
+  "diameter_cm": {
+   "value": 25.4,
+   "src": "WE"
+  },
+  "warhead_kg": {
+   "value": 39,
+   "src": "WE"
+  },
+  "propulsion": {
+   "value": "Mk 134 固體火箭",
+   "src": "WE"
+  }
+ },
+ "facts": [
+  [
+   "其他發射器",
+   "Mk 29、Mk 48、Mk 56",
+   "WE"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "WE"
+  ],
+  [
+   "速度",
+   "4+",
+   "Mach",
+   "WE"
+  ],
+  [
+   "每格",
+   "4",
+   "枚",
+   "WE"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block 1",
+   "year": 2004,
+   "note": "半主動雷達終端",
+   "src": "WE"
+  },
+  {
+   "name": "Block 2",
+   "year": 2021,
+   "note": "主動/半主動雙模",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "",
+   "src": "N"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk41",
+   "note": "每格 4 枚",
+   "src": "WE"
+  }
+ ],
+ "usage": [
+  {
+   "text": "一個 Mk 41 管裝 4 枚；中段資料鏈，Block 1 末段半主動、Block 2 雙模",
+   "src": "WE"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2016-10-09",
+   "conflict": "葉門外海",
+   "who": "梅森號",
+   "result": "向 2 枚胡塞反艦飛彈發射 1 枚，是否命中不明",
+   "src": "WE"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "資料鏈修正",
+   "note": "",
+   "src": "WE"
+  },
+  {
+   "phase": "末段",
+   "method": "Block 1 半主動、Block 2 主動或半主動",
+   "note": "",
+   "src": "WE"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "Mk 41 四聯裝垂直發射",
+    "src": "WE",
+    "pts": [
+     [
+      0,
+      8,
+      "垂直發射"
+     ],
+     [
+      0.08,
+      800,
+      "轉向目標"
+     ],
+     [
+      0.3,
+      3000,
+      "資料鏈中段修正"
+     ],
+     [
+      0.75,
+      1500,
+      "末段：Block 1 半主動、Block 2 主動或半主動",
+      "s"
+     ],
+     [
+      1,
+      800,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": [],
+  "ill": 0.75
+ },
+ "sim": {
+  "v": [
+   4,
+   "WE"
+  ],
+  "rmin": [
+   1,
+   "unverified"
+  ],
+  "g": [
+   40,
+   "unverified"
+  ],
+  "gd": "SARH"
+ },
+ "suppliers": [
+  [
+   "主承包",
+   "Raytheon",
+   "WE"
+  ]
+ ],
+ "aliases": [
+  "essm-missile"
+ ],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "WE": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-162 ESSM",
+   "url": "https://en.wikipedia.org/wiki/RIM-162_ESSM"
+  }
+ }
+}

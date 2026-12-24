@@ -1,0 +1,187 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "moskit",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "icon": "missile",
+ "name": {
+  "zh": "P-270 白蛉",
+  "en": "P-270 Moskit (SS-N-22 Sunburn)"
+ },
+ "year": 1984,
+ "maker": "Progress",
+ "countries": [
+  "RU",
+  "CN"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "120–250",
+   "src": "WM"
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "text": "2–3",
+   "src": "WM"
+  },
+  "weight_kg": {
+   "value": 4500,
+   "src": "WM"
+  },
+  "warhead_kg": {
+   "value": 300,
+   "src": "WM"
+  }
+ },
+ "facts": [
+  [
+   "長條取值",
+   "射程取下限，速度取中間值",
+   "WM"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "120–250",
+   "km",
+   "WM"
+  ],
+  [
+   "速度",
+   "2–3",
+   "Mach",
+   "WM"
+  ],
+  [
+   "彈頭",
+   "300",
+   "kg",
+   "WM"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [],
+ "usage": [
+  {
+   "text": "艦、機、岸基、潛艦都有；通常低空 10–20 m 巡航，接近目標降到 7 m 以下",
+   "src": "WM"
+  },
+  {
+   "text": "低空速度約 Mach 2.2；最後 9 km 做超過 10 g 的閃避機動",
+   "src": "WM"
+  }
+ ],
+ "combat": [],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性",
+   "note": "",
+   "src": "WM"
+  },
+  {
+   "phase": "末段",
+   "method": "主動雷達",
+   "note": "",
+   "src": "WM"
+  }
+ ],
+ "profile": {
+  "k": "asm",
+  "v": [
+   {
+    "n": "低空彈道",
+    "src": "WM",
+    "pts": [
+     [
+      0,
+      8,
+      "發射"
+     ],
+     [
+      0.05,
+      60,
+      "衝壓發動機點火"
+     ],
+     [
+      0.1,
+      15,
+      "低空 10–20 m 巡航，約 Mach 2.2",
+      "a"
+     ],
+     [
+      0.8,
+      7,
+      "降到 7 m 以下，主動雷達尋標",
+      "s"
+     ],
+     [
+      0.86,
+      6,
+      "最後 9 km：超過 10 g 閃避",
+      "w"
+     ],
+     [
+      1,
+      4,
+      "撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "低空彈道 10–20 m，近目標降到 7 m 以下",
+    "WM"
+   ],
+   [
+    "末段機動",
+    "最後 9 km，超過 10 g",
+    "WM"
+   ],
+   [
+    "高空彈道",
+    "可選，頁面沒給高度",
+    "WM"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   2.2,
+   "WM"
+  ],
+  "alt": [
+   15,
+   "WM"
+  ],
+  "ta": [
+   7,
+   "WM"
+  ],
+  "g": [
+   10,
+   "WM"
+  ]
+ },
+ "suppliers": [
+  [
+   "原廠",
+   "Progress",
+   "WM"
+  ]
+ ],
+ "sources": {
+  "WM": {
+   "type": "維基",
+   "title": "Wikipedia：P-270 Moskit",
+   "url": "https://en.wikipedia.org/wiki/P-270_Moskit"
+  }
+ }
+}

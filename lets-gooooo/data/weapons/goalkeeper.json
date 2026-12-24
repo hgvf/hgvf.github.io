@@ -1,0 +1,108 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "goalkeeper",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "icon": "ciws",
+ "name": {
+  "zh": "守門員近迫武器",
+  "en": "Goalkeeper CIWS"
+ },
+ "year": 1980,
+ "maker": "Thales Nederland（原 Signaal）",
+ "countries": [
+  "NL",
+  "BE",
+  "CL",
+  "PE",
+  "PT",
+  "QA",
+  "KR"
+ ],
+ "summary": null,
+ "specs": {
+  "rate_of_fire": {
+   "value": 4200,
+   "src": "WG"
+  },
+  "ready_rounds": {
+   "value": 1190,
+   "src": "WG"
+  },
+  "weight_kg": {
+   "value": 9902,
+   "src": "WG"
+  }
+ },
+ "facts": [
+  [
+   "砲",
+   "GAU-8/A 七管",
+   "WG"
+  ]
+ ],
+ "kpi": [
+  [
+   "射速",
+   "4,200",
+   "發/分",
+   "WG"
+  ],
+  [
+   "口徑",
+   "30",
+   "mm",
+   "WG"
+  ],
+  [
+   "彈艙",
+   "1,190",
+   "發",
+   "WG"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "sejong",
+   "note": "Batch I",
+   "src": "WJ"
+  }
+ ],
+ "usage": [
+  {
+   "text": "接戰 350 m 到 1,500–2,000 m；對 Mach 2 貼海飛彈從偵測到擊毀約 5.5 秒",
+   "src": "WG"
+  }
+ ],
+ "combat": [
+  {
+   "date": "—",
+   "conflict": "索馬利亞外海 · 反海盜",
+   "who": "荷蘭海軍",
+   "result": "摧毀數艘海盜船與小艇",
+   "src": "WG"
+  }
+ ],
+ "suppliers": [
+  [
+   "原廠",
+   "Thales Nederland",
+   "WG"
+  ]
+ ],
+ "sources": {
+  "WG": {
+   "type": "維基",
+   "title": "Wikipedia：Goalkeeper CIWS",
+   "url": "https://en.wikipedia.org/wiki/Goalkeeper_CIWS"
+  },
+  "WJ": {
+   "type": "維基",
+   "title": "Wikipedia：Sejong the Great-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
+  }
+ }
+}

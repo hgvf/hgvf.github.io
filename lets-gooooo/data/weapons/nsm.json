@@ -1,0 +1,185 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nsm",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "icon": "missile",
+ "name": {
+  "zh": "海軍打擊飛彈",
+  "en": "Naval Strike Missile"
+ },
+ "year": 2012,
+ "maker": "Kongsberg",
+ "countries": [
+  "NO",
+  "US"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 200,
+   "text": "200+",
+   "src": "WN"
+  },
+  "speed_mach": {
+   "value": 0.93,
+   "src": "WN"
+  },
+  "weight_kg": {
+   "value": 400,
+   "src": "WN"
+  },
+  "warhead_kg": {
+   "value": 120,
+   "src": "WN"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "200+",
+   "km",
+   "WN"
+  ],
+  [
+   "速度",
+   "0.93",
+   "Mach",
+   "WN"
+  ],
+  [
+   "彈頭",
+   "120",
+   "kg",
+   "WN"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "NSM",
+   "year": 2012,
+   "note": "200 km+",
+   "src": "WN"
+  },
+  {
+   "name": "NSM 1A",
+   "year": 2025,
+   "note": "250 km",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "const",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "usage": [
+  {
+   "text": "火箭助推後渦輪噴射；可繞地形飛行，可選貼海；末段隨機機動，紅外線成像導引",
+   "src": "WN"
+  }
+ ],
+ "combat": [],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "GPS／慣性＋地形比對",
+   "note": "雷射高度計量高度",
+   "src": "WN"
+  },
+  {
+   "phase": "末段",
+   "method": "紅外線成像",
+   "note": "看目標的熱影像，和內建資料庫比對選要打的船",
+   "src": "WN"
+  }
+ ],
+ "profile": {
+  "k": "asm",
+  "v": [
+   {
+    "n": "貼海＋末段機動",
+    "src": "WN",
+    "pts": [
+     [
+      0,
+      8,
+      "火箭助推發射"
+     ],
+     [
+      0.05,
+      50,
+      "渦輪噴射巡航，可繞地形"
+     ],
+     [
+      0.12,
+      5,
+      "可選貼海，雷射高度計控高",
+      "a"
+     ],
+     [
+      0.76,
+      5,
+      "紅外線成像尋標，比對目標資料庫",
+      "s"
+     ],
+     [
+      0.86,
+      5,
+      "隨機機動",
+      "w"
+     ],
+     [
+      1,
+      4,
+      "撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "「可選貼海」，頁面沒給數字，5 m 為示意",
+    "WN"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   0.93,
+   "WN"
+  ],
+  "alt": [
+   5,
+   "unverified"
+  ],
+  "ta": [
+   5,
+   "unverified"
+  ],
+  "g": [
+   6,
+   "unverified"
+  ]
+ },
+ "suppliers": [
+  [
+   "原廠",
+   "Kongsberg",
+   "WN"
+  ]
+ ],
+ "sources": {
+  "WN": {
+   "type": "維基",
+   "title": "Wikipedia：Naval Strike Missile",
+   "url": "https://en.wikipedia.org/wiki/Naval_Strike_Missile"
+  }
+ }
+}

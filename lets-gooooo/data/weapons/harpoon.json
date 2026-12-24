@@ -1,0 +1,351 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "harpoon",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "icon": "missile",
+ "name": {
+  "zh": "魚叉反艦飛彈",
+  "en": "RGM-84 Harpoon"
+ },
+ "year": 1977,
+ "maker": "Boeing（原 McDonnell Douglas）",
+ "countries": [
+  "US",
+  "JP",
+  "KR",
+  "TW",
+  "IN",
+  "SG",
+  "AU",
+  "ES",
+  "CL",
+  "CA",
+  "PK",
+  "TR",
+  "MX",
+  "QA",
+  "SA",
+  "DK",
+  "AE"
+ ],
+ "hotspot": "harp",
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 143,
+   "text": "143+",
+   "src": "WH"
+  },
+  "speed_mach": {
+   "value": 0.71,
+   "src": "WH"
+  },
+  "weight_kg": {
+   "value": 691,
+   "src": "WH"
+  },
+  "length_m": {
+   "value": 4.6,
+   "src": "WH"
+  },
+  "diameter_cm": {
+   "value": 34,
+   "src": "WH"
+  },
+  "warhead_kg": {
+   "value": 221,
+   "src": "WH"
+  },
+  "propulsion": {
+   "value": "J402 渦輪噴射 + 固體助推器",
+   "src": "WH"
+  },
+  "guidance": {
+   "value": "中段慣性、主動雷達終端",
+   "src": "NH"
+  }
+ },
+ "facts": [
+  [
+   "彈道",
+   "掠海，終端可躍升",
+   "WH"
+  ],
+  [
+   "發射",
+   "水面艦、潛艦、飛機、岸基",
+   "NH"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "143+",
+   "km",
+   "WH"
+  ],
+  [
+   "速度",
+   "0.71",
+   "Mach",
+   "WH"
+  ],
+  [
+   "彈頭",
+   "221",
+   "kg",
+   "WH"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RGM-84A",
+   "year": 1977,
+   "note": "首批交付",
+   "src": "NH"
+  },
+  {
+   "name": "AGM-84 空射",
+   "year": 1979,
+   "note": "P-3C 首用",
+   "src": "NH"
+  },
+  {
+   "name": "Block II",
+   "year": 1998,
+   "note": "艦射 124 km+",
+   "src": "NH"
+  },
+  {
+   "name": "Block II+ ER",
+   "year": 2020,
+   "note": "310 km",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "Flight I/II，4 或 8 枚",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "8 枚",
+   "src": "WT"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk141",
+   "note": "2 × Mk 141 發射架",
+   "src": "W"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦射、空射、潛射、岸射都有；貼海飛行，雷達高度計控高，末段主動雷達",
+   "src": "WH"
+  },
+  {
+   "text": "Block 1 末段先躍升到約 1,800 m 再俯衝，1B 取消躍升，1C 可選",
+   "src": "WH"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1980-11",
+   "conflict": "兩伊戰爭 · Morvarid 行動",
+   "who": "伊朗飛彈艇發射",
+   "result": "擊沉伊拉克 Osa 級飛彈艇 2 艘（與其他武器共同）",
+   "src": "WH"
+  },
+  {
+   "date": "1986",
+   "conflict": "錫德拉灣",
+   "who": "約克鎮號發射 2 枚、A-6 另射數枚",
+   "result": "約克鎮號 2 枚無確認戰果；A-6 發射的據稱命中",
+   "src": "WH"
+  },
+  {
+   "date": "1988-04",
+   "conflict": "螳螂行動",
+   "who": "美艦發射",
+   "result": "擊沉伊朗巡防艦 Sahand；伊朗射向 Wainwright 號的魚叉被干擾絲引開",
+   "src": "WH"
+  },
+  {
+   "date": "2022-06-17",
+   "conflict": "俄烏戰爭 · 蛇島",
+   "who": "烏克蘭發射 2 枚",
+   "result": "烏方稱擊沉俄拖船 Vasily Bekh",
+   "src": "WH"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性",
+   "note": "依發射前輸入的方位飛",
+   "src": "NH"
+  },
+  {
+   "phase": "控高",
+   "method": "雷達高度計",
+   "note": "持續量測離水面高度",
+   "src": "WH"
+  },
+  {
+   "phase": "末段",
+   "method": "主動雷達",
+   "note": "飛彈自己發射雷達波、接收回波找船",
+   "src": "WH"
+  }
+ ],
+ "profile": {
+  "k": "asm",
+  "v": [
+   {
+    "n": "Block 1：末段躍升",
+    "src": "WH",
+    "pts": [
+     [
+      0,
+      8,
+      "發射：固體助推器"
+     ],
+     [
+      0.05,
+      60,
+      "助推器脫落，渦輪噴射接手"
+     ],
+     [
+      0.12,
+      5,
+      "貼海巡航，雷達高度計控高",
+      "a"
+     ],
+     [
+      0.78,
+      5,
+      "接近目標，主動雷達尋標頭開機",
+      "s"
+     ],
+     [
+      0.88,
+      1800,
+      "躍升到約 1,800 m"
+     ],
+     [
+      1,
+      0,
+      "俯衝攻擊"
+     ]
+    ]
+   },
+   {
+    "n": "Block 1B：全程貼海",
+    "src": "WH",
+    "pts": [
+     [
+      0,
+      8,
+      "發射：固體助推器"
+     ],
+     [
+      0.05,
+      60,
+      "助推器脫落，渦輪噴射接手"
+     ],
+     [
+      0.12,
+      5,
+      "貼海巡航，雷達高度計控高",
+      "a"
+     ],
+     [
+      0.78,
+      5,
+      "主動雷達尋標頭開機",
+      "s"
+     ],
+     [
+      1,
+      3,
+      "貼海直接撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "只說「貼著水面」，頁面沒有數字，圖上 5 m 為示意",
+    "WH"
+   ],
+   [
+    "躍升",
+    "Block 1 約 1,800 m；1B 取消；1C 可選",
+    "WH"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   0.71,
+   "WH"
+  ],
+  "alt": [
+   5,
+   "unverified"
+  ],
+  "ta": [
+   5,
+   "unverified"
+  ],
+  "g": [
+   4,
+   "unverified"
+  ]
+ },
+ "suppliers": [
+  [
+   "主承包",
+   "Boeing（原 McDonnell Douglas）",
+   "WH"
+  ],
+  [
+   "渦輪噴射發動機 J402",
+   "Teledyne CAE",
+   "WH"
+  ]
+ ],
+ "aliases": [
+  "harpoon-missile"
+ ],
+ "sources": {
+  "NH": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Harpoon Missile",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2168358/harpoon-missile/"
+  },
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "WH": {
+   "type": "維基",
+   "title": "Wikipedia：Harpoon (missile)",
+   "url": "https://en.wikipedia.org/wiki/Harpoon_(missile)"
+  }
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sm2er",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "標準二型 Block IV 增程",
+  "en": "RIM-156 SM-2 Block IV ER"
+ },
+ "year": 1998,
+ "maker": null,
+ "countries": [
+  "US"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 370,
+   "text": "185–370",
+   "src": "NS"
+  },
+  "weight_kg": {
+   "value": 1466,
+   "src": "NS"
+  },
+  "length_m": {
+   "value": 6.55,
+   "src": "NS"
+  }
+ },
+ "facts": [
+  [
+   "射程",
+   "100–200 浬，長條取上限",
+   "NS"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "185–370",
+   "km",
+   "NS"
+  ],
+  [
+   "全重",
+   "1,466",
+   "kg",
+   "NS"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "",
+   "src": "NS"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋指令",
+   "note": "",
+   "src": "unverified"
+  },
+  {
+   "phase": "末段",
+   "method": "半主動雷達",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "Mk 41 垂直發射",
+    "src": "unverified",
+    "pts": [
+     [
+      0,
+      8,
+      "垂直發射，助推"
+     ],
+     [
+      0.06,
+      1500,
+      "轉向目標"
+     ],
+     [
+      0.3,
+      12000,
+      "慣性＋指令中段（示意）"
+     ],
+     [
+      0.8,
+      10000,
+      "半主動尋標（示意）",
+      "s"
+     ],
+     [
+      1,
+      8000,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": [],
+  "ill": 0.8
+ },
+ "sim": {
+  "v": [
+   3.5,
+   "unverified"
+  ],
+  "rmin": [
+   4,
+   "unverified"
+  ],
+  "g": [
+   30,
+   "unverified"
+  ],
+  "gd": "SARH"
+ },
+ "sources": {
+  "NS": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Standard Missile",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169011/standard-missile/"
+  }
+ }
+}

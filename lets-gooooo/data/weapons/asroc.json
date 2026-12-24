@@ -1,0 +1,113 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "asroc",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "icon": "missile",
+ "name": {
+  "zh": "垂直發射反潛火箭",
+  "en": "RUM-139 VL-ASROC"
+ },
+ "year": 1993,
+ "maker": null,
+ "countries": [
+  "US"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 13.7,
+   "src": "VA"
+  },
+  "weight_kg": {
+   "value": 633,
+   "src": "VA"
+  },
+  "length_m": {
+   "value": 4.85,
+   "src": "VA"
+  },
+  "diameter_cm": {
+   "value": 42.2,
+   "src": "VA"
+  }
+ },
+ "facts": [
+  [
+   "最小射程",
+   "0.9 km",
+   "VA"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "13.7",
+   "km",
+   "VA"
+  ],
+  [
+   "全重",
+   "633",
+   "kg",
+   "VA"
+  ],
+  [
+   "酬載",
+   "Mk 46",
+   "",
+   "VA"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RUM-139A",
+   "year": 1993,
+   "note": "",
+   "src": "VA"
+  },
+  {
+   "name": "RUM-139B",
+   "year": 1996,
+   "note": "淺水型",
+   "src": "VA"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "",
+   "src": "N"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk41",
+   "note": "",
+   "src": "VA"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "mk46",
+   "note": "",
+   "src": "VA"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "VA": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：ASROC",
+   "url": "https://www.navweaps.com/Weapons/WMUS_ASROC.php"
+  }
+ }
+}

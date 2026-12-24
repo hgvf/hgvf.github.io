@@ -1,0 +1,177 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hf3",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "icon": "missile",
+ "name": {
+  "zh": "雄風三型",
+  "en": "Hsiung Feng III"
+ },
+ "year": 2007,
+ "maker": "中科院 NCSIST",
+ "countries": [
+  "TW"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 100,
+   "text": "100+",
+   "src": "WF"
+  },
+  "speed_mach": {
+   "value": 3.5,
+   "src": "WF"
+  },
+  "weight_kg": {
+   "value": 1450,
+   "src": "WF"
+  },
+  "warhead_kg": {
+   "value": 225,
+   "src": "WF"
+  }
+ },
+ "facts": [
+  [
+   "服役",
+   "2007 年開始量產",
+   "WF"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "100+",
+   "km",
+   "WF"
+  ],
+  [
+   "速度",
+   "3.5",
+   "Mach",
+   "WF"
+  ],
+  [
+   "彈頭",
+   "225",
+   "kg",
+   "WF"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [],
+ "usage": [
+  {
+   "text": "艦載與車載；巡航 125–250 m，最高約 Mach 3.5；末段貼海並高 G 隨機蛇行",
+   "src": "WF"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2016-07-01",
+   "conflict": "台灣海峽",
+   "who": "錦江號誤射",
+   "result": "飛行約 75 km 命中漁船，船長身亡、3 人受傷",
+   "src": "WF"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "末段",
+   "method": "主動雷達",
+   "note": "",
+   "src": "WF"
+  }
+ ],
+ "profile": {
+  "k": "asm",
+  "v": [
+   {
+    "n": "巡航後俯衝",
+    "src": "WF",
+    "pts": [
+     [
+      0,
+      8,
+      "發射"
+     ],
+     [
+      0.06,
+      190,
+      "巡航 125–250 m，最高約 Mach 3.5"
+     ],
+     [
+      0.78,
+      190,
+      "主動雷達尋標",
+      "s"
+     ],
+     [
+      0.86,
+      5,
+      "降到貼海"
+     ],
+     [
+      0.9,
+      5,
+      "高 G 隨機蛇行",
+      "w"
+     ],
+     [
+      1,
+      4,
+      "撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "125–250 m（圖上取中間值）",
+    "WF"
+   ],
+   [
+    "末段",
+    "貼海高度、高 G 隨機蛇行，頁面沒給數字",
+    "WF"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   3.5,
+   "WF"
+  ],
+  "alt": [
+   190,
+   "WF"
+  ],
+  "ta": [
+   5,
+   "WF"
+  ],
+  "g": [
+   12,
+   "unverified"
+  ]
+ },
+ "suppliers": [
+  [
+   "研製",
+   "中科院 NCSIST",
+   "WF"
+  ]
+ ],
+ "sources": {
+  "WF": {
+   "type": "維基",
+   "title": "Wikipedia：Hsiung Feng III",
+   "url": "https://en.wikipedia.org/wiki/Hsiung_Feng_III"
+  }
+ }
+}

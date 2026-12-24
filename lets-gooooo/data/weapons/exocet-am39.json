@@ -1,0 +1,216 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "exocet-am39",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "icon": "missile",
+ "name": {
+  "zh": "飛魚 AM39 空射型",
+  "en": "AM39 Exocet"
+ },
+ "year": 1979,
+ "maker": "MBDA（原 Aérospatiale）",
+ "countries": [
+  "FR",
+  "AR"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "50–70",
+   "src": "FX"
+  },
+  "speed_mach": {
+   "value": 0.93,
+   "src": "FX"
+  },
+  "weight_kg": {
+   "value": 780,
+   "src": "FX"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "FX"
+  },
+  "warhead_kg": {
+   "value": 165,
+   "src": "FX"
+  },
+  "guidance": {
+   "value": "慣性中段 + 主動雷達終端",
+   "src": "FX"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "FX"
+  }
+ },
+ "facts": [
+  [
+   "全重與長度",
+   "條目為整個家族數值",
+   "FX"
+  ],
+  [
+   "射程",
+   "依發射高度與速度，長條取下限",
+   "FX"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "50–70",
+   "km",
+   "FX"
+  ],
+  [
+   "速度",
+   "0.93",
+   "Mach",
+   "FX"
+  ],
+  [
+   "彈頭",
+   "165",
+   "kg",
+   "FX"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "super-etendard",
+   "note": "每機 1 枚",
+   "src": "FSE"
+  }
+ ],
+ "usage": [
+  {
+   "text": "超級軍旗低空接近，短暫開雷達定位後發射；飛彈貼海 1–2 m",
+   "src": "WX"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭 · 謝菲爾德號",
+   "who": "超級軍旗 ×2 發射",
+   "result": "命中謝菲爾德號；起火，5 月 10 日沉沒，20 人陣亡",
+   "src": "WX"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "福克蘭 · 大西洋運送者號",
+   "who": "發射 2 枚",
+   "result": "被干擾絲引偏，改中貨櫃船大西洋運送者號，12 人陣亡",
+   "src": "WX"
+  },
+  {
+   "date": "1982-05-30",
+   "conflict": "福克蘭 · 攻擊無敵號",
+   "who": "阿根廷最後一枚空射飛魚",
+   "result": "打中南方 40 浬的護航群，下落不明，英艦無損",
+   "src": "WX"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性",
+   "note": "",
+   "src": "WX"
+  },
+  {
+   "phase": "末段",
+   "method": "主動雷達",
+   "note": "接近目標才開機",
+   "src": "WX"
+  }
+ ],
+ "profile": {
+  "k": "asm",
+  "air": 1,
+  "v": [
+   {
+    "n": "空射 AM39",
+    "src": "WX",
+    "pts": [
+     [
+      0,
+      60,
+      "超級軍旗低空投放（高度為示意）"
+     ],
+     [
+      0.08,
+      2,
+      "下降到貼海",
+      "a"
+     ],
+     [
+      0.8,
+      2,
+      "主動雷達尋標頭開機",
+      "s"
+     ],
+     [
+      1,
+      2,
+      "貼海撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "約 1–2 m",
+    "WX"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   0.93,
+   "FX"
+  ],
+  "alt": [
+   2,
+   "WX"
+  ],
+  "ta": [
+   2,
+   "WX"
+  ],
+  "g": [
+   4,
+   "unverified"
+  ]
+ },
+ "aliases": [
+  "am39"
+ ],
+ "sources": {
+  "WX": {
+   "type": "維基",
+   "title": "Wikipedia：Exocet",
+   "url": "https://en.wikipedia.org/wiki/Exocet"
+  },
+  "FSE": {
+   "type": "維基",
+   "title": "Wikipedia：Super Étendard",
+   "url": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard"
+  },
+  "FX": {
+   "type": "維基",
+   "title": "Wikipedia：Exocet",
+   "url": "https://en.wikipedia.org/wiki/Exocet"
+  }
+ },
+ "todo": [
+  "重量與長度用的是整個飛魚家族的數值"
+ ]
+}

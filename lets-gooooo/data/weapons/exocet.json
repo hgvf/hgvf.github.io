@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "exocet",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "icon": "missile",
+ "name": {
+  "zh": "飛魚反艦飛彈",
+  "en": "MM38 Exocet"
+ },
+ "year": 1975,
+ "maker": "MBDA（原 Aérospatiale）",
+ "countries": [
+  "FR"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 42,
+   "src": "WX"
+  },
+  "speed_mach": {
+   "value": 0.93,
+   "src": "WX"
+  },
+  "weight_kg": {
+   "value": 780,
+   "src": "WX"
+  },
+  "warhead_kg": {
+   "value": 165,
+   "src": "WX"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "42",
+   "km",
+   "WX"
+  ],
+  [
+   "速度",
+   "0.93",
+   "Mach",
+   "WX"
+  ],
+  [
+   "彈頭",
+   "165",
+   "kg",
+   "WX"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MM38",
+   "year": 1975,
+   "note": "42 km",
+   "src": "WX"
+  },
+  {
+   "name": "MM40 Block 3",
+   "year": 2010,
+   "note": "200 km 以上",
+   "src": "WX"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type22",
+   "note": "MM38 × 4",
+   "src": "F22"
+  },
+  {
+   "id": "type21",
+   "note": "MM38 × 4（多數艦）",
+   "src": "F21"
+  },
+  {
+   "id": "county-class",
+   "note": "MM38 × 4",
+   "src": "FCO"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦、潛艦、直升機、定翼機都能發射；貼海 1–2 m 飛行",
+   "src": "WX"
+  },
+  {
+   "text": "受雷達地平線限制，目標可能只剩約 6 km 預警；中段慣性、末段主動雷達",
+   "src": "WX"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-06-12",
+   "conflict": "福克蘭 · 岸基 MM38",
+   "who": "臨時岸置發射",
+   "result": "命中格拉摩根號，14 人陣亡，艦未沉",
+   "src": "WX"
+  },
+  {
+   "date": "1980s",
+   "conflict": "兩伊戰爭 · 油輪戰",
+   "who": "伊拉克以 Super Frelon、超級軍旗、幻象 F1 空射",
+   "result": "頁面未列個別戰果",
+   "src": "WX"
+  },
+  {
+   "date": "1987-05-17",
+   "conflict": "兩伊戰爭 · 史塔克號",
+   "who": "伊拉克戰機發射 2 枚",
+   "result": "2 枚命中，37 人陣亡；艦上未發射任何防禦武器",
+   "src": "WX"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性",
+   "note": "Block 3 加 GPS 航點",
+   "src": "WX"
+  },
+  {
+   "phase": "末段",
+   "method": "主動雷達",
+   "note": "接近目標才開機",
+   "src": "WX"
+  }
+ ],
+ "profile": {
+  "k": "asm",
+  "v": [
+   {
+    "n": "艦射 MM38",
+    "src": "WX",
+    "pts": [
+     [
+      0,
+      8,
+      "艦上發射，助推"
+     ],
+     [
+      0.05,
+      40,
+      "爬升後轉平"
+     ],
+     [
+      0.12,
+      2,
+      "貼海 1–2 m 巡航",
+      "a"
+     ],
+     [
+      0.8,
+      2,
+      "主動雷達尋標頭開機",
+      "s"
+     ],
+     [
+      1,
+      2,
+      "貼海撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "約 1–2 m",
+    "WX"
+   ],
+   [
+    "預警距離",
+    "因雷達地平線，目標可能只有約 6 km 預警",
+    "WX"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   0.93,
+   "WX"
+  ],
+  "alt": [
+   2,
+   "WX"
+  ],
+  "ta": [
+   2,
+   "WX"
+  ],
+  "g": [
+   4,
+   "unverified"
+  ]
+ },
+ "suppliers": [
+  [
+   "原廠",
+   "MBDA",
+   "WX"
+  ]
+ ],
+ "aliases": [
+  "exocet-mm38"
+ ],
+ "sources": {
+  "WX": {
+   "type": "維基",
+   "title": "Wikipedia：Exocet",
+   "url": "https://en.wikipedia.org/wiki/Exocet"
+  },
+  "F22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  },
+  "F21": {
+   "type": "維基",
+   "title": "Wikipedia：Type 21 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
+  },
+  "FCO": {
+   "type": "維基",
+   "title": "Wikipedia：County-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  }
+ }
+}

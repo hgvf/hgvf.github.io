@@ -1,0 +1,124 @@
+#!/usr/bin/env node
+// lets.mjs — data tool for Let's gooooo. No dependencies; needs Node 18+.
+//   node lets-gooooo/tools/lets.mjs validate [file.json …]   check files (default: everything in data/)
+//   node lets-gooooo/tools/lets.mjs import file.json …       validate, split into data/, rebuild
+//   node lets-gooooo/tools/lets.mjs build                    regenerate data/generated/ + skill tables
+//   node lets-gooooo/tools/lets.mjs spec <category>          print the specs a category needs
+//   node lets-gooooo/tools/lets.mjs gaps [category]          list what each weapon still lacks
+//   node lets-gooooo/tools/lets.mjs pull                     copy records added on the site (Firestore) into data/
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { validateWeapon, validateBattle, splitBundle, weaponFields } from '../js/validate.js';
+import { battleSummary } from '../js/store.js';
+import { extendSchedule, twDay } from '../js/daily.js';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const P = (...a) => path.join(ROOT, ...a);
+const read = f => JSON.parse(fs.readFileSync(f, 'utf8'));
+const write = (f, v) => { fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, JSON.stringify(v, null, 1) + '\n'); };
+const SPEC = read(P('data/spec/weapon-spec.json'));
+const dir = k => fs.readdirSync(P('data', k)).filter(f => f.endsWith('.json')).sort().map(f => ({ file: P('data', k, f), rec: read(P('data', k, f)) }));
+const clone = v => JSON.parse(JSON.stringify(v));
+
+function report(name, v) {
+  console.log(`${v.errors.length ? '✗' : '✓'} ${name}  ${v.done}/${v.total}${v.level ? ` · ${v.level}` : ''}`);
+  v.errors.forEach(e => console.log(`    錯誤：${e}`)); v.warnings.forEach(e => console.log(`    提醒：${e}`));
+  return v.errors.length;
+}
+const known = (extra = []) => new Set([...dir('weapons').map(x => x.rec.id), ...extra.map(w => w.id)]);
+
+function validateAll(files, quiet) {
+  let bad = 0; const items = files.length ? files.flatMap(f => { const b = splitBundle(read(f)); b.unknown.forEach(() => { console.log(`✗ ${f}：schema 不認得`); bad++; }); return [...b.weapons, ...b.battles]; })
+    : [...dir('weapons'), ...dir('battles')].map(({ file, rec }) => { if (path.basename(file, '.json') !== rec.id) { console.log(`✗ ${file}：檔名要跟 id 一樣`); bad++; } return rec; });
+  const ids = known(items.filter(r => r.schema === 'lets-weapon/1'));
+  for (const r of items) {
+    const v = r.schema === 'lets-battle/1' ? validateBattle(r, { knownWeapons: ids }) : validateWeapon(r, SPEC, { known: ids });
+    if (files.length && r.status === 'demo') v.errors.push('新增的資料不可以用 demo，請填 draft 或 verified');
+    if (!quiet || v.errors.length || v.warnings.length) bad += report(r.id, v);
+  }
+  if (!files.length) links(items.filter(r => r.schema === 'lets-weapon/1'));
+  if (quiet && !bad) console.log(`✓ ${items.length} 筆資料格式正確`);
+  return bad;
+}
+
+/** mounted_on / fired_by on the part and loadout on the carrier should agree. */
+function links(W) {
+  const m = Object.fromEntries(W.map(w => [w.id, w])), has = (r, k, id) => (r[k] || []).some(x => x.id === id);
+  let n = 0; const say = t => { if (n++ < 40) console.log('    提醒：' + t); };
+  for (const w of W) {
+    for (const x of w.loadout || []) if (m[x.id] && !has(m[x.id], 'mounted_on', w.id) && !has(m[x.id], 'fired_by', w.id)) say(`${w.id} 搭載 ${x.id}，但 ${x.id} 沒有寫回來（mounted_on 或 fired_by）`);
+    for (const x of w.fired_by || []) if (m[x.id] && m[x.id].loadout && !has(m[x.id], 'loadout', w.id)) say(`${w.id} 由 ${x.id} 發射，但 ${x.id} 的 loadout 沒列`);
+  }
+}
+
+const ART = /\.(svg|png|webp|jpe?g|gif|avif|mp4|webm|glb)$/i;
+function artFiles(d = P('art'), pre = '') {
+  return fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? artFiles(path.join(d, e.name), pre + e.name + '/') : ART.test(e.name) ? [pre + e.name] : []);
+}
+function build() {
+  const W = dir('weapons').map(x => x.rec), B = dir('battles').map(x => x.rec), G = f => P('data/generated', f);
+  const meta = fs.existsSync(G('meta.json')) ? read(G('meta.json')) : { synced_at: '' };
+  write(G('meta.json'), { synced_at: meta.synced_at || '' });
+  fs.writeFileSync(G('weapons.json'), JSON.stringify({ weapons: W }) + '\n');
+  write(G('weapon-ids.json'), W.map(w => ({ id: w.id, zh: w.name.zh, en: w.name.en, category: w.category, status: w.status })));
+  write(G('battles.json'), { battles: B.map(battleSummary).sort((a, b) => a.date.localeCompare(b.date)) });
+  const files = {}; for (const f of artFiles().sort()) files[f.replace(ART, '')] ??= f;
+  write(G('art.json'), { files });
+  const atlas = read(P('../war-atlas/data/index.json')), A = Array.isArray(atlas) ? atlas : atlas.battles;
+  const pools = { battle: B.map(b => ({ id: b.id, md: b.date.slice(5) })), weapon: W.filter(w => w.kpi?.length).map(w => ({ id: w.id })), atlas: A.map(a => ({ id: a.id, md: /^\d{4}-\d\d-\d\d$/.test(a.date?.start || '') ? a.date.start.slice(5) : null })) };
+  write(G('daily.json'), extendSchedule(fs.existsSync(G('daily.json')) ? read(G('daily.json')) : null, pools, twDay(), 400));
+  skillTables();
+  console.log(`已更新 data/generated：武器 ${W.length}、戰例 ${B.length}、圖檔 ${Object.keys(files).length}`);
+}
+/** Keeps the spec tables inside the skill in step with weapon-spec.json. */
+function skillTables() {
+  const f = P('../skills/lets-weapon-json/SKILL.md'); if (!fs.existsSync(f)) return;
+  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n${weaponFields(SPEC, k).map(x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`).join('\n')}`).join('\n\n');
+  const s = fs.readFileSync(f, 'utf8');
+  fs.writeFileSync(f, s.replace(/(<!-- SPEC:BEGIN[^\n]*-->)[\s\S]*(<!-- SPEC:END -->)/, (_, a, b) => `${a}\n\n${t}\n\n${b}`));
+}
+function put(b) {
+  for (const [k, l] of [['weapons', b.weapons], ['battles', b.battles]]) for (const r of l) { write(P('data', k, r.id + '.json'), r); console.log(`寫入 data/${k}/${r.id}.json`); }
+}
+async function pull() {
+  const project = fs.readFileSync(P('../js/config.js'), 'utf8').match(/projectId:\s*"([^"]+)"/)[1];
+  const base = process.env.LETS_FIRESTORE || `https://firestore.googleapis.com/v1/projects/${project}/databases/(default)/documents`;
+  const got = { weapons: [], battles: [] }; let last = read(P('data/generated/meta.json')).synced_at || '', skipped = false;
+  for (const [k, col] of [['weapons', 'lets_weapons'], ['battles', 'lets_battles']]) {
+    const have = Object.fromEntries(dir(k).map(x => [x.rec.id, x.rec]));
+    let token = '';
+    do {
+      const res = await fetch(`${base}/${col}?pageSize=100${token && `&pageToken=${encodeURIComponent(token)}`}`);
+      if (!res.ok) throw new Error(`${col} 讀取失敗：HTTP ${res.status}（firestore.rules 部署了嗎？）`);
+      const j = await res.json(); token = j.nextPageToken || '';
+      for (const d of j.documents || []) {
+        const at = d.fields?.updated_at?.stringValue || ''; let r;
+        try { r = JSON.parse(d.fields.json.stringValue); } catch { console.log(`略過 ${d.name}：JSON 壞了`); skipped = true; continue; }
+        const v = k === 'weapons' ? validateWeapon(r, SPEC) : validateBattle(r);
+        if (v.errors.length || r.id !== d.name.split('/').pop()) { console.log(`略過 ${col}/${r.id}：`, v.errors.join('；') || 'id 與文件名稱不同'); skipped = true; continue; }
+        if (at > last) last = at;
+        if (!have[r.id] || Date.parse(r.revision) > Date.parse(have[r.id].revision)) got[k].push(r);
+      }
+    } while (token);
+  }
+  put(got);
+  // the watermark tells the site which records the repo already has; hold it back if any record was refused
+  if (!skipped) write(P('data/generated/meta.json'), { synced_at: last });
+  build();
+}
+
+const [cmd, ...args] = process.argv.slice(2);
+if (cmd === 'validate') process.exit(validateAll(args, !args.length) ? 1 : 0);
+else if (cmd === 'import') {
+  if (!args.length) { console.error('要給檔案：lets.mjs import file.json'); process.exit(2); }
+  if (validateAll(args)) { console.error('有錯誤，沒有寫入任何檔案。'); process.exit(1); }
+  args.forEach(f => put(splitBundle(clone(read(f))))); build();
+} else if (cmd === 'build') { if (validateAll([], true)) process.exit(1); build(); }
+else if (cmd === 'pull') await pull();
+else if (cmd === 'spec') {
+  const c = SPEC.categories[args[0]]; if (!c) { console.log(Object.entries(SPEC.categories).map(([k, v]) => `${k}\t${v.zh}`).join('\n')); process.exit(args[0] ? 1 : 0); }
+  console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); weaponFields(SPEC, args[0]).forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
+  console.log('共通：'); for (const k in SPEC.common) console.log(`- ${k}\t${SPEC.common[k]}`);
+} else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
+else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 8).map(l => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(2); }

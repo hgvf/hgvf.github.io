@@ -1,0 +1,241 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sm2",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "標準二型防空飛彈",
+  "en": "RIM-66 / RIM-67 SM-2"
+ },
+ "year": 1981,
+ "maker": null,
+ "countries": [
+  "US",
+  "JP",
+  "KR",
+  "ES",
+  "AU"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 167,
+   "src": "NS"
+  },
+  "weight_kg": {
+   "value": 708,
+   "src": "NS"
+  },
+  "length_m": {
+   "value": 4.72,
+   "src": "NS"
+  },
+  "diameter_cm": {
+   "value": 34.3,
+   "src": "NS"
+  },
+  "propulsion": {
+   "value": "雙推力固體火箭",
+   "src": "NS"
+  }
+ },
+ "facts": [
+  [
+   "彈頭",
+   "雷達與觸發引信，爆破破片",
+   "NS"
+  ],
+  [
+   "IIIB",
+   "加紅外線導引",
+   "NS"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "167",
+   "km",
+   "NS"
+  ],
+  [
+   "全重",
+   "708",
+   "kg",
+   "NS"
+  ],
+  [
+   "導引",
+   "半主動",
+   "雷達",
+   "NS"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block III MR",
+   "year": 1981,
+   "note": "167 km",
+   "src": "NS"
+  },
+  {
+   "name": "Block IV ER",
+   "year": 1998,
+   "note": "185–370 km，1,466 kg",
+   "src": "NS"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "",
+   "src": "NS"
+  },
+  {
+   "id": "tico",
+   "note": "",
+   "src": "NS"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk41",
+   "note": "",
+   "src": "NS"
+  }
+ ],
+ "usage": [
+  {
+   "text": "慣性加指令中段導引，末段半主動；最高 Mach 3.5，升限 25,000 m 以上",
+   "src": "W66"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1988-07-03",
+   "conflict": "波斯灣",
+   "who": "文森斯號發射 2 枚",
+   "result": "誤擊伊朗航空 655 號班機",
+   "src": "W66"
+  },
+  {
+   "date": "2016-10",
+   "conflict": "葉門外海",
+   "who": "梅森號",
+   "result": "10/12 在 8 浬攔下 1 枚；10/15 面對 5 枚反艦飛彈擊落 4 枚",
+   "src": "W66"
+  },
+  {
+   "date": "2023-10-19",
+   "conflict": "紅海",
+   "who": "卡尼號",
+   "result": "擊落 3 枚對地巡弋飛彈與 8 架無人機",
+   "src": "W66"
+  },
+  {
+   "date": "2023-10 – 2024-01",
+   "conflict": "紅海",
+   "who": "多艘美艦",
+   "result": "主要以 SM-2 擊落數十枚胡塞飛彈與無人機",
+   "src": "W66"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋指令",
+   "note": "艦上神盾系統用無線電修正航向",
+   "src": "W66"
+  },
+  {
+   "phase": "末段",
+   "method": "半主動雷達",
+   "note": "末段才需要艦上照射雷達照住目標",
+   "src": "W66"
+  },
+  {
+   "phase": "Block IIIB",
+   "method": "雙模",
+   "note": "再加紅外線尋標",
+   "src": "W66"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "Mk 41 垂直發射",
+    "src": "W66",
+    "pts": [
+     [
+      0,
+      8,
+      "垂直發射，助推"
+     ],
+     [
+      0.06,
+      1500,
+      "轉向目標"
+     ],
+     [
+      0.3,
+      9000,
+      "慣性＋艦上指令修正中段"
+     ],
+     [
+      0.78,
+      8000,
+      "照射雷達開，半主動尋標",
+      "s"
+     ],
+     [
+      1,
+      6000,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "升限",
+    "25,000 m 以上",
+    "W66"
+   ]
+  ],
+  "ill": 0.78
+ },
+ "sim": {
+  "v": [
+   3.5,
+   "W66"
+  ],
+  "rmin": [
+   2,
+   "unverified"
+  ],
+  "g": [
+   30,
+   "unverified"
+  ],
+  "gd": "SARH"
+ },
+ "aliases": [
+  "sm-2"
+ ],
+ "sources": {
+  "NS": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Standard Missile",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169011/standard-missile/"
+  },
+  "W66": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-66 Standard",
+   "url": "https://en.wikipedia.org/wiki/RIM-66_Standard"
+  }
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lynx",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "heli",
+ "icon": "heli",
+ "name": {
+  "zh": "山貓直升機",
+  "en": "Westland Lynx HAS"
+ },
+ "year": 1978,
+ "maker": null,
+ "countries": [
+  "GB"
+ ],
+ "summary": null,
+ "specs": {
+  "max_speed_kmh": {
+   "value": 324,
+   "src": "FLY"
+  },
+  "ferry_range_km": {
+   "value": 528,
+   "src": "FLY"
+  },
+  "mtow_kg": {
+   "value": 5330,
+   "src": "FLY"
+  },
+  "length_air_m": {
+   "value": 15.24,
+   "src": "FLY"
+  },
+  "armament": {
+   "value": "魚雷 × 2、海鷗 × 4 或深水炸彈 × 2",
+   "src": "FLY"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "最大速度",
+   "324",
+   "km/h",
+   "FLY"
+  ],
+  [
+   "航程",
+   "528",
+   "km",
+   "FLY"
+  ],
+  [
+   "海鷗",
+   "4",
+   "枚",
+   "FLY"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "type42",
+   "note": "× 1",
+   "src": "F42"
+  },
+  {
+   "id": "type22",
+   "note": "1–2 架",
+   "src": "F22"
+  },
+  {
+   "id": "type21",
+   "note": "",
+   "src": "F21"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "sea-skua",
+   "note": "× 4",
+   "src": "FLY"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦載反潛反艦，魚雷 2 枚或海鷗 4 枚",
+   "src": "FLY"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982 / 1991",
+   "conflict": "福克蘭、波灣",
+   "who": "—",
+   "result": "以海鷗飛彈攻擊小型艦艇，見海鷗飛彈頁",
+   "src": "FSK"
+  }
+ ],
+ "suppliers": [
+  [
+   "原廠",
+   "Westland Helicopters",
+   "FLY"
+  ]
+ ],
+ "sources": {
+  "F42": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  },
+  "FLY": {
+   "type": "維基",
+   "title": "Wikipedia：Westland Lynx",
+   "url": "https://en.wikipedia.org/wiki/Westland_Lynx"
+  },
+  "FSK": {
+   "type": "維基",
+   "title": "Wikipedia：Sea Skua",
+   "url": "https://en.wikipedia.org/wiki/Sea_Skua"
+  },
+  "F22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  },
+  "F21": {
+   "type": "維基",
+   "title": "Wikipedia：Type 21 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
+  }
+ }
+}

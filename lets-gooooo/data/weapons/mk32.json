@@ -1,0 +1,75 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk32",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "system",
+ "category": "tube",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 32 魚雷發射管",
+  "en": "Mk 32 SVTT"
+ },
+ "year": null,
+ "maker": null,
+ "countries": [
+  "US"
+ ],
+ "hotspot": "mk32",
+ "summary": null,
+ "specs": {},
+ "facts": [],
+ "kpi": [
+  [
+   "配置",
+   "2×3",
+   "管",
+   "W"
+  ],
+  [
+   "Burke 備雷",
+   "6",
+   "枚",
+   "N"
+  ]
+ ],
+ "variants": [],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "2 × 三聯裝",
+   "src": "W"
+  },
+  {
+   "id": "tico",
+   "note": "2 × 三聯裝",
+   "src": "WT"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "mk46",
+   "note": "",
+   "src": "N"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "W": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  }
+ }
+}

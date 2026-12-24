@@ -1,0 +1,113 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "maya",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "icon": "ship",
+ "name": {
+  "zh": "摩耶級",
+  "en": "Maya class"
+ },
+ "year": 2020,
+ "maker": null,
+ "countries": [
+  "JP"
+ ],
+ "count": 2,
+ "count_src": "A",
+ "summary": null,
+ "specs": {
+  "displacement_full_t": {
+   "value": 10250,
+   "src": "WY"
+  },
+  "length_ship_m": {
+   "value": 170,
+   "src": "WY"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "WY"
+  },
+  "vls_cells": {
+   "value": 96,
+   "src": "WY"
+  },
+  "crew": {
+   "value": 300,
+   "src": "WY"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "VLS",
+   "96",
+   "管",
+   "WY"
+  ],
+  [
+   "滿載",
+   "10,250",
+   "t",
+   "WY"
+  ],
+  [
+   "動力",
+   "COGLAG",
+   "",
+   "WY"
+  ]
+ ],
+ "variants": [],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "造艦",
+   "Japan Marine United",
+   "WY"
+  ]
+ ],
+ "derived": {
+  "rel": "愛宕級改良",
+  "src": "unverified",
+  "sw": [
+   [
+    "動力",
+    "lm2500",
+    null,
+    "COGLAG 電力推進",
+    "WY"
+   ],
+   [
+    "直升機",
+    "mh60r",
+    null,
+    "SH-60K × 1",
+    "WY"
+   ],
+   [
+    "VLS",
+    "mk41",
+    "mk41",
+    "96 管（64+32）",
+    "WY"
+   ]
+  ]
+ },
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Aegis Combat System",
+   "url": "https://en.wikipedia.org/wiki/Aegis_destroyer"
+  },
+  "WY": {
+   "type": "維基",
+   "title": "Wikipedia：Maya-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Maya-class_destroyer"
+  }
+ }
+}

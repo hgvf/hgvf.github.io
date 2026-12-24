@@ -1,0 +1,148 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-slug",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "icon": "missile",
+ "name": {
+  "zh": "海蛞蝓防空飛彈",
+  "en": "Seaslug Mk 2"
+ },
+ "year": 1961,
+ "maker": null,
+ "countries": [
+  "GB"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 32,
+   "src": "FSS"
+  },
+  "weight_kg": {
+   "value": 2384,
+   "src": "FSS"
+  },
+  "length_m": {
+   "value": 6.1,
+   "src": "FSS"
+  },
+  "diameter_cm": {
+   "value": 41,
+   "src": "FSS"
+  },
+  "warhead_kg": {
+   "value": 25,
+   "src": "FSS"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "32",
+   "km",
+   "FSS"
+  ],
+  [
+   "全重",
+   "2,384",
+   "kg",
+   "FSS"
+  ],
+  [
+   "導引",
+   "乘波",
+   "",
+   "FSS"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 1",
+   "year": 1961,
+   "note": "27 km",
+   "src": "FSS"
+  },
+  {
+   "name": "Mk 2",
+   "year": 1970,
+   "note": "32 km",
+   "src": "unverified"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "county-class",
+   "note": "GWS.2",
+   "src": "FCO"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "乘波導引",
+   "note": "飛彈沿著指向目標的雷達波束中心飛",
+   "src": "FSS"
+  }
+ ],
+ "profile": {
+  "k": "sam",
+  "v": [
+   {
+    "n": "郡級雙臂發射",
+    "src": "FSS",
+    "pts": [
+     [
+      0,
+      8,
+      "四枚助推器發射"
+     ],
+     [
+      0.12,
+      1500,
+      "進入導引雷達波束，沿波束飛行",
+      "b"
+     ],
+     [
+      1,
+      7000,
+      "接近並引爆"
+     ]
+    ]
+   }
+  ],
+  "alt": []
+ },
+ "sim": {
+  "v": [
+   1.8,
+   "unverified"
+  ],
+  "rmin": [
+   5,
+   "unverified"
+  ],
+  "g": [
+   10,
+   "unverified"
+  ],
+  "gd": "BR"
+ },
+ "sources": {
+  "FSS": {
+   "type": "維基",
+   "title": "Wikipedia：Seaslug",
+   "url": "https://en.wikipedia.org/wiki/Seaslug_(missile)"
+  },
+  "FCO": {
+   "type": "維基",
+   "title": "Wikipedia：County-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  }
+ }
+}

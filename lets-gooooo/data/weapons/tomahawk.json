@@ -1,0 +1,300 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tomahawk",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "icon": "missile",
+ "name": {
+  "zh": "戰斧巡弋飛彈",
+  "en": "BGM-109 Tomahawk"
+ },
+ "year": 1984,
+ "maker": "Raytheon",
+ "countries": [
+  "US",
+  "GB"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 1600,
+   "src": "NT"
+  },
+  "warhead_kg": {
+   "value": 454,
+   "src": "NT"
+  },
+  "propulsion": {
+   "value": "Williams F415 渦扇 + 固體助推器",
+   "src": "NT"
+  },
+  "guidance": {
+   "value": "INS、TERCOM、DSMAC、GPS",
+   "src": "NT"
+  }
+ },
+ "facts": [
+  [
+   "發射",
+   "美國水面艦，美英潛艦",
+   "NT"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "1,600",
+   "km",
+   "NT"
+  ],
+  [
+   "彈頭",
+   "454",
+   "kg 級",
+   "NT"
+  ],
+  [
+   "速度",
+   "高次音速",
+   "",
+   "NT"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block II",
+   "year": 1984,
+   "note": "已退役",
+   "src": "NT"
+  },
+  {
+   "name": "Block III",
+   "year": 1994,
+   "note": "已退役",
+   "src": "NT"
+  },
+  {
+   "name": "Block IV",
+   "year": 2004,
+   "note": "戰術戰斧",
+   "src": "NT"
+  },
+  {
+   "name": "Block V",
+   "year": 2021,
+   "note": "Va 反艦、Vb 新彈頭",
+   "src": "NT"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "",
+   "src": "N"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk41",
+   "note": "",
+   "src": "NV"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦、潛艦、陸基都能發射；約 30–50 m 低空、約 Mach 0.74 巡航",
+   "src": "WTH"
+  },
+  {
+   "text": "GPS／慣性加地形比對與景象比對；反艦型用主動雷達",
+   "src": "WTH"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-01-17",
+   "conflict": "波灣戰爭",
+   "who": "潛艦與水面艦",
+   "result": "發射 288 枚",
+   "src": "WTH"
+  },
+  {
+   "date": "1995-09-10",
+   "conflict": "波士尼亞",
+   "who": "—",
+   "result": "13 枚打防空中繼塔",
+   "src": "WTH"
+  },
+  {
+   "date": "1998-12-16",
+   "conflict": "沙漠之狐",
+   "who": "—",
+   "result": "325 枚",
+   "src": "WTH"
+  },
+  {
+   "date": "2003-03-20",
+   "conflict": "伊拉克戰爭",
+   "who": "—",
+   "result": "802 枚",
+   "src": "WTH"
+  },
+  {
+   "date": "2011-03-19",
+   "conflict": "利比亞",
+   "who": "美 112、英 12",
+   "result": "124 枚",
+   "src": "WTH"
+  },
+  {
+   "date": "2017-04-06",
+   "conflict": "敘利亞",
+   "who": "—",
+   "result": "59 枚打 Shayrat 空軍基地",
+   "src": "WTH"
+  },
+  {
+   "date": "2018-04-14",
+   "conflict": "敘利亞",
+   "who": "—",
+   "result": "66 枚",
+   "src": "WTH"
+  },
+  {
+   "date": "2024-01 – 07",
+   "conflict": "葉門",
+   "who": "—",
+   "result": "首波 80 餘枚，至 7 月累計 135 枚",
+   "src": "WTH"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "GPS／慣性＋地形比對 TERCOM",
+   "note": "對照地形高度修正位置",
+   "src": "WTH"
+  },
+  {
+   "phase": "末段",
+   "method": "景象比對 DSMAC",
+   "note": "拍下地面影像與預存影像比對",
+   "src": "WTH"
+  },
+  {
+   "phase": "反艦型",
+   "method": "主動雷達",
+   "note": "",
+   "src": "WTH"
+  }
+ ],
+ "profile": {
+  "k": "land",
+  "v": [
+   {
+    "n": "對地攻擊",
+    "src": "WTH",
+    "pts": [
+     [
+      0,
+      8,
+      "垂直發射，助推"
+     ],
+     [
+      0.06,
+      200,
+      "轉平，渦扇接手（高度為示意）"
+     ],
+     [
+      0.12,
+      40,
+      "30–50 m 低空巡航，GPS／慣性"
+     ],
+     [
+      0.5,
+      40,
+      "地形比對（TERCOM）修正位置",
+      "a"
+     ],
+     [
+      0.82,
+      40,
+      "景象比對（DSMAC）辨認目標",
+      "s"
+     ],
+     [
+      1,
+      0,
+      "命中"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "約 30–50 m",
+    "WTH"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   0.74,
+   "WTH"
+  ],
+  "alt": [
+   40,
+   "WTH"
+  ],
+  "ta": [
+   40,
+   "WTH"
+  ],
+  "g": [
+   2,
+   "unverified"
+  ]
+ },
+ "suppliers": [
+  [
+   "主承包",
+   "Raytheon",
+   "NT"
+  ],
+  [
+   "渦扇發動機",
+   "Williams International",
+   "NT"
+  ],
+  [
+   "固體助推器",
+   "ARC / CSD",
+   "NT"
+  ]
+ ],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "NT": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Tomahawk Cruise Missile",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169229/tomahawk-cruise-missile/"
+  },
+  "NV": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：MK 41 VLS",
+   "url": "https://www.navy.mil/navydata/fact_display.asp?cid=2100&ct=2&tid=550"
+  },
+  "WTH": {
+   "type": "維基",
+   "title": "Wikipedia：Tomahawk missile",
+   "url": "https://en.wikipedia.org/wiki/Tomahawk_missile"
+  }
+ }
+}

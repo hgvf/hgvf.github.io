@@ -1,0 +1,173 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk46",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 46 輕型魚雷",
+  "en": "Mk 46 Lightweight Torpedo"
+ },
+ "year": 1966,
+ "maker": null,
+ "countries": [
+  "US",
+  "AU"
+ ],
+ "summary": null,
+ "specs": {
+  "range": {
+   "value": 7.3,
+   "src": "VT"
+  },
+  "speed_kn": {
+   "value": 45,
+   "src": "VT"
+  },
+  "weight_kg": {
+   "value": 235,
+   "src": "VT"
+  },
+  "length_m": {
+   "value": 2.6,
+   "src": "VT"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "VT"
+  },
+  "propulsion": {
+   "value": "Otto II 燃料活塞引擎",
+   "src": "VT"
+  },
+  "guidance": {
+   "value": "主動或被動/主動聲學",
+   "src": "VT"
+  }
+ },
+ "facts": [
+  [
+   "地位",
+   "NATO 標準輕型魚雷",
+   "VT"
+  ]
+ ],
+ "kpi": [
+  [
+   "速度",
+   "45",
+   "節",
+   "VT"
+  ],
+  [
+   "射程",
+   "7.3",
+   "km",
+   "VT"
+  ],
+  [
+   "彈頭",
+   "44.5",
+   "kg",
+   "VT"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mod 0",
+   "year": 1966,
+   "note": "",
+   "src": "VT"
+  },
+  {
+   "name": "Mod 1",
+   "year": 1970,
+   "note": "加電腦邏輯",
+   "src": "VT"
+  },
+  {
+   "name": "Mod 5",
+   "year": 1984,
+   "note": "幾乎全新設計",
+   "src": "VT"
+  },
+  {
+   "name": "Mod 6",
+   "year": 1989,
+   "note": "",
+   "src": "VT"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "burke",
+   "note": "6 枚",
+   "src": "N"
+  },
+  {
+   "id": "tico",
+   "note": "",
+   "src": "WT"
+  },
+  {
+   "id": "type22",
+   "note": "STWS-2",
+   "src": "F22"
+  }
+ ],
+ "fired_by": [
+  {
+   "id": "mk32",
+   "note": "",
+   "src": "N"
+  },
+  {
+   "id": "asroc",
+   "note": "",
+   "src": "VA"
+  },
+  {
+   "id": "mh60r",
+   "note": "",
+   "src": "unverified"
+  }
+ ],
+ "usage": [],
+ "combat": [],
+ "suppliers": [
+  [
+   "Mod 5 改良",
+   "Honeywell",
+   "VT"
+  ]
+ ],
+ "sources": {
+  "N": {
+   "type": "官方",
+   "title": "美國海軍 Fact File：Destroyers (DDG 51)",
+   "url": "https://www.navy.mil/Resources/Fact-Files/Display-FactFiles/Article/2169871/destroyers-ddg-51/"
+  },
+  "WT": {
+   "type": "維基",
+   "title": "Wikipedia：Ticonderoga-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Ticonderoga-class_cruiser"
+  },
+  "VT": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：Post-WWII Torpedoes of the USA",
+   "url": "https://www.navweaps.com/Weapons/WTUS_PostWWII.php"
+  },
+  "VA": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：ASROC",
+   "url": "https://www.navweaps.com/Weapons/WMUS_ASROC.php"
+  },
+  "F22": {
+   "type": "維基",
+   "title": "Wikipedia：Type 22 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  }
+ }
+}

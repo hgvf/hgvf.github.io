@@ -1,0 +1,150 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "super-etendard",
+ "status": "demo",
+ "revision": "2026-12-24T00:00:00Z",
+ "kind": "platform",
+ "category": "aircraft",
+ "icon": "jet",
+ "name": {
+  "zh": "超級軍旗攻擊機",
+  "en": "Dassault-Breguet Super Étendard"
+ },
+ "year": 1978,
+ "maker": null,
+ "countries": [
+  "FR",
+  "AR"
+ ],
+ "summary": null,
+ "specs": {
+  "max_speed_kmh": {
+   "value": 1205,
+   "src": "FSE"
+  },
+  "combat_radius_km": {
+   "value": 850,
+   "src": "FSE"
+  },
+  "mtow_kg": {
+   "value": 12000,
+   "src": "FSE"
+  },
+  "length_air_m": {
+   "value": 14.31,
+   "src": "FSE"
+  },
+  "propulsion": {
+   "value": "SNECMA Atar 8K-50，49 kN",
+   "src": "FSE"
+  },
+  "radar": {
+   "value": "Thomson-CSF Agave",
+   "src": "FSE"
+  }
+ },
+ "facts": [
+  [
+   "機砲",
+   "DEFA 552 30 mm × 2",
+   "FSE"
+  ],
+  [
+   "半徑條件",
+   "掛 1 枚 AM39 + 1 副油箱，高低高",
+   "FSE"
+  ]
+ ],
+ "kpi": [
+  [
+   "作戰半徑",
+   "850",
+   "km",
+   "FSE"
+  ],
+  [
+   "最大速度",
+   "1,205",
+   "km/h",
+   "FSE"
+  ],
+  [
+   "阿根廷可用",
+   "4",
+   "架",
+   "FSE"
+  ]
+ ],
+ "variants": [],
+ "loadout": [
+  {
+   "id": "exocet-am39",
+   "note": "× 1",
+   "src": "FSE"
+  },
+  {
+   "id": "defa-552",
+   "note": "× 2",
+   "src": "FSE"
+  },
+  {
+   "id": "agave",
+   "note": "",
+   "src": "FSE"
+  }
+ ],
+ "usage": [
+  {
+   "text": "掛 1 枚 AM39 加 1 副油箱，高—低—高作戰半徑 850 km",
+   "src": "FSE"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭",
+   "who": "2 架",
+   "result": "AM39 命中謝菲爾德號",
+   "src": "FX"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "福克蘭",
+   "who": "—",
+   "result": "AM39 打中大西洋運送者號",
+   "src": "FX"
+  }
+ ],
+ "suppliers": [
+  [
+   "機體",
+   "Dassault-Breguet",
+   "FSE"
+  ],
+  [
+   "發動機",
+   "SNECMA Atar 8K-50",
+   "FSE"
+  ],
+  [
+   "雷達",
+   "Thomson-CSF Agave",
+   "FSE"
+  ]
+ ],
+ "aliases": [
+  "super-etendard-am39"
+ ],
+ "sources": {
+  "FSE": {
+   "type": "維基",
+   "title": "Wikipedia：Super Étendard",
+   "url": "https://en.wikipedia.org/wiki/Dassault-Breguet_Super_%C3%89tendard"
+  },
+  "FX": {
+   "type": "維基",
+   "title": "Wikipedia：Exocet",
+   "url": "https://en.wikipedia.org/wiki/Exocet"
+  }
+ }
+}

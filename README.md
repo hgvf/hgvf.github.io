@@ -370,3 +370,21 @@ python earnings-guess/pipeline/cli.py plan --credentials scripts/serviceAccount.
 點字卡會從右側滑出筆記地圖（`js/notemap.js`）：每個 H2 是一棵樹，H3 是節點，點節點看重點與論文連結。
 
 測試：`node --test js/test/*.test.mjs`
+
+## 16. Side Project：Let's gooooo（`lets-gooooo/`）
+
+入口頁每天各翻一張戰例、武器、戰役，並連到三個子站：戰例重播（`replay/`）、武器資料庫（`weapons/`）、戰役地圖集（`war-atlas/`，見第 10 節）。
+
+| 路徑 | 說明 |
+|---|---|
+| `lets-gooooo/data/battles/`、`data/weapons/` | 一筆一檔。`data/generated/` 由 build 產生，不手改 |
+| `lets-gooooo/tools/lets.mjs` | `validate`、`import`、`build`、`spec`、`gaps`、`pull`（Node 18+，無相依套件） |
+| `lets-gooooo/art/` | 換圖放這裡，見 `docs/ART_GUIDE.md`；圖位總表在 `art.html` |
+| `skills/lets-battle-json`、`lets-weapon-json`、`lets-gooooo` | 給 agent 的規格書 |
+| `.github/workflows/sync_lets_gooooo.yml` | 每天 08:45（台灣）把網站新增的資料從 Firestore 搬進 repo |
+
+「新增」要能儲存，需先部署規則（`lets_battles`、`lets_weapons` 兩個 collection）：
+
+```bash
+firebase deploy --only firestore:rules
+```
