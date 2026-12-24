@@ -340,9 +340,8 @@ let mkId=null;
 const mkHtml=s=>MK.split(s).map(([x,m])=>m?'<button class="mkl" data-mk="'+m+'">'+esc(x)+'</button>':esc(x)).join('');
 const mkName=m=>{const x=MK.all[m];return x.zh&&x.zh!==x.en?x.zh+' '+x.en:x.en};
 function mkCards(l){return '<div class="mkc">'+l.map(({id,main,parts})=>{const e=E[id];return '<button class="mki" data-e="'+id+'"><span class="sp">'+picture(id)[0]+'</span><b>'+esc(e.zh)+'</b><small>'+esc(typeOf(id))+(e.yr?' · '+e.yr:'')+'</small>'+(main?'':'<small class="pt">負責：'+esc(parts.join('、'))+'</small>')+'</button>'}).join('')+'</div>'}
-function mkList(l){ // grouped the way the catalogue is
- const order=Object.keys(NAMES),by={};l.forEach(x=>{(by[GRP[E[x.id].cat]]??=[]).push(x)});
- return Object.keys(by).sort((a,b)=>order.indexOf(a)-order.indexOf(b)).map(g=>'<div class="mkg"><h5>'+esc(NAMES[g]||g)+'<small>'+by[g].length+'</small></h5>'+mkCards(by[g].sort((a,b)=>(E[a.id].yr||9999)-(E[b.id].yr||9999)))+'</div>').join('')}
+/** One grid, in catalogue order then by year; each card already names its type. */
+function mkList(l){const o=Object.keys(NAMES),g=x=>o.indexOf(GRP[E[x.id].cat]);return mkCards([...l].sort((a,b)=>g(a)-g(b)||(E[a.id].yr||9999)-(E[b.id].yr||9999)))}
 function mkOpen(m){const M=MK.all[m];if(!M)return;mkId=m;
  const own=MK.of[m]||[],main=own.filter(x=>x.main),part=own.filter(x=>!x.main),kids=Object.keys(MK.all).filter(k=>MK.all[k].into===m);
  const chip=k=>'<button class="chipb" data-mk="'+k+'">'+esc(mkName(k))+'<small>'+(MK.of[k]||[]).length+'</small></button>';
@@ -352,7 +351,7 @@ function mkOpen(m){const M=MK.all[m];if(!M)return;mkId=m;
  let h='<div class="vsh"><div><small>廠商'+(M.country?' · '+esc(CC[M.country]||M.country_zh||M.country):'')+'</small><h3>'+(M.country?flag(M.country,18)+' ':'')+esc(mkName(m))+'</h3></div><div class="vsa"><button class="ib" id="mkX" aria-label="關閉">✕</button></div></div>';
  if(M.about)h+='<p class="mka">'+esc(M.about)+'</p>';
  if(M.into||kids.length)h+='<div class="mkk">'+(M.into?'<span>現在屬於</span>'+chip(M.into):'')+(kids.length?'<span>併入或旗下</span>'+kids.map(chip).join(''):'')+'</div>';
- h+='<div class="vsec"><h4>資料庫裡的武器 '+(main.length+part.length)+'</h4>'+(main.length?mkList(main):part.length?'':'<p class="vs">資料庫還沒有直接掛這家名字的武器。</p>')+(part.length?'<div class="mkg"><h5>參與的子系統<small>'+part.length+'</small></h5>'+mkCards(part)+'</div>':'')+'</div>';
+ h+='<div class="vsec"><h4>資料庫裡的武器 '+(main.length+part.length)+'</h4>'+(main.length?mkList(main):part.length?'':'<p class="vs">資料庫還沒有直接掛這家名字的武器。</p>')+(part.length?'<div class="mkg pt2"><h5>參與的子系統<small>'+part.length+'</small></h5>'+mkCards(part)+'</div>':'')+'</div>';
  kin.forEach(([k,l])=>{h+='<div class="vsec"><h4>'+esc(mkName(k))+' 時期 '+l.length+'</h4>'+mkList(l)+'</div>'});
  if(todo.length)h+='<div class="vsec"><h4>其他主要產品，尚未收錄 '+todo.length+'</h4><div class="mkn">'+todo.map(([p,i])=>'<button data-mknew="'+i+'"><b>'+esc(p.zh)+'</b><small>'+esc(p.en)+'</small><i>'+esc(p.type)+'</i></button>').join('')+'</div><div class="vs">按一下會產生請 agent 新增的指令。</div></div>';
  if(M.url)h+='<p class="vs mks">公司資料'+(P.length?'與產品清單':'')+'來源：<a href="'+esc(M.url)+'" target="_blank" rel="noopener">'+esc(M.url_title||'Wikipedia')+'</a></p>';
