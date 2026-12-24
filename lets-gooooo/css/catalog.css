@@ -1,6 +1,6 @@
 :root{color-scheme:light;--bg:#f3e8d6;--bg2:#e2cead;--card:#f8f0e3;--card2:#efe2cf;--line:#e0ccb3;--ink:#2b1f14;--mut:#75614f;--acc:#b8562a;--atlas:#2f6f6b;--sea:#cdd6d2;--land:#e9dcc3;--landl:#c4ab86}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:linear-gradient(160deg,var(--bg) 45%,var(--bg2)) fixed;background-color:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:linear-gradient(160deg,var(--bg) 45%,var(--bg2)) fixed;background-color:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
 button,input{font:inherit;color:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 h1,h2{margin:0;line-height:1.1;font-weight:800}

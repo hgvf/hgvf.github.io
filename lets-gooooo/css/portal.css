@@ -1,6 +1,6 @@
 :root{color-scheme:light;--bg:#f3e8d6;--card:#f8f0e3;--card2:#efe2cf;--line:#e0ccb3;--ink:#2b1f14;--mut:#75614f;--battle:#b8562a;--weapon:#8a4a22;--atlas:#2f6f6b}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:linear-gradient(160deg,#f3e8d6 45%,#e2cead) fixed;background-color:var(--bg);color:var(--ink);font:16px/1.5 Inter,"Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:linear-gradient(160deg,#f3e8d6 45%,#e2cead) fixed;background-color:var(--bg);color:var(--ink);font:16px/1.5 var(--sans);overflow-x:clip}
 button{font:inherit;color:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--battle);outline-offset:3px}
 header,main{max-width:1240px;margin:0 auto;padding:0 20px}
 .back{display:inline-flex;align-items:center;min-height:44px;color:var(--mut);text-decoration:none;font-size:14.5px;margin-top:10px}

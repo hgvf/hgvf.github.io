@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>換圖清單 · Let's gooooo</title><link rel="icon" href="art/icon.svg">
+<link rel="stylesheet" href="css/font.css">
 <link rel="stylesheet" href="css/portal.css">
 <style>
 h1{font-size:clamp(34px,5vw,56px);letter-spacing:-.02em}h2{font-size:22px;margin:28px 0 6px}.lead{max-width:62ch;margin:0 0 14px}
@@ -25,7 +26,7 @@ import { DRAW } from './js/engine/drawings.js';
 const [ids, B] = await Promise.all([getJSON('data/generated/weapon-ids.json'), getJSON('data/generated/battles.json'), artReady]);
 const full = await Promise.all(B.battles.map(b => getJSON(`data/battles/${b.id}.json`))), label = {}; for (const b of full) for (const k in b.drawings || {}) label[k] = b.drawings[k].label;
 const S = [['戰例', '封面 1600×800；命中特寫 1000×520 去背', B.battles.flatMap(b => [[`battles/${b.id}/cover`, `${b.title.zh} 封面`], [`battles/${b.id}/hit`, `${b.title.zh} 命中特寫`]])],
- ['平台外型', '側視 400×112、俯視 400×130 的倍數，去背', Object.keys(DRAW).map(k => [`platforms/${k}`, label[k] || k, DRAW[k]])],
+ ['平台外型', '側視 400×112、俯視 400×130 的倍數，去背', Object.keys(DRAW).map(k => [`platforms/${k}`, label[k] || { bizjet: '商務噴射機', delta: '三角翼戰機' }[k] || k, DRAW[k]])],
  ['特效', '正方形去背動畫（動態 WebP 或 GIF）', [['effects/explosion', '命中爆炸']]],
  ['3D 模型', 'GLB，艦艏或機頭朝 +X', [...['ship', 'jet', 'prop', 'heli', 'msl', 'tank'].map(k => [`models/${k}`, `${k} 通用`]), ...Object.keys(label).map(k => [`models/${k}`, label[k]])]],
  ['武器', '1200×600，去背', ids.map(w => [`weapons/${w.id}`, w.zh])]];
