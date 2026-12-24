@@ -176,22 +176,6 @@ export const PROJECTS = [
     ],
     tags: ['three.js', 'SVG', 'Firestore', 'LLM Skill', 'GitHub Pages'],
   },
-  {
-    name: 'War Atlas',
-    group: 'tool',
-    icon: '🗺️',
-    url: 'war-atlas/index.html',
-    internal: true,
-    tagline: '戰役地圖集',
-    description: '互動式戰役地圖：依戰爭篩選，查看參戰方、戰鬥序列、兵力、武器型號對比與傷亡，並以時間軸播放各階段推進。',
-    features: [
-      '戰役檔案：參戰方、指揮官、番號、兵力與傷亡',
-      '武器型號與規格並排比較',
-      '分階段動畫：進攻路線、戰線與事件',
-      '貼上 skill 產生的 JSON 即可登錄新戰役',
-    ],
-    tags: ['Leaflet', 'Firestore', 'LLM Skill', 'GitHub Pages'],
-  },
 ];
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c =>
