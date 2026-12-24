@@ -1,5 +1,6 @@
 // Data layer: one row per plate appearance (data/<season>/pa_*.parquet) becomes candles.
 import './runtime.js';
+import {ICON, FLAG} from './icons.js';
 const FILES = ['bat', 'pit'].flatMap((s) => ['ale', 'alc', 'alw', 'nle', 'nlc', 'nlw'].map((d) => `${s}_${d}`));
 const KEYS = ['tal', 'opp_', 'plt', 'rol', 'pk', 'hom', 'wea', 'dfn', 'form', 'luck'], WK = ['wind', 'pr', 'w_sp', 'w_pen', 'w_hand', 'w_park', 'w_home', 'w_wea', 'w_dfn', 'w_vel', 'w_form'];
 // 檔案裡都是整數：十個因素和 wOBA 是千分之一，乘上當季的 rpw（1.000 wOBA 值幾分）換算成得分（分）後正數代表對這位球員有利
@@ -8,7 +9,7 @@ FILES.forEach((f) => dash.loader(`pa_${f}`, (raw) => {
   return raw.map((r) => {
     const at = `${r.pid}-${r.g}`, w = r.rpw, pre = KEYS.slice(0, 8).reduce((s, q) => s + r[q], 0); k = at === last ? k + 1 : 1; last = at;
     const o = {id: `${at}-${k}`, pid: r.pid, game: r.g, n: k, date: r.date, opp: r.opp, home: r.h, inning: r.i, vs: r.vs, hand: r.s ? '右' : '左', event: r.event, counted: r.q,
-      who: `${r.vs}（${r.s ? '右' : '左'}）`, result: r.b ? `${r.event}・Barrel` : r.event, ev: by(r.ev, 10), la: r.la ?? null, barrel: r.b, woba: r.w / 1000, xwoba: r.x / 1000, league: r.mu / 1000,
+      who: `${r.vs}（${r.s ? '右' : '左'}）`, result: r.event, ev: by(r.ev, 10), la: r.la ?? null, barrel: r.b, hard: r.ev >= 950 ? 1 : 0, swing: by(r.sw, 10), fast: r.sw >= 750 ? 1 : 0, tense: r.li >= 150 ? 1 : 0, woba: r.w / 1000, xwoba: r.x / 1000, league: r.mu / 1000,
       base: run(pre, w), total: run(pre + r.form + r.luck, w), tension: r.li / 100, ump: by(r.ump, 1000), speed: by(r.v, 10), speed_n: r.vn, act: r.c, act_exp: (r.ce ?? 0) / 100, act_n: r.cn, gid: r.gid ?? null, pr: r.pr ?? null};
     KEYS.forEach((q) => { o[q] = run(r[q], w); });
     // 開打前就知道的順逆風：紅 K 機率多或少幾個百分點，同一場的每個打席都一樣
@@ -17,11 +18,14 @@ FILES.forEach((f) => dash.loader(`pa_${f}`, (raw) => {
   });
 }));
 
+// 選定的球員；「關鍵時刻」只留張力 1.5 以上的打席
+const rowsFor = (pa) => { const p = dash.params(), id = Number(p.player); return pa.filter((r) => r.pid === id && (p.only !== 'clutch' || r.tense)); };
+
 FILES.forEach((f) => dash.calc(`k_${f}`, {
   inputs: [`pa_${f}`],
   // 選定球員的打席依序累加，做成開高低收、均線、盤前風向、張力、手氣、心理與身體指標，並標出每日 K 線型態
   fn: (pa) => {
-    const P = dash.params(), bat = P.side === 'bat', rows = pa.filter((r) => r.pid === Number(P.player));
+    const P = dash.params(), bat = P.side === 'bat', rows = rowsFor(pa);
     if (!rows.length) return [];
     const on = KEYS.filter((_, i) => String(P.fac).includes('tohrpawdfl'[i]));
     const SET = bat ? {m1: 5, m2: 20, recent: 10, body: 5} : {m1: 3, m2: 10, recent: 5, body: 1};
@@ -102,7 +106,7 @@ FILES.forEach((f) => dash.calc(`sum_${f}`, {
   inputs: [`pa_${f}`],
   // 整季每個因素的得分總和（分），以及最冤的一個打席
   fn: (pa) => {
-    const P = dash.params(), rows = pa.filter((r) => r.pid === Number(P.player)); if (!rows.length) return [];
+    const P = dash.params(), rows = rowsFor(pa); if (!rows.length) return [];
     return [{id: String(P.player), ...Object.fromEntries([...KEYS, 'total'].map((k) => [k, Math.round(rows.reduce((s, r) => s + r[k], 0) * 10) / 10])), worst: rows.reduce((m, r) => (r.luck < m.luck ? r : m)).id}];
   },
 }));
@@ -111,17 +115,17 @@ FILES.forEach((f) => dash.calc(`vs_${f}`, {
   inputs: [`pa_${f}`],
   // 整季對每支球隊的得分總和（分）
   fn: (pa) => {
-    const pid = Number(dash.params().player), by = new Map(), r1 = (v) => Math.round(v * 10) / 10;
-    pa.forEach((r) => { if (r.pid !== pid) return; const o = by.get(r.opp) ?? {opp: r.opp, g: new Set(), total: 0}; o.g.add(r.game); o.total += r.total; by.set(r.opp, o); });
+    const by = new Map(), r1 = (v) => Math.round(v * 10) / 10;
+    rowsFor(pa).forEach((r) => { const o = by.get(r.opp) ?? {opp: r.opp, g: new Set(), total: 0}; o.g.add(r.game); o.total += r.total; by.set(r.opp, o); });
     return [...by.values()].map((o) => ({opp: o.opp, games: o.g.size, total: r1(o.total)})).sort((a, b) => b.total - a.total);
   },
 }));
 
 dash.calc('teamboard', {
-  inputs: ['boards'],
-  // 目前選的排行榜，每隊取球員的平均
-  fn: (boards) => {
-    const P = dash.params(), by = new Map(); boards.forEach((r) => { const v = r[P.board]; if (r.side !== P.side || v == null) return; const o = by.get(r.team) ?? {team: r.team, n: 0, sum: 0}; o.n++; o.sum += v; by.set(r.team, o); });
+  inputs: ['boards', 'season'],
+  // 目前選的排行榜，每隊取上榜球員的平均
+  fn: (boards, season) => {
+    const P = dash.params(), least = season[0]?.rank ?? 0, by = new Map(); boards.forEach((r) => { const v = r[P.board]; if (r.side !== P.side || v == null || r.pa < least) return; const o = by.get(r.team) ?? {team: r.team, n: 0, sum: 0}; o.n++; o.sum += v; by.set(r.team, o); });
     return [...by.values()].map((o) => ({team: o.team, n: o.n, mean: Math.round(o.sum / o.n * 100) / 100}));
   },
 });
@@ -170,19 +174,44 @@ window.KL = (() => {
   const game = (gid) => (gid == null ? null : memo('games', 'games', (R) => new Map(R.map((r) => [r.gid, r])))?.get(gid) ?? null);
   // a team's short name in a small plate
   const badge = (team, cls) => { const t = teams()?.get(team), s = el('span', `kl-logo${cls ? ` ${cls}` : ''}`, t?.team ?? team); s.title = t?.zh ?? team; return s; };
+  // plate appearances it takes to be ranked; players below it have a page of their own but stay out of the rankings
+  const least = () => { const g = dash.data('season'); return g.status === 'ok' ? g.data[0]?.rank ?? 0 : 0; };
+  // an icon that stands in for a word; the word shows on hover and is read aloud
+  const pic = (k, z = 15) => `<svg viewBox="0 0 24 24" width="${z}" height="${z}" aria-hidden="true">${ICON[k]}</svg>`;
+  const mark = (k, name, cls = '', z = 14) => { const s = el('span', `kl-mk${cls ? ` ${cls}` : ''}`); s.innerHTML = pic(k, z); if (name) { s.setAttribute('role', 'img'); s.setAttribute('aria-label', name); s.dataset.tip = name; } return s; };
+  const ANSWER = {會: 'yes', 有差: 'yes', 有用: 'yes', 有一點: 'half', 一點點: 'half', 一半: 'half', 不會: 'no', 沒差: 'no', 沒用: 'no', 相反: 'anti'};
+  const verdict = (word) => mark(ANSWER[word], word, `kl-vd is-${ANSWER[word]}`, 13);
+  // Barrel, HardHit and Fast Swing
+  const HIT = {barrel: 'Barrel', hard: 'HardHit', fast: 'Fast Swing'}, glyphs = (r) => Object.keys(HIT).filter((k) => r[k]);
+  const icon = (k, r) => { const s = mark(k, k === 'fast' && r ? `${HIT[k]} ${r.swing.toFixed(1)} mph` : HIT[k], '', 15); s.className = `kl-ic is-${k}`; return s; };
+  const icons = (r) => glyphs(r).map((k) => icon(k, r));
+  // results in scorekeeping shorthand; KL is a strikeout looking, written as a mirrored K
+  const ENDS = {'1B': '一壘安打', '2B': '二壘安打', '3B': '三壘安打', HR: '全壘打', BB: '保送', IBB: '故意四壞', HBP: '觸身球', K: '揮棒三振', KL: '沒揮棒的三振', GO: '滾地球出局', FO: '飛球出局', LO: '平飛球出局', PO: '小飛球出局', OUT: '出局', FC: '野手選擇或封殺', GIDP: '滾地球雙殺', DP: '雙殺', TP: '三殺', SF: '高飛犧牲打', SH: '犧牲觸擊', E: '失誤上壘', CI: '捕手妨礙打擊'};
+  const ending = (code) => { const [a, b] = code.split(' '); return `${ENDS[a] ?? a}${b ? '，雙殺' : ''}`; };
+  const result = (code) => { const s = el('span', 'kl-ev'), [a, b] = code.split(' '); s.setAttribute('role', 'img'); s.setAttribute('aria-label', ending(code)); s.dataset.tip = ending(code); s.append(a === 'KL' ? el('span', 'kl-flip', 'K') : a, b ? ` ${b}` : ''); return s; };
+  // a value on its line, measured from the middle
+  const track = (v, [a, b], mid, tone) => { const h = el('span', 'kl-track'); requestAnimationFrame(() => { const W = h.clientWidth; if (W < 24) return; const x = d3.scaleLinear([a, b], [6, W - 6]), s = d3.create('svg').attr('width', W).attr('height', 14).attr('aria-hidden', 'true'); s.append('line').attr('class', 'kl-axis').attr('x1', 0).attr('x2', W).attr('y1', 7).attr('y2', 7); s.append('line').attr('class', 'kl-avg').attr('x1', x(mid)).attr('x2', x(mid)).attr('y1', 2).attr('y2', 12).attr('opacity', .45); s.append('line').attr('class', `kl-stem ${tone}`).attr('x1', x(mid)).attr('x2', x(v)).attr('y1', 7).attr('y2', 7); s.append('circle').attr('class', `kl-dot ${tone}`).attr('cx', x(v)).attr('cy', 7).attr('r', 4.5); h.replaceChildren(s.node()); }); return h; };
   const current = () => String(dash.params().tag ?? '');
   const setTag = (id) => dash.setParams({tag: current() === id ? '' : id});
-  // one clickable tag; everything on the page that lists players follows it
-  const tag = (id, n) => {
-    const d = tagDefs()?.get(id); if (!d) return null; const b = el('button', `kl-t is-${{風格: 'style', 狀態: 'state'}[d.dim] ?? 'id'}`); b.type = 'button'; if (d.dim === '球隊') b.append(badge(id.slice(5)));
-    b.append(el('span', '', d.label)); if (n != null) b.append(el('small', '', String(n))); b.setAttribute('aria-pressed', String(current() === id)); b.setAttribute('aria-label', `${d.dim}：${d.label}，看同標籤的球員`); b.addEventListener('click', () => setTag(id)); return b;
+  // a team's plate, a flag or a position's short name says a tag without its words
+  const POS = {捕手: 'C', 一壘手: '1B', 二壘手: '2B', 三壘手: '3B', 游擊手: 'SS', 左外野手: 'LF', 中外野手: 'CF', 右外野手: 'RF', 外野手: 'OF', 指定打擊: 'DH', 先發投手: 'SP', 後援投手: 'RP'}, pos = (name) => POS[name] ?? name;
+  const flag = (land) => { if (!FLAG[land]) return null; const s = el('span', 'kl-nat'); s.innerHTML = `<svg viewBox="0 0 24 16" width="18" height="12" aria-hidden="true">${FLAG[land]}</svg>`; return s; };
+  const face = (id, d) => (d.dim === '球隊' ? badge(id.slice(5)) : d.dim === '出生地' ? flag(id.slice(5)) : POS[d.label] ? el('span', '', POS[d.label]) : null);
+  // the arm or side of an opponent: R or L after the name
+  const hand = (r, verb) => { const s = el('span', 'kl-hand', r.hand === '右' ? 'R' : 'L'); s.setAttribute('role', 'img'); s.setAttribute('aria-label', `${r.hand}${verb}`); s.dataset.tip = `${r.hand}${verb}`; return s; };
+  // one clickable tag; everything on the page that lists players follows it. `full` spells it out beside its icon
+  const tag = (id, n, full = n != null) => {
+    const d = tagDefs()?.get(id); if (!d) return null; const b = el('button', `kl-t is-${{風格: 'style', 狀態: 'state'}[d.dim] ?? 'id'}`), f = face(id, d); b.type = 'button'; if (f) { f.removeAttribute('title'); b.append(f); }
+    if (!f || full) b.append(el('span', '', d.label)); else b.dataset.tip = d.label; if (n != null) b.append(el('small', '', String(n))); b.setAttribute('aria-pressed', String(current() === id)); b.setAttribute('aria-label', `${d.dim}：${d.label}，看同標籤的球員`); b.addEventListener('click', () => setTag(id)); return b;
   };
-  // the ? that keeps an explanation out of the way until it is wanted
+  // the ? that keeps an explanation out of the way until it is wanted; with a name, the name itself opens it
   let helps = 0;
-  const help = (body) => { const q = el('span', 'kl-q'), b = el('button', 'kl-qb', '?'), t = el('span', 'kl-qt'); b.type = 'button'; b.setAttribute('aria-label', '說明'); t.id = `hx-${helps++}`; t.setAttribute('role', 'tooltip'); b.setAttribute('aria-describedby', t.id); t.append(body); q.append(b, t); return q; };
-  const place = (e) => { const q = e.target.closest?.('.kl-q'); if (!q) return; const t = q.querySelector('.kl-qt'), host = q.closest('.kl').getBoundingClientRect(), b = q.getBoundingClientRect(), w = t.offsetWidth; t.style.setProperty('--x', `${Math.round(Math.max(host.left, Math.min(host.right - w, b.left + b.width / 2 - w / 2)) - b.left)}px`); };
+  const help = (body, name) => { const q = el('span', 'kl-q'), b = el('button', name ? 'kl-qn' : 'kl-qb', name ?? '?'), t = el('span', 'kl-qt'); b.type = 'button'; if (!name) b.setAttribute('aria-label', '說明'); t.id = `hx-${helps++}`; t.setAttribute('role', 'tooltip'); b.setAttribute('aria-describedby', t.id); t.append(body); q.append(b, t); return q; };
+  // a word shown beside an icon opens to the left where the right side has no room
+  const room = (e) => { const x = e.target.closest?.('[data-tip]'); if (!x) return; const host = (x.closest('.kl-scroll,.kl') ?? document.body).getBoundingClientRect(); x.classList.toggle('is-left', x.getBoundingClientRect().right + 16 + 12.5 * x.dataset.tip.length > Math.min(host.right, innerWidth)); };
+  const place = (e) => { room(e); const q = e.target.closest?.('.kl-q'); if (!q) return; const t = q.querySelector('.kl-qt'), host = q.closest('.kl').getBoundingClientRect(), b = q.getBoundingClientRect(), w = t.offsetWidth; t.style.setProperty('--x', `${Math.round(Math.max(host.left, Math.min(host.right - w, b.left + b.width / 2 - w / 2)) - b.left)}px`); };
   ['pointerover', 'focusin'].forEach((k) => document.addEventListener(k, place));
-  return {game, teams, tagDefs, tagsOf, members, badge, tag, setTag, help, NS, sign, num, el, day, player, file, wait, tip, line, candles, view, chosen, focus, picked, svg, pick: null, win: null};
+  return {ending, result, least, ICON, pic, mark, verdict, glyphs, icon, icons, pos, hand, track, rowsFor, game, teams, tagDefs, tagsOf, members, badge, tag, setTag, help, NS, sign, num, el, day, player, file, wait, tip, line, candles, view, chosen, focus, picked, svg, pick: null, win: null};
 })();
 
 // A link can carry a player or a board that this side does not have; fall back to the usual ones.

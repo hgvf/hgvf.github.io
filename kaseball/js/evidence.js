@@ -3,7 +3,7 @@ import './chart.js';
 const {el, sign, num, svg: canvas} = KL, P = () => dash.params();
 const rowsOf = (id, side) => { const g = dash.data(id); return g.status === 'ok' ? g.data.filter((r) => !side || r.side === side) : []; };
 const cell = (n, source, field, where) => { n.dataset.source = source; n.dataset.field = field; n.dataset.where = where; return n; };
-const shown = (u, v) => sign(v, u === 'mph' ? 2 : 1), UNIT = {pp: '百分點', mph: 'mph', 點: '點'};
+const shown = (u, v) => sign(v, u === 'mph' ? 2 : 1), UNIT = {pp: '百分點', mph: 'mph', 點: '點', 棒: '棒／100 球'};
 const range = (u, lo, hi) => `${shown(u, lo)} 到 ${shown(u, hi)}`;
 const plot = (box, ids) => { const w = el('div', 'kl-plot'); w.dataset.source = ids; box.append(w); return w; };
 const at = (e, s) => { const r = s.node().getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
@@ -31,14 +31,13 @@ const mph = (s) => (s.includes('以上') ? s.replace(' 以上', ' mph 以上') :
 const said = (R, name, val) => R.map((r) => `${name(r)} ${val(r)}`).join('，');
 
 // ---------- 心理面: one question, one answer, one number
-const CHIP = {會: 'is-yes', 有一點: 'is-half', 不會: 'is-no', 相反: 'is-anti', 一半: 'is-half'};
 dash.draw('asks', (box) => {
   if (KL.wait(box, 'asks')) return; box.replaceChildren();
   d3.groups(rowsOf('asks', P().side), (r) => r.q).sort((a, b) => a[1][0].ord - b[1][0].ord).forEach(([, Q]) => {
     const m = Q.find((r) => r.show), c = el('div', 'kl-ask'), t = el('div', 'kl-ask-t'), n = el('p', 'kl-ask-n'), why = el('span'); c.id = `ask-${m.side}-${m.q}`;
     [...Q].sort((a, b) => b.show - a.show).forEach((r) => KL.line(why, r.name, `${num(r.base, r.dec)} → ${num(r.after, r.dec)}${r.unit === '%' ? '%' : r.unit === 'mph' ? ' mph' : ''}${r.sure ? '' : '（可能是巧合）'}`)); KL.line(why, '次數', d3.format(',')(m.n));
-    t.append(el('span', `kl-chip ${CHIP[m.answer]}`, m.answer), KL.help(why)); n.append(cell(el('span', '', num(m.base, m.dec)), 'asks', 'base', `id=${m.id}`), el('i', '', '→'), cell(el('b', '', num(m.after, m.dec)), 'asks', 'after', `id=${m.id}`), el('small', '', `${m.name}${m.unit === 'wOBA' ? '' : `（${m.unit}）`}`));
-    c.append(t, el('h3', '', m.text), n, el('p', 'kl-ask-s', m.so)); box.append(c);
+    t.append(KL.verdict(m.answer), el('h3', '', m.text), KL.help(why)); n.append(cell(el('span', '', num(m.base, m.dec)), 'asks', 'base', `id=${m.id}`), el('i', '', '→'), cell(el('b', '', num(m.after, m.dec)), 'asks', 'after', `id=${m.id}`), el('small', '', `${m.name}${m.unit === 'wOBA' ? '' : `（${m.unit}）`}`));
+    c.append(t, n, el('p', 'kl-ask-s', m.so)); box.append(c);
   });
 });
 const am = {bat: 'fps', pit: 'velo'};
@@ -63,22 +62,47 @@ dash.draw('slump', (box) => {
   });
 });
 
-// ---------- 心理面: this player's own reactions
-dash.draw('traits', (box) => {
-  if (KL.wait(box, 'players', 'traits', 'traitmeta')) return; const p = KL.player(); box.replaceChildren(); if (!p) return;
-  const all = rowsOf('traitmeta', p.side).sort((a, b) => b.rel - a.rel), M = all.filter((m) => m.rel >= .3), T = rowsOf('traits', p.side), pl = new Map(rowsOf('players').map((r) => [r.key, r])), list = el('div', 'kl-traits'); box.append(list);
-  const items = M.map((m) => { const d = el('div', 'kl-trait'); list.append(d); return [m, d]; });
-  items.forEach(([m, d]) => {
-    const A = T.filter((r) => r.metric === m.metric), me = A.find((r) => r.pkey === p.key), sure = m.rel >= .6, why = el('span'), head = el('div', 'kl-trait-h'), h = el('span', 'kl-h'), v = el('span', 'kl-trait-v'); KL.line(why, '兩半場次的一致程度', num(m.rel, 2)); KL.line(why, '聯盟平均', `${shown(m.unit, m.league)} ${UNIT[m.unit]}`);
-    const top = el('span'); top.append('前三名：'); A.filter((r) => pl.has(r.pkey)).sort((a, b) => a.rank - b.rank).slice(0, 3).forEach((r, i) => { if (i) top.append('、'); top.append(link(r.label, () => dash.setParams({player: pl.get(r.pkey).id}))); }); why.append(top);
-    h.append(el('b', '', m.name), el('span', `kl-chip ${sure ? 'is-yes' : 'is-half'}`, sure ? '準' : '看看就好'), KL.help(why)); if (me) v.append(cell(el('b', '', shown(m.unit, me.est)), 'traits', 'est', `id=${me.id}`), ` ${UNIT[m.unit]}・第 `, cell(el('b', '', String(me.rank)), 'traits', 'rank', `id=${me.id}`), `／${me.of} 名`); else v.append('樣本不足'); head.append(h, v); d.append(head);
+// ---------- 心理面: this player's own reactions; every other player is a thin line behind the dot
+const traitRow = (list, m, p, T, pl) => {
+  const d = el('div', 'kl-trait'); list.append(d); const A = T.filter((r) => r.metric === m.metric), me = A.find((r) => r.pkey === p.key), sure = m.rel >= .6, why = el('span'), head = el('div', 'kl-trait-h'), h = el('span', 'kl-h'), v = el('span', 'kl-trait-v'); KL.line(why, '兩半場次的一致程度', num(m.rel, 2)); KL.line(why, '聯盟平均', `${shown(m.unit, m.league)} ${UNIT[m.unit]}`);
+  const top = el('span'); top.append('前三名：'); A.filter((r) => pl.has(r.pkey)).sort((a, b) => a.rank - b.rank).slice(0, 3).forEach((r, i) => { if (i) top.append('、'); top.append(link(r.label, () => dash.setParams({player: pl.get(r.pkey).id}))); }); why.append(top);
+  h.append(el('b', '', m.name.replace('關鍵時刻，', '')), KL.mark(sure ? 'bars3' : 'bars1', sure ? '準' : '看看就好'), KL.help(why)); if (me) v.append(cell(el('b', '', shown(m.unit, me.est)), 'traits', 'est', `id=${me.id}`), ` ${UNIT[m.unit]}・第 `, cell(el('b', '', String(me.rank)), 'traits', 'rank', `id=${me.id}`), `／${me.of} 名`); else v.append('樣本不足'); head.append(h, v); d.append(head);
+  requestAnimationFrame(() => {
     const w = plot(d, 'traits traitmeta'), W = Math.max(220, w.clientWidth), H = 34, x = d3.scaleLinear([Math.min(m.lo, 0), Math.max(m.hi, 0)], [6, W - 6]).clamp(true), s = canvas(W, H, `${m.name}：${p.label} ${me ? shown(m.unit, me.est) : '樣本不足'}，聯盟平均 ${shown(m.unit, m.league)}`);
     s.append('line').attr('class', 'kl-axis').attr('x1', 6).attr('x2', W - 6).attr('y1', 14).attr('y2', 14); s.append('g').selectAll('line').data(A).join('line').attr('class', 'kl-rug').attr('x1', (r) => x(r.est)).attr('x2', (r) => x(r.est)).attr('y1', 8).attr('y2', 20);
     s.append('line').attr('class', 'kl-avg').attr('x1', x(m.league)).attr('x2', x(m.league)).attr('y1', 3).attr('y2', 25); if (me) s.append('circle').attr('class', 'kl-me').attr('cx', x(me.est)).attr('cy', 14).attr('r', 6);
     s.append('text').attr('class', 'kl-tick').attr('x', 6).attr('y', H - 1).text(shown(m.unit, m.lo)); s.append('text').attr('class', 'kl-tick').attr('x', W - 6).attr('y', H - 1).attr('text-anchor', 'end').text(`${shown(m.unit, m.hi)} ${UNIT[m.unit]}`); w.append(s.node());
-    const tip = KL.tip(w); s.on('pointermove pointerdown', (e) => { const [px] = at(e, s), r = d3.least(A, (q) => Math.abs(x(q.est) - px)); tip.show(x(r.est), 14, (t) => { t.append(el('strong', '', r.label)); KL.line(t, m.name, `${shown(m.unit, r.est)} ${UNIT[m.unit]}`); KL.line(t, '排名', `${r.rank}／${r.of}`); }); }).on('pointerleave', () => tip.hide());
+    const tip = KL.tip(w); s.on('pointermove pointerdown', (e) => { const [px] = at(e, s), r = d3.least(A, (q) => Math.abs(x(q.est) - px)); tip.show(x(r.est), 14, (t) => { t.append(el('strong', '', r.label)); KL.line(t, m.name.replace('關鍵時刻，', ''), `${shown(m.unit, r.est)} ${UNIT[m.unit]}`); KL.line(t, '排名', `${r.rank}／${r.of}`); }); }).on('pointerleave', () => tip.hide());
   });
-  const dim = all.filter((m) => m.rel < .3); if (dim.length) { const q = el('p', 'kl-h kl-dim'); q.append(el('span', 'kl-chip is-no', '分不出個人差異'), el('span', '', dim.map((m) => m.name.replace('，', '的')).join('、'))); box.append(q); }
+  return me;
+};
+const byKey = () => new Map(rowsOf('players').map((r) => [r.key, r]));
+dash.draw('traits', (box) => {
+  if (KL.wait(box, 'players', 'traits', 'traitmeta')) return; const p = KL.player(); box.replaceChildren(); if (!p) return;
+  const all = rowsOf('traitmeta', p.side).filter((m) => !m.metric.startsWith('li_')).sort((a, b) => b.rel - a.rel), T = rowsOf('traits', p.side), pl = byKey(), list = el('div', 'kl-traits'); box.append(list);
+  all.filter((m) => m.rel >= .3).forEach((m) => traitRow(list, m, p, T, pl));
+  const dim = all.filter((m) => m.rel < .3); if (dim.length) { const q = el('p', 'kl-h kl-dim'); q.append(KL.mark('bars0', '分不出個人差異'), el('span', '', dim.map((m) => m.name.replace('，', '的')).join('、'))); box.append(q); }
+});
+
+// ---------- 心理面: the same player when the game hangs on it. Left: how he reacts (four seasons); right: this season's numbers
+const NERVE = {
+  bat: {metric: 'li_swing', words: ['更敢揮', '更沉得住氣'], act: [['fps', '首球揮棒'], ['zsw', '好球帶揮棒'], ['chase', '追打壞球'], ['bs', '揮棒速度', 'mph']], res: [['woba', 'wOBA', '', 1], ['hard', 'HardHit', '%', 1], ['k', '三振', '%', -1], ['bb', '保送', '%', 1]]},
+  pit: {metric: 'li_velo', words: ['更會催球速', '比較不催球速'], act: [['velo', '速球球速', 'mph'], ['zone', '投進好球帶']], res: [['woba', '被打 wOBA', '', -1], ['hard', '被 HardHit', '%', -1], ['k', '三振', '%', 1], ['bb', '保送', '%', -1]]},
+};
+dash.draw('clutch', (box) => {
+  if (KL.wait(box, 'players', 'clutch', 'traits', 'traitmeta')) return; const p = KL.player(); box.replaceChildren(); if (!p) return;
+  const N = NERVE[p.side], pl = byKey(), C = rowsOf('clutch', p.side), me = C.find((r) => r.key === p.key), M = rowsOf('traitmeta', p.side).filter((m) => m.metric.startsWith('li_') && m.rel >= .3).sort((a, b) => b.rel - a.rel), T = rowsOf('traits', p.side), mine = T.find((r) => r.pkey === p.key && r.metric === N.metric); if (!me) return;
+  const pr = mine ? Math.max(0, Math.min(99, Math.round(100 * (mine.of - mine.rank + .5) / mine.of))) : null, head = el('div', 'kl-nerve'), big = (label, value, note, tone) => { const d = el('div'); d.append(el('span', '', label), typeof value === 'string' ? el('b', tone, value) : value, el('small', '', note)); head.append(d); };
+  big('心理反應', mine ? (pr >= 80 ? N.words[0] : pr <= 20 ? N.words[1] : '和多數人差不多') : '樣本不足', mine ? `PR ${pr}` : '要累積更多打席'); big('關鍵時刻得分', cell(el('b', me.pts >= .05 ? 'is-up' : me.pts <= -.05 ? 'is-dn' : '', sign(me.pts, 1)), 'clutch', 'pts', `key=${me.key}`), `分，${me.n} 個打席`);
+  const go = el('button', 'kl-btn kl-go'); go.type = 'button'; go.append(KL.mark('candles'), 'K 線'); go.setAttribute('aria-label', '只看關鍵時刻的 K 線'); go.dataset.tip = '只看關鍵時刻'; go.addEventListener('click', () => KL.open(p.side, p.id, 'clutch')); head.append(go);
+  const half = el('div', 'kl-half'), left = el('div', 'kl-traits is-one'), right = el('div', 'kl-scroll'); M.forEach((m) => traitRow(left, m, p, T, pl)); half.append(left, right); box.append(head, half);
+  // the league column is the average change of everyone who qualifies for the rankings, weighted by clutch plate appearances
+  const R = C.filter((r) => (pl.get(r.key)?.pa ?? 0) >= KL.least()), mean = (k) => { const S = R.filter((r) => r[`${k}1`] != null && r[`${k}0`] != null), n = S.reduce((s, r) => s + r.n, 0); return n ? S.reduce((s, r) => s + (r[`${k}1`] - r[`${k}0`]) * r.n, 0) / n : null; };
+  const t = el('table', 'kl-table kl-ntable'), hr = el('tr'), th = el('thead'); ['這一季', '平常', '關鍵', '差', '聯盟'].forEach((x, i) => { const c = el('th', i ? '' : 'is-text', x); c.scope = 'col'; hr.append(c); }); th.append(hr); t.append(th);
+  [['出手', N.act], ['成績', N.res]].forEach(([name, rows]) => { const b = el('tbody'); rows.forEach(([k, label, unit = '%', good]) => {
+    const d = k === 'woba' ? 3 : 1, a = me[`${k}0`], c = me[`${k}1`], v = a == null || c == null ? null : c - a, tr = el('tr'), hd = el('th', 'is-text', label); hd.scope = 'row'; if (unit) hd.append(el('small', '', unit));
+    tr.append(hd, cell(el('td', '', num(a, d)), 'clutch', `${k}0`, `key=${me.key}`), cell(el('td', '', num(c, d)), 'clutch', `${k}1`, `key=${me.key}`), el('td', good && v && Math.abs(v) >= .5 / 10 ** d ? (v * good > 0 ? 'is-up' : 'is-dn') : '', sign(v, d)), el('td', 'is-mut', sign(mean(k), d))); b.append(tr); }); b.dataset.name = name; t.append(b); });
+  right.append(t);
 });
 
 // ---------- 環境: what each factor known beforehand is worth, and whether 2026 agreed
@@ -93,7 +117,7 @@ dash.draw('climate', (box) => {
     tipOf: (t, r) => { t.append(el('strong', '', r.label)); KL.line(t, '每隊每場', `${f(r.runs)} 分（${f(r.lo)} 到 ${f(r.hi)}）`); KL.line(t, '比賽', d3.format(',')(r.games)); }});
 });
 // ranked rows with a logo and a track, used for parks, opponents and players
-const track = (v, [a, b], mid, tone) => { const h = el('span', 'kl-track'); requestAnimationFrame(() => { const W = h.clientWidth; if (W < 24) return; const x = d3.scaleLinear([a, b], [6, W - 6]), s = d3.create('svg').attr('width', W).attr('height', 14).attr('aria-hidden', 'true'); s.append('line').attr('class', 'kl-axis').attr('x1', 0).attr('x2', W).attr('y1', 7).attr('y2', 7); s.append('line').attr('class', 'kl-avg').attr('x1', x(mid)).attr('x2', x(mid)).attr('y1', 2).attr('y2', 12).attr('opacity', .45); s.append('line').attr('class', `kl-stem ${tone}`).attr('x1', x(mid)).attr('x2', x(v)).attr('y1', 7).attr('y2', 7); s.append('circle').attr('class', `kl-dot ${tone}`).attr('cx', x(v)).attr('cy', 7).attr('r', 4.5); h.replaceChildren(s.node()); }); return h; };
+const {track} = KL;
 const tone = (v, e = .005) => (v >= e ? 'is-up' : v <= -e ? 'is-dn' : '');
 let foe = 'sp', hand = 'runs';
 pickBy('[data-foe]', 'foe', (k, b) => { foe = k; press('[data-foe]', (n) => n === b); dash.draw('foes'); });
@@ -106,7 +130,7 @@ pickBy('[data-hand]', 'hand', (k, b) => { hand = k; press('[data-hand]', (n) => 
 dash.draw('parks', (box) => {
   if (KL.wait(box, 'parks', 'teams')) return; const R = [...rowsOf('parks')].sort((a, b) => b[hand] - a[hand]), S = box.dataset.end === 'first' ? R.slice(0, 15) : R.slice(15), ext = d3.extent([...rowsOf('parks').flatMap((r) => [r.runs, r.left, r.right])]), ol = el('ol', 'kl-board is-park'); box.replaceChildren(ol);
   S.forEach((r) => { const li = el('li'), why = el('span'); KL.line(why, '左打', sign(r.left, 2)); KL.line(why, '右打', sign(r.right, 2)); KL.line(why, '屋頂', r.roof); KL.line(why, '海拔', `${d3.format(',')(r.elev)} m`); if (r.temp != null) KL.line(why, '當季平均氣溫', `${r.temp}°C`); if (r.gust) KL.line(why, '每 10 mph 外吹再加', `${sign(r.gust, 2)} 分`);
-    const n = el('span', 'kl-pname'); n.append(el('span', '', r.name), KL.help(why)); li.append(el('span', 'kl-no', String(R.indexOf(r) + 1)), KL.badge(r.team), n, track(r[hand], ext, 0, tone(r[hand])), cell(el('b', tone(r[hand]), sign(r[hand], 2)), 'parks', hand, `id=${r.id}`)); ol.append(li); });
+    li.append(el('span', 'kl-no', String(R.indexOf(r) + 1)), KL.badge(r.team), KL.help(why, r.name), track(r[hand], ext, 0, tone(r[hand])), cell(el('b', tone(r[hand]), sign(r[hand], 2)), 'parks', hand, `id=${r.id}`)); ol.append(li); });
 });
 
 // ---------- 有沒有機會
@@ -169,26 +193,28 @@ dash.draw('year', (box) => {
 });
 
 // ---------- 排行榜
-const SIGNED = new Set(['luck', 'ctx', 'ump', 'all', 'hot', 'clutch', 'late', 'dd', 'k_fps', 'li_chase', 'vdrop', 'risp_velo', 'hr_velo', 'homey', 'ace', 'heat']);
+const SIGNED = new Set(['luck', 'ctx', 'ump', 'all', 'hot', 'clutch', 'late', 'dd', 'k_fps', 'li_swing', 'li_chase', 'li_velo', 'vdrop', 'risp_velo', 'hr_velo', 'homey', 'ace', 'heat']);
 const meta = () => rowsOf('boardmeta', P().side).find((r) => r.board === P().board), show = (m, v) => (SIGNED.has(m.board) ? sign : num)(v, m.dec), nowTag = () => String(P().tag ?? '');
-const field = (m) => { const mem = nowTag() ? KL.members(nowTag()) : null, d = m.first === 'lo' ? 1 : -1; return rowsOf('boards', P().side).filter((r) => r[m.board] != null && (!mem || mem.has(r.key))).sort((a, b) => d * (a[m.board] - b[m.board]) || b.pa - a.pa); };
+// only players with enough plate appearances are ranked
+const ranked = () => { const n = KL.least(); return rowsOf('boards', P().side).filter((r) => r.pa >= n); };
+const field = (m) => { const mem = nowTag() ? KL.members(nowTag()) : null, d = m.first === 'lo' ? 1 : -1; return ranked().filter((r) => r[m.board] != null && (!mem || mem.has(r.key))).sort((a, b) => d * (a[m.board] - b[m.board]) || b.pa - a.pa); };
 dash.draw('boardpick', (box) => {
   const R = rowsOf('boardmeta', P().side).sort((a, b) => a.ord - b.ord); box.replaceChildren();
   d3.groups(R, (r) => r.group).forEach(([g, S]) => { const row = el('div', 'kl-pickrow'), d = el('div'); row.append(el('span', '', g), d); S.forEach((r) => { const b = el('button', 'kl-t', r.question); b.type = 'button'; b.setAttribute('aria-pressed', String(r.board === P().board)); b.addEventListener('click', () => dash.setParams({board: r.board})); d.append(b); }); box.append(row); });
 });
 dash.draw('teamstrip', (box) => { box.replaceChildren(); rowsOf('teams').slice().sort((a, b) => a.division.localeCompare(b.division) || a.zh.localeCompare(b.zh)).forEach((t) => { const b = el('button', 'kl-lb'); b.type = 'button'; b.setAttribute('aria-label', t.zh); b.setAttribute('aria-pressed', String(nowTag() === `team-${t.team}`)); b.append(KL.badge(t.team)); b.addEventListener('click', () => KL.setTag(`team-${t.team}`)); box.append(b); }); });
 dash.draw('tagsel', (sel) => {
-  const side = P().side; sel.replaceChildren(new Option('全部球員', '')); d3.groups(rowsOf('tags').filter((t) => t[side] > 0 && t.dim !== '球隊'), (t) => t.dim).forEach(([d, T]) => { const g = document.createElement('optgroup'); g.label = d; T.forEach((t) => g.append(new Option(`${t.label}（${t[side]}）`, t.tag))); sel.append(g); }); sel.value = nowTag(); if (sel.selectedIndex < 0) sel.selectedIndex = 0;
+  const up = new Set(ranked().map((r) => r.key)); sel.replaceChildren(new Option('全部球員', '')); d3.groups(rowsOf('tags').map((t) => ({...t, n: [...(KL.members(t.tag) ?? [])].filter((k) => up.has(k)).length})).filter((t) => (t.n > 0 || t.tag === nowTag()) && t.dim !== '球隊'), (t) => t.dim).forEach(([d, T]) => { const g = document.createElement('optgroup'); g.label = d; T.forEach((t) => g.append(new Option(`${t.label}（${t.n}）`, t.tag))); sel.append(g); }); sel.value = nowTag(); if (sel.selectedIndex < 0) sel.selectedIndex = 0;
 });
 document.querySelectorAll('#kl-tagsel').forEach((s) => s.addEventListener('change', () => dash.setParams({tag: s.value})));
 dash.draw('boardhead', (box) => {
   const m = meta(); box.replaceChildren(); if (!m) return; const why = el('span', '', m.kind), r = el('span'); why.textContent = `${m.desc}單位：${m.unit}。`;
   r.append(m.rel_kind === 'year' ? '今年和隔年排名的相關是 ' : '把場次拆成兩半，兩半排名的相關是 ', cell(el('span', '', num(m.rel, 2)), 'boardmeta', 'rel', `id=${m.id}`), '。1 是完全一樣，0 是重新洗牌。');
-  box.append(el('h2', '', m.question), KL.help(why), el('span', `kl-chip ${CHIP[m.rel_word]}`, `${m.rel_kind === 'year' ? '明年還會這樣嗎' : '換一批比賽還會這樣嗎'}：${m.rel_word}`), KL.help(r)); const t = nowTag(); if (t && KL.tagDefs()?.get(t)) box.append(KL.tag(t, field(m).length));
+  box.append(el('h2', '', m.question), KL.help(why), el('span', 'kl-again', m.rel_kind === 'year' ? '明年還會這樣嗎' : '換一批比賽還會這樣嗎'), KL.verdict(m.rel_word), KL.help(r)); const t = nowTag(); if (t && KL.tagDefs()?.get(t)) box.append(KL.tag(t, field(m).length));
 });
 dash.draw('board', (box) => {
   if (KL.wait(box, 'boards', 'boardmeta', 'teams')) return; const m = meta(); box.replaceChildren(); if (!m) return;
-  const R = field(m), first = box.dataset.end === 'first', S = first ? R.slice(0, 10) : R.slice(10).slice(-10).reverse(), V = rowsOf('boards', P().side).map((r) => r[m.board]).filter((v) => v != null).sort(d3.ascending), ext = d3.extent(V), mid = SIGNED.has(m.board) && ext[0] < 0 && ext[1] > 0 ? 0 : d3.median(V), cur = KL.player();
+  const R = field(m), first = box.dataset.end === 'first', S = first ? R.slice(0, 10) : R.slice(10).slice(-10).reverse(), V = ranked().map((r) => r[m.board]).filter((v) => v != null).sort(d3.ascending), ext = d3.extent(V), mid = SIGNED.has(m.board) && ext[0] < 0 && ext[1] > 0 ? 0 : d3.median(V), cur = KL.player();
   if (!S.length) { if (first) box.append(el('p', 'kl-empty', P().tag ? '這個標籤裡沒有人符合這個榜的場次門檻。' : '這一季還沒有人符合這個榜的場次門檻。')); return; }
   const ol = el('ol', 'kl-board'); box.append(el('h3', '', first === (m.first === 'hi') ? m.hi_word : m.lo_word), ol);
   S.forEach((r) => { const v = r[m.board], c = SIGNED.has(m.board) ? tone(v, .5 / 10 ** m.dec) : '', li = el('li', r.key === cur?.key ? 'is-cur' : ''); li.append(el('span', 'kl-no', String(R.indexOf(r) + 1)), KL.badge(r.team), link(r.label, () => KL.open(P().side, r.id)), track(v, ext, mid, c), cell(el('b', c, show(m, v)), 'boards', m.board, `key=${r.key}`)); ol.append(li); });
@@ -202,7 +228,7 @@ document.querySelectorAll('[data-sort]').forEach((b) => b.addEventListener('clic
 document.querySelectorAll('#rank-more').forEach((b) => b.addEventListener('click', () => { full = !full; document.querySelectorAll('[data-when="rank-few"]').forEach((n) => { n.hidden = full; }); document.querySelectorAll('[data-when="rank-all"]').forEach((n) => { n.hidden = !full; }); dash.draw('rank'); }));
 dash.draw('rank', (tb) => {
   const g = dash.data('players'); tb.replaceChildren(); if (g.status !== 'ok') return; const side = P().side, cur = KL.player(), mem = nowTag() ? KL.members(nowTag()) : null;
-  const R = g.data.filter((r) => r.side === side && (!mem || mem.has(r.key))).sort((a, b) => (sort.up ? 1 : -1) * (a[sort.k] - b[sort.k]) || b.pa - a.pa);
+  const least = KL.least(), R = g.data.filter((r) => r.side === side && r.pa >= least && (!mem || mem.has(r.key))).sort((a, b) => (sort.up ? 1 : -1) * (a[sort.k] - b[sort.k]) || b.pa - a.pa);
   R.slice(0, full ? R.length : 20).forEach((r) => {
     const tr = el('tr', r.key === cur?.key ? 'is-cur' : ''); tr.dataset.key = r.key; const td = el('td', 'is-text'), d = el('span', 'kl-pname'); d.append(KL.badge(r.team, 'is-s'), link(r.label, () => KL.open(side, r.id))); td.append(d); tr.append(td);
     ['luck', 'ctx', 'form', 'tal', 'all', 'woba', 'xwoba', 'pa', 'ump'].forEach((k) => { const c = el('td', FMT[k] ? '' : r[k] >= .05 ? 'is-up' : r[k] <= -.05 ? 'is-dn' : ''); c.textContent = FMT[k] ? FMT[k](r[k]) : sign(r[k], 1); if (k === sort.k) c.classList.add('kl-luck'); tr.append(c); }); tb.append(tr);
@@ -211,7 +237,7 @@ dash.draw('rank', (tb) => {
 
 // ---------- 公式: the player's unluckiest plate appearance, worked through
 const worst = () => { const f = KL.file(); if (!f) return null; const s = dash.data(`sum_${f}`), g = dash.data(`pa_${f}`); if (s.status !== 'ok' || g.status !== 'ok' || !s.data[0]) return null; const r = g.data.find((x) => x.id === s.data[0].worst); return r ? [r, `pa_${f}`] : null; };
-const EX = {ev: (v) => num(v, 1), la: (v) => num(v, 0), xwoba: (v) => num(v, 3), woba: (v) => num(v, 3), league: (v) => num(v, 3), total: (v) => sign(v, 2), event: (v) => v};
+const EX = {ev: (v) => num(v, 1), la: (v) => num(v, 0), xwoba: (v) => num(v, 3), woba: (v) => num(v, 3), league: (v) => num(v, 3), total: (v) => sign(v, 2), event: KL.ending};
 dash.draw('ex', (n) => {
   const w = worst(), k = n.dataset.k; if (!w) { n.textContent = '—'; return; } const [r, src] = w, bat = P().side === 'bat';
   if (k === 'scene') { n.textContent = `${KL.day(r.date)} ${r.home ? '主場' : '客場'}對${r.opp}第 ${r.inning} 局，${bat ? `對上${r.hand}投 ${r.vs}` : `面對${r.hand}打 ${r.vs}`}`; return; }

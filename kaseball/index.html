@@ -20,9 +20,8 @@
 <header class="kl-head">
   <div class="kl-brand">
     <a class="kl-home" href="../index.html#side-project" aria-label="回到首頁"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></a>
-    <h1 id="title">Kaseball</h1><small>MLB 球員 K 線</small><small class="kl-asof" data-draw="asof"></small>
+    <h1 id="title">Kaseball</h1><small class="kl-asof" data-draw="asof"></small>
   </div>
-  <div class="kl-h"><p class="kl-lead" id="lead">能預告下一場的是對手、球場、天氣和球速，不是手氣、心情或 K 線型態。</p><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-lead">?</button><span class="kl-qt" role="tooltip" id="h-lead">一個打席是一次成交，一場球是一根 K 棒：比聯盟平均多拿分就漲，少拿就跌。結論來自 2023–2026 年 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席；前三季找出來的訊號，要在 2026 年再成立一次才算數。</span></span></div>
 </header>
 
 <div class="kl-top">
@@ -83,6 +82,7 @@
             <option value="disc">好球帶率差，近 300 球</option>
           </select>
         </label>
+        <div class="kl-seg"><button type="button" data-only="clutch" aria-pressed="false">關鍵時刻</button></div>
         <div class="kl-seg" role="group" aria-label="一根 K 棒的期間">
           <button type="button" data-period="d" aria-pressed="true">日</button>
           <button type="button" data-period="w" aria-pressed="false">週</button>
@@ -90,8 +90,8 @@
         </div>
         <div class="kl-seg" role="group" aria-label="顯示範圍" data-when="daily">
           <button type="button" data-range="all" aria-pressed="true">全季</button>
-          <button type="button" data-range="60" aria-pressed="false">近 60 場</button>
-          <button type="button" data-range="30" aria-pressed="false">近 30 場</button>
+          <button type="button" data-range="60" aria-pressed="false">60 場</button>
+          <button type="button" data-range="30" aria-pressed="false">30 場</button>
         </div>
         <label class="kl-field"><span>型態</span>
           <select class="kl-select" data-pat aria-label="在圖上標出一種 K 線型態">
@@ -127,7 +127,7 @@
         <span data-when="other"><i class="k-up"></i>收高於開</span><span data-when="other"><i class="k-dn"></i>收低於開</span>
         <span><i class="k-ma1"></i><span data-for="bat">MA5</span><span data-for="pit" hidden>MA3</span></span>
         <span><i class="k-ma2"></i><span data-for="bat">MA20</span><span data-for="pit" hidden>MA10</span></span>
-        <span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-read">?</button><span class="kl-qt" role="tooltip" id="h-read">從 100 開始，每場加上他比聯盟平均多拿或少拿的分數。點任一根 K 棒，下方會拆解那一場；拖曳縮圖可以選區間。改看其他指標時用的是原始數字，紅漲綠跌只代表數字升降，投手的被打數字是越低越好。</span></span>
+        <span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-read">?</button><span class="kl-qt" role="tooltip" id="h-read">從 100 開始，每場加上他比聯盟平均多拿或少拿的分數。點任一根 K 棒，下方會拆解那一場；拖曳縮圖可以選區間。按下「關鍵時刻」，只畫場面張力 1.5 以上的打席，大約每 5 個打席有 1 個。改看其他指標時用的是原始數字，紅漲綠跌只代表數字升降，投手的被打數字是越低越好。</span></span>
       </div>
       <div class="kl-box kl-kbox dash-skeleton" id="kchart" data-draw="kchart"></div>
       <div class="kl-over" id="kover" data-draw="kover"></div>
@@ -171,7 +171,8 @@
   </div>
 
   <div class="kl-card" id="one">
-    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
+    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。點標題旁的標籤，可以和同樣條件下的其他球員比。明細的結果是記錄縮寫，左右相反的 K 是沒揮棒的三振；<span data-draw="icon" data-k="barrel"></span> 是 Barrel（初速和仰角都理想的擊球），<span data-draw="icon" data-k="hard"></span> 是 HardHit（初速 95 mph 以上），<span data-draw="icon" data-k="fast"></span> 是 Fast Swing（結束打席的那一棒，揮棒速度 75 mph 以上）。張力 1.5 以上算關鍵時刻，用粗體標出。標題旁的 <span data-draw="mark" data-k="hot"></span> 是 32°C 以上，<span data-draw="mark" data-k="cold"></span> 是 10°C 以下。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
+    <div class="kl-same" data-draw="same" hidden></div>
     <div class="kl-three">
       <div class="kl-box kl-sbox" id="steps" data-draw="steps"></div>
       <div><h3>漲跌拆解</h3><div id="parts" data-draw="parts"></div></div>
@@ -219,13 +220,13 @@
   </div>
 
   <div class="kl-verdicts" id="env-num">
-    <div class="kl-card kl-ver" id="e-home"><div class="kl-h"><span class="kl-chip is-yes">有差</span><h2>主場優勢</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-e-home">?</button><span class="kl-qt" role="tooltip" id="h-e-home">同一場比賽，主隊比客隊多得幾分，已扣掉球員、對手與守備的強弱。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="climate" data-field="runs" data-where="id=home-0" data-fmt="s2">—</b><small>分／場</small></p></div>
-    <div class="kl-card kl-ver" id="e-roof"><div class="kl-h"><span class="kl-chip is-no">沒差</span><h2>關屋頂或巨蛋</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-e-roof">?</button><span class="kl-qt" role="tooltip" id="h-e-roof">和露天比賽相比，每隊每場多得或少得幾分，已扣掉球場本身的影響。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="climate" data-field="runs" data-where="id=roof-1" data-fmt="s2">—</b><small>分／場</small></p></div>
-    <div class="kl-card kl-ver" id="e-day"><div class="kl-h"><span class="kl-chip is-no">沒差</span><h2>日場</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-e-day">?</button><span class="kl-qt" role="tooltip" id="h-e-day">日場和平常相比，每隊每場多得或少得幾分。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="climate" data-field="runs" data-where="id=day-0" data-fmt="s2">—</b><small>分／場</small></p></div>
+    <div class="kl-card kl-ver" id="e-home"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">有差</span><h2>主場優勢</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-e-home">?</button><span class="kl-qt" role="tooltip" id="h-e-home">同一場比賽，主隊比客隊多得幾分，已扣掉球員、對手與守備的強弱。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="climate" data-field="runs" data-where="id=home-0" data-fmt="s2">—</b><small>分／場</small></p></div>
+    <div class="kl-card kl-ver" id="e-roof"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">沒差</span><h2>關屋頂或巨蛋</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-e-roof">?</button><span class="kl-qt" role="tooltip" id="h-e-roof">和露天比賽相比，每隊每場多得或少得幾分，已扣掉球場本身的影響。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="climate" data-field="runs" data-where="id=roof-1" data-fmt="s2">—</b><small>分／場</small></p></div>
+    <div class="kl-card kl-ver" id="e-day"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">沒差</span><h2>日場</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-e-day">?</button><span class="kl-qt" role="tooltip" id="h-e-day">日場和平常相比，每隊每場多得或少得幾分。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="climate" data-field="runs" data-where="id=day-0" data-fmt="s2">—</b><small>分／場</small></p></div>
   </div>
 
   <div class="kl-card" id="park-card">
-    <div class="kl-h"><h2 id="park-h">哪座球場最好打</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-park">?</button><span class="kl-qt" role="tooltip" id="h-park">同樣的球員換到這座球場，每隊每場多得或少得幾分，2023–2026 年合併計算並往平均拉。氣溫和風另外算，不在這個數字裡。</span></span></div>
+    <div class="kl-h"><h2 id="park-h">哪座球場最好打</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-park">?</button><span class="kl-qt" role="tooltip" id="h-park">同樣的球員換到這座球場，每隊每場多得或少得幾分，2023–2026 年合併計算並往平均拉。氣溫和風另外算，不在這個數字裡。點球場名稱，看左右打、屋頂和海拔。</span></span></div>
     <div class="kl-seg" role="group" aria-label="打者左右">
       <button type="button" data-hand="runs" aria-pressed="true">全部</button>
       <button type="button" data-hand="left" aria-pressed="false">左打</button>
@@ -240,8 +241,13 @@
 
 <!-- ============ 心理面 ============ -->
 <section class="kl-panel" id="mind" data-panel role="tabpanel" aria-labelledby="tab-mind" hidden>
+  <div class="kl-card" id="clutch-card">
+    <div class="kl-h"><h2 id="clutch-h"><span data-draw="fname">—</span>的關鍵時刻</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-clutch">?</button><span class="kl-qt" role="tooltip" id="h-clutch">場面張力是平均 1.5 倍以上的打席算關鍵，大約每 5 個打席有 1 個，和他自己的其他打席比。心理反應用 2023–2026 年的資料估計：<span data-for="bat">面對同樣的球，每 100 球比平常多揮幾棒</span><span data-for="pit" hidden>速球比平常快幾 mph</span>，PR 99 是變最多的人。表格是這一季的數字，最右欄是聯盟平均的差；成績的差距換一季就對不上，大多是運氣。</span></span></div>
+    <div id="clutch" data-draw="clutch"></div>
+  </div>
+
   <div class="kl-card" id="ask-card">
-    <div class="kl-h"><h2 id="ask-h"><span data-for="bat">12 個心理問題</span><span data-for="pit" hidden>10 個心理問題</span></h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-ask">?</button><span class="kl-qt" role="tooltip" id="h-ask">左邊是聯盟平均，右邊是事情發生後的樣子，2023–2026 年全部打席。「剛發生某件事」的題目和同一個人同一場的其他打席比，「某種場面」的題目和他自己平常比。球質、球數、壘上狀況的影響都先扣掉了。</span></span></div>
+    <div class="kl-h"><h2 id="ask-h"><span data-for="bat">12 個心理問題</span><span data-for="pit" hidden>10 個心理問題</span></h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-ask">?</button><span class="kl-qt" role="tooltip" id="h-ask">左邊是聯盟平均，右邊是事情發生後的樣子，2023–2026 年全部打席。「剛發生某件事」的題目和同一個人同一場的其他打席比，「某種場面」的題目和他自己平常比。球質、球數、壘上狀況的影響都先扣掉了。<span data-draw="verdict">會</span> 會，<span data-draw="verdict">有一點</span> 有一點，<span data-draw="verdict">不會</span> 不會，<span data-draw="verdict">相反</span> 和想的相反。</span></span></div>
     <div class="kl-asks dash-skeleton" id="asks" data-draw="asks"></div>
   </div>
 
@@ -262,7 +268,7 @@
   </div>
 
   <div class="kl-card" id="traits-card">
-    <div class="kl-h"><h2 id="traits-h"><span data-draw="fname">—</span>是哪種人</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-trait">?</button><span class="kl-qt" role="tooltip" id="h-trait">圓點是他，細線是其他球員，粗線是聯盟平均。「準」代表把比賽拆成兩半，兩半的排名對得上；「看看就好」代表只對上一部分。</span></span></div>
+    <div class="kl-h"><h2 id="traits-h"><span data-draw="fname">—</span>是哪種人</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-trait">?</button><span class="kl-qt" role="tooltip" id="h-trait">圓點是他，細線是其他球員，粗線是聯盟平均。訊號格是準不準：<span data-draw="mark" data-k="bars3"></span> 把比賽拆成兩半，兩半的排名對得上；<span data-draw="mark" data-k="bars1"></span> 只對上一部分，看看就好；<span data-draw="mark" data-k="bars0"></span> 分不出個人差異。</span></span></div>
     <div id="traits" data-draw="traits"></div>
   </div>
 
@@ -275,12 +281,12 @@
 <!-- ============ 有沒有機會 ============ -->
 <section class="kl-panel" id="edge" data-panel role="tabpanel" aria-labelledby="tab-edge" hidden>
   <div class="kl-verdicts" id="verdict">
-    <div class="kl-card kl-ver" id="v-wind"><div class="kl-h"><span class="kl-chip is-yes">有用</span><h2>盤前順風</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-wind">?</button><span class="kl-qt" role="tooltip" id="h-v-wind">開打前就知道的事各有權重：<span data-for="bat">對手先發、牛棚、守備、</span><span data-for="pit" hidden>對手打線、隊友守備、上一場球速、近 5 場狀態、</span>左右手、球場、主客場、天氣，加總在前 20%。下一場紅 K 比自己平常多幾根。</span></span></div><p class="kl-num"><span data-for="bat"><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=bat-wind_hi" data-fmt="s1">—</b></span><span data-for="pit" hidden><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=pit-wind_hi" data-fmt="s1">—</b></span><small>根紅 K／100 場</small></p></div>
-    <div class="kl-card kl-ver" id="v-gone"><div class="kl-h"><span class="kl-chip is-yes">有用</span><h2>投手突然掉球速</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-gone">?</button><span class="kl-qt" role="tooltip" id="h-v-gone">這一場的速球比自己平常慢 2 mph 以上的投手，接下來消失 20 天以上（受傷或下放）的比率。平常是 <span data-draw="cell" data-source="alarm" data-field="base" data-where="id=gone-0" data-fmt="n1">—</span>%。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="alarm" data-field="rate" data-where="id=gone-0" data-fmt="n1">—</b><small>% 接著消失 20 天</small></p></div>
-    <div class="kl-card kl-ver" id="v-year"><div class="kl-h"><span class="kl-chip is-yes">有用</span><h2>整季手背，隔年反彈</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-year">?</button><span class="kl-qt" role="tooltip" id="h-v-year">當季 wOBA 比 xwOBA 低最多的 10% 打者，隔年的 wOBA。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="nextyear" data-field="woba" data-where="id=bat-1" data-fmt="n3">—</b><i>→</i><b data-draw="cell" data-source="nextyear" data-field="woba_next" data-where="id=bat-1" data-fmt="n3">—</b><small>打者 wOBA</small></p></div>
-    <div class="kl-card kl-ver" id="v-open"><div class="kl-h"><span class="kl-chip is-half">一點點</span><h2>第一局球速</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-open">?</button><span class="kl-qt" role="tooltip" id="h-v-open">先發第一局的速球比平常慢 1.5 mph 以上，第一局之後的投球內容換算成每 9 局多失幾分。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="opening" data-field="ra9" data-where="id=open-0" data-fmt="s2">—</b><small>分／9 局</small></p></div>
-    <div class="kl-card kl-ver" id="v-pat"><div class="kl-h"><span class="kl-chip is-half">一點點</span><h2>K 線型態</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-pat">?</button><span class="kl-qt" role="tooltip" id="h-v-pat"><span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_n">—</span> 種教科書型態裡，下一場紅 K 比率真的不一樣的有幾種。<span data-for="bat">過關的最多也只差 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_max_bat">—</span> 根／100 場。</span><span data-for="pit" hidden>過關的只有夜星，差 <span data-draw="cell" data-source="signals" data-field="eff" data-where="id=pit-evening" data-fmt="s1">—</span> 根／100 場，四季出現 <span data-draw="cell" data-source="signals" data-field="n" data-where="id=pit-evening" data-fmt=",">—</span> 次。</span>換算成得分的 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests">—</span> 組檢定（含手氣訊號）則是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests_q">—</span> 組過關。</span></span></div><p class="kl-num"><span data-for="bat"><b data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_bat">—</b></span><span data-for="pit" hidden><b data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_pit">—</b></span><small>種過關，共 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_n">—</span> 種</small></p></div>
-    <div class="kl-card kl-ver" id="v-rev"><div class="kl-h"><span class="kl-chip is-no">沒用</span><h2>手背幾場就會轉運</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-rev">?</button><span class="kl-qt" role="tooltip" id="h-v-rev"><span data-for="bat">近 10 場</span><span data-for="pit" hidden>近 5 場</span>手氣最差的 10%，下一場紅 K 比自己平常多幾根。手氣幾乎沒有記憶。</span></span></div><p class="kl-num"><span data-for="bat"><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=bat-unlucky10" data-fmt="s1">—</b></span><span data-for="pit" hidden><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=pit-unlucky10" data-fmt="s1">—</b></span><small>根紅 K／100 場</small></p></div>
+    <div class="kl-card kl-ver" id="v-wind"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">有用</span><h2>盤前順風</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-wind">?</button><span class="kl-qt" role="tooltip" id="h-v-wind">開打前就知道的事各有權重：<span data-for="bat">對手先發、牛棚、守備、</span><span data-for="pit" hidden>對手打線、隊友守備、上一場球速、近 5 場狀態、</span>左右手、球場、主客場、天氣，加總在前 20%。下一場紅 K 比自己平常多幾根。</span></span></div><p class="kl-num"><span data-for="bat"><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=bat-wind_hi" data-fmt="s1">—</b></span><span data-for="pit" hidden><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=pit-wind_hi" data-fmt="s1">—</b></span><small>根紅 K／100 場</small></p></div>
+    <div class="kl-card kl-ver" id="v-gone"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">有用</span><h2>投手突然掉球速</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-gone">?</button><span class="kl-qt" role="tooltip" id="h-v-gone">這一場的速球比自己平常慢 2 mph 以上的投手，接下來消失 20 天以上（受傷或下放）的比率。平常是 <span data-draw="cell" data-source="alarm" data-field="base" data-where="id=gone-0" data-fmt="n1">—</span>%。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="alarm" data-field="rate" data-where="id=gone-0" data-fmt="n1">—</b><small>% 接著消失 20 天</small></p></div>
+    <div class="kl-card kl-ver" id="v-year"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">有用</span><h2>整季手背，隔年反彈</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-year">?</button><span class="kl-qt" role="tooltip" id="h-v-year">當季 wOBA 比 xwOBA 低最多的 10% 打者，隔年的 wOBA。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="nextyear" data-field="woba" data-where="id=bat-1" data-fmt="n3">—</b><i>→</i><b data-draw="cell" data-source="nextyear" data-field="woba_next" data-where="id=bat-1" data-fmt="n3">—</b><small>打者 wOBA</small></p></div>
+    <div class="kl-card kl-ver" id="v-open"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">一點點</span><h2>第一局球速</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-open">?</button><span class="kl-qt" role="tooltip" id="h-v-open">先發第一局的速球比平常慢 1.5 mph 以上，第一局之後的投球內容換算成每 9 局多失幾分。</span></span></div><p class="kl-num"><b data-draw="cell" data-source="opening" data-field="ra9" data-where="id=open-0" data-fmt="s2">—</b><small>分／9 局</small></p></div>
+    <div class="kl-card kl-ver" id="v-pat"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">一點點</span><h2>K 線型態</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-pat">?</button><span class="kl-qt" role="tooltip" id="h-v-pat"><span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_n">—</span> 種教科書型態裡，下一場紅 K 比率真的不一樣的有幾種。<span data-for="bat">過關的最多也只差 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_max_bat">—</span> 根／100 場。</span><span data-for="pit" hidden>過關的只有夜星，差 <span data-draw="cell" data-source="signals" data-field="eff" data-where="id=pit-evening" data-fmt="s1">—</span> 根／100 場，四季出現 <span data-draw="cell" data-source="signals" data-field="n" data-where="id=pit-evening" data-fmt=",">—</span> 次。</span>換算成得分的 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests">—</span> 組檢定（含手氣訊號）則是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests_q">—</span> 組過關。</span></span></div><p class="kl-num"><span data-for="bat"><b data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_bat">—</b></span><span data-for="pit" hidden><b data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_pit">—</b></span><small>種過關，共 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_n">—</span> 種</small></p></div>
+    <div class="kl-card kl-ver" id="v-rev"><div class="kl-h"><span class="kl-vdbox" data-draw="verdict">沒用</span><h2>手背幾場就會轉運</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-v-rev">?</button><span class="kl-qt" role="tooltip" id="h-v-rev"><span data-for="bat">近 10 場</span><span data-for="pit" hidden>近 5 場</span>手氣最差的 10%，下一場紅 K 比自己平常多幾根。手氣幾乎沒有記憶。</span></span></div><p class="kl-num"><span data-for="bat"><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=bat-unlucky10" data-fmt="s1">—</b></span><span data-for="pit" hidden><b data-draw="cell" data-source="signals" data-field="eff" data-where="id=pit-unlucky10" data-fmt="s1">—</b></span><small>根紅 K／100 場</small></p></div>
   </div>
 
   <div class="kl-card" id="sig-card">
@@ -337,7 +343,7 @@
   </div>
 
   <div class="kl-card" id="team-card">
-    <div class="kl-h"><h2 id="team-h">球隊排名</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-team">?</button><span class="kl-qt" role="tooltip" id="h-team">同一個榜，每隊取球員的平均。只算當季滿 200 個打席（或面對 200 名打者）的球員，季初門檻按比例降低。球員算在最近一場的球隊。</span></span></div>
+    <div class="kl-h"><h2 id="team-h">球隊排名</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-team">?</button><span class="kl-qt" role="tooltip" id="h-team">同一個榜，每隊取上榜球員的平均。排行榜和總表只列當季滿 200 個打席（或面對 200 名打者）的球員，季初門檻按比例降低。球員算在最近一場的球隊。</span></span></div>
     <div class="kl-tiles" data-draw="teamboard"></div>
   </div>
 
@@ -355,7 +361,7 @@
   </div>
 
   <div class="kl-card" id="rank-card">
-    <div class="kl-h"><h2 id="rank-h">總表</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-rank">?</button><span class="kl-qt" role="tooltip" id="h-rank">除了 wOBA、xwOBA 和打席，單位都是分，正數對球員有利。賽程是對手、左右手、輪次、球場、主客場、天氣、守備相加。主審是誤判讓他多得或少得的分數，已經含在其他欄裡。點欄位可排序。</span></span></div>
+    <div class="kl-h"><h2 id="rank-h">總表</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-rank">?</button><span class="kl-qt" role="tooltip" id="h-rank">除了 wOBA、xwOBA 和打席，單位都是分，正數對球員有利。賽程是對手、左右手、輪次、球場、主客場、天氣、守備相加。主審是誤判讓他多得或少得的分數，已經含在其他欄裡。只列當季滿 200 個打席（或面對 200 名打者）的球員。點欄位可排序。</span></span></div>
     <div class="kl-scroll"><table class="kl-table kl-rank" data-source="players" data-row-key="key">
       <thead><tr>
         <th class="is-text" scope="col" data-field="label">球員</th>
@@ -435,7 +441,7 @@
   <details class="kl-card kl-text" id="f-sub">
     <summary><h2 id="f-sub-h">五、副圖與心理指標</h2></summary>
     <dl class="kl-defs">
-      <div><dt>場面張力</dt><dd>這場每個打席 Leverage Index 的總和，相當於股票的成交量。一般場面是 1，九局平手、兩出局滿壘大約是 6.6，用局數、出局數、壘包與比分對勝率的影響算出來。</dd></div>
+      <div><dt>場面張力</dt><dd>這場每個打席 Leverage Index 的總和，相當於股票的成交量。一般場面是 1，1.5 以上算關鍵時刻，九局平手、兩出局滿壘大約是 6.6，用局數、出局數、壘包與比分對勝率的影響算出來。</dd></div>
       <div><dt>手氣</dt><dd>打者近 10 場、投手近 5 場的手氣相加，單位是分。</dd></div>
       <div><dt>急躁（打者）</dt><dd>近 10 場的追打率 − 預期追打率。預期是用四季逐球資料訓練的模型，算聯盟打者碰到同樣位置、球數、球種、球速時會不會揮棒，再依當季的實際比率校正。</dd></div>
       <div><dt>躲閃（投手）</dt><dd>預期好球帶率 − 近 5 場實際好球帶率。預期是聯盟投手在同樣球數下投進好球帶的比率。</dd></div>
@@ -448,10 +454,10 @@
   <details class="kl-card kl-text" id="f-test">
     <summary><h2 id="f-test-h">六、怎麼確認不是巧合</h2></summary>
     <dl class="kl-defs">
-      <div><dt>資料</dt><dd>Baseball Savant 的 Statcast，2023 到 2026 年例行賽 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=games">—</span> 場、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pitches">—</span>球、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席。可查的球員是當季打席（投手為面對打者）滿 200 的人，季初門檻按比例降低，另外加收鄭宗哲。逐人算出的 wOBA、xwOBA 和官方排行榜比對，誤差的標準差是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_w">—</span> 和 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_x">—</span>。</dd></div>
+      <div><dt>資料</dt><dd>Baseball Savant 的 Statcast，2023 到 2026 年例行賽 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=games">—</span> 場、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pitches">—</span>球、<span data-draw="cell" data-source="facts" data-field="text" data-where="key=pas">—</span>個打席。可查的球員是當季打席（投手為面對打者）滿 50 的人，滿 200 才列入排行榜；季初兩個門檻都按比例降低，另外加收鄭宗哲。逐人算出的 wOBA、xwOBA 和官方排行榜比對，誤差的標準差是 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_w">—</span> 和 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=val_x">—</span>。</dd></div>
       <div><dt>型態</dt><dd>型態出現後的比賽，減掉同一球員當季平均，再減掉把該季場次順序隨機打散也會出現的部分。q 值用 Benjamini–Hochberg 校正。看得分（之後 1、5、10 場，<span data-draw="cell" data-source="facts" data-field="text" data-where="key=tests">—</span> 組）沒有一組過關；看下一場是不是紅 K，過關的打者 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_bat">—</span> 種、投手 <span data-draw="cell" data-source="facts" data-field="text" data-where="key=sig_ok_pit">—</span> 種，但差距都小。</dd></div>
       <div><dt>心理反應</dt><dd>「剛發生某件事」的題目，拿下一個打席和同一人同一場的其他打席比，事件那個打席本身不算。把每場打席順序隨機打散重算，所有題目的差距都回到 0，代表這個比法不會自己變出訊號。「某種場面」的題目和他自己的當季平均或相反場面比。</dd></div>
-      <div><dt>個人特質</dt><dd>場次分兩半各算一次，兩半的相關換算成可信度。0.6 以上標「準」，0.3 到 0.6 標「看看就好」，更低代表測不到個人差異。數字已往聯盟平均收縮。</dd></div>
+      <div><dt>個人特質</dt><dd>場次分兩半各算一次，兩半的相關換算成可信度。0.6 以上標 <span data-draw="mark" data-k="bars3"></span>（準），0.3 到 0.6 標 <span data-draw="mark" data-k="bars1"></span>（看看就好），更低代表測不到個人差異。數字已往聯盟平均收縮。</dd></div>
     </dl>
   </details>
 
