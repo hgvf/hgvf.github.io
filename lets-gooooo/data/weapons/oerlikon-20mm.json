@@ -1,0 +1,180 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "oerlikon-20mm",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "20 mm 厄利孔機砲",
+  "en": "Oerlikon 20 mm cannon"
+ },
+ "year": 1937,
+ "maker": "瑞士厄利孔（Oerlikon）；英、美授權大量生產",
+ "countries": [
+  "CH",
+  "GB",
+  "US",
+  "DE",
+  "JP",
+  "TW",
+  "IN",
+  "PK",
+  "AR"
+ ],
+ "summary": "二戰最普遍的艦上近防機砲，一人操作、不需要電力。1982 年福克蘭戰爭時，英國軍艦還是用它對付低空攻擊機。",
+ "specs": {
+  "caliber_mm": {
+   "value": 20,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4.4,
+   "text": "最大 4.4；對空有效約 0.9",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 450,
+   "text": "理論 450；實際 250–320",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 820,
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 60,
+   "text": "60 發彈鼓",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Oerlikon 20 mm cannon",
+    "德文維基百科：20-mm-Oerlikon-Kanone",
+    "日文維基百科：エリコンFF 20 mm 機関砲"
+   ]
+  },
+  "guidance": {
+   "value": "人工瞄準；後期加裝 Mk 14 陀螺瞄準具",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Oerlikon 20 mm cannon",
+    "德文維基百科：20-mm-Oerlikon-Kanone",
+    "日文維基百科：エリコンFF 20 mm 機関砲"
+   ]
+  },
+  "ammo_type": {
+   "value": "20×110 mm 高爆、曳光彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "450",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射高",
+   "914",
+   "m",
+   "A"
+  ],
+  [
+   "彈鼓",
+   "60",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "SS",
+   "year": 1938,
+   "note": "1930 年代末的海用主力型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "美國版稱 Mk 2、Mk 4，後來英國換成 Oerlikon GAM-B01。",
+ "usage": [
+  {
+   "text": "砲手用肩托抵住身體轉動整門砲，跟著目標直接瞄準。",
+   "src": "A"
+  },
+  {
+   "text": "有效距離短，常常等到敵機已經投彈才打得到，主要作用是逼對方偏掉。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1941–1945",
+   "conflict": "第二次世界大戰",
+   "who": "美國、英國海軍",
+   "result": "近距離防空主力；大戰後期改由 40 mm 波佛斯對付神風攻擊機",
+   "src": "A"
+  },
+  {
+   "date": "1965-08-06",
+   "conflict": "八六海戰",
+   "who": "中華民國海軍劍門艦、章江艦",
+   "result": "對付貼近的護衛艇",
+   "src": "A"
+  },
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "who": "英國軍艦",
+   "result": "與艦砲一起對付低空攻擊機",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type42",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "auk-class",
+   "note": "8 門",
+   "src": "A"
+  },
+  {
+   "id": "pc-461-class",
+   "note": "3–5 門",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "oerlikon",
+  "厄利孔",
+  "歐瑞康",
+  "20mm"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Oerlikon 20 mm cannon",
+   "url": "https://en.wikipedia.org/wiki/Oerlikon_20_mm_cannon"
+  },
+  "B": {
+   "type": "維基",
+   "title": "德文維基百科：20-mm-Oerlikon-Kanone",
+   "url": "https://de.wikipedia.org/wiki/20-mm-Oerlikon-Kanone"
+  },
+  "C": {
+   "type": "維基",
+   "title": "日文維基百科：エリコンFF 20 mm 機関砲",
+   "url": "https://ja.wikipedia.org/wiki/エリコンFF_20_mm_機関砲"
+  }
+ }
+}

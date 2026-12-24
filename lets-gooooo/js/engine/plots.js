@@ -14,7 +14,7 @@ function overlay(B, P, o, t) {
   switch (o.k) {
     case 'label': return T(x, y, o.text, { size: o.size, c, a: o.anchor, w: o.light ? 400 : 800 });
     case 'circle': { const r = o.km * P.k, [tx, ty] = o.text_at || [0, 1]; return `<circle cx="${x0}" cy="${y0}" r="${r}" fill="${o.fill ? c : 'none'}" fill-opacity="${o.fill || 0}" stroke="${c}" stroke-dasharray="${o.dash || ''}" stroke-width="${o.w || 1}" opacity="${o.opacity || .7}"/>${o.text ? T(x0 + r * tx, y0 + r * ty + (o.dy || 0), o.text, { size: o.size, c }) : ''}`; }
-    case 'rings': return o.nm.map(n => { const r = n * NM * P.k; return `<circle cx="${x0}" cy="${y0}" r="${r}" fill="none" stroke="var(--line)" stroke-width="1.2"/>${T(x0, y0 + r + 14, `${n} nm`, { size: 11, a: 'middle', w: 400 })}`; }).join('');
+    case 'rings': return o.nm.map(n => { const r = n * NM * P.k; return `<circle cx="${x0}" cy="${y0}" r="${r}" fill="none" stroke="var(--line)" stroke-width="1.2"/>${y0 + r + 16 < P.H ? T(x0, y0 + r + 14, `${n} nm`, { size: 11, a: 'middle', w: 400 }) : y0 - r > 14 ? T(x0, y0 - r - 5, `${n} nm`, { size: 11, a: 'middle', w: 400 }) : ''}`; }).join('');
     case 'zone': { const a = P.p(o.lon[0], o.lat), b = P.p(o.lon[1], o.lat); return `<rect x="${a[0]}" y="${a[1] - 18}" width="${b[0] - a[0]}" height="36" rx="8" fill="${c}" opacity=".13"/>${T((a[0] + b[0]) / 2, a[1] + 34, o.text, { c, a: 'middle' })}`; }
     case 'area': return `<polygon points="${pts(P, o.pts)}" fill="${c}" fill-opacity="${o.fill || .1}" stroke="${c}" stroke-dasharray="${o.dash || '5 4'}"/>`;
     case 'line': return `<polyline points="${pts(P, o.pts)}" fill="none" stroke="${c}" stroke-width="${o.w || 1.6}" stroke-dasharray="${o.dash || ''}" opacity="${o.opacity || .8}"/>`;
@@ -39,7 +39,7 @@ export function geoView(B, key, svg, S) {
   if (!tac) {
     const a = step(lo1 - lo0), b = step(la0 - la1);
     for (let lo = Math.ceil(lo0 / a) * a; lo < lo1; lo += a) { const [x] = P.p(lo, la0); s += `<line x1="${x}" x2="${x}" y1="0" y2="${P.H}" stroke="var(--line)" stroke-width=".7"/>${T(x + 3, P.H - 6, deg(lo, 'E', 'W'), { size: 11, w: 400 })}`; }
-    for (let la = Math.floor(la0 / b) * b; la > la1; la -= b) { const [, y] = P.p(lo0, la); s += `<line x1="0" x2="1000" y1="${y}" y2="${y}" stroke="var(--line)" stroke-width=".7"/>${T(4, y - 3, deg(la, 'N', 'S'), { size: 11, w: 400 })}`; }
+    for (let la = Math.floor(la0 / b) * b; la > la1; la -= b) { const [, y] = P.p(lo0, la); s += `<line x1="0" x2="1000" y1="${y}" y2="${y}" stroke="var(--line)" stroke-width=".7"/>${T(4, y < 14 ? y + 12 : y - 3, deg(la, 'N', 'S'), { size: 11, w: 400 })}`; }
   }
   s += fixed.map(o => overlay(B, P, o, 0)).join('');
   if (!tac || V.places) s += (B.places || []).map(q => { const [x, y] = P.p(q.at[0], q.at[1]); return `<rect x="${x - 5}" y="${y - 5}" width="10" height="10" fill="${col(q.side)}" transform="rotate(45 ${x} ${y})"/>${T(x + 9, y + 4, q.text, { size: 13, w: 600, c: 'var(--ink)' })}`; }).join('');
@@ -55,7 +55,7 @@ export function geoView(B, key, svg, S) {
       const L = tac ? shipLen(u) : { CV: 8, FF: 5, PC: 4 }[u.size] || 6;
       let r = g(id, x, y, rot, tac ? L : 8, `<path d="${shipPath(u.size, L)}" fill="${c}"${tac ? ' stroke="var(--card)" stroke-width="1.2"' : ''}/>${tac ? shipDeco(u.size, L) : ''}`);
       if (gone) r = `<g opacity=".35">${r}</g>`;
-      if (tac) r += T(x + L + 6, y + 4, u.label || u.short || u.zh, { size: u.star ? 14 : 12, w: u.star ? 800 : 600, c });
+      if (tac) r += T(x + L + 6, y + 4 + (u.label_dy || 0), u.label || u.short || u.zh, { size: u.star ? 14 : 12, w: u.star ? 800 : 600, c });
       return r + (tac && hit && !gone ? `<g transform="translate(${x} ${y - 8})">${fire()}</g>` : '');
     }
     const k = tac ? 1.3 : .8, turns = u.kind === 'sub' || u.heading != null || u.headings;
@@ -82,9 +82,10 @@ export function geoView(B, key, svg, S) {
 
 export function profView(B, svg, S) {
   const V = B.views.prof, R = V.range_nm, M = V.alt_max;
-  let ref = fixedPos(B.units[V.ref], B.time.start); const KX = 111.32 * Math.cos(ref[1] * RAD);   // distances are from where the reference unit is at that moment
+  const u = B.units[V.ref], refAt = t => u.pos ? fixedPos(u, t) : at(u.track, Math.min(Math.max(t, u.track[0][0]), u.track.at(-1)[0]));   // the reference can be a moving aircraft
+  let ref = refAt(B.time.start); const KX = 111.32 * Math.cos(ref[1] * RAD);   // distances are from where the reference unit is at that moment
   const X = d => 940 - d / R * 880, D = V.depth_max || 0, Y0 = D ? 230 : 470, Y = a => a < 0 && D ? Y0 + Math.min(1, -a / D) * 235 : Y0 - Math.sqrt(Math.max(0, a) / M) * (Y0 - 50), U1 = V.unit === 'km' ? 1 : NM, un = V.unit === 'km' ? 'km' : 'nm', dist = c => Math.hypot((c[0] - ref[0]) * KX, (c[1] - ref[1]) * KY) / U1;
-  const hf = Math.sqrt((V.antenna_m || 25) / .3048), u = B.units[V.ref], shipLike = ['ship', 'sub'].includes(u.kind);
+  const hf = Math.sqrt((V.antenna_m || 25) / .3048), shipLike = ['ship', 'sub'].includes(u.kind);
   svg.setAttribute('viewBox', '0 0 1000 520');
   const poly = []; for (let d = 0; d <= R; d += R / 120) { const f = d / 1.23 - hf; poly.push([X(d), Y(Math.min(M, f <= 0 ? 0 : f * f * .3048))]); }
   const pl = poly.map(p => p.map(v => v.toFixed(1)).join(',')).join(' ');
@@ -106,18 +107,19 @@ export function profView(B, svg, S) {
   s += T(X(R / 2), 512, V.axis || `距離 ${un}`, { a: 'middle', w: 400 });
   s += shipLike ? `<path d="M60 ${Y0} ${Array.from({ length: 45 }, (_, i) => `Q${60 + i * 20 + 10} ${i % 2 ? Y0 - 4 : Y0 + 4} ${80 + i * 20} ${Y0}`).join(' ')}" fill="none" stroke="var(--b)" opacity=".5"/>` : '<line x1="60" x2="960" y1="470" y2="470" stroke="var(--landl)" stroke-width="2"/>';
   const c0 = col(u.side);
-  s += `<g data-u="${V.ref}" class="uu" transform="translate(${X(0)} ${Y0})"><rect x="-34" y="-46" width="66" height="50" fill="transparent"/>${u.kind === 'ship' ? `<path d="M-30 0L22 0L28 -6L-26 -6Z" fill="${c0}"/><rect x="-12" y="-16" width="16" height="10" fill="${c0}"/><line x1="-2" y1="-16" x2="-2" y2="-30" stroke="${c0}" stroke-width="2"/><rect x="-10" y="-34" width="16" height="5" fill="${c0}"/>` : `<path d="${PATH[u.kind] || PATH.base}" transform="translate(0 -12) scale(1.6)" fill="${c0}"/>`}<text y="-40" font-size="12" text-anchor="middle" fill="${c0}" font-weight="700">${u.short || u.zh}</text></g>`;
+  if (u.pos) s += `<g data-u="${V.ref}" class="uu" transform="translate(${X(0)} ${Y0})"><rect x="-34" y="-46" width="66" height="50" fill="transparent"/>${u.kind === 'ship' ? `<path d="M-30 0L22 0L28 -6L-26 -6Z" fill="${c0}"/><rect x="-12" y="-16" width="16" height="10" fill="${c0}"/><line x1="-2" y1="-16" x2="-2" y2="-30" stroke="${c0}" stroke-width="2"/><rect x="-10" y="-34" width="16" height="5" fill="${c0}"/>` : `<path d="${PATH[u.kind] || PATH.base}" transform="translate(0 -12) scale(1.6)" fill="${c0}"/>`}<text y="-40" font-size="12" text-anchor="middle" fill="${c0}" font-weight="700">${u.short || u.zh}</text></g>`;
   svg.innerHTML = s + '<g></g>'; const layer = svg.lastElementChild;
   const jet = 'M10 0L-8 -4L-12 -10L-14 -10L-12 0L-14 4L10 2Z';
   return t => {
-    let s = ''; ref = fixedPos(u, t);
+    let s = ''; ref = refAt(t);
+    if (!u.pos) { const c = u.hit != null && t >= u.hit ? 'var(--hit)' : col(u.side); s += `<g data-u="${V.ref}" class="uu" transform="translate(${X(0)} ${Y(ref[2] || 0)})"><circle r="18" fill="transparent"/><path d="${jet}" transform="scale(-1.3 1.3)" fill="${c}"/>${T(0, -18, u.short || u.zh, { c, a: 'middle' })}${c === 'var(--hit)' ? fire() : ''}</g>`; }
     for (const id of V.units) {
       const m = B.units[id];
       if (m?.pos) { const p = fixedPos(m, t), d = dist(p), hit = m.hit != null && t >= m.hit, c = hit ? 'var(--hit)' : col(m.side); if (d <= R && id !== V.ref) s += `<g data-u="${id}" class="uu" transform="translate(${X(d)} ${Y(m.alt || 0) - 9})"><circle r="16" fill="transparent"/><path d="${m.kind === 'ship' ? shipPath(m.size, 12) : PATH[m.kind] || PATH.base}"${m.face_left ? ' transform="scale(-1 1)"' : ''} fill="${c}"/>${m.label_prof ? T(0, m.prof_dy || -14, m.label_prof, { c, a: 'middle' }) : ''}</g>${hit ? `<g transform="translate(${X(d)} ${Y(m.alt || 0) - 14})">${fire()}</g>` : ''}`; continue; }
       if (!m?.track) continue; const msl = m.kind === 'msl', c = msl ? 'var(--hit)' : col(m.side), q = [];
       const from = msl ? m.track[0][0] : Math.max(V.trail_from ?? m.track[0][0], m.track[0][0]), dt = Math.max(.1, (t - from) / 400);
-      for (let k = from; k <= t; k += dt) { const p = at(m.track, k); ref = fixedPos(u, k); if (p && dist(p) <= R) q.push(`${X(dist(p)).toFixed(1)},${Y(p[2]).toFixed(1)}`); }
-      ref = fixedPos(u, t);
+      for (let k = from; k <= t; k += dt) { const p = at(m.track, k); ref = refAt(k); if (p && dist(p) <= R) q.push(`${X(dist(p)).toFixed(1)},${Y(p[2]).toFixed(1)}`); }
+      ref = refAt(t);
       const p = at(m.track, t); if (p && dist(p) <= R) q.push(`${X(dist(p)).toFixed(1)},${Y(p[2]).toFixed(1)}`);
       if (q.length > 1) s += `<polyline points="${q.join(' ')}" fill="none" stroke="${c}" stroke-width="2.4"/>`;
       if (!p) continue; const l = (m.label_prof || '').replace('{alt}', Math.round(p[2]));

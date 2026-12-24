@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "county-class",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-24T17:51:15Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -202,6 +202,11 @@
    "type": "維基",
    "title": "Wikipedia：Seaslug",
    "url": "https://en.wikipedia.org/wiki/Seaslug_(missile)"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：QF 4.5-inch Mk I – V naval gun",
+   "url": "https://en.wikipedia.org/wiki/QF_4.5-inch_Mk_I_–_V_naval_gun"
   }
  },
  "ships": [
@@ -332,5 +337,12 @@
    "src": "CTY"
   }
  ],
- "ships_asof": "2026-12"
+ "ships_asof": "2026-12",
+ "loadout": [
+  {
+   "id": "mk6-45in",
+   "note": "艦艏 2 座雙聯",
+   "src": "A"
+  }
+ ]
 }

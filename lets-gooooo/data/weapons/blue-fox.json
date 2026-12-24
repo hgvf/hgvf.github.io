@@ -1,0 +1,144 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "blue-fox",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "airborne",
+ "icon": "radar",
+ "name": {
+  "zh": "藍狐機載雷達",
+  "en": "Ferranti Blue Fox"
+ },
+ "year": 1981,
+ "maker": "費蘭蒂（Ferranti）",
+ "countries": [
+  "GB",
+  "IN"
+ ],
+ "summary": "英國海鷂 FRS.1 的機鼻雷達，由山貓直升機的海浪雷達改來。看水面艦很在行，往下看飛機就常被海浪雜波蓋掉。",
+ "specs": {
+  "band": {
+   "value": "I 頻段，可跳頻",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 185,
+   "src": "A",
+   "note": "對軍艦約 100 浬；對空距離短得多"
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ferranti Blue Fox",
+    "Wikipedia：British Aerospace Sea Harrier"
+   ]
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ferranti Blue Fox",
+    "Wikipedia：British Aerospace Sea Harrier"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ferranti Blue Fox",
+    "Wikipedia：British Aerospace Sea Harrier"
+   ]
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ferranti Blue Fox",
+    "Wikipedia：British Aerospace Sea Harrier"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ferranti Blue Fox",
+    "Wikipedia：British Aerospace Sea Harrier"
+   ]
+  },
+  "weight_t": {
+   "value": 0.085,
+   "text": "低於 0.085",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ferranti Blue Fox",
+    "Wikipedia：British Aerospace Sea Harrier"
+   ]
+  },
+  "role": {
+   "value": "海上搜索、空對空測距",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "<85",
+   "kg",
+   "A"
+  ],
+  [
+   "對艦距離",
+   "185",
+   "km",
+   "A"
+  ],
+  [
+   "頻段",
+   "I",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "只有一種量產型；英國 1990 年代換成藍雌狐（Blue Vixen），印度後來換以色列 EL/M-2032。",
+ "usage": [
+  {
+   "text": "福克蘭戰爭時多半由軍艦雷達先引導，海鷂再靠目視找敵機。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-02",
+   "conflict": "福克蘭戰爭",
+   "who": "英國海鷂",
+   "result": "單機發現接近中的阿根廷航艦戰鬥群",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "sea-harrier",
+   "note": "機鼻",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "blue fox",
+  "藍狐"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Ferranti Blue Fox",
+   "url": "https://en.wikipedia.org/wiki/Ferranti_Blue_Fox"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：British Aerospace Sea Harrier",
+   "url": "https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier"
+  }
+ }
+}

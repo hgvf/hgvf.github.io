@@ -1,6 +1,507 @@
 {
  "battles": [
   {
+   "id": "wenzhou-1958",
+   "title": {
+    "zh": "九二四溫州灣空戰",
+    "en": "Wenzhou Bay air battle"
+   },
+   "date": "1958-09-24",
+   "date_label": "1958-09-24",
+   "war": {
+    "id": "taiwan-strait-crisis-1958",
+    "zh": "八二三台海危機",
+    "en": "Second Taiwan Strait Crisis"
+   },
+   "location": {
+    "lat": 28,
+    "lng": 120.9,
+    "name": "浙江 · 溫州灣上空"
+   },
+   "sides": {
+    "a": {
+     "zh": "中華民國",
+     "countries": [
+      "TW"
+     ]
+    },
+    "b": {
+     "zh": "中華人民共和國",
+     "countries": [
+      "CN"
+     ]
+    }
+   },
+   "domain": "空戰 · 空對空飛彈",
+   "summary": "中華民國空軍 18 架 F-86F 掩護偵察機飛到溫州，用一組高空凝結尾引誘米格起飛，再由埋伏的攻擊組發射響尾蛇飛彈。這是世界上第一次用空對空飛彈在實戰中擊落敵機。",
+   "result": "我方宣稱擊落 9 架米格、無損失；中共承認的損失較少，並宣稱擊落我機",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "6",
+     "label": "響尾蛇發射",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "4",
+     "label": "飛彈擊落（我方宣稱）",
+     "side": "hit"
+    },
+    {
+     "icon": "cannon",
+     "value": "5",
+     "label": "機砲擊落（我方宣稱）",
+     "side": "hit"
+    },
+    {
+     "icon": "jet",
+     "value": "18",
+     "label": "F-86F 出動",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "我方宣稱損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "aim-9b",
+    "f-86f",
+    "mig-17"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "dongshan-1965",
+   "title": {
+    "zh": "八六海戰",
+    "en": "Battle of Dongshan"
+   },
+   "date": "1965-08-05",
+   "date_label": "1965-08-05–06",
+   "war": {
+    "id": "taiwan-strait-conflicts",
+    "zh": "台海衝突",
+    "en": "Taiwan Strait conflicts"
+   },
+   "location": {
+    "lat": 23.45,
+    "lng": 117.95,
+    "name": "福建東山島 · 兄弟嶼海域"
+   },
+   "sides": {
+    "a": {
+     "zh": "中華民國",
+     "countries": [
+      "TW"
+     ]
+    },
+    "b": {
+     "zh": "中華人民共和國",
+     "countries": [
+      "CN"
+     ]
+    }
+   },
+   "domain": "海戰 · 夜戰",
+   "summary": "海軍劍門艦與章江艦載運特戰人員到東山島外海，返航前遭解放軍護衛艇與魚雷艇夜間圍攻。兩艦分頭撤離卻被逐一追上，章江艦先被近距離砲火擊沉，劍門艦天亮前中 3 枚魚雷沉沒。",
+   "result": "劍門、章江兩艦沉沒，我方約 200 人殉職、33 人被俘；解放軍 4 人陣亡、4 艇受損",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "2",
+     "label": "我方軍艦沉沒",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "約 200",
+     "label": "我方殉職",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "4",
+     "label": "解放軍陣亡",
+     "side": "b"
+    },
+    {
+     "icon": "tor",
+     "value": "3 / 10",
+     "label": "魚雷命中",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "4",
+     "label": "解放軍艇受損",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "auk-class",
+    "oerlikon-20mm",
+    "p-4-class",
+    "pc-461-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "bolo-1967",
+   "title": {
+    "zh": "波洛行動",
+    "en": "Operation Bolo"
+   },
+   "date": "1967-01-02",
+   "date_label": "1967-01-02",
+   "war": {
+    "id": "vietnam-war",
+    "zh": "越南戰爭",
+    "en": "Vietnam War"
+   },
+   "location": {
+    "lat": 21.2,
+    "lng": 105.7,
+    "name": "北越 · 福安機場上空"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "北越",
+     "countries": [
+      "VN"
+     ]
+    }
+   },
+   "domain": "空戰 · 誘敵",
+   "summary": "美國空軍讓 F-4C 模仿掛彈的 F-105 機群，用一樣的航線、高度、速度與無線電用語飛向河內，引出躲著戰鬥機的米格-21。12 分鐘內米格一架架從雲層鑽出來，卻發現等在上面的是幽靈戰機。",
+   "result": "美方宣稱擊落 7 架米格-21、無損失；北越承認損失 5 架，飛行員全數跳傘生還",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "7",
+     "label": "美方宣稱擊落",
+     "side": "hit"
+    },
+    {
+     "icon": "jet",
+     "value": "5",
+     "label": "北越承認損失",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "美方損失",
+     "side": "a"
+    },
+    {
+     "icon": "msl",
+     "value": "30",
+     "label": "飛彈發射（麻雀 18、響尾蛇 12）",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "56",
+     "label": "F-4C 參與",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "aim-7",
+    "aim-9b",
+    "f-4c",
+    "k-13",
+    "mig-21"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "eilat-1967",
+   "title": {
+    "zh": "艾拉特號擊沉戰",
+    "en": "Sinking of the Eilat"
+   },
+   "date": "1967-10-21",
+   "date_label": "1967-10-21",
+   "war": {
+    "id": "war-of-attrition",
+    "zh": "以埃消耗戰",
+    "en": "War of Attrition"
+   },
+   "location": {
+    "lat": 31.332,
+    "lng": 32.565,
+    "name": "地中海 · 塞得港外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "埃及",
+     "countries": [
+      "EG"
+     ]
+    },
+    "b": {
+     "zh": "以色列",
+     "countries": [
+      "IL"
+     ]
+    }
+   },
+   "domain": "海戰 · 反艦飛彈",
+   "summary": "埃及飛彈艇停在塞得港內，用冥河飛彈打沉港外約 13 浬的以色列驅逐艦艾拉特號。這是史上第一次用艦射反艦飛彈擊沉軍艦，60 多噸的小艇打掉 1,700 噸的驅逐艦，各國海軍因此重寫防空與反艦的做法。",
+   "result": "艾拉特號沉沒，以方 47 人死亡或失蹤；埃方無損失",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "4",
+     "label": "冥河飛彈發射",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "3",
+     "label": "命中",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "驅逐艦沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "47",
+     "label": "以方死亡或失蹤",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "埃方損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "p-15-termit",
+    "komar-class",
+    "ins-eilat"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "karachi-1971",
+   "title": {
+    "zh": "三叉戟行動 · 夜襲喀拉蚩",
+    "en": "Operation Trident"
+   },
+   "date": "1971-12-04",
+   "date_label": "1971-12-04",
+   "war": {
+    "id": "indo-pakistani-war-1971",
+    "zh": "第三次印巴戰爭",
+    "en": "Indo-Pakistani War of 1971"
+   },
+   "location": {
+    "lat": 24.45,
+    "lng": 66.95,
+    "name": "阿拉伯海 · 喀拉蚩外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "印度",
+     "countries": [
+      "IN"
+     ]
+    },
+    "b": {
+     "zh": "巴基斯坦",
+     "countries": [
+      "PK"
+     ]
+    }
+   },
+   "domain": "海戰 · 飛彈快艇",
+   "summary": "印度把 3 艘近岸用的飛彈艇拖帶護送到喀拉蚩外海，夜裡用冥河飛彈打沉巴基斯坦驅逐艦與掃雷艦，再把港區油槽打到起火。這是艾拉特號之後，第一次有海軍拿飛彈艇主動進攻對方母港。",
+   "result": "巴方驅逐艦、掃雷艦、貨輪各 1 艘沉沒，另 1 艘驅逐艦重創、油槽起火；印方無損失",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "6",
+     "label": "冥河飛彈發射（約）",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "3",
+     "label": "沉沒（2 軍艦、1 貨輪）",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "驅逐艦重創",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "255+",
+     "label": "巴方艦員死亡",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "印方損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "p-15-termit",
+    "osa-class",
+    "pns-khaibar"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "khukri-1971",
+   "title": {
+    "zh": "庫克里號擊沉戰",
+    "en": "Sinking of INS Khukri"
+   },
+   "date": "1971-12-09",
+   "date_label": "1971-12-09",
+   "war": {
+    "id": "indo-pakistani-war-1971",
+    "zh": "第三次印巴戰爭",
+    "en": "Indo-Pakistani War of 1971"
+   },
+   "location": {
+    "lat": 20.21,
+    "lng": 70.98,
+    "name": "阿拉伯海 · 第烏以南"
+   },
+   "sides": {
+    "a": {
+     "zh": "巴基斯坦",
+     "countries": [
+      "PK"
+     ]
+    },
+    "b": {
+     "zh": "印度",
+     "countries": [
+      "IN"
+     ]
+    }
+   },
+   "domain": "潛艦戰 · 反潛",
+   "summary": "巴基斯坦柴電潛艦漢果號在第烏外海伏擊兩艘奉命來獵殺它的印度反潛艦，用一枚歸向魚雷擊沉庫克里號。這是二戰之後第一次有潛艦在實戰中擊沉軍艦，也是印度海軍戰時最慘重的一次損失。",
+   "result": "庫克里號沉沒，印方 194 人死亡；漢果號躲過四天圍捕返航",
+   "tiles": [
+    {
+     "icon": "tor",
+     "value": "3",
+     "label": "魚雷發射",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "擊沉",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "巡防艦沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "194",
+     "label": "印方死亡",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "巴方損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "daphne-class",
+    "limbo",
+    "blackwood-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "latakia-1973",
    "title": {
     "zh": "拉塔基亞海戰",
@@ -68,6 +569,8 @@
     }
    ],
    "weapons": [
+    "gabriel",
+    "p-15-termit",
     "mk75",
     "saar3-class",
     "osa-class"
@@ -81,7 +584,7 @@
    ],
    "level": "完整",
    "status": "draft",
-   "revision": "2026-12-24T06:00:00Z"
+   "revision": "2026-12-24T18:00:00Z"
   },
   {
    "id": "opera-1981",
@@ -151,6 +654,8 @@
     }
    ],
    "weapons": [
+    "aim-9l",
+    "aim-7",
     "f-16c",
     "f-15"
    ],
@@ -163,7 +668,7 @@
    ],
    "level": "完整",
    "status": "draft",
-   "revision": "2026-12-24T06:00:00Z"
+   "revision": "2026-12-24T18:00:00Z"
   },
   {
    "id": "belgrano-1982",
@@ -332,19 +837,25 @@
     "sea-wolf",
     "sea-slug",
     "sea-cat",
-    "sea-harrier",
+    "aim-9l",
     "mk8-45in",
-    "county-class",
-    "type42",
+    "mk6-45in",
+    "oerlikon-20mm",
     "defa-552",
+    "aden-30mm",
     "type-965",
     "type-909",
     "type-992",
+    "uaa1-abbey-hill",
     "agave",
-    "hms-yarmouth",
+    "corvus",
+    "limbo",
     "super-etendard",
     "lynx",
+    "sea-harrier",
+    "blue-fox",
     "kc-130h",
+    "apr-neptune",
     "sp-2h-neptune",
     "hms-sheffield",
     "hms-glasgow",
@@ -354,7 +865,8 @@
     "hms-brilliant",
     "hms-broadsword",
     "hms-glamorgan",
-    "hms-arrow"
+    "hms-arrow",
+    "hms-yarmouth"
    ],
    "views": [
     "map",
@@ -365,7 +877,272 @@
    ],
    "level": "完整",
    "status": "draft",
-   "revision": "2026-12-24T00:00:00Z"
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "coventry-1982",
+   "title": {
+    "zh": "考文垂號擊沉戰",
+    "en": "Sinking of HMS Coventry"
+   },
+   "date": "1982-05-25",
+   "date_label": "1982-05-25",
+   "war": {
+    "id": "falklands-war",
+    "zh": "福克蘭戰爭",
+    "en": "Falklands War"
+   },
+   "location": {
+    "lat": -51.1,
+    "lng": -59.58,
+    "name": "福克蘭群島 · 卵石島北方"
+   },
+   "sides": {
+    "a": {
+     "zh": "阿根廷",
+     "countries": [
+      "AR"
+     ]
+    },
+    "b": {
+     "zh": "英國",
+     "countries": [
+      "GB"
+     ]
+    }
+   },
+   "domain": "空對艦 · 低空轟炸",
+   "summary": "考文垂號與闊劍號被派到卵石島北方當誘餌兼防空哨，上午先打下 2 架天鷹。下午 4 架天鷹貼著島嶼低空鑽進來：第一對讓闊劍號的海狼跟丟目標，第二對投下的炸彈打進考文垂號左舷，約 20 分鐘就翻覆。",
+   "result": "考文垂號沉沒、闊劍號輕傷，英方 19 人陣亡；阿方當天在此損失 2 架天鷹",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "4",
+     "label": "天鷹 A-4B 下午出擊",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "3",
+     "label": "炸彈命中 · 2 枚引爆",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "驅逐艦沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "19",
+     "label": "英方陣亡",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "2",
+     "label": "上午被擊落的天鷹",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "sea-dart",
+    "sea-wolf",
+    "mk8-45in",
+    "type-965",
+    "lynx",
+    "type22",
+    "a-4",
+    "hms-coventry",
+    "hms-broadsword"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "glamorgan-1982",
+   "title": {
+    "zh": "格拉摩根號遭岸置飛魚擊中",
+    "en": "Exocet strike on HMS Glamorgan"
+   },
+   "date": "1982-06-12",
+   "date_label": "1982-06-12",
+   "war": {
+    "id": "falklands-war",
+    "zh": "福克蘭戰爭",
+    "en": "Falklands War"
+   },
+   "location": {
+    "lat": -51.985,
+    "lng": -57.956,
+    "name": "福克蘭群島 · 史坦利港西南外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "阿根廷",
+     "countries": [
+      "AR"
+     ]
+    },
+    "b": {
+     "zh": "英國",
+     "countries": [
+      "GB"
+     ]
+    }
+   },
+   "domain": "海戰 · 岸置反艦飛彈",
+   "summary": "英國驅逐艦格拉摩根號替登陸部隊做完岸轟，清晨返航時抄近路，切過岸置飛魚的危險區邊緣。阿根廷用拖車改裝的發射架打出一枚 MM38，艦長在最後一刻轉舵，讓飛彈斜斜擦過艦艉，才沒有打進船體深處。",
+   "result": "格拉摩根號機庫燒毀但自力返航，英方 14 人死亡；阿方無損失",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "1",
+     "label": "岸置 MM38 發射",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "命中艦艉",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "14",
+     "label": "英方死亡（1 人事後不治）",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "艦艇沉沒",
+     "side": "ok"
+    },
+    {
+     "icon": "gun",
+     "value": "145",
+     "label": "當晚岸轟彈數",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "exocet",
+    "mk6-45in",
+    "mk8-45in",
+    "sea-cat",
+    "sea-slug",
+    "type-992",
+    "hms-glamorgan",
+    "hms-yarmouth",
+    "type21"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "stark-1987",
+   "title": {
+    "zh": "斯塔克號遭飛魚擊中",
+    "en": "Attack on USS Stark"
+   },
+   "date": "1987-05-17",
+   "date_label": "1987-05-17",
+   "war": {
+    "id": "iran-iraq-war",
+    "zh": "兩伊戰爭 · 油輪戰",
+    "en": "Iran–Iraq War (Tanker War)"
+   },
+   "location": {
+    "lat": 26.79,
+    "lng": 51.897,
+    "name": "波斯灣中部 · 巴林東北方"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "空對艦 · 反艦飛彈",
+   "summary": "一架伊拉克軍機在波斯灣夜航時轉向美國巡防艦斯塔克號，前後發射 2 枚空射飛魚。美艦看得到飛機，卻沒有看出飛彈已經離架；2 枚都打中左舷同一處，37 人死亡，艦身靠損管保住。",
+   "result": "斯塔克號重創，37 人死亡；伊拉克稱誤擊並道歉",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "2",
+     "label": "AM39 飛魚發射",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "2",
+     "label": "命中 · 1 枚引爆",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "37",
+     "label": "美方死亡",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "艦艇沉沒",
+     "side": "ok"
+    },
+    {
+     "icon": "sat",
+     "value": "2",
+     "label": "無線電警告（發射後）",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "exocet-am39",
+    "mirage-f1",
+    "sm1",
+    "mk75",
+    "ciws",
+    "perry",
+    "slq32"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
   },
   {
    "id": "praying-mantis-1988",
@@ -538,6 +1315,89 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T06:00:00Z"
+  },
+  {
+   "id": "f117-1999",
+   "title": {
+    "zh": "F-117 夜鷹擊落戰",
+    "en": "F-117A shootdown"
+   },
+   "date": "1999-03-27",
+   "date_label": "1999-03-27",
+   "war": {
+    "id": "kosovo-war",
+    "zh": "科索沃戰爭 · 聯盟力量行動",
+    "en": "Kosovo War (Operation Allied Force)"
+   },
+   "location": {
+    "lat": 44.9,
+    "lng": 19.87,
+    "name": "塞爾維亞 · 布賈諾夫齊村附近"
+   },
+   "sides": {
+    "a": {
+     "zh": "北約（美國）",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "南斯拉夫",
+     "countries": [
+      "YU"
+     ]
+    }
+   },
+   "domain": "防空 · 對匿蹤機",
+   "summary": "南斯拉夫第 250 防空飛彈旅的一個老式 S-125 飛彈營，靠機動陣地、極短時間開機和目視情報，在貝爾格勒西方打下一架 F-117A。這是匿蹤飛機第一次在實戰中被擊落。",
+   "result": "F-117A 墜毀，飛行員跳傘後約 8 小時獲救；南斯拉夫飛彈營無損失",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "F-117A 被擊落",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "2",
+     "label": "S-125 飛彈發射",
+     "side": "b"
+    },
+    {
+     "icon": "rad",
+     "value": "≤17 秒",
+     "label": "射控雷達開機",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "約 13 km",
+     "label": "發射距離",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "0",
+     "label": "人員死亡",
+     "side": "ok"
+    }
+   ],
+   "weapons": [
+    "s-125",
+    "p-18",
+    "f-117"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
   }
  ]
 }

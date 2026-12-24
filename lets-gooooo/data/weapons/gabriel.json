@@ -1,0 +1,211 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gabriel",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "加百列反艦飛彈",
+  "en": "Gabriel"
+ },
+ "year": 1970,
+ "maker": "以色列航太工業（IAI）",
+ "countries": [
+  "IL",
+  "ZA",
+  "TW",
+  "KE",
+  "SG",
+  "TH",
+  "EC",
+  "CL"
+ ],
+ "summary": "以色列在艾拉特號被擊沉前後趕製出來的貼海反艦飛彈。1973 年拉塔基亞海戰，以色列快艇用它打出史上第一場飛彈艇對飛彈艇的海戰。",
+ "specs": {
+  "range": {
+   "value": 20,
+   "text": "20（Mk II 36、Mk IV 200）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.6,
+   "src": "B",
+   "note": "Mk I；Mk III 約 0.7"
+  },
+  "weight_kg": {
+   "value": 430,
+   "text": "430（Mk II 522、Mk III 560）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.35,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 33,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.35,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 100,
+   "src": "B"
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gabriel (missile)",
+    "德文維基百科：Gabriel (Rakete)",
+    "日文維基百科：ガブリエル (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gabriel (missile)",
+    "德文維基百科：Gabriel (Rakete)",
+    "日文維基百科：ガブリエル (ミサイル)"
+   ]
+  },
+  "guidance": {
+   "value": "半主動雷達（Mk III 起改主動雷達）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "B"
+  },
+  "flight_altitude_m": {
+   "value": 20,
+   "text": "先爬到 100，再降到 20 以下",
+   "src": "C"
+  },
+  "launch_platforms": {
+   "value": "飛彈快艇；Mk III 另有空射型",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "最新的 Gabriel V 約 500 萬美元；早期型未載",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gabriel (missile)",
+    "德文維基百科：Gabriel (Rakete)",
+    "日文維基百科：ガブリエル (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "20–36",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "100",
+   "kg",
+   "B"
+  ],
+  [
+   "彈重",
+   "430",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk I",
+   "year": 1970,
+   "note": "射程 20 km",
+   "src": "A"
+  },
+  {
+   "name": "Mk II",
+   "year": 1976,
+   "note": "1972 年研製，射程 36 km；南非以 Skerpioen 名稱授權生產",
+   "src": "A"
+  }
+ ],
+ "variants_note": "後續有主動雷達的 Mk III、射程 200 km 的 Mk IV 與 400 km 的 Mk V（藍矛）；台灣的雄風一型以 Mk I 為基礎發展。",
+ "usage": [
+  {
+   "text": "發射後先爬升，再用高度計控制貼海高度，母艦射控雷達持續照射目標。",
+   "src": "A"
+  },
+  {
+   "text": "左右方向靠半主動雷達、上下方向交給高度計，減少海面雜波干擾。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1973-10-07",
+   "conflict": "贖罪日戰爭 · 拉塔基亞海戰",
+   "who": "以色列薩爾級飛彈艇",
+   "result": "與艦砲一起擊沉敘利亞飛彈艇等艦艇，自己沒有損失",
+   "src": "A"
+  },
+  {
+   "date": "1973-10-08",
+   "conflict": "贖罪日戰爭 · 巴爾提姆海戰",
+   "who": "以色列薩爾級飛彈艇",
+   "result": "擊沉埃及黃蜂級快艇",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "高度計控高 + 半主動雷達",
+   "note": "母艦照射目標",
+   "src": "A"
+  },
+  {
+   "phase": "末段",
+   "method": "半主動雷達",
+   "note": "Mk III 起改主動雷達",
+   "src": "A"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "加百列",
+  "hsiung feng i",
+  "雄風一型"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Gabriel (missile)",
+   "url": "https://en.wikipedia.org/wiki/Gabriel_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "德文維基百科：Gabriel (Rakete)",
+   "url": "https://de.wikipedia.org/wiki/Gabriel_(Rakete)"
+  },
+  "C": {
+   "type": "維基",
+   "title": "日文維基百科：ガブリエル (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/ガブリエル_(ミサイル)"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "saar3-class",
+   "note": "薩爾級主要反艦飛彈",
+   "src": "A"
+  }
+ ]
+}

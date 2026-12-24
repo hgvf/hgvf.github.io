@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aim-9l",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIM-9L 響尾蛇飛彈",
+  "en": "AIM-9L Sidewinder"
+ },
+ "year": 1977,
+ "maker": "福特航太、雷神",
+ "countries": [
+  "US",
+  "GB",
+  "JP",
+  "DE",
+  "TW"
+ ],
+ "summary": "第一種能從任何角度鎖定的響尾蛇。1982 年福克蘭戰爭，英國海鷂戰機用它擊落多數阿根廷軍機。",
+ "specs": {
+  "range": {
+   "value": 18.2,
+   "text": "理論 18.2；海平面尾追約 2",
+   "src": "B"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "src": "B"
+  },
+  "weight_kg": {
+   "value": 86,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.89,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.64,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 9.4,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "WDU-17/B 環形爆炸破片",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "紅外線／雷射近炸",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "紅外線（銻化銦，氬氣冷卻），全向鎖定",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭 Mk 36 Mod 7/8",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "海鷂、F-4、F-15、F-16、F-14 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "9.4",
+   "kg",
+   "A"
+  ],
+  [
+   "彈重",
+   "86",
+   "kg",
+   "A"
+  ],
+  [
+   "尋標追蹤率",
+   "22",
+   "度/秒",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIM-9L",
+   "year": 1977,
+   "note": "全向鎖定",
+   "src": "B"
+  }
+ ],
+ "variants_note": "後續 AIM-9M 改善抗干擾，外形尺寸相同；德國以 L 型技術推出 AIM-9JULI 升級套件。",
+ "usage": [
+  {
+   "text": "尋標器冷卻後能追蹤機身的熱，迎頭也能發射。",
+   "src": "A"
+  },
+  {
+   "text": "接戰距離仍在目視範圍內，太陽與雲層會影響鎖定。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1981-08-19",
+   "conflict": "錫德拉灣事件",
+   "who": "美國海軍 F-14",
+   "result": "擊落 2 架利比亞 Su-22",
+   "src": "A"
+  },
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "who": "英國海鷂",
+   "result": "發射約 24 枚，擊落約 19 架阿根廷軍機",
+   "src": "A"
+  },
+  {
+   "date": "1982-06",
+   "conflict": "黎巴嫩戰爭",
+   "who": "以色列空軍",
+   "result": "與 F-15、F-16 搭配，擊落大量敘利亞軍機",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "紅外線歸向",
+   "note": "調頻光罩，追蹤率每秒 22 度",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "sea-harrier",
+   "note": "每機 2–4 枚",
+   "src": "A"
+  },
+  {
+   "id": "f-15",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "f-16c",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "aim-9l",
+  "響尾蛇 L",
+  "nine lima"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "B": {
+   "type": "維基",
+   "title": "中文維基百科：AIM-9響尾蛇飛彈",
+   "url": "https://zh.wikipedia.org/wiki/AIM-9響尾蛇飛彈"
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-15",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-24T17:51:15Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -391,6 +391,16 @@
    "type": "資料庫",
    "title": "MILAVIA：F-15 specifications",
    "url": "https://milavia.net/aircraft/f-15/f-15_specs.htm"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-7 Sparrow",
+   "url": "https://en.wikipedia.org/wiki/AIM-7_Sparrow"
   }
  },
  "aliases": [
@@ -400,5 +410,17 @@
   "鷹式"
  ],
  "count": 1198,
- "count_src": "WP"
+ "count_src": "WP",
+ "loadout": [
+  {
+   "id": "aim-9l",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "aim-7",
+   "note": "機身 4 枚",
+   "src": "B"
+  }
+ ]
 }

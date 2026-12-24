@@ -212,7 +212,7 @@ export function validateBattle(r, { knownWeapons } = {}) {
   if (!V.map) E('views.map 必填（全域圖）');
   for (const k in V) if (!VIEWS.includes(k)) E(`views.${k} 不認得`);
   for (const k of ['map', 'tac']) if (V[k] && !(Array.isArray(V[k].bounds) && V[k].bounds.length === 4 && V[k].bounds.every(num) && V[k].bounds[0] < V[k].bounds[1] && V[k].bounds[2] > V[k].bounds[3])) E(`views.${k}.bounds 要是 [西經度, 東經度, 北緯度, 南緯度]`);
-  if (V.prof && !units[V.prof.ref]) E('views.prof.ref 要是一個單位代號');
+  if (V.prof && !units[V.prof.ref]) E('views.prof.ref 要是一個單位代號'); else if (V.prof && !units[V.prof.ref].pos && !(units[V.prof.ref].track?.length > 1)) E('views.prof.ref 的單位要有 pos 或 track');
   if (V.hit && !units[V.hit.unit]) E('views.hit.unit 要是一個單位代號');
   if (V.v3 && !ll(V.v3.origin)) E('views.v3.origin 要是 [經度, 緯度]');
   // optional blocks: a wrong shape here would break the page, so name the field instead

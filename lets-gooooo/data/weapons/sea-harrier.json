@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-harrier",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-24T17:51:15Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -297,6 +297,16 @@
    "type": "維基",
    "title": "Wikipedia：AIM-9 Sidewinder",
    "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Ferranti Blue Fox",
+   "url": "https://en.wikipedia.org/wiki/Ferranti_Blue_Fox"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：ADEN cannon",
+   "url": "https://en.wikipedia.org/wiki/ADEN_cannon"
   }
  },
  "todo": [
@@ -375,5 +385,22 @@
    "note": "訓練單位"
   }
  ],
- "units_asof": "2026-12"
+ "units_asof": "2026-12",
+ "loadout": [
+  {
+   "id": "aim-9l",
+   "note": "每機 2–4 枚",
+   "src": "AIM9"
+  },
+  {
+   "id": "blue-fox",
+   "note": "機鼻",
+   "src": "A"
+  },
+  {
+   "id": "aden-30mm",
+   "note": "機腹莢艙 ×2",
+   "src": "B"
+  }
+ ]
 }

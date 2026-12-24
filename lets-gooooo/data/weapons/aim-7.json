@@ -1,0 +1,235 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aim-7",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIM-7E 麻雀飛彈",
+  "en": "AIM-7E Sparrow"
+ },
+ "year": 1963,
+ "maker": "雷神公司",
+ "countries": [
+  "US",
+  "GB",
+  "JP",
+  "IL",
+  "IR",
+  "KR",
+  "TW",
+  "IT"
+ ],
+ "summary": "越戰時期美軍主力的雷達導引中程飛彈。理論上能在視距外開火，實戰命中率卻不到一成，讓美軍重新重視近距離空戰訓練。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "text": "30（另有 35、50 的說法）",
+   "src": "A",
+   "note": "同一條目的分型表寫 30，資訊欄寫 50"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-7 Sparrow",
+    "中文維基百科：AIM-7麻雀飛彈"
+   ]
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 197,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.66,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 20.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.02,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 30,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Mk 38 連續桿",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-7 Sparrow",
+    "中文維基百科：AIM-7麻雀飛彈"
+   ]
+  },
+  "guidance": {
+   "value": "半主動雷達，發射機要持續照射目標",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-7 Sparrow",
+    "中文維基百科：AIM-7麻雀飛彈"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭 Rocketdyne Mk 38 / Mk 52",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "F-4、F-15、F-14、F-16 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 12.5 萬美元（家族數值，年份未載）",
+   "src": "A"
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-7 Sparrow",
+    "中文維基百科：AIM-7麻雀飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-7 Sparrow",
+    "中文維基百科：AIM-7麻雀飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "速度",
+   "4",
+   "Mach",
+   "A"
+  ],
+  [
+   "彈頭",
+   "30",
+   "kg",
+   "A"
+  ],
+  [
+   "E 型產量",
+   "25,000",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIM-7E",
+   "year": 1963,
+   "note": "改固體火箭，產量 25,000 枚",
+   "src": "B"
+  },
+  {
+   "name": "AIM-7E-2",
+   "year": 1969,
+   "note": "切短彈翼、縮短最小射程的「纏鬥麻雀」",
+   "src": "A"
+  },
+  {
+   "name": "AIM-7F",
+   "year": 1976,
+   "note": "雙推力火箭，射程 70 km",
+   "src": "A"
+  },
+  {
+   "name": "AIM-7M",
+   "year": 1982,
+   "note": "單脈衝尋標器與主動雷達近炸引信",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "戰機雷達鎖定後發射，飛彈追著目標反射的雷達波飛行。",
+   "src": "A"
+  },
+  {
+   "text": "命中前戰機不能轉開，否則飛彈失去導引。",
+   "src": "A"
+  },
+  {
+   "text": "常見故障有發動機失效、飛行不穩與引信早爆，飛行員因此習慣連射多枚。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1967-01-02",
+   "conflict": "波洛行動",
+   "who": "美國空軍 F-4C",
+   "result": "發射 18 枚、擊落 4 架",
+   "src": "A"
+  },
+  {
+   "date": "1965–1973",
+   "conflict": "越南戰爭",
+   "who": "美國空軍、海軍",
+   "result": "D/E/E-2 型共發射 612 枚，命中約 16%，擊落約 9%",
+   "src": "A"
+  },
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "美國空軍 F-15",
+   "result": "M 型命中表現大幅改善",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "半主動雷達歸向",
+   "note": "發射機照射目標",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "f-4c",
+   "note": "機腹 4 枚",
+   "src": "A"
+  },
+  {
+   "id": "f-15",
+   "note": "機身 4 枚",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "sparrow",
+  "麻雀",
+  "aim-7e"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-7 Sparrow",
+   "url": "https://en.wikipedia.org/wiki/AIM-7_Sparrow"
+  },
+  "B": {
+   "type": "維基",
+   "title": "中文維基百科：AIM-7麻雀飛彈",
+   "url": "https://zh.wikipedia.org/wiki/AIM-7麻雀飛彈"
+  }
+ }
+}

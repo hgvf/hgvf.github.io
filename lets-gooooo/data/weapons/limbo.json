@@ -1,0 +1,160 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "limbo",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "mortar",
+ "icon": "torp",
+ "name": {
+  "zh": "Limbo Mk 10 反潛迫砲",
+  "en": "Limbo (Anti Submarine Mortar Mark 10)"
+ },
+ "year": 1955,
+ "maker": "英國海軍部水下武器單位",
+ "countries": [
+  "GB",
+  "AU",
+  "CA",
+  "ZA",
+  "LY",
+  "IN"
+ ],
+ "summary": "英國二戰「烏賊」反潛迫砲的後繼，三管齊射、可以向任何方向發射。1950 到 1980 年代英系護航艦的標準反潛武器。",
+ "specs": {
+  "range": {
+   "value": 0.91,
+   "text": "0.37–0.91（400–1,000 碼）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Limbo (weapon)",
+    "NavWeaps：ASW Weapons of the United Kingdom"
+   ]
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Limbo (weapon)",
+    "NavWeaps：ASW Weapons of the United Kingdom"
+   ]
+  },
+  "weight_kg": {
+   "value": 177,
+   "src": "B",
+   "note": "單發彈重"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Limbo (weapon)",
+    "NavWeaps：ASW Weapons of the United Kingdom"
+   ]
+  },
+  "diameter_cm": {
+   "value": 30.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 94,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Minol 高爆藥，定時引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無導引；由 170 型聲納與射控儀自動設定方位、距離與引信深度",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "發射藥，靠排氣閥調整距離",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "英國護航艦（1955 年起）、澳洲與加拿大驅逐艦、南非 12 型巡防艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Limbo (weapon)",
+    "NavWeaps：ASW Weapons of the United Kingdom"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "910",
+   "m",
+   "A"
+  ],
+  [
+   "彈頭",
+   "94",
+   "kg",
+   "A"
+  ],
+  [
+   "管數",
+   "3",
+   "管",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "只有一種量產型（Mk 10）；前一代是固定朝前發射的 Squid。",
+ "usage": [
+  {
+   "text": "三發彈落點排成三角形，把潛艦圍在中間。",
+   "src": "A"
+  },
+  {
+   "text": "砲管會隨艦身搖晃自動穩定，彈藥自動裝填，砲組員留在艙內。",
+   "src": "A"
+  },
+  {
+   "text": "致命半徑只有約 4.6 公尺，因此要靠聲納抓準位置。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1971-12-09",
+   "conflict": "第三次印巴戰爭",
+   "who": "印度庫克里號",
+   "result": "裝有 2 座，但在使用前就被魚雷擊中",
+   "src": "A"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "mortar mk 10",
+  "limbo",
+  "反潛迫砲"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Limbo (weapon)",
+   "url": "https://en.wikipedia.org/wiki/Limbo_(weapon)"
+  },
+  "B": {
+   "type": "技術",
+   "title": "NavWeaps：ASW Weapons of the United Kingdom",
+   "url": "https://navweaps.com/Weapons/WAMBR_ASW.php"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "blackwood-class",
+   "note": "2 座",
+   "src": "A"
+  }
+ ]
+}

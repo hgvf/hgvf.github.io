@@ -194,7 +194,7 @@ def spruance():
     s.funnel(.40, .46, .52, 4.6, 14); s.funnel(.565, .615, .52, 8, 17); s.lat(.525, 5, 27, 3.2, .8, bays=6); s.lat(.635, 11, 27, 2.6, .7, bays=4); s.pole(.525, 27, 33, .3, yards=((28, 4.5),)); s.pole(.635, 27, 33, .3, yards=((25, 4), (29, 3)))
     with at(s.x(.525) + 2, 0, s.z(.5) + 22): g.sps40()
     s.put(g.spg60, .66, 12.4); s.vls(.775, .835, .55); s.put(g.mk45, .875, .2); s.put(g.harpoon_quad, .49, 5.2, yaw=90); s.put(g.harpoon_quad, .505, 5.2, yaw=-90); s.put(g.phalanx, .6, 8.6, y=-4.6, yaw=-90); s.put(g.phalanx, .43, 6.2, y=5, yaw=90); s.boats(.47, 2.4, .42, 7, 'gun')
-@model('perry', 138.1)
+@model('perry', 138.1, plat='perry')
 def perry():
     s = Ship(138.1, 13.7, [(0, 6.2), (.72, 6.4), (.86, 8.2), (1, 10.6)]); s.flight(.02, .16); s.blk(.17, .34, .9, 0, 5.8, i=.2); [s.blk(.167, .172, .32, .3, 5, 'gun', y=k * 3) for k in S2]; s.blk(.34, .74, .84, 0, 5.2, i=.3); s.bridge(.64, .735, .84, 5, 8.6, f=.5); s.funnel(.325, .385, .42, 5, 9.6); s.put(g.phalanx, .24, 6, yaw=180); s.put(g.mk75, .47, 5.4); s.lat(.6, 5, 21, 2.6, .8, bays=5); s.lat(.415, 5, 13.5, 2.4, 1.4, bays=3); s.put(g.sps49, .68, 9.4); s.put(g.stir, .53, 7.4); s.blk(.52, .54, .3, 5, 7.4)
     s.pole(.6, 21, 27, .3, yards=((17, 4), (21.5, 3))); s.put(lambda: (cyl((0, 0, -1.2), (0, 0, 0), .8, 'navyd'), sph(0, 0, 1.1, 1.4, 'radome')), .665, 9.4); s.put(g.mk13, .835, .4); s.boats(.4, 2.6, .46, 6, 'gun')
@@ -362,14 +362,48 @@ def boghammar():
 @model('_adams', 133, plat='adams')
 def adams():
     s = Ship(133, 14.3, [(0, 4.6), (.55, 5.4), (.8, 7), (1, 10)]); s.put(g.mk13, .1, .3, yaw=180); s.put(g.mk42, .245, 2.8, yaw=180); s.blk(.21, .29, .5, 0, 2.8, i=.3); s.blk(.29, .72, .7, 0, 3.2, i=.3); s.funnel(.365, .42, .46, 3, 13); s.funnel(.525, .58, .46, 3, 13.6); s.put(g.sps40, .39, 16); s.pole(.39, 13, 16.4, .4); s.blk(.58, .72, .72, 3, 7, i=.4); s.bridge(.63, .715, .64, 6.8, 10.6, f=.9); s.pole(.6, 7, 25, .55, yards=((15, 4.2), (20, 3.2))); s.put(g.sps49, .6, 21, k=.7); s.put(g.spg60, .325, 3.4, yaw=180, k=.8); s.put(g.spg60, .455, 3.4, yaw=180, k=.8); s.blk(.755, .79, .5, 0, 1.6); s.put(g.mk42, .845, .2); s.boats(.48, 3.4, .4, 7, 'navyd')
-@model('_komar', 27, plat='komar')
+@model('komar-class', 27, plat='komar')
 def komar():
     s = Ship(27, 6.3, [(0, 1.4), (.6, 1.8), (1, 3.1)], keel=.5); s.blk(.42, .68, .5, 0, 1.5, i=.3, f=.8, b=.3); s.bridge(.48, .62, .4, 1.4, 2.9, f=.6, i=.25); s.pole(.46, 1.4, 6.6, .16, yards=((5, 1.1),)); s.put(g.nav_radar, .46, 5.2, k=.6); s.put(g.oerlikon35, .8, .1, k=.6)
     for k in S2:
         with at(s.x(.25), k * 1.95, s.z(.25) + 1.0, yaw=k * 4, pitch=11, s=.9): g.styx_box()
-@model('_p4', 19.1, plat='p4')
+@model('p-4-class', 19.1, plat='p4')
 def p4():
     s = Ship(19.1, 3.6, [(0, .9), (.6, 1.4), (1, 2.0)], keel=.35); s.blk(.40, .62, .56, 0, 1.0, i=.2, f=.8); box(s.x(.58), 0, 2.6, .3, 1.7, .5, 'glass'); s.pole(.44, 1, 4.6, .09, yards=((3.6, .7),)); s.put(g.oerlikon35, .25, .1, yaw=180, k=.5); [cyl((s.x(.34), k * 1.35, 1.75), (s.x(.68), k * 1.45, 1.95), .26, 'navyd') for k in S2]
 @model('_t43', 58, plat='t43')
 def t43():
     s = Ship(58, 8.4, [(0, 2.4), (.5, 2.6), (.52, 4.4), (1, 6)]); s.put(g.crane, .05, .1, k=.45); s.blk(.30, .74, .66, -1.8, 2.6, i=.2); s.funnel(.43, .5, .42, 2.2, 7); s.bridge(.58, .70, .56, 2.4, 6.6, f=.6); s.pole(.56, 3, 14, .35, yards=((10, 2.4),)); s.put(g.nav_radar, .56, 12); s.put(g.oerlikon35, .83, .1, k=.9); s.put(g.oerlikon35, .24, .1, yaw=180, k=.9); s.boats(.38, 1, .36, 4.5, 'navyd'); box(s.x(.12), 0, 2.9, 3, 3.6, 1, 'gun')
+@model('auk-class', 67.4, plat='auk')
+def auk():
+    s = Ship(67.4, 9.8, [(0, 2.8), (.58, 3.0), (.59, 5.0), (.8, 5.6), (1, 7.2)], fine=.5); s.ports(.12, .9, step=3.4); s.blk(.34, .60, .62, 0, 2.5, i=.25); s.blk(.595, .72, .72, 0, 2.5, i=.3); s.bridge(.60, .70, .56, 2.3, 4.9, f=.5, i=.3); s.funnel(.42, .485, .36, 2.3, 7.4); s.pole(.565, 2.4, 16.5, .3, yards=((11, 2.6), (13.4, 1.8))); s.put(g.nav_radar, .565, 14.5); s.put(g.three_in, .83, .1); s.put(g.three_in, .275, 2.0, yaw=180); s.blk(.24, .31, .4, 0, 2.0)
+    [s.put(g.bofors40, .36, 2.5, y=k * 2.4, yaw=k * 60, k=.75) for k in S2]; [s.put(g.oerlikon, u, h, y=k * y, yaw=k * 70) for u, h, y in ((.52, 2.5, 2.6), (.67, 2.4, 3.6), (.2, .1, 3.4)) for k in S2]; s.boats(.47, 2.8, .4, 4.6, 'navyd'); [cyl((s.x(.02 + i * .016), k * 2.6, 3.4), (s.x(.02 + i * .016), k * 3.5, 3.4), .42, 'gun', n=10) for i in range(6) for k in S2]; s.put(g.crane, .07, .1, k=.4)
+@model('pc-461-class', 52.7, plat='pc461')
+def pc461():
+    s = Ship(52.7, 7, [(0, 2.0), (.45, 2.3), (.8, 3.4), (1, 5.0)], fine=.45, keel=1.0); s.ports(.12, .9, step=3.2); s.blk(.34, .64, .5, 0, 1.6, i=.2); s.blk(.52, .64, .62, 0, 2.3, i=.25); s.bridge(.54, .63, .46, 2.2, 4.3, f=.4, i=.2); s.funnel(.425, .465, .26, 1.5, 4.4); s.pole(.515, 2, 12.5, .22, yards=((8.6, 1.8), (10.4, 1.2))); s.put(g.nav_radar, .515, 11, k=.8); s.put(g.three_in, .80, .1, k=.95); s.put(g.bofors40, .27, .5, yaw=180, k=.8); s.blk(.24, .30, .4, 0, .5)
+    [s.put(g.oerlikon, u, h, y=k * y, yaw=k * 65, k=.9) for u, h, y in ((.49, 1.6, 1.5), (.60, 2.3, 2.0)) for k in S2]; [cyl((s.x(.02 + i * .018), k * 1.7, 2.6), (s.x(.02 + i * .018), k * 2.5, 2.6), .36, 'gun', n=10) for i in range(5) for k in S2]; [s.put(g.mk32_tubes, .16, 0, y=k * 2.2, yaw=k * 90, k=.4) for k in S2]; s.boats(.38, 2.2, .28, 3.6, 'navyd')
+@model('blackwood-class', 94.5, plat='blackwood')
+def blackwood():
+    s = Ship(94.5, 10.1, [(0, 3.4), (.22, 3.6), (.23, 5.8), (.75, 6.4), (1, 9.4)], **RN); s.ports(.24, .9); [s.put(g.limbo, u, .2, name='limbo') for u in (.09, .175)]; s.blk(.25, .53, .56, 0, 2.6, i=.3); s.funnel(.405, .465, .46, 2.4, 9.6); s.blk(.54, .71, .74, 0, 4.4, i=.4, f=.6); s.bridge(.58, .70, .66, 4.2, 7.4, f=1); s.lat(.535, 2.4, 15, 1.7, .6, bays=4); s.put(g.nav_radar, .535, 15.2); s.pole(.535, 15, 20, .25, yards=((17, 2.6),))
+    s.put(g.bofors40, .80, .2, name='g40'); [s.put(g.bofors40, .32, 2.6, y=k * 1.9, yaw=k * 80, k=.85) for k in S2]; [s.put(g.tt4, .50, .2, y=k * 3.6, yaw=k * 40, k=.55) for k in S2]; s.boats(.365, 3.2, .4, 6, 'navyd'); s.blk(.23, .245, .5, 0, 2.4)
+@model('ins-eilat', 110.5, plat='zclass')
+def zclass():
+    s = Ship(110.5, 10.9, [(0, 3.2), (.66, 3.8), (.67, 6.2), (.85, 7), (1, 9)], fine=.48); s.ports(.1, .92); s.put(g.single45, .085, .2, yaw=180, name='g45'); s.blk(.13, .24, .46, 0, 2.6, i=.2); s.put(g.single45, .165, 2.6, yaw=180, name='g45'); s.put(g.single45, .875, .2, name='g45'); s.blk(.755, .82, .5, 0, 2.6, i=.2); s.put(g.single45, .795, 2.6, name='g45')
+    s.blk(.67, .76, .72, 0, 3, i=.2); s.bridge(.685, .755, .54, 2.8, 7.4, f=.6, i=.3); s.funnel(.545, .605, .42, .2, 10.4, b=1.4); s.lat(.64, .2, 19, 2.2, .7, bays=6); s.put(g.nav_radar, .64, 19.2, k=1.3); s.put(g.director, .70, 7.6); [s.put(g.tt4, u, .3, yaw=0) for u in (.37, .455)]; s.blk(.27, .32, .5, 0, 3.2, i=.2); s.put(g.bofors40, .295, 3.2, yaw=180); s.blk(.405, .425, .4, 0, 3.6); s.put(g.nav_radar, .415, 6); s.pole(.415, 3, 7, .3); [s.put(g.bofors40, .51, .3, y=k * 3.4, yaw=k * 70, k=.8) for k in S2]; s.boats(.60, 2.4, .46, 6, 'navyd')
+@model('pns-khaibar', 115.5, plat='battle')
+def battle():
+    s = Ship(115.5, 12.2, [(0, 4), (.60, 4.6), (.61, 7), (.85, 8), (1, 10.4)], **RN); s.ports(.1, .92); s.put(g.mk6, .885, .2, name='g45'); s.blk(.755, .835, .56, 0, 2.6, i=.2); s.put(g.mk6, .80, 2.6, name='g45'); s.blk(.62, .76, .74, 0, 3.4, i=.3); s.bridge(.66, .75, .6, 3.2, 8.2, f=.8); s.funnel(.50, .57, .44, .2, 12, b=1.5); s.lat(.61, .3, 21, 2.4, .8, bays=6); s.put(g.sps40, .61, 21.2, k=.8); s.put(g.director, .685, 8.4)
+    [s.put(g.tt4, u, .3, k=1, yaw=0) for u in (.36, .44)]; s.blk(.12, .32, .52, 0, 3, i=.3); s.blk(.21, .26, .44, 3, 5, i=.3); [s.put(g.bofors40, u, h, yaw=180) for u, h in ((.15, 3), (.235, 5))]; [s.put(g.bofors40, .285, 3, y=k * 2.4, yaw=k * 80) for k in S2]; s.pole(.32, 3, 13, .35, yards=((10, 2.4),)); s.put(g.limbo, .06, .2, name='squid', k=.8); s.boats(.55, 2.6, .45, 7, 'navyd')
+@model('daphne-class', 57.75, plat='daphne', **SUB)
+def daphne():
+    boat(57.75, 2.9, m='subd', sail=(.46, .60, 4.0, 1.9), planes='hull', stern=.3, bow=.16, hump=1); sph(21.5, 0, 2.6, 1.0, 'gun', 1.3)
+@model('_freighter', 130, plat='freighter')
+def freighter():
+    s = Ship(130, 18, [(0, 9), (.12, 9), (.13, 7), (.86, 7.4), (.87, 10), (1, 12)], m='ednavy', deck='wood', keel=2.4); s.ports(.02, .12); s.blk(.38, .56, .86, 0, 6.5, 'cream', i=.4); s.blk(.41, .55, .74, 6.4, 9.4, 'cream', i=.4); s.bridge(.47, .55, .8, 9.2, 12.6, m='cream', f=.6); s.funnel(.415, .465, .3, 9, 17, m='red'); s.blk(.02, .11, .7, 0, 3, 'cream', i=.3)
+    for u in (.24, .70): s.pole(u, 0, 21, .55, 'cream'); [tube([(s.x(u), k * .8, s.z(u) + 2.6), (s.x(u) + d * 14, k * 4.5, s.z(u) + 14)], .28, 'cream') for k in S2 for d in S2]; s.blk(u - .015, u + .015, .5, 0, 2.6, 'cream')
+    [s.blk(a, b, .5, 0, 1.6, 'army') for a, b in ((.15, .22), (.26, .35), (.59, .68), (.725, .83))]; s.boats(.44, 8, .44, 7, 'orange'); s.pole(.93, 0, 12, .35, 'cream')
+@model('_mso', 44, plat='mso')
+def mso():
+    s = Ship(44, 8.4, [(0, 2.2), (.5, 2.5), (.52, 4.2), (1, 6)], keel=1.0); s.ports(.5, .9, step=3); s.blk(.36, .52, .6, 0, 3.9, i=.2); s.blk(.525, .68, .62, 0, 2.2, i=.2); s.bridge(.53, .66, .54, 2, 4.8, f=.5, i=.3); s.funnel(.42, .49, .34, 3.6, 8); s.pole(.525, 2, 13, .26, yards=((9.4, 2),)); s.put(g.nav_radar, .525, 11, k=.8); s.put(g.oerlikon35, .82, .1, k=.8); s.put(g.crane, .06, .1, k=.42); box(s.x(.16), 0, 2.9, 3.4, 4.4, 1.2, 'gun'); cyl((s.x(.25), -1.8, 3.3), (s.x(.25), 1.8, 3.3), .95, 'copper', n=20); s.boats(.40, 4.2, .3, 4, 'navyd')
+@model('_gunboat55', 26, plat='gunboat55')
+def gunboat55():
+    s = Ship(26, 5.2, [(0, 1.3), (.6, 1.7), (1, 2.7)], keel=.5); s.blk(.40, .64, .52, 0, 1.4, i=.2, f=.5); s.bridge(.48, .62, .42, 1.3, 2.9, f=.4, i=.2); s.pole(.45, 1.3, 6.4, .14, yards=((4.8, 1),)); s.put(g.nav_radar, .45, 5.4, k=.5); s.put(g.bofors40, .78, .05, k=.72); s.put(g.bofors40, .24, .05, yaw=180, k=.72); [s.put(g.oerlikon, .36, .1, y=k * 1.6, yaw=k * 60, k=.7) for k in S2]; [cyl((s.x(.05 + i * .035), k * 1.4, 1.65), (s.x(.05 + i * .035), k * 2.0, 1.65), .3, 'gun', n=10) for i in range(3) for k in S2]

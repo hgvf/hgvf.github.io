@@ -1,0 +1,238 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aim-9b",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIM-9B 響尾蛇飛彈",
+  "en": "AIM-9B Sidewinder (GAR-8)"
+ },
+ "year": 1957,
+ "maker": "美國海軍武器中心研發，菲爾科－福特、雷神、通用電氣生產",
+ "countries": [
+  "US",
+  "TW",
+  "GB",
+  "DE",
+  "JP"
+ ],
+ "summary": "第一種大量服役的紅外線空對空飛彈。1958 年 9 月 24 日中華民國空軍 F-86F 用它在溫州灣擊落米格機，是世界首次飛彈空戰戰果。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  },
+  "weight_kg": {
+   "value": 70.39,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.82,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A",
+   "note": "整個響尾蛇家族相同"
+  },
+  "wingspan_m": {
+   "value": 0.55,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 4.5,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "爆炸破片",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "被動紅外線近炸",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "紅外線（硫化鉛，未冷卻，只能從後方鎖定）",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭 Thiokol Mk 17",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "F-86F、F-4、F-105、F-100、F-104 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈",
+    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "4.5",
+   "kg",
+   "A"
+  ],
+  [
+   "彈重",
+   "70",
+   "kg",
+   "A"
+  ],
+  [
+   "彈長",
+   "2.82",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIM-9B",
+   "year": 1957,
+   "note": "首款大量生產型",
+   "src": "B"
+  }
+ ],
+ "variants_note": "1960 年代另有 D、E、G、H、J 等型，主要差在尋標器冷卻方式與發動機。",
+ "usage": [
+  {
+   "text": "飛到敵機正後方，耳機聽到尋標器鎖定音後發射。",
+   "src": "A"
+  },
+  {
+   "text": "尋標器沒有冷卻，只追得到發動機噴口的高溫。",
+   "src": "A"
+  },
+  {
+   "text": "發射時不能急轉彎，也要避開太陽方向，否則容易丟失目標。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1958-09-24",
+   "conflict": "九二四溫州灣空戰",
+   "who": "中華民國空軍 F-86F",
+   "result": "發射 6 枚，宣稱擊落 4 架",
+   "src": "C"
+  },
+  {
+   "date": "1965–1968",
+   "conflict": "越南戰爭",
+   "who": "美國空軍 F-4C、F-105D",
+   "result": "F-4C 擊落 22 架、F-105D 擊落 3 架米格機",
+   "src": "A"
+  },
+  {
+   "date": "1967-01-02",
+   "conflict": "波洛行動",
+   "who": "美國空軍 F-4C",
+   "result": "發射 12 枚、擊落 3 架",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "紅外線歸向",
+   "note": "旋轉光罩調幅尋標器，追蹤率每秒 8–11 度",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "f-86f",
+   "note": "每機 2 枚",
+   "src": "A"
+  },
+  {
+   "id": "f-4c",
+   "note": "每機 4 枚",
+   "src": "A"
+  },
+  {
+   "id": "a-4",
+   "note": "自衛用，非必要掛載",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "gar-8",
+  "sidewinder",
+  "響尾蛇",
+  "aim-9"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "B": {
+   "type": "維基",
+   "title": "中文維基百科：AIM-9響尾蛇飛彈",
+   "url": "https://zh.wikipedia.org/wiki/AIM-9響尾蛇飛彈"
+  },
+  "C": {
+   "type": "報導",
+   "title": "Alert 5：The most detailed account of the 1st AIM-9 dogfight",
+   "url": "https://alert5.com/2016/09/27/the-most-detailed-account-of-the-1st-aim-9-dogfight/"
+  }
+ }
+}
