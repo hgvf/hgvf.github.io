@@ -10,7 +10,7 @@
   "zh": "Mk 141 魚叉發射架",
   "en": "Mk 141 Harpoon launcher"
  },
- "year": null,
+ "year": 1978,
  "maker": null,
  "countries": [
   "US"
@@ -34,25 +34,26 @@
    ]
   },
   "weight_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arleigh Burke-class destroyer",
-    "Designation-Systems：AGM/RGM/UGM-84"
-   ]
+   "value": 5.9,
+   "text": "含 4 具發射箱",
+   "src": "JH"
   },
   "rate_of_fire_launch": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arleigh Burke-class destroyer",
-    "Designation-Systems：AGM/RGM/UGM-84"
-   ]
+   "value": "每 2 秒 1 發",
+   "src": "JH"
   },
   "role": {
    "value": "反艦飛彈發射",
    "src": "D84"
   }
  },
- "facts": [],
+ "facts": [
+  [
+   "發射角",
+   "固定 35°",
+   "RU"
+  ]
+ ],
  "kpi": [
   [
    "Burke",
@@ -103,8 +104,21 @@
    "type": "公開資料",
    "title": "Designation-Systems：Boeing AGM/RGM/UGM-84 Harpoon",
    "url": "http://www.designation-systems.net/dusrm/m-84.html"
+  },
+  "RU": {
+   "type": "維基",
+   "title": "俄文維基百科：Mk 141",
+   "url": "https://ru.wikipedia.org/wiki/Mk_141_(%D0%BF%D1%83%D1%81%D0%BA%D0%BE%D0%B2%D0%B0%D1%8F_%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0)"
+  },
+  "JH": {
+   "type": "維基",
+   "title": "日文維基百科：ハープーン (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/%E3%83%8F%E3%83%BC%E3%83%97%E3%83%BC%E3%83%B3_(%E3%83%9F%E3%82%B5%E3%82%A4%E3%83%AB)"
   }
  },
  "variants_note": "Mk 140 為輕量型，Mk 141 為抗震型",
- "combat_note": "發射架本身，實戰見魚叉飛彈"
+ "combat_note": "發射架本身，實戰見魚叉飛彈",
+ "todo": [
+  "製造商：英、日、俄文維基、Designation-Systems 與 FAS 都沒有寫"
+ ]
 }
