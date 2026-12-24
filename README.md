@@ -397,6 +397,7 @@ firebase deploy --only firestore:rules
 |---|---|
 | `kaseball/data/2026/pa_<bat\|pit>_<分區>.parquet` | 每個打席一列：結果（記錄縮寫，`KL` 是沒揮棒的三振）、十個因素、場面張力、盤前風向。數值存成整數，換算與畫 K 線都在 `js/core.js` |
 | `kaseball/data/2026/days_<bat\|pit>.parquet` | 每人每場一列，點日內 K 的條件標籤時才下載，用來比較同樣條件下的球員 |
+| `kaseball/data/2026/clutch.parquet` | 每人一列：關鍵時刻（場面張力 1.5 以上）和其他打席的出手與成績，欄名結尾 1 是關鍵、0 是平常 |
 | `kaseball/data/2026/` 其他檔 | 那一季的球員、標籤、排行榜、球場與對手強度。整季滿 50 個打席才收錄（`season` 的 `need`），滿 200 才進排行榜（`rank`） |
 | `kaseball/data/*.parquet` | 四季研究的統計檢定結果，不分球季，不會每天變 |
 | `kaseball/js/runtime.js` | 讀檔、球季清單、網址參數與重畫。換掉 `data/` 裡的檔案時把 `VERSION` 加 1，瀏覽器才會重抓 |

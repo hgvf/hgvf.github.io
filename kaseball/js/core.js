@@ -8,7 +8,7 @@ FILES.forEach((f) => dash.loader(`pa_${f}`, (raw) => {
   return raw.map((r) => {
     const at = `${r.pid}-${r.g}`, w = r.rpw, pre = KEYS.slice(0, 8).reduce((s, q) => s + r[q], 0); k = at === last ? k + 1 : 1; last = at;
     const o = {id: `${at}-${k}`, pid: r.pid, game: r.g, n: k, date: r.date, opp: r.opp, home: r.h, inning: r.i, vs: r.vs, hand: r.s ? '右' : '左', event: r.event, counted: r.q,
-      who: `${r.vs}（${r.s ? '右' : '左'}）`, result: r.event, ev: by(r.ev, 10), la: r.la ?? null, barrel: r.b, hard: r.ev >= 950 ? 1 : 0, woba: r.w / 1000, xwoba: r.x / 1000, league: r.mu / 1000,
+      who: `${r.vs}（${r.s ? '右' : '左'}）`, result: r.event, ev: by(r.ev, 10), la: r.la ?? null, barrel: r.b, hard: r.ev >= 950 ? 1 : 0, swing: by(r.sw, 10), fast: r.sw >= 750 ? 1 : 0, tense: r.li >= 150 ? 1 : 0, woba: r.w / 1000, xwoba: r.x / 1000, league: r.mu / 1000,
       base: run(pre, w), total: run(pre + r.form + r.luck, w), tension: r.li / 100, ump: by(r.ump, 1000), speed: by(r.v, 10), speed_n: r.vn, act: r.c, act_exp: (r.ce ?? 0) / 100, act_n: r.cn, gid: r.gid ?? null, pr: r.pr ?? null};
     KEYS.forEach((q) => { o[q] = run(r[q], w); });
     // 開打前就知道的順逆風：紅 K 機率多或少幾個百分點，同一場的每個打席都一樣
@@ -17,11 +17,14 @@ FILES.forEach((f) => dash.loader(`pa_${f}`, (raw) => {
   });
 }));
 
+// 選定的球員；「關鍵時刻」只留張力 1.5 以上的打席
+const rowsFor = (pa) => { const p = dash.params(), id = Number(p.player); return pa.filter((r) => r.pid === id && (p.only !== 'clutch' || r.tense)); };
+
 FILES.forEach((f) => dash.calc(`k_${f}`, {
   inputs: [`pa_${f}`],
   // 選定球員的打席依序累加，做成開高低收、均線、盤前風向、張力、手氣、心理與身體指標，並標出每日 K 線型態
   fn: (pa) => {
-    const P = dash.params(), bat = P.side === 'bat', rows = pa.filter((r) => r.pid === Number(P.player));
+    const P = dash.params(), bat = P.side === 'bat', rows = rowsFor(pa);
     if (!rows.length) return [];
     const on = KEYS.filter((_, i) => String(P.fac).includes('tohrpawdfl'[i]));
     const SET = bat ? {m1: 5, m2: 20, recent: 10, body: 5} : {m1: 3, m2: 10, recent: 5, body: 1};
@@ -102,7 +105,7 @@ FILES.forEach((f) => dash.calc(`sum_${f}`, {
   inputs: [`pa_${f}`],
   // 整季每個因素的得分總和（分），以及最冤的一個打席
   fn: (pa) => {
-    const P = dash.params(), rows = pa.filter((r) => r.pid === Number(P.player)); if (!rows.length) return [];
+    const P = dash.params(), rows = rowsFor(pa); if (!rows.length) return [];
     return [{id: String(P.player), ...Object.fromEntries([...KEYS, 'total'].map((k) => [k, Math.round(rows.reduce((s, r) => s + r[k], 0) * 10) / 10])), worst: rows.reduce((m, r) => (r.luck < m.luck ? r : m)).id}];
   },
 }));
@@ -111,8 +114,8 @@ FILES.forEach((f) => dash.calc(`vs_${f}`, {
   inputs: [`pa_${f}`],
   // 整季對每支球隊的得分總和（分）
   fn: (pa) => {
-    const pid = Number(dash.params().player), by = new Map(), r1 = (v) => Math.round(v * 10) / 10;
-    pa.forEach((r) => { if (r.pid !== pid) return; const o = by.get(r.opp) ?? {opp: r.opp, g: new Set(), total: 0}; o.g.add(r.game); o.total += r.total; by.set(r.opp, o); });
+    const by = new Map(), r1 = (v) => Math.round(v * 10) / 10;
+    rowsFor(pa).forEach((r) => { const o = by.get(r.opp) ?? {opp: r.opp, g: new Set(), total: 0}; o.g.add(r.game); o.total += r.total; by.set(r.opp, o); });
     return [...by.values()].map((o) => ({opp: o.opp, games: o.g.size, total: r1(o.total)})).sort((a, b) => b.total - a.total);
   },
 }));
@@ -172,10 +175,12 @@ window.KL = (() => {
   const badge = (team, cls) => { const t = teams()?.get(team), s = el('span', `kl-logo${cls ? ` ${cls}` : ''}`, t?.team ?? team); s.title = t?.zh ?? team; return s; };
   // plate appearances it takes to be ranked; players below it have a page of their own but stay out of the rankings
   const least = () => { const g = dash.data('season'); return g.status === 'ok' ? g.data[0]?.rank ?? 0 : 0; };
-  // Barrel and HardHit, drawn on a 24 by 24 grid
-  const GLYPH = {barrel: ['Barrel', '<path d="M7.5 2.5h9c2 3 3 6.200 3 9.500s-1 6.500-3 9.500h-9c-2-3-3-6.200-3-9.500s1-6.500 3-9.500z"/><path class="kl-hoop" d="M4 8.300h16M4 15.700h16"/>'], hard: ['HardHit', '<path d="M14 1.500 4 14h6.500L9 22.500 20 9.500h-7z"/>']};
-  const glyphs = (r) => ['barrel', 'hard'].filter((k) => r[k]);
-  const icon = (k) => { const s = el('span', `kl-ic is-${k}`); s.setAttribute('role', 'img'); s.setAttribute('aria-label', GLYPH[k][0]); s.dataset.tip = GLYPH[k][0]; s.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">${GLYPH[k][1]}</svg>`; return s; };
+  // Barrel, HardHit and Fast Swing, drawn on a 24 by 24 grid
+  const GLYPH = {barrel: ['Barrel', '<path d="M7.5 2.5h9c2 3 3 6.200 3 9.500s-1 6.500-3 9.500h-9c-2-3-3-6.200-3-9.500s1-6.500 3-9.500z"/><path class="kl-hoop" d="M4 8.300h16M4 15.700h16"/>'], hard: ['HardHit', '<path d="M14 1.500 4 14h6.500L9 22.500 20 9.500h-7z"/>'],
+    fast: ['Fast Swing', '<path d="M22 2a3.400 3.400 0 0 0-4.900.1L8.600 12.100 4.700 17.600 3 17.900l-1 2L4.100 22l2-1 .3-1.700 5.500-3.900 10-8.500A3.400 3.400 0 0 0 22 2z"/>']};
+  const glyphs = (r) => ['barrel', 'hard', 'fast'].filter((k) => r[k]);
+  const icon = (k, r) => { const s = el('span', `kl-ic is-${k}`), name = k === 'fast' && r ? `${GLYPH[k][0]} ${r.swing.toFixed(1)} mph` : GLYPH[k][0]; s.setAttribute('role', 'img'); s.setAttribute('aria-label', name); s.dataset.tip = name; s.innerHTML = `<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true">${GLYPH[k][1]}</svg>`; return s; };
+  const icons = (r) => glyphs(r).map((k) => icon(k, r));
   // results in scorekeeping shorthand; KL is a strikeout looking, written as a mirrored K
   const ENDS = {'1B': '一壘安打', '2B': '二壘安打', '3B': '三壘安打', HR: '全壘打', BB: '保送', IBB: '故意四壞', HBP: '觸身球', K: '揮棒三振', KL: '沒揮棒的三振', GO: '滾地球出局', FO: '飛球出局', LO: '平飛球出局', PO: '小飛球出局', OUT: '出局', FC: '野手選擇或封殺', GIDP: '滾地球雙殺', DP: '雙殺', TP: '三殺', SF: '高飛犧牲打', SH: '犧牲觸擊', E: '失誤上壘', CI: '捕手妨礙打擊'};
   const ending = (code) => { const [a, b] = code.split(' '); return `${ENDS[a] ?? a}${b ? '，雙殺' : ''}`; };
@@ -194,7 +199,7 @@ window.KL = (() => {
   const help = (body) => { const q = el('span', 'kl-q'), b = el('button', 'kl-qb', '?'), t = el('span', 'kl-qt'); b.type = 'button'; b.setAttribute('aria-label', '說明'); t.id = `hx-${helps++}`; t.setAttribute('role', 'tooltip'); b.setAttribute('aria-describedby', t.id); t.append(body); q.append(b, t); return q; };
   const place = (e) => { const q = e.target.closest?.('.kl-q'); if (!q) return; const t = q.querySelector('.kl-qt'), host = q.closest('.kl').getBoundingClientRect(), b = q.getBoundingClientRect(), w = t.offsetWidth; t.style.setProperty('--x', `${Math.round(Math.max(host.left, Math.min(host.right - w, b.left + b.width / 2 - w / 2)) - b.left)}px`); };
   ['pointerover', 'focusin'].forEach((k) => document.addEventListener(k, place));
-  return {ending, result, least, GLYPH, glyphs, icon, track, game, teams, tagDefs, tagsOf, members, badge, tag, setTag, help, NS, sign, num, el, day, player, file, wait, tip, line, candles, view, chosen, focus, picked, svg, pick: null, win: null};
+  return {ending, result, least, GLYPH, glyphs, icon, icons, track, rowsFor, game, teams, tagDefs, tagsOf, members, badge, tag, setTag, help, NS, sign, num, el, day, player, file, wait, tip, line, candles, view, chosen, focus, picked, svg, pick: null, win: null};
 })();
 
 // A link can carry a player or a board that this side does not have; fall back to the usual ones.

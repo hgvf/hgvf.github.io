@@ -20,6 +20,7 @@ all('[data-side]').forEach((b) => b.addEventListener('click', () => {
   go({side, player: same ? id : side === 'bat' ? 660271 : 808967, ...(P().tag && !fit ? {tag: ''} : {}), ...(has ? {} : {board: 'luck'})});
 }));
 all('[data-metric]').forEach((s) => s.addEventListener('change', () => go({metric: s.value, ...(s.value === 'idx' ? {} : {pat: 'none'})}, true)));
+all('[data-only]').forEach((b) => b.addEventListener('click', () => go(P().only ? {only: ''} : {only: b.dataset.only, pat: 'none'})));
 all('[data-period]').forEach((b) => b.addEventListener('click', () => go({period: b.dataset.period, ...(b.dataset.period === 'd' ? {} : {pat: 'none'})})));
 all('[data-range]').forEach((b) => b.addEventListener('click', () => go({range: b.dataset.range}, true)));
 all('[data-pat]').forEach((s) => s.addEventListener('change', () => go({pat: s.value}, true)));
@@ -29,15 +30,15 @@ all('[data-season]').forEach((s) => { s.replaceChildren(...dash.seasons.map((y) 
 const press = (q, on) => all(q).forEach((b) => b.setAttribute('aria-pressed', String(on(b))));
 dash.onData(() => {
   const p = P(), daily = p.period === 'd', index = p.metric === 'idx', wide = (document.querySelector('.kl')?.clientWidth || 1000) >= 640, pl = KL.player();
-  press('[data-side]', (b) => b.dataset.side === p.side); press('[data-period]', (b) => b.dataset.period === p.period);
+  press('[data-side]', (b) => b.dataset.side === p.side); press('[data-period]', (b) => b.dataset.period === p.period); press('[data-only]', (b) => b.dataset.only === p.only);
   press('[data-range]', (b) => !KL.win && b.dataset.range === (p.range === 'auto' ? (wide ? 'all' : '60') : String(p.range)));
   press('[data-preset]', (b) => index && b.dataset.preset === String(p.fac));
   all('[data-metric]').forEach((s) => { s.hidden = s.dataset.metric !== p.side; s.value = p.metric; });
   all('[data-season]').forEach((s) => { s.value = p.season; });
-  all('[data-pat]').forEach((s) => { s.disabled = !(daily && index); s.value = p.pat; });
+  all('[data-pat]').forEach((s) => { s.disabled = !(daily && index && !p.only); s.value = p.pat; });
   all('[data-fac]').forEach((c) => { c.checked = String(p.fac).includes(c.dataset.fac); });
   all('[data-for]').forEach((n) => { n.hidden = n.dataset.for !== p.side; });
-  const when = {pattern: daily && index && p.pat !== 'none', daily, index, other: !index, weekly: p.period === 'w', monthly: p.period === 'm'}; all('[data-when]').forEach((n) => { if (n.dataset.when in when) n.hidden = !when[n.dataset.when]; });
+  const when = {pattern: daily && index && !p.only && p.pat !== 'none', daily, index, other: !index, weekly: p.period === 'w', monthly: p.period === 'm'}; all('[data-when]').forEach((n) => { if (n.dataset.when in when) n.hidden = !when[n.dataset.when]; });
   all('#kl-q').forEach((q) => { if (document.activeElement !== q && pl) q.value = names(pl); });
 });
 
@@ -69,7 +70,7 @@ dash.draw('hits', (ul) => {
   })] : [el('li', 'kl-hit', `找不到。本季打席不到 ${dash.data('season').data[0]?.need ?? 50} 的球員沒有收錄，也可以試試英文名或球隊`)]));
   const on = ul.querySelector('.is-on'); if (on) { const top = on.offsetTop - count.offsetHeight; if (top < ul.scrollTop) ul.scrollTop = top; else if (on.offsetTop + on.offsetHeight > ul.scrollTop + ul.clientHeight) ul.scrollTop = on.offsetTop + on.offsetHeight - ul.clientHeight; }
 });
-KL.open = (side, id) => { go({side, player: id, metric: 'idx', period: 'd'}); KL.tab('chart'); };
+KL.open = (side, id, only = '') => { go({side, player: id, metric: 'idx', period: 'd', only, ...(only ? {pat: 'none'} : {})}); KL.tab('chart'); };
 
 // ---------- quote strip
 dash.draw('q', (n) => {
@@ -173,7 +174,7 @@ dash.draw('pv', (n) => { const r = evid(), k = n.dataset.f; if (!r) { n.textCont
 dash.draw('pcount', (n) => { n.textContent = String(KL.candles().filter((c) => c.pats.split(' ').includes(P().pat)).length); });
 
 // ---------- one candle, taken apart
-const mine = () => { const c = KL.picked(), f = KL.file(); if (!c || !f) return {}; const g = dash.data(`pa_${f}`); return {c, f, rows: g.status === 'ok' ? g.data.filter((r) => r.pid === Number(P().player) && r.game >= c.first && r.game <= c.last) : []}; };
+const mine = () => { const c = KL.picked(), f = KL.file(); if (!c || !f) return {}; const g = dash.data(`pa_${f}`); return {c, f, rows: g.status === 'ok' ? KL.rowsFor(g.data).filter((r) => r.game >= c.first && r.game <= c.last) : []}; };
 // the wind before the first pitch, factor by factor
 const PRE = [['w_sp', '對手先發', '對手打線'], ['w_pen', '對手牛棚'], ['w_hand', '左右手'], ['w_park', '球場'], ['w_home', '主客場'], ['w_wea', '天氣'], ['w_dfn', '對手守備', '隊友守備'], ['w_vel', '', '上場球速'], ['w_form', '', '近 5 場狀態']];
 dash.draw('prewind', (box) => {
@@ -190,7 +191,7 @@ dash.draw('steps', (box) => {
   const f = KL.file(); if (!f) return; if (KL.wait(box, `k_${f}`)) return; const {c, rows} = mine(); box.replaceChildren(); if (!c) return;
   const flow = FLOW.includes(P().metric), daily = P().period === 'd', fmt = PRICE[P().metric], V = c.steps.split(' ').map((q, i) => ({i, v: q === '' ? null : +q, r: daily ? rows[i] : null}));
   let prev = c.open; V.forEach((d) => { d.from = flow ? prev : d.v; d.to = d.v ?? prev; if (d.v != null) prev = d.v; });
-  const W = Math.max(260, box.clientWidth), small = W < 520, H = 220, ml = 4, mr = small ? 80 : 92, mt = 22, mb = 36, step = (W - ml - mr) / V.length, bw = Math.min(28, step * .62), cx = (i) => ml + step * (i + .5), ext = [c.low, c.high], pad = (ext[1] - ext[0] || 1) * .08, y = d3.scaleLinear([ext[0] - pad, ext[1] + pad], [H - mb, mt]);
+  const W = Math.max(260, box.clientWidth), small = W < 520, H = 220, ml = 4, mr = small ? 80 : 92, mb = 36, step = (W - ml - mr) / V.length, most = Math.max(...V.map((d) => (d.r ? KL.glyphs(d.r).length : 0))), mt = step >= 28 && step < most * 14 + 2 ? 8 + most * 14 : 22, bw = Math.min(28, step * .62), cx = (i) => ml + step * (i + .5), ext = [c.low, c.high], pad = (ext[1] - ext[0] || 1) * .08, y = d3.scaleLinear([ext[0] - pad, ext[1] + pad], [H - mb, mt]);
   const wrap = el('div', 'kl-plot'); wrap.dataset.source = `k_${f} pa_${f}`; const s = canvas(W, H, `這根 K 棒開 ${fmt(c.open)}、高 ${fmt(c.high)}、低 ${fmt(c.low)}、收 ${fmt(c.close)}，由 ${V.length} 個${daily ? '打席' : '比賽日'}累加而成。`);
   // open, high, low and close, nudged apart where they collide; equal levels share one label
   const lv = d3.groups([['高', c.high], ['低', c.low], ['開', c.open], ['收', c.close]], (d) => fmt(d[1])).map(([t, v]) => ({n: v.map((d) => d[0]).join('・'), t, y: y(v[0][1]), key: v.some((d) => '開收'.includes(d[0]))})).sort((m, n) => m.y - n.y);
@@ -199,16 +200,16 @@ dash.draw('steps', (box) => {
   const live = V.filter((d) => d.v != null);
   if (flow) live.forEach((d) => { s.append('rect').attr('class', `kl-bar ${d.to > d.from ? 'is-up' : d.to < d.from ? 'is-dn' : 'is-flat'}`).attr('x', cx(d.i) - bw / 2).attr('width', bw).attr('y', y(Math.max(d.from, d.to))).attr('height', Math.max(1.4, Math.abs(y(d.from) - y(d.to)))); if (d.i + 1 < V.length) s.append('line').attr('class', 'kl-link-l').attr('x1', cx(d.i) + bw / 2).attr('x2', cx(d.i + 1) - bw / 2).attr('y1', y(d.to)).attr('y2', y(d.to)); });
   else { s.append('path').attr('class', 'kl-link-l').attr('d', d3.line().x((d) => cx(d.i)).y((d) => y(d.v))(live)); live.forEach((d) => s.append('circle').attr('class', 'kl-after').attr('cx', cx(d.i)).attr('cy', y(d.v)).attr('r', 4.5)); }
-  if (step >= 28) V.forEach((d) => { const I = d.r && d.v != null ? KL.glyphs(d.r) : []; I.forEach((k, j) => s.append('g').attr('class', `kl-ic is-${k}`).attr('transform', `translate(${cx(d.i) + (j - I.length / 2) * 14},${y(Math.max(d.from, d.to)) - (flow ? 16 : 22)}) scale(.55)`).html(KL.GLYPH[k][1])); });
+  if (step >= 28) V.forEach((d) => { const I = d.r && d.v != null ? KL.glyphs(d.r) : []; const up = step < I.length * 14 + 2; I.forEach((k, j) => s.append('g').attr('class', `kl-ic is-${k}`).attr('transform', `translate(${cx(d.i) + (up ? -.5 : j - I.length / 2) * 14},${y(Math.max(d.from, d.to)) - (flow ? 16 : 22) - (up ? j * 14 : 0)}) scale(.55)`).html(KL.GLYPH[k][1])); });
   if (step >= 32) V.forEach((d) => { if (d.r) s.append('text').attr('class', 'kl-tick').attr('x', cx(d.i)).attr('y', H - 18).attr('text-anchor', 'middle').text(d.r.event.replace(/^KL.*/, 'K')).attr('transform', d.r.event.startsWith('KL') ? `translate(${2 * cx(d.i)},0) scale(-1,1)` : null); });
   s.append('text').attr('class', 'kl-tick').attr('x', step >= 44 ? cx(0) : ml).attr('y', H - 3).attr('text-anchor', step >= 44 ? 'middle' : 'start').text(daily ? '第 1 打席' : '第 1 場'); if (V.length > 1 && W - ml - mr > 150) s.append('text').attr('class', 'kl-tick').attr('x', step >= 44 ? cx(V.length - 1) : W - mr).attr('y', H - 3).attr('text-anchor', step >= 44 ? 'middle' : 'end').text(`第 ${V.length} ${daily ? '打席' : '場'}`);
-  wrap.append(s.node()); const tip = KL.tip(wrap); s.on('pointermove pointerdown', (e) => { const i = Math.max(0, Math.min(V.length - 1, Math.floor((e.clientX - s.node().getBoundingClientRect().left - ml) / step))), d = V[i]; tip.show(cx(i), y(d.to), (t) => { t.append(el('strong', '', d.r ? `${d.r.inning} 局 對 ${d.r.vs}` : `第 ${i + 1} 場`)); if (d.r) { KL.line(t, '結果', KL.ending(d.r.event)); t.lastChild.lastChild.append(...KL.glyphs(d.r).map(KL.icon)); } KL.line(t, flow ? '價格' : '數值', d.v == null ? '沒有紀錄' : flow ? `${fmt(d.from)} → ${fmt(d.to)}` : fmt(d.v)); if (d.r?.ev != null) KL.line(t, '初速／仰角', `${num(d.r.ev, 1)}／${num(d.r.la, 0)}°`); }); }).on('pointerleave', () => tip.hide()); box.append(wrap);
+  wrap.append(s.node()); const tip = KL.tip(wrap); s.on('pointermove pointerdown', (e) => { const i = Math.max(0, Math.min(V.length - 1, Math.floor((e.clientX - s.node().getBoundingClientRect().left - ml) / step))), d = V[i]; tip.show(cx(i), y(d.to), (t) => { t.append(el('strong', '', d.r ? `${d.r.inning} 局 對 ${d.r.vs}` : `第 ${i + 1} 場`)); if (d.r) { KL.line(t, '結果', KL.ending(d.r.event)); t.lastChild.lastChild.append(...KL.icons(d.r)); KL.line(t, '場面張力', num(d.r.tension, 1)); } KL.line(t, flow ? '價格' : '數值', d.v == null ? '沒有紀錄' : flow ? `${fmt(d.from)} → ${fmt(d.to)}` : fmt(d.v)); if (d.r?.ev != null) KL.line(t, '初速／仰角', `${num(d.r.ev, 1)}／${num(d.r.la, 0)}°`); }); }).on('pointerleave', () => tip.hide()); box.append(wrap);
 });
 dash.draw('parts', (box) => { const f = KL.file(), c = KL.picked(); box.replaceChildren(); if (!f || !c) return; box.append(KL.parts(c, `k_${f}`, `key=${c.key}`)); KL.bars(box); });
 dash.draw('pas', (box) => {
   const f = KL.file(), {rows} = mine(); box.replaceChildren(); if (!f || !rows?.length || P().period !== 'd') return;
-  const TEXT = ['who', 'result'], T = el('table', 'kl-table'), H = [['inning', '局'], ['who', P().side === 'bat' ? '對手投手' : '對手打者'], ['result', '結果'], ['ev', '初速'], ['la', '仰角'], ['xwoba', 'xwOBA'], ['woba', 'wOBA'], ['base', '賽前預期'], ['form', '狀態'], ['luck', '手氣'], ['total', '漲跌']]; T.dataset.source = `pa_${f}`; T.dataset.rowKey = 'id';
+  const TEXT = ['who', 'result'], T = el('table', 'kl-table'), H = [['inning', '局'], ['who', P().side === 'bat' ? '對手投手' : '對手打者'], ['result', '結果'], ['ev', '初速'], ['la', '仰角'], ['xwoba', 'xwOBA'], ['woba', 'wOBA'], ['tension', '張力'], ['base', '賽前預期'], ['form', '狀態'], ['luck', '手氣'], ['total', '漲跌']]; T.dataset.source = `pa_${f}`; T.dataset.rowKey = 'id';
   const tr = el('tr'); H.forEach(([k, n]) => { const th = el('th', TEXT.includes(k) ? 'is-text' : '', n); th.dataset.field = k; th.scope = 'col'; tr.append(th); }); const head = el('thead'), body = el('tbody'); head.append(tr);
-  rows.forEach((r) => { const t = el('tr'); t.dataset.key = r.id; H.forEach(([k]) => { const v = r[k], off = !r.counted && !['inning', 'who', 'result', 'ev', 'la'].includes(k), td = el('td', TEXT.includes(k) ? 'is-text' : ['form', 'luck', 'total'].includes(k) && !off ? (v >= .005 ? 'is-up' : v <= -.005 ? 'is-dn' : '') : ''); td.textContent = off || v == null ? '—' : TEXT.includes(k) ? v : k === 'inning' || k === 'la' ? num(v, 0) : k === 'ev' ? num(v, 1) : k === 'xwoba' || k === 'woba' ? num(v, 3) : sign(v, 2); if (k === 'result') td.replaceChildren(KL.result(v), ...KL.glyphs(r).map(KL.icon)); t.append(td); }); body.append(t); });
+  rows.forEach((r) => { const t = el('tr'); t.dataset.key = r.id; H.forEach(([k]) => { const v = r[k], off = !r.counted && !['inning', 'who', 'result', 'ev', 'la', 'tension'].includes(k), td = el('td', TEXT.includes(k) ? 'is-text' : ['form', 'luck', 'total'].includes(k) && !off ? (v >= .005 ? 'is-up' : v <= -.005 ? 'is-dn' : '') : ''); td.textContent = off || v == null ? '—' : TEXT.includes(k) ? v : k === 'inning' || k === 'la' ? num(v, 0) : k === 'ev' || k === 'tension' ? num(v, 1) : k === 'xwoba' || k === 'woba' ? num(v, 3) : sign(v, 2); if (k === 'result') td.replaceChildren(KL.result(v), ...KL.icons(r)); if (k === 'tension' && r.tense) td.classList.add('is-tense'); t.append(td); }); body.append(t); });
   T.append(head, body); const w = el('div', 'kl-scroll'); w.append(T); box.append(w);
 });

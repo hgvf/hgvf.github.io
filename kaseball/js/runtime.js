@@ -5,7 +5,7 @@ import {parquetReadObjects} from './vendor/hyparquet.js';
 const VERSION = '2'; // bump when the files in data/ change, so browsers fetch them again
 // data/ holds what four seasons taught us; data/<season>/ holds the players, their plate appearances and the rankings of one season
 const SHARED = ['facts', 'signals', 'factors', 'wind', 'climate', 'alarm', 'opening', 'asks', 'traits', 'traitmeta', 'slump', 'exam', 'memory', 'patterns', 'luckafter', 'nextyear'];
-const PER_SEASON = ['season', 'players', 'teams', 'tags', 'player_tags', 'boards', 'boardmeta', 'games', 'parks', 'foes'];
+const PER_SEASON = ['season', 'players', 'teams', 'tags', 'player_tags', 'boards', 'boardmeta', 'clutch', 'games', 'parks', 'foes'];
 const HERE = new URL('../data/', import.meta.url);
 
 // 2026 is finished and lives here. A season being played lives on the branch kaseball-live, which .github/workflows/kaseball_daily.yml replaces every day;
@@ -18,7 +18,7 @@ try {
 } catch (e) { console.warn('kaseball-live:', e.message); }
 seasons.sort((a, b) => b.season - a.season);
 
-const DEFAULTS = {season: seasons[0].season, side: 'bat', player: 660271, metric: 'idx', fac: 'tohrpawdfl', period: 'd', range: 'auto', pat: 'none', tag: '', sit: '', board: 'luck'};
+const DEFAULTS = {season: seasons[0].season, side: 'bat', player: 660271, metric: 'idx', fac: 'tohrpawdfl', period: 'd', range: 'auto', pat: 'none', only: '', tag: '', sit: '', board: 'luck'};
 const sets = new Map(), makers = new Map(), calcs = new Map(), draws = new Map(), hooks = [];
 let reading = null, queued = false, dirty = new Set();
 
@@ -27,7 +27,7 @@ const params = (() => {
   Object.keys(p).forEach((k) => { if (q.has(k)) p[k] = k === 'player' || k === 'season' ? Number(q.get(k)) || p[k] : q.get(k); });
   if (!['bat', 'pit'].includes(p.side)) p.side = DEFAULTS.side; if (!['d', 'w', 'm'].includes(p.period)) p.period = DEFAULTS.period; if (!/^([tohrpawdfl]+|-)$/.test(p.fac)) p.fac = DEFAULTS.fac;
   if (!seasons.some((s) => s.season === p.season)) p.season = DEFAULTS.season;
-  if (!['idx', 'brl', 'xw', 'raw', 'v', 'ev', 'disc'].includes(p.metric)) p.metric = DEFAULTS.metric;
+  if (!['idx', 'brl', 'xw', 'raw', 'v', 'ev', 'disc'].includes(p.metric)) p.metric = DEFAULTS.metric; if (p.only !== 'clutch') p.only = DEFAULTS.only;
   return p;
 })();
 const remember = (hash = location.hash) => {

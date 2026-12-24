@@ -82,6 +82,7 @@
             <option value="disc">好球帶率差，近 300 球</option>
           </select>
         </label>
+        <div class="kl-seg"><button type="button" data-only="clutch" aria-pressed="false">關鍵時刻</button></div>
         <div class="kl-seg" role="group" aria-label="一根 K 棒的期間">
           <button type="button" data-period="d" aria-pressed="true">日</button>
           <button type="button" data-period="w" aria-pressed="false">週</button>
@@ -89,8 +90,8 @@
         </div>
         <div class="kl-seg" role="group" aria-label="顯示範圍" data-when="daily">
           <button type="button" data-range="all" aria-pressed="true">全季</button>
-          <button type="button" data-range="60" aria-pressed="false">近 60 場</button>
-          <button type="button" data-range="30" aria-pressed="false">近 30 場</button>
+          <button type="button" data-range="60" aria-pressed="false">60 場</button>
+          <button type="button" data-range="30" aria-pressed="false">30 場</button>
         </div>
         <label class="kl-field"><span>型態</span>
           <select class="kl-select" data-pat aria-label="在圖上標出一種 K 線型態">
@@ -126,7 +127,7 @@
         <span data-when="other"><i class="k-up"></i>收高於開</span><span data-when="other"><i class="k-dn"></i>收低於開</span>
         <span><i class="k-ma1"></i><span data-for="bat">MA5</span><span data-for="pit" hidden>MA3</span></span>
         <span><i class="k-ma2"></i><span data-for="bat">MA20</span><span data-for="pit" hidden>MA10</span></span>
-        <span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-read">?</button><span class="kl-qt" role="tooltip" id="h-read">從 100 開始，每場加上他比聯盟平均多拿或少拿的分數。點任一根 K 棒，下方會拆解那一場；拖曳縮圖可以選區間。改看其他指標時用的是原始數字，紅漲綠跌只代表數字升降，投手的被打數字是越低越好。</span></span>
+        <span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-read">?</button><span class="kl-qt" role="tooltip" id="h-read">從 100 開始，每場加上他比聯盟平均多拿或少拿的分數。點任一根 K 棒，下方會拆解那一場；拖曳縮圖可以選區間。按下「關鍵時刻」，只畫場面張力 1.5 以上的打席，大約每 5 個打席有 1 個。改看其他指標時用的是原始數字，紅漲綠跌只代表數字升降，投手的被打數字是越低越好。</span></span>
       </div>
       <div class="kl-box kl-kbox dash-skeleton" id="kchart" data-draw="kchart"></div>
       <div class="kl-over" id="kover" data-draw="kover"></div>
@@ -170,7 +171,7 @@
   </div>
 
   <div class="kl-card" id="one">
-    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。點標題旁的標籤，可以和同樣條件下的其他球員比。明細的結果是記錄縮寫，左右相反的 K 是沒揮棒的三振；<span data-draw="icon" data-k="barrel"></span> 是 Barrel（初速和仰角都理想的擊球），<span data-draw="icon" data-k="hard"></span> 是 HardHit（初速 95 mph 以上）。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
+    <div class="kl-h"><h2 id="one-h"><span data-when="daily">日內 K</span><span data-when="weekly" hidden>週內 K</span><span data-when="monthly" hidden>月內 K</span></h2><span class="kl-tags" data-draw="oneh"></span><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-one">?</button><span class="kl-qt" role="tooltip" id="h-one">左邊是這根 K 棒從開盤走到收盤的每一步，中間把漲跌拆成十個因素，單位是分；右邊是開打前就算得出來的順逆風，單位是紅 K 機率多或少幾個百分點。對手 PR 是強度排名，99 最難對付。點標題旁的標籤，可以和同樣條件下的其他球員比。明細的結果是記錄縮寫，左右相反的 K 是沒揮棒的三振；<span data-draw="icon" data-k="barrel"></span> 是 Barrel（初速和仰角都理想的擊球），<span data-draw="icon" data-k="hard"></span> 是 HardHit（初速 95 mph 以上），<span data-draw="icon" data-k="fast"></span> 是 Fast Swing（結束打席的那一棒，揮棒速度 75 mph 以上）。張力 1.5 以上算關鍵時刻，用粗體標出。沒有點選時，顯示畫面上漲跌最大的一根。</span></span></div>
     <div class="kl-same" data-draw="same" hidden></div>
     <div class="kl-three">
       <div class="kl-box kl-sbox" id="steps" data-draw="steps"></div>
@@ -240,6 +241,11 @@
 
 <!-- ============ 心理面 ============ -->
 <section class="kl-panel" id="mind" data-panel role="tabpanel" aria-labelledby="tab-mind" hidden>
+  <div class="kl-card" id="clutch-card">
+    <div class="kl-h"><h2 id="clutch-h"><span data-draw="fname">—</span>的關鍵時刻</h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-clutch">?</button><span class="kl-qt" role="tooltip" id="h-clutch">場面張力是平均 1.5 倍以上的打席算關鍵，大約每 5 個打席有 1 個，和他自己的其他打席比。心理反應用 2023–2026 年的資料估計：<span data-for="bat">面對同樣的球，每 100 球比平常多揮幾棒</span><span data-for="pit" hidden>速球比平常快幾 mph</span>，PR 99 是變最多的人。表格是這一季的數字，最右欄是聯盟平均的差；成績的差距換一季就對不上，大多是運氣。</span></span></div>
+    <div id="clutch" data-draw="clutch"></div>
+  </div>
+
   <div class="kl-card" id="ask-card">
     <div class="kl-h"><h2 id="ask-h"><span data-for="bat">12 個心理問題</span><span data-for="pit" hidden>10 個心理問題</span></h2><span class="kl-q"><button type="button" class="kl-qb" aria-label="說明" aria-describedby="h-ask">?</button><span class="kl-qt" role="tooltip" id="h-ask">左邊是聯盟平均，右邊是事情發生後的樣子，2023–2026 年全部打席。「剛發生某件事」的題目和同一個人同一場的其他打席比，「某種場面」的題目和他自己平常比。球質、球數、壘上狀況的影響都先扣掉了。</span></span></div>
     <div class="kl-asks dash-skeleton" id="asks" data-draw="asks"></div>
@@ -435,7 +441,7 @@
   <details class="kl-card kl-text" id="f-sub">
     <summary><h2 id="f-sub-h">五、副圖與心理指標</h2></summary>
     <dl class="kl-defs">
-      <div><dt>場面張力</dt><dd>這場每個打席 Leverage Index 的總和，相當於股票的成交量。一般場面是 1，九局平手、兩出局滿壘大約是 6.6，用局數、出局數、壘包與比分對勝率的影響算出來。</dd></div>
+      <div><dt>場面張力</dt><dd>這場每個打席 Leverage Index 的總和，相當於股票的成交量。一般場面是 1，1.5 以上算關鍵時刻，九局平手、兩出局滿壘大約是 6.6，用局數、出局數、壘包與比分對勝率的影響算出來。</dd></div>
       <div><dt>手氣</dt><dd>打者近 10 場、投手近 5 場的手氣相加，單位是分。</dd></div>
       <div><dt>急躁（打者）</dt><dd>近 10 場的追打率 − 預期追打率。預期是用四季逐球資料訓練的模型，算聯盟打者碰到同樣位置、球數、球種、球速時會不會揮棒，再依當季的實際比率校正。</dd></div>
       <div><dt>躲閃（投手）</dt><dd>預期好球帶率 − 近 5 場實際好球帶率。預期是聯盟投手在同樣球數下投進好球帶的比率。</dd></div>

@@ -24,7 +24,7 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 @media (prefers-reduced-motion:no-preference){.dash-skeleton{animation:kl-pulse 1.4s ease-in-out infinite alternate}}
 @keyframes kl-pulse{to{opacity:.45}}
 
-.kl{--up:light-dark(#d6453d,#f0564a);--dn:light-dark(#0f8a72,#21b08e);--up-ink:light-dark(#c23a33,#ff8b82);--dn-ink:light-dark(#0b7a64,#4fd0ae);--ma1:light-dark(#257de0,#338ced);--ma2:light-dark(#b26a00,#d28e05);--ink:var(--color-fg);--mut:var(--color-fg-muted);
+.kl{--up:light-dark(#d6453d,#f0564a);--dn:light-dark(#0f8a72,#21b08e);--up-ink:light-dark(#c23a33,#ff8b82);--dn-ink:light-dark(#0b7a64,#4fd0ae);--ma1:light-dark(#257de0,#338ced);--ma2:light-dark(#b26a00,#d28e05);--swing:light-dark(#7a4fd0,#a98bf0);--ink:var(--color-fg);--mut:var(--color-fg-muted);
   container-type:inline-size;display:grid;grid-template-columns:minmax(0,1fr);gap:var(--cds-gap-lg);color:var(--ink);font-family:var(--font);font-size:var(--cds-font-size-body);line-height:1.65;min-width:0}
 .kl [hidden]{display:none}
 .kl p,.kl ul,.kl dl,.kl h1,.kl h2,.kl h3,.kl figure,.kl dd{margin:0;padding:0}
@@ -296,6 +296,7 @@ button.kl-t:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transparent
 /* Barrel, HardHit and the shorthand for results: the name shows on hover */
 .kl-ic{color:var(--ma2);fill:currentColor}
 .kl-ic.is-hard{color:var(--ma1)}
+.kl-ic.is-fast{color:var(--swing)}
 span.kl-ic{position:relative;display:inline-block;margin-left:.35rem;vertical-align:-.15em}
 .kl-ic svg{display:block;fill:currentColor}
 .kl-hoop{fill:none;stroke:var(--color-panel);stroke-width:1.8}
@@ -311,6 +312,15 @@ span.kl-ic{position:relative;display:inline-block;margin-left:.35rem;vertical-al
 #temp,#blow{min-height:12.75rem}
 .kl-legend .k-col{width:16px;height:10px;border-radius:2px;background:color-mix(in srgb,var(--ma1) 28%,transparent)}
 #factor-bars .kl-col{fill:color-mix(in srgb,var(--ma1) 28%,transparent)}
+.kl-traits.is-one{grid-template-columns:minmax(0,1fr)}
+.kl-nerve{display:flex;flex-wrap:wrap;gap:.75rem 2.5rem;align-items:end;margin-bottom:1rem}
+.kl-nerve>div{display:grid;gap:.05rem}
+.kl-nerve>div>:is(span,small){color:var(--mut);font-size:var(--cds-font-size-caption)}
+.kl-nerve>div>b{font-size:1.25rem;line-height:1.4;font-variant-numeric:tabular-nums}
+.kl-nerve>.kl-btn{margin-left:auto;align-self:center}
+.kl-ntable tbody+tbody{border-top:1px solid color-mix(in srgb,var(--color-fg) 30%,transparent)}
+.kl-ntable .is-mut{color:var(--mut)}
+.kl-table .is-tense{font-weight:600}
 .kl .kl-dim{color:var(--mut);margin-top:1rem}
 .kl-trait-v{white-space:nowrap}
 
@@ -378,6 +388,8 @@ button.kl-tile:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transpar
   .kl-fac{grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));column-gap:2rem}
 }
 @container (max-width:560px){
+  .kl-ntable :is(th,td){padding-inline:.3rem}
+  .kl-nerve>.kl-btn{margin-left:0}
   .kl h1{font-size:1.375rem}
   .kl-pick{flex:1 1 100%}
   .kl-tabs{flex:1 1 100%}
