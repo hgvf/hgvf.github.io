@@ -30,7 +30,7 @@ try {
      ${r.todo?.length ? `<p><b>待查證</b> ${r.todo.map(esc).join('；')}</p>` : ''}
      ${r.status === 'verified' ? '' : `<button data-fill="${id}">請 agent 補齊</button>`}</div>`;
   }
-  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), SPIN: spin, MODEL: (id, f) => artFile('spin/' + (id === 'burke' ? 'burke-' + f : id)) || (map[id].class && artFile('spin/' + map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), SPIN: spin, MODEL: (id, f) => artFile('spin/' + (id === 'burke' ? 'burke-' + f : id)) || (map[id].class && artFile('spin/' + map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onShow: () => view('cut'), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
 
   const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml });
 
@@ -52,7 +52,14 @@ try {
   $('cm').innerHTML = '<option value="">所有廠商</option>' + Object.keys(MK.of).sort((a, b) => MK.of[b].length - MK.of[a].length || MKALL[a].en.localeCompare(MKALL[b].en)).map(m => `<option value="${m}">${esc(MKALL[m].en)}（${MK.of[m].length}）</option>`).join('');
   $('cm').addEventListener('change', e => { mk = e.target.value; fam = 'all'; cards(); });
   $('roles').addEventListener('click', e => { const b = e.target.closest('[data-role]'); if (b) { role = b.dataset.role === role ? '' : b.dataset.role; cards(); } });
-  const view = v => { $('vCat').hidden = v !== 'cat'; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v))); };
+  let catY = 0;
+  /** Switch between 目錄 and the weapon's main view; 目錄 keeps its scroll position. True when this call left 目錄. */
+  const view = v => {
+    const was = !$('vCat').hidden, now = v === 'cat'; if (was && !now) catY = scrollY;
+    $('vCat').hidden = !now; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+    if (was !== now) scrollTo(0, now ? catY : 0);
+    return was && !now;
+  };
   $('views').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (b) view(b.dataset.view); });
   $('cats').addEventListener('click', e => { const b = e.target.closest('[data-fam]'); if (b) { fam = b.dataset.fam; role = ''; cards(); } });
   $('cq').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); fam = 'all'; cards(); });
