@@ -187,8 +187,6 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl-trait-h{display:flex;gap:.6rem;align-items:center;justify-content:space-between}
 .kl-trait-v{font-size:var(--cds-font-size-caption)}
 .kl-chip{flex:none;display:inline-block;font-size:var(--cds-font-size-caption);line-height:1.5;padding:.05rem .5rem;border-radius:99px;white-space:nowrap;border:1px solid color-mix(in srgb,var(--color-fg) 18%,transparent);color:var(--mut)}
-.kl-chip.is-yes{color:var(--color-panel);background:var(--ink);border-color:var(--ink)}
-.kl-chip.is-half{color:var(--ink);border-color:var(--ink)}
 
 /* tables */
 .kl-scroll{overflow-x:auto;min-width:0}
@@ -202,7 +200,6 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl-table tbody tr:last-child :is(th,td){border-bottom:0}
 .kl-verdict tbody th{font-weight:600}
 .kl-verdict td.is-text{white-space:normal;min-width:14rem}
-.kl-verdict td:nth-child(2):has(.kl-chip){min-width:0}
 .kl-verdict tbody th{white-space:nowrap}
 .kl-rank thead button{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:pointer}
 .kl-rank thead button:hover{color:var(--ink)}
@@ -228,6 +225,8 @@ main{max-width:1240px;margin:0 auto;padding:1.25rem max(1.25rem,env(safe-area-in
 .kl-q{position:relative;display:inline-flex;flex:none;vertical-align:middle}
 .kl-qb{appearance:none;border:1px solid color-mix(in srgb,var(--color-fg) 28%,transparent);background:none;color:var(--mut);width:1.15rem;height:1.15rem;border-radius:50%;padding:0;font:600 .6875rem/1 var(--font);cursor:help;display:grid;place-items:center}
 .kl-q:hover .kl-qb,.kl-qb:focus{color:var(--ink);border-color:var(--ink)}
+.kl-qn{appearance:none;border:0;background:none;padding:0;font:inherit;color:inherit;cursor:help;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-decoration:underline dotted color-mix(in srgb,var(--color-fg) 40%,transparent);text-underline-offset:.2em}
+.kl-q:has(.kl-qn){min-width:0;flex:0 1 auto;justify-self:start;max-width:100%}
 .kl-qt{display:none;position:absolute;z-index:40;top:calc(100% + 6px);left:var(--x,0);width:max-content;max-width:min(21rem,86cqw);background:var(--cds-surface-popover);color:var(--ink);border:1px solid var(--cds-border);border-radius:var(--cds-radius);box-shadow:var(--cds-shadow-popover);padding:.55rem .75rem;font-size:var(--cds-font-size-caption);font-weight:400;line-height:1.6;text-align:left;white-space:normal}
 .kl-q:hover .kl-qt,.kl-q:focus-within .kl-qt{display:block}
 .kl-qt .kl-tl b{font-weight:600}
@@ -241,6 +240,10 @@ button.kl-t{cursor:pointer}
 button.kl-t:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transparent)}
 .kl-t:has(.kl-logo){padding-left:.2rem}
 .kl-t .kl-logo{border-radius:99px}
+.kl-t:has(>.kl-logo:last-child){padding:.1rem .2rem}
+.kl-t:has(>.kl-logo:last-child) .kl-logo{width:2.2rem}
+.kl-t[data-tip]{position:relative}
+.kl-t[data-tip]:is(:hover,:focus-visible)::after,.kl-go[data-tip]:is(:hover,:focus-visible)::after{left:50%;top:calc(100% + .3rem);transform:translateX(-50%);font-weight:400}
 .kl-t.is-style{background:color-mix(in srgb,var(--ma1) 14%,transparent)}
 .kl-t.is-state{background:color-mix(in srgb,var(--ma2) 17%,transparent)}
 .kl-t[aria-pressed=true]{border-color:var(--ink);font-weight:600}
@@ -250,10 +253,10 @@ button.kl-t:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transparent
 /* heads of the small panels, laid over the chart */
 .kl-shead{position:absolute;left:0;display:flex;align-items:center;gap:.4rem;font-size:var(--cds-font-size-caption);line-height:1.2;color:var(--cds-text-secondary);white-space:nowrap}
 .kl-shead{pointer-events:none}
-.kl-shead .kl-q{pointer-events:auto}
+.kl-shead :is(.kl-q,.kl-kind){pointer-events:auto}
 .kl-shead b{color:var(--ink)}
 .kl-shead .kl-qb{width:1rem;height:1rem;font-size:.625rem}
-.kl-kind{font-size:.6875rem;line-height:1.35;border-radius:.25rem;padding:0 .3rem;border:1px solid color-mix(in srgb,var(--color-fg) 22%,transparent)}
+.kl-kind{border-radius:.25rem;padding:.1rem .2rem;border:1px solid color-mix(in srgb,var(--color-fg) 22%,transparent)}
 .kl-kind.is-lead{color:var(--color-panel);background:var(--ink);border-color:var(--ink)}
 .kl-spark{fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
 .kl-sparkbox{display:block}
@@ -299,10 +302,27 @@ button.kl-t:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transparent
 .kl-ic.is-fast{color:var(--swing)}
 span.kl-ic{position:relative;display:inline-block;margin-left:.35rem;vertical-align:-.15em}
 .kl-ic svg{display:block;fill:currentColor}
+.kl-o{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.kl-mk{position:relative;display:inline-flex;flex:none;vertical-align:-.15em;color:inherit}
+.kl-mk svg{display:block;fill:currentColor}
+.kl-vd{width:1.35rem;height:1.35rem;border-radius:50%;align-items:center;justify-content:center;vertical-align:middle;border:1px solid var(--ink);color:var(--ink)}
+.kl-vd .kl-o{stroke-width:3.2}
+.kl-vd.is-yes{color:var(--color-panel);background:var(--ink)}
+.kl-vd.is-no{color:var(--mut);border-color:color-mix(in srgb,var(--color-fg) 24%,transparent)}
+.kl-vd.is-anti{border-color:var(--ma2);background:color-mix(in srgb,var(--ma2) 17%,transparent)}
+.kl-vdbox{flex:none}
+.kl-qt .kl-vd{width:1.05rem;height:1.05rem;margin-inline:.1rem;vertical-align:-.2em}
+.kl-qt .kl-vd svg{width:10px;height:10px}
+.kl-nat{display:inline-flex}
+.kl-nat svg{display:block;border-radius:2px;box-shadow:0 0 0 .75px color-mix(in srgb,var(--color-fg) 28%,transparent)}
+.kl-hand{position:relative;color:var(--mut);font-size:var(--cds-font-size-caption);margin-left:.4rem}
+.kl-again{color:var(--mut);font-size:var(--cds-font-size-caption);margin-left:.35rem}
+.kl-go{position:relative;display:inline-flex;align-items:center;gap:.4rem}
 .kl-hoop{fill:none;stroke:var(--color-panel);stroke-width:1.8}
 .kl-ev{position:relative;display:inline-block;min-width:2.4rem}
 .kl-flip{display:inline-block;transform:scaleX(-1)}
-[data-tip]:hover::after{content:attr(data-tip);position:absolute;z-index:5;left:calc(100% + .3rem);top:50%;transform:translateY(-50%);padding:.1rem .45rem;border-radius:.3rem;background:var(--ink);color:var(--color-panel);font-size:var(--cds-font-size-caption);line-height:1.5;white-space:nowrap;pointer-events:none}
+[data-tip]:is(:hover,:focus-visible)::after{content:attr(data-tip);position:absolute;z-index:5;left:calc(100% + .3rem);top:50%;transform:translateY(-50%);padding:.1rem .45rem;border-radius:.3rem;background:var(--ink);color:var(--color-panel);font-size:var(--cds-font-size-caption);line-height:1.5;white-space:nowrap;pointer-events:none}
+[data-tip].is-left:not(.kl-t,.kl-go):is(:hover,:focus-visible)::after{left:auto;right:calc(100% + .3rem)}
 .kl-pname{display:flex;gap:.4rem;align-items:center;min-width:0}
 .kl-pname>span:first-child:not(.kl-logo){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .kl-pr{font-size:var(--cds-font-size-caption);text-align:center;font-variant-numeric:tabular-nums;border-radius:.3rem;background:color-mix(in srgb,var(--color-fg) 8%,transparent);line-height:1.7}
@@ -337,14 +357,14 @@ button.kl-tile:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transpar
 /* questions */
 .kl-asks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,17rem),1fr));gap:.75rem;min-height:22rem}
 .kl-ask{display:grid;gap:.3rem;align-content:start;padding:.8rem .9rem;border-radius:var(--cds-radius);border:1px solid var(--color-border-line);min-width:0}
-.kl-ask-t{display:flex;justify-content:space-between;align-items:center;gap:.5rem}
+.kl-ask-t{display:flex;align-items:flex-start;gap:.5rem}
+.kl-ask-t h3{flex:1;word-break:keep-all;overflow-wrap:anywhere}
 .kl-ask h3{color:var(--ink);font-weight:600;margin:0;line-height:1.45;text-wrap:balance}
 .kl .kl-ask-n{display:flex;flex-wrap:wrap;gap:.1rem .45rem;align-items:baseline;font-size:1.25rem;font-variant-numeric:tabular-nums}
 .kl-ask-n i{font-style:normal;color:var(--mut);font-size:1rem}
 .kl-ask-n small{font-size:var(--cds-font-size-caption);color:var(--mut)}
 .kl-ask-n>span{color:var(--mut)}
 .kl .kl-ask-s{color:var(--mut);line-height:1.45}
-.kl-chip.is-anti{color:var(--ink);border-color:var(--ma2);background:color-mix(in srgb,var(--ma2) 17%,transparent)}
 .kl-half-x{display:grid;gap:.3rem}
 
 /* verdict tiles */
@@ -403,7 +423,7 @@ button.kl-tile:hover{border-color:color-mix(in srgb,var(--color-fg) 35%,transpar
   .kl-verdict tbody tr{display:flex;flex-wrap:wrap;gap:.15rem .6rem;align-items:center;padding:.6rem 0;border-bottom:1px solid var(--color-border-line)}
   .kl-verdict tbody tr:last-child{border-bottom:0}
   .kl-verdict tbody :is(th,td){border:0;padding:0;min-width:0;white-space:normal}
-  .kl-verdict td.is-text:not(:has(.kl-chip)){flex:1 1 100%;min-width:0}
+  .kl-verdict td.is-text{flex:1 1 100%;min-width:0}
   .kl-verdict td:not(.is-text)::before{content:"打席間標準差 ";color:var(--mut)}
   .kl-rank small{display:block;margin-left:0}
   .kl-board li{grid-template-columns:1.3rem 1.9rem minmax(0,7.5rem) minmax(2rem,1fr) 3.9rem;gap:.45rem}

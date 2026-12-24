@@ -402,6 +402,7 @@ firebase deploy --only firestore:rules
 | `kaseball/data/*.parquet` | 四季研究的統計檢定結果，不分球季，不會每天變 |
 | `kaseball/js/runtime.js` | 讀檔、球季清單、網址參數與重畫。換掉 `data/` 裡的檔案時把 `VERSION` 加 1，瀏覽器才會重抓 |
 | `kaseball/js/core.js`、`scene.js`、`chart.js`、`evidence.js` | 算 K 線、同條件比較、看盤分頁、其他分頁 |
+| `kaseball/js/icons.js` | 所有圖示和國旗（SVG 路徑）。每個圖示都有滑鼠提示和朗讀文字，新增出生地標籤時在 `FLAG` 加一面旗，沒有旗就顯示文字 |
 | `kaseball/js/vendor/` | D3（ISC）與 hyparquet（MIT）的打包檔 |
 
 ### 每日更新
