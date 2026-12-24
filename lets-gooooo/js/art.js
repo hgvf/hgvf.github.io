@@ -6,8 +6,6 @@ export const artReady = getJSON('data/generated/art.json').then(a => { files = a
 export const artFile = slot => files[slot] ? ROOT + 'art/' + files[slot] : null;
 /** Side view (top view for aircraft) used in same-scale comparisons: { src, w, h } or null. */
 export const shapeOf = id => shapes[id] && files['shapes/' + id] ? { src: ROOT + 'art/' + files['shapes/' + id], w: shapes[id][0], h: shapes[id][1] } : null;
-/** Extra viewpoints of a weapon: [['side', src], …]. */
-export const viewsOf = id => ['side', 'front', 'rear', 'top', 'bottom'].map(v => [v, artFile(`views/${id}-${v}`)]).filter(x => x[1]);
 /** Picture of a battle's weapon. A gun or bomb whose ref is only the ship or aircraft that carries it gets none, so nobody mistakes the carrier for the weapon. */
 export const gearTag = w => w.ref && (icons[w.ref] === '*' || (icons[w.ref] && icons[w.ref] === w.icon)) ? artTag('weapons/' + w.ref, w.zh) : '';
 export function artTag(slot, alt = '') {

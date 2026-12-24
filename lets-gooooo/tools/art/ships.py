@@ -120,7 +120,7 @@ def underwater(L):
 SCREWS = {'perry': (1, 1), 'ara-general-belgrano': (4, 1), 'saar3-class': (4, 2), 'osa-class': (3, 2), 'nimitz-class': (4, 2), 'ford': (4, 2)}  # shafts, rudders; everything else has two of each
 DOME = {'burke', 'kongo', 'atago', 'maya', 'sejong', 'tico', 'spruance', 'type26'}
 def underside(name, L):
-    """Screws, shafts, rudders and bow sonar for the standard views, scaled to the hull drawn when FULL is set."""
+    """Screws, shafts, rudders and bow sonar for the turnable model, scaled to the hull drawn when FULL is set."""
     n, rud = SCREWS.get(name, (2, 2)); L *= .955 if L > 200 else 1; D = L * .042; X = lambda u: (u - .5) * L; r = D * .33
     for i in range(n):
         y = (i - (n - 1) / 2) * D * (.95 if n < 3 else .5); out = .05 if n == 4 and i in (0, 3) else 0; x = X(.062 + out)

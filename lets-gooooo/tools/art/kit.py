@@ -111,21 +111,46 @@ def realise(plain=False):
         if plain: bmesh.ops.triangulate(bm, faces=bm.faces)
         bm.to_mesh(d); bm.free(); d.set_sharp_from_angle(angle=math.radians(38)); d.materials.append(_material(n, plain)); sc.collection.objects.link(bpy.data.objects.new(n, d))
     return sc
-def shoot(az, el, w=200, h=100, ss=5, samples=16, roll=0, path='/tmp/r.png', sunaz=-115):
+def shoot(az, el, w=200, h=100, ss=5, samples=16, roll=0, path='/tmp/r.png'):
     """Orthographic render framed on the model. Returns an RGBA image and a function that projects a 3D point to 0-1 image coordinates."""
     sc = bpy.context.scene
     for o in [o for o in sc.objects if o.type in ('LIGHT', 'CAMERA')]: bpy.data.objects.remove(o)
-    a, e = math.radians(az), math.radians(el); d = V((math.cos(a) * math.cos(e), math.sin(a) * math.cos(e), math.sin(e))); q = (-d).to_track_quat('-Z', 'Y').to_matrix() if abs(el) < 89 else Matrix(((1, 0, 0), (0, 1, 0), (0, 0, 1)) if el > 0 else ((1, 0, 0), (0, -1, 0), (0, 0, -1)))  # from below the nose stays on the right
+    a, e = math.radians(az), math.radians(el); d = V((math.cos(a) * math.cos(e), math.sin(a) * math.cos(e), math.sin(e))); q = (-d).to_track_quat('-Z', 'Y').to_matrix() if abs(el) < 89 else Matrix.Identity(3)
     q = q @ Matrix.Rotation(math.radians(roll), 3, 'Z'); r, u = q @ V((1, 0, 0)), q @ V((0, 1, 0)); P = np.array([p for v, _ in BUF.values() for p in v]); X, Y, Z = P @ np.array(r), P @ np.array(u), P @ np.array(d)
     sx, sy = np.ptp(X), np.ptp(Y); px = max(sx / w, sy / h); gw, gh = math.ceil(sx / px) + 2, math.ceil(sy / px) + 2; cx, cy = (X.max() + X.min()) / 2, (Y.max() + Y.min()) / 2
     cam = bpy.data.cameras.new('c'); co = bpy.data.objects.new('c', cam); sc.collection.objects.link(co); sc.camera = co; cam.type = 'ORTHO'; far = float(np.ptp(Z)) + 20; cam.clip_end = far * 3; co.location = r * cx + u * cy + d * (float(Z.max()) + 10); co.rotation_mode = 'QUATERNION'; co.rotation_quaternion = q.to_quaternion(); cam.ortho_scale = max(gw, gh) * px
     def sun(az, el, en, c):
         l = bpy.data.lights.new('s', 'SUN'); l.energy = en; l.color = c; l.angle = .06; o = bpy.data.objects.new('s', l); g, k = math.radians(az), math.radians(el); o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = V((math.cos(g) * math.cos(k), math.sin(g) * math.cos(k), math.sin(k))).to_track_quat('Z', 'Y'); sc.collection.objects.link(o)
-    up = -1 if el < -45 else 1; sun(sunaz, 46 * up, 4.4, (1, .94, .84)); sun(sunaz + 130, 25 * up, 1.3, (.75, .85, 1))
+    sun(-115, 46, 4.4, (1, .94, .84)); sun(15, 25, 1.3, (.75, .85, 1))
     w_ = bpy.data.worlds.new('w'); sc.world = w_; w_.use_nodes = True; bg = w_.node_tree.nodes['Background']; bg.inputs[0].default_value = (.6, .7, .82, 1); bg.inputs[1].default_value = .6
     sc.render.engine = 'CYCLES'; sc.cycles.samples = samples; sc.render.threads_mode, sc.render.threads = ('FIXED', THREADS) if THREADS else ('AUTO', 1); sc.cycles.use_denoising = True; sc.cycles.max_bounces = 3; sc.render.film_transparent = True; sc.view_settings.view_transform = 'AgX'; sc.view_settings.look = 'AgX - Medium High Contrast'
     sc.render.resolution_x, sc.render.resolution_y, sc.render.resolution_percentage = gw * ss, gh * ss, 100; sc.render.filepath = path; bpy.ops.render.render(write_still=True); im = Image.open(path).convert('RGBA'); im.load()
     return im, lambda p: (((V(p).dot(r) - cx) / px + gw / 2) / gw, (gh / 2 - (V(p).dot(u) - cy) / px) / gh)
+def pack(path, size, az, el):
+    """Write the scene for weapons/spin.js: gzip of 'LGM1', header length, JSON header, then per material int16 positions, uint32 indices, int8 normals."""
+    import gzip, json, struct
+    M = []
+    for o in [o for o in bpy.context.scene.objects if o.type == 'MESH']:
+        d = o.data; d.calc_loop_triangles(); nl = len(d.loops); vi, co, no, tr = np.empty(nl, 'i4'), np.empty(len(d.vertices) * 3, 'f4'), np.empty(nl * 3, 'f4'), np.empty(len(d.loop_triangles) * 3, 'i4')
+        d.loops.foreach_get('vertex_index', vi); d.vertices.foreach_get('co', co); d.corner_normals.foreach_get('vector', no); d.loop_triangles.foreach_get('loops', tr); M.append((o.name.split('.')[0], co.reshape(-1, 3)[vi], no.reshape(-1, 3), tr))
+    A = np.concatenate([p for _, p, _, _ in M]); c = (A.max(0) + A.min(0)) / 2; h = float(np.ptp(A, axis=0).max() / 2); parts, P, I, N = [], [], [], []
+    for n, p, q, t in M:
+        k, inv = np.unique(np.hstack([np.round((p - c) / h * 32767), np.round(q * 127)]).astype('<i2'), axis=0, return_inverse=True); t = inv.reshape(-1)[t].reshape(-1, 3); t = t[(t[:, 0] != t[:, 1]) & (t[:, 1] != t[:, 2]) & (t[:, 0] != t[:, 2])].astype('<u4'); m = MAT[n]
+        parts.append({'v': len(k), 'i': t.size, 'c': m[0], 'a': m[1], 'r': m[2], 'm': m[3], **({'k': m[4]} if len(m) > 4 else {})}); P.append(k[:, :3].tobytes()); I.append(t.tobytes()); N.append(k[:, 3:].astype('i1').tobytes())
+    head = json.dumps({'h': round(h, 4), 'size': size, 'az': az, 'el': el, 'parts': parts}, separators=(',', ':')).encode(); head += b' ' * (-len(head) % 4); pos = b''.join(P); pos += bytes(-len(pos) % 4)
+    os.makedirs(os.path.dirname(path), exist_ok=True); open(path, 'wb').write(gzip.compress(b'LGM1' + struct.pack('<I', len(head)) + head + pos + b''.join(I) + b''.join(N), 9, mtime=0))
+def etch(rects, m='gun'):
+    """Outline rectangles (x0, x1, y0, y1) on whatever surface is seen from below."""
+    from mathutils.bvhtree import BVHTree
+    v = [V(p) for b in BUF.values() for p in b[0]]; f, o = [], 0
+    for a, b in BUF.values(): f += [[o + i for i in q] for q in b]; o += len(a)
+    B = BVHTree.FromPolygons(v, f); lo = min(p.z for p in v) - 1; w = MINR * .9
+    for x0, x1, y0, y1 in rects:
+        for a, b in (((x0, y0), (x1, y0)), ((x1, y0), (x1, y1)), ((x1, y1), (x0, y1)), ((x0, y1), (x0, y0))):
+            Q = []
+            for i in range(9): x, y = a[0] + (b[0] - a[0]) * i / 8, a[1] + (b[1] - a[1]) * i / 8; hit = B.ray_cast(V((x, y, lo)), V((0, 0, 1)))[0]; Q.append(hit and (x, y, hit.z))
+            for p, q in zip(Q, Q[1:]):
+                if p and q and abs(p[2] - q[2]) < .5: cyl(p, q, w * .5, m, n=5, fat=False)
 def glb(path): bpy.ops.export_scene.gltf(filepath=path, export_format='GLB', export_yup=True, export_apply=True, use_selection=False)
 
 def pixel(im, w, h=None, colours=32, contrast=1.25, sat=1.3, outline=True):

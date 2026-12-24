@@ -55,7 +55,7 @@ function links(W) {
   }
 }
 
-const ART = /\.(svg|png|webp|jpe?g|gif|avif|mp4|webm|glb)$/i;
+const ART = /\.(svg|png|webp|jpe?g|gif|avif|mp4|webm|glb|bin)$/i;
 function artFiles(d = P('art'), pre = '') {
   return fs.readdirSync(d, { withFileTypes: true }).flatMap(e => e.isDirectory() ? artFiles(path.join(d, e.name), pre + e.name + '/') : ART.test(e.name) ? [pre + e.name] : []);
 }
@@ -64,7 +64,7 @@ function build() {
   const meta = fs.existsSync(G('meta.json')) ? read(G('meta.json')) : { synced_at: '' };
   write(G('meta.json'), { synced_at: meta.synced_at || '' });
   fs.writeFileSync(G('weapons.json'), JSON.stringify({ weapons: W }) + '\n');
-  write(G('weapon-ids.json'), W.map(w => ({ id: w.id, zh: w.name.zh, en: w.name.en, category: w.category, status: w.status })));
+  write(G('weapon-ids.json'), W.map(w => ({ id: w.id, zh: w.name.zh, en: w.name.en, category: w.category, status: w.status, class: w.class })));
   write(G('battles.json'), { battles: B.map(battleSummary).sort((a, b) => a.date.localeCompare(b.date)) });
   const files = {}; for (const f of artFiles().sort()) files[f.replace(ART, '')] ??= f;
   // page layout needs the proportions of the side/top views: read them from the PNG header

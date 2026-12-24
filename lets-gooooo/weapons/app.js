@@ -2,7 +2,7 @@
 // Ported from the weapon demo; every fact now comes from data/weapons/*.json through js/adapt.js.
 import { FLG } from '../js/flags.js';
 import { DRAW } from '../js/engine/drawings.js';
-export function createApp({SRC,E,CC,CAT,DER,SUP,GRP,DIR,ALIAS,USE,SIM,PROF,GUIDE,GTERM},{NAMES,ART,SHAPE,VIEWS,CUT,specBox,onOpen,MK,onAdd}){
+export function createApp({SRC,E,CC,CAT,DER,SUP,GRP,DIR,ALIAS,USE,SIM,PROF,GUIDE,GTERM},{NAMES,ART,SHAPE,MODEL,SPIN,CUT,specBox,onOpen,MK,onAdd}){
 const F={
  I:{hull:'51–71',len:505,disp:8300,vls:90,fwd:29,heli:0,harp:1,radar:'spy1d',ciws:2,cal:54,crew:303},
  II:{hull:'72–78',len:505,disp:8400,vls:90,fwd:29,heli:0,harp:1,radar:'spy1d',ciws:2,cal:54,crew:0},
@@ -22,6 +22,7 @@ const IC={jet:'M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l
  heli:'M2 6h20 M12 6v4 M5 14a7 4 0 0014 0a7 4 0 00-14 0 M19 14h3',
  torp:'M3 12h14l4-3v6l-4-3 M6 9v6',
  tank:'M3 14h18l1.5 2.5L20 20H4l-2.5-3.5z M7 14l1.5-5H15l1.5 5 M15.5 10.5H23 M6 17h.01 M10 17h.01 M14 17h.01 M18 17h.01',
+ turn:'M20 12a8 4 0 1 1-4-3.5 M16 5v3.7h-3.7',
  ship:'M2 15h16l4-3-2 6H4z M8 15l1-4h5l1 4 M11 11V6'
 };
 const HS2E={spy1d:'spy1d',spy6:'spy6',mk41:'mk41',mk45:'mk45',ciws:'ciws',harp:'harpoon',lm2500:'lm2500',sonar:'sqs53',towed:'towed',slq32:'slq32',heli:'mh60r',mk32:'mk32'};
@@ -202,12 +203,12 @@ let fromPanel=false;
 const rid=k=>{k=(k||'').replace(/^vs-/,'');return E[k]?k:ALIAS[k]&&E[ALIAS[k]]?ALIAS[k]:null};
 function open(id,push){
  id=rid(id);if(!id)return;
- if(id!==cur){vsel=null;pv=0;lv=0;vw=''}
+ if(id!==cur){vsel=null;pv=0;lv=0;cut=true}
  cur=id;if(push!==false&&hist[hist.length-1]!==id)hist.push(id);
  if(hist.length>40)hist=hist.slice(-40);
  try{history.replaceState(null,'','#'+id)}catch(_){}
  drawShip();rail();stage();render();onOpen(id);
- if(push!==false&&!fromPanel){const r=$('panel').getBoundingClientRect();if(r.top>innerHeight*.5||r.top<-40&&r.bottom<innerHeight*.3)$('panel').scrollIntoView({behavior:'smooth',block:'start'})}
+ if(push!==false&&!fromPanel){const r=$('panel').getBoundingClientRect();if(r.top>innerHeight*.5||r.top<-40&&r.bottom<innerHeight*.3){const pic=[...document.querySelectorAll('#own .own,#burke .stage')].find(e=>e.offsetParent),q=pic&&pic.getBoundingClientRect();if(!(q&&q.top>-20&&q.bottom<innerHeight))(pic||$('panel')).scrollIntoView({behavior:'smooth',block:pic?'center':'start'})}}
 }
 // 拆解圖 follows the selection: Burke parts light up on the ship, everything else gets its own stage
 const DRAWN={type42:'type42',type22:'type22','county-class':'county',type21:'type21','hms-yarmouth':'rothesay','hms-hermes':'hermes','hms-invincible':'invincible','super-etendard':'superetendard','sea-harrier':'seaharrier','sp-2h-neptune':'neptune','kc-130h':'kc130h','learjet-35':'bizjet',dagger:'delta',lynx:'heli',mh60r:'heli','exocet-am39':'am39','f-15':'f15','f-16c':'f16','f-ck-1':'fck1','a-6e':'intruder','f-14':'f14','t-72':'t72','m2-bradley':'ifv','ara-general-belgrano':'belgrano','saar3-class':'saar3','osa-class':'osa','alvand-class':'alvand'};
@@ -221,26 +222,23 @@ function picture(id,big){
  const m=dimOf(id),L=m.L||1,sc=360/L,D0=e.t==='mun'?Math.max((m.D==null?L*.07:m.D)*sc,3):0,tall=['vehicle','artillery','airdefense'].includes(e.cat),H=e.cat==='aircraft'||e.cat==='heli'||tall?130:e.t==='mun'?Math.max(90,D0*3.4):100;
  return ['<svg viewBox="0 0 400 '+H+'" role="img" aria-label="'+esc(e.zh)+'">'+shapeSvg(id,L,m.D,20,e.t==='mun'?H/2:e.cat==='aircraft'?82:e.cat==='heli'?60:tall?90:62,sc)+'</svg>',m.L&&(m.D||e.t!=='mun')?'通用外型 · 依長度比例':'通用外型'];
 }
-// 視角：one picture per side of the weapon. vw is the chosen one; on a Burke page '' means the cutaway
-let vw='';
-const VN={air:['側面','機頭','機尾','機背','機腹'],ship:['側面','艦艏','艦艉','甲板','艦底'],sub:['側面','艦艏','艦艉','上方','艦底'],mun:['側面','彈頭','彈尾','上方','底面'],car:['側面','車頭','車尾','車頂','底面'],etc:['側面','正面','背面','上方','底面']};
-function vname(id,v){const e=E[id],c=e.cat,k=['aircraft','heli','drone'].includes(c)?'air':c==='sub'?'sub':isShip(e)?'ship':e.t==='mun'?'mun':['vehicle','artillery','airdefense'].includes(c)?'car':'etc';return v==='hero'?'斜前方':VN[k][['side','front','rear','top','bottom'].indexOf(v)]}
-function allViews(id){const l=VIEWS(id);return l.length?[['hero',''],...l]:[]}
-function strip(id,first){const l=allViews(id);return l.length?(first?'<button data-vw="" aria-pressed="'+(vw==='')+'"><span>'+first+'</span><b>拆解圖</b></button>':'')+l.map(([v,s])=>'<button data-vw="'+v+'" aria-pressed="'+(v===(vw||(first?'':'hero')))+'"><span>'+(s?'<img src="'+s+'" alt="" loading="lazy">':ART(id)||(E[id].cls&&ART(E[id].cls)))+'</span><b>'+vname(id,v)+'</b></button>').join(''):''}
-function bigView(id){const s=(allViews(id).find(x=>x[0]===vw)||[])[1];return s?'<img src="'+s+'" alt="'+esc(E[id].zh+' '+vname(id,vw))+'">':''}
-function setView(v,focus){vw=v;stage();if(focus){const b=document.querySelector('.vws [aria-pressed=true]');b&&b.offsetParent&&b.focus({preventScroll:true})}}
+// Every weapon has a model that turns with the pointer (spin.js); the still picture stays underneath until it is ready.
+let turned=false,cut=true;
+function spinBox(id,still){return '<div class="spinbox" data-spin="'+id+'">'+still+(MODEL(id,fl)?'<span class="grab'+(turned?' off':'')+'">'+ico('turn',18)+'拖曳轉動</span>':'')+'</div>'}
+function startSpin(){const b=[...document.querySelectorAll('.spinbox')].find(e=>!e.closest('[hidden]')),u=b&&MODEL(b.dataset.spin,fl);if(u)SPIN(b,u,E[b.dataset.spin].zh,()=>{turned=true;const g=b.querySelector('.grab');g&&g.classList.add('off')})}
 function stage(){
  const e0=E[cur],L=levels(cur)[0],sib=L.ks.filter(k=>k!==cur).sort((a,b)=>Math.abs((E[a].yr||9999)-(e0.yr||1980))-Math.abs((E[b].yr||9999)-(e0.yr||1980))).slice(0,8);
  $('sibs').innerHTML=(sib.length?'<div class="box glass" style="margin-top:10px"><h2>同類：'+esc(L.l)+'</h2><div class="sib">'+sib.map(k=>'<button data-e="'+k+'"><span class="sp">'+picture(k)[0]+'</span><b>'+esc(E[k].zh)+'</b><small>'+(E[k].yr||'年份待補')+'</small></button>').join('')+'</div></div>':'');
- const b=onBurke(cur);$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b){const big=vw&&(bigView(cur)||picture(cur,true)[0]);$('ship').toggleAttribute('hidden',!!big);$('bigv').hidden=!big;$('bigv').innerHTML=big||'';$('bvw').innerHTML=strip(cur,'<img src="'+CUT(fl)+'" alt="">');$('bvw').hidden=!$('bvw').innerHTML;$('cap').hidden=!!big;return}
+ const b=onBurke(cur);$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b){const m=MODEL(cur,fl),on=!!m&&!cut;$('ship').toggleAttribute('hidden',on);$('cap').hidden=on;$('bigv').hidden=!on;$('bigv').innerHTML=on?spinBox(cur,picture(cur,true)[0]):'';$('to3d').hidden=!m;$('to3d').textContent=on?'拆解圖':'3D 轉動';if(on)startSpin();return}
  const e=E[cur],[p,kind]=picture(cur,true),cls=e.cls&&E[e.cls],own=(e.st||[]).length?e:cls&&cls.st.length?cls:null;
  const gs=own?own.st.map(s=>{const v=L.ks.map(k=>k===cur&&own===cls?e.cls:k).map(k=>(E[k].st.find(x=>x[0]===s[0]&&x[2]===s[2])||[])[1]).filter(x=>x!=null);return [s,Math.max(...v),v.length]}).filter(x=>x[1]>0&&x[0][1]>0).sort((a,b)=>b[2]-a[2]).slice(0,5):[];
  const links=[['搭載',[...(e.loads||[]),...(e.t==='plat'?derived(e.cls&&!derived(cur).length?e.cls:cur):[])]],['搭載平台',e.t==='plat'?[]:e.on||[]],['由誰發射',e.by||[]]].map(([t,l])=>[t,[...new Set(l.map(o=>o[0]))].filter(k=>E[k])]).filter(x=>x[1].length);
- $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span><button class="toburke" data-e="burke">柏克級拆解圖</button>'+(bigView(cur)||p)+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+(allViews(cur).length?'<div class="vws glass">'+strip(cur)+'</div>':'')+
+ $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span><button class="toburke" data-e="burke">柏克級拆解圖</button>'+spinBox(cur,p)+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
   (links.length?'<div class="rail glass">'+links.map(([t,ids])=>'<div class="grp"><span>'+t+'</span><div>'+ids.map(k=>'<button class="chipb" data-e="'+k+'">'+sil(k,34,18)+esc(shortName(k))+'</button>').join('')+'</div></div>').join('')+'</div>':'')+
   (gs.length?'<div class="gauges">'+gs.map(([s,mx,n])=>gauge(n>1?s[1]:0,mx,s[0]+(s[2]?' '+s[2]:''),fmt(s[1]))).join('')+'</div><p class="vs" style="margin:6px 4px 0">'+(own===cls?'所屬艦級「'+esc(cls.zh)+'」的數值。':'')+(gs[0][2]>1?'滿格是「'+esc(L.l)+'」裡的最大值':'資料庫目前只有這一項「'+esc(L.l)+'」，所以只列數值、不畫比例')+'</p>':'');
+ startSpin();
 }
-function setFlight(f){fl=f;vw='';stage();drawShip();rail();gauges();timeline();render()}
+function setFlight(f){fl=f;stage();drawShip();rail();gauges();timeline();render()}
 function timeline(){
  const X=n=>((n-51)/(140-51)*940+30),bands=[['I',51,71],['II',72,78],['IIA',79,124],['III',125,140]];
  const marks=[[81,'Mod 4'],[85,'CIWS 1'],[91,'SPY-1D(V)'],[113,'TB-37U'],[119,'SPQ-9B']];
@@ -541,13 +539,12 @@ document.addEventListener('click',e=>{
  const f=t.closest('[data-f]');if(f){setFlight(f.dataset.f);return}
  const h=t.closest('[data-h]');if(h){open(HS2E[h.dataset.h]);return}
  const ch=t.closest('[data-coh]');if(ch){coh=ch.dataset.coh;render();return}
- const vwb=t.closest('[data-vw]');if(vwb){setView(vwb.dataset.vw,true);return}
+ if(t.closest('#to3d')){cut=!cut;stage();return}
  const en=t.closest('[data-e]');if(en){if(t.closest('#palOv'))palHide();if(t.closest('#cmpOv'))$('cmpOv').classList.remove('show');if(t.closest('#vsOv'))vsClose(true);if(t.closest('#mkOv'))mkClose(true);if(t.closest('#simOv'))simClose(true);fromPanel=!!t.closest('#panel');open(en.dataset.e);fromPanel=false;return}
 });
 document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('[data-h],.nd');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();g.click?g.click():g.dispatchEvent(new MouseEvent('click',{bubbles:true}))}});
 // hover link hotspot <-> part
 $('ship').addEventListener('mouseover',e=>{const h=e.target.closest('[data-h]');$('ship').querySelectorAll('.zone.hov').forEach(p=>p.classList.remove('hov'));if(h)$('ship').querySelectorAll('.zone[data-c="'+h.dataset.h+'"]').forEach(p=>p.classList.add('hov'))});
-document.addEventListener('keydown',e=>{const b=e.target.closest&&e.target.closest('.vws button');if(!b||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();const l=[...b.parentNode.children],n=l[(l.indexOf(b)+(e.key==='ArrowRight'?1:l.length-1))%l.length];setView(n.dataset.vw,true)});
 $('ship').addEventListener('click',e=>{const p=e.target.closest('.zone[data-c]');if(p&&HS2E[p.dataset.c])open(HS2E[p.dataset.c])});
 $('srcs').innerHTML=Object.keys(SRC).filter(k=>SRC[k][2]).map(k=>'<li>'+tag(k)+' <a href="'+SRC[k][2]+'">'+esc(SRC[k][1])+'</a></li>').join('');
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^sim-/.test(h)){simFromHash(h);return}if(/^maker-/.test(h)){mkOpen(h.slice(6));return}mkClose(true);const k=rid(h);if(!k)return;if(/^vs-/.test(h)){if(k!==cur)open(k);vsOpen(k);return}vsClose(true);if(k!==cur)open(k)});
