@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "gbu-16",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "bomb",
  "role": "guided",
@@ -153,13 +153,44 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Debecka Pass",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
+  },
+  "DSFMU": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：FMU 引信編號表",
+   "url": "https://www.designation-systems.net/usmilav/asetds/u-f.html"
   }
  },
- "mounted_on": [
-  {
-   "id": "f-a-18c",
-   "note": "4 枚",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷射尋標器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 83 炸彈彈體",
+    "note": "1,000 磅",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-81/B 彈頭／彈尾引信",
+    "src": "DSFMU"
+   },
+   {
+    "name": "FMU-139/B 電子多模式引信",
+    "note": "觸發、近炸或延遲",
+    "src": "DSFMU"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機瞄準莢艙",
+    "note": "雷射標定",
+    "src": "A"
+   }
+  ]
+ }
 }

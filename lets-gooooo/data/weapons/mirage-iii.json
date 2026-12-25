@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mirage-iii",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -309,28 +309,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "defa-552",
-   "note": "2 門",
-   "src": "A"
-  },
-  {
-   "id": "shafrir-2",
-   "note": "以色列機使用",
-   "src": "B"
-  },
-  {
-   "id": "aim-9b",
-   "note": "以色列機使用 AIM-9D",
-   "src": "B"
-  },
-  {
-   "id": "h-4-sow",
-   "note": "ROSE 升級型",
-   "src": "C"
-  }
- ],
  "units_note": "石榴 20 行動由以色列第 119、117、101 中隊出動；其他部隊未逐一列出。",
  "aliases": [
   "mirage 3",
@@ -353,6 +331,138 @@
    "type": "維基",
    "title": "Wikipedia：H-4 SOW",
    "url": "https://en.wikipedia.org/wiki/H-4_SOW"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Mirage III",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_III"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ミラージュIII (戦闘機)",
+   "url": "https://ja.wikipedia.org/wiki/ミラージュIII_(戦闘機)"
+  }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Cyrano II 雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "抬頭顯示器",
+    "note": "升級型",
+    "src": "WFR"
+   },
+   {
+    "name": "前視紅外線系統",
+    "note": "巴基斯坦 ROSE II 型",
+    "src": "WFR"
+   }
+  ],
+  "ew": [
+   {
+    "name": "雷達警告接收機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "AN/ALE-40 干擾絲與熱焰彈投放器",
+    "note": "升級型",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "defa-552",
+    "note": "2 門，各 125 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "shafrir-2",
+    "note": "以色列機使用",
+    "src": "B"
+   },
+   {
+    "id": "aim-9b",
+    "note": "以色列機使用 AIM-9D",
+    "src": "B"
+   },
+   {
+    "name": "R.530 空對空飛彈",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "AS-30 空對地飛彈",
+    "note": "瑞士 III S 型",
+    "src": "WJA"
+   },
+   {
+    "name": "SNEB 68 mm 火箭彈",
+    "note": "JL-100 莢艙",
+    "src": "WJA"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "h-4-sow",
+    "note": "ROSE 升級型",
+    "src": "C"
+   },
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "AN-52 核彈",
+    "note": "法軍 IIIE，至 1991 年",
+    "src": "A"
+   },
+   {
+    "name": "SNEB 68 mm 火箭",
+    "note": "JL-100 莢艙 ×2",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "A"
+   },
+   {
+    "name": "偵察莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 09C 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Dassault Mirage III",
+    "日文維基百科：ミラージュIII (戦闘機)",
+    "德文維基百科：Dassault Mirage III",
+    "俄文維基百科：Dassault Mirage III",
+    "法文維基百科：Dassault Mirage III"
+   ]
   }
  }
 }

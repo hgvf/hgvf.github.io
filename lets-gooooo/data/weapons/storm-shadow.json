@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "storm-shadow",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -181,16 +181,47 @@
    "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24"
   }
  },
- "mounted_on": [
-  {
-   "id": "rafale",
-   "note": "SCALP-EG，最多 2 枚",
-   "src": "A"
-  },
-  {
-   "id": "su-24",
-   "note": "烏克蘭機，翼下 2 枚",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "GPS、慣性與地形比對",
+    "src": "A"
+   },
+   {
+    "name": "紅外線影像尋標器",
+    "note": "末端",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Microturbo TRI 60-30 渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "BROACH 兩段式穿透彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "可調延遲引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "機身或翼下掛架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "龍捲風 IDS",
+    "src": "A"
+   }
+  ]
+ }
 }

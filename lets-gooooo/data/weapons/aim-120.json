@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "aim-120",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -193,28 +193,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "f-16c",
-   "note": "巴基斯坦 F-16 使用",
-   "src": "B"
-  },
-  {
-   "id": "f-22",
-   "note": "機內 6 枚",
-   "src": "A"
-  },
-  {
-   "id": "f-35",
-   "note": "機內 4 枚",
-   "src": "A"
-  },
-  {
-   "id": "f-15e",
-   "note": "最多 8 枚",
-   "src": "A"
-  }
- ],
  "aliases": [
   "amraam",
   "aim120",
@@ -236,5 +214,65 @@
    "title": "印度政府新聞局：2019-02-28 三軍聯合聲明",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1566724"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "A"
+   },
+   {
+    "name": "慣性導航與資料鏈中段修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "C-4 以前為推力加續航，C-5 起只有推力段",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FZU-49 近炸引信",
+    "src": "A"
+   },
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "機翼與彈艙掛架",
+    "src": "A"
+   },
+   {
+    "name": "NASAMS 發射架",
+    "note": "陸基",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F/A-18E/F 超級大黃蜂",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機雷達與資料鏈",
+    "note": "中段更新",
+    "src": "A"
+   }
+  ]
  }
 }

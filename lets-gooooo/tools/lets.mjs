@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateWeapon, validateBattle, splitBundle, weaponFields } from '../js/validate.js';
+import { validateWeapon, validateBattle, splitBundle, weaponFields, equipSlots, linkedIds } from '../js/validate.js';
 import { makerIndex } from '../js/classify.js';
 import { battleSummary } from '../js/store.js';
 import { extendSchedule, twDay } from '../js/daily.js';
@@ -32,9 +32,9 @@ const known = (extra = []) => new Set([...dir('weapons').map(x => x.rec.id), ...
 function validateAll(files, quiet) {
   let bad = 0; const items = files.length ? files.flatMap(f => { const b = splitBundle(read(f)); b.unknown.forEach(() => { console.log(`✗ ${f}：schema 不認得`); bad++; }); return [...b.weapons, ...b.battles]; })
     : [...dir('weapons'), ...dir('battles')].map(({ file, rec }) => { if (path.basename(file, '.json') !== rec.id) { console.log(`✗ ${file}：檔名要跟 id 一樣`); bad++; } return rec; });
-  const ids = known(items.filter(r => r.schema === 'lets-weapon/1'));
+  const W = items.filter(r => r.schema === 'lets-weapon/1'), ids = known(W), linked = linkedIds([...dir('weapons').map(x => x.rec), ...W]);
   for (const r of items) {
-    const v = r.schema === 'lets-battle/1' ? validateBattle(r, { knownWeapons: ids }) : validateWeapon(r, SPEC, { known: ids });
+    const v = r.schema === 'lets-battle/1' ? validateBattle(r, { knownWeapons: ids }) : validateWeapon(r, SPEC, { known: ids, linked });
     if (files.length && r.status === 'demo') v.errors.push('新增的資料不可以用 demo，請填 draft 或 verified');
     if (!quiet || v.errors.length || v.warnings.length) bad += report(r.id, v);
   }
@@ -43,16 +43,12 @@ function validateAll(files, quiet) {
   return bad;
 }
 
-/** mounted_on / fired_by on the part and loadout on the carrier should agree. */
+/** Makers the site knows, and links written on both sides (one is enough: the other page is filled in automatically). */
 function links(W) {
-  const m = Object.fromEntries(W.map(w => [w.id, w])), has = (r, k, id) => (r[k] || []).some(x => x.id === id);
-  const ix = makerIndex(read(P('data/spec/makers.json')).makers), unk = W.filter(w => w.maker && !ix.ids(w.maker).length);
+  const m = Object.fromEntries(W.map(w => [w.id, w])), ix = makerIndex(read(P('data/spec/makers.json')).makers), unk = W.filter(w => w.maker && !ix.ids(w.maker).length);
   if (unk.length) console.log(`    提醒：製造商不在 data/spec/makers.json，廠商頁只會有名字：${unk.map(w => `${w.id}「${w.maker}」`).join('、')}`);
-  let n = 0; const say = t => { if (n++ < 40) console.log('    提醒：' + t); };
-  for (const w of W) {
-    for (const x of w.loadout || []) if (m[x.id] && !has(m[x.id], 'mounted_on', w.id) && !has(m[x.id], 'fired_by', w.id)) say(`${w.id} 搭載 ${x.id}，但 ${x.id} 沒有寫回來（mounted_on 或 fired_by）`);
-    for (const x of w.fired_by || []) if (m[x.id] && m[x.id].loadout && !has(m[x.id], 'loadout', w.id)) say(`${w.id} 由 ${x.id} 發射，但 ${x.id} 的 loadout 沒列`);
-  }
+  const carries = (a, id) => Object.entries(a?.equip || {}).some(([k, v]) => k !== 'platform' && Array.isArray(v) && v.some(x => x.id === id));
+  for (const w of W) for (const x of Array.isArray(w.equip?.platform) ? w.equip.platform : []) if (x.id && carries(m[x.id], w.id)) console.log(`    提醒：${x.id} 已經寫了搭載 ${w.id}，${w.id} 的搭載平台不用再寫一次`);
 }
 
 const ART = /\.(svg|png|webp|jpe?g|gif|avif|mp4|webm|glb|bin)$/i;
@@ -78,10 +74,12 @@ function build() {
 }
 const roles = c => Object.entries(c.roles || {}).map(([k, v]) => `\`${k}\` ${v.zh}${v.gen ? `（另填 \`generation\`：${v.gen.join('、')}）` : ''}${v.add ? '（要多填，見下）' : ''}`).join('、');
 const line = x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`;
+const omit = c => { const l = Object.entries(c.roles || {}).filter(([, v]) => v.equip_omit); return l.length ? `\n\n不用填的格子：${l.map(([r, v]) => `\`${r}\` 免 ${v.equip_omit.map(k => SPEC.equip[k].label).join('、')}`).join('；')}。` : ''; };
+const slotLine = f => `- \`equip.${f.key}\` ${f.label}：${f.hint}`;
 /** Keeps the spec tables inside the skill in step with weapon-spec.json. */
 function skillTables() {
   const f = P('../skills/lets-weapon-json/SKILL.md'); if (!fs.existsSync(f)) return;
-  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n\`role\` 選一個：${roles(c)}\n\n${weaponFields(SPEC, k).map(line).join('\n')}${Object.entries(c.roles || {}).filter(([, v]) => v.add).map(([r, v]) => `\n\n\`${r}\` ${v.zh}另外要填：\n\n${v.add.map(x => line({ key: x, ...SPEC.fields[x] })).join('\n')}`).join('')}${c.units ? '\n\n還要附 `units` 部隊編制。' : ''}${c.roster ? '\n\n艦級還要附 `ships` 逐艦名冊。' : ''}`).join('\n\n');
+  const t = Object.entries(SPEC.categories).map(([k, c]) => `### \`${k}\` ${c.zh}（kind: \`${c.kind}\`）\n\n\`role\` 選一個：${roles(c)}\n\n${weaponFields(SPEC, k).map(line).join('\n')}\n\n搭載（每一格都要填，寫法見「搭載」一節）：\n\n${equipSlots(SPEC, k).map(slotLine).join('\n')}${omit(c)}${Object.entries(c.roles || {}).filter(([, v]) => v.add).map(([r, v]) => `\n\n\`${r}\` ${v.zh}另外要填：\n\n${v.add.map(x => line({ key: x, ...SPEC.fields[x] })).join('\n')}`).join('')}${c.units ? '\n\n還要附 `units` 部隊編制。' : ''}${c.roster ? '\n\n艦級還要附 `ships` 逐艦名冊。' : ''}`).join('\n\n');
   const s = fs.readFileSync(f, 'utf8');
   fs.writeFileSync(f, s.replace(/(<!-- SPEC:BEGIN[^\n]*-->)[\s\S]*(<!-- SPEC:END -->)/, (_, a, b) => `${a}\n\n${t}\n\n${b}`));
 }
@@ -115,6 +113,7 @@ async function pull() {
   build();
 }
 
+let LINKED;
 const [cmd, ...args] = process.argv.slice(2);
 if (cmd === 'validate') process.exit(validateAll(args, !args.length) ? 1 : 0);
 else if (cmd === 'import') {
@@ -126,6 +125,7 @@ else if (cmd === 'pull') await pull();
 else if (cmd === 'spec') {
   const c = SPEC.categories[args[0]]; if (!c) { console.log(Object.entries(SPEC.categories).map(([k, v]) => `${k}\t${v.zh}`).join('\n')); process.exit(args[0] ? 1 : 0); }
   console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); console.log(`- role\t用途分類\t擇一\t${roles(c).replaceAll('`', '')}`); weaponFields(SPEC, args[0], args.includes('single'), args.slice(1).find(x => c.roles?.[x])).forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
+  console.log('搭載 equip：'); equipSlots(SPEC, args[0], args.slice(1).find(x => c.roles?.[x])).forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.hint}`));
   console.log('共通：'); for (const k in SPEC.common) console.log(`- ${k}\t${SPEC.common[k]}`);
-} else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
+} else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC, { linked: LINKED ??= linkedIds(dir('weapons').map(x => x.rec)) }); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
 else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 8).map(l => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(2); }

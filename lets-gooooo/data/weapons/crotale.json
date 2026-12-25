@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "crotale",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -260,5 +260,92 @@
    "title": "法文維基百科：Crotale (missile)",
    "url": "https://fr.wikipedia.org/wiki/Crotale_(missile)"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "R.440 飛彈",
+    "src": "A"
+   },
+   {
+    "name": "R.460 飛彈",
+    "note": "沙欣",
+    "src": "A"
+   },
+   {
+    "name": "VT-1 飛彈",
+    "note": "NG 型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "2–8 聯裝發射車",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "S 波段脈衝都卜勒搜索雷達",
+    "note": "20 km",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Ku 波段追蹤雷達",
+    "note": "30 km",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "熱像儀",
+    "note": "19 km",
+    "src": "A"
+   },
+   {
+    "name": "電視攝影機",
+    "note": "15 km",
+    "src": "A"
+   },
+   {
+    "name": "紅外線定位器",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "搜索雷達車",
+    "note": "兼指揮",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "P4R 四輪裝甲車",
+    "src": "A"
+   },
+   {
+    "name": "AMX-30 履帶底盤",
+    "note": "沙欣",
+    "src": "A"
+   },
+   {
+    "name": "Sisu Pasi 裝甲車",
+    "note": "芬蘭",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "最多四輛發射車的無線電連線系統（LIVH）",
+    "src": "C"
+   }
+  ]
  }
 }

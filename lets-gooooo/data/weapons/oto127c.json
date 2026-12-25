@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "oto127c",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -96,13 +96,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "kongo",
-   "note": "金剛級主砲",
-   "src": "VO"
-  }
- ],
  "usage": [
   {
    "text": "對海、對岸、對空",
@@ -135,5 +128,31 @@
   }
  },
  "variants_note": "後續有輕量型與 127/64",
- "combat_note": "所讀來源沒有寫實戰紀錄"
+ "combat_note": "所讀來源沒有寫實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "127 mm 高爆彈與防空彈",
+    "note": "待射彈 66 發",
+    "src": "WO"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Otobreda 127/54 Compact",
+    "日文維基百科：オート・メラーラ 127 mm 砲",
+    "德文維基百科：127/54 Compact",
+    "俄文維基百科：127 mm/54 Compact",
+    "法文維基百科：Otobreda 127/54 Compact"
+   ]
+  },
+  "mount": [
+   {
+    "name": "單管自動砲塔",
+    "note": "54 倍徑",
+    "src": "WO"
+   }
+  ]
+ }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mi-17",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "heli",
  "role": "transport",
@@ -255,6 +255,57 @@
    "type": "維基",
    "title": "Wikipedia：SPYDER",
    "url": "https://en.wikipedia.org/wiki/SPYDER"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Mi-17 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/Mi-17_(航空機)"
+  }
+ },
+ "equip": {
+  "sensor": [
+   {
+    "name": "前視紅外線與微光電視轉塔",
+    "note": "Mi-17N",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Gardenya-1FVE 干擾系統",
+    "note": "電戰型 Mi-17PG",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲與熱焰彈投放器",
+    "src": "WJA"
+   }
+  ],
+  "mg": [
+   {
+    "name": "窗口架設的 PK 7.62 mm 機槍",
+    "note": "Mi-8AMTSh／Mi-171Sh",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "VK-2500PS-03 渦軸發動機",
+    "note": "×2，新型號",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mil Mi-17",
+    "日文維基百科：Mi-17 (航空機)",
+    "法文維基百科：Mil Mi-17",
+    "中文維基百科：Mi-17直昇機",
+    "英文維基百科：2019 Jammu and Kashmir airstrikes"
+   ]
   }
  }
 }

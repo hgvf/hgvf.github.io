@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "bmp-1",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "ifv",
@@ -216,13 +216,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "9m14-malyutka",
-   "note": "4 枚",
-   "src": "A"
-  }
- ],
  "units_note": "使用國眾多，部隊未逐一列出。",
  "aliases": [
   "bmp",
@@ -239,5 +232,59 @@
    "title": "Wikipedia：Battle of Khafji",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "2A28 73 mm 低壓滑膛砲",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "73 mm 破甲彈與高爆彈",
+    "note": "40 發",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "PKT 7.62 mm 並列機槍",
+    "note": "2,000 發",
+    "src": "A"
+   }
+  ],
+  "atgm": [
+   {
+    "id": "9m14-malyutka",
+    "note": "4 枚",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線探照燈與夜視瞄準具",
+    "src": "A"
+   }
+  ],
+  "aps": [
+   {
+    "name": "902V 煙幕彈發射器",
+    "note": "BMP-1P ×6，沒有主動防護",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "UTD-20 V6 柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-123M 無線電",
+    "src": "A"
+   }
+  ]
  }
 }

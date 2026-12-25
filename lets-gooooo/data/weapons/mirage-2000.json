@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mirage-2000",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -314,6 +314,151 @@
    "type": "維基",
    "title": "Wikipedia：2025 India–Pakistan conflict",
    "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Mirage 2000",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_2000"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "RDM、RDI 或 RDY 雷達",
+    "note": "依型號",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線感測器",
+    "note": "隸屬 ICMS Mk 2 自衛系統",
+    "src": "A"
+   },
+   {
+    "name": "FLIR 瞄準莢艙",
+    "note": "2000-9 型",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "雷達偵測器與干擾機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲與熱焰彈投放器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "DEFA 554 30 mm 機砲",
+    "note": "×2，各 125 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "name": "MICA 空對空飛彈",
+    "note": "×6",
+    "src": "A"
+   },
+   {
+    "name": "R.550 魔術 II 空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "超級 530D 空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet-am39",
+    "note": "EG 與 -5 Mk2 型 ×2",
+    "src": "A"
+   },
+   {
+    "id": "storm-shadow",
+    "note": "SCALP-EG ×1，D 與 -5 型",
+    "src": "A"
+   },
+   {
+    "name": "AS-30L 雷射導引飛彈",
+    "note": "×2，D 型",
+    "src": "A"
+   },
+   {
+    "name": "ASMP-A 核飛彈",
+    "note": "N 型",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "src": "A"
+   },
+   {
+    "id": "gbu-16",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "GBU-12 寶石路 II 導引炸彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "GBU-24 寶石路 III 導引炸彈",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "AASM 鐵鎚導引武器",
+    "src": "A"
+   },
+   {
+    "name": "Spice 2000 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "68 mm 火箭莢艙",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "WFR"
+   },
+   {
+    "name": "雷射標定莢艙",
+    "note": "2000D",
+    "src": "WFR"
+   }
+  ],
+  "engine": [
+   {
+    "name": "M53-P2 後燃渦扇發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "飛彈中途更新資料鏈天線",
+    "src": "A"
+   },
+   {
+    "name": "敵我識別器",
+    "src": "A"
+   }
+  ]
  }
 }

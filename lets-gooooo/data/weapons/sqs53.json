@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sqs53",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "sonar",
  "role": "hull",
@@ -65,33 +65,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "SQS-53C",
-   "src": "W"
-  },
-  {
-   "id": "tico",
-   "note": "SQS-53B/C/D",
-   "src": "WT"
-  },
-  {
-   "id": "kongo",
-   "note": "OQS-102 等效",
-   "src": "K"
-  },
-  {
-   "id": "atago",
-   "note": "SQS-53C",
-   "src": "WA"
-  },
-  {
-   "id": "maya",
-   "note": "SQS-53C",
-   "src": "WY"
-  }
- ],
  "usage": [
   {
    "text": "主動或被動搜索潛艦，結果交給 Mk 116 反潛射控；可加裝 Kingfisher 避雷",
@@ -132,5 +105,17 @@
   }
  },
  "variants_note": "53A 類比式（CG-47 至 55）；53B 數位化（CG-56 至 67）；53C 體積重量減半（CG-68 至 73、柏克級）",
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "partner": [
+   {
+    "name": "SQQ-89 反潛作戰系統",
+    "src": "WS5"
+   },
+   {
+    "id": "towed",
+    "src": "W"
+   }
+  ]
+ }
 }

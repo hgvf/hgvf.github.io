@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk48",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -174,16 +174,54 @@
    "url": "https://en.wikipedia.org/wiki/Ohio-class_submarine"
   }
  },
- "mounted_on": [
-  {
-   "id": "los-angeles-class",
-   "note": "魚雷",
-   "src": "A"
-  },
-  {
-   "id": "ohio-class",
-   "note": "533 mm 魚雷管 4 具",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   },
+   {
+    "name": "線導",
+    "src": "A"
+   },
+   {
+    "name": "通用寬頻先進聲納系統",
+    "note": "Mod 7",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "活塞發動機與泵噴推進器",
+    "note": "Otto II 燃料",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "note": "在船底下方引爆",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Mk 118 魚雷射控系統",
+    "note": "俄亥俄級",
+    "src": "C"
+   }
+  ]
+ }
 }

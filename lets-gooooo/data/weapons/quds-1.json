@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "quds-1",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -22,49 +22,49 @@
   "range": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "speed_mach": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "weight_kg": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "length_m": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "diameter_cm": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "warhead_kg": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "warhead_type": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
@@ -75,7 +75,7 @@
   "accuracy_cep_m": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
@@ -86,7 +86,7 @@
   "flight_altitude_m": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
@@ -97,14 +97,14 @@
   "unit_cost": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   },
   "datalink": {
    "value": null,
    "searched": [
-    "Wikipedia：Quds (cruise missile)",
+    "Wikipedia：Quds cruise missile",
     "Wikipedia：Abqaiq–Khurais attack"
    ]
   }
@@ -185,13 +185,57 @@
  "sources": {
   "A": {
    "type": "維基",
-   "title": "Wikipedia：Quds (cruise missile)",
-   "url": "https://en.wikipedia.org/wiki/Quds_(cruise_missile)"
+   "title": "Wikipedia：Quds cruise missile",
+   "url": "https://en.wikipedia.org/wiki/Quds_cruise_missile"
   },
   "B": {
    "type": "維基",
    "title": "Wikipedia：Abqaiq–Khurais attack",
    "url": "https://en.wikipedia.org/wiki/Abqaiq–Khurais_attack"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航與地形比對",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "PBS TJ100 仿製渦輪噴射發動機",
+    "src": "A"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Quds cruise missile",
+    "英文維基百科：Abqaiq–Khurais attack"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Quds cruise missile",
+    "英文維基百科：Abqaiq–Khurais attack"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "陸基發射架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "胡塞武裝陸基部隊",
+    "src": "A"
+   }
+  ]
  }
 }

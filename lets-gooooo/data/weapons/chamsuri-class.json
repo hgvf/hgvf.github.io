@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "chamsuri-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -201,13 +201,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "m2-browning",
-   "note": "2 挺",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "PKM-357",
@@ -240,6 +233,93 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Yeonpyeong (2002)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Yeonpyeong_(2002)"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：大鷲級巡邏艇",
+   "url": "https://zh.wikipedia.org/wiki/大鷲級巡邏艇"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "none": "沒有，只有平面搜索雷達",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "Raytheon 1645 平面搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": {
+   "none": "沒有射控雷達，火砲只用光學瞄具",
+   "src": "WZH"
+  },
+  "sonar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Chamsuri-class patrol boat",
+    "日文維基百科：大鷲型哨戒艇",
+    "法文維基百科：Classe Chamsuri",
+    "中文維基百科：大鷲級巡邏艇",
+    "英文維基百科：Battle of Yeonpyeong (2002)"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Chamsuri-class patrol boat",
+    "日文維基百科：大鷲型哨戒艇",
+    "法文維基百科：Classe Chamsuri",
+    "中文維基百科：大鷲級巡邏艇",
+    "英文維基百科：Battle of Yeonpyeong (2002)"
+   ]
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "40 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "海火神 20 mm 機砲",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "m2-browning",
+    "note": "2 挺",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "MTU 16V 538 TB90 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

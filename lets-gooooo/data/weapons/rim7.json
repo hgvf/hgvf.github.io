@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "rim7",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -114,17 +114,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "spruance",
-   "note": "",
-   "src": "L_spr"
-  },
-  {
-   "id": "nimitz-class",
-   "src": "P_NIMITZCLAS"
-  }
- ],
  "usage": [
   {
    "text": "以反艦飛彈為主要目標的短程艦防空，半主動導引；也可打小艇",
@@ -221,5 +210,61 @@
    "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
   }
  },
- "variants_note": "RIM-7M／P 為後期型，彈頭改爆破破片"
+ "variants_note": "RIM-7M／P 為後期型，彈頭改爆破破片",
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "src": "W7"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 58 雙推力固體火箭",
+    "src": "W7"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "環狀爆破破片彈頭",
+    "note": "90 磅",
+    "src": "W7"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "W7"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 29 八聯裝發射架",
+    "src": "W7"
+   },
+   {
+    "name": "Mk 25 八聯裝發射架",
+    "note": "早期",
+    "src": "W7"
+   }
+  ],
+  "platform": [
+   {
+    "name": "山毛櫸 M1 發射車",
+    "note": "烏克蘭改裝",
+    "src": "W7"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Mk 91 射控系統與 Mk 95 照射雷達",
+    "src": "W7"
+   },
+   {
+    "name": "Mk 115 人工瞄準照射器",
+    "note": "早期",
+    "src": "W7"
+   }
+  ]
+ }
 }

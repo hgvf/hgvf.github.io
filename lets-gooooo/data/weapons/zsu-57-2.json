@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "zsu-57-2",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "spaa",
@@ -249,6 +249,67 @@
    "type": "公開報告",
    "title": "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
    "url": "https://arsof-history.org/articles/v1n1_debecka_crossroads_page_1.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：ЗСУ-57-2",
+   "url": "https://ru.wikipedia.org/wiki/ЗСУ-57-2"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：ZSU-57-2",
+   "url": "https://de.wikipedia.org/wiki/ZSU-57-2"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "S-68A 57 mm 機砲",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "OR-281 高爆破片曳光彈",
+    "src": "WRU"
+   },
+   {
+    "name": "BR-281 穿甲曳光彈",
+    "src": "WRU"
+   }
+  ],
+  "mg": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "光學瞄準具",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "V-54 柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "10RT-26E 無線電",
+    "note": "後期換裝 R-113",
+    "src": "WDE"
+   },
+   {
+    "name": "TPU-47 車內通話器",
+    "note": "後期換裝 R-120",
+    "src": "WDE"
+   }
+  ]
  }
 }

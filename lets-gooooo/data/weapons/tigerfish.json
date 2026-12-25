@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "tigerfish",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -172,6 +172,59 @@
    "type": "維基",
    "title": "Wikipedia：ARA General Belgrano",
    "url": "https://en.wikipedia.org/wiki/ARA_General_Belgrano"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：タイガーフィッシュ (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/タイガーフィッシュ_(魚雷)"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "線導",
+    "src": "A"
+   },
+   {
+    "name": "被動聲納尋標器",
+    "note": "可選主動",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動馬達",
+    "note": "銀鋅電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Torpex 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雙作用慣性觸發引信",
+    "src": "WJA"
+   },
+   {
+    "name": "磁性近炸引信",
+    "src": "WJA"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "21 吋魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "潛艦射控系統經線導線控制",
+    "src": "A"
+   }
+  ]
  }
 }

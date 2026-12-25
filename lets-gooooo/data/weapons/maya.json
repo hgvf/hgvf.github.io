@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "maya",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -252,5 +252,157 @@
  "ships_asof": "2026-12",
  "ships_note": "海上自衛隊 2026-03-23 大改編，護衛隊群改為水上戰群。編制為改編當日的狀態。",
  "variants_note": "沒有分批",
- "combat_note": "沒有實戰，只有攔截試射"
+ "combat_note": "沒有實戰，只有攔截試射",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "Baseline 9C（日本稱 J7）",
+    "src": "WY"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1D(V)",
+    "src": "WY"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPQ-9B 對海與低空搜索雷達",
+    "src": "WY"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-62 照射雷達",
+    "note": "×3",
+    "src": "WY"
+   },
+   {
+    "name": "Mk 46 光電指揮儀",
+    "src": "WY"
+   }
+  ],
+  "sonar": [
+   {
+    "id": "sqs53",
+    "note": "SQS-53C，併入 SQQ-89 反潛系統",
+    "src": "WY"
+   }
+  ],
+  "ew": [
+   {
+    "name": "NOLQ-2C 電子偵收系統",
+    "src": "WY"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 137 干擾彈發射器",
+    "note": "×4",
+    "src": "WY"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "64＋32 管",
+    "src": "WY"
+   },
+   {
+    "name": "四聯裝反艦飛彈發射箱",
+    "note": "×2",
+    "src": "WY"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "SM-2MR",
+    "src": "WY"
+   },
+   {
+    "id": "sm3",
+    "src": "WY"
+   },
+   {
+    "id": "sm6",
+    "src": "WY"
+   },
+   {
+    "id": "essm",
+    "src": "WY"
+   }
+  ],
+  "strike": [
+   {
+    "name": "17 式反艦飛彈",
+    "note": "×8",
+    "src": "WY"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 4 ×1",
+    "src": "WY"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "WY"
+   }
+  ],
+  "asw": [
+   {
+    "name": "HOS-303 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "WY"
+   },
+   {
+    "id": "mk46",
+    "src": "WY"
+   },
+   {
+    "name": "97 式輕型魚雷",
+    "src": "WY"
+   },
+   {
+    "name": "12 式輕型魚雷",
+    "src": "WY"
+   },
+   {
+    "name": "07 式垂直發射反潛火箭",
+    "src": "WY"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60K 反潛直升機",
+    "note": "×1",
+    "src": "WY"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "LM2500-30 ×2",
+    "src": "WY"
+   },
+   {
+    "name": "M7A-05 發電用燃氣渦輪",
+    "note": "×2",
+    "src": "WY"
+   },
+   {
+    "name": "推進電動機",
+    "note": "×2",
+    "src": "WY"
+   }
+  ]
+ }
 }

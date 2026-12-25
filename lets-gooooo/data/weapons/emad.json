@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "emad",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "mrbm",
@@ -204,6 +204,56 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：エマード (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/エマード_(ミサイル)"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   },
+   {
+    "name": "可機動重返載具",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料單節火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "750 公斤彈頭",
+    "src": "WJA"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Emad (missile)",
+    "日文維基百科：エマード (ミサイル)",
+    "法文維基百科：Imad (missile)",
+    "英文維基百科：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "公路機動發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "伊朗革命衛隊航太部隊",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kronshtadt-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -234,5 +234,123 @@
    "title": "Wikipedia：Battle of the Paracel Islands",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "none": "沒有，只有搜索雷達",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "Lin 或 Neptun 搜索雷達",
+    "note": "II 型；I 型為 Gyuis-1 或 Zarya",
+    "src": "A"
+   }
+  ],
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Kronshtadt-class submarine chaser",
+    "德文維基百科：Projekt 122bis",
+    "俄文維基百科：Малые противолодочные корабли проекта 122-А",
+    "法文維基百科：Classe Kronshtadt",
+    "中文維基百科：6604型反潜护卫艇"
+   ]
+  },
+  "sonar": [
+   {
+    "name": "Tamir-9／10／11 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Kronshtadt-class submarine chaser",
+    "德文維基百科：Projekt 122bis",
+    "俄文維基百科：Малые противолодочные корабли проекта 122-А",
+    "法文維基百科：Classe Kronshtadt",
+    "中文維基百科：6604型反潜护卫艇"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Kronshtadt-class submarine chaser",
+    "德文維基百科：Projekt 122bis",
+    "俄文維基百科：Малые противолодочные корабли проекта 122-А",
+    "法文維基百科：Classe Kronshtadt",
+    "中文維基百科：6604型反潜护卫艇"
+   ]
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "85 mm 52-K 高射砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "37 mm 61-K 高射砲",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "12.7 mm 雙聯機槍",
+    "note": "×3",
+    "src": "A"
+   },
+   {
+    "name": "14.5 mm 2M-7 雙聯機槍",
+    "note": "×3，後期艇",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "深水炸彈軌",
+    "note": "×2，60 枚",
+    "src": "A"
+   },
+   {
+    "name": "BMB-1／BMB-2 反潛迫砲",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "RBU-1200 反潛火箭發射器",
+    "note": "×2，後期艇",
+    "src": "A"
+   },
+   {
+    "name": "水雷",
+    "note": "16 枚",
+    "src": "A"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "×3",
+    "src": "A"
+   }
+  ]
  }
 }

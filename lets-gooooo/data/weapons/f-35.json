@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-35",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -308,13 +308,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-120",
-   "note": "機內 4 枚",
-   "src": "A"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "f35",
@@ -337,5 +330,101 @@
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-81 相位陣列雷達",
+    "note": "Lot 17 起為 APG-85",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAQ-40 光電瞄準系統（EOTS）",
+    "src": "A"
+   },
+   {
+    "name": "AAQ-37 分散式孔徑系統（DAS）",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ASQ-239 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "熱焰彈、干擾絲與拖曳式誘餌",
+    "note": "彈艙後方兩個隔艙",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GAU-22/A 25 mm 機砲",
+    "note": "A 型內建 180 發；B／C 型莢艙 220 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-120",
+    "note": "機內 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-9l",
+    "note": "改用 AIM-9X，翼下",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "AGM-154 JSOW 滑翔武器",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "JDAM 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "GBU-39 小直徑炸彈",
+    "src": "A"
+   },
+   {
+    "name": "B61-12 核彈",
+    "note": "A 型",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "GAU-22/A 25 mm 機砲莢艙",
+    "note": "F-35B 與 F-35C",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F135-PW-100 後燃渦扇發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "MADL 多功能先進資料鏈",
+    "src": "A"
+   },
+   {
+    "name": "Link 16 資料鏈",
+    "src": "A"
+   }
+  ]
  }
 }

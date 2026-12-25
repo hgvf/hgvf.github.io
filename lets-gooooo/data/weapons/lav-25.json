@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "lav-25",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "ifv",
@@ -241,11 +241,63 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
   }
  },
- "loadout": [
-  {
-   "id": "tow",
-   "note": "LAV-AT 型",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "gun": [
+   {
+    "name": "M242 大毒蛇 25 mm 鏈砲",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "M791 脫殼穿甲彈",
+    "src": "A"
+   },
+   {
+    "name": "M792 高爆燃燒彈",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "M240 7.62 mm 機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "atgm": [
+   {
+    "id": "tow",
+    "note": "LAV-AT 型",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "改良熱像瞄準系統（ITSS）",
+    "note": "A2 型",
+    "src": "A"
+   }
+  ],
+  "aps": [
+   {
+    "name": "煙幕彈發射器",
+    "note": "砲塔前側，沒有主動防護",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Detroit Diesel 6V53T 柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "VHF、UHF、HF 無線電",
+    "note": "LAV-C2 指揮車型",
+    "src": "A"
+   }
+  ]
+ }
 }

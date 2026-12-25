@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk45",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -149,53 +149,6 @@
    "src": "V4"
   }
  ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "Mod 1/2 → Mod 4",
-   "src": "W"
-  },
-  {
-   "id": "tico",
-   "note": "2 門，CG-63 起改 Mod 4",
-   "src": "V4"
-  },
-  {
-   "id": "atago",
-   "note": "Mod 4",
-   "src": "WA"
-  },
-  {
-   "id": "sejong",
-   "note": "Mod 4",
-   "src": "WJ"
-  },
-  {
-   "id": "kdx2",
-   "note": "Mod 4",
-   "src": "V4"
-  },
-  {
-   "id": "absalon",
-   "note": "Mod 4",
-   "src": "V4"
-  },
-  {
-   "id": "type26",
-   "note": "Mod 4",
-   "src": "V4"
-  },
-  {
-   "id": "spruance",
-   "note": "Mod 0–2",
-   "src": "V2"
-  },
-  {
-   "id": "maya",
-   "note": "Mod 4",
-   "src": "WY"
-  }
- ],
  "usage": [
   {
    "text": "對海、對岸、對空，16–20 發／分；近年試射高速彈丸用於防空",
@@ -240,5 +193,31 @@
    "url": "https://zh.wikipedia.org/wiki/Mk_45艦砲"
   }
  },
- "combat_note": "所讀來源沒有整理實戰紀錄"
+ "combat_note": "所讀來源沒有整理實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "127 mm 高爆、照明與防空彈",
+    "src": "Z45"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "note": "神盾艦",
+    "src": "Z45"
+   },
+   {
+    "name": "光電指揮儀",
+    "src": "Z45"
+   }
+  ],
+  "mount": [
+   {
+    "name": "Mk 45 砲塔",
+    "note": "待射彈 20 發",
+    "src": "Z45"
+   }
+  ]
+ }
 }

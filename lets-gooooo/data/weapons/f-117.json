@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-117",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -353,6 +353,87 @@
    "type": "維基",
    "title": "Wikipedia：1999 F-117A shootdown",
    "url": "https://en.wikipedia.org/wiki/1999_F-117A_shootdown"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Lockheed F-117 Nighthawk",
+   "url": "https://ru.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+  }
+ },
+ "equip": {
+  "radar": {
+   "none": "沒有，避免暴露位置",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "紅外線熱像與雷射照射系統",
+    "src": "A"
+   }
+  ],
+  "ew": {
+   "none": "沒有主動電子戰系統，只有被動感測",
+   "src": "WRU"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "id": "gbu-10",
+    "note": "彈艙 ×2",
+    "src": "A"
+   },
+   {
+    "name": "GBU-12 寶石路 II 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "GBU-27 寶石路 III 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "GBU-31 JDAM 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "B61 核彈",
+    "src": "A"
+   }
+  ],
+  "pod": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "F404-F1D2 渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Lockheed F-117 Nighthawk",
+    "日文維基百科：F-117 (航空機)",
+    "德文維基百科：Lockheed F-117",
+    "俄文維基百科：Lockheed F-117 Nighthawk",
+    "法文維基百科：Lockheed F-117 Nighthawk"
+   ]
   }
  }
 }

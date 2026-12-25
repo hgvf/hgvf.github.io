@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "pc-461-class",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -234,18 +234,6 @@
    "src": "C"
   }
  ],
- "loadout": [
-  {
-   "id": "oerlikon-20mm",
-   "note": "3–5 門",
-   "src": "A"
-  },
-  {
-   "id": "bofors-40mm",
-   "note": "1 門",
-   "src": "D"
-  }
- ],
  "ships": [
   {
    "name": "ROCS Zhang Jiang",
@@ -348,5 +336,107 @@
    "title": "Wikipedia：Bofors 40 mm L/60 gun",
    "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PC-461-class submarine chaser",
+    "日文維基百科：173フィート型駆潜艇",
+    "德文維基百科：PC-461-Klasse",
+    "法文維基百科：Classe PC-461",
+    "中文維基百科：PC-461級獵潛艦"
+   ]
+  },
+  "radar_sfc": [
+   {
+    "name": "平面搜索雷達",
+    "note": "1942 年底起加裝，型號未載",
+    "src": "A"
+   }
+  ],
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PC-461-class submarine chaser",
+    "日文維基百科：173フィート型駆潜艇",
+    "德文維基百科：PC-461-Klasse",
+    "法文維基百科：Classe PC-461",
+    "中文維基百科：PC-461級獵潛艦"
+   ]
+  },
+  "sonar": [
+   {
+    "name": "艦體聲納",
+    "note": "型號未載",
+    "src": "A"
+   }
+  ],
+  "ew": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "3 吋 50 倍徑砲",
+    "note": "1–2 門",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "1 門",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "3–5 門",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "K 砲深水炸彈投射器",
+    "note": "2–4 具",
+    "src": "A"
+   },
+   {
+    "name": "深水炸彈軌",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "捕鼠器反潛火箭",
+    "src": "A"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "1,280–1,440 bhp ×2",
+    "src": "A"
+   }
+  ]
  }
 }

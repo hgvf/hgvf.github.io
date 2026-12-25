@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "limbo",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "asw",
  "role": "mortar",
@@ -132,7 +132,6 @@
    "src": "A"
   }
  ],
- "fired_by": [],
  "aliases": [
   "mortar mk 10",
   "limbo",
@@ -155,16 +154,53 @@
    "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
   }
  },
- "mounted_on": [
-  {
-   "id": "blackwood-class",
-   "note": "2 座",
+ "equip": {
+  "seeker": {
+   "none": "沒有導引",
    "src": "A"
   },
-  {
-   "id": "rothesay-class",
-   "note": "1 座",
-   "src": "C"
-  }
- ]
+  "motor": [
+   {
+    "name": "發射藥",
+    "note": "靠排氣閥調整距離",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Minol 高爆彈頭",
+    "note": "彈重 400 磅",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸或定時引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三管 12 吋迫砲",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "南非 12 型巡防艦",
+    "src": "A"
+   },
+   {
+    "name": "澳洲與加拿大驅逐艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "170 型攻擊聲納",
+    "note": "自動設定方位、距離與深度",
+    "src": "A"
+   }
+  ]
+ }
 }

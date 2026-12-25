@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-coventry",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -250,5 +250,118 @@
   }
  },
  "single": true,
- "variants_note": "單艦紀錄，批次差異見所屬艦級"
+ "variants_note": "單艦紀錄，批次差異見所屬艦級",
+ "equip": {
+  "cms": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "src": "FINNA"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-965",
+    "src": "T42"
+   },
+   {
+    "id": "type-992",
+    "src": "T42"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "1000 系列導航雷達",
+    "note": "艦級配置",
+    "src": "T42"
+   }
+  ],
+  "radar_fc": [
+   {
+    "id": "type-909",
+    "note": "×2，GWS-30",
+    "src": "T42"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "2016／2050 型艦體聲納",
+    "src": "T42"
+   },
+   {
+    "name": "162 型海底目標識別聲納",
+    "src": "T42"
+   }
+  ],
+  "ew": [
+   {
+    "name": "UAA 系列電子支援系統",
+    "note": "艦級配置",
+    "src": "T42"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "note": "×2",
+    "src": "COV"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海標槍雙臂發射架",
+    "note": "×1，備彈 22（第三批 37）",
+    "src": "T42"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-dart",
+    "src": "COV"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "COV"
+  },
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "×1",
+    "src": "COV"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "COV"
+   }
+  ],
+  "asw": [
+   {
+    "name": "STWS Mk 2 魚雷發射管",
+    "note": "×2",
+    "src": "COV"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "HAS.1／2 ×1",
+    "src": "COV"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus TM3B 燃氣渦輪",
+    "note": "×2",
+    "src": "T42"
+   },
+   {
+    "name": "Tyne RM1C 燃氣渦輪",
+    "note": "×2",
+    "src": "T42"
+   }
+  ]
+ }
 }

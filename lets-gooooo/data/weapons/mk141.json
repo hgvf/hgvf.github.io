@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk141",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "launcher",
  "role": "canister",
@@ -75,25 +75,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "Flight I/II",
-   "src": "W"
-  },
-  {
-   "id": "tico",
-   "note": "",
-   "src": "WT"
-  }
- ],
- "loadout": [
-  {
-   "id": "harpoon",
-   "note": "",
-   "src": "W"
-  }
- ],
  "usage": [
   {
    "text": "飛彈平時封在發射箱內，發射後彈翼展開",
@@ -132,5 +113,19 @@
  "combat_note": "發射架本身，實戰見魚叉飛彈",
  "todo": [
   "製造商：英、日、俄文維基、Designation-Systems 與 FAS 都沒有寫"
- ]
+ ],
+ "equip": {
+  "munition": [
+   {
+    "id": "harpoon",
+    "src": "W"
+   }
+  ],
+  "fc": [
+   {
+    "name": "AN/SWG-1A 魚叉飛彈指揮發射系統",
+    "src": "JH"
+   }
+  ]
+ }
 }

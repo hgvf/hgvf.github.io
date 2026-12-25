@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "lm2500",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "engine",
  "role": "gas-turbine",
@@ -122,48 +122,6 @@
    "src": "WL"
   }
  ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "× 4，雙軸",
-   "src": "N"
-  },
-  {
-   "id": "tico",
-   "note": "× 4",
-   "src": "WT"
-  },
-  {
-   "id": "kongo",
-   "note": "LM2500-30 × 4",
-   "src": "K"
-  },
-  {
-   "id": "spruance",
-   "note": "",
-   "src": "WL"
-  },
-  {
-   "id": "perry",
-   "note": "",
-   "src": "WL"
-  },
-  {
-   "id": "atago",
-   "note": "IHI/GE LM2500-30 × 4",
-   "src": "WA"
-  },
-  {
-   "id": "sejong",
-   "note": "× 4",
-   "src": "WJ"
-  },
-  {
-   "id": "pohang-class",
-   "note": "1 具",
-   "src": "A"
-  }
- ],
  "usage": [
   {
    "text": "柏克級裝 4 具，經減速齒輪帶動雙軸；可與柴油機或電動機搭配",
@@ -220,5 +178,23 @@
    "url": "https://en.wikipedia.org/wiki/Pohang-class_corvette"
   }
  },
- "combat_note": "動力系統，不適用"
+ "combat_note": "動力系統，不適用",
+ "equip": {
+  "partner": [
+   {
+    "name": "減速齒輪與可變螺距螺旋槳",
+    "src": "WL"
+   }
+  ],
+  "platform": [
+   {
+    "name": "荷伯特級驅逐艦",
+    "src": "WL"
+   },
+   {
+    "name": "維克蘭特號航艦",
+    "src": "WL"
+   }
+  ]
+ }
 }

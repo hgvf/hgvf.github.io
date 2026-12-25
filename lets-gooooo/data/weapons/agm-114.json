@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "agm-114",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -158,18 +158,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "ah-64",
-   "note": "最多 16 枚",
-   "src": "A"
-  },
-  {
-   "id": "mq-9",
-   "note": "對地主要武裝",
-   "src": "A"
-  }
- ],
  "aliases": [
   "hellfire",
   "地獄火",
@@ -190,6 +178,77 @@
    "type": "報導",
    "title": "Sandboxx：美軍特戰部隊如何擋住瓦格納",
    "url": "https://www.sandboxx.us/news/how-us-special-forces-took-on-wagner-group-mercenaries-in-an-intense-4-hour-battle/"
+  },
+  "DS1": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AGM-114 Hellfire",
+   "url": "https://www.designation-systems.net/dusrm/m-114.html"
+  },
+  "WAH1": {
+   "type": "維基",
+   "title": "Wikipedia：Bell AH-1 SuperCobra",
+   "url": "https://en.wikipedia.org/wiki/Bell_AH-1_SuperCobra"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷射尋標器",
+    "src": "A"
+   },
+   {
+    "name": "毫米波雷達尋標器",
+    "note": "L 型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Thiokol TX-657 固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "串聯高爆戰防彈頭",
+    "src": "A"
+   },
+   {
+    "name": "爆破破片彈頭",
+    "src": "A"
+   },
+   {
+    "name": "金屬強化裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "DS1"
+   },
+   {
+    "name": "可調延遲引信",
+    "note": "AGM-114R",
+    "src": "DS1"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M299 四聯裝發射架",
+    "src": "A"
+   },
+   {
+    "name": "M272 四聯裝發射架",
+    "note": "AH-1W",
+    "src": "WAH1"
+   }
+  ],
+  "platform": [
+   {
+    "name": "MQ-1 掠奪者",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,6 +1,6 @@
 // main.js — loads the records, draws the catalog, and starts the detail app.
 import { loadWeapons, spec as loadSpec, getJSON, esc, country } from '../js/store.js';
-import { validateWeapon } from '../js/validate.js';
+import { validateWeapon, linkedIds } from '../js/validate.js';
 import { adapt } from '../js/adapt.js';
 import { spin } from './spin.js';
 import { artReady, artTag, artFile, shapeOf } from '../js/art.js';
@@ -14,7 +14,7 @@ const GROUP = { strike: '反艦／對地飛彈', sam: '防空飛彈', airdefense
 
 try {
   const [S, map, terms, wish, makers] = await Promise.all([loadSpec(), loadWeapons(), getJSON('data/spec/terms.json'), getJSON('data/spec/backlog.json'), getJSON('data/spec/makers.json'), artReady]);
-  const D = adapt(map, S, terms), check = Object.fromEntries(Object.values(map).map(r => [r.id, validateWeapon(r, S)]));
+  const D = adapt(map, S, terms), linked = linkedIds(Object.values(map)), check = Object.fromEntries(Object.values(map).map(r => [r.id, validateWeapon(r, S, { linked })]));
   const MKALL = withUnknown(map, makers.makers), ix = makerIndex(MKALL);
   for (const m of Object.values(MKALL)) { m.country_zh = m.country && country(m.country); for (const p of m.products || []) p.type = typeLabel(p, S); }
   const MK = { all: MKALL, of: makerCatalog(map, ix), split: ix.split };
@@ -30,7 +30,7 @@ try {
      ${r.todo?.length ? `<p><b>待查證</b> ${r.todo.map(esc).join('；')}</p>` : ''}
      ${r.status === 'verified' ? '' : `<button data-fill="${id}">請 agent 補齊</button>`}</div>`;
   }
-  const app = createApp(D, { NAMES: GROUP, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), SPIN: spin, MODEL: (id, f) => artFile('spin/' + (id === 'burke' ? 'burke-' + f : id)) || (map[id].class && artFile('spin/' + map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onShow: () => view('cut'), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
+  const app = createApp(D, { NAMES: GROUP, EQG: S.equip_groups, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), SPIN: spin, MODEL: (id, f) => artFile('spin/' + (id === 'burke' ? 'burke-' + f : id)) || (map[id].class && artFile('spin/' + map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onShow: () => view('cut'), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
 
   const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml });
 

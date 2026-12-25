@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "s-75",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -246,5 +246,65 @@
    "title": "Wikipedia：Operation Mole Cricket 19",
    "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "V-750 系列飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "單軌地面發射架",
+    "note": "每連 ×6",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "P-12 預警雷達",
+    "note": "北約 Spoon Rest",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SNR-75 導引雷達",
+    "note": "北約 Fan Song",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光學追蹤系統",
+    "note": "SA-2F 型，雷達受干擾時使用",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "團指揮部",
+    "note": "管制預警雷達、協調各營",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "固定陣地",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "飛彈運輸拖車",
+    "note": "約 6 枚備彈",
+    "src": "A"
+   }
+  ]
  }
 }

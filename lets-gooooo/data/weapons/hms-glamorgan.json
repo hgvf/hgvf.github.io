@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-glamorgan",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -219,8 +219,151 @@
    "type": "維基",
    "title": "Wikipedia：County-class destroyer",
    "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "JCTY": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：カウンティ級駆逐艦",
+   "url": "https://ja.wikipedia.org/wiki/カウンティ級駆逐艦"
   }
  },
  "single": true,
- "variants_note": "單艦紀錄；1974 年以 MM38 飛魚 ×4 換下 B 砲塔，1977–80 年加裝 ADAWS"
+ "variants_note": "單艦紀錄；1974 年以 MM38 飛魚 ×4 換下 B 砲塔，1977–80 年加裝 ADAWS",
+ "equip": {
+  "cms": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "src": "GMG"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-965",
+    "src": "GMG"
+   },
+   {
+    "name": "278 型測高雷達",
+    "src": "GMG"
+   },
+   {
+    "id": "type-992",
+    "src": "GMG"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "978 型導航雷達",
+    "src": "GMG"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "901 型海蛞蝓射控雷達",
+    "src": "GMG"
+   },
+   {
+    "name": "903 型射控雷達（MRS-3）",
+    "src": "CTY"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "184 型艦體聲納",
+    "src": "GMG"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子偵收與干擾天線陣",
+    "note": "型號未載",
+    "src": "GMG"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "note": "×2",
+    "src": "JCTY"
+   },
+   {
+    "name": "182 型拖曳式魚雷誘餌",
+    "src": "JCTY"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海蛞蝓雙臂發射架",
+    "note": "×1，備彈 24",
+    "src": "GMG"
+   },
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "×2",
+    "src": "GMG"
+   },
+   {
+    "name": "飛魚發射箱",
+    "note": "×4",
+    "src": "GMG"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-slug",
+    "note": "GWS.2",
+    "src": "GMG"
+   },
+   {
+    "id": "sea-cat",
+    "note": "GWS-22 ×2",
+    "src": "GMG"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "MM38 ×4，1975 年起取代 B 砲塔",
+    "src": "GMG"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk6-45in",
+    "note": "改裝後雙聯 ×1",
+    "src": "GMG"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "GMG"
+   }
+  ],
+  "asw": [
+   {
+    "name": "三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "GMG"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "wessex",
+    "note": "HAS Mk 3 ×1",
+    "src": "GMG"
+   }
+  ],
+  "engine": [
+   {
+    "name": "G6 燃氣渦輪",
+    "note": "×4",
+    "src": "GMG"
+   },
+   {
+    "name": "蒸汽渦輪",
+    "note": "2 組，COSAG",
+    "src": "GMG"
+   }
+  ]
+ }
 }

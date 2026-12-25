@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type-010",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "mine",
@@ -238,6 +238,108 @@
    "type": "維基",
    "title": "Wikipedia：Battle of the Paracel Islands",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 254",
+   "url": "https://de.wikipedia.org/wiki/Projekt_254"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "英文維基百科：T43-class minesweeper",
+    "德文維基百科：Projekt 254",
+    "俄文維基百科：Тральщики проекта 254",
+    "法文維基百科：Classe T-43",
+    "中文維基百科：6605型扫雷艇"
+   ]
+  },
+  "radar_sfc": [
+   {
+    "name": "Ball End 平面搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "Neptun 導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：T43-class minesweeper",
+    "德文維基百科：Projekt 254",
+    "俄文維基百科：Тральщики проекта 254",
+    "法文維基百科：Classe T-43",
+    "中文維基百科：6605型扫雷艇"
+   ]
+  },
+  "sonar": [
+   {
+    "name": "艦體聲納",
+    "note": "型號未載",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子支援系統（ESM）",
+    "note": "258 型改良艦",
+    "src": "WDE"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：T43-class minesweeper",
+    "德文維基百科：Projekt 254",
+    "俄文維基百科：Тральщики проекта 254",
+    "法文維基百科：Classe T-43",
+    "中文維基百科：6605型扫雷艇"
+   ]
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "雙聯 37 mm 砲",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "雙聯 25 mm 機砲",
+    "note": "×2，後期艦",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "深水炸彈投射器",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "水雷",
+    "note": "16 枚",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "9D 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

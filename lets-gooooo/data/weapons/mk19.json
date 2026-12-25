@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk19",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "infantry",
  "role": "grenade",
@@ -167,11 +167,40 @@
    "url": "https://en.wikipedia.org/wiki/Oshkosh_M-ATV"
   }
  },
- "mounted_on": [
-  {
-   "id": "m-atv",
-   "note": "可選裝",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×53 mm 高速榴彈",
+    "note": "32 或 48 發彈鏈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "機械瞄具",
+    "src": "A"
+   },
+   {
+    "name": "夜視與雷射測距附件",
+    "note": "可加裝",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "三腳架",
+    "src": "A"
+   },
+   {
+    "name": "車載槍塔",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "悍馬車",
+    "src": "A"
+   }
+  ]
+ }
 }

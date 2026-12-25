@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "p-15-termit",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -207,7 +207,6 @@
    "src": "B"
   }
  ],
- "fired_by": [],
  "aliases": [
   "styx",
   "ss-n-2",
@@ -286,21 +285,64 @@
    "unverified"
   ]
  },
- "mounted_on": [
-  {
-   "id": "osa-class",
-   "note": "每艇 4 枚",
-   "src": "A"
+ "equip": {
+  "seeker": [
+   {
+    "name": "自動駕駛儀與慣性導航",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   },
+   {
+    "name": "紅外線尋標器",
+    "note": "部分型號",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料火箭發動機",
+    "src": "A"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "錐形裝藥高爆彈頭",
+    "note": "454 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：P-15 Termit",
+    "日文維基百科：P-15 (ミサイル)",
+    "德文維基百科：SS-N-2 Styx",
+    "俄文維基百科：П-15 «Термит»",
+    "法文維基百科：P-15 Termit"
+   ]
   },
-  {
-   "id": "komar-class",
-   "note": "每艇 2 枚",
-   "src": "A"
-  },
-  {
-   "id": "tarantul-class",
-   "note": "4 枚（1241.1／外銷型）",
-   "src": "C"
-  }
- ]
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "A"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯驅逐艦",
+    "src": "A"
+   }
+  ]
+ }
 }

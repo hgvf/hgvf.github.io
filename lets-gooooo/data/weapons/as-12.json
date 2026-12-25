@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "as-12",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -153,7 +153,6 @@
    "src": "A"
   }
  ],
- "fired_by": [],
  "aliases": [
   "as12",
   "ss.12"
@@ -173,13 +172,54 @@
    "type": "政府",
    "title": "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
    "url": "https://www.argentina.gob.ar/armada/ataque-al-submarino-ara-santa-fe"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AS.12",
+   "url": "https://de.wikipedia.org/wiki/AS.12"
   }
  },
- "mounted_on": [
-  {
-   "id": "wasp",
-   "note": "2 枚",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "線導手動指令",
+    "note": "射手用操縱桿修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆、穿甲或破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "WDE"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "直升機或飛機掛架",
+    "src": "A"
+   },
+   {
+    "name": "SS.12 艦射與地射架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "海上巡邏機",
+    "src": "A"
+   }
+  ]
+ }
 }

@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "statuses": {
   "demo": "展示用：從 demo 搬來，數字未逐一查核，不可當成正式資料",
   "draft": "草稿：已開始查，還有必填規格沒處理",
@@ -41,6 +41,14 @@
     "launch_platforms",
     "unit_cost",
     "datalink"
+   ],
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "fuze",
+    "launcher",
+    "platform"
    ]
   },
   "sam": {
@@ -79,6 +87,15 @@
     "reaction_time_s",
     "unit_cost",
     "combat_system"
+   ],
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "fuze",
+    "launcher",
+    "platform",
+    "fc"
    ]
   },
   "airdefense": {
@@ -122,7 +139,18 @@
     "built_count",
     "unit_cost"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "missile",
+    "launcher",
+    "radar_air",
+    "radar_fc",
+    "sensor",
+    "gun",
+    "c2",
+    "chassis",
+    "support"
+   ]
   },
   "aam": {
    "zh": "空對空飛彈",
@@ -155,6 +183,15 @@
     "unit_cost",
     "helmet",
     "datalink"
+   ],
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "fuze",
+    "launcher",
+    "platform",
+    "fc"
    ]
   },
   "lam": {
@@ -188,6 +225,14 @@
     "launch_platforms",
     "unit_cost",
     "datalink"
+   ],
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "fuze",
+    "launcher",
+    "platform"
    ]
   },
   "ballistic": {
@@ -233,7 +278,15 @@
     "stages",
     "decoys"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "fuze",
+    "launcher",
+    "platform"
+   ]
   },
   "bomb": {
    "zh": "炸彈與導引炸彈",
@@ -269,6 +322,13 @@
     "accuracy_cep_m",
     "launch_platforms",
     "unit_cost"
+   ],
+   "equip": [
+    "seeker",
+    "warhead",
+    "fuze",
+    "platform",
+    "fc"
    ]
   },
   "atgm": {
@@ -298,6 +358,14 @@
     "crew",
     "launch_platforms",
     "unit_cost"
+   ],
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "launcher",
+    "sight",
+    "platform"
    ]
   },
   "infantry": {
@@ -343,6 +411,12 @@
     "sights",
     "built_count",
     "unit_cost"
+   ],
+   "equip": [
+    "ammo",
+    "sight",
+    "mount",
+    "platform"
    ]
   },
   "mine": {
@@ -380,6 +454,11 @@
     "treaty",
     "launch_platforms",
     "unit_cost"
+   ],
+   "equip": [
+    "warhead",
+    "fuze",
+    "platform"
    ]
   },
   "asw": {
@@ -414,6 +493,15 @@
     "propulsion",
     "launch_platforms",
     "unit_cost"
+   ],
+   "equip": [
+    "seeker",
+    "motor",
+    "warhead",
+    "fuze",
+    "launcher",
+    "platform",
+    "fc"
    ]
   },
   "drone": {
@@ -423,13 +511,19 @@
    "group": "drone",
    "roles": {
     "recon": {
-     "zh": "偵察無人機"
+     "zh": "偵察無人機",
+     "equip_omit": [
+      "seeker"
+     ]
     },
     "ucav": {
      "zh": "攻擊無人機"
     },
     "loitering": {
-     "zh": "遊蕩彈藥"
+     "zh": "遊蕩彈藥",
+     "equip_omit": [
+      "radar"
+     ]
     }
    },
    "fields": [
@@ -452,7 +546,16 @@
     "autonomy",
     "compat_weapons"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "sensor",
+    "radar",
+    "seeker",
+    "payload",
+    "launcher",
+    "engine",
+    "comms"
+   ]
   },
   "gun": {
    "zh": "艦砲與機砲",
@@ -488,6 +591,12 @@
     "weight_t",
     "crew",
     "fire_control"
+   ],
+   "equip": [
+    "ammo",
+    "fc",
+    "mount",
+    "platform"
    ]
   },
   "artillery": {
@@ -497,7 +606,12 @@
    "group": "artillery",
    "roles": {
     "towed": {
-     "zh": "牽引砲"
+     "zh": "牽引砲",
+     "equip_omit": [
+      "engine",
+      "mg",
+      "comms"
+     ]
     },
     "spg": {
      "zh": "自走砲",
@@ -517,7 +631,12 @@
      ]
     },
     "mortar": {
-     "zh": "迫擊砲"
+     "zh": "迫擊砲",
+     "equip_omit": [
+      "engine",
+      "mg",
+      "comms"
+     ]
     }
    },
    "fields": [
@@ -540,7 +659,15 @@
     "built_count",
     "unit_cost"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "ammo",
+    "sensor",
+    "mg",
+    "chassis",
+    "engine",
+    "comms"
+   ]
   },
   "ciws": {
    "zh": "近迫武器",
@@ -568,6 +695,13 @@
     "guidance",
     "reaction_time_s",
     "ammo_type"
+   ],
+   "equip": [
+    "gun",
+    "radar",
+    "sensor",
+    "ammo",
+    "platform"
    ]
   },
   "radar": {
@@ -603,6 +737,11 @@
     "weight_t",
     "radar_type",
     "role"
+   ],
+   "equip": [
+    "partner",
+    "missile",
+    "platform"
    ]
   },
   "sonar": {
@@ -628,6 +767,10 @@
     "coverage",
     "weight_t",
     "role"
+   ],
+   "equip": [
+    "partner",
+    "platform"
    ]
   },
   "ew": {
@@ -656,6 +799,11 @@
     "weight_kg",
     "ready_rounds",
     "role"
+   ],
+   "equip": [
+    "partner",
+    "munition",
+    "platform"
    ]
   },
   "cms": {
@@ -689,6 +837,12 @@
     "reaction_time_s",
     "users",
     "unit_cost"
+   ],
+   "equip": [
+    "radar",
+    "partner",
+    "missile",
+    "platform"
    ]
   },
   "launcher": {
@@ -716,6 +870,11 @@
     "role",
     "integration",
     "users"
+   ],
+   "equip": [
+    "munition",
+    "fc",
+    "platform"
    ]
   },
   "tube": {
@@ -737,6 +896,11 @@
     "munitions",
     "dimensions",
     "weight_kg"
+   ],
+   "equip": [
+    "munition",
+    "fc",
+    "platform"
    ]
   },
   "engine": {
@@ -775,6 +939,10 @@
     "fuel",
     "engine_type",
     "users"
+   ],
+   "equip": [
+    "partner",
+    "platform"
    ]
   },
   "ship": {
@@ -794,22 +962,38 @@
      "zh": "巡防艦"
     },
     "corvette": {
-     "zh": "巡邏艦與護衛艇"
+     "zh": "巡邏艦與護衛艇",
+     "equip_omit": [
+      "cms"
+     ]
     },
     "fast-attack": {
-     "zh": "飛彈快艇"
+     "zh": "飛彈快艇",
+     "equip_omit": [
+      "cms",
+      "aircraft"
+     ]
     },
     "battleship": {
      "zh": "戰艦"
     },
     "amphibious": {
-     "zh": "兩棲艦"
+     "zh": "兩棲艦",
+     "equip_omit": [
+      "cms",
+      "asw"
+     ]
     },
     "auxiliary": {
      "zh": "輔助艦"
     },
     "mine": {
-     "zh": "水雷作戰艦"
+     "zh": "水雷作戰艦",
+     "equip_omit": [
+      "cms",
+      "aircraft",
+      "strike"
+     ]
     }
    },
    "fields": [
@@ -852,6 +1036,23 @@
    ],
    "single_omit": [
     "built_count"
+   ],
+   "equip": [
+    "cms",
+    "radar_air",
+    "radar_sfc",
+    "radar_fc",
+    "sonar",
+    "ew",
+    "decoy",
+    "launcher",
+    "sam",
+    "strike",
+    "gun",
+    "ciws",
+    "asw",
+    "aircraft",
+    "engine"
    ]
   },
   "carrier": {
@@ -918,6 +1119,23 @@
    ],
    "single_omit": [
     "built_count"
+   ],
+   "equip": [
+    "cms",
+    "radar_air",
+    "radar_sfc",
+    "radar_fc",
+    "sonar",
+    "ew",
+    "decoy",
+    "launcher",
+    "sam",
+    "strike",
+    "gun",
+    "ciws",
+    "asw",
+    "aircraft",
+    "engine"
    ]
   },
   "sub": {
@@ -1000,6 +1218,18 @@
    ],
    "single_omit": [
     "built_count"
+   ],
+   "equip": [
+    "cms",
+    "radar_sfc",
+    "sonar",
+    "ew",
+    "decoy",
+    "tube",
+    "torpedo",
+    "strike",
+    "gun",
+    "engine"
    ]
   },
   "aircraft": {
@@ -1027,12 +1257,21 @@
       "twr",
       "g_limit",
       "stealth"
+     ],
+     "equip_omit": [
+      "mission",
+      "asw"
      ]
     },
     "prop-fighter": {
      "zh": "螺旋槳戰鬥機",
      "add": [
       "g_limit"
+     ],
+     "equip_omit": [
+      "mission",
+      "asw",
+      "strike"
      ]
     },
     "attack": {
@@ -1045,6 +1284,10 @@
       "twr",
       "g_limit",
       "stealth"
+     ],
+     "equip_omit": [
+      "mission",
+      "asw"
      ]
     },
     "bomber": {
@@ -1053,6 +1296,10 @@
       "bomb_bay",
       "intake",
       "stealth"
+     ],
+     "equip_omit": [
+      "mission",
+      "asw"
      ]
     },
     "tanker": {
@@ -1060,6 +1307,14 @@
      "add": [
       "fuel_offload_kg",
       "refuel_method"
+     ],
+     "equip_omit": [
+      "sensor",
+      "aam",
+      "strike",
+      "bomb",
+      "asw",
+      "gun"
      ]
     },
     "patrol": {
@@ -1068,6 +1323,9 @@
       "mission_sensors",
       "sonobuoys",
       "endurance_h"
+     ],
+     "equip_omit": [
+      "aam"
      ]
     },
     "aew": {
@@ -1075,6 +1333,15 @@
      "add": [
       "mission_sensors",
       "endurance_h"
+     ],
+     "equip_omit": [
+      "sensor",
+      "gun",
+      "aam",
+      "strike",
+      "bomb",
+      "asw",
+      "pod"
      ]
     },
     "ew": {
@@ -1082,6 +1349,11 @@
      "add": [
       "mission_sensors",
       "endurance_h"
+     ],
+     "equip_omit": [
+      "asw",
+      "gun",
+      "bomb"
      ]
     },
     "recon": {
@@ -1089,18 +1361,42 @@
      "add": [
       "mission_sensors",
       "endurance_h"
+     ],
+     "equip_omit": [
+      "gun",
+      "aam",
+      "strike",
+      "bomb",
+      "asw"
      ]
     },
     "transport": {
      "zh": "運輸機",
      "add": [
       "cabin"
+     ],
+     "equip_omit": [
+      "mission",
+      "gun",
+      "aam",
+      "strike",
+      "bomb",
+      "asw",
+      "pod"
      ]
     },
     "bizjet": {
      "zh": "商務噴射機（軍用改裝）",
      "add": [
       "cabin"
+     ],
+     "equip_omit": [
+      "gun",
+      "aam",
+      "strike",
+      "bomb",
+      "asw",
+      "pod"
      ]
     },
     "trainer": {
@@ -1109,6 +1405,11 @@
       "intake",
       "helmet",
       "g_limit"
+     ],
+     "equip_omit": [
+      "mission",
+      "asw",
+      "ew"
      ]
     }
    },
@@ -1147,7 +1448,22 @@
     "stol",
     "refuel"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "radar",
+    "sensor",
+    "mission",
+    "ew",
+    "decoy",
+    "gun",
+    "aam",
+    "strike",
+    "bomb",
+    "asw",
+    "pod",
+    "engine",
+    "comms"
+   ]
   },
   "heli": {
    "zh": "直升機",
@@ -1168,18 +1484,34 @@
      "add": [
       "helmet",
       "protection"
+     ],
+     "equip_omit": [
+      "sonar",
+      "asw"
      ]
     },
     "utility": {
      "zh": "通用直升機",
      "add": [
       "cabin"
+     ],
+     "equip_omit": [
+      "sonar",
+      "asw",
+      "radar"
      ]
     },
     "transport": {
      "zh": "運輸直升機",
      "add": [
       "cabin"
+     ],
+     "equip_omit": [
+      "sonar",
+      "asw",
+      "radar",
+      "strike",
+      "bomb"
      ]
     }
    },
@@ -1211,7 +1543,20 @@
     "chaff",
     "refuel"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "radar",
+    "sensor",
+    "sonar",
+    "ew",
+    "decoy",
+    "mg",
+    "strike",
+    "bomb",
+    "asw",
+    "engine",
+    "comms"
+   ]
   },
   "vehicle": {
    "zh": "裝甲車與戰車",
@@ -1228,6 +1573,9 @@
       "loader",
       "armor_ke_mm",
       "armor_ce_mm"
+     ],
+     "equip_omit": [
+      "radar"
      ]
     },
     "light-tank": {
@@ -1237,6 +1585,9 @@
       "gun_type",
       "main_round",
       "loader"
+     ],
+     "equip_omit": [
+      "radar"
      ]
     },
     "ifv": {
@@ -1244,12 +1595,20 @@
      "add": [
       "caliber_mm_main",
       "troops"
+     ],
+     "equip_omit": [
+      "radar"
      ]
     },
     "apc": {
      "zh": "裝甲運兵車",
      "add": [
       "troops"
+     ],
+     "equip_omit": [
+      "radar",
+      "ammo",
+      "atgm"
      ]
     },
     "spaa": {
@@ -1257,6 +1616,10 @@
      "add": [
       "range_gun",
       "radar"
+     ],
+     "equip_omit": [
+      "atgm",
+      "aps"
      ]
     }
    },
@@ -1288,7 +1651,18 @@
     "built_count",
     "unit_cost"
    ],
-   "units": true
+   "units": true,
+   "equip": [
+    "gun",
+    "ammo",
+    "mg",
+    "atgm",
+    "sensor",
+    "radar",
+    "aps",
+    "engine",
+    "comms"
+   ]
   }
  },
  "fields": {
@@ -2324,7 +2698,8 @@
   "usage": "怎麼使用：發射或操作流程、戰術",
   "combat": "實戰紀錄；沒有就填 [] 並在 combat_note 說明",
   "ships（艦級必填）": "逐艦名冊：每一艘的 name、zh、pennant、country、builder、ordered、laid_down、launched、commissioned、decommissioned、status、homeport、fleet（第幾艦隊／戰隊）、note、src；另填 ships_asof",
-  "units（航空、陸軍、防空與飛彈部隊必填）": "部隊編制：每個單位的 name、zh、country、branch（軍種）、base（駐地）、qty（數量）、status、period（配備期間）、note、src；另填 units_asof。只寫公開來源有的，查不到的格子留空"
+  "units（航空、陸軍、防空與飛彈部隊必填）": "部隊編制：每個單位的 name、zh、country、branch（軍種）、base（駐地）、qty（數量）、status、period（配備期間）、note、src；另填 units_asof。只寫公開來源有的，查不到的格子留空",
+  "equip（必填）": "搭載：照該分類的 equip 欄位逐格填。有裝 → [{id 或 name, note, src}…]；確認沒有裝 → {\"none\":\"說明\",\"src\":\"…\"}；查過仍找不到 → {\"value\":null,\"searched\":[至少 2 個查過的地方]}"
  },
  "source_policy": {
   "allowed": [
@@ -2646,5 +3021,275 @@
   "retired": "已汰除",
   "disbanded": "已裁撤",
   "planned": "計畫中"
+ },
+ "equip_groups": {
+  "sense": "偵測、射控與指揮",
+  "missile": "飛彈、炸彈與發射系統",
+  "gun": "火砲與彈藥",
+  "asw": "水下作戰",
+  "ew": "電子戰與防護",
+  "air": "艦載機與平台",
+  "power": "動力、底盤與通信"
+ },
+ "equip_home": {"ssm": ["strike"], "lam": ["strike"], "ballistic": ["strike", "missile"], "sam": ["sam", "missile", "atgm"], "aam": ["aam", "missile"], "bomb": ["bomb", "payload"], "atgm": ["atgm", "strike"], "infantry": ["mg"], "mine": ["bomb", "torpedo"], "asw": ["asw", "torpedo"], "drone": ["aircraft", "payload"], "gun": ["gun", "ciws", "mg"], "ciws": ["ciws", "gun"], "radar": ["radar", "radar_air"], "sonar": ["sonar"], "ew": ["ew", "decoy"], "cms": ["cms", "c2"], "launcher": ["launcher"], "tube": ["tube", "asw"], "engine": ["engine"], "aircraft": ["aircraft"], "heli": ["aircraft"]},
+ "equip": {
+  "cms": {
+   "label": "戰鬥系統",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "指揮管制與戰鬥系統的型號"
+  },
+  "radar_air": {
+   "label": "對空與多功能雷達",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "對空搜索、相位陣列、預警雷達"
+  },
+  "radar_sfc": {
+   "label": "對海與導航雷達",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "對海搜索、導航、低空搜索雷達"
+  },
+  "radar_fc": {
+   "label": "射控雷達與光電",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "照射、追蹤雷達與光電射控"
+  },
+  "radar": {
+   "label": "雷達",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」"
+  },
+  "sensor": {
+   "label": "光電與瞄準裝置",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具"
+  },
+  "mission": {
+   "label": "任務裝備",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "聲標、磁異探測、相機、預警或干擾任務系統"
+  },
+  "sonar": {
+   "label": "聲納",
+   "group": "sense",
+   "icon": "sonar",
+   "hint": "艦體、拖曳、吊放、側面陣列"
+  },
+  "ew": {
+   "label": "電子戰與預警",
+   "group": "ew",
+   "icon": "ew",
+   "hint": "電子偵收、干擾機、雷達警告"
+  },
+  "decoy": {
+   "label": "誘餌與反制",
+   "group": "ew",
+   "icon": "ew",
+   "hint": "干擾絲、熱焰彈、魚雷誘餌、煙幕"
+  },
+  "aps": {
+   "label": "主動防護與煙幕",
+   "group": "ew",
+   "icon": "ew",
+   "hint": "主動防禦系統、煙幕發射器"
+  },
+  "launcher": {
+   "label": "發射系統",
+   "group": "missile",
+   "icon": "vls",
+   "hint": "垂直發射、旋臂、發射箱、發射架、掛架"
+  },
+  "sam": {
+   "label": "防空飛彈",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "能發射的防空飛彈"
+  },
+  "strike": {
+   "label": "反艦與對地飛彈",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "反艦、巡弋、彈道、空對地、反輻射飛彈"
+  },
+  "aam": {
+   "label": "空對空飛彈",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "能掛的空對空飛彈"
+  },
+  "atgm": {
+   "label": "飛彈",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "反裝甲或防空飛彈"
+  },
+  "bomb": {
+   "label": "炸彈與火箭",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "炸彈、導引炸彈、火箭、核彈"
+  },
+  "missile": {
+   "label": "使用飛彈",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "整套系統使用的飛彈，新舊型都列"
+  },
+  "gun": {
+   "label": "主砲與機砲",
+   "group": "gun",
+   "icon": "gun",
+   "hint": "主砲、副砲、機砲"
+  },
+  "ciws": {
+   "label": "近迫與小口徑武器",
+   "group": "gun",
+   "icon": "gun",
+   "hint": "近迫武器、機砲、機槍"
+  },
+  "mg": {
+   "label": "副武裝",
+   "group": "gun",
+   "icon": "gun",
+   "hint": "同軸、車頂、艙門機槍與榴彈發射器"
+  },
+  "ammo": {
+   "label": "使用彈藥",
+   "group": "gun",
+   "icon": "missile",
+   "hint": "主要彈種"
+  },
+  "asw": {
+   "label": "反潛武器與發射管",
+   "group": "asw",
+   "icon": "torp",
+   "hint": "魚雷、反潛火箭、深水炸彈與發射管"
+  },
+  "tube": {
+   "label": "魚雷發射管",
+   "group": "asw",
+   "icon": "torp",
+   "hint": "管數與口徑"
+  },
+  "torpedo": {
+   "label": "魚雷與水雷",
+   "group": "asw",
+   "icon": "torp",
+   "hint": "能發射的魚雷與水雷"
+  },
+  "aircraft": {
+   "label": "艦載機",
+   "group": "air",
+   "icon": "heli",
+   "hint": "常態或最多搭載的機型與數量"
+  },
+  "engine": {
+   "label": "動力",
+   "group": "power",
+   "icon": "engine",
+   "hint": "主機、發動機、反應爐的型號與數量"
+  },
+  "chassis": {
+   "label": "底盤或牽引車",
+   "group": "power",
+   "icon": "tank",
+   "hint": "載具底盤、牽引車、拖車"
+  },
+  "pod": {
+   "label": "莢艙與副油箱",
+   "group": "power",
+   "icon": "jet",
+   "hint": "副油箱、空中加油莢艙、偵察莢艙"
+  },
+  "comms": {
+   "label": "資料鏈與通信",
+   "group": "power",
+   "icon": "radar",
+   "hint": "資料鏈、無線電、控制站、戰場管理"
+  },
+  "c2": {
+   "label": "指揮與管制",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "指揮車、交戰控制站"
+  },
+  "support": {
+   "label": "支援車輛",
+   "group": "power",
+   "icon": "tank",
+   "hint": "裝填車、電源車、天線桅車"
+  },
+  "payload": {
+   "label": "武器與酬載",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "掛載武器、彈頭、偵察酬載"
+  },
+  "seeker": {
+   "label": "導引與尋標器",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "尋標器或導引裝置的型號、體制"
+  },
+  "motor": {
+   "label": "發動機",
+   "group": "power",
+   "icon": "engine",
+   "hint": "火箭馬達、渦輪噴射、加力器的型號"
+  },
+  "warhead": {
+   "label": "彈頭",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "彈頭型號、重量、類型"
+  },
+  "fuze": {
+   "label": "引信",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "近發、觸發、延遲"
+  },
+  "platform": {
+   "label": "發射或搭載平台",
+   "group": "air",
+   "icon": "ship",
+   "hint": "由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入"
+  },
+  "fc": {
+   "label": "搭配的射控",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "導引或射控雷達、指揮儀、戰鬥系統"
+  },
+  "partner": {
+   "label": "搭配系統",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "一起運作的雷達、戰鬥系統、飛彈或聲納"
+  },
+  "munition": {
+   "label": "可發射彈藥",
+   "group": "missile",
+   "icon": "missile",
+   "hint": "能裝填的彈種"
+  },
+  "mount": {
+   "label": "砲塔與改型",
+   "group": "gun",
+   "icon": "gun",
+   "hint": "砲塔、砲架、授權型的型號"
+  },
+  "sight": {
+   "label": "瞄具與附件",
+   "group": "sense",
+   "icon": "radar",
+   "hint": "瞄準鏡、腳架、附件"
+  }
  }
 }

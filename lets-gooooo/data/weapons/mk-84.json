@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk-84",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "bomb",
  "role": "unguided",
@@ -129,14 +129,37 @@
    "type": "維基",
    "title": "Wikipedia：Operation Opera",
    "url": "https://en.wikipedia.org/wiki/Operation_Opera"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Mk 84 (爆弾)",
+   "url": "https://ja.wikipedia.org/wiki/Mk_84_(爆弾)"
   }
  },
  "variants_note": "年份未查到的型號：GBU-10 寶石路 II（雷射導引套件）、GBU-24 寶石路 III（低空投放雷射導引）、GBU-31 JDAM（衛星與慣性導引）。",
- "mounted_on": [
-  {
-   "id": "f-a-18c",
-   "note": "",
+ "equip": {
+  "seeker": {
+   "none": "沒有，可加裝寶石路或 JDAM 套件",
    "src": "A"
-  }
- ]
+  },
+  "warhead": [
+   {
+    "name": "Tritonal、H6 或 PBXN-109 炸藥",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "可換裝引信",
+    "note": "依任務選用",
+    "src": "WJA"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機投彈電腦",
+    "src": "A"
+   }
+  ]
+ }
 }

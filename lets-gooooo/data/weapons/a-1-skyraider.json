@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "a-1-skyraider",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -302,6 +302,162 @@
    "type": "史料",
    "title": "ARSOF History：Lang Vei",
    "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSAVQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AT to AN/AV 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-at2av.html"
+  },
+  "DSAX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AW to AN/AY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-aw2ay.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Douglas A-1",
+   "url": "https://de.wikipedia.org/wiki/Douglas_A-1"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APS-19 X 波段搜索與攔截雷達",
+    "note": "AD-4N／5／6",
+    "src": "DSAPR"
+   },
+   {
+    "name": "APS-31 搜索雷達",
+    "src": "DSAPR"
+   },
+   {
+    "name": "APS-20 預警雷達",
+    "note": "預警型",
+    "src": "DSAPR"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AVQ-2 探照燈",
+    "src": "DSAVQ"
+   },
+   {
+    "name": "AXQ-3 低光度電視取景器",
+    "note": "A-1E",
+    "src": "DSAX"
+   }
+  ],
+  "ew": [
+   {
+    "name": "APR-9 雷達截收接收機",
+    "src": "DSAPR"
+   },
+   {
+    "name": "ALT-7 干擾發射機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-31 干擾莢艙",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Douglas A-1 Skyraider",
+    "日文維基百科：A-1 (航空機)",
+    "德文維基百科：Douglas A-1",
+    "俄文維基百科：Douglas A-1 Skyraider",
+    "法文維基百科：Douglas AD Skyraider"
+   ]
+  },
+  "gun": [
+   {
+    "name": "20 mm AN/M3 機砲",
+    "note": "×4，各 200 發",
+    "src": "A"
+   }
+  ],
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "通用炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引火箭",
+    "src": "A"
+   },
+   {
+    "name": "水雷與地雷布撒器",
+    "src": "A"
+   },
+   {
+    "name": "機砲莢艙",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "機砲與機槍莢艙",
+    "src": "WDE"
+   },
+   {
+    "name": "AN/ALQ-31 電子干擾莢艙",
+    "src": "DSALQ"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Wright R-3350-26WA 活塞發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-1 VHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-38 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-44 FM 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-6 敵我識別器",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

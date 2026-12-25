@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk37",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -141,13 +141,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "type-209",
-   "note": "阿根廷潛艦使用",
-   "src": "B"
-  }
- ],
  "aliases": [
   "mark 37",
   "nt37"
@@ -167,6 +160,68 @@
    "type": "分析",
    "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
    "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
+  },
+  "WBALAO": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Balao-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Balao-class_submarine"
+  },
+  "WSF": {
+   "type": "維基",
+   "title": "Wikipedia：ARA Santa Fe (S-21)",
+   "url": "https://en.wikipedia.org/wiki/ARA_Santa_Fe_(S-21)"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動與主動聲納尋標器",
+    "src": "A"
+   },
+   {
+    "name": "線導",
+    "note": "Mod 1",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動馬達",
+    "note": "Mk 46 銀鋅電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "HBX-3 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "Mk 19 觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "21 吋魚雷管",
+    "note": "加裝導軌",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國與北約潛艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Mk 106 魚雷射控系統",
+    "note": "GUPPY 型巴勞級",
+    "src": "WSF"
+   }
+  ]
  }
 }

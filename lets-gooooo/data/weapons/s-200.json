@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "s-200",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "lrad",
@@ -300,5 +300,68 @@
    "title": "Wikipedia：AGM-88 HARM",
    "url": "https://en.wikipedia.org/wiki/AGM-88_HARM"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "5V21／5V28 系列飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "固定式發射架",
+    "note": "每營 ×6",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "P-14 預警雷達",
+    "src": "A"
+   },
+   {
+    "name": "PRV-17 測高雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "5N62 照射雷達",
+    "note": "北約 Square Pair",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "K-2 指揮艙",
+    "src": "A"
+   },
+   {
+    "name": "Baikal-1 上級指揮所",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "固定陣地",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "改裝卡車",
+    "note": "只在部署時運送",
+    "src": "A"
+   }
+  ]
  }
 }

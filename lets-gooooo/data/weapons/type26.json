@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type26",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -364,5 +364,155 @@
  ],
  "ships_asof": "2026-12",
  "ships_note": "只列已命名的艦。澳洲另規劃 3 艘；加拿大計畫共 15 艘，其餘未命名。挪威另向英國訂購至少 5 艘，艦名未載。",
- "combat_note": "尚未服役"
+ "combat_note": "尚未服役",
+ "equip": {
+  "cms": [
+   {
+    "name": "INTeACT 戰鬥系統",
+    "src": "BAE"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "997 型 Artisan 三維雷達",
+    "src": "T26"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SharpEye 導航雷達",
+    "src": "T26"
+   },
+   {
+    "name": "SCANTER 6000 導航雷達",
+    "src": "T26"
+   }
+  ],
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Type 26 frigate",
+    "日文維基百科：26型フリゲート",
+    "德文維基百科：City-Klasse (2028)",
+    "俄文維基百科：Фрегаты типа 26",
+    "法文維基百科：Type 26 (frégate)"
+   ]
+  },
+  "sonar": [
+   {
+    "name": "2150 型艦艏聲納",
+    "src": "T26"
+   },
+   {
+    "name": "2087 型拖曳陣列聲納",
+    "src": "T26"
+   }
+  ],
+  "ew": [
+   {
+    "name": "MEWSIC 電子戰系統",
+    "src": "T26"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Ancilia 誘餌發射系統",
+    "src": "T26"
+   },
+   {
+    "name": "IDS300 充氣誘餌",
+    "src": "T26"
+   },
+   {
+    "name": "SSTD 水面艦魚雷防禦系統",
+    "src": "T26"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "24 管",
+    "src": "T26"
+   },
+   {
+    "name": "海受體垂直發射管",
+    "note": "12 管，共 48 枚",
+    "src": "T26"
+   }
+  ],
+  "sam": [
+   {
+    "name": "海受體防空飛彈（CAMM）",
+    "note": "×48",
+    "src": "T26"
+   }
+  ],
+  "strike": [
+   {
+    "name": "未來巡弋／反艦武器（FC/ASW）",
+    "note": "規劃",
+    "src": "T26"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mk 45 62 倍徑 ×1",
+    "src": "T26"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "T26"
+   },
+   {
+    "name": "DS30M Mk 2 30 mm 機砲",
+    "note": "×2",
+    "src": "T26"
+   },
+   {
+    "name": "通用機槍或重機槍",
+    "note": "×4",
+    "src": "T26"
+   }
+  ],
+  "asw": [
+   {
+    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "note": "由直升機掛載",
+    "src": "T26"
+   },
+   {
+    "id": "mk11-depth-charge",
+    "note": "由直升機掛載",
+    "src": "T26"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "野貓直升機或灰背隼直升機",
+    "note": "機庫可容 2 架",
+    "src": "T26"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MT30 燃氣渦輪",
+    "note": "×1",
+    "src": "T26"
+   },
+   {
+    "name": "MTU 20V 4000 M53B 柴油發電機",
+    "note": "×4",
+    "src": "T26"
+   },
+   {
+    "name": "電動機",
+    "note": "×2",
+    "src": "T26"
+   }
+  ]
+ }
 }

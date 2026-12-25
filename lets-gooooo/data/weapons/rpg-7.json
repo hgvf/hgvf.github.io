@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "rpg-7",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "infantry",
  "role": "rocket",
@@ -169,5 +169,49 @@
    "url": "https://en.wikipedia.org/wiki/Valley_of_Tears"
   }
  },
- "variants_note": "年份未查到的型號：RPG-7V2（現行生產型）、RPG-7D3（傘兵用可拆型）、69 式（中國）（中國仿製型）。"
+ "variants_note": "年份未查到的型號：RPG-7V2（現行生產型）、RPG-7D3（傘兵用可拆型）、69 式（中國）（中國仿製型）。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "PG-7V 高爆反裝甲彈",
+    "note": "85 mm",
+    "src": "A"
+   },
+   {
+    "name": "PG-7VR 縱列彈頭",
+    "src": "A"
+   },
+   {
+    "name": "TBG-7V 溫壓彈",
+    "src": "A"
+   },
+   {
+    "name": "OG-7V 殺傷彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "PGO-7 光學瞄準鏡",
+    "note": "2.7 倍",
+    "src": "A"
+   },
+   {
+    "name": "1PN51／1PN58 夜視鏡",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "肩射，40 mm 發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   }
+  ]
+ }
 }

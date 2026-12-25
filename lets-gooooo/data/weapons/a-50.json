@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "a-50",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "aew",
@@ -293,6 +293,54 @@
    "type": "維基",
    "title": "Wikipedia：Operation Spiderweb",
    "url": "https://en.wikipedia.org/wiki/Operation_Spiderweb"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：А-50",
+   "url": "https://ru.wikipedia.org/wiki/А-50"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Liana 搜索雷達",
+    "note": "雷達罩直徑 9 m",
+    "src": "A"
+   }
+  ],
+  "mission": [
+   {
+    "name": "背部旋轉雷達罩",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "機載防禦系統",
+    "note": "主動與被動電子反制",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "紅外線干擾投放系統",
+    "note": "機載防禦系統的一部分",
+    "src": "WRU"
+   }
+  ],
+  "engine": [
+   {
+    "name": "D-30KP 渦扇發動機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "目標資料傳輸鏈",
+    "note": "引導戰鬥機",
+    "src": "A"
+   }
+  ]
  }
 }

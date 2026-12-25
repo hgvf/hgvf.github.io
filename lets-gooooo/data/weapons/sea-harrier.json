@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-harrier",
- "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -240,18 +240,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "hms-hermes",
-   "note": "1982 年載機",
-   "src": "L_hms-hermes"
-  },
-  {
-   "id": "hms-invincible",
-   "note": "1982 年載機",
-   "src": "L_hms-invincible"
-  }
- ],
  "usage": [
   {
    "text": "航艦戰鬥空中巡邏，AIM-9L 與 30 mm 機砲",
@@ -386,21 +374,112 @@
   }
  ],
  "units_asof": "2026-12",
- "loadout": [
-  {
-   "id": "aim-9l",
-   "note": "每機 2–4 枚",
-   "src": "AIM9"
+ "equip": {
+  "radar": [
+   {
+    "id": "blue-fox",
+    "note": "機鼻，FA2 換藍雌狐",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "none": "沒有",
+   "src": "FSH"
   },
-  {
-   "id": "blue-fox",
-   "note": "機鼻",
-   "src": "A"
-  },
-  {
-   "id": "aden-30mm",
-   "note": "機腹莢艙 ×2",
-   "src": "B"
-  }
- ]
+  "ew": [
+   {
+    "name": "Sky Guardian 200 雷達警告接收機",
+    "note": "FA2",
+    "src": "FSH"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-40 干擾絲與熱焰彈投放器",
+    "note": "×2",
+    "src": "FSH"
+   }
+  ],
+  "gun": [
+   {
+    "id": "aden-30mm",
+    "note": "機腹莢艙 ×2，各 130 發",
+    "src": "B"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9l",
+    "note": "每機 2–4 枚",
+    "src": "AIM9"
+   },
+   {
+    "id": "aim-120",
+    "note": "FA2",
+    "src": "FSH"
+   },
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "印度機",
+    "src": "FSH"
+   }
+  ],
+  "strike": [
+   {
+    "name": "海鷹反艦飛彈",
+    "src": "FSH"
+   },
+   {
+    "name": "ALARM 反輻射飛彈",
+    "src": "FSH"
+   },
+   {
+    "name": "瑪特爾反輻射飛彈",
+    "src": "FSH"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "無導引炸彈",
+    "src": "FSH"
+   },
+   {
+    "name": "集束炸彈",
+    "src": "FSH"
+   },
+   {
+    "name": "WE.177A 核彈",
+    "src": "FSH"
+   },
+   {
+    "name": "SNEB 68 mm 火箭",
+    "note": "18 管莢艙 ×4",
+    "src": "FSH"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "×2",
+    "src": "FSH"
+   },
+   {
+    "name": "偵察莢艙",
+    "src": "FSH"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Pegasus 向量推力渦扇發動機",
+    "note": "Mk 104 ×1",
+    "src": "PEG"
+   }
+  ],
+  "comms": [
+   {
+    "name": "AN/APX-100 敵我識別器",
+    "src": "FSH"
+   }
+  ]
+ }
 }

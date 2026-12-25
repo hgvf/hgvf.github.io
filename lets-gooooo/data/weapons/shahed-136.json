@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "shahed-136",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -233,5 +233,46 @@
   "geran-2",
   "見證者",
   "天竺葵"
- ]
+ ],
+ "equip": {
+  "sensor": {
+   "none": "基本型沒有，部分俄製版加攝影機",
+   "src": "WP"
+  },
+  "seeker": [
+   {
+    "name": "衛星定位與慣性導引",
+    "note": "俄製版加抗干擾天線",
+    "src": "WP"
+   }
+  ],
+  "payload": [
+   {
+    "name": "高爆戰鬥部",
+    "note": "約 30–50 kg，後期 90 kg",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "卡車五聯裝發射架",
+    "note": "固體助推器推出",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MD-550 活塞發動機",
+    "note": "仿 Limbach L550E",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "4G 數據機",
+    "note": "2023 年底起在殘骸中發現",
+    "src": "WP"
+   }
+  ]
+ }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm2er",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -128,13 +128,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "",
-   "src": "NS"
-  }
- ],
  "usage": [
   {
    "text": "由神盾艦的 Mk 41 發射，對付遠距離飛機與飛彈",
@@ -228,5 +221,58 @@
   }
  },
  "variants_note": "本頁只列 RIM-156A（Block IV）",
- "combat_note": "查到的來源沒有寫這一型的實戰紀錄"
+ "combat_note": "查到的來源沒有寫這一型的實戰紀錄",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "S67"
+   },
+   {
+    "name": "半主動雷達尋標器",
+    "note": "末端",
+    "src": "S67"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 72 固體助推器",
+    "src": "D156"
+   },
+   {
+    "name": "Mk 104 雙推力主發動機",
+    "src": "D156"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 125 爆破破片彈頭",
+    "src": "D156"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達近炸與觸發引信",
+    "src": "S67"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "D156"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "src": "S67"
+   },
+   {
+    "name": "新威脅升級（NTU）系統",
+    "note": "小獵犬艦",
+    "src": "S67"
+   }
+  ]
+ }
 }

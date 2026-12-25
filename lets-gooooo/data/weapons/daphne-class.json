@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "daphne-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -574,5 +574,83 @@
    "title": "Wikipedia：PNS Hangor (S131)",
    "url": "https://en.wikipedia.org/wiki/PNS_Hangor_(S131)"
   }
+ },
+ "equip": {
+  "cms": [
+   {
+    "name": "DLT D3 魚雷射控系統",
+    "note": "現代化後",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "DRUA 31 雷達",
+    "src": "A"
+   },
+   {
+    "name": "Calypso II 雷達",
+    "src": "B"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "DUUA 2B 主動聲納",
+    "src": "A"
+   },
+   {
+    "name": "DSUV 2 被動聲納",
+    "src": "A"
+   },
+   {
+    "name": "DUUX 2 水聲測距儀",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ARUR 10B 雷達警示接收器",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Daphné-class submarine",
+    "日文維基百科：ダフネ級潜水艦",
+    "德文維基百科：Daphné-Klasse",
+    "俄文維基百科：Подводные лодки типа «Дафне»",
+    "法文維基百科：Classe Daphné"
+   ]
+  },
+  "tube": [
+   {
+    "name": "550 mm 魚雷管",
+    "note": "×12（艦艏 8、艦艉 4）",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "550 mm 重型魚雷",
+    "note": "12 枚，沒有備用彈",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴電推進",
+    "note": "雙軸，持續 1,000 shp",
+    "src": "A"
+   }
+  ]
  }
 }

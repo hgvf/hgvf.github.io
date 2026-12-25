@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hf3",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "supersonic",
@@ -120,7 +120,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [],
  "usage": [
   {
    "text": "艦載與車載；巡航 125–250 m，最高約 Mach 3.5；末段貼海並高 G 隨機蛇行",
@@ -236,5 +235,67 @@
    "url": "https://zh.wikipedia.org/wiki/雄風三型反艦飛彈"
   }
  },
- "variants_note": "另有增程型，條目沒有完整數據"
+ "variants_note": "另有增程型，條目沒有完整數據",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WF"
+   },
+   {
+    "name": "X 波段主動雷達尋標器",
+    "note": "末端",
+    "src": "WF"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料衝壓發動機",
+    "src": "WF"
+   },
+   {
+    "name": "固體助推器",
+    "note": "主助推器與 2 具側助推器",
+    "src": "WF"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "自鍛破片彈頭",
+    "note": "225 公斤",
+    "src": "WF"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "智慧引信",
+    "src": "WF"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "WF"
+   },
+   {
+    "name": "陸上陣地與發射車",
+    "src": "ZF"
+   }
+  ],
+  "platform": [
+   {
+    "name": "錦江級巡邏艦",
+    "src": "ZF"
+   },
+   {
+    "name": "沱江級巡邏艦",
+    "src": "ZF"
+   },
+   {
+    "name": "安平級巡防救難艦",
+    "src": "ZF"
+   }
+  ]
+ }
 }

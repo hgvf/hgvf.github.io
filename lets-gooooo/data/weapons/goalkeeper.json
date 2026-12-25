@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "goalkeeper",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -92,13 +92,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "sejong",
-   "note": "Batch I",
-   "src": "WJ"
-  }
- ],
  "usage": [
   {
    "text": "接戰 350 m 到 1,500–2,000 m；對 Mach 2 貼海飛彈從偵測到擊毀約 5.5 秒",
@@ -133,5 +126,44 @@
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
   }
  },
- "variants_note": "條目沒有列出分型；近年有升級案"
+ "variants_note": "條目沒有列出分型；近年有升級案",
+ "equip": {
+  "gun": [
+   {
+    "name": "GAU-8/A 30 mm 七管轉管砲",
+    "src": "WG"
+   }
+  ],
+  "radar": [
+   {
+    "name": "I 波段搜索雷達",
+    "src": "WG"
+   },
+   {
+    "name": "I／K 波段追蹤雷達",
+    "src": "WG"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光電追蹤系統",
+    "note": "升級後，彩色與紅外線攝影機",
+    "src": "WG"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "MPDS 脫殼穿甲彈",
+    "src": "WG"
+   },
+   {
+    "name": "HEI 高爆燃燒彈",
+    "src": "WG"
+   },
+   {
+    "name": "FMPDS 易碎脫殼穿甲彈",
+    "src": "WG"
+   }
+  ]
+ }
 }

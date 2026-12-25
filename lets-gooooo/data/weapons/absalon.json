@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "absalon",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -208,5 +208,141 @@
  "count": 2,
  "count_src": "AC",
  "variants_note": "沒有分批；2020 年雷達換為 Scanter 6002",
- "combat_note": "各艦條目有反海盜任務，沒有交戰列入本欄"
+ "combat_note": "各艦條目有反海盜任務，沒有交戰列入本欄",
+ "equip": {
+  "cms": [
+   {
+    "name": "Terma C-Flex 戰鬥系統",
+    "src": "AC"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SMART-S Mk 2 三維雷達",
+    "src": "AC"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Scanter 6002 對海搜索雷達",
+    "src": "AS"
+   },
+   {
+    "name": "FR-2135 導航雷達",
+    "note": "×2",
+    "src": "AC"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "CEROS 200 Mk 3 射控雷達與光電",
+    "note": "×4",
+    "src": "AC"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "ASO 94-01 艦體聲納",
+    "src": "AC"
+   },
+   {
+    "name": "ACTAS 拖曳陣列聲納",
+    "note": "2025 年簽約",
+    "src": "AC"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ES-3701 電子支援系統",
+    "src": "AC"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "DL-12T 誘餌發射器",
+    "note": "12 管",
+    "src": "AC"
+   },
+   {
+    "name": "DL-6T 誘餌發射器",
+    "note": "6 管 ×2",
+    "src": "AC"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 56 垂直發射系統",
+    "note": "StanFlex 模組，最多 3 組",
+    "src": "AC"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉，每組 8 枚",
+    "src": "AC"
+   }
+  ],
+  "sam": [
+   {
+    "id": "essm",
+    "note": "最多 36 枚",
+    "src": "AC"
+   },
+   {
+    "name": "刺針點防禦飛彈",
+    "note": "×4",
+    "src": "AS"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "最多 16 枚",
+    "src": "AC"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 4 ×1",
+    "src": "AC"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "千禧 35 mm 近迫砲",
+    "note": "×2",
+    "src": "AC"
+   },
+   {
+    "name": "12.7 mm 重機槍",
+    "note": "×7",
+    "src": "AS"
+   }
+  ],
+  "asw": [
+   {
+    "name": "雙聯裝魚雷發射管",
+    "note": "×2",
+    "src": "AC"
+   },
+   {
+    "name": "MU90 輕型魚雷",
+    "src": "AC"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "mh60r",
+    "note": "或 EH-101，機庫可容 2 架",
+    "src": "AC"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MTU 20V 8000 M70 柴油機",
+    "note": "×2",
+    "src": "AC"
+   }
+  ]
+ }
 }

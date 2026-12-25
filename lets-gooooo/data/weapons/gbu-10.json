@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "gbu-10",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "bomb",
  "role": "guided",
@@ -11,7 +11,7 @@
   "zh": "GBU-10 寶石路 II 雷射導引炸彈",
   "en": "GBU-10 Paveway II"
  },
- "year": null,
+ "year": 1976,
  "maker": "美國（廠商待查）",
  "countries": [
   "US",
@@ -140,18 +140,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "f-111",
-   "note": "利比亞行動使用",
-   "src": "B"
-  },
-  {
-   "id": "f-15e",
-   "note": "可掛載",
-   "src": "A"
-  }
- ],
  "aliases": [
   "paveway",
   "寶石路",
@@ -172,6 +160,44 @@
    "type": "雜誌",
    "title": "Air & Space Forces Magazine：El Dorado Canyon",
    "url": "https://www.airandspaceforces.com/article/0399canyon/"
+  },
+  "DSFMU": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：FMU 引信編號表",
+   "url": "https://www.designation-systems.net/usmilav/asetds/u-f.html"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷射尋標器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "mk-84",
+    "note": "2,000 磅",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-81/B 彈頭／彈尾引信",
+    "src": "DSFMU"
+   },
+   {
+    "name": "FMU-139/B 電子多模式引信",
+    "note": "觸發、近炸或延遲",
+    "src": "DSFMU"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機瞄準莢艙",
+    "note": "雷射標定",
+    "src": "A"
+   }
+  ]
  }
 }

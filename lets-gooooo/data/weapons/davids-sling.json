@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "davids-sling",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "bmd",
@@ -207,6 +207,83 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ダビデスリング (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/ダビデスリング_(ミサイル)"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：David’s Sling",
+   "url": "https://de.wikipedia.org/wiki/David’s_Sling"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "Stunner 攔截彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "12 聯裝垂直發射架",
+    "note": "裝在半拖車上，成 90 度豎起發射",
+    "src": "WDE"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "EL/M-2084 相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "EL/M-2084 相位陣列雷達",
+    "note": "同一部",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：David's Sling",
+    "日文維基百科：ダビデスリング (ミサイル)",
+    "德文維基百科：David’s Sling",
+    "俄文維基百科：Праща Давида",
+    "法文維基百科：Fronde de David"
+   ]
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "獨立攔截管理中心",
+    "note": "與後方司令部指管系統連線",
+    "src": "WJA"
+   },
+   {
+    "name": "Golden Almond 作戰管理系統",
+    "note": "連級射控站",
+    "src": "WDE"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "半拖車與卡車",
+    "src": "WDE"
+   }
+  ],
+  "support": [
+   {
+    "name": "發電機組",
+    "note": "隨發射拖車",
+    "src": "WDE"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "s-2-tracker",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -279,6 +279,142 @@
    "type": "維基",
    "title": "Wikipedia：Soviet submarine B-59",
    "url": "https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAAR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AAA to AN/ADW 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-aa2ad.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APS-38 搜索雷達",
+    "note": "可收放雷達罩",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "7,000 萬燭光探照燈",
+    "src": "A"
+   }
+  ],
+  "mission": [
+   {
+    "name": "ASQ-8 磁異探測器",
+    "src": "A"
+   },
+   {
+    "name": "聲納浮標",
+    "note": "早期 16 枚，S-2E／G 32 枚",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "APR-9 雷達截收接收機",
+    "src": "DSAPR"
+   },
+   {
+    "name": "ALD-2 測向機",
+    "note": "電子支援莢艙",
+    "src": "DSALE"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-18 干擾絲與熱焰彈莢艙",
+    "note": "S-2D",
+    "src": "DSALE"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "水雷",
+    "src": "A"
+   },
+   {
+    "name": "無導引火箭",
+    "note": "翼下 6 處掛架",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk46",
+    "note": "彈艙 ×2",
+    "src": "A"
+   },
+   {
+    "name": "Mk 44 輕型魚雷",
+    "src": "A"
+   },
+   {
+    "name": "Mk 34／41／43 魚雷",
+    "src": "A"
+   },
+   {
+    "name": "Mk 54 深水炸彈",
+    "src": "A"
+   },
+   {
+    "name": "核深水炸彈",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "pod": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "R-1820-82WA 活塞發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-52 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-38 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-94 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "AKT-19 反潛資料鏈",
+    "src": "DSAAR"
+   }
+  ]
  }
 }

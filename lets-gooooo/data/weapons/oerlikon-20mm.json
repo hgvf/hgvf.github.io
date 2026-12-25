@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "oerlikon-20mm",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -137,28 +137,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "type42",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "auk-class",
-   "note": "8 門",
-   "src": "A"
-  },
-  {
-   "id": "pc-461-class",
-   "note": "3–5 門",
-   "src": "A"
-  },
-  {
-   "id": "rothesay-class",
-   "note": "2 門",
-   "src": "D"
-  }
- ],
  "aliases": [
   "oerlikon",
   "厄利孔",
@@ -186,5 +164,35 @@
    "title": "Wikipedia：Rothesay-class frigate",
    "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "厄利孔 20 mm 機砲",
+    "note": "×1，另有雙聯與四聯",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "環珠式瞄準具",
+    "note": "最簡單的型式",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "20×110 mm 高爆彈",
+    "src": "A"
+   },
+   {
+    "name": "20×110 mm 曳光彈",
+    "src": "A"
+   }
+  ]
  }
 }

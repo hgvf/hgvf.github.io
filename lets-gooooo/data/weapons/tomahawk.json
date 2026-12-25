@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "tomahawk",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -135,30 +135,6 @@
    "year": 2021,
    "note": "Va 反艦、Vb 新彈頭",
    "src": "NT"
-  }
- ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "",
-   "src": "N"
-  },
-  {
-   "id": "los-angeles-class",
-   "note": "垂直發射或魚雷管發射",
-   "src": "A"
-  },
-  {
-   "id": "ohio-class",
-   "note": "SSGN 最多 154 枚",
-   "src": "B"
-  }
- ],
- "fired_by": [
-  {
-   "id": "mk41",
-   "note": "",
-   "src": "NV"
   }
  ],
  "usage": [
@@ -370,5 +346,81 @@
    "title": "Wikipedia：Ohio-class submarine",
    "url": "https://en.wikipedia.org/wiki/Ohio-class_submarine"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "GPS、慣性、地形比對與數位影像比對",
+    "src": "WTH"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "反艦型",
+    "src": "WTH"
+   }
+  ],
+  "motor": [
+   {
+    "name": "F107-WR-402 渦扇發動機",
+    "src": "WTH"
+   },
+   {
+    "name": "Williams F415 渦扇發動機",
+    "note": "Block IV 起",
+    "src": "NT"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "WTH"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-36/B 爆破破片彈頭",
+    "note": "690 磅",
+    "src": "WTH"
+   },
+   {
+    "name": "BLU-97/B 子彈藥",
+    "note": "166 枚，D 型",
+    "src": "WTH"
+   },
+   {
+    "name": "W80 核彈頭",
+    "note": "已退役",
+    "src": "WTH"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-148 引信",
+    "note": "Block III 起",
+    "src": "WTH"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "NV"
+   },
+   {
+    "name": "533 mm 魚雷管",
+    "src": "WTH"
+   },
+   {
+    "name": "潛艦垂直發射管",
+    "src": "WTH"
+   }
+  ],
+  "platform": [
+   {
+    "name": "維吉尼亞級潛艦",
+    "src": "WTH"
+   },
+   {
+    "name": "Typhon 陸基發射系統",
+    "src": "WTH"
+   }
+  ]
  }
 }

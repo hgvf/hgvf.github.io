@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-14",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -339,6 +339,11 @@
    "type": "維基",
    "title": "Wikipedia：Grumman F-14 Tomcat",
    "url": "https://en.wikipedia.org/wiki/Grumman_F-14_Tomcat"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
   }
  },
  "aliases": [
@@ -346,5 +351,115 @@
   "雄貓"
  ],
  "count": 712,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-71 雷達",
+    "note": "A／B 型為 AWG-9",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAS-42 紅外線搜索追蹤",
+    "src": "WP"
+   },
+   {
+    "name": "TCS 電視瞄準系統",
+    "src": "WP"
+   },
+   {
+    "name": "AAQ-14 藍盾瞄準莢艙",
+    "note": "後期",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-67 雷達警告接收機",
+    "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-29 與 ALE-39 干擾絲與熱焰彈投放器",
+    "src": "DSALE"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "675 發",
+    "src": "WP"
+   }
+  ],
+  "aam": [
+   {
+    "name": "AIM-54 鳳凰飛彈",
+    "note": "最多 6 枚",
+    "src": "WP"
+   },
+   {
+    "id": "aim-7",
+    "src": "WP"
+   },
+   {
+    "id": "aim-9l",
+    "src": "WP"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "Mk 80 系列",
+    "src": "WP"
+   },
+   {
+    "id": "mk-84",
+    "src": "WP"
+   },
+   {
+    "name": "寶石路系列導引炸彈",
+    "src": "WP"
+   },
+   {
+    "name": "JDAM 導引炸彈",
+    "src": "WP"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "src": "WP"
+   }
+  ],
+  "pod": [
+   {
+    "name": "TARPS 偵察莢艙",
+    "src": "WP"
+   },
+   {
+    "name": "副油箱",
+    "note": "267 加侖 ×2",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F110-GE-400 後燃渦扇發動機",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link 16 資料鏈",
+    "note": "D 型",
+    "src": "WP"
+   }
+  ]
+ }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk75",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-medium",
@@ -111,27 +111,6 @@
    "src": "W76"
   }
  ],
- "mounted_on": [
-  {
-   "id": "perry",
-   "note": "",
-   "src": "L_perry"
-  },
-  {
-   "id": "saar3-class",
-   "src": "P_SAAR3CLASS"
-  },
-  {
-   "id": "pohang-class",
-   "note": "1–2 門",
-   "src": "A"
-  },
-  {
-   "id": "kaman-class",
-   "note": "艦艏 76 mm 砲",
-   "src": "B"
-  }
- ],
  "usage": [
   {
    "text": "對海與對空兩用，小型艦艇主砲",
@@ -171,5 +150,42 @@
    "url": "https://en.wikipedia.org/wiki/La_Combattante_II_type_fast_attack_craft"
   }
  },
- "combat_note": "所讀來源沒有整理美國 Mk 75 的實戰紀錄"
+ "combat_note": "所讀來源沒有整理美國 Mk 75 的實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "76 mm 高爆彈與防空彈",
+    "note": "彈重 6.3 公斤",
+    "src": "W76"
+   }
+  ],
+  "fc": [
+   {
+    "name": "RTN-10X Orion 射控雷達",
+    "note": "早期",
+    "src": "W76"
+   },
+   {
+    "name": "RTN-30X 射控雷達",
+    "note": "1980 年代起",
+    "src": "W76"
+   },
+   {
+    "name": "Mk 92 射控系統",
+    "note": "派里級",
+    "src": "L_perry"
+   }
+  ],
+  "mount": [
+   {
+    "name": "Mk 75 單管砲塔",
+    "note": "待射彈 80 發",
+    "src": "W76"
+   },
+   {
+    "name": "超射速型（Super Rapid）",
+    "src": "W76"
+   }
+  ]
+ }
 }

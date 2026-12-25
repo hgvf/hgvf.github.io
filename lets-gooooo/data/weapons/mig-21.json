@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mig-21",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -327,23 +327,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "k-13",
-   "note": "每機 2 枚",
-   "src": "A"
-  },
-  {
-   "id": "r-73",
-   "note": "印度升級型使用",
-   "src": "C"
-  },
-  {
-   "id": "r-77",
-   "note": "印度升級型可掛",
-   "src": "D"
-  }
- ],
  "units": [
   {
    "name": "Libyan Air Force",
@@ -408,6 +391,125 @@
    "type": "維基",
    "title": "Wikipedia：R-77",
    "url": "https://en.wikipedia.org/wiki/R-77"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-21",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-21"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：MiG-21 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/MiG-21_(航空機)"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "RP-21 截擊雷達",
+    "note": "MiG-21PF 起",
+    "src": "WRU"
+   },
+   {
+    "name": "SRD-5 測距雷達",
+    "note": "早期型",
+    "src": "WRU"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASP-5N 光學瞄準具",
+    "src": "WRU"
+   },
+   {
+    "name": "ASP-PF-21 光學瞄準具",
+    "src": "WRU"
+   },
+   {
+    "name": "SIV-52 紅外線瞄準具",
+    "src": "WRU"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Sirena-3M 雷達警告接收機",
+    "note": "早期為 Sirena-2",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲與熱焰彈投放器",
+    "note": "MiG-21-93 與 LanceR 改良型",
+    "src": "WJA"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-23L 23 mm 機砲",
+    "note": "200 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "k-13",
+    "note": "每機 2 枚",
+    "src": "A"
+   },
+   {
+    "id": "r-73",
+    "note": "升級型可掛",
+    "src": "WRU"
+   },
+   {
+    "id": "r-77",
+    "note": "印度升級型可掛",
+    "src": "D"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "500 kg 炸彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "S-24 火箭",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "機腹掛點",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "R-25-300 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-802V VHF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "src": "WRU"
+   },
+   {
+    "name": "SRZO-2 敵我識別器",
+    "src": "WRU"
+   }
+  ]
  }
 }

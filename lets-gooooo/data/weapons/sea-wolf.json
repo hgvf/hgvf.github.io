@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-wolf",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -123,13 +123,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "type22",
-   "note": "GWS-25 × 2",
-   "src": "F22"
-  }
- ],
  "usage": [
   {
    "text": "全自動點防禦，專對付貼海與高角度反艦飛彈；試射曾攔下 4.5 吋砲彈",
@@ -219,5 +212,61 @@
  "todo": [
   "速度有 Mach 2 與 Mach 3 兩種說法"
  ],
- "variants_note": "GWS-25 六聯裝旋轉發射架；GWS-26 垂直發射；另有四聯裝輕量型"
+ "variants_note": "GWS-25 六聯裝旋轉發射架；GWS-26 垂直發射；另有四聯裝輕量型",
+ "equip": {
+  "seeker": [
+   {
+    "name": "自動指令視線導引",
+    "src": "FSW"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Blackcap 固體火箭",
+    "src": "FSW"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "14 公斤",
+    "src": "FSW"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與近炸引信",
+    "src": "FSW"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "六聯裝旋轉發射架",
+    "src": "FSW"
+   },
+   {
+    "name": "垂直發射器",
+    "note": "後期型",
+    "src": "FSW"
+   }
+  ],
+  "platform": [
+   {
+    "name": "23 型巡防艦",
+    "note": "垂直發射型",
+    "src": "FSW"
+   }
+  ],
+  "fc": [
+   {
+    "name": "910 型射控雷達",
+    "src": "FSW"
+   },
+   {
+    "name": "911 型射控雷達",
+    "note": "後期",
+    "src": "FSW"
+   }
+  ]
+ }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "blackwood-class",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -186,18 +186,6 @@
    "who": "印度庫克里號",
    "result": "遭潛艦漢果號以歸向魚雷擊沉，194 人死亡",
    "src": "B"
-  }
- ],
- "loadout": [
-  {
-   "id": "limbo",
-   "note": "2 座",
-   "src": "A"
-  },
-  {
-   "id": "bofors-40mm",
-   "note": "3 門",
-   "src": "C"
   }
  ],
  "ships": [
@@ -420,5 +408,108 @@
    "title": "Wikipedia：Bofors 40 mm L/60 gun",
    "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
   }
+ },
+ "equip": {
+  "cms": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "radar_air": {
+   "none": "沒有，只裝導航雷達",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "974 型導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sonar": [
+   {
+    "name": "174 型搜索聲納",
+    "src": "A"
+   },
+   {
+    "name": "162 型目標識別聲納",
+    "src": "A"
+   },
+   {
+    "name": "170 型瞄準聲納",
+    "src": "A"
+   }
+  ],
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Blackwood-class frigate",
+    "日文維基百科：14型フリゲート",
+    "英文維基百科：INS Khukri (F149)",
+    "英文維基百科：Bofors 40 mm L/60 gun"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Blackwood-class frigate",
+    "日文維基百科：14型フリゲート",
+    "英文維基百科：INS Khukri (F149)",
+    "英文維基百科：Bofors 40 mm L/60 gun"
+   ]
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "id": "bofors-40mm",
+    "note": "3 門",
+    "src": "A"
+   }
+  ],
+  "ciws": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "asw": [
+   {
+    "id": "limbo",
+    "note": "2 座",
+    "src": "A"
+   },
+   {
+    "name": "21 吋雙聯反潛魚雷管",
+    "note": "×2，只有 4 艘，後拆除",
+    "src": "A"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "蒸汽渦輪",
+    "note": "鍋爐 ×2、渦輪 ×1，單軸",
+    "src": "A"
+   },
+   {
+    "name": "Olympus 與 Proteus 燃氣渦輪",
+    "note": "艾克斯茅斯號 1966 年改裝",
+    "src": "A"
+   }
+  ]
  }
 }

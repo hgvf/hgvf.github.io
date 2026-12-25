@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-209",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -244,18 +244,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "sst-4",
-   "note": "阿根廷使用",
-   "src": "B"
-  },
-  {
-   "id": "mk37",
-   "note": "阿根廷使用",
-   "src": "B"
-  }
- ],
  "ships": [
   {
    "name": "ARA Salta",
@@ -303,5 +291,92 @@
    "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
    "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
   }
+ },
+ "equip": {
+  "cms": [
+   {
+    "name": "Kongsberg MSI-90U Mk 2 戰鬥系統",
+    "note": "改裝艦",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Aries-S 低截獲率雷達",
+    "note": "改裝艦",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN-525 A6 被動聲納",
+    "note": "阿根廷聖路易斯號",
+    "src": "B"
+   },
+   {
+    "name": "AN-407 A9 主動聲納",
+    "note": "阿根廷聖路易斯號",
+    "src": "B"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Pegaso 電子支援系統",
+    "note": "改裝艦",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Type 209 submarine",
+    "日文維基百科：209型潜水艦",
+    "德文維基百科：Klasse 209",
+    "俄文維基百科：Подводные лодки типа 209",
+    "法文維基百科：Type 209"
+   ]
+  },
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "sst-4",
+    "note": "阿根廷使用",
+    "src": "B"
+   },
+   {
+    "id": "mk37",
+    "note": "阿根廷使用",
+    "src": "B"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "UGM-84，選配",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "推進電動機",
+    "note": "單軸，5,000–6,100 shp",
+    "src": "A"
+   }
+  ]
  }
 }

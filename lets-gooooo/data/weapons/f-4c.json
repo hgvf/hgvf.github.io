@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-4c",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -332,18 +332,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-7",
-   "note": "機腹半埋 4 枚",
-   "src": "A"
-  },
-  {
-   "id": "aim-9b",
-   "note": "翼下 4 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Hellenic Air Force · 338 Sqn",
@@ -423,6 +411,183 @@
    "type": "維基",
    "title": "Wikipedia：Operation Bolo",
    "url": "https://en.wikipedia.org/wiki/Operation_Bolo"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSASQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ASQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-asq.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-100 雷達",
+    "note": "C 型",
+    "src": "B"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASQ-153 鋪路長釘瞄準莢艙",
+    "note": "後期型",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "APR-25／26 雷達警告接收機",
+    "src": "DSAPR"
+   },
+   {
+    "name": "APR-36／37 雷達警告接收機",
+    "src": "DSAPR"
+   },
+   {
+    "name": "ALQ-71／87 干擾莢艙",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-101／119 干擾莢艙",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-40 干擾絲投放器",
+    "src": "DSALE"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "C 型沒有內建，E 型起才有 640 發",
+    "src": "A"
+   },
+   {
+    "name": "機砲莢艙",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-7",
+    "note": "機腹半埋 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-9b",
+    "note": "翼下 4 枚",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-45",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "id": "agm-65",
+    "note": "後期型 ×6",
+    "src": "A"
+   },
+   {
+    "id": "agm-78",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "id": "agm-88",
+    "note": "後期型",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "×18",
+    "src": "A"
+   },
+   {
+    "id": "mk-84",
+    "note": "×5",
+    "src": "A"
+   },
+   {
+    "id": "gbu-10",
+    "note": "後期型 ×5",
+    "src": "A"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "note": "×12",
+    "src": "A"
+   },
+   {
+    "name": "AGM-62 白星眼電視導引炸彈",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "B28／B43／B57／B61 核彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "A"
+   },
+   {
+    "name": "偵察與干擾莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J79 後燃渦噴發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-105 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ASQ-19 整合通信導航系統",
+    "src": "DSASQ"
+   },
+   {
+    "name": "APX-76 敵我識別詢答機",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

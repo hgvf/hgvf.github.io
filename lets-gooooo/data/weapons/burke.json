@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "burke",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -1758,5 +1758,203 @@
   }
  ],
  "ships_asof": "2026-12",
- "ships_note": "所屬部隊只填來源明載現編的艦；空白代表沒查到，不代表沒有編入。編制會隨部署調整。"
+ "ships_note": "所屬部隊只填來源明載現編的艦；空白代表沒查到，不代表沒有編入。編制會隨部署調整。",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "美國海軍主力",
+    "src": "W"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1D / D(V)，Flight I–IIA",
+    "src": "W"
+   },
+   {
+    "id": "spy6",
+    "note": "(V)1，Flight III",
+    "src": "W"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-67 對海搜索雷達",
+    "note": "(V)3／(V)5",
+    "src": "W"
+   },
+   {
+    "name": "SPQ-9B 低空搜索雷達",
+    "note": "部分艦與 Flight III",
+    "src": "W"
+   },
+   {
+    "name": "SPS-73(V)12 導航雷達",
+    "src": "W"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-62 照射雷達",
+    "note": "×3",
+    "src": "W"
+   },
+   {
+    "name": "Mk 46 或 Mk 20 光電指揮儀",
+    "src": "W"
+   }
+  ],
+  "sonar": [
+   {
+    "id": "sqs53",
+    "note": "SQS-53C",
+    "src": "W"
+   },
+   {
+    "id": "towed",
+    "note": "SQR-19 → TB-37U",
+    "src": "W"
+   },
+   {
+    "name": "SQQ-28 直升機聲納處理系統",
+    "src": "W"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "note": "(V)2/(V)3 → (V)7",
+    "src": "W"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "SLQ-25 Nixie 拖曳魚雷誘餌",
+    "src": "W"
+   },
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "W"
+   },
+   {
+    "name": "Mk 53 Nulka 主動誘餌",
+    "src": "W"
+   },
+   {
+    "name": "Mk 59 充氣誘餌",
+    "src": "W"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "90 / 96 管",
+    "src": "W"
+   },
+   {
+    "id": "mk141",
+    "note": "Flight I/II",
+    "src": "W"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "src": "W"
+   },
+   {
+    "id": "sm2er",
+    "src": "W"
+   },
+   {
+    "id": "sm3",
+    "src": "W"
+   },
+   {
+    "id": "sm6",
+    "src": "W"
+   },
+   {
+    "id": "essm",
+    "src": "W"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "src": "W"
+   },
+   {
+    "id": "harpoon",
+    "note": "Flight I/II，4 或 8 枚",
+    "src": "W"
+   },
+   {
+    "id": "nsm",
+    "note": "只有 DDG-62，8 枚",
+    "src": "W"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 1/2 → Mod 4",
+    "src": "W"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "2 座 → DDG-85 起 1 座",
+    "src": "W"
+   },
+   {
+    "name": "海拉姆近迫飛彈系統（SeaRAM）",
+    "note": "8 艘，取代艉部方陣",
+    "src": "W"
+   },
+   {
+    "name": "Mk 38 機砲",
+    "note": "25 mm ×2",
+    "src": "W"
+   },
+   {
+    "id": "m2-browning",
+    "note": "×4",
+    "src": "W"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "2 × 三聯裝",
+    "src": "W"
+   },
+   {
+    "id": "mk46",
+    "note": "6 枚",
+    "src": "W"
+   },
+   {
+    "id": "asroc",
+    "src": "W"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "mh60r",
+    "note": "× 2，Flight IIA/III",
+    "src": "W"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "× 4，雙軸",
+    "src": "W"
+   }
+  ]
+ }
 }

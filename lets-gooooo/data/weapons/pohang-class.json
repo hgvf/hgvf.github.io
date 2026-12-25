@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "pohang-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -220,28 +220,6 @@
    "who": "南韓天安號",
    "result": "艦體斷成兩截沉沒，46 人死亡；多國調查團認定遭北韓魚雷攻擊，北韓否認",
    "src": "C"
-  }
- ],
- "loadout": [
-  {
-   "id": "mk46",
-   "note": "6 枚",
-   "src": "A"
-  },
-  {
-   "id": "mk75",
-   "note": "1–2 門",
-   "src": "A"
-  },
-  {
-   "id": "lm2500",
-   "note": "1 具",
-   "src": "A"
-  },
-  {
-   "id": "harpoon",
-   "note": "部分艦 4 枚",
-   "src": "A"
   }
  ],
  "ships": [
@@ -554,6 +532,175 @@
    "type": "維基",
    "title": "Wikipedia：Sinking of ROKS Cheonan",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_ROKS_Cheonan"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：浦項級コルベット",
+   "url": "https://ja.wikipedia.org/wiki/浦項級コルベット"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "S-1810 對空對海搜索雷達",
+    "note": "後期批次",
+    "src": "WJA"
+   },
+   {
+    "name": "WM-28 低空警戒與射控雷達",
+    "note": "前期批次",
+    "src": "WJA"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-64 對海搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "SPS-300K 對海搜索雷達",
+    "note": "IV–VI 批，2014 年後",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "WM28 射控雷達",
+    "note": "II–III 批",
+    "src": "A"
+   },
+   {
+    "name": "S1810 射控雷達",
+    "note": "IV–VI 批",
+    "src": "A"
+   },
+   {
+    "name": "ST1802 射控雷達",
+    "note": "V–VI 批",
+    "src": "A"
+   },
+   {
+    "name": "LIOD 光電指揮儀",
+    "note": "II–III 批",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "EDO 786 艦體聲納",
+    "note": "II 批",
+    "src": "A"
+   },
+   {
+    "name": "SQS-58 艦體聲納",
+    "note": "III–VI 批",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ULQ-12K 電子支援系統",
+    "src": "A"
+   },
+   {
+    "name": "SLQ-201K 電子支援系統",
+    "note": "2019 年後",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "A"
+   },
+   {
+    "name": "SLQ-261K 魚雷反制系統",
+    "note": "2012 年後",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "魚叉或飛魚發射箱",
+    "note": "部分艦",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "西北風肩射防空飛彈",
+    "note": "2000 年起",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "部分艦 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "exocet",
+    "note": "MM38 ×2，II 批",
+    "src": "A"
+   },
+   {
+    "name": "海星反艦飛彈（SSM-700K）",
+    "note": "×4，V–VI 批",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "1–2 門",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "DARDO 雙聯 40 mm 近迫砲",
+    "note": "×2，III–VI 批",
+    "src": "A"
+   },
+   {
+    "name": "Emerlec 雙聯 30 mm 機砲",
+    "note": "×2，II 批",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "三聯裝 ×2",
+    "src": "A"
+   },
+   {
+    "id": "mk46",
+    "note": "6 枚",
+    "src": "A"
+   },
+   {
+    "name": "深水炸彈",
+    "note": "12 枚",
+    "src": "A"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "1 具",
+    "src": "A"
+   },
+   {
+    "name": "MTU 12V 956 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

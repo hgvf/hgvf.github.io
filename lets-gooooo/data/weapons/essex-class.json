@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "essex-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -280,6 +280,147 @@
    "type": "維基",
    "title": "Wikipedia：Soviet submarine B-59",
    "url": "https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：エセックス級航空母艦",
+   "url": "https://ja.wikipedia.org/wiki/エセックス級航空母艦"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Essex-Klasse (1942)",
+   "url": "https://de.wikipedia.org/wiki/Essex-Klasse_(1942)"
   }
+ },
+ "equip": {
+  "cms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Essex-class aircraft carrier",
+    "日文維基百科：エセックス級航空母艦",
+    "德文維基百科：Essex-Klasse (1942)",
+    "俄文維基百科：Авианосцы типа «Эссекс»",
+    "法文維基百科：Classe Essex"
+   ]
+  },
+  "radar_air": [
+   {
+    "name": "SK 對空搜索雷達",
+    "note": "完工時",
+    "src": "A"
+   },
+   {
+    "name": "SC 對空搜索雷達",
+    "note": "完工時",
+    "src": "A"
+   },
+   {
+    "name": "SM 戰機管制雷達",
+    "note": "後期艦",
+    "src": "A"
+   },
+   {
+    "name": "Mk 22 測高雷達",
+    "note": "後期艦",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SG 平面搜索雷達",
+    "note": "完工時 ×2",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 4 或 Mk 12 射控雷達",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "Mk 51 高砲指揮儀",
+    "note": "10–17 具",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN/SQS-23 艦首聲納",
+    "note": "SCB-144 反潛改裝艦",
+    "src": "WJA"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子反制天線",
+    "note": "1960 年代現代化改裝艦",
+    "src": "WDE"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Essex-class aircraft carrier",
+    "日文維基百科：エセックス級航空母艦",
+    "德文維基百科：Essex-Klasse (1942)",
+    "俄文維基百科：Авианосцы типа «Эссекс»",
+    "法文維基百科：Classe Essex"
+   ]
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "127 mm 38 倍徑艦砲",
+    "note": "完工時 ×12",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "完工時 32–72 門",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "完工時 55–76 門",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由艦載機負責",
+   "src": "A"
+  },
+  "aircraft": [
+   {
+    "id": "s-2-tracker",
+    "note": "反潛型（CVS）",
+    "src": "A"
+   },
+   {
+    "id": "sh-3",
+    "note": "反潛型（CVS）",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Westinghouse 蒸汽渦輪",
+    "note": "四軸，鍋爐 ×8",
+    "src": "A"
+   }
+  ]
  }
 }

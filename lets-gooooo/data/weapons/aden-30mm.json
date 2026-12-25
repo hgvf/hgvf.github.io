@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "aden-30mm",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "aircraft",
@@ -34,7 +34,7 @@
    "value": null,
    "searched": [
     "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN-Kanone",
+    "德文維基百科：ADEN (Kanone)",
     "日文維基百科：ADEN 機関砲"
    ]
   },
@@ -52,7 +52,7 @@
    "value": null,
    "searched": [
     "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN-Kanone",
+    "德文維基百科：ADEN (Kanone)",
     "日文維基百科：ADEN 機関砲"
    ]
   },
@@ -60,7 +60,7 @@
    "value": null,
    "searched": [
     "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN-Kanone",
+    "德文維基百科：ADEN (Kanone)",
     "日文維基百科：ADEN 機関砲"
    ]
   },
@@ -77,7 +77,7 @@
    "value": null,
    "searched": [
     "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN-Kanone",
+    "德文維基百科：ADEN (Kanone)",
     "日文維基百科：ADEN 機関砲"
    ]
   },
@@ -85,7 +85,7 @@
    "value": null,
    "searched": [
     "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN-Kanone",
+    "德文維基百科：ADEN (Kanone)",
     "日文維基百科：ADEN 機関砲"
    ]
   }
@@ -132,13 +132,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "sea-harrier",
-   "note": "機腹莢艙 ×2",
-   "src": "A"
-  }
- ],
  "aliases": [
   "aden",
   "阿登機砲"
@@ -151,13 +144,56 @@
   },
   "B": {
    "type": "維基",
-   "title": "德文維基百科：ADEN-Kanone",
-   "url": "https://de.wikipedia.org/wiki/ADEN-Kanone"
+   "title": "德文維基百科：ADEN (Kanone)",
+   "url": "https://de.wikipedia.org/wiki/ADEN_(Kanone)"
   },
   "C": {
    "type": "維基",
    "title": "日文維基百科：ADEN 機関砲",
    "url": "https://ja.wikipedia.org/wiki/ADEN_機関砲"
   }
+ },
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×113 mm 彈",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：ADEN cannon",
+    "日文維基百科：ADEN (機関砲)",
+    "德文維基百科：ADEN (Kanone)",
+    "法文維基百科：Canon ADEN de 30 mm",
+    "中文維基百科：亞丁轉輪式機炮"
+   ]
+  },
+  "mount": [
+   {
+    "name": "單砲管五膛轉膛砲",
+    "src": "A"
+   },
+   {
+    "name": "機腹砲莢艙",
+    "note": "海獵鷹",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "霍克獵人",
+    "src": "A"
+   },
+   {
+    "name": "閃電攔截機",
+    "src": "A"
+   },
+   {
+    "name": "美洲豹攻擊機",
+    "src": "A"
+   }
+  ]
  }
 }

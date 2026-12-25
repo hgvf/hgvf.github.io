@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "aim-9b",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -195,33 +195,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "f-86f",
-   "note": "每機 2 枚",
-   "src": "A"
-  },
-  {
-   "id": "f-4c",
-   "note": "每機 4 枚",
-   "src": "A"
-  },
-  {
-   "id": "a-4",
-   "note": "自衛用，非必要掛載",
-   "src": "A"
-  },
-  {
-   "id": "mirage-iii",
-   "note": "以色列機使用 AIM-9D",
-   "src": "D"
-  },
-  {
-   "id": "f-104",
-   "note": "一一三空戰使用",
-   "src": "E"
-  }
- ],
  "aliases": [
   "gar-8",
   "sidewinder",
@@ -253,6 +226,72 @@
    "type": "報導",
    "title": "戰略風格：台灣海峽迄今最後一次空戰",
    "url": "https://today.line.me/tw/v2/article/pe25gNG"
+  },
+  "WF100": {
+   "type": "維基",
+   "title": "Wikipedia：North American F-100 Super Sabre",
+   "url": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "硫化鉛紅外線尋標器",
+    "note": "未冷卻，只能從後方鎖定",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Thiokol Mk 17 固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "爆炸破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "被動紅外線近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼下發射軌",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F-105 雷公",
+    "src": "A"
+   },
+   {
+    "name": "F9F-8 美洲獅戰鬥機",
+    "note": "1956 年首批使用",
+    "src": "A"
+   },
+   {
+    "name": "FJ-3 怒火戰鬥機",
+    "note": "1956 年首批使用",
+    "src": "A"
+   },
+   {
+    "name": "F-100 超級軍刀戰鬥機",
+    "note": "第 184 架起相容",
+    "src": "WF100"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機瞄準具",
+    "note": "駕駛員聽尋標器音調判斷",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "m109a6",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "artillery",
  "role": "spg",
@@ -263,6 +263,11 @@
    "type": "智庫",
    "title": "Taiwan Security Monitor：對台軍售積壓",
    "url": "https://tsm.schar.gmu.edu/taiwan-arms-sale-backlog-may-2026-update/"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M109 (Panzerhaubitze)",
+   "url": "https://de.wikipedia.org/wiki/M109_(Panzerhaubitze)"
   }
  },
  "aliases": [
@@ -271,5 +276,66 @@
   "帕拉丁"
  ],
  "count": 950,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "ammo": [
+   {
+    "name": "155 mm 高爆、照明與煙幕彈",
+    "src": "WP"
+   },
+   {
+    "name": "火箭增程彈",
+    "note": "30 km",
+    "src": "WP"
+   },
+   {
+    "name": "M982 神劍導引砲彈",
+    "note": "40 km",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "車載自動射控系統",
+    "note": "定位定向、彈道計算、初速測量",
+    "src": "WP"
+   }
+  ],
+  "mg": [
+   {
+    "id": "m2-browning",
+    "src": "WP"
+   },
+   {
+    "id": "mk19",
+    "note": "替代",
+    "src": "WP"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "履帶底盤",
+    "note": "鋁合金裝甲，扭力桿懸吊",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Detroit Diesel 8V71T 柴油機",
+    "note": "440 hp",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "數位無線電與資料傳輸",
+    "note": "自動接收射擊命令",
+    "src": "WDE"
+   },
+   {
+    "name": "車內通話器",
+    "src": "WDE"
+   }
+  ]
+ }
 }

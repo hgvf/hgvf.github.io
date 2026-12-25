@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk8-45in",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -102,22 +102,6 @@
    "src": "V8"
   }
  ],
- "mounted_on": [
-  {
-   "id": "type42",
-   "note": "× 1",
-   "src": "F42"
-  },
-  {
-   "id": "type21",
-   "note": "× 1",
-   "src": "F21"
-  },
-  {
-   "id": "alvand-class",
-   "src": "P_ALVANDCLAS"
-  }
- ],
  "usage": [
   {
    "text": "對海與對岸射擊為主，兼防空；從關機狀態 10 秒內可開火",
@@ -159,5 +143,31 @@
    "title": "Wikipedia：Alvand-class frigate",
    "url": "https://en.wikipedia.org/wiki/Alvand-class_frigate"
   }
+ },
+ "equip": {
+  "ammo": [
+   {
+    "name": "4.5 吋高爆彈與增程彈",
+    "src": "V8"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Sea Archer 30（GSA 8）光電射控儀",
+    "src": "V8"
+   }
+  ],
+  "mount": [
+   {
+    "name": "單管自動砲塔",
+    "note": "Mod 0",
+    "src": "V8"
+   },
+   {
+    "name": "匿蹤砲塔",
+    "note": "Mod 1",
+    "src": "V8"
+   }
+  ]
  }
 }

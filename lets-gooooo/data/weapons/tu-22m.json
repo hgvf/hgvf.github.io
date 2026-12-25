@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "tu-22m",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -304,13 +304,115 @@
    "type": "維基",
    "title": "Wikipedia：Kh-47M2 Kinzhal",
    "url": "https://en.wikipedia.org/wiki/Kh-47M2_Kinzhal"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Ту-22М",
+   "url": "https://ru.wikipedia.org/wiki/Ту-22М"
   }
  },
- "loadout": [
-  {
-   "id": "kinzhal",
-   "note": "M3M 型據稱可掛",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "name": "PNA 轟炸導航雷達",
+    "src": "WRU"
+   },
+   {
+    "name": "Kripton 尾砲瞄準雷達",
+    "src": "WRU"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OPB-15 光學轟炸瞄準具",
+    "src": "WRU"
+   },
+   {
+    "name": "TP-1KM 電視瞄準具",
+    "note": "尾砲用",
+    "src": "WRU"
+   }
+  ],
+  "ew": [
+   {
+    "name": "L-229 Ural 防禦系統",
+    "note": "含 SPO-15 與 Mak",
+    "src": "WRU"
+   },
+   {
+    "name": "Siren 干擾機",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "APP-22MS 干擾絲投放器",
+    "src": "WRU"
+   },
+   {
+    "name": "ASO-2B 干擾彈投放器",
+    "note": "×2",
+    "src": "WRU"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-23 23 mm 尾砲",
+    "note": "×1，遙控砲塔",
+    "src": "A"
+   }
+  ],
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "id": "kinzhal",
+    "note": "M3M 型據稱可掛",
+    "src": "C"
+   },
+   {
+    "name": "Kh-22 反艦飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Kh-15 攻擊飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "炸彈與水雷",
+    "note": "最多 24 噸",
+    "src": "A"
+   }
+  ],
+  "pod": {
+   "none": "沒有，武器掛在彈艙與翼下",
+   "src": "WRU"
+  },
+  "engine": [
+   {
+    "name": "NK-25 後燃渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-832M VHF／UHF 無線電",
+    "note": "×2",
+    "src": "WRU"
+   },
+   {
+    "name": "R-847T HF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "R-099 編碼通信系統",
+    "src": "WRU"
+   }
+  ]
+ }
 }

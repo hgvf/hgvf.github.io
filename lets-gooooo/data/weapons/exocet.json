@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "exocet",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -116,23 +116,6 @@
    "year": 2010,
    "note": "200 km 以上",
    "src": "WX"
-  }
- ],
- "mounted_on": [
-  {
-   "id": "type22",
-   "note": "MM38 × 4",
-   "src": "F22"
-  },
-  {
-   "id": "type21",
-   "note": "MM38 × 4（多數艦）",
-   "src": "F21"
-  },
-  {
-   "id": "county-class",
-   "note": "MM38 × 4",
-   "src": "FCO"
   }
  ],
  "usage": [
@@ -291,5 +274,60 @@
    "title": "日文維基百科：エグゾセ",
    "url": "https://ja.wikipedia.org/wiki/エグゾセ"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WX"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "WX"
+   },
+   {
+    "name": "GPS",
+    "note": "Block 3",
+    "src": "WX"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "MM38",
+    "src": "WX"
+   },
+   {
+    "name": "渦輪噴射發動機",
+    "note": "MM40 Block 3",
+    "src": "WX"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "165 公斤",
+    "src": "WX"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲觸發與近炸引信",
+    "src": "ZX"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "WX"
+   },
+   {
+    "name": "岸置發射架",
+    "note": "1982 年拆艦裝拖車使用",
+    "src": "FCO"
+   }
+  ]
  }
 }

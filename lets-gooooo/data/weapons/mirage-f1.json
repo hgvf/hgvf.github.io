@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mirage-f1",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -325,13 +325,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "exocet-am39",
-   "note": "F1EQ-5 起，機腹 1 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Islamic Republic of Iran Air Force",
@@ -394,6 +387,118 @@
    "type": "維基",
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Mirage F1",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_F1"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Cyrano IV 單脈衝雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "雷射測距儀",
+    "note": "F1CT，裝在機鼻下方",
+    "src": "WFR"
+   },
+   {
+    "name": "紅外線感測器",
+    "note": "F1CR 偵察型",
+    "src": "WFR"
+   }
+  ],
+  "ew": [
+   {
+    "name": "BF 型雷達警告接收機",
+    "note": "F1C 第 79 架起",
+    "src": "WFR"
+   },
+   {
+    "name": "Sherloc 雷達警告接收機",
+    "note": "F1CT",
+    "src": "WFR"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲與熱焰彈投放器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "DEFA 553 30 mm 機砲",
+    "note": "×2，各 150 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "AIM-9 系列，翼尖 ×2",
+    "src": "A"
+   },
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "翼尖 ×2",
+    "src": "A"
+   },
+   {
+    "name": "R.530／超級 530F 空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet-am39",
+    "note": "F1EQ-5 起，機腹 1 枚",
+    "src": "A"
+   },
+   {
+    "name": "AS-30L 雷射導引飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "250 公斤無導引炸彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "偵察莢艙",
+    "src": "A"
+   },
+   {
+    "name": "副油箱",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 9K-50 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "UHF／VHF 無線電",
+    "src": "A"
+   },
+   {
+    "name": "地面資料鏈",
+    "src": "A"
+   }
+  ]
  }
 }

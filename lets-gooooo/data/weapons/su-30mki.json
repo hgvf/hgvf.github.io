@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "su-30mki",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -306,16 +306,153 @@
    "url": "https://en.wikipedia.org/wiki/R-77"
   }
  },
- "loadout": [
-  {
-   "id": "r-73",
-   "note": "可掛載",
-   "src": "C"
-  },
-  {
-   "id": "r-77",
-   "note": "主要中程飛彈",
-   "src": "D"
+ "equip": {
+  "radar": [
+   {
+    "name": "N011M Bars 被動相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OLS-30 光電搜索追蹤系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Tarang Mk II 雷達警告接收機",
+    "src": "A"
+   },
+   {
+    "name": "EL/M-8222 干擾莢艙",
+    "src": "A"
+   },
+   {
+    "name": "SAP-518 干擾莢艙",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲與熱焰彈投放器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-30-1 30 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "r-77",
+    "note": "主要中程飛彈",
+    "src": "D"
+   },
+   {
+    "id": "r-73",
+    "note": "可掛載",
+    "src": "C"
+   },
+   {
+    "name": "R-27 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "阿斯特拉空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "布拉莫斯反艦飛彈",
+    "note": "空射型",
+    "src": "A"
+   },
+   {
+    "name": "Kh-31A 反艦飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Kh-31P 反輻射飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Rudram-1 反輻射飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Kh-29T/L 空對地飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Kh-59ME 空對地飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Kh-35 反艦飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "KAB-500L／KAB-1500L 雷射導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "FAB-500T 通用炸彈",
+    "src": "A"
+   },
+   {
+    "name": "OFAB-250-270 破片炸彈",
+    "src": "A"
+   },
+   {
+    "name": "RBK-500 集束炸彈",
+    "src": "A"
+   },
+   {
+    "name": "Spice 2000 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "S-8／S-13 火箭",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "雷達偵察莢艙",
+    "src": "A"
+   },
+   {
+    "name": "夥伴加油莢艙",
+    "src": "A"
+   },
+   {
+    "name": "Litening 瞄準莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "AL-31FP 向量推力後燃渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sukhoi Su-30MKI",
+    "日文維基百科：Su-30MKI (航空機)",
+    "法文維基百科：Soukhoï Su-30MKI",
+    "中文維基百科：Su-30MKI戰鬥機",
+    "英文維基百科：2025 India–Pakistan conflict"
+   ]
   }
- ]
+ }
 }

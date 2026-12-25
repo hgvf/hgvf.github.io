@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "moskit",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "supersonic",
@@ -120,13 +120,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "tarantul-class",
-   "note": "4 枚（12411 型）",
-   "src": "A"
-  }
- ],
  "usage": [
   {
    "text": "艦、機、岸基、潛艦都有；通常低空 10–20 m 巡航，接近目標降到 7 m 以下",
@@ -248,8 +241,76 @@
    "type": "維基",
    "title": "Wikipedia：Tarantul-class corvette",
    "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：SS-N-22 Sunburn",
+   "url": "https://de.wikipedia.org/wiki/SS-N-22_Sunburn"
   }
  },
  "variants_note": "條目列艦射、空射與岸基型，未列各型年份",
- "combat_note": "條目沒有寫對艦實戰戰果"
+ "combat_note": "條目沒有寫對艦實戰戰果",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WM"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "WM"
+   }
+  ],
+  "motor": [
+   {
+    "name": "衝壓發動機",
+    "note": "×4",
+    "src": "WM"
+   },
+   {
+    "name": "固體火箭",
+    "note": "空射型",
+    "src": "WM"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "侵徹爆破彈頭",
+    "note": "300 公斤",
+    "src": "WM"
+   },
+   {
+    "name": "120 kt 核彈頭",
+    "src": "WM"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達近炸引信",
+    "src": "WDE"
+   },
+   {
+    "name": "觸發引信",
+    "src": "WDE"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射筒",
+    "src": "WM"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "WM"
+   }
+  ],
+  "platform": [
+   {
+    "name": "岸置部隊",
+    "src": "WM"
+   }
+  ]
+ }
 }

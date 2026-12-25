@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "aim-9l",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -178,28 +178,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "sea-harrier",
-   "note": "每機 2–4 枚",
-   "src": "A"
-  },
-  {
-   "id": "f-15",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "f-16c",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "f-a-18c",
-   "note": "",
-   "src": "C"
-  }
- ],
  "aliases": [
   "aim-9l",
   "響尾蛇 L",
@@ -221,5 +199,47 @@
    "title": "Wikipedia：McDonnell Douglas F/A-18 Hornet",
    "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "銻化銦紅外線尋標器",
+    "note": "氬氣冷卻，全向鎖定",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 36 固體火箭",
+    "note": "Mod 7／8",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-17/B 環形爆炸破片彈頭",
+    "note": "9.4 公斤",
+    "src": "B"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "紅外線／雷射近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼尖與翼下發射軌",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機雷達或頭盔瞄具",
+    "note": "指引尋標器方向",
+    "src": "A"
+   }
+  ]
  }
 }

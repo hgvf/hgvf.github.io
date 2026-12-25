@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "bofors57",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-medium",
@@ -110,7 +110,6 @@
    "src": "W57"
   }
  ],
- "mounted_on": [],
  "usage": [
   {
    "text": "對付快艇、無人機與飛彈，可用近炸與可程式彈",
@@ -130,5 +129,31 @@
    "url": "https://en.wikipedia.org/wiki/Bofors_57_mm_Naval_Automatic_Gun_L/70"
   }
  },
- "combat_note": "所讀來源沒有整理實戰紀錄"
+ "combat_note": "所讀來源沒有整理實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "57 mm 預製破片彈",
+    "src": "W57"
+   },
+   {
+    "name": "Mk 295 可程式近炸彈",
+    "src": "W57"
+   }
+  ],
+  "fc": [
+   {
+    "name": "陀螺穩定瞄準具",
+    "note": "就地操作時",
+    "src": "W57"
+   }
+  ],
+  "mount": [
+   {
+    "name": "單管自動砲塔",
+    "note": "Mk 3，待射彈 120 發",
+    "src": "W57"
+   }
+  ]
+ }
 }

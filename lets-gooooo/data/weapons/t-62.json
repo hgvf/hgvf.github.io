@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "t-62",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -293,6 +293,81 @@
    "type": "維基",
    "title": "Wikipedia：Valley of Tears",
    "url": "https://en.wikipedia.org/wiki/Valley_of_Tears"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Т-62",
+   "url": "https://ru.wikipedia.org/wiki/Т-62"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "U-5TS（2A20）115 mm 滑膛砲",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "BM-3 尾翼穩定脫殼穿甲彈",
+    "src": "A"
+   },
+   {
+    "name": "BK-4 破甲彈",
+    "src": "A"
+   },
+   {
+    "name": "OF-18 高爆破片彈",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "PKT 7.62 mm 並列機槍",
+    "note": "2,500 發",
+    "src": "A"
+   },
+   {
+    "name": "DShK 12.7 mm 高射機槍",
+    "note": "1972 年起",
+    "src": "A"
+   }
+  ],
+  "atgm": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "TSh-2B-41 砲手瞄準鏡",
+    "note": "4 倍或 7 倍",
+    "src": "A"
+   }
+  ],
+  "aps": [
+   {
+    "name": "引擎噴煙裝置",
+    "note": "沒有主動防護",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "V-55V 柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-113 VHF 無線電",
+    "note": "早期生產型",
+    "src": "WRU"
+   },
+   {
+    "name": "R-123 VHF 無線電",
+    "note": "1965 年起",
+    "src": "WRU"
+   }
+  ]
  }
 }

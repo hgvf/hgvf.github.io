@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "e-2",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "aew",
@@ -272,13 +272,6 @@
    "src": "B"
   }
  ],
- "mounted_on": [
-  {
-   "id": "nimitz-class",
-   "note": "艦載預警機",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "United States Navy",
@@ -327,5 +320,71 @@
    "title": "Wikipedia：Operation Mole Cricket 19",
    "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APS-125 搜索雷達",
+    "note": "早期 E-2C",
+    "src": "A"
+   },
+   {
+    "name": "APS-139／APS-145 搜索雷達",
+    "note": "後期 E-2C",
+    "src": "A"
+   }
+  ],
+  "mission": [
+   {
+    "name": "旋轉雷達罩",
+    "note": "直徑 7.3 m",
+    "src": "A"
+   },
+   {
+    "name": "OL-483/AP 敵我識別詢問系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-73 被動偵測系統",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Grumman E-2 Hawkeye",
+    "日文維基百科：E-2 (航空機)",
+    "德文維基百科：Grumman E-2",
+    "俄文維基百科：Grumman E-2 Hawkeye",
+    "法文維基百科：Grumman E-2 Hawkeye"
+   ]
+  },
+  "engine": [
+   {
+    "name": "T56-A-427 渦槳發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link 11 資料鏈（TADIL-A）",
+    "src": "A"
+   },
+   {
+    "name": "ARQ-34 高頻無線電",
+    "src": "A"
+   },
+   {
+    "name": "ARC-182 超高頻無線電",
+    "src": "A"
+   },
+   {
+    "name": "USC-42 衛星通訊系統",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mig-19",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -313,6 +313,106 @@
    "type": "維基",
    "title": "Wikipedia：1960 U-2 incident",
    "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-19",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-19"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "RP-1 Izumrud 截擊雷達",
+    "note": "MiG-19P",
+    "src": "A"
+   },
+   {
+    "name": "RP-2U Izumrud-2 截擊雷達",
+    "note": "MiG-19PM",
+    "src": "WRU"
+   },
+   {
+    "name": "SRD-3M 測距雷達",
+    "note": "MiG-19S",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASP-5N-V3 光學瞄準具",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Sirena-2 雷達警告接收機",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mikoyan-Gurevich MiG-19",
+    "日文維基百科：MiG-19 (航空機)",
+    "德文維基百科：Mikojan-Gurewitsch MiG-19",
+    "俄文維基百科：МиГ-19",
+    "法文維基百科：Mikoyan-Gourevitch MiG-19"
+   ]
+  },
+  "gun": [
+   {
+    "name": "NR-30 30 mm 機砲",
+    "note": "×3",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "name": "RS-2US 波束導引飛彈",
+    "note": "MiG-19PM ×4",
+    "src": "WRU"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "炸彈與火箭",
+    "note": "最多 500 kg",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "RD-9B 後燃渦噴發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "RSIU-4 VHF 無線電",
+    "src": "A"
+   },
+   {
+    "name": "SRO-1 敵我識別器",
+    "src": "A"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "note": "MiG-19PML",
+    "src": "WRU"
+   }
+  ]
  }
 }

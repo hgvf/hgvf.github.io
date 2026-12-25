@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "edsall-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -257,6 +257,123 @@
    "type": "維基",
    "title": "Wikipedia：Battle of the Paracel Islands",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：エドサル級護衛駆逐艦",
+   "url": "https://ja.wikipedia.org/wiki/エドサル級護衛駆逐艦"
+  },
+  "FOX": {
+   "type": "維基",
+   "title": "Wikipedia：Foxer",
+   "url": "https://en.wikipedia.org/wiki/Foxer"
   }
+ },
+ "equip": {
+  "cms": {
+   "none": "沒有，1940 年代設計",
+   "src": "A"
+  },
+  "radar_air": [
+   {
+    "name": "SC 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SL 或 SU 對海搜索雷達",
+    "src": "WJA"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 52 射控系統",
+    "note": "3 吋砲",
+    "src": "WJA"
+   },
+   {
+    "name": "Mk 51 射控指揮儀",
+    "note": "40 mm 砲",
+    "src": "WJA"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "QC 或 QJA 聲納",
+    "src": "WJA"
+   }
+  ],
+  "ew": [
+   {
+    "name": "短波測向儀（HF/DF）",
+    "src": "WJA"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "FXR 拖曳式噪音誘餌",
+    "note": "1943 年 9 月起配發跨大西洋護航艦",
+    "src": "FOX"
+   }
+  ],
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "76 mm 50 倍徑艦砲",
+    "note": "×2，南越時期",
+    "src": "B"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "雙聯",
+    "src": "B"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×8",
+    "src": "B"
+   }
+  ],
+  "asw": [
+   {
+    "name": "刺蝟砲反潛迫擊砲",
+    "src": "WJA"
+   },
+   {
+    "name": "K 型深水炸彈投射器",
+    "note": "×8",
+    "src": "WJA"
+   },
+   {
+    "name": "Mk 9 深水炸彈投放軌",
+    "note": "×2",
+    "src": "WJA"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "Fairbanks-Morse 柴油機",
+    "note": "雙軸",
+    "src": "A"
+   }
+  ]
  }
 }

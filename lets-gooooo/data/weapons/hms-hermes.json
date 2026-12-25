@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-hermes",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "carrier",
  "role": "stovl",
@@ -221,13 +221,6 @@
   ]
  ],
  "variants": [],
- "loadout": [
-  {
-   "id": "sea-harrier",
-   "note": "15–16 架",
-   "src": "FHE"
-  }
- ],
  "usage": [
   {
    "text": "福克蘭戰爭特遣艦隊旗艦；因價值太高，部署在離群島較遠處。",
@@ -269,5 +262,129 @@
   }
  },
  "single": true,
- "variants_note": "單艦紀錄；由傳統彈射航艦改為直升機航艦，再改為滑躍甲板"
+ "variants_note": "單艦紀錄；由傳統彈射航艦改為直升機航艦，再改為滑躍甲板",
+ "equip": {
+  "cms": [
+   {
+    "name": "綜合顯示系統（CDS）",
+    "note": "1959 年",
+    "src": "CEN"
+   },
+   {
+    "name": "Ferranti 1600E 電腦",
+    "note": "1980 年後",
+    "src": "CEN"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "984 型三維雷達",
+    "note": "1959 年建成時",
+    "src": "HER"
+   }
+  ],
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HMS Hermes (R12)",
+    "日文維基百科：ハーミーズ (空母・2代)",
+    "德文維基百科：INS Viraat (R22)",
+    "法文維基百科：HMS Hermes (R12)",
+    "中文維基百科：競技神號航空母艦 (R12)"
+   ]
+  },
+  "radar_fc": [
+   {
+    "name": "MRS-3 射控系統",
+    "src": "HER"
+   }
+  ],
+  "sonar": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HMS Hermes (R12)",
+    "日文維基百科：ハーミーズ (空母・2代)",
+    "德文維基百科：INS Viraat (R22)",
+    "法文維基百科：HMS Hermes (R12)",
+    "中文維基百科：競技神號航空母艦 (R12)"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HMS Hermes (R12)",
+    "日文維基百科：ハーミーズ (空母・2代)",
+    "德文維基百科：INS Viraat (R22)",
+    "法文維基百科：HMS Hermes (R12)",
+    "中文維基百科：競技神號航空母艦 (R12)"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HMS Hermes (R12)",
+    "日文維基百科：ハーミーズ (空母・2代)",
+    "德文維基百科：INS Viraat (R22)",
+    "法文維基百科：HMS Hermes (R12)",
+    "中文維基百科：競技神號航空母艦 (R12)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "×2",
+    "src": "HER"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "GWS.22 ×2，1970 年後",
+    "src": "HER"
+   }
+  ],
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "HER"
+  },
+  "gun": [
+   {
+    "id": "bofors-40mm",
+    "note": "建成時 ×10，後拆除",
+    "src": "HER"
+   }
+  ],
+  "ciws": {
+   "none": "沒有，1982 年只有海貓",
+   "src": "HER"
+  },
+  "asw": {
+   "none": "沒有，由直升機負責",
+   "src": "HER"
+  },
+  "aircraft": [
+   {
+    "id": "sea-harrier",
+    "note": "1982 年 15–16 架，1980 年後最多 28 架",
+    "src": "HER"
+   },
+   {
+    "name": "海王直升機",
+    "note": "最多 9 架",
+    "src": "HER"
+   },
+   {
+    "id": "wessex",
+    "note": "1970 年以前 6 架",
+    "src": "HER"
+   }
+  ],
+  "engine": [
+   {
+    "name": "蒸汽渦輪",
+    "note": "×2，鍋爐 ×4",
+    "src": "HER"
+   }
+  ]
+ }
 }

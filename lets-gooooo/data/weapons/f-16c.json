@@ -1,7 +1,7 @@
 {
  "schema": "lets-weapon/1",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "id": "f-16c",
  "kind": "platform",
  "category": "aircraft",
@@ -491,21 +491,196 @@
    "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
   }
  },
- "loadout": [
-  {
-   "id": "aim-9l",
-   "note": "",
-   "src": "AIM9"
-  },
-  {
-   "id": "agm-65",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "aim-120",
-   "note": "巴基斯坦 F-16 使用",
-   "src": "B"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-68 雷達",
+    "note": "F-16V 換 APG-83 相位陣列雷達",
+    "src": "F16"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "狙擊手瞄準莢艙",
+    "src": "F16"
+   },
+   {
+    "name": "萊特寧瞄準莢艙",
+    "src": "F16"
+   },
+   {
+    "name": "藍盾瞄準莢艙",
+    "src": "F16"
+   },
+   {
+    "name": "ASQ-213 HARM 瞄準系統",
+    "src": "F16"
+   },
+   {
+    "name": "JHMCS 頭盔瞄具",
+    "note": "Block 40 起",
+    "src": "F16"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-56M 雷達警告接收機",
+    "src": "F16"
+   },
+   {
+    "name": "ALQ-131 干擾莢艙",
+    "src": "F16"
+   },
+   {
+    "name": "ALQ-184 干擾莢艙",
+    "src": "F16"
+   },
+   {
+    "name": "ALQ-213 電戰管理系統",
+    "src": "F16"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-47 干擾絲與熱焰彈投放器",
+    "src": "F16"
+   },
+   {
+    "name": "ADM-160 MALD 空射誘餌",
+    "src": "F16"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "500 發",
+    "src": "F16"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-120",
+    "src": "F16"
+   },
+   {
+    "id": "aim-9l",
+    "note": "AIM-9 系列",
+    "src": "F16"
+   },
+   {
+    "id": "aim-7",
+    "src": "F16"
+   },
+   {
+    "name": "IRIS-T 空對空飛彈",
+    "src": "F16"
+   },
+   {
+    "name": "Python 4／5 空對空飛彈",
+    "src": "F16"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-65",
+    "src": "F16"
+   },
+   {
+    "id": "agm-88",
+    "src": "F16"
+   },
+   {
+    "id": "harpoon",
+    "src": "F16"
+   },
+   {
+    "name": "AGM-158 JASSM 巡弋飛彈",
+    "src": "F16"
+   },
+   {
+    "name": "AGM-154 JSOW 滑翔武器",
+    "note": "×4",
+    "src": "F16"
+   },
+   {
+    "name": "企鵝反艦飛彈",
+    "src": "F16"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "×12",
+    "src": "F16"
+   },
+   {
+    "id": "mk-84",
+    "note": "×4",
+    "src": "F16"
+   },
+   {
+    "id": "gbu-10",
+    "note": "×4",
+    "src": "F16"
+   },
+   {
+    "name": "GBU-12 寶石路 II 導引炸彈",
+    "note": "×6",
+    "src": "F16"
+   },
+   {
+    "name": "GBU-24 寶石路 III 導引炸彈",
+    "note": "×4",
+    "src": "F16"
+   },
+   {
+    "name": "JDAM 導引炸彈",
+    "note": "×4",
+    "src": "F16"
+   },
+   {
+    "name": "GBU-39 小直徑炸彈",
+    "note": "×8",
+    "src": "F16"
+   },
+   {
+    "name": "CBU-87 集束炸彈",
+    "note": "×8",
+    "src": "F16"
+   },
+   {
+    "name": "B61 核彈",
+    "src": "F16"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "300–600 加侖，最多 ×3",
+    "src": "F16"
+   },
+   {
+    "name": "DB-110 偵察莢艙",
+    "src": "F16"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F110-GE-129 後燃渦扇發動機",
+    "note": "×1，Block 50",
+    "src": "F16"
+   },
+   {
+    "name": "F100-PW-229 後燃渦扇發動機",
+    "note": "×1，Block 52",
+    "src": "F16"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link 16 資料鏈",
+    "src": "L16"
+   }
+  ]
+ }
 }

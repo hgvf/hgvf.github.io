@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "project-22160",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -190,13 +190,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "ak-176",
-   "note": "艦艏 1 門",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Vasily Bykov",
@@ -237,6 +230,119 @@
    "type": "新聞",
    "title": "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
    "url": "https://www.twz.com/russian-submarine-landing-ship-struck-in-attack-on-sevastopol"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Патрульные корабли проекта 22160",
+   "url": "https://ru.wikipedia.org/wiki/Патрульные_корабли_проекта_22160"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "Pozitiv-MK 對空對海搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Pal-N 導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Sfera-2 光電儀",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Ariadna 聲納",
+    "src": "WRU"
+   }
+  ],
+  "ew": [
+   {
+    "name": "TK-25 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "PK-10 誘餌發射器",
+    "src": "WRU"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "貨櫃式武器模組",
+    "note": "可選，含口徑或天王星飛彈",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "Tor-M2KM 模組化防空系統",
+    "note": "2022 年起加裝",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "貨櫃式模組，提案",
+    "src": "A"
+   },
+   {
+    "name": "Kh-35 天王星反艦飛彈",
+    "note": "貨櫃式模組，可選",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "ak-176",
+    "note": "AK-176MA，艦艏 1 門",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "14.5 mm MTPU 機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "Paket-NK 324 mm 魚雷",
+    "note": "貨櫃式模組，可選",
+    "src": "A"
+   },
+   {
+    "name": "DP-65 反蛙人榴彈發射器",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "Ka-27 或 Ka-226 直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Kolomna 16D49 柴油機",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "燃氣渦輪",
+    "note": "加速用，設計選項",
+    "src": "A"
+   }
+  ]
  }
 }

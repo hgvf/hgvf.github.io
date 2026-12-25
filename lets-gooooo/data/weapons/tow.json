@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "tow",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "atgm",
  "role": "infantry",
@@ -151,7 +151,6 @@
    "src": "A"
   }
  ],
- "fired_by": [],
  "aliases": [
   "拖式",
   "bgm-71",
@@ -169,21 +168,59 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
   }
  },
- "mounted_on": [
-  {
-   "id": "m2-bradley",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "ah-1w",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "lav-25",
-   "note": "LAV-AT 型",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "半自動線導",
+    "src": "A"
+   },
+   {
+    "name": "無線電指令",
+    "note": "RF 型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "錐形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三腳架發射管",
+    "src": "A"
+   },
+   {
+    "name": "M65 直升機發射架",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "光學瞄準鏡",
+    "src": "A"
+   },
+   {
+    "name": "熱像瞄準鏡",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "悍馬車",
+    "src": "A"
+   },
+   {
+    "name": "步兵",
+    "src": "A"
+   }
+  ]
+ }
 }

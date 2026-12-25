@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "bofors-40mm",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-small",
@@ -115,28 +115,6 @@
  ],
  "combat": [],
  "combat_note": "參與過的戰爭超過數十場，這裡不逐一列；資料庫戰例的使用見掛載關係。",
- "mounted_on": [
-  {
-   "id": "pc-461-class",
-   "note": "1 門",
-   "src": "A"
-  },
-  {
-   "id": "auk-class",
-   "note": "數門",
-   "src": "A"
-  },
-  {
-   "id": "blackwood-class",
-   "note": "3 門",
-   "src": "A"
-  },
-  {
-   "id": "kaman-class",
-   "note": "艦艉 40 mm 砲",
-   "src": "C"
-  }
- ],
  "aliases": [
   "bofors",
   "波佛斯",
@@ -158,5 +136,29 @@
    "title": "Wikipedia：La Combattante II type fast attack craft",
    "url": "https://en.wikipedia.org/wiki/La_Combattante_II_type_fast_attack_craft"
   }
+ },
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×311 mmR 高爆彈與穿甲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "目視瞄準具",
+    "src": "A"
+   },
+   {
+    "name": "艦載射控指揮儀",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "單管、雙聯與四聯砲座",
+    "src": "A"
+   }
+  ]
  }
 }

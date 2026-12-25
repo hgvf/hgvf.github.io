@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sea-slug",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -121,13 +121,6 @@
    "src": "FSS"
   }
  ],
- "mounted_on": [
-  {
-   "id": "county-class",
-   "note": "GWS.2",
-   "src": "FCO"
-  }
- ],
  "usage": [
   {
    "text": "郡級艦艉雙臂發射架，由雷達波束導引；也能對海與對岸",
@@ -217,5 +210,60 @@
    "title": "日文維基百科：シースラグ (ミサイル)",
    "url": "https://ja.wikipedia.org/wiki/シースラグ_(ミサイル)"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷達波束導引",
+    "src": "FSS"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體主發動機",
+    "src": "FSS"
+   },
+   {
+    "name": "固體助推器",
+    "note": "外掛 ×4",
+    "src": "FSS"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "連續桿彈頭",
+    "note": "Mk 2",
+    "src": "FSS"
+   },
+   {
+    "name": "200 磅爆破彈頭",
+    "note": "Mk 1",
+    "src": "FSS"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "紅外線近炸引信",
+    "note": "Mk 2",
+    "src": "FSS"
+   },
+   {
+    "name": "無線電近炸與觸發引信",
+    "note": "Mk 1",
+    "src": "FSS"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "雙臂發射架",
+    "src": "FSS"
+   }
+  ],
+  "fc": [
+   {
+    "name": "901M 型導引雷達",
+    "src": "FSS"
+   }
+  ]
  }
 }

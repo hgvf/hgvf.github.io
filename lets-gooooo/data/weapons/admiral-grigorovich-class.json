@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "admiral-grigorovich-class",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -179,18 +179,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "kalibr",
-   "note": "UKSK 8 管",
-   "src": "A"
-  },
-  {
-   "id": "ak630",
-   "note": "2 座",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Admiral Grigorovich",
@@ -242,6 +230,170 @@
    "type": "新聞",
    "title": "The War Zone：基輔遭遇最複雜的一次齊射",
    "url": "https://www.twz.com/dozens-of-interceptors-fired-as-kyiv-faced-most-complex-barrage-yet"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：アドミラル・グリゴロヴィチ級フリゲート",
+   "url": "https://ja.wikipedia.org/wiki/アドミラル・グリゴロヴィチ級フリゲート"
+  },
+  "WRU": {
+   "type": "維基",
+   "title": "俄文維基百科：Фрегаты проекта 11356",
+   "url": "https://ru.wikipedia.org/wiki/%D0%A4%D1%80%D0%B5%D0%B3%D0%B0%D1%82%D1%8B_%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B0_11356"
   }
+ },
+ "equip": {
+  "cms": [
+   {
+    "name": "Trebovaniye-M 戰術資訊處理系統",
+    "src": "WRU"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Fregat M2M 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "3Ts-25 Garpun-B 對海搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "MR-212/201-1 導航雷達",
+    "src": "A"
+   },
+   {
+    "name": "Nucleus-2 6000A 導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "MR-90 Orekh 防空飛彈照射雷達",
+    "src": "A"
+   },
+   {
+    "name": "5P-10 Puma 砲控系統",
+    "src": "A"
+   },
+   {
+    "name": "3R14N-11356 射控系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-335EM-03 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "Vinyetka-EM 拖曳陣列聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "TK-25-5 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "KT-216 干擾彈發射器",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "UKSK 垂直發射系統",
+    "note": "8 管",
+    "src": "A"
+   },
+   {
+    "name": "3S90M 垂直發射系統",
+    "note": "24 管",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "9M317M Shtil-1 防空飛彈",
+    "note": "24 枚",
+    "src": "A"
+   },
+   {
+    "name": "Igla-S 或 Verba 肩射防空飛彈",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "UKSK 8 管",
+    "src": "A"
+   },
+   {
+    "name": "縞瑪瑙（Oniks）反艦飛彈",
+    "src": "A"
+   },
+   {
+    "name": "鋯石（Tsirkon）極音速飛彈",
+    "src": "A"
+   },
+   {
+    "name": "布拉莫斯反艦飛彈",
+    "note": "印度艦 ×8",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "A-190E 100 mm 艦砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "2 座",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "DTA-53 雙聯裝魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "RBU-6000 反潛火箭發射器",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "Ka-27 反潛直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "DS-71 巡航燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "DT-59 加速燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

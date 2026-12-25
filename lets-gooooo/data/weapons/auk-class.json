@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "auk-class",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "mine",
@@ -223,18 +223,6 @@
    "who": "中華民國海軍劍門艦",
    "result": "遭護衛艇圍攻，再中 3 枚魚雷沉沒",
    "src": "C"
-  }
- ],
- "loadout": [
-  {
-   "id": "oerlikon-20mm",
-   "note": "8 門",
-   "src": "A"
-  },
-  {
-   "id": "bofors-40mm",
-   "note": "數門",
-   "src": "D"
   }
  ],
  "ships": [
@@ -1075,5 +1063,118 @@
    "title": "Wikipedia：Bofors 40 mm L/60 gun",
    "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Auk-class minesweeper",
+    "日文維基百科：オーク級掃海艇",
+    "法文維基百科：Classe Auk",
+    "中文維基百科：海雀级快速扫雷舰",
+    "中文維基百科：八六海戰"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Auk-class minesweeper",
+    "日文維基百科：オーク級掃海艇",
+    "法文維基百科：Classe Auk",
+    "中文維基百科：海雀级快速扫雷舰",
+    "中文維基百科：八六海戰"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Auk-class minesweeper",
+    "日文維基百科：オーク級掃海艇",
+    "法文維基百科：Classe Auk",
+    "中文維基百科：海雀级快速扫雷舰",
+    "中文維基百科：八六海戰"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Auk-class minesweeper",
+    "日文維基百科：オーク級掃海艇",
+    "法文維基百科：Classe Auk",
+    "中文維基百科：海雀级快速扫雷舰",
+    "中文維基百科：八六海戰"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Auk-class minesweeper",
+    "日文維基百科：オーク級掃海艇",
+    "法文維基百科：Classe Auk",
+    "中文維基百科：海雀级快速扫雷舰",
+    "中文維基百科：八六海戰"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Auk-class minesweeper",
+    "日文維基百科：オーク級掃海艇",
+    "法文維基百科：Classe Auk",
+    "中文維基百科：海雀级快速扫雷舰",
+    "中文維基百科：八六海戰"
+   ]
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "3 吋 50 倍徑砲",
+    "note": "1–2 門",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "×2，後期艦",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "8 門",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "K 砲深水炸彈投射器",
+    "note": "4–5 具",
+    "src": "A"
+   },
+   {
+    "name": "深水炸彈軌",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "刺蝟砲（Hedgehog）反潛迫砲",
+    "note": "後期艦 ×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "柴電推進",
+    "note": "×2，共 3,500 shp",
+    "src": "A"
+   }
+  ]
  }
 }

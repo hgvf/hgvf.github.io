@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "a-10",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -291,13 +291,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "agm-65",
-   "note": "",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "United States Air Force",
@@ -326,6 +319,123 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khafji",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：A-10雷霆二式攻擊機",
+   "url": "https://zh.wikipedia.org/wiki/A-10雷霆二式攻擊機"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "雷達高度計",
+    "note": "低空防撞警示系統用",
+    "src": "WZH"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAQ-28(V)4 萊特寧瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "AAQ-33 狙擊手瞄準莢艙",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-131 干擾莢艙",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-184(V)-11/12 干擾莢艙",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "SUU-42A/A 熱焰彈與干擾絲莢艙",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GAU-8/A 復仇者 30 mm 機砲",
+    "note": "1,174 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9l",
+    "note": "自衛用",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-65",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "Mk 80 系列炸彈",
+    "src": "A"
+   },
+   {
+    "name": "雷射與 GPS 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引火箭",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "600 加侖 ×2",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "TF34-GE-100A 渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-186 VHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-222 SINCGARS 跳頻無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-101 敵我識別應答器",
+    "src": "DSAPX"
+   },
+   {
+    "name": "Link 16 資料鏈",
+    "note": "A-10C",
+    "src": "A"
+   }
+  ]
  }
 }

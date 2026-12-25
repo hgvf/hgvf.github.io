@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "2k12-kub",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -233,6 +233,76 @@
    "type": "維基",
    "title": "Wikipedia：Operation Mole Cricket 19",
    "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Куб (зенитный ракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Куб_(зенитный_ракетный_комплекс)"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "3M9 系列防空飛彈",
+    "note": "每車 3 枚",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "2P25 履帶發射車",
+    "note": "每連 ×4",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "1S91 搜索與照射雷達車",
+    "note": "北約 Straight Flush，約 75 km",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "1S91 連續波照射雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光學瞄準鏡",
+    "note": "裝在 1S91 上",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "KBU 戰鬥指揮車",
+    "src": "WRU"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "GM-578 履帶底盤",
+    "note": "發射車",
+    "src": "A"
+   },
+   {
+    "name": "GM-568 履帶底盤",
+    "note": "雷達車",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "再裝填卡車",
+    "note": "×4，各載 3 枚備彈",
+    "src": "A"
+   }
+  ]
  }
 }

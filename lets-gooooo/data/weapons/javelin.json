@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "javelin",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "atgm",
  "role": "infantry",
@@ -199,5 +199,50 @@
    "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
   }
  },
- "variants_note": "年份未查到的型號：輕量型瞄準器（LWCLU）（射程延伸到 4,000 m）。"
+ "variants_note": "年份未查到的型號：輕量型瞄準器（LWCLU）（射程延伸到 4,000 m）。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線影像尋標器",
+    "note": "射後不理",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭",
+    "note": "兩段式，先彈出再點火",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "縱列高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拋棄式發射筒",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "指揮發射單元（CLU）",
+    "note": "日視與熱像",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "三腳架與車載武器站",
+    "src": "A"
+   }
+  ]
+ }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "hms-yarmouth",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -246,6 +246,11 @@
    "type": "維基",
    "title": "Wikipedia：Seacat",
    "url": "https://en.wikipedia.org/wiki/Seacat_(missile)"
+  },
+  "JROT": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ロスシー級フリゲート",
+   "url": "https://ja.wikipedia.org/wiki/ロスシー級フリゲート"
   }
  },
  "single": true,
@@ -451,5 +456,113 @@
  ],
  "ships_asof": "2026-12",
  "ships_title": "羅斯西級全部艦艇",
- "variants_note": "單艦紀錄；1960 年代後期改裝，加裝機庫、Seacat 與 MRS-3"
+ "variants_note": "單艦紀錄；1960 年代後期改裝，加裝機庫、Seacat 與 MRS-3",
+ "equip": {
+  "cms": {
+   "none": "沒有電腦化戰鬥系統",
+   "src": "ROT"
+  },
+  "radar_air": [
+   {
+    "name": "993 型目標指示雷達",
+    "src": "ROT"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "978 型導航雷達",
+    "src": "ROT"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "903 型射控雷達（MRS-3）",
+    "note": "改裝後，原為 275 型",
+    "src": "ROT"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "177 型搜索聲納",
+    "src": "ROT"
+   },
+   {
+    "name": "162 型目標識別聲納",
+    "src": "ROT"
+   },
+   {
+    "name": "170 型攻擊聲納",
+    "src": "ROT"
+   }
+  ],
+  "ew": [
+   {
+    "name": "UA-3 電子支援系統",
+    "src": "JROT"
+   },
+   {
+    "name": "短波測向儀",
+    "src": "JROT"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "src": "YAR"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "改裝後 ×1",
+    "src": "ROT"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "四聯裝 ×1",
+    "src": "YAR"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "ROT"
+  },
+  "gun": [
+   {
+    "id": "mk6-45in",
+    "note": "雙聯 ×1",
+    "src": "YAR"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "YAR"
+   }
+  ],
+  "asw": [
+   {
+    "id": "limbo",
+    "note": "×1",
+    "src": "YAR"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "wasp",
+    "note": "1 架",
+    "src": "ROT"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Y-100 蒸汽動力",
+    "note": "鍋爐 ×2、渦輪 ×2",
+    "src": "ROT"
+   }
+  ]
+ }
 }

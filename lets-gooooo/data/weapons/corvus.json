@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "corvus",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "ew",
  "role": "decoy",
@@ -109,23 +109,6 @@
    "src": "C"
   }
  ],
- "mounted_on": [
-  {
-   "id": "type42",
-   "note": "2 座",
-   "src": "A"
-  },
-  {
-   "id": "type21",
-   "note": "2 座",
-   "src": "A"
-  },
-  {
-   "id": "rothesay-class",
-   "note": "2 座",
-   "src": "F"
-  }
- ],
  "aliases": [
   "corvus",
   "knebworth",
@@ -162,5 +145,32 @@
    "title": "Wikipedia：Rothesay-class frigate",
    "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
   }
+ },
+ "equip": {
+  "partner": [
+   {
+    "id": "uaa1-abbey-hill",
+    "note": "艦上電子支援系統提供警告",
+    "src": "A"
+   },
+   {
+    "name": "干擾絲火箭",
+    "note": "3 吋，每座 8 管",
+    "src": "A"
+   }
+  ],
+  "munition": [
+   {
+    "name": "干擾絲火箭",
+    "note": "3 吋",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "利安德級巡防艦",
+    "src": "A"
+   }
+  ]
  }
 }

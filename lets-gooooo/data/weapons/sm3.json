@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm3",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "bmd",
@@ -130,20 +130,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "",
-   "src": "NV"
-  }
- ],
- "fired_by": [
-  {
-   "id": "mk41",
-   "note": "",
-   "src": "NV"
-  }
- ],
  "usage": [
   {
    "text": "神盾艦偵測或接收外部航跡後發射，四節推進，末段紅外線導引撞擊",
@@ -186,5 +172,75 @@
    "url": "https://missiledefenseadvocacy.org/standard-missile-3/"
   }
  },
- "variants_note": "Block IA、IB、IIA；IIA 由美日合作，彈徑加大到 53 cm"
+ "variants_note": "Block IA、IB、IIA；IIA 由美日合作，彈徑加大到 53 cm",
+ "equip": {
+  "seeker": [
+   {
+    "name": "GPS、慣性與半主動雷達",
+    "note": "中段",
+    "src": "W161"
+   },
+   {
+    "name": "長波紅外線導引頭",
+    "note": "末端",
+    "src": "W161"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 72 固體助推器",
+    "note": "第一節",
+    "src": "W161"
+   },
+   {
+    "name": "Mk 104 雙推力發動機",
+    "note": "第二節",
+    "src": "W161"
+   },
+   {
+    "name": "Mk 136 固體火箭",
+    "note": "第三節",
+    "src": "W161"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "LEAP 動能撞擊彈頭",
+    "note": "無炸藥",
+    "src": "W161"
+   }
+  ],
+  "fuze": {
+   "none": "沒有，靠撞擊摧毀",
+   "src": "W161"
+  },
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "NV"
+   },
+   {
+    "name": "陸基神盾",
+    "src": "D161"
+   }
+  ],
+  "platform": [
+   {
+    "name": "陸基神盾陣地",
+    "note": "羅馬尼亞、波蘭",
+    "src": "W161"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "note": "彈道飛彈防禦型",
+    "src": "W161"
+   },
+   {
+    "id": "spy1d",
+    "src": "D161"
+   }
+  ]
+ }
 }

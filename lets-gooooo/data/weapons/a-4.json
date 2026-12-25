@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "a-4",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -322,13 +322,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-9b",
-   "note": "自衛用，非必要掛載",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Brazilian Navy",
@@ -380,6 +373,156 @@
    "type": "維基",
    "title": "Wikipedia：HMS Coventry (D118)",
    "url": "https://en.wikipedia.org/wiki/HMS_Coventry_(D118)"
+  },
+  "DSAVQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AT to AN/AV 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-at2av.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-145 測繪與測距雷達",
+    "note": "F 型等",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AVQ-24 抬頭顯示器",
+    "src": "DSAVQ"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-51 欺騙式干擾機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-100／126 欺騙式干擾機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALR-45 雷達警告接收機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALR-50 雷達警告接收機",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-39 干擾絲與熱焰彈投放器",
+    "src": "DSALE"
+   },
+   {
+    "name": "ALE-40 干擾絲投放器",
+    "src": "DSALE"
+   }
+  ],
+  "gun": [
+   {
+    "name": "Colt Mk 12 20 mm 機砲",
+    "note": "×2，各 100 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "×4，自衛用",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-45",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "AGM-12 犢牛犬空對地飛彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "agm-65",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "src": "B"
+   },
+   {
+    "id": "mk-84",
+    "src": "B"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "src": "B"
+   },
+   {
+    "name": "AGM-62 白星眼電視導引炸彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "B43／B57／B61 核彈",
+    "src": "B"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "370 加侖 ×3",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J52-P-6A 渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-51 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-186 VHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-64 敵我識別器",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

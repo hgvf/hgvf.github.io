@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-992",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "radar",
  "role": "search",
@@ -96,23 +96,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "type42",
-   "note": "992Q",
-   "src": "F42"
-  },
-  {
-   "id": "type21",
-   "note": "992Q",
-   "src": "F21"
-  },
-  {
-   "id": "county-class",
-   "note": "992Q",
-   "src": "FCO"
-  }
- ],
  "usage": [
   {
    "text": "快速更新目標位置並指示武器，也能中程對空對海警戒",
@@ -151,5 +134,18 @@
   }
  },
  "variants_note": "原型用起司形天線，992Q 改 6.4 m 裂縫陣列並固態化",
- "combat_note": "所讀來源沒有寫個別戰果"
+ "combat_note": "所讀來源沒有寫個別戰果",
+ "equip": {
+  "partner": [
+   {
+    "name": "射控雷達",
+    "note": "移交目標",
+    "src": "R2"
+   }
+  ],
+  "missile": {
+   "none": "沒有，只指示目標",
+   "src": "R2"
+  }
+ }
 }

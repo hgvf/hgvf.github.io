@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mig-17",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -358,6 +358,97 @@
    "type": "維基",
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-17",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-17"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "RP-1 Izumrud 截擊雷達",
+    "note": "MiG-17PF",
+    "src": "WRU"
+   },
+   {
+    "name": "SRD-3 測距雷達",
+    "note": "日間型",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASP-4N 光學瞄準具",
+    "src": "A"
+   }
+  ],
+  "ew": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "N-37 37 mm 機砲",
+    "note": "×1，40 發",
+    "src": "A"
+   },
+   {
+    "name": "NR-23 23 mm 機砲",
+    "note": "×2，各 80 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "name": "K-5 空對空飛彈",
+    "note": "部分攔截型",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "250 kg 炸彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "S-5 火箭莢艙",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "400 公升副油箱",
+    "note": "×2",
+    "src": "WRU"
+   }
+  ],
+  "engine": [
+   {
+    "name": "VK-1F 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "RSIU-3 VHF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "SRO-1 敵我識別器",
+    "src": "A"
+   }
+  ]
  }
 }

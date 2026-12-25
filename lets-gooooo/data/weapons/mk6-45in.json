@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk6-45in",
- "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -126,18 +126,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "county-class",
-   "note": "艦艏 2 座雙聯",
-   "src": "A"
-  },
-  {
-   "id": "rothesay-class",
-   "note": "1 座雙聯",
-   "src": "C"
-  }
- ],
  "aliases": [
   "4.5 inch",
   "mk 6",
@@ -159,5 +147,26 @@
    "title": "Wikipedia：Rothesay-class frigate",
    "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
   }
+ },
+ "equip": {
+  "ammo": [
+   {
+    "name": "4.5 吋高爆彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "遙控伺服",
+    "note": "跟隨射控指揮儀",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "Mk 6 雙聯砲座",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sejong",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -231,6 +231,11 @@
    "type": "維基",
    "title": "Wikipedia：Link 16",
    "url": "https://en.wikipedia.org/wiki/Link_16"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：世宗大王級駆逐艦",
+   "url": "https://ja.wikipedia.org/wiki/世宗大王級駆逐艦"
   }
  },
  "ships": [
@@ -316,5 +321,179 @@
  ],
  "ships_asof": "2026-12",
  "ships_note": "機動艦隊 2025-02-01 由第七機動戰團擴編。來源只說這 9 艘編入第 71–73 戰隊，沒有逐艦對應；Batch II 的編制未載。",
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "Baseline 7 Phase 1；第二批 Baseline 9.C2",
+    "src": "SJ"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1D(V)",
+    "src": "SJ"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "AN/SPS-67(V)3 對海搜索雷達",
+    "src": "WJA"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-62 照射雷達",
+    "src": "SJ"
+   },
+   {
+    "name": "Sagem 紅外線搜索追蹤系統",
+    "src": "SJ"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "DSQS-21BZ-M 艦體聲納",
+    "src": "SJ"
+   },
+   {
+    "name": "SQR-220K 拖曳陣列聲納",
+    "src": "SJ"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SLQ-200K Sonata 電子戰系統",
+    "src": "SJ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "KDAGAIE Mk 2 誘餌發射器",
+    "src": "WJA"
+   },
+   {
+    "name": "SLQ-261K 魚雷誘餌",
+    "src": "WJA"
+   },
+   {
+    "name": "AN/SLQ-25 水精靈拖曳式魚雷誘餌",
+    "src": "WJA"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "第一批 80 管；第二批 48 管",
+    "src": "SJ"
+   },
+   {
+    "name": "K-VLS 垂直發射系統",
+    "note": "第一批 48 管；第二批 16 管",
+    "src": "SJ"
+   },
+   {
+    "name": "K-VLS II 垂直發射系統",
+    "note": "第二批 24 管",
+    "src": "SJ"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "Block IIIB／IV",
+    "src": "SJ"
+   },
+   {
+    "id": "sm3",
+    "note": "第二批",
+    "src": "SJ"
+   },
+   {
+    "id": "sm6",
+    "note": "第二批",
+    "src": "SJ"
+   },
+   {
+    "name": "K-SAAM 海弓防空飛彈",
+    "src": "SJ"
+   },
+   {
+    "name": "L-SAM 長程防空飛彈",
+    "note": "第二批",
+    "src": "SJ"
+   }
+  ],
+  "strike": [
+   {
+    "name": "海星反艦飛彈（SSM-700K）",
+    "note": "第一批 16 枚；第二批 8 枚",
+    "src": "SJ"
+   },
+   {
+    "name": "玄武三型巡弋飛彈",
+    "src": "SJ"
+   },
+   {
+    "name": "玄武四之二型彈道飛彈",
+    "note": "第二批",
+    "src": "SJ"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 4 ×1",
+    "src": "SJ"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "goalkeeper",
+    "note": "第一批 ×1",
+    "src": "SJ"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "第一批 ×1",
+    "src": "SJ"
+   },
+   {
+    "id": "ciws",
+    "note": "第二批 ×2",
+    "src": "SJ"
+   }
+  ],
+  "asw": [
+   {
+    "name": "三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "SJ"
+   },
+   {
+    "name": "青鯊輕型魚雷（K745）",
+    "src": "SJ"
+   },
+   {
+    "name": "紅鯊垂直發射反潛飛彈",
+    "src": "SJ"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "Super Lynx 或 SH-60，×2",
+    "src": "SJ"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×4，COGAG",
+    "src": "SJ"
+   }
+  ]
+ }
 }

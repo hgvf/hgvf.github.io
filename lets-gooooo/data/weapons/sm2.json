@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sm2",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -146,25 +146,6 @@
    "src": "NS"
   }
  ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "",
-   "src": "NS"
-  },
-  {
-   "id": "tico",
-   "note": "",
-   "src": "NS"
-  }
- ],
- "fired_by": [
-  {
-   "id": "mk41",
-   "note": "",
-   "src": "NS"
-  }
- ],
  "usage": [
   {
    "text": "慣性加指令中段導引，末段半主動；最高 Mach 3.5，升限 25,000 m 以上",
@@ -305,5 +286,63 @@
    "title": "Radartutorial：AN/SPG-62",
    "url": "https://www.radartutorial.eu/19.kartei/07.naval/en/karte047.en.html"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性與指令",
+    "note": "中段",
+    "src": "W66"
+   },
+   {
+    "name": "半主動雷達尋標器",
+    "note": "末端",
+    "src": "W66"
+   },
+   {
+    "name": "紅外線尋標器",
+    "note": "IIIB",
+    "src": "W66"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 104 雙推力固體火箭",
+    "src": "D66"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 115 爆破破片彈頭",
+    "src": "D66"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達近炸與觸發引信",
+    "src": "W66"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "NS"
+   },
+   {
+    "name": "Mk 26 雙臂發射架",
+    "note": "早期",
+    "src": "W66"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "src": "W66"
+   },
+   {
+    "name": "SPG-62 照射雷達",
+    "src": "R62"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "komar-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -203,13 +203,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "p-15-termit",
-   "note": "2 枚",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Egyptian Navy Komar",
@@ -289,6 +282,93 @@
    "type": "維基",
    "title": "Wikipedia：P-15 Termit",
    "url": "https://en.wikipedia.org/wiki/P-15_Termit"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Ракетные катера проекта 183-Р",
+   "url": "https://ru.wikipedia.org/wiki/Ракетные_катера_проекта_183-Р"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "none": "沒有，只有對海搜索雷達",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "MR-331 Rangout 搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Klyon 飛彈射控儀",
+    "note": "資料來自 Rangout 雷達",
+    "src": "WRU"
+   }
+  ],
+  "sonar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "ew": [
+   {
+    "name": "Nikhrom 敵我識別器",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Komar-class missile boat",
+    "日文維基百科：コマール型ミサイル艇",
+    "德文維基百科：Komar-Klasse",
+    "俄文維基百科：Ракетные катера проекта 183-Р",
+    "法文維基百科：Classe Komar"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "KT-67 單聯發射箱",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "id": "p-15-termit",
+    "note": "2 枚",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "2M-3M 雙聯 25 mm 機砲",
+    "note": "×1，1,000 發",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "2M-3M 雙聯 25 mm 機砲",
+    "note": "兼作近迫防空",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "M-50F 柴油機",
+    "note": "×4",
+    "src": "A"
+   }
+  ]
  }
 }

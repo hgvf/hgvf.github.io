@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "towed",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "sonar",
  "role": "towed",
@@ -91,18 +91,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "SQR-19 → TB-37U",
-   "src": "W"
-  },
-  {
-   "id": "kongo",
-   "note": "OQR-2",
-   "src": "K"
-  }
- ],
  "usage": [
   {
    "text": "慢速拖航時監聽，與艦艏聲納 SQS-53 和直升機配合定位潛艦",
@@ -128,5 +116,17 @@
   }
  },
  "variants_note": "AN/SQR-19 TACTAS；TB-37U MFTA（DDG-113 起，並回裝舊艦）；金剛級用 OQR-2",
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "partner": [
+   {
+    "id": "sqs53",
+    "src": "W"
+   },
+   {
+    "name": "SQQ-89 反潛作戰系統",
+    "src": "W"
+   }
+  ]
+ }
 }

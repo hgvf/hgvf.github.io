@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "shahed-131",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -214,5 +214,47 @@
    "url": "https://en.wikipedia.org/wiki/Abqaiq–Khurais_attack"
   }
  },
- "variants_note": "年份未查到的型號：Shahed 131（基本型）。"
+ "variants_note": "年份未查到的型號：Shahed 131（基本型）。",
+ "equip": {
+  "sensor": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "seeker": [
+   {
+    "name": "衛星定位與慣性導引",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "高爆戰鬥部",
+    "note": "10–20 kg",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "發射架與固體助推器",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Serat-1 汪克爾轉子發動機",
+    "note": "38 hp，仿 MDR-208",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shahed 131",
+    "日文維基百科：シャヘド131",
+    "德文維基百科：HESA Shahed 131",
+    "俄文維基百科：Shahed 131",
+    "法文維基百科：Shahed 131"
+   ]
+  }
+ }
 }

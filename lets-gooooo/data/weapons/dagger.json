@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "dagger",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -305,5 +305,91 @@
    "note": "1978 年為操作 Dagger 成立；1982 年從里奧格蘭德與聖胡利安出擊"
   }
  ],
- "units_asof": "2026-12"
+ "units_asof": "2026-12",
+ "equip": {
+  "radar": {
+   "none": "沒有主雷達，換取航程與掛載",
+   "src": "FDG"
+  },
+  "sensor": [
+   {
+    "name": "抬頭顯示器",
+    "note": "Finger 升級型",
+    "src": "FDG"
+   }
+  ],
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IAI Dagger",
+    "日文維基百科：ネシェル (航空機)",
+    "德文維基百科：IAI Nescher",
+    "俄文維基百科：IAI Nesher",
+    "法文維基百科：IAI Nesher"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IAI Dagger",
+    "日文維基百科：ネシェル (航空機)",
+    "德文維基百科：IAI Nescher",
+    "俄文維基百科：IAI Nesher",
+    "法文維基百科：IAI Nesher"
+   ]
+  },
+  "gun": [
+   {
+    "id": "defa-552",
+    "note": "×2，各 140 發",
+    "src": "FDG"
+   }
+  ],
+  "aam": [
+   {
+    "id": "shafrir-2",
+    "note": "×2",
+    "src": "FDG"
+   },
+   {
+    "id": "aim-9b",
+    "note": "改用 AIM-9D ×2",
+    "src": "FDG"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "FDG"
+  },
+  "bomb": [
+   {
+    "name": "無導引炸彈",
+    "note": "最多 5,774 kg",
+    "src": "FDG"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "FDG"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 9C 後燃渦噴發動機",
+    "note": "×1",
+    "src": "FDG"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IAI Dagger",
+    "日文維基百科：ネシェル (航空機)",
+    "德文維基百科：IAI Nescher",
+    "俄文維基百科：IAI Nesher",
+    "法文維基百科：IAI Nesher"
+   ]
+  }
+ }
 }

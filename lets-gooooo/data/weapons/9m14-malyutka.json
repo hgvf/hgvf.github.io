@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "9m14-malyutka",
- "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "atgm",
  "role": "infantry",
@@ -169,11 +169,48 @@
   }
  },
  "variants_note": "年份未查到的型號：9M14M（基本改良型，115 m/s）、9M14P1（重 11.4 kg）、Malyutka-2（彈頭 3.5 kg，130 m/s）。",
- "mounted_on": [
-  {
-   "id": "bmp-1",
-   "note": "4 枚",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "線導手動指令",
+    "note": "搖桿操縱，後期型改半自動",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "手提箱式發射架",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "9S415 導引裝置",
+    "note": "含潛望瞄準鏡",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "BRDM 裝甲車",
+    "src": "A"
+   },
+   {
+    "name": "直升機",
+    "src": "A"
+   }
+  ]
+ }
 }

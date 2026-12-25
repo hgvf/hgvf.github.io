@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-104",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -313,13 +313,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-9b",
-   "note": "一一三空戰使用",
-   "src": "C"
-  }
- ],
  "units_note": "一一三空戰由第三大隊第八中隊與第六偵察大隊出動。",
  "aliases": [
   "f104",
@@ -342,6 +335,147 @@
    "type": "報導",
    "title": "戰略風格：台灣海峽迄今最後一次空戰",
    "url": "https://today.line.me/tw/v2/article/pe25gNG"
+  },
+  "DSAPG": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APG 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apg.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "F15A NASARR 多功能雷達",
+    "note": "F-104G",
+    "src": "A"
+   },
+   {
+    "name": "ASG-14T1 測距雷達",
+    "note": "早期型",
+    "src": "A"
+   },
+   {
+    "name": "R-21G／M1 雷達",
+    "note": "F-104S",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASG-14 射控瞄準具",
+    "src": "A"
+   },
+   {
+    "name": "APG-34 計算式雷達瞄準具",
+    "note": "F-104C",
+    "src": "DSAPG"
+   }
+  ],
+  "ew": [
+   {
+    "name": "APR-25／26 雷達警告接收機",
+    "note": "越戰",
+    "src": "A"
+   },
+   {
+    "name": "ALR-46 雷達警告接收機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-70／72 干擾機",
+    "note": "F-104S",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Lockheed F-104 Starfighter",
+    "日文維基百科：F-104 (航空機)",
+    "德文維基百科：Lockheed F-104",
+    "俄文維基百科：Lockheed F-104 Starfighter",
+    "法文維基百科：Lockheed F-104 Starfighter"
+   ]
+  },
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "725 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "最多 4 枚，一一三空戰使用",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引火箭",
+    "src": "A"
+   },
+   {
+    "name": "戰術核彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J79 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-34 UHF 無線電",
+    "src": "A"
+   },
+   {
+    "name": "ARC-522 UHF 無線電",
+    "note": "F-104G",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-552 VHF／UHF 無線電",
+    "note": "F-104G",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-46 敵我識別器",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

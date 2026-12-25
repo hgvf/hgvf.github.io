@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "rothesay-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -192,38 +192,6 @@
    "who": "普利茅斯號",
    "result": "遭匕首式戰機投彈命中 4–5 枚（說法不一），全部沒有引爆，但引燃一枚深彈",
    "src": "B"
-  }
- ],
- "loadout": [
-  {
-   "id": "mk6-45in",
-   "note": "1 座雙聯",
-   "src": "A"
-  },
-  {
-   "id": "sea-cat",
-   "note": "1 座",
-   "src": "A"
-  },
-  {
-   "id": "limbo",
-   "note": "1 座",
-   "src": "A"
-  },
-  {
-   "id": "oerlikon-20mm",
-   "note": "2 門",
-   "src": "A"
-  },
-  {
-   "id": "corvus",
-   "note": "2 座",
-   "src": "A"
-  },
-  {
-   "id": "wasp",
-   "note": "1 架",
-   "src": "A"
   }
  ],
  "ships": [
@@ -429,6 +397,138 @@
    "type": "維基",
    "title": "Wikipedia：Operation Paraquet",
    "url": "https://en.wikipedia.org/wiki/Operation_Paraquet"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ロスシー級フリゲート",
+   "url": "https://ja.wikipedia.org/wiki/ロスシー級フリゲート"
   }
+ },
+ "equip": {
+  "cms": {
+   "none": "沒有電腦化戰鬥系統",
+   "src": "A"
+  },
+  "radar_air": [
+   {
+    "name": "993 型目標指示雷達",
+    "note": "改裝後，原為 293Q 型",
+    "src": "A"
+   },
+   {
+    "name": "277Q 型測高雷達",
+    "note": "建造時",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "978 型導航雷達",
+    "note": "改裝後，原為 974 型",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "903 型射控雷達（MRS-3）",
+    "note": "改裝後，原為 275 型",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "177 型搜索聲納",
+    "note": "改裝後，原為 174 型",
+    "src": "A"
+   },
+   {
+    "name": "162 型目標識別聲納",
+    "src": "A"
+   },
+   {
+    "name": "170 型攻擊聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "UA-3 電子支援系統",
+    "src": "WJA"
+   },
+   {
+    "name": "短波測向儀",
+    "src": "WJA"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "note": "2 座",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "改裝後 ×1",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "GWS-20，1 座",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "id": "mk6-45in",
+    "note": "1 座雙聯",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "建造時 ×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "2 門",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "limbo",
+    "note": "改裝後 1 座，原為 2 座",
+    "src": "A"
+   },
+   {
+    "name": "21 吋反潛魚雷管",
+    "note": "12 管，後拆除或未裝",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "wasp",
+    "note": "1 架",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Y-100 蒸汽動力",
+    "note": "鍋爐 ×2、渦輪 ×2",
+    "src": "A"
+   }
+  ]
  }
 }

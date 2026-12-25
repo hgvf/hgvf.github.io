@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "bayraktar-tb2",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "drone",
  "role": "ucav",
@@ -276,6 +276,11 @@
    "type": "官方",
    "title": "Baykar：Bayraktar TB2",
    "url": "https://baykartech.com/en/uav/bayraktar-tb2/"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：バイラクタル TB2",
+   "url": "https://ja.wikipedia.org/wiki/バイラクタル_TB2"
   }
  },
  "aliases": [
@@ -283,5 +288,76 @@
   "bayraktar"
  ],
  "count": 800,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "sensor": [
+   {
+    "name": "CATS 光電轉塔",
+    "src": "WP"
+   },
+   {
+    "name": "ASELFLIR-500 光電轉塔",
+    "src": "WP"
+   },
+   {
+    "name": "MX-15D 光電轉塔",
+    "note": "含雷射標定",
+    "src": "WP"
+   }
+  ],
+  "radar": [
+   {
+    "name": "多模式 AESA 雷達",
+    "note": "與光電球擇一",
+    "src": "WJA"
+   }
+  ],
+  "seeker": {
+   "none": "沒有，由操作員以光電轉塔瞄準",
+   "src": "WP"
+  },
+  "payload": [
+   {
+    "name": "MAM-L 微型導引彈",
+    "note": "4 個掛點",
+    "src": "WP"
+   },
+   {
+    "name": "MAM-C 微型導引彈",
+    "src": "WP"
+   },
+   {
+    "name": "Cirit 雷射導引火箭",
+    "src": "WP"
+   },
+   {
+    "name": "BOZOK 雷射導引炸彈",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "跑道滑跑起降",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Rotax 912 活塞發動機",
+    "note": "約 100 hp，後改 TM100 或 PD170",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "視距資料鏈",
+    "src": "BK"
+   },
+   {
+    "name": "衛星資料鏈",
+    "note": "TB2S",
+    "src": "BK"
+   }
+  ]
+ }
 }

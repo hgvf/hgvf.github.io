@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "churchill",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssn",
@@ -286,6 +286,11 @@
    "type": "維基",
    "title": "Wikipedia：HMS Conqueror (S48)",
    "url": "https://en.wikipedia.org/wiki/HMS_Conqueror_(S48)"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：チャーチル級原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/チャーチル級原子力潜水艦"
   }
  },
  "variants_note": "勇士級（Valiant）的安靜化改良版，三艘規格相同。",
@@ -293,5 +298,86 @@
   "conqueror",
   "征服者號",
   "ssn"
- ]
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "TCSS 9 射控系統（DCA）",
+    "src": "WJA"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "1006 型導航雷達",
+    "src": "WP"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "2001 型艦體聲納",
+    "note": "後換 2020 型",
+    "src": "WP"
+   },
+   {
+    "name": "2026 型拖曳陣列聲納",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "UAL 電子支援系統",
+    "src": "WJA"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Churchill-class submarine",
+    "日文維基百科：チャーチル級原子力潜水艦",
+    "德文維基百科：Churchill-Klasse",
+    "俄文維基百科：Подводные лодки типа «Черчилль»",
+    "法文維基百科：Classe Churchill"
+   ]
+  },
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×6，艦艏",
+    "src": "WP"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk8-torpedo",
+    "src": "WP"
+   },
+   {
+    "id": "tigerfish",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "1981 年起，潛射型",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "Rolls-Royce 壓水反應爐",
+    "note": "×1",
+    "src": "WP"
+   },
+   {
+    "name": "English Electric 蒸汽渦輪",
+    "note": "×2",
+    "src": "WP"
+   }
+  ]
+ }
 }

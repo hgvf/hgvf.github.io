@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "c-802",
- "status": "draft",
- "revision": "2026-12-24T19:31:01Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -195,13 +195,78 @@
    "type": "維基",
    "title": "Wikipedia：IRIS Dena",
    "url": "https://en.wikipedia.org/wiki/IRIS_Dena"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：YJ-83 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/YJ-83_(ミサイル)"
   }
  },
- "mounted_on": [
-  {
-   "id": "moudge-class",
-   "note": "努爾飛彈，最多 4 枚",
-   "src": "D"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "A"
+   },
+   {
+    "name": "紅外線影像尋標器",
+    "note": "部分型號",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "CTJ-2 渦輪噴射發動機",
+    "src": "A"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "190 公斤",
+    "src": "A"
+   },
+   {
+    "name": "半穿甲彈頭",
+    "note": "165 公斤，空射型",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲引信",
+    "src": "WJA"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "A"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "真主黨岸置陣地",
+    "note": "2006 年擊中哈尼特號",
+    "src": "A"
+   },
+   {
+    "name": "岸置部隊與戰機",
+    "src": "A"
+   }
+  ]
+ }
 }

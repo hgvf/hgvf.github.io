@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sp-2h-neptune",
- "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -264,6 +264,31 @@
    "type": "維基",
    "title": "Wikipedia：AN/APS-20",
    "url": "https://en.wikipedia.org/wiki/AN/APS-20"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSAPA": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APA to AN/APD 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apa2apd.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
  },
  "variants_note": "SP-2H 是 P-2H 的反潛升級型；日本另有川崎 P-2J",
@@ -281,11 +306,123 @@
   }
  ],
  "units_asof": "2026-12",
- "loadout": [
-  {
-   "id": "apr-neptune",
-   "note": "機腹雷達罩",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "id": "apr-neptune",
+    "note": "機腹雷達罩",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "機首觀測艙",
+    "src": "FNP"
+   }
+  ],
+  "mission": [
+   {
+    "name": "ASQ-8 磁異探測器",
+    "note": "尾桿",
+    "src": "FNP"
+   },
+   {
+    "name": "聲納浮標",
+    "note": "後機身投放，無線電監聽",
+    "src": "FNP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-3 與 ALR-8 電子反制接收機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "APR-9／13 雷達截收接收機",
+    "src": "DSAPR"
+   },
+   {
+    "name": "APA-69 測向機",
+    "src": "DSAPA"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲投放器",
+    "note": "OP-2E 改型",
+    "src": "FNP"
+   }
+  ],
+  "gun": [
+   {
+    "name": "機鼻 12.7 mm 雙聯機槍",
+    "note": "部分機型",
+    "src": "FNP"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "FNP"
+  },
+  "bomb": [
+   {
+    "name": "炸彈與水雷",
+    "note": "共 3,629 kg",
+    "src": "FNP"
+   },
+   {
+    "name": "2.75 吋火箭",
+    "note": "翼下莢艙",
+    "src": "FNP"
+   }
+  ],
+  "asw": [
+   {
+    "name": "魚雷",
+    "src": "FNP"
+   },
+   {
+    "name": "深水炸彈",
+    "src": "FNP"
+   }
+  ],
+  "pod": [
+   {
+    "name": "翼尖油箱",
+    "note": "右側前端裝探照燈",
+    "src": "FNP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "R-3350-32W 活塞發動機",
+    "note": "×2",
+    "src": "FNP"
+   },
+   {
+    "name": "J34-WE-34 渦噴發動機",
+    "note": "×2",
+    "src": "FNP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-52 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-38 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-552 VHF／UHF 無線電",
+    "note": "P-2J",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-6 敵我識別器",
+    "src": "DSAPX"
+   }
+  ]
+ }
 }

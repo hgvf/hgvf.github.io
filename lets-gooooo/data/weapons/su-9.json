@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "su-9",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -300,6 +300,86 @@
    "type": "維基",
    "title": "Wikipedia：1960 U-2 incident",
    "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Су-9",
+   "url": "https://ru.wikipedia.org/wiki/Су-9"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "TsD-30 截擊雷達",
+    "src": "WRU"
+   }
+  ],
+  "sensor": {
+   "none": "沒有另外的光電裝置，靠雷達瞄準",
+   "src": "WRU"
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sukhoi Su-9",
+    "日文維基百科：Su-9 (航空機)",
+    "德文維基百科：Suchoi Su-9",
+    "俄文維基百科：Су-9",
+    "法文維基百科：Soukhoï Su-9"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sukhoi Su-9",
+    "日文維基百科：Su-9 (航空機)",
+    "德文維基百科：Suchoi Su-9",
+    "俄文維基百科：Су-9",
+    "法文維基百科：Soukhoï Su-9"
+   ]
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aam": [
+   {
+    "name": "K-5 空對空飛彈",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": {
+   "none": "沒有，專責攔截",
+   "src": "A"
+  },
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "機腹 ×2",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "AL-7F-1-100 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "VHF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "src": "WRU"
+   }
+  ]
  }
 }

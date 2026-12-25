@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kc-135",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "tanker",
@@ -300,6 +300,102 @@
    "type": "新聞",
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
+  },
+  "DSAPN": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apn.html"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APN-59 搜索與氣象雷達",
+    "src": "DSAPN"
+   },
+   {
+    "name": "APQ-122 多功能雷達",
+    "note": "KC-135A",
+    "src": "DSAPQ"
+   }
+  ],
+  "mission": [
+   {
+    "name": "硬管加油系統",
+    "src": "A"
+   },
+   {
+    "name": "翼下軟管加油莢艙",
+    "note": "部分機",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "AN/ALR-75 雷達監視接收機",
+    "note": "NKC-135A 試驗機",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "AN/ALE-32 干擾絲投放器",
+    "note": "NKC-135 試驗機",
+    "src": "DSALE"
+   }
+  ],
+  "pod": [
+   {
+    "name": "MK.32B 翼下加油莢艙",
+    "note": "多點加油改裝",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F108-CF-100 渦扇發動機",
+    "note": "×4，R 型",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-65 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-190 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-34 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "保密語音衛星通信",
+    "note": "部分機",
+    "src": "A"
+   }
+  ]
  }
 }

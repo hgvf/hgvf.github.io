@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "b-2",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -270,13 +270,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "gbu-57",
-   "note": "2 枚",
-   "src": "B"
-  }
- ],
  "units_note": "全數由密蘇里州懷特曼基地的第 509 轟炸機聯隊操作（本次任務亦由此出發）。",
  "aliases": [
   "b2",
@@ -298,6 +291,145 @@
    "type": "新聞",
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-181 合成孔徑雷達",
+    "src": "DSAPQ"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Northrop B-2 Spirit",
+    "日文維基百科：B-2 (航空機)",
+    "德文維基百科：Northrop B-2",
+    "俄文維基百科：Northrop B-2 Spirit",
+    "法文維基百科：Northrop B-2 Spirit"
+   ]
+  },
+  "ew": [
+   {
+    "name": "APR-50 雷達分析與警告系統",
+    "src": "DSAPR"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Northrop B-2 Spirit",
+    "日文維基百科：B-2 (航空機)",
+    "德文維基百科：Northrop B-2",
+    "俄文維基百科：Northrop B-2 Spirit",
+    "法文維基百科：Northrop B-2 Spirit"
+   ]
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "name": "AGM-158 JASSM 巡弋飛彈",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "AGM-154 JSOW 滑翔武器",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "AGM-158C LRASM 反艦飛彈",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "gbu-57",
+    "note": "2 枚",
+    "src": "C"
+   },
+   {
+    "id": "mk-82",
+    "note": "×80",
+    "src": "A"
+   },
+   {
+    "id": "mk-84",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "GBU-31 JDAM 導引炸彈",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "B61／B83 核彈",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "pod": {
+   "none": "沒有，全部裝在彈艙內",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "F118-GE-100 渦扇發動機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-211 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-215 VHF／UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-234 衛星通信",
+    "src": "DSARC"
+   },
+   {
+    "name": "Link 16 資料鏈",
+    "src": "A"
+   },
+   {
+    "name": "APX-108 敵我識別應答器",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

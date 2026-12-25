@@ -109,6 +109,13 @@ aside{align-self:start;position:sticky;top:84px;max-height:calc(100vh - 96px);ov
 .tile .row svg{stroke:var(--acc);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .tile b{font-size:14px}
 .tile small{color:var(--mut);font-size:12px}
+.equip h5{margin:12px 0 6px;font-size:12px;font-weight:600;color:var(--mut)}
+.equip h4+h5{margin-top:2px}
+.tile em{font-style:normal;font-size:11px;color:var(--mut);line-height:1.2}
+.tile.plain{background:none;border-style:dashed}
+.tile.plain:hover{transform:none;border-color:var(--line);box-shadow:none}
+.eqn{margin:10px 0 0;font-size:13px;color:var(--mut)}.eqn b{color:var(--ink);margin-right:4px}
+.equip details.more{margin-top:8px;border:0;padding:0}
 .cc{font:700 12px var(--sans);color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:0 4px;background:#fffaf3}
 .tile .cc{position:absolute;top:6px;right:8px}
 .ccs{display:flex;flex-wrap:wrap;gap:4px}
@@ -118,6 +125,7 @@ aside{align-self:start;position:sticky;top:84px;max-height:calc(100vh - 96px);ov
 .vs{color:var(--mut);font-size:13px}
 details{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
 summary{cursor:pointer;color:var(--mut);font-size:13px;min-height:34px;display:flex;align-items:center}
+.equip details.more>summary{list-style:none}.equip details.more>summary::-webkit-details-marker{display:none}.equip details.more>summary::after{content:"▾";margin-left:6px;transition:transform .2s}.equip details.more[open]>summary::after{transform:rotate(180deg)}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td{padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{color:var(--mut);width:38%}

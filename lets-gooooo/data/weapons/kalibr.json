@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kalibr",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -146,18 +146,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "admiral-grigorovich-class",
-   "note": "UKSK 垂直發射器 8 管",
-   "src": "A"
-  },
-  {
-   "id": "kilo-class",
-   "note": "魚雷管發射，4 枚",
-   "src": "A"
-  }
- ],
  "aliases": [
   "caliber",
   "3m-14",
@@ -180,6 +168,73 @@
    "type": "新聞",
    "title": "Kyiv Independent：防空一夜擊落 18 枚飛彈",
    "url": "https://kyivindependent.com/air-defense-downs-18-missiles/"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Kalibr",
+   "url": "https://de.wikipedia.org/wiki/Kalibr"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航與 GLONASS",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "反艦型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭助推器",
+    "src": "A"
+   },
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "400–500 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "多模式引信",
+    "note": "可設觸發或飛越目標時引爆",
+    "src": "WDE"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載垂直發射系統",
+    "src": "A"
+   },
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   },
+   {
+    "name": "貨櫃式發射器",
+    "src": "A"
+   },
+   {
+    "name": "3R14 傾斜發射箱",
+    "note": "外銷型 3S14E",
+    "src": "WDE"
+   }
+  ],
+  "platform": [
+   {
+    "name": "岸置發射車",
+    "src": "A"
+   }
+  ]
  }
 }

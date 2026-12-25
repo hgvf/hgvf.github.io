@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "arrow-3",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "bmd",
@@ -195,5 +195,54 @@
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "萬向尋標頭",
+    "note": "可轉 90 度",
+    "src": "A"
+   },
+   {
+    "name": "慣性導航",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節火箭發動機",
+    "note": "推力向量",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "直接撞擊彈體",
+    "note": "無炸藥",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "none": "沒有，靠撞擊摧毀",
+   "src": "A"
+  },
+  "launcher": [
+   {
+    "name": "固定式發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "以色列防空部隊",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "綠松（Green Pine）雷達",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -58,8 +58,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
   "usage": [{"text": "通常怎麼用", "src": "s1"}],
   "combat": [{"date": "1982-05-04", "conflict": "福克蘭戰爭", "who": "發射方", "result": "結果", "src": "s2"}],
   "guidance": [{"phase": "末段", "method": "紅外線", "note": "", "src": "s1"}],
-  "mounted_on": [{"id": "arleigh-burke", "note": "", "src": "s1"}],
-  "fired_by": [],
+  "equip": {
+    "motor": [{"name": "固體火箭發動機", "src": "s1"}],
+    "launcher": [{"name": "Mk 49 發射器", "note": "21 聯裝", "src": "s1"}],
+    "platform": [{"id": "burke", "note": "", "src": "s1"}],
+    "fuze": {"value": null, "searched": ["navy.mil fact file", "Designation-Systems"]}
+  },
   "suppliers": [["子系統", "廠商", "s1"]],
   "sources": {"s1": {"type": "官方", "title": "頁面標題", "url": "https://…"}}
 }
@@ -76,9 +80,25 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `kpi`：最重要的 3 格 `[標籤, 顯示值, 單位, 出處]`。
 - `countries`：使用國 ISO 兩碼，研製國放第一個。
 - 沒有改型或實戰：陣列留空，另外填 `variants_note` 或 `combat_note` 說明。
-- 關聯要**雙向**：平台的 `loadout` 列了某飛彈，飛彈的 `mounted_on` 或 `fired_by` 也要列回去。對方也需要更新時，整包輸出 `{"weapons":[…]}`。
-- `mounted_on`／`fired_by`／`loadout` 的 `id` 必須是資料庫裡有的，或同一包新增的。
+- `equip`：搭載元件與彈藥，每一格都要處理，寫法見下節。
 - 更新既有資料時，`revision` 要比原本新；原本出處是 `unverified` 的數字要重新查。
+
+## 搭載元件與彈藥（`equip`）
+
+頁面右側的「搭載元件與彈藥」就是這一欄。每個分類有固定的欄位（下方規格表的「搭載 `equip`」那一行），**每一格都要落在三種狀態之一**：
+
+| 狀態 | 寫法 |
+|---|---|
+| 查到 | 陣列，一項一筆：`[{"id":"mk41","note":"90 管","src":"s1"},{"name":"AN/SPQ-9B 雷達","src":"s1"}]` |
+| 來源寫明沒有，或這型本來就不裝 | `{"none":"沒有艦砲","src":"s1"}` |
+| 查不到 | `{"value":null,"searched":["英文維基百科條目","NavWeaps"]}`，至少 2 個實際看過的地方 |
+
+- 資料庫有的裝備寫 `id`，頁面會連過去；沒有的寫 `name`。每一項都要有 `src`。
+- 關聯**寫一邊就好**：艦艇的 `sam` 列了 `sm2`，標準二型的頁面會自動出現那艘艦；反過來在飛彈的 `platform` 列了艦艇也一樣。兩邊都有來源時，寫在平台那邊。
+- 名稱寫型號加上是什麼：`AN/SLQ-32 電子戰系統`，不要只寫 `SLQ-32`。數量、批次、型別差異寫 `note`。
+- 只寫這一型真的裝過的。別的改型才有的要在 `note` 標明是哪一型。
+- `src` 那一頁要真的寫到這個型號，填完回頭搜一次；在別頁看到的就掛那一頁。
+- 舊寫法 `mounted_on`、`fired_by`、`loadout` 不再使用；檢查時會提醒改寫。
 
 ## 艦艇：逐艦名冊與單艦
 
@@ -154,6 +174,15 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 - `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `sam` 防空飛彈（kind: `munition`）
 
 `role` 選一個：`point` 近程防空飛彈（自衛）、`area` 區域防空飛彈、`bmd` 彈道飛彈防禦攔截彈、`manpads` 肩射防空飛彈
@@ -174,6 +203,16 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `reaction_time_s` 反應時間：數字，秒
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 - `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
 
 ### `airdefense` 防空系統（整套）（kind: `platform`）
 
@@ -200,6 +239,18 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.missile` 使用飛彈：整套系統使用的飛彈，新舊型都列
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.radar_air` 對空與多功能雷達：對空搜索、相位陣列、預警雷達
+- `equip.radar_fc` 射控雷達與光電：照射、追蹤雷達與光電射控
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.c2` 指揮與管制：指揮車、交戰控制站
+- `equip.chassis` 底盤或牽引車：載具底盤、牽引車、拖車
+- `equip.support` 支援車輛：裝填車、電源車、天線桅車
+
 還要附 `units` 部隊編制。
 
 ### `aam` 空對空飛彈（kind: `munition`）
@@ -224,6 +275,16 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明
 - `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
+
 ### `lam` 對地飛彈與巡弋飛彈（kind: `munition`）
 
 `role` 選一個：`cruise` 巡弋飛彈、`agm` 空對地飛彈、`arm` 反輻射飛彈
@@ -242,6 +303,15 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `launch_platforms` 發射平台：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 - `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 ### `ballistic` 彈道飛彈與火箭（kind: `munition`）
 
@@ -267,6 +337,15 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `stages` 節數與燃料：文字。幾節、固態或液態
 - `decoys` 突防手段：文字。誘餌、機動彈頭、電子干擾
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 還要附 `units` 部隊編制。
 
 ### `bomb` 炸彈與導引炸彈（kind: `munition`）
@@ -284,6 +363,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `accuracy_cep_m` 圓周誤差 CEP：數字，m
 - `launch_platforms` 發射平台：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
 
 ### `atgm` 反裝甲飛彈（kind: `munition`）
 
@@ -303,6 +390,15 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `launch_platforms` 發射平台：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.sight` 瞄具與附件：瞄準鏡、腳架、附件
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `infantry` 步兵武器（kind: `munition`）
 
 `role` 選一個：`rifle` 步槍、`sniper` 狙擊與精準步槍、`smg` 衝鋒槍與手槍、`mg` 機槍、`grenade` 榴彈發射器、`rocket` 火箭筒與無後座力砲（要多填，見下）
@@ -320,6 +416,13 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `sights` 瞄具與附件：文字
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.ammo` 使用彈藥：主要彈種
+- `equip.sight` 瞄具與附件：瞄準鏡、腳架、附件
+- `equip.mount` 砲塔與改型：砲塔、砲架、授權型的型號
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 `rocket` 火箭筒與無後座力砲另外要填：
 
@@ -339,6 +442,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `treaty` 條約限制：文字。渥太華公約、集束彈藥公約
 - `launch_platforms` 發射平台：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 `at` 反戰車地雷另外要填：
 
@@ -365,6 +474,16 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `launch_platforms` 發射平台：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.warhead` 彈頭：彈頭型號、重量、類型
+- `equip.fuze` 引信：近發、觸發、延遲
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
+
 ### `drone` 無人機與遊蕩彈藥（kind: `platform`）
 
 `role` 選一個：`recon` 偵察無人機、`ucav` 攻擊無人機、`loitering` 遊蕩彈藥
@@ -388,6 +507,18 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `autonomy` 自主與操控：文字。衛星或視距鏈路、自主程度、地面站
 - `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.radar` 雷達：本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」
+- `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
+- `equip.payload` 武器與酬載：掛載武器、彈頭、偵察酬載
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
+
+不用填的格子：`recon` 免 導引與尋標器；`loitering` 免 雷達。
+
 還要附 `units` 部隊編制。
 
 ### `gun` 艦砲與機砲（kind: `system`）
@@ -405,6 +536,13 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `weight_t` 重量：數字，t
 - `crew` 乘員：數字，人
 - `fire_control` 射控：文字
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.ammo` 使用彈藥：主要彈種
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
+- `equip.mount` 砲塔與改型：砲塔、砲架、授權型的型號
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 ### `artillery` 陸上火砲（kind: `platform`）
 
@@ -428,6 +566,17 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `crew` 乘員：數字，人
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.ammo` 使用彈藥：主要彈種
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.mg` 副武裝：同軸、車頂、艙門機槍與榴彈發射器
+- `equip.chassis` 底盤或牽引車：載具底盤、牽引車、拖車
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
+
+不用填的格子：`towed` 免 動力、副武裝、資料鏈與通信；`mortar` 免 動力、副武裝、資料鏈與通信。
 
 `spg` 自走砲另外要填：
 
@@ -458,6 +607,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `reaction_time_s` 反應時間：數字，秒
 - `ammo_type` 彈種：文字
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.radar` 雷達：本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.ammo` 使用彈藥：主要彈種
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `radar` 雷達（kind: `system`）
 
 `role` 選一個：`multifunction` 相位陣列多功能雷達、`search` 艦載搜索雷達、`fire-control` 射控雷達、`airborne` 機載雷達、`ground` 地面雷達
@@ -472,6 +629,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `radar_type` 雷達體制：文字
 - `role` 用途：文字
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.missile` 使用飛彈：整套系統使用的飛彈，新舊型都列
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `sonar` 聲納（kind: `system`）
 
 `role` 選一個：`hull` 艦體聲納、`towed` 拖曳陣列聲納、`dipping` 吊放聲納
@@ -483,6 +646,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `weight_t` 重量：數字，t
 - `role` 用途：文字
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `ew` 電子作戰與誘餌（kind: `system`）
 
 `role` 選一個：`suite` 電子支援與干擾系統、`esm` 電子支援（偵收）、`jammer` 干擾機、`decoy` 誘餌與干擾絲
@@ -493,6 +661,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `weight_kg` 全重：數字，kg
 - `ready_rounds` 待發彈藥：數字，發
 - `role` 用途：文字
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.munition` 可發射彈藥：能裝填的彈種
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 ### `cms` 戰鬥系統（kind: `system`）
 
@@ -510,6 +684,13 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `users` 搭載平台：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.radar` 雷達：本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.missile` 使用飛彈：整套系統使用的飛彈，新舊型都列
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `launcher` 發射器（kind: `system`）
 
 `role` 選一個：`vls` 垂直發射系統、`canister` 固定式發射箱、`rail` 旋臂發射架
@@ -523,6 +704,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
 - `users` 搭載平台：文字
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.munition` 可發射彈藥：能裝填的彈種
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
 ### `tube` 魚雷發射管（kind: `system`）
 
 `role` 選一個：`light` 輕型魚雷發射管、`heavy` 重型魚雷發射管
@@ -532,6 +719,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `munitions` 可發射彈藥：文字
 - `dimensions` 尺寸：文字
 - `weight_kg` 全重：數字，kg
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.munition` 可發射彈藥：能裝填的彈種
+- `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 ### `engine` 動力系統（kind: `system`）
 
@@ -544,6 +737,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `fuel` 燃料：文字
 - `engine_type` 引擎種類：文字
 - `users` 搭載平台：文字
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
 `jet` 噴射發動機另外要填：
 
@@ -581,6 +779,26 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
 - `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.cms` 戰鬥系統：指揮管制與戰鬥系統的型號
+- `equip.radar_air` 對空與多功能雷達：對空搜索、相位陣列、預警雷達
+- `equip.radar_sfc` 對海與導航雷達：對海搜索、導航、低空搜索雷達
+- `equip.radar_fc` 射控雷達與光電：照射、追蹤雷達與光電射控
+- `equip.sonar` 聲納：艦體、拖曳、吊放、側面陣列
+- `equip.ew` 電子戰與預警：電子偵收、干擾機、雷達警告
+- `equip.decoy` 誘餌與反制：干擾絲、熱焰彈、魚雷誘餌、煙幕
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.sam` 防空飛彈：能發射的防空飛彈
+- `equip.strike` 反艦與對地飛彈：反艦、巡弋、彈道、空對地、反輻射飛彈
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.ciws` 近迫與小口徑武器：近迫武器、機砲、機槍
+- `equip.asw` 反潛武器與發射管：魚雷、反潛火箭、深水炸彈與發射管
+- `equip.aircraft` 艦載機：常態或最多搭載的機型與數量
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+
+不用填的格子：`corvette` 免 戰鬥系統；`fast-attack` 免 戰鬥系統、艦載機；`amphibious` 免 戰鬥系統、反潛武器與發射管；`mine` 免 戰鬥系統、艦載機、反艦與對地飛彈。
+
 艦級還要附 `ships` 逐艦名冊。
 
 ### `carrier` 航空母艦（kind: `platform`）
@@ -616,6 +834,24 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
 - `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.cms` 戰鬥系統：指揮管制與戰鬥系統的型號
+- `equip.radar_air` 對空與多功能雷達：對空搜索、相位陣列、預警雷達
+- `equip.radar_sfc` 對海與導航雷達：對海搜索、導航、低空搜索雷達
+- `equip.radar_fc` 射控雷達與光電：照射、追蹤雷達與光電射控
+- `equip.sonar` 聲納：艦體、拖曳、吊放、側面陣列
+- `equip.ew` 電子戰與預警：電子偵收、干擾機、雷達警告
+- `equip.decoy` 誘餌與反制：干擾絲、熱焰彈、魚雷誘餌、煙幕
+- `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
+- `equip.sam` 防空飛彈：能發射的防空飛彈
+- `equip.strike` 反艦與對地飛彈：反艦、巡弋、彈道、空對地、反輻射飛彈
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.ciws` 近迫與小口徑武器：近迫武器、機砲、機槍
+- `equip.asw` 反潛武器與發射管：魚雷、反潛火箭、深水炸彈與發射管
+- `equip.aircraft` 艦載機：常態或最多搭載的機型與數量
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+
 艦級還要附 `ships` 逐艦名冊。
 
 ### `sub` 潛艦（kind: `platform`）
@@ -648,6 +884,19 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `armament` 武裝：文字
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.cms` 戰鬥系統：指揮管制與戰鬥系統的型號
+- `equip.radar_sfc` 對海與導航雷達：對海搜索、導航、低空搜索雷達
+- `equip.sonar` 聲納：艦體、拖曳、吊放、側面陣列
+- `equip.ew` 電子戰與預警：電子偵收、干擾機、雷達警告
+- `equip.decoy` 誘餌與反制：干擾絲、熱焰彈、魚雷誘餌、煙幕
+- `equip.tube` 魚雷發射管：管數與口徑
+- `equip.torpedo` 魚雷與水雷：能發射的魚雷與水雷
+- `equip.strike` 反艦與對地飛彈：反艦、巡弋、彈道、空對地、反輻射飛彈
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 
 `ssbn` 彈道飛彈潛艦另外要填：
 
@@ -707,6 +956,24 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `landing_m` 落地所需距離：數字，m。註明重量與條件
 - `stol` 短場起降能力：文字。短場、垂直、滑躍、彈射、簡易跑道
 - `refuel` 空中加油：文字。能否受油、錐管或硬管；能否替別人加油
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.radar` 雷達：本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.mission` 任務裝備：聲標、磁異探測、相機、預警或干擾任務系統
+- `equip.ew` 電子戰與預警：電子偵收、干擾機、雷達警告
+- `equip.decoy` 誘餌與反制：干擾絲、熱焰彈、魚雷誘餌、煙幕
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.aam` 空對空飛彈：能掛的空對空飛彈
+- `equip.strike` 反艦與對地飛彈：反艦、巡弋、彈道、空對地、反輻射飛彈
+- `equip.bomb` 炸彈與火箭：炸彈、導引炸彈、火箭、核彈
+- `equip.asw` 反潛武器與發射管：魚雷、反潛火箭、深水炸彈與發射管
+- `equip.pod` 莢艙與副油箱：副油箱、空中加油莢艙、偵察莢艙
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
+
+不用填的格子：`fighter` 免 任務裝備、反潛武器與發射管；`prop-fighter` 免 任務裝備、反潛武器與發射管、反艦與對地飛彈；`attack` 免 任務裝備、反潛武器與發射管；`bomber` 免 任務裝備、反潛武器與發射管；`tanker` 免 光電與瞄準裝置、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、主砲與機砲；`patrol` 免 空對空飛彈；`aew` 免 光電與瞄準裝置、主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`ew` 免 反潛武器與發射管、主砲與機砲、炸彈與火箭；`recon` 免 主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管；`transport` 免 任務裝備、主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`bizjet` 免 主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`trainer` 免 任務裝備、反潛武器與發射管、電子戰與預警。
 
 `fighter` 戰鬥機另外要填：
 
@@ -811,6 +1078,22 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `chaff` 箔條：文字。投放器型號與數量；其他誘餌也寫
 - `refuel` 空中加油：文字。能否受油、錐管或硬管；能否替別人加油
 
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.radar` 雷達：本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.sonar` 聲納：艦體、拖曳、吊放、側面陣列
+- `equip.ew` 電子戰與預警：電子偵收、干擾機、雷達警告
+- `equip.decoy` 誘餌與反制：干擾絲、熱焰彈、魚雷誘餌、煙幕
+- `equip.mg` 副武裝：同軸、車頂、艙門機槍與榴彈發射器
+- `equip.strike` 反艦與對地飛彈：反艦、巡弋、彈道、空對地、反輻射飛彈
+- `equip.bomb` 炸彈與火箭：炸彈、導引炸彈、火箭、核彈
+- `equip.asw` 反潛武器與發射管：魚雷、反潛火箭、深水炸彈與發射管
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
+
+不用填的格子：`attack` 免 聲納、反潛武器與發射管；`utility` 免 聲納、反潛武器與發射管、雷達；`transport` 免 聲納、反潛武器與發射管、雷達、反艦與對地飛彈、炸彈與火箭。
+
 `maritime` 海上／反潛直升機另外要填：
 
 - `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備
@@ -862,6 +1145,20 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `obstacle` 越障能力：文字。爬坡、越牆、越壕
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.gun` 主砲與機砲：主砲、副砲、機砲
+- `equip.ammo` 使用彈藥：主要彈種
+- `equip.mg` 副武裝：同軸、車頂、艙門機槍與榴彈發射器
+- `equip.atgm` 飛彈：反裝甲或防空飛彈
+- `equip.sensor` 光電與瞄準裝置：光電球、紅外線、瞄準莢艙、觀瞄鏡、頭盔瞄具
+- `equip.radar` 雷達：本身裝的雷達；步兵與牽引裝備沒有就寫「沒有」
+- `equip.aps` 主動防護與煙幕：主動防禦系統、煙幕發射器
+- `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
+
+不用填的格子：`mbt` 免 雷達；`light-tank` 免 雷達；`ifv` 免 雷達；`apc` 免 雷達、使用彈藥、飛彈；`spaa` 免 飛彈、主動防護與煙幕。
 
 `mbt` 主力戰車另外要填：
 

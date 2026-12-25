@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "m777",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "artillery",
  "role": "towed",
@@ -245,5 +245,54 @@
    "title": "Army Technology：M777",
    "url": "https://www.army-technology.com/projects/ufh/"
   }
+ },
+ "equip": {
+  "ammo": [
+   {
+    "name": "M795 高爆彈",
+    "note": "M795E1 底排彈 30 km",
+    "src": "A"
+   },
+   {
+    "name": "M107 高爆彈",
+    "src": "A"
+   },
+   {
+    "name": "M549 火箭增程彈",
+    "src": "A"
+   },
+   {
+    "name": "M982 神劍導引砲彈",
+    "note": "40 km",
+    "src": "A"
+   },
+   {
+    "name": "M712 銅斑蛇導引砲彈",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "數位射控系統",
+    "note": "A1、A2 型",
+    "src": "A"
+   },
+   {
+    "name": "DGMS（LINAPS）數位火砲管理系統",
+    "note": "加拿大型",
+    "src": "A"
+   },
+   {
+    "name": "EPIAFS 引信設定器",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "開腳式砲架",
+    "note": "牽引，可由直升機吊運",
+    "src": "A"
+   }
+  ]
  }
 }

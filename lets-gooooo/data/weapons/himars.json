@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "himars",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "artillery",
  "role": "mlrs",
@@ -328,5 +328,65 @@
   "海馬士"
  ],
  "count": 750,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "ammo": [
+   {
+    "name": "GMLRS 導引火箭",
+    "note": "×6",
+    "src": "WP"
+   },
+   {
+    "name": "GMLRS-ER 增程導引火箭",
+    "src": "WP"
+   },
+   {
+    "name": "ATACMS 戰術飛彈",
+    "note": "×1",
+    "src": "WP"
+   },
+   {
+    "name": "PrSM 精準打擊飛彈",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M142 HIMARS",
+    "日文維基百科：HIMARS",
+    "德文維基百科：HIMARS",
+    "俄文維基百科：M142 HIMARS",
+    "法文維基百科：M142 HIMARS"
+   ]
+  },
+  "mg": {
+   "none": "沒有固定武裝",
+   "src": "WP"
+  },
+  "chassis": [
+   {
+    "name": "FMTV 6×6 卡車底盤",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Caterpillar 3116 柴油機",
+    "note": "6.6 公升",
+    "src": "WP"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M142 HIMARS",
+    "日文維基百科：HIMARS",
+    "德文維基百科：HIMARS",
+    "俄文維基百科：M142 HIMARS",
+    "法文維基百科：M142 HIMARS"
+   ]
+  }
+ }
 }

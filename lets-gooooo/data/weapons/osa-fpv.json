@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "osa-fpv",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -178,5 +178,48 @@
    "title": "Wikipedia：Olenya airbase",
    "url": "https://en.wikipedia.org/wiki/Olenya_airbase"
   }
+ },
+ "equip": {
+  "sensor": [
+   {
+    "name": "攝影機",
+    "src": "A"
+   }
+  ],
+  "seeker": [
+   {
+    "name": "影像辨識輔助",
+    "note": "訊號中斷時用",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "炸藥戰鬥部",
+    "note": "約 3.2 kg",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "卡車木屋",
+    "note": "屋頂遙控掀開",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "電動機與旋翼",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "俄羅斯民用行動網路",
+    "note": "分析人士推測",
+    "src": "A"
+   }
+  ]
  }
 }

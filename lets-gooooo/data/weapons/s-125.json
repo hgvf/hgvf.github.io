@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "s-125",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -299,5 +299,71 @@
    "title": "Wikipedia：1999 F-117A shootdown",
    "url": "https://en.wikipedia.org/wiki/1999_F-117A_shootdown"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "V-600（5V24）飛彈",
+    "src": "A"
+   },
+   {
+    "name": "V-601（5V27）飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "2 聯或 4 聯固定發射架",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "P-15 目標搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "PRV-11 測高雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SNR-125 射控雷達",
+    "note": "北約 Low Blow",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "9Sh33A 電視攝影機",
+    "note": "光學追蹤通道",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "營級指揮車",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "固定陣地",
+    "note": "部分國家改裝成車載",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "ZIL 飛彈運輸車",
+    "note": "成對載運",
+    "src": "A"
+   }
+  ]
  }
 }

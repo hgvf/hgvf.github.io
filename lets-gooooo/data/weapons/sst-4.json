@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "sst-4",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -11,7 +11,7 @@
   "zh": "SST-4 線導魚雷",
   "en": "AEG SST-4"
  },
- "year": null,
+ "year": 1980,
  "maker": "德國 AEG，後為 Atlas Elektronik",
  "countries": [
   "AR",
@@ -144,13 +144,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "type-209",
-   "note": "阿根廷、希臘、土耳其使用",
-   "src": "A"
-  }
- ],
  "aliases": [
   "sst4",
   "sst torpedo"
@@ -171,5 +164,48 @@
    "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
    "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "線導",
+    "src": "A"
+   },
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動馬達",
+    "note": "電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導與潛艦射控電腦",
+    "src": "A"
+   }
+  ]
  }
 }

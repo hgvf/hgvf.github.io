@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "agm-88",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "arm",
@@ -158,23 +158,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "a-7",
-   "note": "首次實戰發射的載機",
-   "src": "A"
-  },
-  {
-   "id": "f-a-18c",
-   "note": "可掛載",
-   "src": "A"
-  },
-  {
-   "id": "f-15e",
-   "note": "可掛載",
-   "src": "A"
-  }
- ],
  "aliases": [
   "harm",
   "哈姆",
@@ -190,6 +173,80 @@
    "type": "維基",
    "title": "Wikipedia：1986 United States bombing of Libya",
    "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  },
+  "DS1": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AGM-88 HARM",
+   "url": "https://www.designation-systems.net/dusrm/m-88.html"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動雷達尋標器",
+    "note": "可追干擾源",
+    "src": "A"
+   },
+   {
+    "name": "GPS 與慣性導航",
+    "note": "後期型",
+    "src": "A"
+   },
+   {
+    "name": "毫米波主動雷達",
+    "note": "AARGM",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Thiokol SR113-TC-1 雙推力固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WAU-7/B 高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-111/B 雷射近炸引信",
+    "src": "DS1"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼下掛架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F-4G 野鼬",
+    "src": "A"
+   },
+   {
+    "name": "EA-6B 徘徊者",
+    "src": "A"
+   },
+   {
+    "name": "EA-18G 咆哮者",
+    "src": "A"
+   },
+   {
+    "id": "f-35",
+    "src": "A"
+   },
+   {
+    "name": "MiG-29",
+    "src": "A"
+   },
+   {
+    "name": "Su-27",
+    "src": "A"
+   }
+  ]
  }
 }

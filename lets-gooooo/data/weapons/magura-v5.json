@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "magura-v5",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -222,6 +222,60 @@
    "type": "維基",
    "title": "Wikipedia：Russian corvette Ivanovets",
    "url": "https://en.wikipedia.org/wiki/Russian_corvette_Ivanovets"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：MAGURA V5",
+   "url": "https://ru.wikipedia.org/wiki/MAGURA_V5"
   }
+ },
+ "equip": {
+  "sensor": [
+   {
+    "name": "攝影機",
+    "note": "影像即時回傳",
+    "src": "A"
+   }
+  ],
+  "seeker": [
+   {
+    "name": "衛星、慣性與影像導引",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "炸藥戰鬥部",
+    "note": "最多 300 kg",
+    "src": "A"
+   },
+   {
+    "id": "r-73",
+    "note": "改裝成「海龍」防空飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "水面下水",
+    "src": "A"
+   }
+  ],
+  "engine": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MAGURA V5",
+    "德文維基百科：MAGURA V5",
+    "俄文維基百科：MAGURA V5",
+    "法文維基百科：MAGURA V5",
+    "中文維基百科：MAGURA V5"
+   ]
+  },
+  "comms": [
+   {
+    "name": "備援通訊模組",
+    "src": "WRU"
+   }
+  ]
  }
 }

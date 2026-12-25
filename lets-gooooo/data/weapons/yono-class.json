@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "yono-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -235,13 +235,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "cht-02d",
-   "note": "2 枚",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Korean People's Navy Yono",
@@ -285,6 +278,94 @@
    "type": "維基",
    "title": "Wikipedia：Sinking of ROKS Cheonan",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_ROKS_Cheonan"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ヨノ型潜水艇",
+   "url": "https://ja.wikipedia.org/wiki/ヨノ型潜水艇"
   }
+ },
+ "equip": {
+  "cms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Yono-class submarine",
+    "日文維基百科：ヨノ型潜水艇",
+    "法文維基百科：Classe Yono",
+    "中文維基百科：鮭魚級潛艇 (朝鮮)",
+    "英文維基百科：Sinking of ROKS Cheonan"
+   ]
+  },
+  "radar_sfc": [
+   {
+    "name": "搜索雷達",
+    "note": "型號未公開",
+    "src": "WJA"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "聲納",
+    "note": "型號未公開",
+    "src": "WJA"
+   }
+  ],
+  "ew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Yono-class submarine",
+    "日文維基百科：ヨノ型潜水艇",
+    "法文維基百科：Classe Yono",
+    "中文維基百科：鮭魚級潛艇 (朝鮮)",
+    "英文維基百科：Sinking of ROKS Cheonan"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Yono-class submarine",
+    "日文維基百科：ヨノ型潜水艇",
+    "法文維基百科：Classe Yono",
+    "中文維基百科：鮭魚級潛艇 (朝鮮)",
+    "英文維基百科：Sinking of ROKS Cheonan"
+   ]
+  },
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "cht-02d",
+    "note": "2 枚",
+    "src": "A"
+   },
+   {
+    "name": "水雷",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "MTU 柴油機",
+    "note": "單軸",
+    "src": "A"
+   },
+   {
+    "name": "推進電動機",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ef-111a",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "ew",
@@ -263,6 +263,106 @@
    "type": "維基",
    "title": "Wikipedia：1986 United States bombing of Libya",
    "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：EF-111 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/EF-111_(航空機)"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-160 攻擊與測繪雷達",
+    "src": "DSAPQ"
+   },
+   {
+    "name": "APQ-146 地形追隨雷達",
+    "src": "A"
+   },
+   {
+    "name": "APN-218 都卜勒雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：General Dynamics–Grumman EF-111A Raven",
+    "日文維基百科：EF-111 (航空機)",
+    "德文維基百科：Grumman EF-111",
+    "俄文維基百科：General Dynamics/Grumman EF-111",
+    "法文維基百科：General Dynamics EF-111A Raven"
+   ]
+  },
+  "mission": [
+   {
+    "name": "ALQ-99E 干擾系統",
+    "note": "機腹發射天線罩長 16 呎，垂尾頂端為接收莢艙",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-99E 干擾系統",
+    "note": "全套約 6,000 磅",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-40 干擾絲投放器",
+    "src": "DSALE"
+   }
+  ],
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "pod": {
+   "none": "不用翼下莢艙，干擾設備裝在機腹與垂尾頂端",
+   "src": "WJA"
+  },
+  "engine": [
+   {
+    "name": "TF30-P-9 後燃渦扇發動機",
+    "note": "×2，早期為 P-3",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-112 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-64 敵我識別器",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

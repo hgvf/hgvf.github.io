@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "patriot",
- "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "lrad",
@@ -315,5 +315,90 @@
   "愛國者"
  ],
  "count": 1106,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "missile": [
+   {
+    "name": "PAC-2 GEM-T 攔截彈",
+    "src": "WP"
+   },
+   {
+    "name": "PAC-3 CRI 攔截彈",
+    "src": "WP"
+   },
+   {
+    "name": "PAC-3 MSE 攔截彈",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M901／M902／M903 發射架",
+    "note": "最多 8 具",
+    "src": "WP"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "MPQ-53／65／65A 相位陣列雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "MPQ-53／65／65A 相位陣列雷達",
+    "note": "同一部",
+    "src": "WP"
+   },
+   {
+    "name": "LTAMDS 雷達",
+    "note": "將取代",
+    "src": "WP"
+   }
+  ],
+  "sensor": {
+   "none": "沒有光電裝置，全靠雷達",
+   "src": "WP"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "c2": [
+   {
+    "name": "MSQ-104／132 交戰管制站",
+    "src": "WP"
+   },
+   {
+    "name": "資訊協調中心（ICC）",
+    "note": "營級",
+    "src": "WP"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "M860 半拖車",
+    "src": "WP"
+   },
+   {
+    "name": "M983 HEMTT 牽引車",
+    "src": "WP"
+   }
+  ],
+  "support": [
+   {
+    "name": "發電車",
+    "src": "WP"
+   },
+   {
+    "name": "天線桅杆車",
+    "src": "WP"
+   },
+   {
+    "name": "M985 HEMTT 裝填車",
+    "note": "附吊臂",
+    "src": "WP"
+   }
+  ]
+ }
 }

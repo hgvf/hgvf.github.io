@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "m-atv",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "apc",
@@ -231,18 +231,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "m2-browning",
-   "note": "遙控槍塔",
-   "src": "B"
-  },
-  {
-   "id": "mk19",
-   "note": "可選裝",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "US Army",
@@ -326,6 +314,61 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khasham",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  }
+ },
+ "equip": {
+  "gun": {
+   "none": "沒有主砲，只有槍塔",
+   "src": "A"
+  },
+  "mg": [
+   {
+    "id": "m2-browning",
+    "note": "遙控槍塔",
+    "src": "B"
+   },
+   {
+    "id": "mk19",
+    "note": "可選裝",
+    "src": "A"
+   },
+   {
+    "name": "M240 7.62 mm 機槍",
+    "src": "A"
+   },
+   {
+    "id": "tow",
+    "note": "可選裝發射器",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "M153 CROWS 遙控武器站",
+    "note": "M1277 型",
+    "src": "A"
+   }
+  ],
+  "aps": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "Caterpillar C7 柴油機",
+    "note": "7.2 公升",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Oshkosh M-ATV",
+    "日文維基百科：M-ATV",
+    "德文維基百科：Oshkosh M-ATV",
+    "俄文維基百科：Oshkosh M-ATV",
+    "法文維基百科：Oshkosh M-ATV"
+   ]
   }
  }
 }

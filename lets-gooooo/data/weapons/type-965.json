@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-965",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "radar",
  "role": "search",
@@ -94,23 +94,6 @@
    "src": "F965"
   }
  ],
- "mounted_on": [
-  {
-   "id": "type42",
-   "note": "965R（Batch 1）",
-   "src": "F965"
-  },
-  {
-   "id": "county-class",
-   "note": "965M / 965P",
-   "src": "F965"
-  },
-  {
-   "id": "hms-hermes",
-   "note": "965M",
-   "src": "F965"
-  }
- ],
  "usage": [
   {
    "text": "遠程對空預警，再把目標交給 992 型與 909 型",
@@ -149,5 +132,27 @@
    "title": "中文維基百科：965型雷達",
    "url": "https://zh.wikipedia.org/wiki/965型雷達"
   }
+ },
+ "equip": {
+  "partner": [
+   {
+    "name": "敵我識別天線",
+    "src": "F965"
+   }
+  ],
+  "missile": {
+   "none": "沒有，只做遠程預警",
+   "src": "F965"
+  },
+  "platform": [
+   {
+    "name": "利安德級巡防艦",
+    "src": "F965"
+   },
+   {
+    "name": "部族級巡防艦",
+    "src": "F965"
+   }
+  ]
  }
 }

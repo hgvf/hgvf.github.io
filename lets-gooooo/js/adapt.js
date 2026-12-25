@@ -1,5 +1,6 @@
 import { tiers } from './classify.js';
 import { country } from './store.js';
+import { equipSlots, slotState } from './validate.js';
 // adapt.js — turns data/weapons/*.json records into the compact tables weapons/app.js draws from.
 export function adapt(map, spec, terms) {
   const D = { SRC: { Q: ['?', '尚未對照來源', ''] }, E: {}, CC: {}, CAT: {}, DER: {}, SUP: {}, GRP: {}, DIR: {}, ALIAS: {}, USE: {}, SIM: {}, PROF: {}, GUIDE: {}, GTERM: terms };
@@ -26,6 +27,7 @@ export function adapt(map, spec, terms) {
     e.vars = (r.variants || []).map(v => [v.name, v.year, v.note || '', sk(v.src)]);
     const L = a => a.filter(o => map[o.id]).map(o => [o.id, o.note || '', sk(o.src)]);
     if (r.mounted_on) e.on = L(r.mounted_on); if (r.fired_by) e.by = L(r.fired_by); if (r.loadout) e.loads = L(r.loadout);
+    e.eq = slots(r, spec, map, sk);
     if (r.usage?.length || r.combat?.length || r.combat_note) D.USE[r.id] = { use: (r.usage || []).map(u => [u.text, sk(u.src)]), war: (r.combat || []).map(w => [w.date, w.conflict, w.who || '', w.result, sk(w.src)]), note: r.combat_note || '' };
     if (r.guidance) D.GUIDE[r.id] = r.guidance.map(g => [g.phase, g.method, g.note || '', sk(g.src)]);
     if (r.profile) D.PROF[r.id] = rekey(r.profile);
@@ -34,5 +36,45 @@ export function adapt(map, spec, terms) {
     if (r.derived) D.DER[r.id] = rekey(r.derived);
     for (const a of r.aliases || []) D.ALIAS[a] = r.id;
   }
+  link(D, map, spec);
   return D;
+}
+/** 搭載, slot by slot: { key, label, group, icon, items: [[id|null, name, note, src]], none, src, unk }. */
+function slots(r, spec, map, sk) {
+  const keys = [...new Set([...equipSlots(spec, r.category, r.role).map(f => f.key), ...Object.keys(r.equip || {}).filter(k => spec.equip[k])])];
+  return keys.filter(k => r.equip?.[k]).map(key => {
+    const v = r.equip[key], f = spec.equip[key], st = slotState(v);
+    return { key, label: f.label, group: f.group, icon: f.icon, none: st === 'none' ? v.none : '', src: st === 'none' ? sk(v.src) : '', unk: st === 'unk' ? v.searched : null,
+      items: st === 'has' ? v.map(x => map[x.id] ? [x.id, map[x.id].name.zh, x.note || '', sk(x.src)] : [null, x.name || x.id, x.note || '', sk(x.src)]) : [] };
+  });
+}
+/** Each link is written once, on either side; the other side's page is filled in from here. */
+function link(D, map, spec) {
+  const back = {};
+  // a part that names its carrier under 搭載平台: add it to the slot of the carrier where that kind of part belongs
+  for (const r of Object.values(map)) for (const [id, , note, src] of D.E[r.id].eq.find(s => s.key === 'platform')?.items || []) {
+    const c = id && map[id], eq = c && D.E[id].eq; if (!c || eq.some(s => s.items.some(x => x[0] === r.id))) continue;
+    const key = (spec.equip_home[r.category] || []).find(k => spec.categories[c.category].equip.includes(k)); if (!key) continue;
+    const f = spec.equip[key], item = [r.id, r.name.zh, note, src], s = eq.find(x => x.key === key);
+    if (s) { s.items.push(item); s.none = ''; s.unk = null; } else eq.push({ key, label: f.label, group: f.group, icon: f.icon, none: '', src: '', unk: null, items: [item] });
+  }
+  for (const r of Object.values(map)) for (const s of D.E[r.id].eq) if (s.key !== 'platform') for (const [id, , note, src] of s.items) if (id && !(back[id] ??= []).some(x => x[0] === r.id)) back[id].push([r.id, note, src]);
+  for (const r of Object.values(map)) {
+    const e = D.E[r.id], own = new Set(e.eq.flatMap(s => s.items.map(x => x[0]))), kindOf = id => map[id].kind, firing = id => ['launcher', 'tube'].includes(map[id].category);
+    const inbound = (back[r.id] || []).filter(x => !own.has(x[0])), item = x => [x[0], map[x[0]].name.zh, x[1], x[2]];
+    const add = (key, label, group, icon, L) => {
+      if (!L.length) return; const s = e.eq.find(x => x.key === key);
+      if (s) { s.items.push(...L.map(item)); s.none = ''; s.unk = null; } else e.eq.push({ key, label, group, icon, none: '', src: '', unk: null, items: L.map(item) });
+    };
+    const plats = inbound.filter(x => kindOf(x[0]) === 'platform');
+    if (r.kind === 'platform') add('aboard', '搭載於', 'air', 'ship', plats); else add('platform', spec.equip.platform.label, 'air', 'ship', plats);
+    add('launcher', spec.equip.launcher.label, 'missile', 'vls', inbound.filter(x => kindOf(x[0]) !== 'platform' && firing(x[0])));
+    add('within', '搭配或整合於', 'sense', 'radar', inbound.filter(x => kindOf(x[0]) !== 'platform' && !firing(x[0])));
+    // short lists for the picture's link rail and the Burke cutaway
+    const ids = f => e.eq.filter(f).flatMap(s => s.items.filter(x => x[0]).map(x => [x[0], x[2], x[3]]));
+    const merge = (k, l) => { const have = new Set((e[k] || []).map(x => x[0])); l = [...(e[k] || []), ...l.filter(x => !have.has(x[0]) && have.add(x[0]))]; if (l.length) e[k] = l; };
+    if (r.kind !== 'platform') merge('on', ids(s => s.key === 'platform')); else merge('at', ids(s => s.key === 'aboard'));
+    merge('by', ids(s => s.key === 'launcher' && r.kind === 'munition').filter(x => firing(x[0])));
+    merge('loads', ids(s => !['platform', 'aboard', 'within'].includes(s.key) && !(s.key === 'launcher' && r.kind === 'munition')));
+  }
 }

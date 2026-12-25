@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk11-depth-charge",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "asw",
  "role": "mortar",
@@ -166,16 +166,50 @@
  "todo": [
   "服役年份與裝藥量未查到"
  ],
- "mounted_on": [
-  {
-   "id": "wessex",
-   "note": "2 枚",
+ "equip": {
+  "seeker": {
+   "none": "沒有導引",
    "src": "A"
   },
-  {
-   "id": "wasp",
-   "note": "2 枚",
+  "motor": {
+   "none": "沒有，空投後自由下沉",
+   "src": "A"
+  },
+  "warhead": [
+   {
+    "name": "高爆藥",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "水壓定深引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "直升機掛架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "lynx",
+    "src": "A"
+   },
+   {
+    "name": "灰背隼直升機",
+    "src": "A"
+   },
+   {
+    "name": "野貓直升機",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "沒有，由機組員設定深度",
    "src": "A"
   }
- ]
+ }
 }

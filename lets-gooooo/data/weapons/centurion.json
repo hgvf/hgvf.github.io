@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "centurion",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -316,6 +316,107 @@
    "type": "維基",
    "title": "Wikipedia：Valley of Tears",
    "url": "https://en.wikipedia.org/wiki/Valley_of_Tears"
+  },
+  "QF20": {
+   "type": "維基",
+   "title": "Wikipedia：Ordnance QF 20-pounder",
+   "url": "https://en.wikipedia.org/wiki/Ordnance_QF_20-pounder"
+  },
+  "L7W": {
+   "type": "維基",
+   "title": "Wikipedia：Royal Ordnance L7",
+   "url": "https://en.wikipedia.org/wiki/Royal_Ordnance_L7"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "L7 105 mm 線膛砲",
+    "note": "早期為 17 磅或 20 磅砲",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "脫殼穿甲彈（APDS）",
+    "note": "20 磅砲",
+    "src": "QF20"
+   },
+   {
+    "name": "風帽穿甲彈（APCBC）",
+    "note": "20 磅砲",
+    "src": "QF20"
+   },
+   {
+    "name": "高爆彈",
+    "note": "20 磅砲",
+    "src": "QF20"
+   },
+   {
+    "name": "發煙彈",
+    "note": "20 磅砲",
+    "src": "QF20"
+   },
+   {
+    "name": "霰彈",
+    "note": "20 磅砲，580 顆鋼珠",
+    "src": "QF20"
+   },
+   {
+    "name": "脫殼穿甲彈（APDS）",
+    "note": "105 mm L7 砲",
+    "src": "L7W"
+   },
+   {
+    "name": "碎甲彈（HESH）",
+    "note": "105 mm L7 砲",
+    "src": "L7W"
+   }
+  ],
+  "mg": [
+   {
+    "name": "7.62 mm 並列機槍",
+    "src": "A"
+   },
+   {
+    "id": "m2-browning",
+    "note": "部分以色列車",
+    "src": "A"
+   }
+  ],
+  "atgm": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "光學瞄準鏡與火砲穩定器",
+    "note": "Mk 3 起",
+    "src": "A"
+   }
+  ],
+  "aps": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "AVDS-1790 柴油機",
+    "note": "以色列型",
+    "src": "A"
+   },
+   {
+    "name": "Rolls-Royce Meteor 4B 汽油機",
+    "note": "原型",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "美製車載無線電",
+    "note": "以色列型，型號未載",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "shafrir-2",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -186,11 +186,55 @@
    "url": "https://en.wikipedia.org/wiki/Operation_Rimon_20"
   }
  },
- "mounted_on": [
-  {
-   "id": "mirage-iii",
-   "note": "以色列機使用",
-   "src": "B"
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "11 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼下發射軌",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "鷲式（Nesher）",
+    "src": "A"
+   },
+   {
+    "name": "幼獅（Kfir）",
+    "src": "A"
+   },
+   {
+    "name": "F-4E 幽靈",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "沒有專用射控，由駕駛員目視瞄準",
+   "src": "A"
   }
- ]
+ }
 }

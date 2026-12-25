@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "khalij-fars",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "srbm",
@@ -201,5 +201,51 @@
    "title": "Wikipedia：USS Carney",
    "url": "https://en.wikipedia.org/wiki/USS_Carney"
   }
+ },
+ "units_note": "伊朗革命衛隊航太部隊使用，部隊未公布。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   },
+   {
+    "name": "光電尋標器",
+    "note": "末端",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆或子母彈頭",
+    "note": "650 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Persian Gulf (missile)",
+    "英文維基百科：USS Carney"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "陸基機動發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "伊朗革命衛隊",
+    "src": "A"
+   }
+  ]
  }
 }

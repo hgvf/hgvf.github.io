@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "apr-neptune",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "radar",
  "role": "airborne",
@@ -131,13 +131,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "sp-2h-neptune",
-   "note": "機腹雷達罩",
-   "src": "A"
-  }
- ],
  "aliases": [
   "aps-20",
   "海王星雷達"
@@ -152,6 +145,47 @@
    "type": "維基",
    "title": "Wikipedia：Lockheed P-2 Neptune",
    "url": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune"
+  },
+  "HMSS": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
+  },
+  "WA1J": {
+   "type": "維基",
+   "title": "日文維基百科：A-1 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/A-1_(%E8%88%AA%E7%A9%BA%E6%A9%9F)"
   }
+ },
+ "equip": {
+  "partner": [
+   {
+    "id": "super-etendard",
+    "note": "1982 年 SP-2H 定位雪菲爾號後，把位置傳給攻擊機",
+    "src": "HMSS"
+   }
+  ],
+  "missile": {
+   "none": "沒有，只做搜索",
+   "src": "A"
+  },
+  "platform": [
+   {
+    "name": "天襲者 AD-3W 預警型",
+    "src": "A"
+   },
+   {
+    "name": "塘鵝 AEW.3",
+    "src": "A"
+   },
+   {
+    "name": "沙克爾頓 AEW.2",
+    "src": "A"
+   },
+   {
+    "name": "天襲者 AD-5W 預警型",
+    "src": "WA1J"
+   }
+  ]
  }
 }

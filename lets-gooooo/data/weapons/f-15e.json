@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-15e",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -283,33 +283,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-120",
-   "note": "最多 8 枚",
-   "src": "A"
-  },
-  {
-   "id": "agm-65",
-   "note": "6 枚",
-   "src": "A"
-  },
-  {
-   "id": "gbu-10",
-   "note": "雷射導引炸彈",
-   "src": "A"
-  },
-  {
-   "id": "mk-82",
-   "note": "無導引炸彈",
-   "src": "A"
-  },
-  {
-   "id": "agm-88",
-   "note": "可掛載",
-   "src": "A"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "f15e",
@@ -331,6 +304,185 @@
    "type": "報導",
    "title": "Sandboxx：美軍特戰部隊如何擋住瓦格納",
    "url": "https://www.sandboxx.us/news/how-us-special-forces-took-on-wagner-group-mercenaries-in-an-intense-4-hour-battle/"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-70 雷達",
+    "note": "後換 APG-82 相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAQ-14 藍盾瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "狙擊手瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "AAQ-28 萊特寧瞄準莢艙",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-135 干擾系統",
+    "src": "A"
+   },
+   {
+    "name": "ALR-56 雷達警告接收機",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-131 干擾莢艙",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-250 EPAWSS 電子戰系統",
+    "note": "新機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-45 干擾絲與熱焰彈投放器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "500 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-120",
+    "note": "最多 8 枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-9l",
+    "note": "最多 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-7",
+    "note": "最多 4 枚",
+    "src": "A"
+   },
+   {
+    "name": "Python 4／Python 5 空對空飛彈",
+    "note": "以色列 F-15I",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-65",
+    "note": "6 枚",
+    "src": "A"
+   },
+   {
+    "name": "AGM-84H/K SLAM-ER 遠距攻陸飛彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "AGM-158 JASSM 巡弋飛彈",
+    "src": "A"
+   },
+   {
+    "name": "AGM-154 JSOW 滑翔武器",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "id": "mk-84",
+    "src": "A"
+   },
+   {
+    "id": "gbu-10",
+    "note": "雷射導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "GBU-31／38 JDAM 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "GBU-28 鑽地彈",
+    "src": "A"
+   },
+   {
+    "name": "GBU-39 小直徑炸彈",
+    "src": "A"
+   },
+   {
+    "name": "B61 核彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "600 加侖 ×3",
+    "src": "A"
+   },
+   {
+    "name": "順形油箱",
+    "src": "A"
+   },
+   {
+    "name": "ASQ-236 雷達莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F100-PW-220 後燃渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link 16 資料鏈",
+    "src": "A"
+   },
+   {
+    "name": "ARC-164 HAVE QUICK II UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-190 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-119 敵我識別應答器",
+    "src": "DSAPX"
+   }
+  ]
  }
 }

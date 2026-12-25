@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ah-64",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "heli",
  "role": "attack",
@@ -347,6 +347,21 @@
    "type": "維基",
    "title": "Wikipedia：AGM-114 Hellfire",
    "url": "https://en.wikipedia.org/wiki/AGM-114_Hellfire"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSAVQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AT to AN/AV 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-at2av.html"
   }
  },
  "aliases": [
@@ -356,11 +371,99 @@
  ],
  "count": 2700,
  "count_src": "WP",
- "loadout": [
-  {
-   "id": "agm-114",
-   "note": "最多 16 枚",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-78 長弓毫米波雷達",
+    "note": "追蹤 128 個、排序 16 個",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "TADS/PNVS 目標獲得與夜視系統",
+    "src": "WP"
+   },
+   {
+    "name": "IHADSS 頭盔瞄具",
+    "note": "機砲跟著視線轉",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-136 雷達干擾機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-211 整合射頻反制系統",
+    "note": "SIRFC",
+    "src": "DSALQ"
+   },
+   {
+    "name": "APR-48 雷達頻率干涉儀",
+    "src": "DSAPR"
+   },
+   {
+    "name": "AVR-2 雷射警告器",
+    "src": "DSAVQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALQ-144 紅外線干擾器",
+    "src": "DSALQ"
+   }
+  ],
+  "mg": [
+   {
+    "name": "M230 30 mm 鏈砲",
+    "note": "1,200 發",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-114",
+    "note": "最多 16 枚",
+    "src": "A"
+   },
+   {
+    "name": "AGM-179 JAGM 飛彈",
+    "src": "WP"
+   },
+   {
+    "name": "刺針飛彈",
+    "note": "自衛用",
+    "src": "WP"
+   },
+   {
+    "name": "Spike NLOS 飛彈",
+    "src": "WP"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "九頭蛇 70 火箭",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T700-GE-701D 渦軸發動機",
+    "note": "×2，各 1,994 shp",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link 16 資料鏈",
+    "src": "WP"
+   },
+   {
+    "name": "MUMT-X 有人／無人協同系統",
+    "src": "WP"
+   }
+  ]
+ }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "oto127lw",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -100,7 +100,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [],
  "usage": [
   {
    "text": "對海、對岸與對空，發射 Vulcano 可遠距離精準對岸打擊",
@@ -116,5 +115,53 @@
   }
  },
  "variants_note": "由 54 倍徑輕量型改進而來",
- "combat_note": "所讀來源沒有寫實戰紀錄"
+ "combat_note": "所讀來源沒有寫實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "127 mm 高爆彈",
+    "note": "觸發、近炸與可控近炸引信",
+    "src": "VL"
+   },
+   {
+    "name": "照明彈",
+    "src": "VL"
+   },
+   {
+    "name": "Vulcano 增程彈",
+    "src": "VL"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "日文維基百科：オート・メラーラ 127 mm 砲",
+    "NavWeaps：Italy 127 mm/64 LW"
+   ]
+  },
+  "mount": [
+   {
+    "name": "單管輕量砲塔",
+    "note": "64 倍徑",
+    "src": "VL"
+   }
+  ],
+  "platform": [
+   {
+    "name": "巴登·符騰堡級巡防艦（F125）",
+    "note": "德國",
+    "src": "VL"
+   },
+   {
+    "name": "卡洛·貝爾加米尼級巡防艦",
+    "note": "義大利",
+    "src": "VL"
+   },
+   {
+    "name": "七省級巡防艦",
+    "note": "荷蘭，換裝",
+    "src": "VL"
+   }
+  ]
+ }
 }

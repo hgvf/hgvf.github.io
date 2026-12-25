@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "essm",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -146,24 +146,6 @@
    "src": "WE"
   }
  ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "",
-   "src": "N"
-  },
-  {
-   "id": "nimitz-class",
-   "src": "P_NIMITZCLAS"
-  }
- ],
- "fired_by": [
-  {
-   "id": "mk41",
-   "note": "每格 4 枚",
-   "src": "WE"
-  }
- ],
  "usage": [
   {
    "text": "一個 Mk 41 管裝 4 枚；中段資料鏈，Block 1 末段半主動、Block 2 雙模",
@@ -278,5 +260,80 @@
    "title": "Wikipedia：Nimitz-class aircraft carrier",
    "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "note": "Block 1",
+    "src": "WE"
+   },
+   {
+    "name": "主動／半主動雙模尋標器",
+    "note": "Block 2",
+    "src": "WE"
+   },
+   {
+    "name": "資料鏈",
+    "note": "中段更新",
+    "src": "WE"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 134 Mod 0 固體火箭",
+    "src": "WE"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "爆破破片彈頭",
+    "note": "39 公斤",
+    "src": "WE"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "WE"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "每格 4 枚",
+    "src": "WE"
+   },
+   {
+    "name": "Mk 29 發射架",
+    "src": "WE"
+   },
+   {
+    "name": "Mk 48 垂直發射系統",
+    "src": "WE"
+   },
+   {
+    "name": "Mk 56 垂直發射系統",
+    "src": "WE"
+   },
+   {
+    "name": "Mk 57 垂直發射系統",
+    "src": "WE"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "src": "WE"
+   },
+   {
+    "name": "APAR 雷達與 SEWACO 戰鬥系統",
+    "src": "WE"
+   },
+   {
+    "name": "北約海麻雀射控系統",
+    "src": "WE"
+   }
+  ]
  }
 }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-53-torpedo",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -189,18 +189,79 @@
    "type": "維基",
    "title": "Wikipedia：Kilo-class submarine",
    "url": "https://en.wikipedia.org/wiki/Kilo-class_submarine"
+  },
+  "NWR": {
+   "type": "NavWeaps",
+   "title": "NavWeaps：Russia / USSR Torpedoes Post-World War II",
+   "url": "http://www.navweaps.com/Weapons/WTRussian_post-WWII.php"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：53-65",
+   "url": "https://de.wikipedia.org/wiki/53-65"
   }
  },
- "mounted_on": [
-  {
-   "id": "foxtrot-class",
-   "note": "22 枚，1962 年其中 1 枚為核彈頭",
-   "src": "B"
-  },
-  {
-   "id": "kilo-class",
-   "note": "533 mm 魚雷",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "直航",
+    "note": "早期型",
+    "src": "A"
+   },
+   {
+    "name": "聲導引",
+    "note": "戰後型",
+    "src": "A"
+   },
+   {
+    "name": "尾流自導",
+    "note": "53-65 起",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "熱動力或電動發動機",
+    "note": "依型號",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   },
+   {
+    "name": "核彈頭",
+    "note": "約 1 萬噸當量",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "主動磁性引信",
+    "note": "53-39PM 改型",
+    "src": "NWR"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯驅逐艦與魚雷艇",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "潛艦射控系統",
+    "note": "53-65A 型起可由電子介面輸入目標資料",
+    "src": "WDE"
+   }
+  ]
+ }
 }

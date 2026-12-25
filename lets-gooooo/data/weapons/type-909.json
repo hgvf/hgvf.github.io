@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-909",
- "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "radar",
  "role": "fire-control",
@@ -97,13 +97,6 @@
   ]
  ],
  "variants": [],
- "mounted_on": [
-  {
-   "id": "type42",
-   "note": "× 2",
-   "src": "F42"
-  }
- ],
  "usage": [
   {
    "text": "追蹤並照射目標，海標槍全程靠反射波歸向",
@@ -141,5 +134,25 @@
    "url": "https://marconiradarhistory.pbworks.com/Major-achievements-of-Marconi-Radar"
   }
  },
- "variants_note": "所讀來源沒有列出分型"
+ "variants_note": "所讀來源沒有列出分型",
+ "equip": {
+  "partner": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "src": "R9"
+   }
+  ],
+  "missile": [
+   {
+    "id": "sea-dart",
+    "src": "FSD"
+   }
+  ],
+  "platform": [
+   {
+    "name": "布里斯托號驅逐艦",
+    "src": "R9"
+   }
+  ]
+ }
 }

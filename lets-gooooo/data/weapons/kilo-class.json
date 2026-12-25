@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kilo-class",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -243,18 +243,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "kalibr",
-   "note": "魚雷管發射，4 枚",
-   "src": "A"
-  },
-  {
-   "id": "type-53-torpedo",
-   "note": "533 mm 魚雷",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Novorossiysk",
@@ -332,6 +320,109 @@
    "type": "新聞",
    "title": "RFE/RL：俄國海軍的乾船塢難題",
    "url": "https://www.rferl.org/a/russia-navy-dry-dock-problem-ukraine-/32595547.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 877 «Палтус»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_877_«Палтус»"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：キロ型潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/キロ型潜水艦"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Kilo",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Kilo"
   }
+ },
+ "equip": {
+  "cms": [
+   {
+    "name": "MVU-110EM Uzel 射控系統",
+    "src": "WJA"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Kodak 瞬時雷達成像裝置",
+    "note": "水面充電時掃描周圍",
+    "src": "WJA"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-400 Rubikon 聲納系統",
+    "src": "WRU"
+   },
+   {
+    "name": "MG-519 Arfa 探雷避碰聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Brick Group 電子偵測系統",
+    "src": "WFR"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Kilo-class submarine",
+    "日文維基百科：キロ型潜水艦",
+    "德文維基百科：Projekt 877",
+    "俄文維基百科：Подводные лодки проекта 877 «Палтус»",
+    "法文維基百科：Classe Kilo"
+   ]
+  },
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×6",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "type-53-torpedo",
+    "note": "18 枚",
+    "src": "A"
+   },
+   {
+    "name": "水雷",
+    "note": "24 枚，取代魚雷",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "魚雷管發射，4 枚",
+    "src": "A"
+   },
+   {
+    "name": "Strela-3 或 Igla-1 肩射防空飛彈",
+    "note": "8 枚，外銷艇可能沒有",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油發電機",
+    "note": "1,000 kW ×2",
+    "src": "A"
+   },
+   {
+    "name": "推進電動機",
+    "note": "5,500–6,800 shp",
+    "src": "A"
+   }
+  ]
  }
 }

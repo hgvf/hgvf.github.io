@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "b-52",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -266,6 +266,119 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khasham",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-166 轟炸導航雷達",
+    "src": "DSAPQ"
+   },
+   {
+    "name": "APQ-188 相位陣列雷達",
+    "note": "換裝中",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASQ-151 光電觀視系統",
+    "src": "A"
+   },
+   {
+    "name": "萊特寧瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "狙擊手瞄準莢艙",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-155 干擾管理系統",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-172 干擾系統",
+    "src": "A"
+   },
+   {
+    "name": "ALR-46 雷達警告接收機",
+    "src": "A"
+   },
+   {
+    "name": "ALR-20A 全景接收機",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-153 飛彈來襲警告",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-20 熱焰彈投放器",
+    "note": "192 枚",
+    "src": "A"
+   },
+   {
+    "name": "ALE-24 干擾絲投放器",
+    "note": "1,125 束",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61 火神 20 mm 機尾砲",
+    "note": "1991 年拆除",
+    "src": "A"
+   }
+  ],
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "name": "AGM-86 空射巡弋飛彈",
+    "src": "A"
+   },
+   {
+    "name": "AGM-158 JASSM 巡弋飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "多種炸彈與水雷",
+    "note": "約 32 噸",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "翼下掛架",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "TF33-P-3/103 渦扇發動機",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-210 超視距軟體無線電",
+    "src": "A"
+   }
+  ]
  }
 }

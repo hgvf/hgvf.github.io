@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ah-1w",
- "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "heli",
  "role": "attack",
@@ -313,6 +313,16 @@
    "type": "維基",
    "title": "Wikipedia：BGM-71 TOW",
    "url": "https://en.wikipedia.org/wiki/BGM-71_TOW"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
  },
  "aliases": [
@@ -322,11 +332,95 @@
  ],
  "count": 1271,
  "count_src": "WP",
- "loadout": [
-  {
-   "id": "tow",
-   "note": "",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar": {
+   "none": "沒有搜索雷達",
+   "src": "WP"
+  },
+  "sensor": [
+   {
+    "name": "夜間瞄準系統（NTS）",
+    "note": "紅外線與雷射標定",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "APR-39 雷達警告接收機",
+    "src": "TN"
+   },
+   {
+    "name": "ALQ-144A 紅外線干擾器",
+    "src": "TN"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-39 干擾絲與熱焰彈投放器",
+    "src": "TN"
+   }
+  ],
+  "mg": [
+   {
+    "name": "M197 20 mm 機砲",
+    "note": "機鼻砲塔，750 發",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tow",
+    "note": "最多 8 枚",
+    "src": "WP"
+   },
+   {
+    "id": "agm-114",
+    "note": "最多 8 枚",
+    "src": "WP"
+   },
+   {
+    "id": "agm-65",
+    "note": "最多 2 枚",
+    "src": "WP"
+   },
+   {
+    "id": "aim-9l",
+    "note": "自衛用 ×2",
+    "src": "WP"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "九頭蛇 70 火箭",
+    "note": "7 或 19 管莢艙",
+    "src": "WP"
+   },
+   {
+    "name": "祖尼 127 mm 火箭",
+    "note": "×8",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T700-GE-401 渦軸發動機",
+    "note": "×2，各 1,690 shp",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-182 HF／VHF／UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-210 UHF／VHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-100 敵我識別應答器",
+    "src": "DSAPX"
+   }
+  ]
+ }
 }

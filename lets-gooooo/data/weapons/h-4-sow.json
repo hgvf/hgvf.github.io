@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "h-4-sow",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "bomb",
  "role": "glide",
@@ -134,23 +134,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "mirage-5",
-   "note": "ROSE 升級型",
-   "src": "A"
-  },
-  {
-   "id": "mirage-iii",
-   "note": "ROSE 升級型",
-   "src": "A"
-  },
-  {
-   "id": "jf-17",
-   "note": "可掛載",
-   "src": "A"
-  }
- ],
  "aliases": [
   "h4",
   "h-2"
@@ -166,5 +149,33 @@
    "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
    "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "光電與紅外線尋標器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：H-4 SOW",
+    "英文維基百科：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "fc": [
+   {
+    "name": "資料鏈",
+    "note": "由載機導引",
+    "src": "A"
+   }
+  ]
  }
 }

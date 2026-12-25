@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "super-etendard",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -253,23 +253,6 @@
   ]
  ],
  "variants": [],
- "loadout": [
-  {
-   "id": "exocet-am39",
-   "note": "× 1",
-   "src": "FSE"
-  },
-  {
-   "id": "defa-552",
-   "note": "× 2",
-   "src": "FSE"
-  },
-  {
-   "id": "agave",
-   "note": "",
-   "src": "FSE"
-  }
- ],
  "usage": [
   {
    "text": "掛 1 枚 AM39 加 1 副油箱，高—低—高作戰半徑 850 km",
@@ -327,6 +310,11 @@
    "type": "維基",
    "title": "Wikipedia：Snecma Atar",
    "url": "https://en.wikipedia.org/wiki/Snecma_Atar"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Super-Étendard",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Super-Étendard"
   }
  },
  "variants_note": "法國後期升級為 SEM（現代化型），換裝 Anémone 雷達並可夜間攻擊",
@@ -387,5 +375,123 @@
    "note": "向法國借用"
   }
  ],
- "units_asof": "2026-12"
+ "units_asof": "2026-12",
+ "equip": {
+  "radar": [
+   {
+    "id": "agave",
+    "src": "FSE"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "UAT-40 中央電腦與攻擊系統",
+    "note": "升級型 UAT-90",
+    "src": "FSE"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Sherloc 雷達警告接收機",
+    "src": "WFR"
+   },
+   {
+    "name": "Barracuda 干擾莢艙",
+    "src": "WFR"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Alkan 5081 干擾絲與熱焰彈投放莢艙",
+    "src": "WFR"
+   }
+  ],
+  "gun": [
+   {
+    "id": "defa-552",
+    "note": "× 2，各 125 發",
+    "src": "FSE"
+   }
+  ],
+  "aam": [
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "×2",
+    "src": "FSE"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet-am39",
+    "note": "× 1",
+    "src": "FSE"
+   },
+   {
+    "name": "AS-30L 雷射導引飛彈",
+    "note": "×2",
+    "src": "FSE"
+   },
+   {
+    "name": "ASMP 核飛彈",
+    "note": "法軍",
+    "src": "WFR"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "無導引與雷射導引炸彈",
+    "src": "FSE"
+   },
+   {
+    "name": "AN-52 核彈",
+    "note": "法軍",
+    "src": "FSE"
+   },
+   {
+    "name": "SNEB 68 mm 火箭",
+    "note": "18 管莢艙 ×4",
+    "src": "FSE"
+   }
+  ],
+  "pod": [
+   {
+    "name": "夥伴加油莢艙",
+    "src": "FSE"
+   },
+   {
+    "name": "副油箱",
+    "src": "FSE"
+   },
+   {
+    "name": "ATLIS 雷射標定莢艙",
+    "src": "WFR"
+   },
+   {
+    "name": "Damoclès 雷射標定莢艙",
+    "src": "WFR"
+   },
+   {
+    "name": "CRM 280 偵察莢艙",
+    "src": "WFR"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 8K-50 渦噴發動機",
+    "note": "×1，49 kN",
+    "src": "FSE"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Saturn Have Quick 保密無線電",
+    "src": "WFR"
+   },
+   {
+    "name": "VHF／FM 無線電",
+    "note": "與地面部隊通聯",
+    "src": "WFR"
+   }
+  ]
+ }
 }

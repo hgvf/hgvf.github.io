@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mirage-5",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -303,18 +303,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "h-4-sow",
-   "note": "巴基斯坦機",
-   "src": "C"
-  },
-  {
-   "id": "defa-552",
-   "note": "2 門",
-   "src": "A"
-  }
- ],
  "units_note": "巴基斯坦 1970 年購入 28 架 5PA 開始，部隊未逐一列出。",
  "aliases": [
   "mirage v",
@@ -339,6 +327,117 @@
    "type": "維基",
    "title": "Wikipedia：H-4 SOW",
    "url": "https://en.wikipedia.org/wiki/H-4_SOW"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Mirage 5",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_5"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Aïda 測距雷達",
+    "note": "部分外銷型改裝 Cyrano 或 Agave",
+    "src": "WFR"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "TMV630 雷射測距儀",
+    "note": "比利時升級型",
+    "src": "WFR"
+   },
+   {
+    "name": "抬頭顯示器",
+    "note": "比利時升級型",
+    "src": "WFR"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Sherloc 雷達警告接收機",
+    "note": "升級型",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "AN/ALE-40 干擾絲與熱焰彈投放器",
+    "note": "升級型",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "defa-552",
+    "note": "2 門，各 125 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet-am39",
+    "note": "巴基斯坦機",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "h-4-sow",
+    "note": "巴基斯坦機",
+    "src": "C"
+   },
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "SNEB 68 mm 火箭",
+    "note": "JL-100 莢艙 ×2",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱與 JL-100 混合莢艙",
+    "src": "A"
+   },
+   {
+    "name": "偵察莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 9C 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "保密無線電",
+    "note": "升級型",
+    "src": "A"
+   },
+   {
+    "name": "敵我識別器",
+    "note": "升級型",
+    "src": "A"
+   }
+  ]
  }
 }

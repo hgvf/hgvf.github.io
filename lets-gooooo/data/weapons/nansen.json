@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "nansen",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -252,5 +252,146 @@
  ],
  "ships_asof": "2026-12",
  "ships_note": "來源沒有寫母港與所屬戰隊。",
- "variants_note": "沒有分批"
+ "variants_note": "沒有分批",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "src": "FN"
+   },
+   {
+    "name": "MSI 2005F 反潛作戰系統",
+    "src": "FN"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1F",
+    "src": "FN"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "RSR 210N 對空對海監視雷達",
+    "src": "FN"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 82 射控系統與 SPG-62",
+    "note": "×2",
+    "src": "FN"
+   },
+   {
+    "name": "Vigy 20 光電指揮儀",
+    "src": "FN"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MRS 2000 艦體聲納",
+    "src": "FN"
+   },
+   {
+    "name": "CAPTAS Mk II V1 拖曳陣列聲納",
+    "src": "FN"
+   }
+  ],
+  "ew": [
+   {
+    "name": "CS-3701 電子戰系統",
+    "src": "FN"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Terma DL-12T 誘餌發射器",
+    "src": "FN"
+   },
+   {
+    "name": "Loki 反魚雷誘餌",
+    "src": "FN"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "8 管，預留第二組",
+    "src": "FN"
+   },
+   {
+    "name": "NSM 發射箱",
+    "note": "×8",
+    "src": "FN"
+   }
+  ],
+  "sam": [
+   {
+    "id": "essm",
+    "note": "最多 32 枚",
+    "src": "FN"
+   }
+  ],
+  "strike": [
+   {
+    "id": "nsm",
+    "note": "×8",
+    "src": "FN"
+   }
+  ],
+  "gun": [
+   {
+    "name": "OTO 76 mm 超快速艦砲",
+    "note": "×1",
+    "src": "FN"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "m2-browning",
+    "note": "遙控槍塔 ×3",
+    "src": "FN"
+   },
+   {
+    "name": "MG 3 機槍",
+    "note": "×2",
+    "src": "FN"
+   }
+  ],
+  "asw": [
+   {
+    "name": "魚雷發射管",
+    "note": "×4",
+    "src": "FN"
+   },
+   {
+    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "src": "FN"
+   },
+   {
+    "name": "深水炸彈",
+    "src": "FN"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "中型反潛直升機",
+    "note": "×1",
+    "src": "FN"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "21.5 MW ×1",
+    "src": "FN"
+   },
+   {
+    "name": "BAZAN BRAVO 12V 柴油機",
+    "note": "4.5 MW ×2",
+    "src": "FN"
+   }
+  ]
+ }
 }

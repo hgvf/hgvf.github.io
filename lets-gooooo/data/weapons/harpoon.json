@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "harpoon",
- "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -151,70 +151,6 @@
    "year": 1998,
    "note": "艦射 124 km 以上",
    "src": "NH"
-  }
- ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "Flight I/II，4 或 8 枚",
-   "src": "W"
-  },
-  {
-   "id": "tico",
-   "note": "8 枚",
-   "src": "WT"
-  },
-  {
-   "id": "a-6e",
-   "src": "P_A6E"
-  },
-  {
-   "id": "saar3-class",
-   "src": "P_SAAR3CLASS"
-  },
-  {
-   "id": "soryu-class",
-   "src": "P_SORYUCLASS"
-  },
-  {
-   "id": "hai-kun-class",
-   "src": "P_HAIKUNCLAS"
-  },
-  {
-   "id": "churchill",
-   "src": "P_CHURCHILL"
-  },
-  {
-   "id": "pohang-class",
-   "note": "部分艦 4 枚",
-   "src": "A"
-  },
-  {
-   "id": "saar5-class",
-   "note": "8 枚",
-   "src": "B"
-  },
-  {
-   "id": "los-angeles-class",
-   "note": "魚雷管發射",
-   "src": "C"
-  },
-  {
-   "id": "p-8",
-   "note": "翼下掛架",
-   "src": "D"
-  },
-  {
-   "id": "kaman-class",
-   "note": "4 枚",
-   "src": "E"
-  }
- ],
- "fired_by": [
-  {
-   "id": "mk141",
-   "note": "2 × Mk 141 發射架",
-   "src": "W"
   }
  ],
  "usage": [
@@ -474,5 +410,58 @@
    "title": "Wikipedia：Operation Morvarid",
    "url": "https://en.wikipedia.org/wiki/Operation_Morvarid"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WH"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "WH"
+   }
+  ],
+  "motor": [
+   {
+    "name": "J402 渦輪噴射發動機",
+    "src": "WH"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "WH"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-18/B 侵徹爆破破片彈頭",
+    "note": "488 磅",
+    "src": "DH"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "WH"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk141",
+    "note": "2 × Mk 141 發射架",
+    "src": "W"
+   },
+   {
+    "name": "533 mm 魚雷管",
+    "note": "UGM-84",
+    "src": "WH"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "WH"
+   }
+  ]
  }
 }

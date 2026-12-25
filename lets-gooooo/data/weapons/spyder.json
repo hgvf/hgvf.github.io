@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "spyder",
- "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -231,6 +231,88 @@
    "type": "維基",
    "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
    "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：SPYDER",
+   "url": "https://de.wikipedia.org/wiki/SPYDER"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "怪蛇 5 型飛彈（Python-5）",
+    "src": "A"
+   },
+   {
+    "name": "德比飛彈（Derby）",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四聯裝發射車",
+    "note": "每連 ×6",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "EL/M-2106 ATAR 雷達",
+    "note": "SPYDER-SR",
+    "src": "A"
+   },
+   {
+    "name": "EL/M-2084 雷達",
+    "note": "SPYDER-MR",
+    "src": "A"
+   }
+  ],
+  "radar_fc": {
+   "none": "不需要照射雷達，飛彈自帶尋標器",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "TOPLITE 光電感測器",
+    "note": "含 FLIR、CCD 攝影機與雷射測距儀",
+    "src": "WDE"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "c2": [
+   {
+    "name": "指揮管制車（CCU）",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "Tatra 817 卡車",
+    "src": "A"
+   },
+   {
+    "name": "Mercedes-Benz Actros 卡車",
+    "src": "A"
+   },
+   {
+    "name": "MAN TGS 卡車",
+    "src": "A"
+   },
+   {
+    "name": "Scania P 卡車",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "再補給車",
+    "note": "每連 ×1",
+    "src": "A"
+   }
+  ]
  }
 }

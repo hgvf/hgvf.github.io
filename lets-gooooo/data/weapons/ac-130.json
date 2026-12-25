@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ac-130",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -353,6 +353,132 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khafji",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "DSAAR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AAA to AN/ADW 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-aa2ad.html"
+  },
+  "DSASQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ASQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-asq.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-180 合成孔徑雷達",
+    "note": "AC-130U",
+    "src": "A"
+   },
+   {
+    "name": "APQ-150 信標追蹤雷達",
+    "note": "AC-130H",
+    "src": "DSAPQ"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAQ-26 紅外線偵測儀",
+    "src": "A"
+   },
+   {
+    "name": "AAQ-39 光電與紅外線感測系統",
+    "src": "DSAAR"
+   },
+   {
+    "name": "ASQ-145 低光度電視",
+    "src": "DSASQ"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-69 雷達警告接收機",
+    "src": "A"
+   },
+   {
+    "name": "AAR-44 飛彈來襲警告",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-172 干擾系統",
+    "src": "A"
+   },
+   {
+    "name": "ALQ-196 低頻段干擾機",
+    "src": "A"
+   },
+   {
+    "name": "AAQ-24 定向紅外線反制系統",
+    "src": "DSAAR"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-47 干擾絲與熱焰彈投放器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M102 105 mm 榴彈砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "M61 火神 20 mm 機砲",
+    "note": "×2，2000 年前後拆除",
+    "src": "A"
+   }
+  ],
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有，J 型才有地獄火",
+   "src": "A"
+  },
+  "bomb": {
+   "none": "沒有，H 型只有側射火砲",
+   "src": "A"
+  },
+  "pod": {
+   "none": "沒有莢艙，靠空中加油延長滯空",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "T56-A-15 渦槳發動機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-187 UHF 衛星通信",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-26 通信機",
+    "src": "DSARC"
+   }
+  ]
  }
 }

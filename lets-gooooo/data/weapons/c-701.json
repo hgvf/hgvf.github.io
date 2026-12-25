@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "c-701",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "ssm",
  "role": "light",
@@ -155,6 +155,61 @@
    "type": "維基",
    "title": "Wikipedia：INS Hanit",
    "url": "https://en.wikipedia.org/wiki/INS_Hanit"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：YJ-7 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/YJ-7_(ミサイル)"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "電視、紅外線、雷射、主動雷達或毫米波尋標器",
+    "note": "可更換",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "雙推力固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲高爆彈頭",
+    "note": "30.5 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：YJ-7",
+    "日文維基百科：YJ-7 (ミサイル)",
+    "德文維基百科：YJ-7",
+    "法文維基百科：C-701",
+    "英文維基百科：INS Hanit"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "箱式發射器",
+    "note": "彈翼折疊收納，艦載、岸基通用",
+    "src": "WJA"
+   }
+  ],
+  "platform": [
+   {
+    "name": "真主黨岸置陣地",
+    "note": "另一說 2006 年擊中哈尼特號的是本型",
+    "src": "B"
+   },
+   {
+    "name": "快艇、直升機與岸置發射車",
+    "src": "A"
+   }
+  ]
  }
 }

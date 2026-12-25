@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "rafale",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -287,18 +287,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "storm-shadow",
-   "note": "SCALP-EG，最多 2 枚",
-   "src": "A"
-  },
-  {
-   "id": "exocet-am39",
-   "note": "機腹 1 枚",
-   "src": "A"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "飆風",
@@ -314,6 +302,118 @@
    "type": "維基",
    "title": "Wikipedia：2025 India–Pakistan conflict",
    "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Rafale",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Rafale"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "RBE2-AA 相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OSF 前視紅外線與光電系統",
+    "src": "A"
+   },
+   {
+    "name": "大馬士革瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "TALIOS 瞄準莢艙",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SPECTRA 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "模組化干擾彈發射器",
+    "note": "×4",
+    "src": "WFR"
+   },
+   {
+    "name": "Spirale 干擾絲投放器",
+    "note": "×2",
+    "src": "WFR"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GIAT 30 30 mm 機砲",
+    "note": "125 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "name": "MICA 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "流星空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "storm-shadow",
+    "note": "SCALP-EG，最多 2 枚",
+    "src": "A"
+   },
+   {
+    "id": "exocet-am39",
+    "note": "機腹 1 枚",
+    "src": "A"
+   },
+   {
+    "name": "ASMP-A 核飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "AASM 鐵鎚導引武器",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "最多 ×5",
+    "src": "A"
+   },
+   {
+    "name": "AREOS 偵察莢艙",
+    "src": "A"
+   },
+   {
+    "name": "夥伴加油莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "M88-4e 後燃渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "VHF／UHF 保密無線電",
+    "src": "A"
+   }
+  ]
  }
 }

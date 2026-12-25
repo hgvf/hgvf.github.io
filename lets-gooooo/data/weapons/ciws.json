@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "ciws",
- "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -110,56 +110,6 @@
    "year": 1999,
    "note": "加裝光電感測器",
    "src": "NP"
-  }
- ],
- "mounted_on": [
-  {
-   "id": "burke",
-   "note": "2 座 → DDG-85 起 1 座",
-   "src": "W"
-  },
-  {
-   "id": "tico",
-   "note": "2 座",
-   "src": "WT"
-  },
-  {
-   "id": "kongo",
-   "note": "2 座",
-   "src": "K"
-  },
-  {
-   "id": "perry",
-   "note": "Block 1B",
-   "src": "NP"
-  },
-  {
-   "id": "atago",
-   "note": "2 座",
-   "src": "WA"
-  },
-  {
-   "id": "maya",
-   "note": "2 座",
-   "src": "WY"
-  },
-  {
-   "id": "sejong",
-   "note": "Batch II 2 座",
-   "src": "WJ"
-  },
-  {
-   "id": "nimitz-class",
-   "src": "P_NIMITZCLAS"
-  },
-  {
-   "id": "queen-elizabeth-class",
-   "src": "P_QUEENELIZA"
-  },
-  {
-   "id": "saar5-class",
-   "note": "1 座",
-   "src": "A"
   }
  ],
  "usage": [
@@ -281,5 +231,41 @@
    "title": "Wikipedia：INS Hanit",
    "url": "https://en.wikipedia.org/wiki/INS_Hanit"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 六管轉管砲",
+    "src": "WPX"
+   }
+  ],
+  "radar": [
+   {
+    "name": "Ku 波段搜索雷達",
+    "src": "WPX"
+   },
+   {
+    "name": "Ku 波段追蹤雷達",
+    "src": "WPX"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "前視紅外線攝影機",
+    "note": "Block 1B",
+    "src": "WPX"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "鎢芯脫殼穿甲彈（APDS）",
+    "src": "WPX"
+   },
+   {
+    "name": "高爆燃燒曳光彈",
+    "note": "陸基 C-RAM 型",
+    "src": "WPX"
+   }
+  ]
  }
 }

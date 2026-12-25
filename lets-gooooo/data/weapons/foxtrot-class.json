@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "foxtrot-class",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -234,13 +234,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "type-53-torpedo",
-   "note": "22 枚，1962 年其中 1 枚為核彈頭",
-   "src": "B"
-  }
- ],
  "ships": [
   {
    "name": "B-59",
@@ -280,6 +273,85 @@
    "type": "美國政府檔案",
    "title": "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）",
    "url": "https://nsarchive2.gwu.edu/NSAEBB/NSAEBB75/"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 641",
+   "url": "https://de.wikipedia.org/wiki/Projekt_641"
   }
+ },
+ "equip": {
+  "cms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Foxtrot-class submarine",
+    "日文維基百科：フォックストロット型潜水艦",
+    "德文維基百科：Projekt 641",
+    "俄文維基百科：Подводные лодки проекта 641",
+    "法文維基百科：Classe Foxtrot"
+   ]
+  },
+  "radar_sfc": [
+   {
+    "name": "Flag 雷達",
+    "src": "WDE"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Arktika-M 聲納",
+    "src": "WDE"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Nakat 電子支援系統",
+    "src": "WDE"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Foxtrot-class submarine",
+    "日文維基百科：フォックストロット型潜水艦",
+    "德文維基百科：Projekt 641",
+    "俄文維基百科：Подводные лодки проекта 641",
+    "法文維基百科：Classe Foxtrot"
+   ]
+  },
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×10（艦艏 6、艦艉 4）",
+    "src": "WDE"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "type-53-torpedo",
+    "note": "22 枚，1962 年其中 1 枚為核彈頭",
+    "src": "B"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "Kolomna 2D42M 柴油機",
+    "note": "×3",
+    "src": "A"
+   },
+   {
+    "name": "電動機",
+    "note": "×3，三軸",
+    "src": "A"
+   }
+  ]
  }
 }

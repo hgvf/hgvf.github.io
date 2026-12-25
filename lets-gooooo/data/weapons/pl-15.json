@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "pl-15",
- "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -198,11 +198,73 @@
    "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
   }
  },
- "mounted_on": [
-  {
-   "id": "j-10",
-   "note": "巴基斯坦用 PL-15E",
-   "src": "B"
-  }
- ]
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   },
+   {
+    "name": "雙向資料鏈",
+    "note": "中段更新",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "雙脈衝固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PL-15",
+    "日文維基百科：PL-15",
+    "法文維基百科：PL-15",
+    "中文維基百科：霹靂-15",
+    "英文維基百科：2025 India–Pakistan conflict"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PL-15",
+    "日文維基百科：PL-15",
+    "法文維基百科：PL-15",
+    "中文維基百科：霹靂-15",
+    "英文維基百科：2025 India–Pakistan conflict"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PL-15",
+    "日文維基百科：PL-15",
+    "法文維基百科：PL-15",
+    "中文維基百科：霹靂-15",
+    "英文維基百科：2025 India–Pakistan conflict"
+   ]
+  },
+  "platform": [
+   {
+    "name": "殲-20",
+    "src": "A"
+   },
+   {
+    "name": "殲-35",
+    "src": "A"
+   },
+   {
+    "name": "殲-16",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機雷達與資料鏈",
+    "src": "A"
+   }
+  ]
+ }
 }

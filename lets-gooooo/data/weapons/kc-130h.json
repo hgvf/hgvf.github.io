@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kc-130h",
- "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "tanker",
@@ -272,6 +272,16 @@
    "type": "維基",
    "title": "Wikipedia：Allison T56",
    "url": "https://en.wikipedia.org/wiki/Allison_T56"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
   }
  },
  "variants_note": "KC-130 系列另有 F、R、T、J 型；H 型為外銷",
@@ -306,5 +316,62 @@
   }
  ],
  "units_asof": "2026-12",
- "units_note": "來源只寫到美國陸戰隊的單位。阿根廷空軍的 KC-130H 單位還沒找到來源。"
+ "units_note": "來源只寫到美國陸戰隊的單位。阿根廷空軍的 KC-130H 單位還沒找到來源。",
+ "equip": {
+  "radar": [
+   {
+    "name": "APN-241 氣象與導航雷達",
+    "src": "WC"
+   }
+  ],
+  "mission": [
+   {
+    "name": "翼下軟管加油莢艙",
+    "note": "×2，可同時替 2 架加油",
+    "src": "FKC"
+   }
+  ],
+  "ew": [
+   {
+    "name": "紅外線與電子反制裝置",
+    "note": "部分機加裝",
+    "src": "FKC"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-47 干擾絲與熱焰彈投放器",
+    "note": "C-130 系列",
+    "src": "DSALE"
+   }
+  ],
+  "pod": [
+   {
+    "name": "翼下加油莢艙",
+    "note": "×2",
+    "src": "FKC"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T56-A-15 渦槳發動機",
+    "note": "×4",
+    "src": "WC"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-190 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-186 VHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-210 UHF／VHF 無線電",
+    "src": "DSARC"
+   }
+  ]
+ }
 }
