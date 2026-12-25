@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "essex-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -281,5 +281,102 @@
    "title": "Wikipedia：Soviet submarine B-59",
    "url": "https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "SK 對空搜索雷達",
+    "note": "完工時",
+    "src": "A"
+   },
+   {
+    "name": "SC 對空搜索雷達",
+    "note": "完工時",
+    "src": "A"
+   },
+   {
+    "name": "SM 戰機管制雷達",
+    "note": "後期艦",
+    "src": "A"
+   },
+   {
+    "name": "Mk 22 測高雷達",
+    "note": "後期艦",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SG 平面搜索雷達",
+    "note": "完工時 ×2",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 4 或 Mk 12 射控雷達",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "Mk 51 高砲指揮儀",
+    "note": "10–17 具",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "127 mm 38 倍徑艦砲",
+    "note": "完工時 ×12",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "完工時 32–72 門",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "完工時 55–76 門",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由艦載機負責",
+   "src": "A"
+  },
+  "aircraft": [
+   {
+    "id": "s-2-tracker",
+    "note": "反潛型（CVS）",
+    "src": "A"
+   },
+   {
+    "id": "sh-3",
+    "note": "反潛型（CVS）",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Westinghouse 蒸汽渦輪",
+    "note": "四軸，鍋爐 ×8",
+    "src": "A"
+   }
+  ]
  }
 }

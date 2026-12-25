@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sp-2h-neptune",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -281,11 +281,69 @@
   }
  ],
  "units_asof": "2026-12",
- "loadout": [
-  {
-   "id": "apr-neptune",
-   "note": "機腹雷達罩",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "id": "apr-neptune",
+    "note": "機腹雷達罩",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "機首觀測艙",
+    "src": "FNP"
+   }
+  ],
+  "mission": [
+   {
+    "name": "ASQ-8 磁異探測器",
+    "note": "尾桿",
+    "src": "FNP"
+   },
+   {
+    "name": "聲納浮標",
+    "note": "後機身投放，無線電監聽",
+    "src": "FNP"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "FNP"
+  },
+  "bomb": [
+   {
+    "name": "炸彈與水雷",
+    "note": "共 3,629 kg",
+    "src": "FNP"
+   },
+   {
+    "name": "2.75 吋火箭",
+    "note": "翼下莢艙",
+    "src": "FNP"
+   }
+  ],
+  "asw": [
+   {
+    "name": "魚雷",
+    "src": "FNP"
+   },
+   {
+    "name": "深水炸彈",
+    "src": "FNP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "R-3350-32W 活塞發動機",
+    "note": "×2",
+    "src": "FNP"
+   },
+   {
+    "name": "J34-WE-34 渦噴發動機",
+    "note": "×2",
+    "src": "FNP"
+   }
+  ]
+ }
 }

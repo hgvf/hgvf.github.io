@@ -24,8 +24,22 @@ export function weaponFields(spec, category, single, role) {
     .map(key => ({ key, ...spec.fields[key] })).filter(f => !f.optional);
 }
 
+/** Carried-equipment slots (搭載) a record must answer, as [{key,label,group,icon,hint}]. */
+export function equipSlots(spec, category, role) {
+  const c = spec.categories[category] || {}, omit = c.roles?.[role]?.equip_omit || [];
+  return (c.equip || []).filter(k => !omit.includes(k)).map(key => ({ key, ...spec.equip[key] }));
+}
+/** What one slot says: 'has' items, 'none' fitted, 'unk' (looked for, not found), or '' when nobody answered it. */
+export const slotState = v => Array.isArray(v) ? (v.length ? 'has' : '') : isObj(v) ? (str(v.none) ? 'none' : 'value' in v && v.value === null ? 'unk' : '') : '';
+/** Ids that some other record carries: their 搭載平台 slot is filled in from the carrier's side. */
+export function linkedIds(records) {
+  const s = new Set();
+  for (const r of records) for (const k in r.equip || {}) if (k !== 'platform' && Array.isArray(r.equip[k])) for (const x of r.equip[k]) if (x.id) s.add(x.id);
+  return s;
+}
+
 /** @returns {{errors:string[], warnings:string[], missing:{key,label}[], done:number, total:number}} */
-export function validateWeapon(r, spec, { known } = {}) {
+export function validateWeapon(r, spec, { known, linked } = {}) {
   const errors = [], warnings = [], missing = [];
   const out = () => ({ errors, warnings, missing, done: total - missing.length, total });
   let total = 0;
@@ -103,6 +117,24 @@ export function validateWeapon(r, spec, { known } = {}) {
     if (!ID.test(v?.id || '')) errors.push(`${p}.id 要是資料庫裡的 id`);
     else { checkSrc(v.src, p); if (known && !known.has(v.id)) warnings.push(`${p}：「${v.id}」還不在資料庫，頁面會先略過這個連結`); }
   });
+  if (r.equip != null && !isObj(r.equip)) errors.push('equip 要是物件');
+  const equip = isObj(r.equip) ? r.equip : {};
+  for (const k in equip) {
+    const f = spec.equip[k], v = equip[k], at = `equip.${k}`;
+    if (!f) { errors.push(`${at}：沒有這個搭載欄位`); continue; }
+    const st = slotState(v), name = `${at}（${f.label}）`;
+    if (!st) { errors.push(`${name}：要寫成項目陣列、{"none":"…"} 或 {"value":null,"searched":[…]}`); continue; }
+    if (st === 'none') { checkSrc(v.src, name); continue; }
+    if (st === 'unk') { if (!Array.isArray(v.searched) || v.searched.filter(str).length < 2) errors.push(`${name}：查不到時要在 searched 列出至少 2 個查過的地方`); continue; }
+    v.forEach((x, i) => {
+      const p = `${at}[${i}]（${f.label}）`;
+      if (!isObj(x) || !(ID.test(x.id || '') || str(x.name))) { errors.push(`${p} 需要資料庫的 id，或還沒收錄時的 name`); return; }
+      if (x.id === r.id) errors.push(`${p}：不能列自己`);
+      if (x.id && known && !known.has(x.id)) warnings.push(`${p}：「${x.id}」還不在資料庫，請改用 name`);
+      checkSrc(x.src, p);
+    });
+  }
+  for (const f of equipSlots(spec, r.category, r.role)) need(!!slotState(equip[f.key]) || f.key === 'platform' && !!linked?.has(r.id), `equip.${f.key}`, `搭載：${f.label}`);
   if (r.single && !cat.single_add) errors.push('single 只用在艦艇');
   if (cat.roster && !r.single) need(Array.isArray(r.ships) && r.ships.length > 0, 'ships', '逐艦名冊');
   if (r.ships?.length && !/^\d{4}-\d{2}/.test(r.ships_asof || '')) errors.push('ships_asof 要填名冊的查核日期，例如 "2026-12"');

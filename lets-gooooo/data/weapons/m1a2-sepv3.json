@@ -1,7 +1,7 @@
 {
  "schema": "lets-weapon/1",
  "status": "draft",
- "revision": "2026-12-24T14:30:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "id": "m1a2-sepv3",
  "kind": "platform",
  "category": "vehicle",
@@ -370,5 +370,94 @@
    "title": "Wikipedia：Trophy (countermeasure)",
    "url": "https://en.wikipedia.org/wiki/Trophy_(countermeasure)"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "M256 120 mm 滑膛砲",
+    "src": "M1"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "M829A4 貧鈾尾翼穩定脫殼穿甲彈",
+    "src": "M1"
+   },
+   {
+    "name": "M830A1 多用途破甲彈",
+    "src": "M1"
+   },
+   {
+    "name": "M1028 霰彈",
+    "src": "M1"
+   },
+   {
+    "name": "M908 破障彈",
+    "src": "M1"
+   }
+  ],
+  "mg": [
+   {
+    "id": "m2-browning",
+    "note": "900 發",
+    "src": "M1"
+   },
+   {
+    "name": "M240 7.62 mm 機槍",
+    "note": "×2，共 10,400 發",
+    "src": "M1"
+   }
+  ],
+  "atgm": {
+   "none": "沒有",
+   "src": "M1"
+  },
+  "sensor": [
+   {
+    "name": "IFLIR 熱像瞄準鏡",
+    "src": "M1"
+   },
+   {
+    "name": "CITV 車長獨立熱像儀",
+    "src": "M1"
+   },
+   {
+    "name": "CROWS 遙控武器站",
+    "src": "M1"
+   }
+  ],
+  "aps": [
+   {
+    "name": "戰利品（Trophy）主動防護系統",
+    "note": "選配",
+    "src": "APS"
+   },
+   {
+    "name": "M250 煙幕彈發射器",
+    "note": "六聯裝 ×2",
+    "src": "M1"
+   },
+   {
+    "name": "ARAT 反應裝甲",
+    "note": "選配",
+    "src": "M1"
+   }
+  ],
+  "engine": [
+   {
+    "name": "AGT1500 燃氣渦輪",
+    "src": "M1"
+   }
+  ],
+  "comms": [
+   {
+    "name": "FBCB2 戰場指揮系統",
+    "src": "M1"
+   },
+   {
+    "name": "ADL 彈藥資料鏈",
+    "src": "M1"
+   }
+  ]
  }
 }

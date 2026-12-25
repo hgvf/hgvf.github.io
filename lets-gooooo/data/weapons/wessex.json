@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "wessex",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -260,13 +260,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "mk11-depth-charge",
-   "note": "2 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Royal Navy",
@@ -311,5 +304,49 @@
    "url": "https://en.wikipedia.org/wiki/HMS_Antrim_(D18)"
   }
  },
- "variants_note": "年份未查到的型號：HU.5（突擊運輸型）。"
+ "variants_note": "年份未查到的型號：HU.5（突擊運輸型）。",
+ "equip": {
+  "radar": [
+   {
+    "name": "機背搜索雷達",
+    "note": "HAS.3",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sonar": [
+   {
+    "name": "吊放聲納",
+    "note": "不能與魚雷同時攜帶",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk11-depth-charge",
+    "note": "2 枚",
+    "src": "A"
+   },
+   {
+    "name": "反潛魚雷",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Gazelle 渦軸發動機",
+    "note": "HAS.1／3",
+    "src": "A"
+   },
+   {
+    "name": "Gnome 渦軸發動機",
+    "note": "×2，後期型",
+    "src": "A"
+   }
+  ]
+ }
 }

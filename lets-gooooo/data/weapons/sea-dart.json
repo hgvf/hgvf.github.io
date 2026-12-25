@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-dart",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -296,5 +296,54 @@
  },
  "todo": [
   "Mod 2 的服役年份待查"
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "src": "FSD"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Chow 固體助推器",
+    "src": "FSD"
+   },
+   {
+    "name": "Odin 衝壓發動機",
+    "src": "FSD"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "FSD"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸與觸發引信",
+    "src": "FSD"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "GWS.30 雙臂發射架",
+    "src": "FSD"
+   }
+  ],
+  "platform": [
+   {
+    "name": "布里斯托號驅逐艦",
+    "src": "FSD"
+   }
+  ],
+  "fc": [
+   {
+    "id": "type-909",
+    "note": "照射雷達 ×2",
+    "src": "FSD"
+   }
+  ]
+ }
 }

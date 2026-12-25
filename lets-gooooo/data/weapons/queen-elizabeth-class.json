@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "queen-elizabeth-class",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "stovl",
@@ -277,5 +277,107 @@
   "qe class",
   "r08",
   "r09"
- ]
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "CMS-1 戰鬥系統",
+    "src": "BAE"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "S1850M 長程對空雷達",
+    "src": "WP"
+   },
+   {
+    "name": "997 型 Artisan 三維雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Series 2500 光電系統",
+    "src": "WP"
+   }
+  ],
+  "sonar": {
+   "none": "沒有搜潛聲納",
+   "src": "WP"
+  },
+  "launcher": {
+   "none": "沒有飛彈發射架",
+   "src": "WP"
+  },
+  "sam": {
+   "none": "沒有，靠護衛艦與方陣",
+   "src": "WP"
+  },
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "WP"
+  },
+  "gun": {
+   "none": "沒有大口徑艦砲",
+   "src": "WP"
+  },
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×3",
+    "src": "WP"
+   },
+   {
+    "id": "m2-browning",
+    "note": "12.7 mm，2023 年取代迷你砲",
+    "src": "WP"
+   },
+   {
+    "name": "DS30M Mk 2 30 mm 機砲",
+    "note": "預留 ×4，未裝",
+    "src": "WP"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由護衛艦與直升機負責",
+   "src": "WP"
+  },
+  "aircraft": [
+   {
+    "id": "f-35",
+    "note": "F-35B，平時最多 36 架",
+    "src": "WP"
+   },
+   {
+    "name": "灰背隼直升機",
+    "note": "反潛、運輸與預警型",
+    "src": "WP"
+   },
+   {
+    "name": "野貓直升機",
+    "src": "WP"
+   },
+   {
+    "name": "契努克直升機",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MT30 燃氣渦輪",
+    "note": "36 MW ×2",
+    "src": "WP"
+   },
+   {
+    "name": "Wärtsilä 柴油機",
+    "note": "×4，共 40 MW",
+    "src": "WP"
+   },
+   {
+    "name": "感應電動機",
+    "note": "20 MW ×4",
+    "src": "WP"
+   }
+  ]
+ }
 }

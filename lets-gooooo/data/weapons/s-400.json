@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-400",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "lrad",
@@ -253,5 +253,102 @@
   "s400",
   "triumf",
   "sa-21"
- ]
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "40N6E 長程飛彈",
+    "src": "WP"
+   },
+   {
+    "name": "48N6DM 飛彈",
+    "src": "WP"
+   },
+   {
+    "name": "48N6E2 飛彈",
+    "src": "WP"
+   },
+   {
+    "name": "9M96E2 飛彈",
+    "src": "WP"
+   },
+   {
+    "name": "9M96E 飛彈",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "5P85TE2 拖車發射架",
+    "src": "WP"
+   },
+   {
+    "name": "5P85SE2 輪車發射架",
+    "note": "每營約 8 具",
+    "src": "WP"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "91N6E 搜索雷達",
+    "src": "WP"
+   },
+   {
+    "name": "96L6E 全高度搜索雷達",
+    "note": "300 km",
+    "src": "WP"
+   },
+   {
+    "name": "Protivnik-GE 反匿蹤雷達",
+    "note": "選配",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "92N6E 多功能射控雷達",
+    "note": "探測 340 km",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "Moscow-1 被動感測器",
+    "note": "選配",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "c2": [
+   {
+    "name": "30K6E 管制系統",
+    "src": "WP"
+   },
+   {
+    "name": "55K6E 指揮車",
+    "src": "WP"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "MZKT-7930 卡車",
+    "note": "雷達",
+    "src": "WP"
+   },
+   {
+    "name": "Ural-532301 卡車",
+    "note": "指揮車",
+    "src": "WP"
+   }
+  ],
+  "support": [
+   {
+    "name": "40B6M 雷達升降塔",
+    "src": "WP"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type42",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -539,21 +539,131 @@
   }
  ],
  "ships_asof": "2026-12",
- "loadout": [
-  {
-   "id": "oerlikon-20mm",
-   "note": "",
-   "src": "A"
-  },
-  {
-   "id": "corvus",
-   "note": "2 座",
-   "src": "B"
-  },
-  {
-   "id": "uaa1-abbey-hill",
-   "note": "1978 年起",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "cms": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "src": "FINNA"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-965",
+    "note": "後換 1022 型",
+    "src": "F42"
+   },
+   {
+    "id": "type-992",
+    "note": "後換 996 型",
+    "src": "F42"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "1007／1008 型導航雷達",
+    "src": "F42"
+   }
+  ],
+  "radar_fc": [
+   {
+    "id": "type-909",
+    "note": "×2，GWS-30",
+    "src": "F42"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "2016／2050 型艦體聲納",
+    "src": "F42"
+   },
+   {
+    "name": "162 型海底目標識別聲納",
+    "src": "F42"
+   }
+  ],
+  "ew": [
+   {
+    "id": "uaa1-abbey-hill",
+    "note": "1978 年起，後換 UAA-2、UAF",
+    "src": "F42"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "note": "2 座",
+    "src": "B"
+   },
+   {
+    "name": "DLH 誘餌系統",
+    "src": "F42"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海標槍雙臂發射架",
+    "note": "×1，備彈 22（第三批 37）",
+    "src": "F42"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-dart",
+    "note": "GWS-30",
+    "src": "F42"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "MM38 ×4，只有阿根廷艦",
+    "src": "F42"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "×1",
+    "src": "F42"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "F42"
+   },
+   {
+    "id": "ciws",
+    "note": "1982 年後 ×2",
+    "src": "F42"
+   }
+  ],
+  "asw": [
+   {
+    "name": "STWS II 三聯裝魚雷發射管",
+    "note": "×2，阿根廷艦沒有",
+    "src": "F42"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "×1",
+    "src": "F42"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus TM3B 燃氣渦輪",
+    "note": "×2，高速",
+    "src": "F42"
+   },
+   {
+    "name": "Tyne RM1C 燃氣渦輪",
+    "note": "×2，巡航",
+    "src": "F42"
+   }
+  ]
+ }
 }

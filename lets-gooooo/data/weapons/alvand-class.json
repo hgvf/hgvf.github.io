@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "alvand-class",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -295,5 +295,114 @@
   "saam",
   "sahand",
   "sabalan"
- ]
+ ],
+ "equip": {
+  "radar_air": [
+   {
+    "name": "AWS 1 對空搜索雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Seahunter 射控系統",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "174 型艦體聲納",
+    "src": "NP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "RDL 1 電子支援系統",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦艉反艦飛彈發射架",
+    "src": "WP"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "原始配置 ×3，後拆除",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "c-802",
+    "note": "×4，後期",
+    "src": "WP"
+   },
+   {
+    "name": "海殺手 Mk 2 反艦飛彈",
+    "note": "原始配置 ×5",
+    "src": "WP"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "×1",
+    "src": "WP"
+   },
+   {
+    "id": "oerlikon-gdf",
+    "note": "雙管 35 mm ×1",
+    "src": "WP"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2，後期",
+    "src": "WP"
+   },
+   {
+    "name": "12.7 mm 重機槍",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "81 mm 迫擊砲",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "asw": [
+   {
+    "id": "limbo",
+    "note": "×1",
+    "src": "WP"
+   },
+   {
+    "name": "324 mm 三聯裝魚雷發射管",
+    "note": "×2，後期",
+    "src": "WP"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "Olympus TM2 燃氣渦輪",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "Paxman Ventura 柴油機",
+    "note": "×2",
+    "src": "WP"
+   }
+  ]
+ }
 }

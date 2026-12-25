@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kc-130h",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "tanker",
@@ -306,5 +306,41 @@
   }
  ],
  "units_asof": "2026-12",
- "units_note": "來源只寫到美國陸戰隊的單位。阿根廷空軍的 KC-130H 單位還沒找到來源。"
+ "units_note": "來源只寫到美國陸戰隊的單位。阿根廷空軍的 KC-130H 單位還沒找到來源。",
+ "equip": {
+  "radar": [
+   {
+    "name": "APN-241 氣象與導航雷達",
+    "src": "WC"
+   }
+  ],
+  "mission": [
+   {
+    "name": "翼下軟管加油莢艙",
+    "note": "×2，可同時替 2 架加油",
+    "src": "FKC"
+   }
+  ],
+  "ew": [
+   {
+    "name": "紅外線與電子反制裝置",
+    "note": "部分機加裝",
+    "src": "FKC"
+   }
+  ],
+  "pod": [
+   {
+    "name": "翼下加油莢艙",
+    "note": "×2",
+    "src": "FKC"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T56-A-15 渦槳發動機",
+    "note": "×4",
+    "src": "WC"
+   }
+  ]
+ }
 }

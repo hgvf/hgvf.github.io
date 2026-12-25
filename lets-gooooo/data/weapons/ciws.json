@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ciws",
  "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -281,5 +281,36 @@
    "title": "Wikipedia：INS Hanit",
    "url": "https://en.wikipedia.org/wiki/INS_Hanit"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 六管轉管砲",
+    "src": "WPX"
+   }
+  ],
+  "radar": [
+   {
+    "name": "Ku 波段搜索雷達",
+    "src": "WPX"
+   },
+   {
+    "name": "Ku 波段追蹤雷達",
+    "src": "WPX"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "前視紅外線攝影機",
+    "note": "Block 1B",
+    "src": "WPX"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "Mk 149 脫殼穿甲彈",
+    "src": "WPX"
+   }
+  ]
  }
 }

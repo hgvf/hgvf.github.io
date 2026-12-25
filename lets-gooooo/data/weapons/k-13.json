@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "k-13",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -218,6 +218,51 @@
    "type": "維基",
    "title": "Wikipedia：AIM-9 Sidewinder",
    "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "7.4 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼下發射軌",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mig-19",
+    "src": "A"
+   },
+   {
+    "id": "mig-17",
+    "src": "A"
+   },
+   {
+    "name": "Su-17／20／22 裝配匠",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "沒有專用射控，由駕駛員目視瞄準",
+   "src": "A"
   }
  }
 }

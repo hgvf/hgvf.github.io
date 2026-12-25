@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kongo",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -332,5 +332,150 @@
  "ships_asof": "2026-12",
  "ships_note": "海上自衛隊 2026-03-23 大改編，護衛隊群改為水上戰群。編制為改編當日的狀態。",
  "variants_note": "沒有分批；2003 年 12 月決定改裝彈道飛彈防禦能力",
- "combat_note": "沒有實戰，只有攔截試射"
+ "combat_note": "沒有實戰，只有攔截試射",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "Baseline 4／5 → 5.3",
+    "src": "KC"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1D",
+    "src": "KC"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "OPS-28C／D 對海搜索雷達",
+    "src": "KC"
+   },
+   {
+    "name": "OPS-20 導航雷達",
+    "src": "KC"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-62 照射雷達",
+    "note": "×3",
+    "src": "KC"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "OQS-102 艦艏聲納",
+    "src": "KC"
+   },
+   {
+    "name": "OQR-2 拖曳陣列聲納",
+    "src": "KC"
+   }
+  ],
+  "ew": [
+   {
+    "name": "NOLQ-2 電子偵收與干擾系統",
+    "src": "KC"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "×4",
+    "src": "KC"
+   },
+   {
+    "name": "4 式拖曳魚雷誘餌",
+    "src": "KC"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "90 管（29＋61）",
+    "src": "KC"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉四聯裝 ×2",
+    "src": "KC"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "SM-2MR",
+    "src": "KC"
+   },
+   {
+    "id": "sm3",
+    "src": "KC"
+   },
+   {
+    "id": "essm",
+    "src": "KC"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "×8",
+    "src": "KC"
+   },
+   {
+    "id": "tomahawk",
+    "src": "KC"
+   }
+  ],
+  "gun": [
+   {
+    "id": "oto127c",
+    "note": "×1",
+    "src": "KC"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "KC"
+   }
+  ],
+  "asw": [
+   {
+    "name": "HOS-302 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "KC"
+   },
+   {
+    "id": "mk46",
+    "src": "KC"
+   },
+   {
+    "name": "73 式輕型魚雷",
+    "src": "KC"
+   },
+   {
+    "id": "asroc",
+    "src": "KC"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60J／K 反潛直升機",
+    "note": "只有起降甲板，沒有機庫",
+    "src": "KC"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "LM2500-30 ×4",
+    "src": "KC"
+   }
+  ]
+ }
 }

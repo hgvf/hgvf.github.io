@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-31",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -277,18 +277,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "kinzhal",
-   "note": "K 型 1 枚",
-   "src": "A"
-  },
-  {
-   "id": "r-77",
-   "note": "BM 型可掛 R-77M",
-   "src": "A"
-  }
- ],
  "units_note": "哈薩克已於 2023 年除役；俄軍部隊未逐一列出。",
  "aliases": [
   "mig31",
@@ -307,5 +295,67 @@
    "title": "The War Zone：基輔遭遇最複雜的一次齊射",
    "url": "https://www.twz.com/dozens-of-interceptors-fired-as-kyiv-faced-most-complex-barrage-yet"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Zaslon 被動相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "8TK 紅外線搜索追蹤系統",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-6-23M 23 mm 機砲",
+    "note": "260 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "name": "R-37M 長程空對空飛彈",
+    "src": "A"
+   },
+   {
+    "id": "r-77",
+    "note": "BM 型可掛 R-77M",
+    "src": "A"
+   },
+   {
+    "name": "R-40 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "R-60 空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kinzhal",
+    "note": "K 型 1 枚",
+    "src": "A"
+   },
+   {
+    "name": "Kh-58 反輻射飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": {
+   "none": "沒有，專責攔截",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "D-30F6 後燃渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -1,7 +1,7 @@
 {
  "schema": "lets-weapon/1",
  "status": "draft",
- "revision": "2026-12-24T14:30:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "id": "aegis",
  "kind": "system",
  "category": "cms",
@@ -232,5 +232,81 @@
    "title": "Wikipedia：Cooperative Engagement Capability",
    "url": "https://en.wikipedia.org/wiki/Cooperative_Engagement_Capability"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "id": "spy1d",
+    "src": "AE"
+   },
+   {
+    "id": "spy6",
+    "src": "AE"
+   },
+   {
+    "name": "SPY-7 相位陣列雷達",
+    "src": "AE"
+   },
+   {
+    "name": "SPG-62 照射雷達",
+    "src": "AE"
+   }
+  ],
+  "partner": [
+   {
+    "name": "Mk 99 射控系統",
+    "src": "AE"
+   },
+   {
+    "name": "武器控制系統（WCS）",
+    "src": "AE"
+   },
+   {
+    "name": "指揮決策系統（C&D）",
+    "src": "AE"
+   },
+   {
+    "name": "協同接戰能力（CEC）",
+    "src": "CEC"
+   },
+   {
+    "name": "艦載反潛與火砲系統",
+    "src": "AE"
+   }
+  ],
+  "missile": [
+   {
+    "id": "sm2",
+    "src": "AE"
+   },
+   {
+    "id": "sm3",
+    "src": "AE"
+   },
+   {
+    "id": "sm6",
+    "src": "AE"
+   },
+   {
+    "id": "essm",
+    "src": "AE"
+   },
+   {
+    "id": "tomahawk",
+    "src": "AE"
+   },
+   {
+    "name": "PAC-3 MSE 攔截彈",
+    "note": "整合中",
+    "src": "AE"
+   }
+  ],
+  "platform": [
+   {
+    "name": "陸基神盾陣地",
+    "note": "羅馬尼亞、波蘭",
+    "src": "AE"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "moudge-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -202,13 +202,6 @@
    "src": "C"
   }
  ],
- "loadout": [
-  {
-   "id": "c-802",
-   "note": "努爾飛彈，最多 4 枚",
-   "src": "B"
-  }
- ],
  "ships": [
   {
    "name": "IRIS Dena",
@@ -280,5 +273,106 @@
    "title": "Wikipedia：Sinking of IRIS Dena",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_IRIS_Dena"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "Asr 三維被動相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "雷達警告接收機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "八管干擾絲發射器",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "note": "×4，部分艦 ×8",
+    "src": "A"
+   },
+   {
+    "name": "防空飛彈發射箱",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "Mehrab 防空飛彈",
+    "note": "獵人 2 型海軍版 ×4",
+    "src": "A"
+   },
+   {
+    "name": "獵人 3 型防空飛彈",
+    "note": "×4，部分艦",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "c-802",
+    "note": "努爾（Noor）飛彈，最多 4 枚",
+    "src": "B"
+   },
+   {
+    "name": "卡德爾（Qader）反艦飛彈",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "Fajr-27 76 mm 艦砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "Fath-40 40 mm 機砲",
+    "note": "×1，或 30 mm 近迫砲",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "12.7 mm 重機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "324 mm 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "Bell 212 或 Bell 214 直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "5,000 hp ×4（德納號）",
+    "src": "B"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-invincible",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "stovl",
@@ -225,13 +225,6 @@
   ]
  ],
  "variants": [],
- "loadout": [
-  {
-   "id": "sea-harrier",
-   "note": "8 架",
-   "src": "FIN"
-  }
- ],
  "usage": [
   {
    "text": "1982 年負責特遣艦隊的防空作戰協調。",
@@ -330,5 +323,106 @@
  ],
  "ships_asof": "2026-12",
  "ships_title": "無敵級全部艦艇",
- "variants_note": "單艦紀錄；1982 年 9 月後加裝密集陣 ×2，後來換成守門員 ×3"
+ "variants_note": "單艦紀錄；1982 年 9 月後加裝密集陣 ×2，後來換成守門員 ×3",
+ "equip": {
+  "cms": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "src": "FINNA"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "1022 型對空搜索雷達",
+    "src": "HI"
+   },
+   {
+    "id": "type-992",
+    "note": "後改 996 型",
+    "src": "HI"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "1006 型導航雷達",
+    "src": "HI"
+   }
+  ],
+  "radar_fc": [
+   {
+    "id": "type-909",
+    "note": "×2，海標槍用",
+    "src": "HI"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "184 型艦體聲納",
+    "note": "後改 2016 型",
+    "src": "HI"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海標槍雙臂發射架",
+    "note": "×1，1990 年代後期拆除",
+    "src": "INV"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-dart",
+    "note": "1990 年代後期拆除",
+    "src": "INV"
+   }
+  ],
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "HI"
+  },
+  "gun": {
+   "none": "沒有大口徑艦砲",
+   "src": "HI"
+  },
+  "ciws": [
+   {
+    "id": "goalkeeper",
+    "note": "後期 ×3",
+    "src": "INV"
+   },
+   {
+    "id": "oerlikon-20mm",
+    "note": "GAM-B01 ×2",
+    "src": "HI"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由直升機負責",
+   "src": "HI"
+  },
+  "aircraft": [
+   {
+    "id": "sea-harrier",
+    "note": "1982 年 8 架",
+    "src": "HI"
+   },
+   {
+    "name": "海王直升機",
+    "note": "820 中隊",
+    "src": "HI"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus TM3B 燃氣渦輪",
+    "note": "×4",
+    "src": "HI"
+   },
+   {
+    "name": "Paxman Valenta 柴油發電機",
+    "note": "×8",
+    "src": "HI"
+   }
+  ]
+ }
 }

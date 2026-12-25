@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nasams",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -323,5 +323,62 @@
  "aliases": [
   "nasams",
   "amraam"
- ]
+ ],
+ "equip": {
+  "missile": [
+   {
+    "id": "aim-120",
+    "src": "WP"
+   },
+   {
+    "name": "AMRAAM-ER 飛彈",
+    "src": "WP"
+   },
+   {
+    "id": "aim-9l",
+    "note": "改用 AIM-9X",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "六聯裝箱式發射架",
+    "note": "每單位 ×3",
+    "src": "WP"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "MPQ-64F1 哨兵雷達",
+    "note": "120 km",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": {
+   "none": "不需要照射雷達，飛彈自帶主動尋標器",
+   "src": "WP"
+  },
+  "sensor": [
+   {
+    "name": "MSP500 光電感測器",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "c2": [
+   {
+    "name": "射控指揮中心（FDC）",
+    "src": "WP"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "卡車或拖車",
+    "src": "WP"
+   }
+  ]
+ }
 }

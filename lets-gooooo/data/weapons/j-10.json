@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "j-10",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -303,13 +303,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "pl-15",
-   "note": "巴基斯坦用 PL-15E",
-   "src": "B"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "殲10",
@@ -327,5 +320,124 @@
    "title": "Wikipedia：2025 India–Pakistan conflict",
    "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "KLJ-7A 相位陣列雷達",
+    "note": "J-10C；J-10A 為 1473H 型",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "K/JDC01A 瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "WMD-7 瞄準莢艙",
+    "src": "A"
+   },
+   {
+    "name": "虹光一型紅外線搜索追蹤莢艙",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "KG600 干擾莢艙",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-23 23 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "pl-15",
+    "note": "巴基斯坦用 PL-15E",
+    "src": "B"
+   },
+   {
+    "name": "霹靂-12 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "霹靂-10 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "霹靂-8 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "霹靂-17 空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "KD-88 空對地飛彈",
+    "src": "A"
+   },
+   {
+    "name": "鷹擊-91 反輻射飛彈",
+    "src": "A"
+   },
+   {
+    "id": "c-802",
+    "note": "鷹擊-83K",
+    "src": "A"
+   },
+   {
+    "name": "鷹擊-21 反艦彈道飛彈",
+    "note": "整合中",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "LS-500J／LT-2 雷射導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "LS-6 滑翔炸彈",
+    "src": "A"
+   },
+   {
+    "name": "FT-1 衛星導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "90 mm 火箭莢艙",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "最多 ×3",
+    "src": "A"
+   },
+   {
+    "name": "藍天導航攻擊莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "WS-10B 後燃渦扇發動機",
+    "note": "×1，早期為 AL-31FN",
+    "src": "A"
+   }
+  ]
  }
 }

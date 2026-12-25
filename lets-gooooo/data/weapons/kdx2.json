@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kdx2",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -269,5 +269,116 @@
  "count": 6,
  "count_src": "CY",
  "variants_note": "沒有分批",
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "cms": [
+   {
+    "name": "KDCOM-II 戰鬥系統",
+    "note": "源自英國 SSCS Mk 7",
+    "src": "CY"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SPS-49 對空搜索雷達",
+    "src": "KZ"
+   },
+   {
+    "name": "MW-08 三維雷達",
+    "src": "KZ"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "STIR-240 照射雷達",
+    "note": "×2",
+    "src": "KZ"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SLQ-200(V)5K Sonata 電子戰系統",
+    "src": "KZ"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "32 管",
+    "src": "CY"
+   },
+   {
+    "name": "K-VLS 垂直發射系統",
+    "note": "24 管，4 號艦起",
+    "src": "CY"
+   },
+   {
+    "name": "反艦飛彈發射箱",
+    "note": "×8",
+    "src": "CY"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "Block IIIA",
+    "src": "CY"
+   }
+  ],
+  "strike": [
+   {
+    "name": "海星反艦飛彈（SSM-700K）",
+    "note": "×8",
+    "src": "CY"
+   },
+   {
+    "name": "玄武三型巡弋飛彈",
+    "src": "CY"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 4 ×1",
+    "src": "CY"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "goalkeeper",
+    "note": "×1",
+    "src": "CY"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "×1",
+    "src": "CY"
+   }
+  ],
+  "asw": [
+   {
+    "name": "紅鯊垂直發射反潛飛彈",
+    "src": "CY"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "Super Lynx ×2",
+    "src": "CY"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2",
+    "src": "CY"
+   },
+   {
+    "name": "MTU 956 柴油機",
+    "note": "×2",
+    "src": "CY"
+   }
+  ]
+ }
 }

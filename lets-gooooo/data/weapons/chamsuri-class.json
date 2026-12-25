@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "chamsuri-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -201,13 +201,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "m2-browning",
-   "note": "2 挺",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "PKM-357",
@@ -241,5 +234,63 @@
    "title": "Wikipedia：Battle of Yeonpyeong (2002)",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Yeonpyeong_(2002)"
   }
+ },
+ "equip": {
+  "radar_air": {
+   "none": "沒有，只有平面搜索雷達",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "Raytheon 1645 平面搜索雷達",
+    "src": "A"
+   }
+  ],
+  "sonar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "40 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "海火神 20 mm 機砲",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "m2-browning",
+    "note": "2 挺",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "MTU 16V 538 TB90 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

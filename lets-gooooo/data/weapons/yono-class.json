@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "yono-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -235,13 +235,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "cht-02d",
-   "note": "2 枚",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Korean People's Navy Yono",
@@ -286,5 +279,44 @@
    "title": "Wikipedia：Sinking of ROKS Cheonan",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_ROKS_Cheonan"
   }
+ },
+ "equip": {
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "cht-02d",
+    "note": "2 枚",
+    "src": "A"
+   },
+   {
+    "name": "水雷",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "MTU 柴油機",
+    "note": "單軸",
+    "src": "A"
+   },
+   {
+    "name": "推進電動機",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sh-3",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -232,13 +232,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "mk46",
-   "note": "SH-3H 可帶 2 枚",
-   "src": "A"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "sea king",
@@ -256,5 +249,62 @@
    "title": "Wikipedia：Soviet submarine B-59",
    "url": "https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
   }
+ },
+ "equip": {
+  "sensor": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sonar": [
+   {
+    "name": "AQS-13 吊放聲納",
+    "src": "A"
+   },
+   {
+    "name": "聲納浮標",
+    "src": "A"
+   },
+   {
+    "name": "ASQ-81 磁異探測器",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有，部分外銷型可帶反艦飛彈",
+   "src": "A"
+  },
+  "bomb": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "asw": [
+   {
+    "id": "mk46",
+    "note": "SH-3H 可帶 2 枚",
+    "src": "A"
+   },
+   {
+    "name": "Mk 44 輕型魚雷",
+    "src": "A"
+   },
+   {
+    "name": "B57 核深水炸彈",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T58-GE-10 渦軸發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "AKT-22 資料鏈",
+    "note": "傳送聲納資料",
+    "src": "A"
+   }
+  ]
  }
 }

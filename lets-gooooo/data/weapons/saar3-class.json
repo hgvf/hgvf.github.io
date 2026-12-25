@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "saar3-class",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -315,11 +315,82 @@
   "saar 3",
   "cherbourg"
  ],
- "loadout": [
-  {
-   "id": "gabriel",
-   "note": "薩爾級主要反艦飛彈",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar_air": [
+   {
+    "name": "Neptune THD 1040 對海對空搜索雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Neptune THD 1040 對海對空搜索雷達",
+    "note": "兼用",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Orion RTN-10X 射控雷達",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "天使長固定發射箱",
+    "src": "WP"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉發射箱",
+    "src": "WP"
+   }
+  ],
+  "sam": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "strike": [
+   {
+    "id": "gabriel",
+    "note": "天使長 II ×6，或 ×3 加魚叉",
+    "src": "WP"
+   },
+   {
+    "id": "harpoon",
+    "note": "×4",
+    "src": "WP"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "OTO 76 mm ×1",
+    "src": "WP"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "M1919A4 白朗寧機槍",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "FN MAG 58 通用機槍",
+    "note": "×4",
+    "src": "WP"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "MTU 16V 538 柴油機",
+    "note": "×4",
+    "src": "WP"
+   }
+  ]
+ }
 }

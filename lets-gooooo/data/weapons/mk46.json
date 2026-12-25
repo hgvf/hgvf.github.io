@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk46",
  "status": "draft",
- "revision": "2026-12-24T19:31:01Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-light",
@@ -241,5 +241,40 @@
    "url": "https://en.wikipedia.org/wiki/Sikorsky_SH-3_Sea_King"
   }
  },
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "W46"
+   }
+  ],
+  "motor": [
+   {
+    "name": "往復式活塞發動機",
+    "note": "Otto II 燃料",
+    "src": "W46"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "PBXN-103 高爆彈頭",
+    "src": "W46"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk32",
+    "src": "W46"
+   },
+   {
+    "id": "asroc",
+    "src": "VA"
+   },
+   {
+    "name": "飛機與直升機掛架",
+    "src": "W46"
+   }
+  ]
+ }
 }

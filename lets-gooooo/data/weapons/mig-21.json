@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-21",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -327,23 +327,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "k-13",
-   "note": "每機 2 枚",
-   "src": "A"
-  },
-  {
-   "id": "r-73",
-   "note": "印度升級型使用",
-   "src": "C"
-  },
-  {
-   "id": "r-77",
-   "note": "印度升級型可掛",
-   "src": "D"
-  }
- ],
  "units": [
   {
    "name": "Libyan Air Force",
@@ -409,5 +392,60 @@
    "title": "Wikipedia：R-77",
    "url": "https://en.wikipedia.org/wiki/R-77"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "GSh-23L 23 mm 機砲",
+    "note": "200 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "k-13",
+    "note": "每機 2 枚",
+    "src": "A"
+   },
+   {
+    "id": "r-73",
+    "note": "印度升級型使用",
+    "src": "C"
+   },
+   {
+    "id": "r-77",
+    "note": "印度升級型可掛",
+    "src": "D"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "500 kg 炸彈",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "S-24 火箭",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "機腹掛點",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "R-25-300 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
  }
 }

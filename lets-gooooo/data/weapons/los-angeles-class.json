@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "los-angeles-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssn",
@@ -208,23 +208,6 @@
    "src": "C"
   }
  ],
- "loadout": [
-  {
-   "id": "mk48",
-   "note": "魚雷",
-   "src": "A"
-  },
-  {
-   "id": "tomahawk",
-   "note": "垂直發射或魚雷管發射",
-   "src": "A"
-  },
-  {
-   "id": "harpoon",
-   "note": "魚雷管發射",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "USS Charlotte",
@@ -265,5 +248,98 @@
    "title": "Wikipedia：Sinking of IRIS Dena",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_IRIS_Dena"
   }
+ },
+ "equip": {
+  "radar_sfc": [
+   {
+    "name": "BPS-15 雷達",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "BQQ-5 主被動聲納系統",
+    "src": "A"
+   },
+   {
+    "name": "BQS-15 測距聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "WLR-8(V)2 電子偵收系統",
+    "src": "A"
+   },
+   {
+    "name": "WLR-9 聲學截收器",
+    "src": "A"
+   },
+   {
+    "name": "BRD-7 無線電測向儀",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "WLR-10 反制系統",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "垂直發射管",
+    "note": "12 管，後期艦",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "note": "魚雷、飛彈與水雷共約 37 枚",
+    "src": "A"
+   },
+   {
+    "name": "Mk 67 機動水雷",
+    "src": "A"
+   },
+   {
+    "name": "Mk 60 捕手水雷",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "note": "垂直發射或魚雷管發射",
+    "src": "A"
+   },
+   {
+    "id": "harpoon",
+    "note": "魚雷管發射",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "S6G 反應爐",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "蒸汽渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk41",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "launcher",
  "role": "vls",
@@ -149,38 +149,6 @@
    "src": "L_nansen"
   }
  ],
- "loadout": [
-  {
-   "id": "sm2",
-   "note": "",
-   "src": "NV"
-  },
-  {
-   "id": "sm6",
-   "note": "",
-   "src": "W41"
-  },
-  {
-   "id": "sm3",
-   "note": "",
-   "src": "NV"
-  },
-  {
-   "id": "essm",
-   "note": "每格 4 枚",
-   "src": "WE"
-  },
-  {
-   "id": "tomahawk",
-   "note": "",
-   "src": "NV"
-  },
-  {
-   "id": "asroc",
-   "note": "",
-   "src": "VA"
-  }
- ],
  "usage": [
   {
    "text": "飛彈預裝在發射箱，在管內點火；廢氣由每組共用的排焰道向上排出",
@@ -261,5 +229,66 @@
   }
  },
  "variants_note": "依長度分自衛、戰術、打擊三型；Mod 0 為提康德羅加級 61 管 ×2，Mod 2 為柏克級前期 29＋61 管",
- "combat_note": "發射器本身，實戰見各型飛彈"
+ "combat_note": "發射器本身，實戰見各型飛彈",
+ "equip": {
+  "munition": [
+   {
+    "id": "sm2",
+    "src": "NV"
+   },
+   {
+    "id": "sm2er",
+    "src": "W41"
+   },
+   {
+    "id": "sm3",
+    "src": "NV"
+   },
+   {
+    "id": "sm6",
+    "src": "W41"
+   },
+   {
+    "id": "essm",
+    "note": "每格 4 枚",
+    "src": "WE"
+   },
+   {
+    "id": "tomahawk",
+    "src": "NV"
+   },
+   {
+    "id": "asroc",
+    "src": "VA"
+   },
+   {
+    "name": "PAC-3 MSE 攔截彈",
+    "src": "W41"
+   },
+   {
+    "name": "聯合打擊飛彈（JSM）",
+    "src": "W41"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "src": "W41"
+   }
+  ],
+  "platform": [
+   {
+    "name": "陸基神盾陣地",
+    "src": "W41"
+   },
+   {
+    "name": "李舜臣級驅逐艦",
+    "src": "W41"
+   },
+   {
+    "name": "薩克森級巡防艦",
+    "src": "W41"
+   }
+  ]
+ }
 }

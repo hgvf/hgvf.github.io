@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-ck-1",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -348,5 +348,94 @@
   "ching-kuo"
  ],
  "count": 137,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "radar": [
+   {
+    "name": "GD-53 金龍雷達",
+    "note": "追蹤 10 個、接戰 2 個",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "TWS-95 雷達警告接收機",
+    "src": "WP"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "×1",
+    "src": "WP"
+   }
+  ],
+  "aam": [
+   {
+    "name": "天劍一型空對空飛彈",
+    "note": "×4",
+    "src": "WP"
+   },
+   {
+    "name": "天劍二型空對空飛彈",
+    "note": "×4",
+    "src": "WP"
+   },
+   {
+    "id": "aim-9l",
+    "note": "×4",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "name": "萬劍彈",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "id": "agm-65",
+    "note": "×4",
+    "src": "WP"
+   },
+   {
+    "name": "天劍二 A 反輻射飛彈",
+    "src": "WP"
+   },
+   {
+    "name": "雄風二型反艦飛彈",
+    "note": "只測試過",
+    "src": "WP"
+   },
+   {
+    "id": "hf3",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "×10",
+    "src": "WP"
+   },
+   {
+    "id": "mk-84",
+    "note": "×3",
+    "src": "WP"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "note": "×10",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F125-GA-100 後燃渦扇發動機",
+    "note": "×2",
+    "src": "WP"
+   }
+  ]
+ }
 }

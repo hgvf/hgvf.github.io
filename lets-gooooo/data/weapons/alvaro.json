@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "alvaro",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -240,5 +240,156 @@
  "ships_asof": "2026-12",
  "ships_note": "澳洲荷巴特級由本級衍生，另列一筆。來源沒有寫所屬戰隊。",
  "variants_note": "F105 為改良型，機砲改 25 mm，並延後到 2012 年服役",
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "src": "AB"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1D",
+    "src": "AB"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-67(V)4 對海搜索雷達",
+    "src": "AB"
+   },
+   {
+    "name": "ARIES 導航雷達",
+    "note": "×2",
+    "src": "AB"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 99 射控系統與 SPG-62",
+    "note": "×2",
+    "src": "AB"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "DE1160 LF 主被動聲納",
+    "src": "AB"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SLQ-380 電子戰系統",
+    "src": "AB"
+   },
+   {
+    "name": "Mk 9500 偵收系統",
+    "src": "AB"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "×4",
+    "src": "AB"
+   },
+   {
+    "name": "SLQ-25A 拖曳魚雷誘餌",
+    "src": "AB"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "48 管",
+    "src": "AB"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉四聯裝 ×2",
+    "src": "AB"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "SM-2MR ×32",
+    "src": "AB"
+   },
+   {
+    "id": "essm",
+    "note": "×64",
+    "src": "AB"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "×8",
+    "src": "AB"
+   },
+   {
+    "id": "nsm",
+    "note": "計畫取代魚叉",
+    "src": "AB"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 2 ×1",
+    "src": "AB"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "20 mm 機砲",
+    "note": "×2，F105 改 25 mm",
+    "src": "AB"
+   },
+   {
+    "id": "m2-browning",
+    "note": "遙控槍塔 ×4",
+    "src": "AB"
+   },
+   {
+    "name": "Meroka 近迫砲",
+    "note": "預留位置",
+    "src": "AB"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "Mod 9 雙聯裝 ×2",
+    "src": "AB"
+   },
+   {
+    "id": "mk46",
+    "note": "Mod 5，12 枚",
+    "src": "AB"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60B 反潛直升機",
+    "note": "×1",
+    "src": "AB"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2",
+    "src": "AB"
+   },
+   {
+    "name": "Caterpillar 3600 柴油機",
+    "note": "×2",
+    "src": "AB"
+   }
+  ]
+ }
 }

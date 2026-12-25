@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "aim-7",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -231,5 +231,59 @@
    "title": "中文維基百科：AIM-7麻雀飛彈",
    "url": "https://zh.wikipedia.org/wiki/AIM-7麻雀飛彈"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Rocketdyne Mk 38／Mk 52 固體火箭",
+    "note": "E 型",
+    "src": "A"
+   },
+   {
+    "name": "Hercules Mk 58 固體火箭",
+    "note": "F 型起",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "65 磅，F 型起 88 磅",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "機身半埋掛點與翼下掛架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F-104S 星式",
+    "src": "A"
+   },
+   {
+    "name": "龍捲風 ADV",
+    "src": "A"
+   },
+   {
+    "name": "三菱 F-2",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機射控雷達",
+    "note": "要持續照射目標",
+    "src": "A"
+   }
+  ]
  }
 }

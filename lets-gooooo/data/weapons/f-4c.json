@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-4c",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -332,18 +332,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-7",
-   "note": "機腹半埋 4 枚",
-   "src": "A"
-  },
-  {
-   "id": "aim-9b",
-   "note": "翼下 4 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Hellenic Air Force · 338 Sqn",
@@ -424,5 +412,114 @@
    "title": "Wikipedia：Operation Bolo",
    "url": "https://en.wikipedia.org/wiki/Operation_Bolo"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-100 雷達",
+    "note": "C 型",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASQ-153 鋪路長釘瞄準莢艙",
+    "note": "後期型",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "C 型沒有內建，E 型起才有 640 發",
+    "src": "A"
+   },
+   {
+    "name": "機砲莢艙",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-7",
+    "note": "機腹半埋 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-9b",
+    "note": "翼下 4 枚",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-45",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "id": "agm-65",
+    "note": "後期型 ×6",
+    "src": "A"
+   },
+   {
+    "id": "agm-78",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "id": "agm-88",
+    "note": "後期型",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "×18",
+    "src": "A"
+   },
+   {
+    "id": "mk-84",
+    "note": "×5",
+    "src": "A"
+   },
+   {
+    "id": "gbu-10",
+    "note": "後期型 ×5",
+    "src": "A"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "note": "×12",
+    "src": "A"
+   },
+   {
+    "name": "AGM-62 白星眼電視導引炸彈",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "B28／B43／B57／B61 核彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "A"
+   },
+   {
+    "name": "偵察與干擾莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J79 後燃渦噴發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

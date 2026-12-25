@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ford",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -333,5 +333,132 @@
  "count": 1,
  "count_src": "FO",
  "variants_note": "CVN-79 起改用 SPY-6(V)3 與 SPQ-9B",
- "combat_note": "所用的艦級條目沒有列實戰紀錄"
+ "combat_note": "所用的艦級條目沒有列實戰紀錄",
+ "equip": {
+  "cms": [
+   {
+    "name": "SSDS Mk 2 Mod 6 艦艇自衛系統",
+    "src": "SSDS"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SPY-3 多功能雷達",
+    "note": "只有 CVN-78",
+    "src": "FO"
+   },
+   {
+    "name": "SPY-4 立體搜索雷達",
+    "note": "只有 CVN-78",
+    "src": "FO"
+   },
+   {
+    "id": "spy6",
+    "note": "SPY-6(V)3，CVN-79 起",
+    "src": "FO"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPQ-9B 低空搜索雷達",
+    "note": "CVN-79 起",
+    "src": "FO"
+   }
+  ],
+  "sonar": {
+   "none": "沒有搜潛聲納",
+   "src": "FO"
+  },
+  "ew": [
+   {
+    "id": "slq32",
+    "note": "(V)6",
+    "src": "FO"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "SLQ-25C Nixie 拖曳魚雷誘餌",
+    "src": "FO"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 29 導引飛彈發射架",
+    "note": "×2，各 8 枚",
+    "src": "FO"
+   },
+   {
+    "name": "Mk 49 公羊飛彈發射器",
+    "note": "×2，各 21 枚",
+    "src": "FO"
+   }
+  ],
+  "sam": [
+   {
+    "id": "essm",
+    "note": "16 枚",
+    "src": "FO"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "42 枚",
+    "src": "FO"
+   }
+  ],
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "FO"
+  },
+  "gun": {
+   "none": "沒有大口徑艦砲",
+   "src": "FO"
+  },
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×3",
+    "src": "FO"
+   },
+   {
+    "name": "Mk 38 機砲",
+    "note": "25 mm ×4",
+    "src": "FO"
+   },
+   {
+    "id": "m2-browning",
+    "note": "×4",
+    "src": "FO"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由護衛艦與直升機負責",
+   "src": "FO"
+  },
+  "aircraft": [
+   {
+    "name": "F/A-18E/F 超級大黃蜂",
+    "src": "CSG12"
+   },
+   {
+    "name": "EA-18G 咆哮者電戰機",
+    "src": "CSG12"
+   },
+   {
+    "id": "e-2",
+    "src": "CSG12"
+   },
+   {
+    "name": "MH-60R／S 直升機",
+    "src": "CSG12"
+   }
+  ],
+  "engine": [
+   {
+    "name": "A1B 壓水反應爐",
+    "note": "×2，四軸",
+    "src": "FO"
+   }
+  ]
+ }
 }

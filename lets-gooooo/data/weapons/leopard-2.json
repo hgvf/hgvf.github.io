@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "leopard-2",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -386,5 +386,74 @@
   "2a6"
  ],
  "count": 3600,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "gun": [
+   {
+    "name": "Rh-120 L/55 120 mm 滑膛砲",
+    "note": "早期型為 L/44",
+    "src": "WP"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "DM53／DM63 尾翼穩定脫殼穿甲彈",
+    "src": "WP"
+   },
+   {
+    "name": "DM12 破甲彈",
+    "src": "WP"
+   }
+  ],
+  "mg": [
+   {
+    "name": "MG3 7.62 mm 機槍",
+    "note": "×2，共 4,750 發",
+    "src": "WP"
+   }
+  ],
+  "atgm": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "sensor": [
+   {
+    "name": "EMES 15 砲手主瞄準鏡",
+    "note": "雷射測距與熱像",
+    "src": "WP"
+   },
+   {
+    "name": "PERI R17 車長獨立周視鏡",
+    "src": "WP"
+   }
+  ],
+  "aps": [
+   {
+    "name": "76 mm 煙幕彈發射器",
+    "note": "×16",
+    "src": "WP"
+   },
+   {
+    "name": "戰利品（Trophy）主動防護系統",
+    "note": "A7A1、2A8",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MTU MB 873 Ka-501 柴油機",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "SEM 80/90 數位無線電",
+    "src": "WP"
+   },
+   {
+    "name": "IFIS 戰場管理系統",
+    "src": "KNDS"
+   }
+  ]
+ }
 }

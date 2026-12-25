@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hai-kun-class",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -273,5 +273,43 @@
   "海鯤",
   "ids",
   "國造潛艦"
- ]
+ ],
+ "equip": {
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×6",
+    "src": "WP"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "note": "Mod 6 AT，採購 18 枚",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "UGM-84L 潛射型",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "柴油發電機",
+    "note": "型號未公布",
+    "src": "WP"
+   },
+   {
+    "name": "鋰離子電池",
+    "src": "WP"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ohio-class",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssgn",
@@ -218,18 +218,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "tomahawk",
-   "note": "SSGN 最多 154 枚",
-   "src": "A"
-  },
-  {
-   "id": "mk48",
-   "note": "533 mm 魚雷管 4 具",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "USS Ohio",
@@ -296,5 +284,78 @@
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
   }
+ },
+ "equip": {
+  "radar_sfc": [
+   {
+    "name": "BPS-15J 雷達",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "BQQ-6 艦艏陣列聲納",
+    "src": "A"
+   },
+   {
+    "name": "TB-16 或 BQR-23 拖曳陣列聲納",
+    "src": "A"
+   },
+   {
+    "name": "BQR-19 導航聲納",
+    "src": "A"
+   },
+   {
+    "name": "BQR-25 共形陣列聲納",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm Mk 48 魚雷管",
+    "note": "4 具",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "note": "533 mm 魚雷管 4 具",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "note": "SSGN 22 管，最多 154 枚",
+    "src": "A"
+   },
+   {
+    "name": "三叉戟 II D5 潛射彈道飛彈",
+    "note": "SSBN，最多 20 枚",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "S8G 壓水反應爐",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "蒸汽渦輪",
+    "note": "×2，35,000 shp",
+    "src": "A"
+   },
+   {
+    "name": "Fairbanks Morse 輔助柴油機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
  }
 }

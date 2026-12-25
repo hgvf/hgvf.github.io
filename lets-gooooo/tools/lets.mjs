@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { validateWeapon, validateBattle, splitBundle, weaponFields } from '../js/validate.js';
+import { validateWeapon, validateBattle, splitBundle, weaponFields, equipSlots, linkedIds } from '../js/validate.js';
 import { makerIndex } from '../js/classify.js';
 import { battleSummary } from '../js/store.js';
 import { extendSchedule, twDay } from '../js/daily.js';
@@ -32,9 +32,9 @@ const known = (extra = []) => new Set([...dir('weapons').map(x => x.rec.id), ...
 function validateAll(files, quiet) {
   let bad = 0; const items = files.length ? files.flatMap(f => { const b = splitBundle(read(f)); b.unknown.forEach(() => { console.log(`✗ ${f}：schema 不認得`); bad++; }); return [...b.weapons, ...b.battles]; })
     : [...dir('weapons'), ...dir('battles')].map(({ file, rec }) => { if (path.basename(file, '.json') !== rec.id) { console.log(`✗ ${file}：檔名要跟 id 一樣`); bad++; } return rec; });
-  const ids = known(items.filter(r => r.schema === 'lets-weapon/1'));
+  const W = items.filter(r => r.schema === 'lets-weapon/1'), ids = known(W), linked = linkedIds([...dir('weapons').map(x => x.rec), ...W]);
   for (const r of items) {
-    const v = r.schema === 'lets-battle/1' ? validateBattle(r, { knownWeapons: ids }) : validateWeapon(r, SPEC, { known: ids });
+    const v = r.schema === 'lets-battle/1' ? validateBattle(r, { knownWeapons: ids }) : validateWeapon(r, SPEC, { known: ids, linked });
     if (files.length && r.status === 'demo') v.errors.push('新增的資料不可以用 demo，請填 draft 或 verified');
     if (!quiet || v.errors.length || v.warnings.length) bad += report(r.id, v);
   }
@@ -115,6 +115,7 @@ async function pull() {
   build();
 }
 
+let LINKED;
 const [cmd, ...args] = process.argv.slice(2);
 if (cmd === 'validate') process.exit(validateAll(args, !args.length) ? 1 : 0);
 else if (cmd === 'import') {
@@ -127,5 +128,5 @@ else if (cmd === 'spec') {
   const c = SPEC.categories[args[0]]; if (!c) { console.log(Object.entries(SPEC.categories).map(([k, v]) => `${k}\t${v.zh}`).join('\n')); process.exit(args[0] ? 1 : 0); }
   console.log(`${args[0]} ${c.zh}（kind: ${c.kind}）`); console.log(`- role\t用途分類\t擇一\t${roles(c).replaceAll('`', '')}`); weaponFields(SPEC, args[0], args.includes('single'), args.slice(1).find(x => c.roles?.[x])).forEach(f => console.log(`- ${f.key}\t${f.label}\t${f.unit || f.type}\t${f.hint || ''}`));
   console.log('共通：'); for (const k in SPEC.common) console.log(`- ${k}\t${SPEC.common[k]}`);
-} else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
+} else if (cmd === 'gaps') dir('weapons').filter(x => !args[0] || x.rec.category === args[0]).forEach(({ rec }) => { const v = validateWeapon(rec, SPEC, { linked: LINKED ??= linkedIds(dir('weapons').map(x => x.rec)) }); console.log(`${rec.id}\t${rec.status}\t${v.done}/${v.total}\t${v.missing.map(m => m.label).join('、')}`); });
 else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), 'utf8').split('\n').slice(1, 8).map(l => l.replace(/^\/\/ ?/, '')).join('\n')); process.exit(2); }

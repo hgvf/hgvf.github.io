@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type21",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -306,11 +306,144 @@
  ],
  "ships_asof": "2026-12",
  "variants_note": "沒有正式分批；1980 年代全級補強艦體，巴基斯坦接收後改裝魚叉或 LY-60N",
- "loadout": [
-  {
-   "id": "corvus",
-   "note": "2 座",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "cms": [
+   {
+    "name": "CAAIS 作戰情報系統",
+    "src": "T21"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-992",
+    "src": "T21"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "978 型導航雷達",
+    "src": "T21"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "912 型射控雷達",
+    "note": "×2",
+    "src": "T21"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "184M 型艦體聲納",
+    "src": "T21"
+   },
+   {
+    "name": "162M 型海底目標識別聲納",
+    "src": "T21"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "note": "八管 ×2",
+    "src": "T21"
+   },
+   {
+    "name": "MASS 誘餌系統",
+    "note": "巴基斯坦改裝",
+    "src": "T21"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "×1",
+    "src": "T21"
+   },
+   {
+    "name": "飛魚發射箱",
+    "note": "×4，後加",
+    "src": "T21"
+   },
+   {
+    "name": "LY-60N 六聯裝發射架",
+    "note": "巴基斯坦 3 艘",
+    "src": "T21"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "GWS-24 ×1",
+    "src": "T21"
+   },
+   {
+    "name": "獵鷹 LY-60N 防空飛彈",
+    "note": "巴基斯坦 3 艘",
+    "src": "T21"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "MM38 ×4，後加",
+    "src": "T21"
+   },
+   {
+    "id": "harpoon",
+    "note": "四聯裝 ×2，巴基斯坦 3 艘",
+    "src": "T21"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "×1",
+    "src": "T21"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2，後來 ×4",
+    "src": "T21"
+   },
+   {
+    "id": "ciws",
+    "note": "巴基斯坦改裝 ×1",
+    "src": "T21"
+   }
+  ],
+  "asw": [
+   {
+    "name": "STWS-1 三聯裝魚雷發射管",
+    "note": "×2，後加",
+    "src": "T21"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "wasp",
+    "note": "×1",
+    "src": "T21"
+   },
+   {
+    "id": "lynx",
+    "note": "×1，後期",
+    "src": "T21"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus 燃氣渦輪",
+    "note": "×2，高速",
+    "src": "T21"
+   },
+   {
+    "name": "Tyne 燃氣渦輪",
+    "note": "×2，巡航",
+    "src": "T21"
+   }
+  ]
+ }
 }

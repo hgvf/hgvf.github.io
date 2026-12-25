@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "agm-45",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "arm",
@@ -192,5 +192,66 @@
    "note": "百舌鳥反輻射飛彈",
    "src": "C"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Rocketdyne Mk 39 固體火箭",
+    "note": "A 型",
+    "src": "A"
+   },
+   {
+    "name": "Aerojet Mk 78 固體火箭",
+    "note": "B 型",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 5 或 Mk 86 破片彈頭",
+    "note": "67.5 公斤",
+    "src": "A"
+   },
+   {
+    "name": "WAU-9/B 破片彈頭",
+    "note": "66.6 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼下掛架",
+    "src": "A"
+   },
+   {
+    "name": "Kilshon 地面發射車",
+    "note": "以色列",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "a-6e",
+    "src": "A"
+   },
+   {
+    "name": "F-100 超級軍刀",
+    "src": "A"
+   },
+   {
+    "name": "F-105 雷公",
+    "src": "A"
+   },
+   {
+    "name": "幼獅（Kfir）",
+    "src": "A"
+   }
+  ]
+ }
 }

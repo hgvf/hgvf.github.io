@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-300f",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -218,5 +218,39 @@
    "note": "64 枚",
    "src": "A"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "無線電指令",
+    "note": "中段",
+    "src": "A"
+   },
+   {
+    "name": "半主動雷達尋標器",
+    "note": "末端",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "轉輪式垂直發射器",
+    "note": "冷發射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "基洛夫級巡洋艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "3R41 Volna 射控雷達",
+    "note": "北約 Top Dome",
+    "src": "A"
+   }
+  ]
+ }
 }

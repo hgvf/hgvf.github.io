@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "b-2",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -270,13 +270,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "gbu-57",
-   "note": "2 枚",
-   "src": "B"
-  }
- ],
  "units_note": "全數由密蘇里州懷特曼基地的第 509 轟炸機聯隊操作（本次任務亦由此出發）。",
  "aliases": [
   "b2",
@@ -299,5 +292,70 @@
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
   }
+ },
+ "equip": {
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "name": "AGM-158 JASSM 巡弋飛彈",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "AGM-154 JSOW 滑翔武器",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "AGM-158C LRASM 反艦飛彈",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "gbu-57",
+    "note": "2 枚",
+    "src": "C"
+   },
+   {
+    "id": "mk-82",
+    "note": "×80",
+    "src": "A"
+   },
+   {
+    "id": "mk-84",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "GBU-31 JDAM 導引炸彈",
+    "note": "×16",
+    "src": "A"
+   },
+   {
+    "name": "B61／B83 核彈",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "pod": {
+   "none": "沒有，全部裝在彈艙內",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "F118-GE-100 渦扇發動機",
+    "note": "×4",
+    "src": "A"
+   }
+  ]
  }
 }

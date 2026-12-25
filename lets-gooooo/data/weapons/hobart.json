@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hobart",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -209,5 +209,166 @@
  "ships_asof": "2026-12",
  "ships_note": "來源沒有寫所屬戰隊。",
  "variants_note": "沒有分批；規劃中升級最多花 A$51 億",
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "Baseline 7.1 Refresh 2",
+    "src": "HB"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1D(V)",
+    "src": "HB"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPQ-9B 低空搜索雷達",
+    "src": "HB"
+   },
+   {
+    "name": "X 波段導航雷達",
+    "note": "×2",
+    "src": "HB"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 99 射控系統與 SPG-62",
+    "note": "×2",
+    "src": "HB"
+   },
+   {
+    "name": "Series 2500 光電指揮儀",
+    "src": "HB"
+   },
+   {
+    "name": "VAMPIR 紅外線搜索追蹤系統",
+    "src": "HB"
+   },
+   {
+    "name": "Toplite 光電瞄準具",
+    "src": "HB"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Ultra 整合聲納系統",
+    "note": "艦體與拖曳",
+    "src": "HB"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ES-3701 電子支援系統",
+    "src": "HB"
+   },
+   {
+    "name": "MBS-567A 通訊偵收系統",
+    "src": "HB"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Nulka 主動誘餌",
+    "note": "四聯裝 ×4",
+    "src": "HB"
+   },
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "六管 ×4",
+    "src": "HB"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "48 管",
+    "src": "HB"
+   },
+   {
+    "name": "NSM 四聯裝發射箱",
+    "note": "×2",
+    "src": "HB"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "src": "HB"
+   },
+   {
+    "id": "sm6",
+    "src": "HB"
+   },
+   {
+    "id": "essm",
+    "src": "HB"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "src": "HB"
+   },
+   {
+    "id": "nsm",
+    "note": "×8，取代魚叉",
+    "src": "HB"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 4 ×1",
+    "src": "HB"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "HB"
+   },
+   {
+    "name": "Mk 38 Mod 2 颱風機砲",
+    "note": "25 mm ×2",
+    "src": "HB"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "Mod 9 雙聯裝 ×2",
+    "src": "HB"
+   },
+   {
+    "name": "MU90 輕型魚雷",
+    "src": "HB"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "mh60r",
+    "note": "×1",
+    "src": "HB"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2",
+    "src": "HB"
+   },
+   {
+    "name": "Caterpillar Bravo 16V 柴油機",
+    "note": "×2",
+    "src": "HB"
+   }
+  ]
+ }
 }

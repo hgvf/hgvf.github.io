@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "barak-1",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -183,5 +183,55 @@
    "note": "64 枚",
    "src": "B"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷達視線指令導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "爆破破片彈頭",
+    "note": "22 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "8 聯裝垂直發射模組",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "維克拉瑪蒂亞號航艦",
+    "note": "印度海軍",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "EL/M-2221 射控雷達",
+    "src": "B"
+   },
+   {
+    "name": "C3I 射控系統",
+    "src": "A"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kalibr",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -181,5 +181,55 @@
    "title": "Kyiv Independent：防空一夜擊落 18 枚飛彈",
    "url": "https://kyivindependent.com/air-defense-downs-18-missiles/"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航與 GLONASS",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "反艦型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭助推器",
+    "src": "A"
+   },
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "400–500 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "UKSK 垂直發射器",
+    "src": "A"
+   },
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   },
+   {
+    "name": "貨櫃式發射器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "岸置發射車",
+    "src": "A"
+   }
+  ]
  }
 }

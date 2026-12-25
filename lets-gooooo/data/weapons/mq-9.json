@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mq-9",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "ucav",
@@ -297,11 +297,73 @@
  ],
  "count": 575,
  "count_src": "WP",
- "loadout": [
-  {
-   "id": "agm-114",
-   "note": "對地主要武裝",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "sensor": [
+   {
+    "name": "AAS-52 多光譜瞄準系統",
+    "src": "WP"
+   }
+  ],
+  "radar": [
+   {
+    "name": "山貓（Lynx）合成孔徑雷達",
+    "src": "WP"
+   }
+  ],
+  "seeker": {
+   "none": "沒有，由操作員以光電轉塔瞄準",
+   "src": "WP"
+  },
+  "payload": [
+   {
+    "id": "agm-114",
+    "note": "對地主要武裝",
+    "src": "A"
+   },
+   {
+    "name": "GBU-12 寶石路 II 導引炸彈",
+    "src": "WP"
+   },
+   {
+    "name": "GBU-38 JDAM 導引炸彈",
+    "src": "WP"
+   },
+   {
+    "name": "GBU-39 小直徑炸彈",
+    "src": "WP"
+   },
+   {
+    "id": "aim-9l",
+    "note": "AIM-9 系列",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "跑道滑跑起降",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "TPE331-10 渦槳發動機",
+    "note": "×1，950 shp",
+    "src": "NAVAIR"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Ku 波段衛星資料鏈",
+    "src": "WP"
+   },
+   {
+    "name": "C 波段視距資料鏈",
+    "src": "WP"
+   },
+   {
+    "name": "ARC-210 無線電",
+    "src": "WP"
+   }
+  ]
+ }
 }

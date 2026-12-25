@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tarantul-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -203,28 +203,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "moskit",
-   "note": "4 枚（12411 型）",
-   "src": "A"
-  },
-  {
-   "id": "ak630",
-   "note": "2 座",
-   "src": "A"
-  },
-  {
-   "id": "p-15-termit",
-   "note": "4 枚（1241.1／外銷型）",
-   "src": "A"
-  },
-  {
-   "id": "ak-176",
-   "note": "1 門",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Ivanovets",
@@ -285,5 +263,113 @@
    "url": "https://en.wikipedia.org/wiki/Russian_corvette_Ivanovets"
   }
  },
- "variants_note": "年份未查到的型號：12411（Tarantul-III）（裝超音速白蛉飛彈，極速 42 節）。"
+ "variants_note": "年份未查到的型號：12411（Tarantul-III）（裝超音速白蛉飛彈，極速 42 節）。",
+ "equip": {
+  "radar_sfc": [
+   {
+    "name": "3Ts-25 Monolit（Band Stand）目標指示雷達",
+    "note": "12411 型",
+    "src": "A"
+   },
+   {
+    "name": "Pechora 導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "MR-123 Vympel（Bass Tilt）艦砲射控雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Wine Glass 干擾機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "PK-16 干擾彈發射器",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈固定發射箱",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "strela-2",
+    "note": "肩射四聯座 ×1",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "moskit",
+    "note": "4 枚（12411 型）",
+    "src": "A"
+   },
+   {
+    "id": "p-15-termit",
+    "note": "4 枚（1241.1／外銷型）",
+    "src": "A"
+   },
+   {
+    "name": "Kh-35 天王星反艦飛彈",
+    "note": "16 枚，部分艦",
+    "src": "A"
+   },
+   {
+    "name": "布拉莫斯反艦飛彈",
+    "note": "4 枚，印度部分艦",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "ak-176",
+    "note": "1 門",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "2 座",
+    "src": "A"
+   },
+   {
+    "name": "卡什坦彈砲合一近迫系統",
+    "note": "部分艦",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "M-70 燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "M510 柴油機",
+    "note": "×2，12411 型",
+    "src": "A"
+   }
+  ]
+ }
 }

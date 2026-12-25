@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm1",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -237,5 +237,54 @@
    "title": "Designation-Systems：Raytheon RIM-66 Standard MR",
    "url": "http://www.designation-systems.net/dusrm/m-66.html"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "note": "全程照射",
+    "src": "W66"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 56 雙推力固體火箭",
+    "src": "D66"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 90 爆破破片彈頭",
+    "src": "D66"
+   },
+   {
+    "name": "Mk 51 連續桿彈頭",
+    "note": "RIM-66A",
+    "src": "D66"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達近炸與觸發引信",
+    "src": "W66"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 13 單臂發射架",
+    "src": "W66"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Mk 74 韃靼射控系統",
+    "src": "W66"
+   },
+   {
+    "name": "Mk 92 射控系統",
+    "note": "派里級",
+    "src": "W66"
+   }
+  ]
  }
 }

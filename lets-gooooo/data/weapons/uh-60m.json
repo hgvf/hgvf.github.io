@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "uh-60m",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "utility",
@@ -319,5 +319,43 @@
   "uh-60"
  ],
  "count": 5000,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "mg": [
+   {
+    "name": "M240 7.62 mm 機槍",
+    "note": "門槍 ×2",
+    "src": "WP"
+   },
+   {
+    "name": "GAU-19 12.7 mm 機槍",
+    "src": "WP"
+   },
+   {
+    "name": "M134 7.62 mm 迷你砲",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-114",
+    "note": "裝 ESSS 短翼",
+    "src": "WP"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "九頭蛇 70 火箭",
+    "note": "裝 ESSS 短翼",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T700-GE-701D 渦軸發動機",
+    "note": "×2，各約 2,000 shp",
+    "src": "WP"
+   }
+  ]
+ }
 }

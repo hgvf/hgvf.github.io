@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nimitz-class",
  "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -394,11 +394,140 @@
   "nimitz",
   "cvn"
  ],
- "loadout": [
-  {
-   "id": "e-2",
-   "note": "艦載預警機",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar_air": [
+   {
+    "name": "SPS-48E 三維雷達",
+    "src": "WP"
+   },
+   {
+    "name": "SPS-49(V)5 對空搜索雷達",
+    "src": "WP"
+   },
+   {
+    "name": "SPN-41／43C／46 進場管制雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPQ-9B 對海與低空搜索雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 91 與 Mk 95 海麻雀射控系統",
+    "src": "WP"
+   }
+  ],
+  "sonar": {
+   "none": "沒有主動聲納",
+   "src": "WP"
+  },
+  "ew": [
+   {
+    "id": "slq32",
+    "note": "SLQ-32A(V)4",
+    "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "WP"
+   },
+   {
+    "name": "SLQ-25A 拖曳魚雷誘餌",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 29 導引飛彈發射架",
+    "note": "×2–3，各 8 枚",
+    "src": "WP"
+   },
+   {
+    "name": "Mk 49 公羊飛彈發射器",
+    "note": "×2，各 21 枚",
+    "src": "WP"
+   }
+  ],
+  "sam": [
+   {
+    "id": "essm",
+    "src": "WP"
+   },
+   {
+    "id": "rim7",
+    "src": "WP"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "42 枚",
+    "src": "WP"
+   }
+  ],
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "WP"
+  },
+  "gun": {
+   "none": "沒有大口徑艦砲",
+   "src": "WP"
+  },
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×3–4",
+    "src": "WP"
+   },
+   {
+    "name": "Mk 38 機砲",
+    "note": "25 mm",
+    "src": "WP"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由護衛艦與直升機負責",
+   "src": "WP"
+  },
+  "aircraft": [
+   {
+    "name": "F/A-18E/F 超級大黃蜂",
+    "src": "WP"
+   },
+   {
+    "name": "EA-18G 咆哮者電戰機",
+    "src": "WP"
+   },
+   {
+    "id": "f-35",
+    "note": "F-35C，部分艦",
+    "src": "WP"
+   },
+   {
+    "id": "e-2",
+    "note": "艦載預警機",
+    "src": "WP"
+   },
+   {
+    "name": "MH-60R／S 直升機",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "A4W 反應爐",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "蒸汽渦輪",
+    "note": "×4，四軸",
+    "src": "WP"
+   }
+  ]
+ }
 }

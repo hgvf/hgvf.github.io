@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-86f",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -329,13 +329,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-9b",
-   "note": "1958 年起，每機 2 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Republic of China Air Force",
@@ -379,5 +372,82 @@
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-30 測距雷達",
+    "note": "連動瞄準器",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "雷達測距瞄準器",
+    "note": "與 APG-30 連動",
+    "src": "A"
+   }
+  ],
+  "ew": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "M3 白朗寧 12.7 mm 機槍",
+    "note": "×6，共 1,800 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "1958 年起，每機 2 枚",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "通用炸彈",
+    "note": "1,000 磅 ×2",
+    "src": "A"
+   },
+   {
+    "name": "5 吋 HVAR 火箭",
+    "src": "A"
+   },
+   {
+    "name": "凝固汽油彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "200 加侖 ×2",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J47-GE-27 渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-34 超高頻無線電",
+    "src": "A"
+   }
+  ]
  }
 }

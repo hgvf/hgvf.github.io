@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "perry",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -1318,5 +1318,154 @@
  "ships_asof": "2026-12",
  "ships_note": "含澳洲、西班牙與臺灣自建艦。銘傳、逢甲原為美艦 Taylor、Gary，兩國各列一筆。條目資訊框另記巴林現役 2 艘，逐艦表仍把 Robert G. Bradley 寫成待移交。",
  "count": 16,
- "count_src": "PE"
+ "count_src": "PE",
+ "equip": {
+  "cms": [
+   {
+    "name": "海軍戰術資料系統（NTDS）",
+    "src": "PE"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SPS-49 對空搜索雷達",
+    "src": "PE"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-55 對海搜索雷達",
+    "src": "PE"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 92 射控系統",
+    "src": "PE"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "SQS-56 艦體聲納",
+    "src": "PE"
+   },
+   {
+    "id": "towed",
+    "note": "SQR-19",
+    "src": "PE"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "note": "成功級為 (V)2",
+    "src": "PE"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "PE"
+   },
+   {
+    "name": "SLQ-25 Nixie 拖曳魚雷誘餌",
+    "src": "PE"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 13 單臂發射架",
+    "note": "×1，備彈 40；美軍 2003 年起拆除",
+    "src": "PE"
+   },
+   {
+    "name": "雄二／雄三箱型發射器",
+    "note": "成功級",
+    "src": "PE"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm1",
+    "note": "SM-1MR，與魚叉共用 40 枚",
+    "src": "PE"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "src": "PE"
+   },
+   {
+    "id": "hf3",
+    "note": "成功級 4 枚",
+    "src": "PE"
+   },
+   {
+    "name": "雄風二型反艦飛彈",
+    "note": "成功級 4–8 枚",
+    "src": "PE"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "PE"
+   },
+   {
+    "name": "波佛斯 40 mm L/70 機砲",
+    "note": "成功級 ×2",
+    "src": "PE"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "PE"
+   },
+   {
+    "name": "Mk 38 Mod 2 機砲",
+    "note": "拆除 Mk 13 後加裝",
+    "src": "PE"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "三聯裝 ×2",
+    "src": "PE"
+   },
+   {
+    "id": "mk46",
+    "note": "或 Mk 50，備雷 24 枚",
+    "src": "PE"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60B 反潛直升機",
+    "note": "長艦體 ×2",
+    "src": "PE"
+   },
+   {
+    "name": "SH-2 海妖反潛直升機",
+    "note": "短艦體 ×2",
+    "src": "PE"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2，單軸",
+    "src": "PE"
+   },
+   {
+    "name": "輔助推進器",
+    "note": "350 hp ×2",
+    "src": "PE"
+   }
+  ]
+ }
 }

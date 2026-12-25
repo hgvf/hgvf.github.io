@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "spruance",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -599,5 +599,160 @@
   }
  ],
  "ships_asof": "2026-12",
- "variants_note": "沒有分批；7 艘先裝四聯裝戰斧裝甲箱 2 座，24 艘艦艏換裝 61 管 Mk 41"
+ "variants_note": "沒有分批；7 艘先裝四聯裝戰斧裝甲箱 2 座，24 艘艦艏換裝 61 管 Mk 41",
+ "equip": {
+  "radar_air": [
+   {
+    "name": "SPS-40B／C 對空搜索雷達",
+    "src": "SZ"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-55 對海搜索雷達",
+    "src": "SZ"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-60 射控雷達",
+    "src": "SZ"
+   },
+   {
+    "name": "SPQ-9A 砲瞄雷達",
+    "src": "SZ"
+   },
+   {
+    "name": "Mk 23 目標獲得系統",
+    "src": "SZ"
+   }
+  ],
+  "sonar": [
+   {
+    "id": "sqs53",
+    "note": "SQS-53A",
+    "src": "SZ"
+   },
+   {
+    "id": "towed",
+    "note": "SQR-19",
+    "src": "SZ"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "note": "(V)2 → (V)3",
+    "src": "SZ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "SLQ-25A 拖曳魚雷誘餌",
+    "src": "SZ"
+   },
+   {
+    "name": "Mk 36 干擾彈",
+    "src": "SZ"
+   },
+   {
+    "name": "SLQ-49 充氣誘餌",
+    "src": "SZ"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "約 24 艘，61 管",
+    "src": "SZ"
+   },
+   {
+    "name": "Mk 16 ASROC 八聯裝發射箱",
+    "src": "SZ"
+   },
+   {
+    "name": "Mk 29 海麻雀發射架",
+    "note": "八聯裝 ×1",
+    "src": "SZ"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉 ×8",
+    "src": "SZ"
+   },
+   {
+    "name": "裝甲箱型戰斧發射架",
+    "note": "約 7 艘",
+    "src": "SZ"
+   }
+  ],
+  "sam": [
+   {
+    "id": "rim7",
+    "note": "Mk 29 八聯裝 ×1",
+    "src": "SZ"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "部分艦",
+    "src": "SZ"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "×8",
+    "src": "SZ"
+   },
+   {
+    "id": "tomahawk",
+    "note": "改裝後",
+    "src": "SZ"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "×2",
+    "src": "SZ"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "SZ"
+   }
+  ],
+  "asw": [
+   {
+    "id": "asroc",
+    "note": "早期為八聯裝發射箱的 RUR-5",
+    "src": "SZ"
+   },
+   {
+    "id": "mk32",
+    "note": "三聯裝 ×2",
+    "src": "SZ"
+   },
+   {
+    "id": "mk46",
+    "src": "SP"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60B 或 SH-2 反潛直升機",
+    "note": "×2",
+    "src": "SZ"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×4，雙軸",
+    "src": "SP"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ac-130",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -354,5 +354,43 @@
    "title": "Wikipedia：Battle of Khafji",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "M102 105 mm 榴彈砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "M61 火神 20 mm 機砲",
+    "note": "×2，2000 年前後拆除",
+    "src": "A"
+   }
+  ],
+  "aam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有，J 型才有地獄火",
+   "src": "A"
+  },
+  "bomb": {
+   "none": "沒有，H 型只有側射火砲",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "T56-A-15 渦槳發動機",
+    "note": "×4",
+    "src": "A"
+   }
+  ]
  }
 }

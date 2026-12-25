@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nsm",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -234,5 +234,61 @@
    "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate"
   }
  },
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "seeker": [
+   {
+    "name": "GPS、慣性、雷射測高與地形比對",
+    "note": "中段",
+    "src": "WN"
+   },
+   {
+    "name": "紅外線影像尋標器",
+    "note": "末端",
+    "src": "WN"
+   }
+  ],
+  "motor": [
+   {
+    "name": "TRI-40 渦輪噴射發動機",
+    "src": "WN"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "WN"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "鈦合金外殼侵徹爆破彈頭",
+    "src": "WN"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "可程式智慧引信",
+    "src": "WN"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "WN"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "WN"
+   }
+  ],
+  "platform": [
+   {
+    "name": "南森級巡防艦",
+    "src": "WN"
+   },
+   {
+    "name": "盾牌級飛彈快艇",
+    "src": "WN"
+   }
+  ]
+ }
 }

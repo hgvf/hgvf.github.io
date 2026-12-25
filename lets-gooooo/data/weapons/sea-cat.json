@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-cat",
  "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -256,5 +256,62 @@
    "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
   }
  },
- "variants_note": "陸用型 Tigercat 用三聯裝拖車；瑞典編號 Rb 07"
+ "variants_note": "陸用型 Tigercat 用三聯裝拖車；瑞典編號 Rb 07",
+ "equip": {
+  "seeker": [
+   {
+    "name": "無線電指令視線導引",
+    "src": "FSC"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段式固體火箭",
+    "src": "FSC"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "連續桿彈頭",
+    "note": "18 公斤",
+    "src": "FSC"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與紅外線近炸引信",
+    "src": "ZC"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四聯裝旋轉發射架",
+    "src": "FSC"
+   },
+   {
+    "name": "三聯裝輕型發射架",
+    "src": "FSC"
+   }
+  ],
+  "platform": [
+   {
+    "name": "利安德級巡防艦",
+    "src": "FSC"
+   },
+   {
+    "name": "虎貓（Tigercat）陸基型",
+    "src": "FSC"
+   }
+  ],
+  "fc": [
+   {
+    "name": "GWS.20 人工瞄準具",
+    "src": "FSC"
+   },
+   {
+    "name": "GWS.21／22／24 雷達射控系統",
+    "src": "FSC"
+   }
+  ]
+ }
 }

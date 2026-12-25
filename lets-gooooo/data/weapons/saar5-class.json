@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "saar5-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -178,28 +178,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "harpoon",
-   "note": "8 枚",
-   "src": "B"
-  },
-  {
-   "id": "barak-1",
-   "note": "64 枚",
-   "src": "B"
-  },
-  {
-   "id": "ciws",
-   "note": "1 座",
-   "src": "B"
-  },
-  {
-   "id": "mk32",
-   "note": "2 座三聯裝",
-   "src": "B"
-  }
- ],
  "ships": [
   {
    "name": "INS Eilat",
@@ -253,5 +231,113 @@
    "title": "Wikipedia：INS Hanit",
    "url": "https://en.wikipedia.org/wiki/INS_Hanit"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "EL/M-2218S 對空搜索雷達",
+    "src": "B"
+   },
+   {
+    "name": "EL/M-2258 ALPHA 相位陣列雷達",
+    "note": "埃拉特號與哈尼特號改裝",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "EL/M-2221 射控雷達",
+    "src": "B"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "EDO 796 型艦體聲納",
+    "src": "B"
+   },
+   {
+    "name": "Rafael 拖曳聲納",
+    "src": "B"
+   }
+  ],
+  "ew": [
+   {
+    "name": "NS-9003A／9005 雷達警告接收機",
+    "src": "B"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Elbit 干擾絲火箭發射器",
+    "src": "B"
+   },
+   {
+    "name": "SLQ-25 Nixie 拖曳魚雷誘餌",
+    "src": "B"
+   },
+   {
+    "name": "Rafael 雷達角反射誘餌",
+    "src": "B"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk141",
+    "note": "魚叉四聯裝 ×2",
+    "src": "A"
+   },
+   {
+    "name": "巴拉克垂直發射器",
+    "note": "64 管",
+    "src": "B"
+   }
+  ],
+  "sam": [
+   {
+    "id": "barak-1",
+    "note": "64 枚",
+    "src": "B"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "8 枚",
+    "src": "B"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "1 座",
+    "src": "B"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "2 座三聯裝",
+    "src": "B"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "AS565 黑豹直升機",
+    "note": "×1",
+    "src": "B"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×1",
+    "src": "B"
+   },
+   {
+    "name": "MTU 12V 1163 柴油機",
+    "note": "×2",
+    "src": "B"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "balao-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -320,5 +320,80 @@
    "title": "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
    "url": "https://www.argentina.gob.ar/armada/ataque-al-submarino-ara-santa-fe"
   }
+ },
+ "equip": {
+  "cms": [
+   {
+    "name": "Mk 106 魚雷射控系統",
+    "note": "GUPPY 型",
+    "src": "B"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "水面搜索雷達",
+    "note": "型號未載",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "WFA 主動聲納",
+    "note": "GUPPY 型",
+    "src": "B"
+   },
+   {
+    "name": "JT 被動聲納",
+    "note": "GUPPY 型",
+    "src": "B"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×10（艦艏 6、艦艉 4）",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk37",
+    "note": "阿根廷聖塔菲號",
+    "src": "B"
+   },
+   {
+    "name": "蒸汽或電動直航魚雷",
+    "note": "最多 24 枚",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "127 mm 甲板砲",
+    "note": "原始型，GUPPY 改裝時拆除",
+    "src": "B"
+   }
+  ],
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "Fairbanks-Morse 或 General Motors ×4",
+    "src": "A"
+   },
+   {
+    "name": "直驅電動機",
+    "note": "×2，GUPPY 型",
+    "src": "A"
+   },
+   {
+    "name": "Sargo 鉛酸電池",
+    "note": "GUPPY 型共 504 顆",
+    "src": "B"
+   }
+  ]
  }
 }

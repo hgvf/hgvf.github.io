@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "caesar",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "spg",
@@ -360,5 +360,53 @@
  "aliases": [
   "caesar",
   "凱撒"
- ]
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "LU 211 高爆彈",
+    "note": "底排增程可達 40 km",
+    "src": "WP"
+   },
+   {
+    "name": "M982 神劍導引砲彈",
+    "note": "46 km",
+    "src": "WP"
+   },
+   {
+    "name": "火箭增程彈",
+    "note": "55 km",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "SIGMA 30 慣性定位系統",
+    "src": "WP"
+   }
+  ],
+  "mg": {
+   "none": "沒有固定武裝",
+   "src": "WP"
+  },
+  "chassis": [
+   {
+    "name": "6×6 卡車底盤",
+    "note": "Sherpa 5",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "柴油機",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ATLAS 射控網路",
+    "src": "WP"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "moskit",
  "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "supersonic",
@@ -251,5 +251,58 @@
   }
  },
  "variants_note": "條目列艦射、空射與岸基型，未列各型年份",
- "combat_note": "條目沒有寫對艦實戰戰果"
+ "combat_note": "條目沒有寫對艦實戰戰果",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WM"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "WM"
+   }
+  ],
+  "motor": [
+   {
+    "name": "衝壓發動機",
+    "note": "×4",
+    "src": "WM"
+   },
+   {
+    "name": "固體火箭",
+    "note": "空射型",
+    "src": "WM"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "侵徹爆破彈頭",
+    "note": "300 公斤",
+    "src": "WM"
+   },
+   {
+    "name": "120 kt 核彈頭",
+    "src": "WM"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射筒",
+    "src": "WM"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "WM"
+   }
+  ],
+  "platform": [
+   {
+    "name": "岸置部隊",
+    "src": "WM"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ropucha-class",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "amphibious",
@@ -224,18 +224,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "ak-176",
-   "note": "II 型 1 門",
-   "src": "A"
-  },
-  {
-   "id": "strela-2",
-   "note": "發射架 4 具",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Minsk",
@@ -303,5 +291,58 @@
    "title": "Wikipedia：Russian landing ship Minsk",
    "url": "https://en.wikipedia.org/wiki/Russian_landing_ship_Minsk"
   }
+ },
+ "equip": {
+  "launcher": [
+   {
+    "name": "A-215 冰雹-M 122 mm 火箭發射器",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "strela-2",
+    "note": "發射架 4 具",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "122 mm 火箭",
+    "note": "A-215 發射，岸轟用",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "ak-176",
+    "note": "II 型 1 門",
+    "src": "A"
+   },
+   {
+    "name": "AK-725 雙聯 57 mm 砲",
+    "note": "I 型 ×2",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "II 型 ×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "Zgoda-Sulzer 16ZVB40/48 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk45",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -240,5 +240,31 @@
    "url": "https://zh.wikipedia.org/wiki/Mk_45艦砲"
   }
  },
- "combat_note": "所讀來源沒有整理實戰紀錄"
+ "combat_note": "所讀來源沒有整理實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "127 mm 高爆、照明與防空彈",
+    "src": "Z45"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "note": "神盾艦",
+    "src": "Z45"
+   },
+   {
+    "name": "光電指揮儀",
+    "src": "Z45"
+   }
+  ],
+  "mount": [
+   {
+    "name": "Mk 45 砲塔",
+    "note": "待射彈 20 發",
+    "src": "Z45"
+   }
+  ]
+ }
 }

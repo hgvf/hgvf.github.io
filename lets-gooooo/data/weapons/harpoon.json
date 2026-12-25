@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "harpoon",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -474,5 +474,58 @@
    "title": "Wikipedia：Operation Morvarid",
    "url": "https://en.wikipedia.org/wiki/Operation_Morvarid"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WH"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "WH"
+   }
+  ],
+  "motor": [
+   {
+    "name": "J402 渦輪噴射發動機",
+    "src": "WH"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "WH"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-18/B 侵徹爆破破片彈頭",
+    "note": "488 磅",
+    "src": "DH"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "WH"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk141",
+    "note": "2 × Mk 141 發射架",
+    "src": "W"
+   },
+   {
+    "name": "533 mm 魚雷管",
+    "note": "UGM-84",
+    "src": "WH"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "WH"
+   }
+  ]
  }
 }

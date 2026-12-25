@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "t-72",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -314,5 +314,86 @@
   "t72"
  ],
  "count": 25000,
- "count_src": "WP"
+ "count_src": "WP",
+ "equip": {
+  "gun": [
+   {
+    "name": "2A46M 125 mm 滑膛砲",
+    "src": "WP"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "3BM 系列尾翼穩定脫殼穿甲彈",
+    "src": "WP"
+   },
+   {
+    "name": "3BK 系列破甲彈",
+    "src": "WP"
+   },
+   {
+    "name": "3OF 系列高爆破片彈",
+    "src": "WP"
+   }
+  ],
+  "mg": [
+   {
+    "name": "PKT 7.62 mm 並列機槍",
+    "src": "WP"
+   },
+   {
+    "name": "NSVT 12.7 mm 高射機槍",
+    "src": "WP"
+   }
+  ],
+  "atgm": [
+   {
+    "name": "9K120 Svir 砲射飛彈",
+    "note": "T-72B",
+    "src": "WP"
+   },
+   {
+    "name": "9K119 Refleks 砲射飛彈",
+    "note": "T-72B3",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "TPD-K1 雷射測距瞄準鏡",
+    "note": "T-72B 為 1A40-1",
+    "src": "WP"
+   },
+   {
+    "name": "Sosna-U 熱像瞄準鏡",
+    "note": "T-72B3",
+    "src": "WP"
+   }
+  ],
+  "aps": [
+   {
+    "name": "煙幕彈發射器",
+    "src": "WP"
+   },
+   {
+    "name": "Kontakt-1、Kontakt-5、Relikt 反應裝甲",
+    "note": "依型別",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "V-46 柴油機",
+    "note": "後期型 V-84、V-92",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "數位 VHF 無線電",
+    "note": "T-72B3",
+    "src": "WP"
+   }
+  ]
+ }
 }

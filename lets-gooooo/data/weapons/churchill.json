@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "churchill",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssn",
@@ -293,5 +293,64 @@
   "conqueror",
   "征服者號",
   "ssn"
- ]
+ ],
+ "equip": {
+  "radar_sfc": [
+   {
+    "name": "1006 型導航雷達",
+    "src": "WP"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "2001 型艦體聲納",
+    "note": "後換 2020 型",
+    "src": "WP"
+   },
+   {
+    "name": "2026 型拖曳陣列聲納",
+    "src": "WP"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×6，艦艏",
+    "src": "WP"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk8-torpedo",
+    "src": "WP"
+   },
+   {
+    "id": "tigerfish",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "1981 年起，潛射型",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "Rolls-Royce 壓水反應爐",
+    "note": "×1",
+    "src": "WP"
+   },
+   {
+    "name": "English Electric 蒸汽渦輪",
+    "note": "×2",
+    "src": "WP"
+   }
+  ]
+ }
 }

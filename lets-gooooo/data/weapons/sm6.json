@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm6",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -266,5 +266,62 @@
    "title": "Wikipedia：Arleigh Burke-class destroyer",
    "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
   }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "W174"
+   },
+   {
+    "name": "主動與半主動雷達尋標器",
+    "note": "末端",
+    "src": "W174"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 72 固體助推器",
+    "src": "D174"
+   },
+   {
+    "name": "Mk 104 雙推力主發動機",
+    "src": "D174"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 125 爆破破片彈頭",
+    "note": "140 磅",
+    "src": "W174"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達近炸與觸發引信",
+    "src": "W174"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "W41"
+   },
+   {
+    "name": "Typhon 陸基發射系統",
+    "src": "W174"
+   }
+  ],
+  "fc": [
+   {
+    "id": "aegis",
+    "src": "W174"
+   },
+   {
+    "name": "CEC／NIFC-CA 協同接戰網路",
+    "src": "W174"
+   }
+  ]
  }
 }

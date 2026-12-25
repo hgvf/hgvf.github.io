@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mirage-iii",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -309,28 +309,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "defa-552",
-   "note": "2 門",
-   "src": "A"
-  },
-  {
-   "id": "shafrir-2",
-   "note": "以色列機使用",
-   "src": "B"
-  },
-  {
-   "id": "aim-9b",
-   "note": "以色列機使用 AIM-9D",
-   "src": "B"
-  },
-  {
-   "id": "h-4-sow",
-   "note": "ROSE 升級型",
-   "src": "C"
-  }
- ],
  "units_note": "石榴 20 行動由以色列第 119、117、101 中隊出動；其他部隊未逐一列出。",
  "aliases": [
   "mirage 3",
@@ -354,5 +332,80 @@
    "title": "Wikipedia：H-4 SOW",
    "url": "https://en.wikipedia.org/wiki/H-4_SOW"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Cyrano II 雷達",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "defa-552",
+    "note": "2 門，各 125 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "shafrir-2",
+    "note": "以色列機使用",
+    "src": "B"
+   },
+   {
+    "id": "aim-9b",
+    "note": "以色列機使用 AIM-9D",
+    "src": "B"
+   },
+   {
+    "name": "R.530 空對空飛彈",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "h-4-sow",
+    "note": "ROSE 升級型",
+    "src": "C"
+   },
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "AN-52 核彈",
+    "note": "法軍 IIIE，至 1991 年",
+    "src": "A"
+   },
+   {
+    "name": "SNEB 68 mm 火箭",
+    "note": "JL-100 莢艙 ×2",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "A"
+   },
+   {
+    "name": "偵察莢艙",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 09C 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
  }
 }

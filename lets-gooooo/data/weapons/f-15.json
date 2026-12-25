@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-15",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -411,16 +411,111 @@
  ],
  "count": 1198,
  "count_src": "WP",
- "loadout": [
-  {
-   "id": "aim-9l",
-   "note": "",
-   "src": "A"
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-63／APG-70 雷達",
+    "note": "升級換 APG-63(V)3 相位陣列雷達",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "JHMCS 頭盔瞄具",
+    "src": "WP"
+   },
+   {
+    "name": "Legion 紅外線搜索追蹤莢艙",
+    "note": "後期",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-56 雷達警告接收機",
+    "src": "WP"
+   },
+   {
+    "name": "ALQ-135 內建干擾系統",
+    "src": "WP"
+   },
+   {
+    "name": "ALQ-128 電子戰警告",
+    "src": "WP"
+   },
+   {
+    "name": "ALQ-131 干擾莢艙",
+    "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-45 干擾絲與熱焰彈投放器",
+    "src": "WP"
+   },
+   {
+    "name": "ADM-160 MALD 空射誘餌",
+    "src": "WP"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "940 發",
+    "src": "WP"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-120",
+    "src": "WP"
+   },
+   {
+    "id": "aim-7",
+    "note": "機身 4 枚",
+    "src": "WP"
+   },
+   {
+    "id": "aim-9l",
+    "src": "WP"
+   },
+   {
+    "name": "Python 系列空對空飛彈",
+    "note": "以色列機",
+    "src": "WP"
+   }
+  ],
+  "strike": {
+   "none": "沒有，專責空優",
+   "src": "WP"
   },
-  {
-   "id": "aim-7",
-   "note": "機身 4 枚",
-   "src": "B"
-  }
- ]
+  "bomb": {
+   "none": "沒有，專責空優",
+   "src": "WP"
+  },
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "600 加侖 ×3",
+    "src": "WP"
+   },
+   {
+    "name": "順形油箱",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F100-PW-220 後燃渦扇發動機",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link 16 資料鏈",
+    "src": "ASF"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m2-browning",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "infantry",
  "role": "mg",
@@ -181,5 +181,35 @@
    "note": "遙控槍塔",
    "src": "D"
   }
- ]
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "12.7×99 mm 彈",
+    "note": ".50 BMG，普通、穿甲與曳光",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "機械瞄具",
+    "src": "A"
+   },
+   {
+    "name": "光學瞄準具",
+    "note": "可加裝",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "M3 三腳架",
+    "src": "A"
+   },
+   {
+    "name": "車載與艦載槍架",
+    "src": "A"
+   }
+  ]
+ }
 }

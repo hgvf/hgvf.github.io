@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "agm-65",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -202,5 +202,61 @@
    "note": "6 枚",
    "src": "C"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "電視影像尋標器",
+    "note": "A／B／H／J／K 型",
+    "src": "A"
+   },
+   {
+    "name": "紅外線影像尋標器",
+    "note": "D／F／G 型",
+    "src": "A"
+   },
+   {
+    "name": "雷射尋標器",
+    "note": "E／L 型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "SR109-TC-1 固體火箭",
+    "note": "A／B 型",
+    "src": "A"
+   },
+   {
+    "name": "SR114-TC-1 固體火箭",
+    "note": "D 型起",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-20/B 錐形裝藥彈頭",
+    "note": "126 磅",
+    "src": "A"
+   },
+   {
+    "name": "WDU-24/B 侵徹爆破破片彈頭",
+    "note": "300 磅",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-135/B 延遲觸發引信",
+    "note": "E 型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "翼下發射軌",
+    "src": "A"
+   }
+  ]
+ }
 }

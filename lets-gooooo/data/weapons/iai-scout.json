@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "iai-scout",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "recon",
@@ -190,5 +190,31 @@
  },
  "todo": [
   "服役年份未查到"
- ]
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "機腹轉塔攝影機",
+    "src": "A"
+   }
+  ],
+  "payload": {
+   "none": "沒有武裝",
+   "src": "A"
+  },
+  "launcher": [
+   {
+    "name": "跑道或車載液壓彈射器",
+    "note": "可用攔網回收",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "活塞發動機",
+    "note": "22 hp",
+    "src": "A"
+   }
+  ]
+ }
 }

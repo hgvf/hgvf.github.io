@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m2-bradley",
  "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "ifv",
@@ -321,11 +321,74 @@
  ],
  "count": 6785,
  "count_src": "WP",
- "loadout": [
-  {
-   "id": "tow",
-   "note": "",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "gun": [
+   {
+    "name": "M242 大毒蛇 25 mm 鏈砲",
+    "note": "900 發",
+    "src": "WP"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "M791 脫殼穿甲彈",
+    "src": "WP"
+   },
+   {
+    "name": "M792 高爆燃燒彈",
+    "src": "WP"
+   },
+   {
+    "name": "M919 貧鈾尾翼穩定脫殼穿甲彈",
+    "src": "WP"
+   }
+  ],
+  "mg": [
+   {
+    "name": "M240C 7.62 mm 並列機槍",
+    "note": "2,200 發",
+    "src": "WP"
+   }
+  ],
+  "atgm": [
+   {
+    "id": "tow",
+    "note": "雙聯裝，車上共 7 枚",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "整合瞄準系統",
+    "src": "WP"
+   },
+   {
+    "name": "車長獨立熱像儀",
+    "note": "A3 型",
+    "src": "WP"
+   }
+  ],
+  "aps": [
+   {
+    "name": "鐵拳（Iron Fist）主動防護系統",
+    "note": "M2A4E1",
+    "src": "WP"
+   },
+   {
+    "name": "M257 煙幕彈發射器",
+    "src": "WP"
+   },
+   {
+    "name": "反應裝甲套件",
+    "note": "選配",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Cummins VTA-903T 柴油機",
+    "src": "WP"
+   }
+  ]
+ }
 }

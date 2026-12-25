@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mh60r",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -188,13 +188,6 @@
    "src": "WT"
   }
  ],
- "loadout": [
-  {
-   "id": "mk46",
-   "note": "",
-   "src": "WSH"
-  }
- ],
  "usage": [
   {
    "text": "以吊放聲納與聲納浮標找潛艦，用雷達與光電找水面目標",
@@ -368,5 +361,106 @@
   }
  ],
  "units_asof": "2026-12",
- "units_note": "只列查到來源的美國海軍單位，不是完整名單；其他使用國待補。"
+ "units_note": "只列查到來源的美國海軍單位，不是完整名單；其他使用國待補。",
+ "equip": {
+  "radar": [
+   {
+    "name": "APS-147／APS-153 多模式雷達",
+    "src": "WSH"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAS-44 光電與雷射標定轉塔",
+    "src": "WSH"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AQS-22 吊放聲納",
+    "src": "WSH"
+   },
+   {
+    "name": "聲納浮標",
+    "note": "SSQ-53G、SSQ-62F 等",
+    "src": "WSH"
+   },
+   {
+    "name": "MAD-XR 磁異探測器",
+    "note": "2020 年起",
+    "src": "WSH"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-210 電子支援系統",
+    "src": "WSH"
+   },
+   {
+    "name": "AAR-47 飛彈來襲警告器",
+    "src": "WSH"
+   },
+   {
+    "name": "ALQ-144 紅外線干擾器",
+    "src": "WSH"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-39 干擾絲與熱焰彈投放器",
+    "src": "WSH"
+   }
+  ],
+  "mg": [
+   {
+    "name": "M60D／M240 7.62 mm 機槍",
+    "src": "WSH"
+   },
+   {
+    "name": "GAU-16 12.7 mm 機槍",
+    "src": "WSH"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-114",
+    "note": "×4",
+    "src": "WSH"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "APKWS 雷射導引火箭",
+    "src": "WSH"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk46",
+    "src": "WSH"
+   },
+   {
+    "name": "Mk 50 輕型魚雷",
+    "src": "WSH"
+   },
+   {
+    "name": "Mk 54 輕型魚雷",
+    "src": "WSH"
+   }
+  ],
+  "engine": [
+   {
+    "name": "T700-GE-401C 渦軸發動機",
+    "note": "×2",
+    "src": "T700"
+   }
+  ],
+  "comms": [
+   {
+    "name": "SRQ-4 Hawklink 資料鏈",
+    "note": "與母艦共享資料",
+    "src": "WSH"
+   }
+  ]
+ }
 }

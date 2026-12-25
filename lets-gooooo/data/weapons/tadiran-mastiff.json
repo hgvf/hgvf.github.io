@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tadiran-mastiff",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "recon",
@@ -181,5 +181,40 @@
    "title": "Wikipedia：IAI Scout",
    "url": "https://en.wikipedia.org/wiki/IAI_Scout"
   }
+ },
+ "equip": {
+  "sensor": [
+   {
+    "name": "即時影像攝影機",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "payload": {
+   "none": "沒有武裝",
+   "src": "A"
+  },
+  "launcher": [
+   {
+    "name": "跑道或車載液壓彈射器",
+    "note": "可用攔網回收",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "活塞發動機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "即時影像資料鏈",
+    "src": "A"
+   }
+  ]
  }
 }

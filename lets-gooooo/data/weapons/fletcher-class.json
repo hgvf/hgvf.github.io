@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "fletcher-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -274,5 +274,80 @@
    "title": "Wikipedia：USS Cony",
    "url": "https://en.wikipedia.org/wiki/USS_Cony"
   }
+ },
+ "equip": {
+  "cms": {
+   "none": "沒有，1940 年代設計",
+   "src": "A"
+  },
+  "radar_air": [
+   {
+    "name": "SC 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SG 平面搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 37 射控指揮儀",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "127 mm 38 倍徑艦砲",
+    "note": "×5",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "533 mm 五聯裝魚雷發射管",
+    "note": "×2，共 10 管",
+    "src": "A"
+   },
+   {
+    "name": "深水炸彈",
+    "src": "A"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "蒸汽渦輪",
+    "note": "×2，鍋爐 ×4",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type22",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -463,5 +463,182 @@
    "src": "T22"
   }
  ],
- "ships_asof": "2026-12"
+ "ships_asof": "2026-12",
+ "equip": {
+  "cms": [
+   {
+    "name": "CAAIS 作戰情報系統",
+    "note": "第一批",
+    "src": "F22"
+   },
+   {
+    "name": "CACS-1 作戰系統",
+    "note": "第二批起",
+    "src": "F22"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "967／968 型對空與對海搜索雷達",
+    "src": "F22"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "1006／1007 型導航雷達",
+    "src": "F22"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "910／911 型射控雷達",
+    "note": "×2",
+    "src": "F22"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "2016 型艦體聲納",
+    "note": "第一、二批",
+    "src": "F22"
+   },
+   {
+    "name": "2050 型艦體聲納",
+    "note": "第三批",
+    "src": "F22"
+   },
+   {
+    "name": "2031Z 型拖曳陣列聲納",
+    "note": "第二、三批",
+    "src": "F22"
+   },
+   {
+    "name": "162M 型海底目標識別聲納",
+    "src": "F22"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Sea Gnat 誘餌發射器",
+    "src": "F22"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海狼六聯裝發射架",
+    "note": "×2",
+    "src": "F22"
+   },
+   {
+    "name": "飛魚發射箱",
+    "note": "×4，第一、二批",
+    "src": "F22"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉四聯裝 ×2，第三批",
+    "src": "F22"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-wolf",
+    "note": "六聯裝 ×2",
+    "src": "F22"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "MM38 ×4，第一、二批",
+    "src": "F22"
+   },
+   {
+    "id": "harpoon",
+    "note": "×8，第三批",
+    "src": "F22"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "第三批 ×1",
+    "src": "F22"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "×2，第一、二批",
+    "src": "F22"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "goalkeeper",
+    "note": "第三批 ×1",
+    "src": "F22"
+   },
+   {
+    "id": "oerlikon-20mm",
+    "note": "GAM-BO1 ×2",
+    "src": "F22"
+   },
+   {
+    "name": "DS30B 30 mm 機砲",
+    "note": "第三批",
+    "src": "F22"
+   },
+   {
+    "name": "M134 迷你砲",
+    "src": "F22"
+   },
+   {
+    "name": "L7A2 通用機槍",
+    "src": "F22"
+   }
+  ],
+  "asw": [
+   {
+    "name": "STWS-2 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "F22"
+   },
+   {
+    "id": "mk46",
+    "src": "F22"
+   },
+   {
+    "name": "鬼鰻（Stingray）輕型魚雷",
+    "src": "F22"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "×1–2",
+    "src": "F22"
+   },
+   {
+    "name": "海王或灰背隼直升機",
+    "note": "勇敢號起可容納",
+    "src": "F22"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus TM3B 燃氣渦輪",
+    "note": "×2，第一批",
+    "src": "F22"
+   },
+   {
+    "name": "Tyne RM1C／RM3C 燃氣渦輪",
+    "note": "×2",
+    "src": "F22"
+   },
+   {
+    "name": "Spey SM1A 燃氣渦輪",
+    "note": "×2，後期",
+    "src": "F22"
+   }
+  ]
+ }
 }

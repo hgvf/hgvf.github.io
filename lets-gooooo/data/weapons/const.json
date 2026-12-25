@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "const",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -256,5 +256,143 @@
  ],
  "ships_asof": "2026-12",
  "variants_note": "沒有分批",
- "combat_note": "尚未服役"
+ "combat_note": "尚未服役",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "Baseline 10",
+    "src": "CO"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy6",
+    "note": "SPY-6(V)3，旋轉式單面",
+    "src": "CO"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-73(V)18 對海搜索雷達",
+    "src": "CO"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "CAPTAS-4 可變深度聲納",
+    "src": "CO"
+   },
+   {
+    "id": "towed",
+    "note": "TB-37",
+    "src": "CO"
+   },
+   {
+    "name": "SQQ-89(V)16 反潛作戰系統",
+    "src": "CO"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "note": "(V)6",
+    "src": "CO"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 53 Nulka 主動誘餌",
+    "note": "×4",
+    "src": "CO"
+   },
+   {
+    "name": "SLQ-61 輕型拖曳魚雷防禦系統",
+    "src": "CO"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "32 管",
+    "src": "CO"
+   },
+   {
+    "name": "NSM 發射箱",
+    "note": "×16",
+    "src": "CO"
+   },
+   {
+    "name": "Mk 49 公羊飛彈發射器",
+    "note": "21 枚 ×1",
+    "src": "CO"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "Block IIIC，規劃",
+    "src": "CO"
+   },
+   {
+    "id": "essm",
+    "note": "Block 2，可能",
+    "src": "CO"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "21 枚",
+    "src": "CO"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "src": "CO"
+   },
+   {
+    "id": "nsm",
+    "note": "×16，可能採用",
+    "src": "CO"
+   }
+  ],
+  "gun": [
+   {
+    "id": "bofors57",
+    "note": "Mk 110 ×1",
+    "src": "CO"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "兼作近迫防禦",
+    "src": "CO"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "mh60r",
+    "note": "×1",
+    "src": "CO"
+   }
+  ],
+  "engine": [
+   {
+    "name": "LM2500+G4 燃氣渦輪",
+    "note": "×1",
+    "src": "CO"
+   },
+   {
+    "name": "INDAR 電動機",
+    "note": "3.4 MW ×2",
+    "src": "CO"
+   },
+   {
+    "name": "MTU 20V 4000 M53B 柴油發電機",
+    "note": "×4",
+    "src": "CO"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ara-general-belgrano",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "cruiser",
@@ -281,5 +281,69 @@
  "aliases": [
   "belgrano",
   "USS Phoenix"
- ]
+ ],
+ "equip": {
+  "cms": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "launcher": [
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "×2，1968 年加裝",
+    "src": "WP"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "×2 座",
+    "src": "WP"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "gun": [
+   {
+    "name": "152 mm 三聯裝主砲",
+    "note": "×5，共 15 門",
+    "src": "WP"
+   },
+   {
+    "name": "127 mm 25 倍徑高射砲",
+    "note": "×8",
+    "src": "WP"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "bofors-40mm",
+    "src": "WP"
+   },
+   {
+    "id": "oerlikon-20mm",
+    "src": "WP"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "aircraft": [
+   {
+    "name": "雲雀 III 直升機",
+    "note": "可載 2 架，沉沒時 1 架",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "蒸汽渦輪",
+    "note": "四軸",
+    "src": "DANFS"
+   }
+  ]
+ }
 }

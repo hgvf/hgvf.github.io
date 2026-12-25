@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mirage-f1",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -325,13 +325,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "exocet-am39",
-   "note": "F1EQ-5 起，機腹 1 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "Islamic Republic of Iran Air Force",
@@ -395,5 +388,66 @@
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "Cyrano IV 單脈衝雷達",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "DEFA 553 30 mm 機砲",
+    "note": "×2，各 150 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "AIM-9 系列，翼尖 ×2",
+    "src": "A"
+   },
+   {
+    "name": "R.550 魔術空對空飛彈",
+    "note": "翼尖 ×2",
+    "src": "A"
+   },
+   {
+    "name": "R.530／超級 530F 空對空飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet-am39",
+    "note": "F1EQ-5 起，機腹 1 枚",
+    "src": "A"
+   },
+   {
+    "name": "AS-30L 雷射導引飛彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "偵察莢艙",
+    "src": "A"
+   },
+   {
+    "name": "副油箱",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Atar 9K-50 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
  }
 }

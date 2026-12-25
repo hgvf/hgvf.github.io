@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "osa-class",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -302,11 +302,82 @@
   "205",
   "styx boat"
  ],
- "loadout": [
-  {
-   "id": "p-15-termit",
-   "note": "每艇 4 枚",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar_air": {
+   "none": "沒有，只有對海搜索雷達",
+   "src": "WP"
+  },
+  "radar_sfc": [
+   {
+    "name": "MR-331 Rangout（Square Tie）搜索與目標指示雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "MR-104 Rys（Drum Tilt）機砲射控雷達",
+    "src": "WP"
+   },
+   {
+    "name": "Klyon 飛彈射控系統",
+    "src": "WP"
+   }
+  ],
+  "sonar": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "ew": [
+   {
+    "name": "Nikhrom 敵我識別與電子支援",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "P-15 密閉式發射箱",
+    "note": "×4",
+    "src": "WP"
+   }
+  ],
+  "sam": [
+   {
+    "id": "strela-2",
+    "note": "部分艇加裝",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "p-15-termit",
+    "note": "每艇 4 枚",
+    "src": "WP"
+   }
+  ],
+  "gun": [
+   {
+    "name": "AK-230 雙管 30 mm 機砲",
+    "note": "×2，2,000 發",
+    "src": "WP"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "AK-230 雙管 30 mm 機砲",
+    "note": "兼作近迫防空",
+    "src": "WP"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "M-503G 柴油機",
+    "note": "×3，Osa II 為 M-504B",
+    "src": "WP"
+   }
+  ]
+ }
 }

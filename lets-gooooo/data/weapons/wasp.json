@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "wasp",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -227,23 +227,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "as-12",
-   "note": "2 枚",
-   "src": "A"
-  },
-  {
-   "id": "mk46",
-   "note": "1 枚",
-   "src": "A"
-  },
-  {
-   "id": "mk11-depth-charge",
-   "note": "2 枚",
-   "src": "A"
-  }
- ],
  "units": [
   {
    "name": "829 Naval Air Squadron",
@@ -271,5 +254,76 @@
    "title": "Wikipedia：Operation Paraquet",
    "url": "https://en.wikipedia.org/wiki/Operation_Paraquet"
   }
+ },
+ "equip": {
+  "sensor": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sonar": {
+   "none": "沒有，由母艦引導投放魚雷",
+   "src": "A"
+  },
+  "ew": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "mg": [
+   {
+    "name": "L7 7.62 mm 通用機槍",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "as-12",
+    "note": "2 枚",
+    "src": "A"
+   },
+   {
+    "name": "SS.11 飛彈",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "4.5 吋照明彈",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk46",
+    "note": "1 枚",
+    "src": "A"
+   },
+   {
+    "name": "Mk 44 輕型魚雷",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "mk11-depth-charge",
+    "note": "2 枚",
+    "src": "A"
+   },
+   {
+    "name": "WE.177 核深水炸彈",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Nimbus 103 渦軸發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
  }
 }

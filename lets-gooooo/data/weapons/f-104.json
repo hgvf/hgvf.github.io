@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-104",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -313,13 +313,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-9b",
-   "note": "一一三空戰使用",
-   "src": "C"
-  }
- ],
  "units_note": "一一三空戰由第三大隊第八中隊與第六偵察大隊出動。",
  "aliases": [
   "f104",
@@ -343,5 +336,52 @@
    "title": "戰略風格：台灣海峽迄今最後一次空戰",
    "url": "https://today.line.me/tw/v2/article/pe25gNG"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "M61A1 火神 20 mm 機砲",
+    "note": "725 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "最多 4 枚，一一三空戰使用",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引火箭",
+    "src": "A"
+   },
+   {
+    "name": "戰術核彈",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J79 後燃渦噴發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
  }
 }

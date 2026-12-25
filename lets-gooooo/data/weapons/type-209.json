@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type-209",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -244,18 +244,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "sst-4",
-   "note": "阿根廷使用",
-   "src": "B"
-  },
-  {
-   "id": "mk37",
-   "note": "阿根廷使用",
-   "src": "B"
-  }
- ],
  "ships": [
   {
    "name": "ARA Salta",
@@ -303,5 +291,61 @@
    "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
    "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
   }
+ },
+ "equip": {
+  "sonar": [
+   {
+    "name": "AN-525 A6 被動聲納",
+    "note": "阿根廷聖路易斯號",
+    "src": "B"
+   },
+   {
+    "name": "AN-407 A9 主動聲納",
+    "note": "阿根廷聖路易斯號",
+    "src": "B"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "sst-4",
+    "note": "阿根廷使用",
+    "src": "B"
+   },
+   {
+    "id": "mk37",
+    "note": "阿根廷使用",
+    "src": "B"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "UGM-84，選配",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "推進電動機",
+    "note": "單軸，5,000–6,100 shp",
+    "src": "A"
+   }
+  ]
  }
 }

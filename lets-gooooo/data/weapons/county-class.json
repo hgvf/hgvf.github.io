@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "county-class",
  "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -343,16 +343,137 @@
   }
  ],
  "ships_asof": "2026-12",
- "loadout": [
-  {
-   "id": "mk6-45in",
-   "note": "艦艏 2 座雙聯",
-   "src": "A"
-  },
-  {
-   "id": "wessex",
-   "note": "1 架",
-   "src": "B"
-  }
- ]
+ "equip": {
+  "cms": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "note": "第二批",
+    "src": "SEAS"
+   },
+   {
+    "name": "綜合顯示系統（CDS）",
+    "note": "第一批，簡化版",
+    "src": "SEAS"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-965",
+    "src": "GMG"
+   },
+   {
+    "name": "278 型測高雷達",
+    "src": "GMG"
+   },
+   {
+    "id": "type-992",
+    "src": "GMG"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "978 型導航雷達",
+    "src": "GMG"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "901 型海蛞蝓射控雷達",
+    "src": "GMG"
+   },
+   {
+    "name": "903 型射控雷達（MRS-3）",
+    "src": "CTY"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "184 型艦體聲納",
+    "src": "GMG"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子偵收與干擾天線陣",
+    "note": "型號未載",
+    "src": "GMG"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海蛞蝓雙臂發射架",
+    "note": "×1，備彈 24",
+    "src": "CTY"
+   },
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "×2",
+    "src": "CTY"
+   },
+   {
+    "name": "飛魚發射箱",
+    "note": "第二批改裝後 ×4",
+    "src": "CTY"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-slug",
+    "note": "GWS.1／GWS.2",
+    "src": "CTY"
+   },
+   {
+    "id": "sea-cat",
+    "note": "GWS-22 ×2",
+    "src": "CTY"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "MM38 ×4，第二批改裝後",
+    "src": "CTY"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk6-45in",
+    "note": "雙聯 ×2，第二批改裝後剩 1 座",
+    "src": "CTY"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "CTY"
+   }
+  ],
+  "asw": [
+   {
+    "name": "三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "CTY"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "wessex",
+    "note": "HAS Mk 3 ×1",
+    "src": "CTY"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Metrovick G6 燃氣渦輪",
+    "note": "×4",
+    "src": "CTY"
+   },
+   {
+    "name": "蒸汽渦輪",
+    "note": "鍋爐 ×2，COSAG",
+    "src": "CTY"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "strela-2",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "manpads",
@@ -201,5 +201,54 @@
    "note": "發射架 4 具",
    "src": "D"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "硫化鉛紅外線尋標器",
+    "note": "未冷卻",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "破片彈頭",
+    "note": "含高爆藥 370 公克",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "note": "14–17 秒後自毀",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "小型艦艇",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "沒有，由射手目視瞄準",
+   "src": "A"
+  }
+ }
 }

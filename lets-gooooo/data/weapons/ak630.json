@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ak630",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -151,5 +151,35 @@
    "url": "https://en.wikipedia.org/wiki/Admiral_Grigorovich-class_frigate"
   }
  },
- "combat_note": "所讀來源沒有寫確認的攔截戰果"
+ "combat_note": "所讀來源沒有寫確認的攔截戰果",
+ "equip": {
+  "gun": [
+   {
+    "name": "AO-18 30 mm 六管轉管砲",
+    "src": "WK"
+   }
+  ],
+  "radar": [
+   {
+    "name": "MR-123 Vympel 射控雷達",
+    "src": "WK"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "SP-521 光電追蹤儀",
+    "src": "WK"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "高爆燃燒破片彈",
+    "src": "WK"
+   },
+   {
+    "name": "曳光破片彈",
+    "src": "WK"
+   }
+  ]
+ }
 }

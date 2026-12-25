@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "exocet-am39",
  "status": "draft",
- "revision": "2026-12-24T19:31:01Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -280,5 +280,50 @@
  "todo": [
   "重量與長度用的是整個飛魚家族的數值"
  ],
- "variants_note": "同家族有艦射 MM38、MM40 與潛射 SM39；AM39 現行版為 Block 2 Mod 2"
+ "variants_note": "同家族有艦射 MM38、MM40 與潛射 SM39；AM39 現行版為 Block 2 Mod 2",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航",
+    "note": "中段",
+    "src": "WX"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末端",
+    "src": "WX"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "WX"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "165 公斤",
+    "src": "WX"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲觸發與近炸引信",
+    "src": "ZX"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "機腹或翼下掛架",
+    "src": "WX"
+   }
+  ],
+  "platform": [
+   {
+    "name": "海上巡邏機與直升機",
+    "src": "WX"
+   }
+  ]
+ }
 }

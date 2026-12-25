@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "jf-17",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -308,11 +308,78 @@
    "url": "https://en.wikipedia.org/wiki/H-4_SOW"
   }
  },
- "loadout": [
-  {
-   "id": "h-4-sow",
-   "note": "可掛載",
-   "src": "C"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "name": "KLJ-7A 相位陣列雷達",
+    "note": "Block 3",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-23 23 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "pl-15",
+    "note": "PL-15E，Block 3",
+    "src": "A"
+   },
+   {
+    "name": "霹靂-12／SD-10 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "霹靂-10E 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "霹靂-5E 空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "h-4-sow",
+    "note": "可掛載",
+    "src": "C"
+   },
+   {
+    "id": "gbu-10",
+    "src": "A"
+   },
+   {
+    "id": "gbu-16",
+    "src": "A"
+   },
+   {
+    "name": "GBU-12 寶石路 II 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "LS-6 滑翔炸彈",
+    "src": "A"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引炸彈",
+    "note": "250–1,000 kg",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "RD-93MA 後燃渦扇發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ]
+ }
 }

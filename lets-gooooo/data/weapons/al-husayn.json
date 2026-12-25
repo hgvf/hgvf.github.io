@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "al-husayn",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "srbm",
@@ -206,5 +206,52 @@
    "url": "https://www.gao.gov/products/imtec-92-26"
   }
  },
- "variants_note": "年份未查到的型號：al-Abbas（射程更長的後續型）。"
+ "variants_note": "年份未查到的型號：al-Abbas（射程更長的後續型）。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料火箭",
+    "note": "煤油與紅煙硝酸",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "500 公斤",
+    "src": "A"
+   },
+   {
+    "name": "化學或生物彈頭",
+    "note": "設計上可裝",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "MAZ-543 改裝發射車",
+    "src": "A"
+   },
+   {
+    "name": "Al-Nida 發射拖車",
+    "src": "A"
+   },
+   {
+    "name": "混凝土發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "伊拉克飛彈部隊",
+    "src": "A"
+   }
+  ]
+ }
 }

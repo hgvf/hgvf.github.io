@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ak130",
  "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -129,5 +129,35 @@
   }
  },
  "variants_note": "中國仿製為單管 H/PJ-38，裝在 052D 型",
- "combat_note": "所讀來源沒有寫實戰紀錄"
+ "combat_note": "所讀來源沒有寫實戰紀錄",
+ "equip": {
+  "ammo": [
+   {
+    "name": "130 mm 高爆彈與防空彈",
+    "src": "W130"
+   }
+  ],
+  "fc": [
+   {
+    "name": "MR-184 雙波段射控雷達",
+    "src": "W130"
+   },
+   {
+    "name": "電視與雷射測距儀",
+    "src": "W130"
+   }
+  ],
+  "mount": [
+   {
+    "name": "雙聯砲塔",
+    "src": "W130"
+   }
+  ],
+  "platform": [
+   {
+    "name": "現代級驅逐艦",
+    "src": "W130"
+   }
+  ]
+ }
 }

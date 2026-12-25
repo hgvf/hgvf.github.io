@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "goalkeeper",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -133,5 +133,37 @@
    "url": "https://en.wikipedia.org/wiki/Sejong_the_Great-class_destroyer"
   }
  },
- "variants_note": "條目沒有列出分型；近年有升級案"
+ "variants_note": "條目沒有列出分型；近年有升級案",
+ "equip": {
+  "gun": [
+   {
+    "name": "GAU-8/A 30 mm 七管轉管砲",
+    "src": "WG"
+   }
+  ],
+  "radar": [
+   {
+    "name": "I 波段搜索雷達",
+    "src": "WG"
+   },
+   {
+    "name": "I／K 波段追蹤雷達",
+    "src": "WG"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "MPDS 脫殼穿甲彈",
+    "src": "WG"
+   },
+   {
+    "name": "HEI 高爆燃燒彈",
+    "src": "WG"
+   },
+   {
+    "name": "FMPDS 易碎脫殼穿甲彈",
+    "src": "WG"
+   }
+  ]
+ }
 }

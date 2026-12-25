@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pantsir",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -270,5 +270,65 @@
    "title": "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
    "url": "https://www.twz.com/russian-submarine-landing-ship-struck-in-attack-on-sevastopol"
   }
+ },
+ "equip": {
+  "missile": [
+   {
+    "name": "57E6 防空飛彈",
+    "note": "最多 12 枚",
+    "src": "A"
+   },
+   {
+    "name": "95Ya6 防空飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "57E6 發射筒",
+    "note": "砲塔兩側",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "1L36 搜索雷達",
+    "note": "後期改相位陣列",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "追蹤與導引雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光電追蹤系統",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "2A38M 30 mm 機砲",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "指揮車",
+    "note": "也可接 S-400 等上級系統",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "KamAZ-6560 8×8 卡車",
+    "note": "另有履帶與固定型",
+    "src": "A"
+   }
+  ]
  }
 }

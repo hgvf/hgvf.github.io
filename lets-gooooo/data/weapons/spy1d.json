@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "spy1d",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "radar",
  "role": "multifunction",
@@ -210,5 +210,41 @@
    "url": "https://www.radartutorial.eu/19.kartei/07.naval/en/karte003.en.html"
   }
  },
- "combat_note": "雷達本身，實戰見標準二型與各艦"
+ "combat_note": "雷達本身，實戰見標準二型與各艦",
+ "equip": {
+  "partner": [
+   {
+    "id": "aegis",
+    "src": "W1"
+   },
+   {
+    "name": "SPG-62 照射雷達",
+    "src": "W"
+   }
+  ],
+  "missile": [
+   {
+    "id": "sm2",
+    "src": "W"
+   },
+   {
+    "id": "sm3",
+    "src": "W"
+   },
+   {
+    "id": "sm6",
+    "src": "W"
+   },
+   {
+    "id": "essm",
+    "src": "W"
+   }
+  ],
+  "platform": [
+   {
+    "name": "陸基神盾陣地",
+    "src": "W1"
+   }
+  ]
+ }
 }

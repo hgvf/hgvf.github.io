@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-sheffield",
  "status": "draft",
- "revision": "2026-12-24T17:51:15Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -262,11 +262,112 @@
  },
  "single": true,
  "variants_note": "單艦紀錄，批次差異見所屬艦級",
- "loadout": [
-  {
-   "id": "uaa1-abbey-hill",
-   "note": "",
+ "equip": {
+  "cms": [
+   {
+    "name": "ADAWS 作戰資料系統",
+    "src": "FINNA"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-965",
+    "src": "T42"
+   },
+   {
+    "id": "type-992",
+    "src": "T42"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "1000 系列導航雷達",
+    "note": "艦級配置",
+    "src": "T42"
+   }
+  ],
+  "radar_fc": [
+   {
+    "id": "type-909",
+    "note": "×2，GWS-30",
+    "src": "T42"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "162 型海底目標識別聲納",
+    "src": "T42"
+   },
+   {
+    "name": "2016 型艦體聲納",
+    "note": "艦級配置，1982 年型號未載",
+    "src": "T42"
+   }
+  ],
+  "ew": [
+   {
+    "id": "uaa1-abbey-hill",
+    "note": "1980 年時僅部分安裝",
+    "src": "SHF"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海標槍雙臂發射架",
+    "note": "×1，備彈 22（第三批 37）",
+    "src": "T42"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-dart",
+    "note": "GWS-30，備彈 22",
+    "src": "SHF"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
    "src": "SHF"
-  }
- ]
+  },
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "×1",
+    "src": "SHF"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "T42"
+   }
+  ],
+  "asw": [
+   {
+    "name": "STWS II 三聯裝魚雷發射管",
+    "note": "×2，阿根廷艦沒有",
+    "src": "T42"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "HAS.1 ×1",
+    "src": "SHF"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus TM3B 燃氣渦輪",
+    "note": "×2",
+    "src": "SHF"
+   },
+   {
+    "name": "Tyne 燃氣渦輪",
+    "note": "×2",
+    "src": "SHF"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk32",
  "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "tube",
  "role": "light",
@@ -78,13 +78,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "mk46",
-   "note": "",
-   "src": "N"
-  }
- ],
  "usage": [
   {
    "text": "以壓縮空氣推出魚雷；平時遙控，多數型號可人工發射",
@@ -120,5 +113,45 @@
   }
  },
  "variants_note": "Mod 5／7 三聯裝，Mod 9 雙聯裝固定式，Mod 15 裝柏克級，Mod 17 起可用 Mk 50",
- "combat_note": "發射管本身，實戰見所發射的魚雷"
+ "combat_note": "發射管本身，實戰見所發射的魚雷",
+ "equip": {
+  "munition": [
+   {
+    "id": "mk46",
+    "src": "N"
+   },
+   {
+    "name": "Mk 44 輕型魚雷",
+    "src": "W32"
+   },
+   {
+    "name": "Mk 50 輕型魚雷",
+    "src": "W32"
+   },
+   {
+    "name": "Mk 54 輕型魚雷",
+    "src": "W32"
+   },
+   {
+    "name": "MU90 輕型魚雷",
+    "src": "W32"
+   },
+   {
+    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "src": "W32"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載反潛射控系統",
+    "src": "W32"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國盟邦的巡防艦與驅逐艦",
+    "src": "W32"
+   }
+  ]
+ }
 }

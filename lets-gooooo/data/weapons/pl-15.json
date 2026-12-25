@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pl-15",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -204,5 +204,44 @@
    "note": "巴基斯坦用 PL-15E",
    "src": "B"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   },
+   {
+    "name": "雙向資料鏈",
+    "note": "中段更新",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "雙脈衝固體火箭",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "殲-20",
+    "src": "A"
+   },
+   {
+    "name": "殲-35",
+    "src": "A"
+   },
+   {
+    "name": "殲-16",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機雷達與資料鏈",
+    "src": "A"
+   }
+  ]
+ }
 }

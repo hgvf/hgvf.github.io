@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "lynx",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -193,13 +193,6 @@
    "src": "F21"
   }
  ],
- "loadout": [
-  {
-   "id": "sea-skua",
-   "note": "× 4",
-   "src": "FLY"
-  }
- ],
  "usage": [
   {
    "text": "艦載反潛反艦，魚雷 2 枚或海鷗 4 枚",
@@ -285,5 +278,82 @@
    "note": "2018 年隨陸軍型除役裁撤"
   }
  ],
- "units_asof": "2026-12"
+ "units_asof": "2026-12",
+ "equip": {
+  "radar": [
+   {
+    "name": "海浪（Seaspray）搜索雷達",
+    "src": "FLY"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "Sandpiper 前視紅外線",
+    "note": "部分改裝機",
+    "src": "FLY"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "吊放聲納",
+    "note": "法國與荷蘭部分型號",
+    "src": "FLY"
+   },
+   {
+    "name": "拖曳磁異探測器",
+    "note": "部分型號",
+    "src": "FLY"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Orange Crop 電子支援系統",
+    "note": "HAS.3 起",
+    "src": "FLY"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "M130 干擾絲與熱焰彈投放器",
+    "note": "後期改裝",
+    "src": "FLY"
+   }
+  ],
+  "mg": [
+   {
+    "name": "7.62 mm 或 12.7 mm 機槍",
+    "src": "FLY"
+   }
+  ],
+  "strike": [
+   {
+    "id": "sea-skua",
+    "note": "× 4",
+    "src": "FLY"
+   }
+  ],
+  "bomb": {
+   "none": "沒有",
+   "src": "FLY"
+  },
+  "asw": [
+   {
+    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "note": "×2",
+    "src": "FLY"
+   },
+   {
+    "name": "深水炸彈",
+    "note": "×2",
+    "src": "FLY"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Rolls-Royce Gem 42 渦軸發動機",
+    "note": "×2",
+    "src": "GEM"
+   }
+  ]
+ }
 }

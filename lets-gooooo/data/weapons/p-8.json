@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "p-8",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -266,13 +266,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "harpoon",
-   "note": "翼下掛架",
-   "src": "A"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "poseidon",
@@ -291,5 +284,88 @@
    "title": "Wikipedia：Sinking of IRIS Dena",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_IRIS_Dena"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APY-10 多功能搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "APS-154 先進機載感測器",
+    "src": "A"
+   }
+  ],
+  "mission": [
+   {
+    "name": "聲納浮標與投放系統",
+    "src": "A"
+   },
+   {
+    "name": "磁異探測器",
+    "note": "只有印度 P-8I",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-240 電子支援系統",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "翼下掛架",
+    "src": "A"
+   },
+   {
+    "name": "AGM-84H/K SLAM-ER 遠距攻陸飛彈",
+    "src": "A"
+   },
+   {
+    "name": "AGM-158C LRASM 反艦飛彈",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "水雷",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "Mk 54 輕型魚雷",
+    "src": "A"
+   },
+   {
+    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "src": "A"
+   },
+   {
+    "name": "深水炸彈",
+    "src": "A"
+   },
+   {
+    "name": "HAAWC 高空反潛武器",
+    "src": "A"
+   }
+  ],
+  "pod": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "CFM56-7B27A 渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "charles-de-gaulle",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -283,5 +283,157 @@
  "aliases": [
   "cdg",
   "r91"
- ]
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "SENIT 8 戰鬥系統",
+    "note": "2027 年大修換 SETIS 3.0",
+    "src": "WP"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SMART-S Mk 2 三維雷達",
+    "note": "取代 DRBJ 11B",
+    "src": "WP"
+   },
+   {
+    "name": "DRBV 26D 對空搜索雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "DRBV 15C 低空與對海搜索雷達",
+    "src": "WP"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Arabel 射控雷達",
+    "note": "紫菀 15 用",
+    "src": "WP"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "SLAT 魚雷防禦系統",
+    "note": "偵測與反制來襲魚雷，沒有搜潛聲納",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ARBR 21 雷達偵測系統",
+    "src": "WP"
+   },
+   {
+    "name": "ARBB 33 干擾系統",
+    "src": "WP"
+   },
+   {
+    "name": "ARBG 2 MAIGRET 通訊偵收",
+    "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Sagaie 干擾彈發射器",
+    "note": "×4",
+    "src": "WP"
+   },
+   {
+    "name": "SLAT 魚雷反制系統",
+    "src": "WP"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Sylver A43 垂直發射系統",
+    "note": "8 管 ×4",
+    "src": "WP"
+   },
+   {
+    "name": "Sadral 六聯裝發射架",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "sam": [
+   {
+    "name": "紫菀 15 型防空飛彈",
+    "note": "×32",
+    "src": "WP"
+   },
+   {
+    "name": "西北風短程防空飛彈",
+    "note": "×12",
+    "src": "WP"
+   }
+  ],
+  "strike": {
+   "none": "沒有，由艦載機負責",
+   "src": "WP"
+  },
+  "gun": {
+   "none": "沒有大口徑艦砲",
+   "src": "WP"
+  },
+  "ciws": [
+   {
+    "name": "Narwhal 20 mm 遙控砲",
+    "note": "×3，2019 年起",
+    "src": "WP"
+   },
+   {
+    "name": "20F2 20 mm 機砲",
+    "note": "×8，原配置",
+    "src": "WP"
+   }
+  ],
+  "asw": {
+   "none": "沒有，由護衛艦與直升機負責",
+   "src": "WP"
+  },
+  "aircraft": [
+   {
+    "id": "rafale",
+    "note": "疾風 M 約 30 架",
+    "src": "WP"
+   },
+   {
+    "id": "e-2",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "NH90 開曼直升機",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "AS565 黑豹直升機",
+    "note": "×1",
+    "src": "WP"
+   },
+   {
+    "name": "AS365 海豚直升機",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "K15 壓水反應爐",
+    "note": "150 MWt ×2",
+    "src": "WP"
+   },
+   {
+    "name": "Alstom 蒸汽渦輪",
+    "note": "×2",
+    "src": "WP"
+   }
+  ]
+ }
 }

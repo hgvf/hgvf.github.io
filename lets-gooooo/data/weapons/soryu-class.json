@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "soryu-class",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssp",
@@ -389,5 +389,79 @@
  "aliases": [
   "soryu",
   "蒼龍"
- ]
+ ],
+ "equip": {
+  "radar_sfc": [
+   {
+    "name": "ZPS-6F 導航與對海雷達",
+    "src": "WP"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "ZQQ-7 整合聲納系統",
+    "note": "艦艏、側面 ×4、拖曳陣列；後期艦 ZQQ-7B",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ZLR-3-6 電子支援系統",
+    "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "3 吋水下誘餌發射器",
+    "note": "×2",
+    "src": "WP"
+   }
+  ],
+  "tube": [
+   {
+    "name": "HU-606 533 mm 魚雷管",
+    "note": "×6",
+    "src": "WP"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "89 式重型魚雷",
+    "note": "備彈共 30 枚",
+    "src": "WP"
+   },
+   {
+    "name": "水雷",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "潛射型",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "engine": [
+   {
+    "name": "川崎 12V25/25SB 柴油機",
+    "note": "×2",
+    "src": "WP"
+   },
+   {
+    "name": "V4-275R 史特靈引擎",
+    "note": "×4，AIP 型",
+    "src": "WP"
+   },
+   {
+    "name": "鋰離子電池",
+    "note": "後期 2 艘",
+    "src": "WP"
+   }
+  ]
+ }
 }

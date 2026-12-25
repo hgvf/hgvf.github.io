@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "orlan-10",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "recon",
@@ -234,5 +234,57 @@
    "title": "俄文維基百科：Орлан-10",
    "url": "https://ru.wikipedia.org/wiki/Орлан-10"
   }
+ },
+ "equip": {
+  "sensor": [
+   {
+    "name": "可見光相機",
+    "note": "Canon 單眼加 85 mm 鏡頭",
+    "src": "A"
+   },
+   {
+    "name": "紅外線熱像儀",
+    "src": "A"
+   },
+   {
+    "name": "FPV 攝影機",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "payload": [
+   {
+    "name": "Leer-3 電子干擾載荷",
+    "note": "干擾行動電話",
+    "src": "A"
+   },
+   {
+    "name": "中繼載荷",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "彈射架",
+    "note": "傘降回收",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Saito FA-62B 活塞發動機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "遙控與影像資料鏈",
+    "note": "失去訊號時自動返航",
+    "src": "C"
+   }
+  ]
  }
 }

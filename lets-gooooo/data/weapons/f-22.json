@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-22",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -290,13 +290,6 @@
    "src": "B"
   }
  ],
- "loadout": [
-  {
-   "id": "aim-120",
-   "note": "機內 6 枚",
-   "src": "A"
-  }
- ],
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "f22",
@@ -319,5 +312,90 @@
    "title": "Wikipedia：Battle of Khasham",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
   }
+ },
+ "equip": {
+  "radar": [
+   {
+    "name": "APG-77 相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "AAR-56 飛彈發射偵測器",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-94 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "MJU-39/40 熱焰彈",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "M61A2 火神 20 mm 機砲",
+    "note": "480 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-120",
+    "note": "機內 6 枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-9l",
+    "note": "改用 AIM-9M／X，機內 2 枚",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "bomb": [
+   {
+    "name": "JDAM 導引炸彈",
+    "note": "1,000 磅 ×2",
+    "src": "A"
+   },
+   {
+    "name": "GBU-39 小直徑炸彈",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "600 加侖，翼下",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "F119-PW-100 後燃渦扇發動機",
+    "note": "×2，向量噴口",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "IFDL 機隊資料鏈",
+    "src": "A"
+   },
+   {
+    "name": "Link 16 資料鏈",
+    "src": "A"
+   }
+  ]
  }
 }

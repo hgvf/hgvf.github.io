@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-arrow",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -242,5 +242,144 @@
   }
  },
  "single": true,
- "variants_note": "單艦紀錄"
+ "variants_note": "單艦紀錄",
+ "equip": {
+  "cms": [
+   {
+    "name": "CAAIS 作戰情報系統",
+    "src": "T21"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "type-992",
+    "src": "T21"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "978 型導航雷達",
+    "src": "T21"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "912 型射控雷達",
+    "note": "×2",
+    "src": "T21"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "184M 型艦體聲納",
+    "src": "T21"
+   },
+   {
+    "name": "162M 型海底目標識別聲納",
+    "src": "T21"
+   }
+  ],
+  "decoy": [
+   {
+    "id": "corvus",
+    "note": "×2",
+    "src": "ARR"
+   },
+   {
+    "name": "182 型拖曳魚雷誘餌",
+    "src": "ARR"
+   },
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "巴基斯坦服役後 ×2",
+    "src": "ARR"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "海貓四聯裝發射架",
+    "note": "×1",
+    "src": "ARR"
+   },
+   {
+    "name": "飛魚發射箱",
+    "note": "×4",
+    "src": "ARR"
+   },
+   {
+    "name": "LY-60N 六聯裝發射架",
+    "note": "巴基斯坦服役後",
+    "src": "ARR"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sea-cat",
+    "note": "四聯裝 ×1",
+    "src": "ARR"
+   },
+   {
+    "name": "獵鷹 LY-60N 防空飛彈",
+    "note": "巴基斯坦服役後",
+    "src": "ARR"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "MM38 ×4",
+    "src": "ARR"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk8-45in",
+    "note": "×1",
+    "src": "ARR"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "ARR"
+   },
+   {
+    "id": "ciws",
+    "note": "巴基斯坦服役後 ×1",
+    "src": "ARR"
+   }
+  ],
+  "asw": [
+   {
+    "name": "三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "ARR"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "wasp",
+    "note": "×1",
+    "src": "ARR"
+   },
+   {
+    "id": "lynx",
+    "note": "改裝後 ×1",
+    "src": "ARR"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Olympus 燃氣渦輪",
+    "note": "×2",
+    "src": "ARR"
+   },
+   {
+    "name": "Tyne RM1A 燃氣渦輪",
+    "note": "×2",
+    "src": "ARR"
+   }
+  ]
+ }
 }

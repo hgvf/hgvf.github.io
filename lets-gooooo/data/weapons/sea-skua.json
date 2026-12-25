@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-skua",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "light",
@@ -240,5 +240,55 @@
    "url": "https://ja.wikipedia.org/wiki/シースクア_(ミサイル)"
   }
  },
- "variants_note": "空射為主；科威特另有岸射與快艇發射型"
+ "variants_note": "空射為主；科威特另有岸射與快艇發射型",
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "note": "由直升機雷達照射",
+    "src": "FSK"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體助推器",
+    "src": "FSK"
+   },
+   {
+    "name": "固體主發動機",
+    "src": "FSK"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲彈頭",
+    "note": "30 公斤，含 RDX 9 公斤",
+    "src": "FSK"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲觸發引信",
+    "src": "FSK"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "直升機掛架",
+    "src": "FSK"
+   },
+   {
+    "name": "岸置與快艇發射架",
+    "note": "科威特",
+    "src": "FSK"
+   }
+  ],
+  "platform": [
+   {
+    "name": "Combattante BR-42 快艇",
+    "note": "科威特",
+    "src": "FSK"
+   }
+  ]
+ }
 }

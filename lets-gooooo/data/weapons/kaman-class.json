@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kaman-class",
  "status": "draft",
- "revision": "2026-12-25T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -223,23 +223,6 @@
    "src": "D"
   }
  ],
- "loadout": [
-  {
-   "id": "harpoon",
-   "note": "4 枚",
-   "src": "B"
-  },
-  {
-   "id": "mk75",
-   "note": "艦艏 76 mm 砲",
-   "src": "A"
-  },
-  {
-   "id": "bofors-40mm",
-   "note": "艦艉 40 mm 砲",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Kaman",
@@ -393,5 +376,73 @@
    "title": "Wikipedia：Operation Praying Mantis",
    "url": "https://en.wikipedia.org/wiki/Operation_Praying_Mantis"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "Triton G 對海對空搜索雷達",
+    "note": "同設計的德國 148 型",
+    "src": "C"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "3RM 20 導航雷達",
+    "note": "同設計的德國 148 型",
+    "src": "C"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "CASTOR II 射控雷達",
+    "note": "同設計的德國 148 型",
+    "src": "C"
+   }
+  ],
+  "sonar": {
+   "none": "沒有",
+   "src": "C"
+  },
+  "launcher": [
+   {
+    "id": "mk141",
+    "note": "魚叉發射箱",
+    "src": "B"
+   }
+  ],
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "4 枚",
+    "src": "B"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "艦艏 ×1",
+    "src": "A"
+   },
+   {
+    "name": "波佛斯 40 mm L/70 機砲",
+    "note": "艦艉 ×1",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "MTU 16V 538 柴油機",
+    "note": "×4",
+    "src": "C"
+   }
+  ]
  }
 }

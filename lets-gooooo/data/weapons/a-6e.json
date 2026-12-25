@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "a-6e",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -339,11 +339,102 @@
  ],
  "count": 693,
  "count_src": "WP",
- "loadout": [
-  {
-   "id": "mk-82",
-   "note": "利比亞行動使用",
-   "src": "A"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "name": "APQ-148 攻擊雷達",
+    "note": "後換 APQ-156",
+    "src": "WP"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "TRAM 紅外線與雷射轉塔",
+    "note": "1979 年起",
+    "src": "WP"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-67 雷達警告接收機",
+    "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-39 干擾絲與熱焰彈投放器",
+    "src": "WP"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "WP"
+  },
+  "aam": [
+   {
+    "id": "aim-9l",
+    "note": "自衛用",
+    "src": "WP"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "src": "WP"
+   },
+   {
+    "id": "agm-88",
+    "src": "WP"
+   },
+   {
+    "name": "AGM-123 船長二式飛彈",
+    "src": "WP"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "mk-82",
+    "note": "利比亞行動使用",
+    "src": "A"
+   },
+   {
+    "id": "mk-84",
+    "src": "WP"
+   },
+   {
+    "id": "gbu-10",
+    "src": "WP"
+   },
+   {
+    "id": "gbu-16",
+    "src": "WP"
+   },
+   {
+    "name": "Mk 20 石眼集束炸彈",
+    "src": "WP"
+   },
+   {
+    "name": "Mk 60 捕手水雷",
+    "src": "WP"
+   }
+  ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "300 加侖，最多 ×5",
+    "src": "WP"
+   },
+   {
+    "name": "夥伴加油莢艙",
+    "src": "WP"
+   }
+  ],
+  "engine": [
+   {
+    "name": "J52-P-8B 渦噴發動機",
+    "note": "×2",
+    "src": "WP"
+   }
+  ]
+ }
 }

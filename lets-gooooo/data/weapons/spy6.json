@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "spy6",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "radar",
  "role": "multifunction",
@@ -154,5 +154,48 @@
    "url": "https://en.wikipedia.org/wiki/AN/SPY-6"
   }
  },
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "partner": [
+   {
+    "id": "aegis",
+    "src": "W6"
+   },
+   {
+    "name": "X 波段雷達",
+    "note": "SPQ-9B",
+    "src": "W6"
+   }
+  ],
+  "missile": [
+   {
+    "id": "sm2",
+    "src": "W6"
+   },
+   {
+    "id": "sm3",
+    "src": "W6"
+   },
+   {
+    "id": "sm6",
+    "src": "W6"
+   },
+   {
+    "id": "essm",
+    "src": "W6"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美利堅級兩棲攻擊艦",
+    "note": "(V)2",
+    "src": "W6"
+   },
+   {
+    "name": "聖安東尼奧級船塢運輸艦",
+    "note": "(V)2",
+    "src": "W6"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "edsall-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -258,5 +258,59 @@
    "title": "Wikipedia：Battle of the Paracel Islands",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands"
   }
+ },
+ "equip": {
+  "cms": {
+   "none": "沒有，1940 年代設計",
+   "src": "A"
+  },
+  "radar_air": [
+   {
+    "name": "SC 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "76 mm 50 倍徑艦砲",
+    "note": "×2，南越時期",
+    "src": "B"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "雙聯",
+    "src": "B"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×8",
+    "src": "B"
+   }
+  ],
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "Fairbanks-Morse 柴油機",
+    "note": "雙軸",
+    "src": "A"
+   }
+  ]
  }
 }

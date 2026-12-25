@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tico",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "cruiser",
@@ -641,5 +641,169 @@
   }
  ],
  "ships_asof": "2026-12",
- "ships_note": "封存艦的母港欄寫停放地點。"
+ "ships_note": "封存艦的母港欄寫停放地點。",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "第一種裝備的艦級",
+    "src": "WT"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy1d",
+    "note": "SPY-1A／B",
+    "src": "WT"
+   },
+   {
+    "name": "SPS-49 對空搜索雷達",
+    "note": "部分艦已拆",
+    "src": "WT"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-73 對海與導航雷達",
+    "src": "WT"
+   },
+   {
+    "name": "SPQ-9 砲瞄雷達",
+    "src": "WT"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-62 照射雷達",
+    "src": "WT"
+   }
+  ],
+  "sonar": [
+   {
+    "id": "sqs53",
+    "note": "SQS-53B／C／D",
+    "src": "WT"
+   },
+   {
+    "id": "towed",
+    "note": "SQR-19",
+    "src": "WT"
+   },
+   {
+    "name": "SQQ-28 直升機聲納處理系統",
+    "src": "WT"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "src": "WT"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "WT"
+   },
+   {
+    "name": "SLQ-25 Nixie 拖曳魚雷誘餌",
+    "src": "WT"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "CG-52 起，122 管",
+    "src": "WT"
+   },
+   {
+    "name": "Mk 26 雙臂發射架",
+    "note": "前 5 艘 ×2，共 88 枚",
+    "src": "WT"
+   },
+   {
+    "id": "mk141",
+    "note": "魚叉 ×8",
+    "src": "WT"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "src": "WT"
+   },
+   {
+    "id": "sm3",
+    "src": "WT"
+   },
+   {
+    "id": "sm6",
+    "src": "WT"
+   },
+   {
+    "id": "essm",
+    "src": "WT"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "note": "CG-52 起",
+    "src": "WT"
+   },
+   {
+    "id": "harpoon",
+    "note": "×8",
+    "src": "WT"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "×2",
+    "src": "WT"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "WT"
+   },
+   {
+    "name": "Mk 38 機砲",
+    "note": "25 mm ×2",
+    "src": "WT"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "三聯裝 ×2",
+    "src": "WT"
+   },
+   {
+    "id": "mk46",
+    "src": "WT"
+   },
+   {
+    "id": "asroc",
+    "src": "WT"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "mh60r",
+    "note": "×2",
+    "src": "WT"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×4，雙軸",
+    "src": "WT"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "slava-class",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "cruiser",
@@ -192,28 +192,6 @@
    "src": "A"
   }
  ],
- "loadout": [
-  {
-   "id": "s-300f",
-   "note": "64 枚",
-   "src": "A"
-  },
-  {
-   "id": "osa-m",
-   "note": "2 座、40 枚",
-   "src": "A"
-  },
-  {
-   "id": "ak630",
-   "note": "6 座",
-   "src": "A"
-  },
-  {
-   "id": "ak130",
-   "note": "1 座",
-   "src": "A"
-  }
- ],
  "ships": [
   {
    "name": "Moskva",
@@ -291,5 +269,141 @@
    "title": "中文維基百科：光荣级导弹巡洋舰",
    "url": "https://zh.wikipedia.org/wiki/光荣级导弹巡洋舰"
   }
+ },
+ "equip": {
+  "radar_air": [
+   {
+    "name": "MR-800 三維搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "MR-700／710 Fregat 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "3R41 Volna 射控雷達",
+    "note": "S-300F 用",
+    "src": "A"
+   },
+   {
+    "name": "MPZ-301 Baza 射控雷達",
+    "note": "Osa-M 用",
+    "src": "A"
+   },
+   {
+    "name": "Argument 反艦飛彈射控系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MG-332 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "Platina 可變深度聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Kol'cho 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "MR-404 干擾機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "PK-2 干擾彈發射器",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "PK-10 干擾彈發射器",
+    "note": "×12，後期艦",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈雙聯發射筒",
+    "note": "×8",
+    "src": "A"
+   },
+   {
+    "name": "S-300F 垂直發射器",
+    "note": "8 × 8",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "s-300f",
+    "note": "64 枚",
+    "src": "A"
+   },
+   {
+    "id": "osa-m",
+    "note": "2 座、40 枚",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "P-500 玄武岩／P-1000 火山反艦飛彈",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "ak130",
+    "note": "1 座雙聯",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "6 座",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "RBU-6000 反潛火箭發射器",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "533 mm 五聯裝魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "Ka-25 或 Ka-27 反潛直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "M8KF 燃氣渦輪",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "M70 巡航燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
  }
 }

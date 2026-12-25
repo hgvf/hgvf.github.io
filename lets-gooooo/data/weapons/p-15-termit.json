@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "p-15-termit",
  "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -302,5 +302,55 @@
    "note": "4 枚（1241.1／外銷型）",
    "src": "C"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "自動駕駛儀與慣性導航",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   },
+   {
+    "name": "紅外線尋標器",
+    "note": "部分型號",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料火箭發動機",
+    "src": "A"
+   },
+   {
+    "name": "固體火箭助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "錐形裝藥高爆彈頭",
+    "note": "454 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "A"
+   },
+   {
+    "name": "岸置發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯驅逐艦",
+    "src": "A"
+   }
+  ]
+ }
 }

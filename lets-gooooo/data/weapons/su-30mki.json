@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "su-30mki",
  "status": "draft",
- "revision": "2026-12-25T09:15:44Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -306,16 +306,65 @@
    "url": "https://en.wikipedia.org/wiki/R-77"
   }
  },
- "loadout": [
-  {
-   "id": "r-73",
-   "note": "可掛載",
-   "src": "C"
-  },
-  {
-   "id": "r-77",
-   "note": "主要中程飛彈",
-   "src": "D"
-  }
- ]
+ "equip": {
+  "radar": [
+   {
+    "name": "N011M Bars 被動相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OLS-30 光電搜索追蹤系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Tarang Mk II 雷達警告接收機",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "GSh-30-1 30 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "r-77",
+    "note": "主要中程飛彈",
+    "src": "D"
+   },
+   {
+    "id": "r-73",
+    "note": "可掛載",
+    "src": "C"
+   },
+   {
+    "name": "R-27 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "阿斯特拉空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "布拉莫斯反艦飛彈",
+    "note": "空射型",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "AL-31FP 向量推力後燃渦扇發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
+ }
 }

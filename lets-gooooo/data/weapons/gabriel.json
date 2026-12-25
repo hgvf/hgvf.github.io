@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "gabriel",
  "status": "draft",
- "revision": "2026-12-24T18:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -207,5 +207,49 @@
    "note": "薩爾級主要反艦飛彈",
    "src": "A"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "note": "Mk I／II",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "Mk III 起",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "B"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "100–240 公斤，依型號",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "以色列飛彈快艇",
+    "src": "A"
+   },
+   {
+    "name": "空射型載機",
+    "note": "Mk III",
+    "src": "A"
+   }
+  ]
+ }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f127",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -240,5 +240,152 @@
  "ships_asof": "2026-12",
  "ships_note": "2025-09 計畫為 8 艘，尚未命名與簽約。",
  "variants_note": "尚未開工",
- "combat_note": "尚未服役"
+ "combat_note": "尚未服役",
+ "equip": {
+  "cms": [
+   {
+    "id": "aegis",
+    "note": "Mk 6，管防空",
+    "src": "F7"
+   },
+   {
+    "name": "CMS 330 戰鬥系統",
+    "note": "德國版，管反潛、電戰與近防",
+    "src": "F7"
+   }
+  ],
+  "radar_air": [
+   {
+    "id": "spy6",
+    "note": "(V)1 ×4 面",
+    "src": "F7"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Spexer 2000 雷達",
+    "note": "供艦砲與雷射使用",
+    "src": "F7"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "X 波段相位陣列雷達",
+    "note": "可能加裝 ×4",
+    "src": "F7"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Atlas 艦艏聲納",
+    "src": "F7"
+   },
+   {
+    "name": "Atlas 拖曳聲納",
+    "src": "F7"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "SeaSpider 反魚雷魚雷",
+    "src": "F7"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "96 管（艦首 64、舯部 32）",
+    "src": "F7"
+   },
+   {
+    "name": "Mk 49 公羊飛彈發射器",
+    "note": "×2，各 21 枚",
+    "src": "F7"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm2",
+    "note": "Block IIIC",
+    "src": "F7"
+   },
+   {
+    "id": "sm6",
+    "src": "F7"
+   },
+   {
+    "id": "essm",
+    "note": "Block 2",
+    "src": "F7"
+   },
+   {
+    "name": "HYDEF 極音速攔截彈",
+    "src": "F7"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "×42",
+    "src": "F7"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "src": "F7"
+   },
+   {
+    "id": "nsm",
+    "note": "四聯裝 ×2",
+    "src": "F7"
+   },
+   {
+    "name": "3SM Tyrfing 反艦飛彈",
+    "note": "四聯裝 ×2",
+    "src": "F7"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "Mod 4 ×1",
+    "src": "F7"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "Mk 38 Mod 4 機砲",
+    "note": "30 mm ×2",
+    "src": "F7"
+   },
+   {
+    "name": "100 kW 雷射武器",
+    "src": "F7"
+   }
+  ],
+  "asw": [
+   {
+    "name": "三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "F7"
+   },
+   {
+    "name": "MU90 輕型魚雷",
+    "src": "F7"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "NH90 海虎直升機",
+    "note": "×2",
+    "src": "F7"
+   }
+  ],
+  "engine": [
+   {
+    "name": "CODLOG 複合動力",
+    "note": "主機型號未公布",
+    "src": "DF"
+   }
+  ]
+ }
 }

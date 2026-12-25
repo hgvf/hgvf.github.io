@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "asroc",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "asw",
  "role": "rocket",
@@ -129,13 +129,6 @@
    "src": "VA"
   }
  ],
- "loadout": [
-  {
-   "id": "mk46",
-   "note": "",
-   "src": "VA"
-  }
- ],
  "usage": [
   {
    "text": "垂直發射，由慣性與自動駕駛導引到目標海域，放出魚雷後自行搜索",
@@ -170,5 +163,55 @@
    "url": "https://en.wikipedia.org/wiki/Mark_46_torpedo"
   }
  },
- "combat_note": "查到的來源沒有寫實戰紀錄"
+ "combat_note": "查到的來源沒有寫實戰紀錄",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導航與 Mk 210 數位自動駕駛",
+    "src": "W139"
+   },
+   {
+    "name": "魚雷聲學歸向",
+    "note": "入水後",
+    "src": "W139"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "note": "Mk 114",
+    "src": "D139"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "mk46",
+    "note": "A／B 型",
+    "src": "VA"
+   },
+   {
+    "name": "Mk 54 輕型魚雷",
+    "note": "C 型",
+    "src": "W139"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "VA"
+   }
+  ],
+  "platform": [
+   {
+    "name": "日本海上自衛隊驅逐艦",
+    "src": "W139"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載反潛射控系統",
+    "src": "W139"
+   }
+  ]
+ }
 }

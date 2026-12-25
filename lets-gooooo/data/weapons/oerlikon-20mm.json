@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "oerlikon-20mm",
  "status": "draft",
- "revision": "2026-12-24T18:23:20Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "system",
  "category": "ciws",
  "role": "gun",
@@ -186,5 +186,35 @@
    "title": "Wikipedia：Rothesay-class frigate",
    "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
   }
+ },
+ "equip": {
+  "gun": [
+   {
+    "name": "厄利孔 20 mm 機砲",
+    "note": "×1，另有雙聯與四聯",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "Mk 14 陀螺瞄準具",
+    "note": "後期加裝",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "20×110 mm 高爆彈",
+    "src": "A"
+   },
+   {
+    "name": "20×110 mm 曳光彈",
+    "src": "A"
+   }
+  ]
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "9m14-malyutka",
  "status": "draft",
- "revision": "2026-12-24T18:54:38Z",
+ "revision": "2026-12-25T13:00:00Z",
  "kind": "munition",
  "category": "atgm",
  "role": "infantry",
@@ -175,5 +175,49 @@
    "note": "4 枚",
    "src": "C"
   }
- ]
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "線導手動指令",
+    "note": "搖桿操縱，後期型改半自動",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "手提箱式發射架",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "9S415 導引裝置",
+    "note": "含潛望瞄準鏡",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "BRDM 裝甲車",
+    "src": "A"
+   },
+   {
+    "name": "直升機",
+    "src": "A"
+   }
+  ]
+ }
 }
