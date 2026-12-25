@@ -1,0 +1,271 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-16",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-16 洲際彈道飛彈（SS-7）",
+  "en": "R-16 (SS-7 Saddler)"
+ },
+ "year": 1961,
+ "maker": "南方設計局（第 586 廠）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ]
+ },
+ "summary": "蘇聯第一種真正大量部署的洲際飛彈，1965 年最多有 202 枚。改用可長期儲存的燃料，但燃料腐蝕性強，加注後不能久放；1960 年試射前爆炸，釀成涅德林大災難。",
+ "specs": {
+  "range": {
+   "value": 13000,
+   "text": "10,500–13,000（依彈頭）",
+   "src": "R"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-16 (missile)",
+    "俄文維基百科：Р-16",
+    "中文維基百科：R-16洲际弹道导弹",
+    "日文維基百科：R-16 (ミサイル)",
+    "德文維基百科：R-16 (Rakete)",
+    "法文維基百科：R-16 (missile)"
+   ]
+  },
+  "weight_kg": {
+   "value": 141200,
+   "text": "140,600–141,200",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 34.3,
+   "text": "30.4–34.3（依彈頭）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 300,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2200,
+   "text": "1,475–2,200",
+   "note": "投擲重量",
+   "src": "R"
+  },
+  "accuracy_cep_m": {
+   "value": 2700,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-16 (missile)",
+    "俄文維基百科：Р-16",
+    "中文維基百科：R-16洲际弹道导弹",
+    "日文維基百科：R-16 (ミサイル)",
+    "德文維基百科：R-16 (Rakete)",
+    "法文維基百科：R-16 (missile)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-16 (missile)",
+    "俄文維基百科：Р-16",
+    "中文維基百科：R-16洲际弹道导弹",
+    "日文維基百科：R-16 (ミサイル)",
+    "德文維基百科：R-16 (Rakete)",
+    "法文維基百科：R-16 (missile)"
+   ]
+  },
+  "basing": {
+   "value": "地面發射場；1963 年起也有發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 30,
+   "text": "最高戒備時 30",
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料（偏二甲肼／硝酸）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-16 (missile)",
+    "俄文維基百科：Р-16",
+    "中文維基百科：R-16洲际弹道导弹",
+    "日文維基百科：R-16 (ミサイル)",
+    "德文維基百科：R-16 (Rakete)",
+    "法文維基百科：R-16 (missile)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-16 (missile)",
+    "俄文維基百科：Р-16",
+    "中文維基百科：R-16洲际弹道导弹",
+    "日文維基百科：R-16 (ミサイル)",
+    "德文維基百科：R-16 (Rakete)",
+    "法文維基百科：R-16 (missile)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13,000",
+   "km",
+   "A"
+  ],
+  [
+   "高峰部署",
+   "202",
+   "枚",
+   "A"
+  ],
+  [
+   "CEP",
+   "2.7",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-16",
+   "year": 1961,
+   "note": "地面發射",
+   "src": "A"
+  },
+  {
+   "name": "R-16U",
+   "year": 1963,
+   "note": "可由發射井發射",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "平時平放在庫房，接到命令後拖出、豎起、加注，最快也要 30 分鐘。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-16 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-16_(missile)"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-16",
+   "url": "https://ru.wikipedia.org/wiki/Р-16"
+  }
+ },
+ "aliases": [
+  "ss-7",
+  "saddler",
+  "8k64"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一節 RD-218 加 RD-68 游動發動機",
+    "src": "A"
+   },
+   {
+    "name": "第二節 RD-219 加 RD-69 游動發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "3–6 百萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-16 (missile)",
+    "俄文維基百科：Р-16",
+    "中文維基百科：R-16洲际弹道导弹",
+    "日文維基百科：R-16 (ミサイル)",
+    "德文維基百科：R-16 (Rakete)",
+    "法文維基百科：R-16 (missile)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "地面發射臺",
+    "src": "A"
+   },
+   {
+    "name": "發射井",
+    "note": "每處 3 座，共約 69 座",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。古巴危機期間能用的不到 50 枚。",
+ "units": [
+  {
+   "name": "Nizhny Tagil missile regiments",
+   "zh": "下塔吉爾飛彈團",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "斯維爾德洛夫斯克州",
+   "status": "retired",
+   "note": "1961 年 11 月起值班",
+   "src": "R"
+  },
+  {
+   "name": "Yurya missile regiment",
+   "zh": "尤里亞飛彈團",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "基洛夫州",
+   "status": "retired",
+   "note": "1961 年 11 月起值班",
+   "src": "R"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "發動機",
+   "格盧什科設計局",
+   "A"
+  ]
+ ]
+}

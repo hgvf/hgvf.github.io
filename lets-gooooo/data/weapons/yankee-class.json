@@ -1,0 +1,641 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yankee-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssbn",
+ "icon": "ship",
+ "name": {
+  "zh": "揚基級彈道飛彈潛艦（667A 型）",
+  "en": "Yankee class (Project 667A)"
+ },
+ "year": 1967,
+ "maker": "北方機械製造廠",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第一級火力能和美國北極星潛艦相比的彈道飛彈潛艦，一艘 16 枚。造了 34 艘；K-219 在 1986 年於百慕達外海失事沉沒。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 7700,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 9300,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 132,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 11.7,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 13,
+   "text": "13–15",
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 27,
+   "text": "27–28",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 320,
+   "text": "320（工作）；500（極限）",
+   "src": "B"
+  },
+  "endurance_days": {
+   "value": 90,
+   "text": "最長 90",
+   "src": "B"
+  },
+  "crew": {
+   "value": 120,
+   "text": "120–140",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "2 座 VM-4 壓水式反應爐，推動 4 具渦輪與雙軸",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "流線較佳，比前一代安靜",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 34,
+   "src": "A"
+  },
+  "launchers": {
+   "value": "垂直發射筒 16 管（II 型 12 管）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "「烏雲」作戰資訊系統統管飛彈、魚雷、環境資料與航海",
+   "src": "B"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yankee-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667А «Навага»",
+    "中文維基百科：667A型核潜艇",
+    "日文維基百科：ヤンキー型原子力潜水艦",
+    "德文維基百科：Projekt 667A",
+    "法文維基百科：Classe Yankee"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yankee-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667А «Навага»",
+    "中文維基百科：667A型核潜艇",
+    "日文維基百科：ヤンキー型原子力潜水艦",
+    "德文維基百科：Projekt 667A",
+    "法文維基百科：Classe Yankee"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yankee-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667А «Навага»",
+    "中文維基百科：667A型核潜艇",
+    "日文維基百科：ヤンキー型原子力潜水艦",
+    "德文維基百科：Projekt 667A",
+    "法文維基百科：Classe Yankee"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "飛彈",
+   "16",
+   "枚",
+   "A"
+  ],
+  [
+   "建造",
+   "34",
+   "艘",
+   "A"
+  ],
+  [
+   "潛速",
+   "27",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "飛彈射程短，必須開到美國外海巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Yankee-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Yankee-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 667А «Навага»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_667А_«Навага»"
+  }
+ },
+ "aliases": [
+  "yankee",
+  "667a",
+  "navaga",
+  "揚基"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "VM-4 壓水式反應爐 ×2",
+    "note": "雙軸",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "src": "A"
+   },
+   {
+    "name": "400 mm 魚雷管 ×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "r-27",
+    "note": "16 枚",
+    "src": "A"
+   },
+   {
+    "name": "R-31（SS-N-17）",
+    "note": "12 枚，只有 1 艘 II 型",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「烏雲」作戰資訊系統",
+    "note": "1967 年服役",
+    "src": "B"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "RLK-101 信天翁",
+    "src": "B"
+   },
+   {
+    "name": "MRK-50 瀑布",
+    "src": "B"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-100 刻赤",
+    "src": "B"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "400 mm 管發射的自走式干擾器 ×4",
+    "src": "B"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "type-53-torpedo",
+    "note": "14 枚",
+    "src": "A"
+   },
+   {
+    "name": "40 型 400 mm 魚雷",
+    "note": "4 枚",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yankee-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667А «Навага»",
+    "中文維基百科：667A型核潜艇",
+    "日文維基百科：ヤンキー型原子力潜水艦",
+    "德文維基百科：Projekt 667A",
+    "法文維基百科：Classe Yankee"
+   ]
+  }
+ },
+ "variants_note": "分為 667A、改良的 667AU，以及只改裝 1 艘的 667AM（揚基 II 型）。",
+ "combat_note": "沒有實戰使用；K-219 在 1986 年 10 月失事沉沒。",
+ "ships": [
+  {
+   "name": "K-137",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1964-11-04",
+   "launched": "1966-09-11",
+   "commissioned": "1967-11-06",
+   "decommissioned": "1994-04-03",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-140",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1965-09-19",
+   "launched": "1967-08-23",
+   "commissioned": "1967-12-30",
+   "decommissioned": "1990-04-19",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-26",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1965-12-30",
+   "launched": "1967-12-23",
+   "commissioned": "1968-09-03",
+   "decommissioned": "1988-07-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-32",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1966-02-25",
+   "launched": "1968-04-25",
+   "commissioned": "1968-10-26",
+   "decommissioned": "1990-04-19",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-216",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1966-06-06",
+   "launched": "1968-08-06",
+   "commissioned": "1968-12-27",
+   "decommissioned": "1985",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-207",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1966-11-04",
+   "launched": "1968-09-20",
+   "decommissioned": "1989-05-30",
+   "status": "scrapped",
+   "note": "來源的日期前後矛盾，未列",
+   "src": "A"
+  },
+  {
+   "name": "K-210",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1966-12-16",
+   "launched": "1968-12-29",
+   "commissioned": "1969-08-06",
+   "decommissioned": "1988-07-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-249",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1967-03-18",
+   "launched": "1969-03-30",
+   "commissioned": "1969-09-27",
+   "decommissioned": "1988-07-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-253",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1967-06-26",
+   "launched": "1969-06-05",
+   "commissioned": "1969-11-28",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-395",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1967-09-08",
+   "launched": "1969-07-28",
+   "commissioned": "1969-12-05",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-339",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1968-02-23",
+   "launched": "1969-06-23",
+   "commissioned": "1969-12-24",
+   "decommissioned": "1990-04-19",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-408",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1968-01-20",
+   "launched": "1969-09-10",
+   "commissioned": "1969-12-25",
+   "decommissioned": "1988-07-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-411",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1968-05-25",
+   "launched": "1970-01-16",
+   "commissioned": "1970-08-31",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-418",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1968-06-29",
+   "launched": "1970-03-14",
+   "commissioned": "1970-09-22",
+   "decommissioned": "1989-03-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-420",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1968-10-12",
+   "launched": "1970-04-25",
+   "commissioned": "1970-10-29",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-423",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1969-01-13",
+   "launched": "1970-04-07",
+   "commissioned": "1970-11-13",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-434",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1969-02-23",
+   "launched": "1970-05-29",
+   "commissioned": "1970-11-30",
+   "decommissioned": "1989-03-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-426",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1969-04-17",
+   "launched": "1970-08-28",
+   "commissioned": "1970-12-22",
+   "decommissioned": "1990-04-19",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-236",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1969-11-06",
+   "launched": "1970-08-04",
+   "commissioned": "1970-12-27",
+   "decommissioned": "1990-09-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-415",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1969-07-04",
+   "launched": "1970-09-26",
+   "commissioned": "1970-12-30",
+   "decommissioned": "1987-08-06",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-403",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1969-08-18",
+   "launched": "1971-03-25",
+   "commissioned": "1971-08-12",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-389",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1970-07-26",
+   "launched": "1971-06-27",
+   "commissioned": "1971-11-25",
+   "decommissioned": "1990-04-19",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-245",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1969-10-16",
+   "launched": "1971-08-09",
+   "commissioned": "1971-12-16",
+   "decommissioned": "1992-03-14",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-219",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1970-05-28",
+   "launched": "1971-10-08",
+   "commissioned": "1971-12-31",
+   "status": "lost",
+   "note": "1986 年失事沉沒",
+   "src": "A"
+  },
+  {
+   "name": "K-252",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1970-12-25",
+   "launched": "1971-09-12",
+   "commissioned": "1971-12-31",
+   "decommissioned": "1989-03-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-214",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1970-02-19",
+   "launched": "1971-09-01",
+   "commissioned": "1972-02-08",
+   "decommissioned": "1991-06-24",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-228",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1970-09-04",
+   "launched": "1972-05-03",
+   "commissioned": "1972-09-30",
+   "decommissioned": "1994-09-03",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-258",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1971-03-30",
+   "launched": "1972-05-26",
+   "commissioned": "1972-09-30",
+   "decommissioned": "1991-06-16",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-241",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1970-12-24",
+   "launched": "1972-06-09",
+   "commissioned": "1972-10-23",
+   "decommissioned": "1992-06-16",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-444",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1971-04-08",
+   "launched": "1972-08-01",
+   "commissioned": "1972-12-23",
+   "decommissioned": "1994-09-30",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-446",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1971-11-07",
+   "launched": "1972-08-08",
+   "commissioned": "1973-01-22",
+   "decommissioned": "1993-03-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-451",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-02-23",
+   "launched": "1973-04-29",
+   "decommissioned": "1991-06-16",
+   "status": "scrapped",
+   "note": "來源的日期前後矛盾，未列",
+   "src": "A"
+  },
+  {
+   "name": "K-436",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1972-11-07",
+   "launched": "1973-07-25",
+   "commissioned": "1973-12-05",
+   "decommissioned": "1992-03-14",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "K-430",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1973-07-27",
+   "launched": "1974-07-28",
+   "commissioned": "1974-12-25",
+   "decommissioned": "1995-01-12",
+   "status": "scrapped",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

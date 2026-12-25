@@ -1,0 +1,321 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sierra-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "塞拉級核動力攻擊潛艦（945 型）",
+  "en": "Sierra class (Project 945)"
+ },
+ "year": 1984,
+ "maker": "紅色索爾莫沃船廠",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "用鈦合金做壓力殼的蘇聯攻擊核潛艦，潛得深、噪音低、磁性弱。造價太高又碰上蘇聯解體，只造了 4 艘。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 7600,
+   "text": "7,200（I 型）；7,600（II 型）",
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 9100,
+   "text": "8,300（I 型）；9,100（II 型）",
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 110,
+   "text": "107.16（I 型）；110（II 型）",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 14.2,
+   "text": "12.28（I 型）；14.2（II 型）",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 10,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 34,
+   "text": "34（I 型）；32（II 型）",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 480,
+   "text": "480（工作）；550（極限）",
+   "src": "B"
+  },
+  "endurance_days": {
+   "value": 100,
+   "src": "B"
+  },
+  "crew": {
+   "value": 61,
+   "text": "61（I 型）；72（II 型）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座壓水式反應爐，單軸",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "鈦合金壓力殼可降低輻射噪音，並更耐魚雷爆炸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "integration": {
+   "value": "沿用維克托 III 型的「公共馬車」作戰資訊系統",
+   "src": "ja"
+  },
+  "datalink": {
+   "value": "閃電-M 衛星通信；「帆傘」拖曳式極低頻天線",
+   "src": "de"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sierra-class submarine",
+    "俄文維基百科：Подводные лодки проекта 945 «Барракуда»",
+    "日文維基百科：シエラ型原子力潜水艦",
+    "德文維基百科：Projekt 945",
+    "中文維基百科：945型核潜艇",
+    "法文維基百科：Classe Sierra"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "潛速",
+   "34",
+   "節",
+   "A"
+  ],
+  [
+   "建造",
+   "4",
+   "艘",
+   "A"
+  ],
+  [
+   "潛深",
+   "480",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "塞拉 I 型（945）",
+   "year": 1984,
+   "src": "A"
+  },
+  {
+   "name": "塞拉 II 型（945A）",
+   "year": 1990,
+   "note": "加大帆罩，更安靜",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "可以潛得比同期美國潛艦深。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1992-02-11",
+   "conflict": "巴倫支海相撞",
+   "who": "俄羅斯海軍",
+   "result": "K-276 科斯特羅馬號在基爾丁島外海和美國洛杉磯級巴頓魯治號相撞",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sierra-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Sierra-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 945 «Барракуда»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_945_«Барракуда»"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：シエラ型原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/シエラ型原子力潜水艦"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 945",
+   "url": "https://de.wikipedia.org/wiki/Projekt_945"
+  }
+ },
+ "aliases": [
+  "sierra",
+  "945",
+  "945a",
+  "kondor",
+  "塞拉"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "OK-650 壓水式反應爐 ×1",
+    "note": "190 MW，單軸",
+    "src": "A"
+   },
+   {
+    "name": "應急電動機 ×2",
+    "note": "各 1,002 匹馬力",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "鯆魚-3 拖曳陣列",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "650 mm 魚雷管 ×4（只有 I 型）",
+    "src": "A"
+   },
+   {
+    "name": "533 mm 魚雷管 ×4（II 型 6 管）",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "SS-N-15 反潛飛彈",
+    "src": "A"
+   },
+   {
+    "name": "SS-N-16 反潛飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "SS-N-21 巡弋飛彈",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「公共馬車」作戰資訊系統",
+    "src": "ja"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "奇比斯",
+    "src": "de"
+   }
+  ],
+  "ew": [
+   {
+    "name": "「海灣」電子戰系統",
+    "src": "de"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "MG-74 剛玉誘餌 ×2",
+    "src": "de"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "ships": [
+  {
+   "name": "B-239 Carp",
+   "zh": "鯉魚號",
+   "country": "RU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1979-07-20",
+   "launched": "1983-07-29",
+   "commissioned": "1984-09-29",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "B-276 Kostroma",
+   "zh": "科斯特羅馬號",
+   "country": "RU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1984-04-21",
+   "launched": "1986-07-26",
+   "commissioned": "1987-11-27",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "B-534 Nizhny Novgorod",
+   "zh": "下諾夫哥羅德號",
+   "country": "RU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1986-02-15",
+   "launched": "1989-07-08",
+   "commissioned": "1990-12-26",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "B-336 Pskov",
+   "zh": "普斯科夫號",
+   "country": "RU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1989-06-29",
+   "launched": "1992-07-28",
+   "commissioned": "1993-12-17",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

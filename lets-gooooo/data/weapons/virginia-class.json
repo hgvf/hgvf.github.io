@@ -1,0 +1,764 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "virginia-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "維吉尼亞級核動力攻擊潛艦",
+  "en": "Virginia class"
+ },
+ "year": 2004,
+ "maker": "通用動力電船",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "美國海軍現在造的主力攻擊潛艦，用來接替洛杉磯級。能打潛艦、打陸地、也能送特戰人員；澳洲在 AUKUS 協議下會買至少 3 艘。",
+ "specs": {
+  "displacement_sub_t": {
+   "value": 7900,
+   "text": "7,900（Block I–IV）；10,200（Block V）",
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 115,
+   "text": "115（377 呎）；Block V 140（460 呎）",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 10.4,
+   "text": "10.4（34 呎）",
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 25,
+   "text": "25 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 244,
+   "text": "240 以上（800 呎以上）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 135,
+   "text": "135（軍官 15、士兵 120）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座 S9G 反應爐推動 2 具渦輪，單軸泵噴",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "艦殼貼氨酯瓦，吸收內部噪音與對方的聲納脈衝；使用泵噴",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 27,
+   "text": "27（計畫 45，另有澳洲 3 艘）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 20 億美元（2005 財年幣值）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "作戰系統沿用海狼級 BSY-2 的軟體；潛望鏡改成光電桅杆，影像可多人同看",
+   "src": "ja"
+  },
+  "datalink": {
+   "value": "超高頻與極高頻衛星通信桅杆",
+   "src": "A"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "displacement_surf_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Virginia-class submarine",
+    "日文維基百科：バージニア級原子力潜水艦",
+    "德文維基百科：Virginia-Klasse (2004)",
+    "俄文維基百科：Подводные лодки типа «Вирджиния»",
+    "中文維基百科：弗吉尼亚级核潜艇",
+    "法文維基百科：Classe Virginia (sous-marin)"
+   ]
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Virginia-class submarine",
+    "日文維基百科：バージニア級原子力潜水艦",
+    "德文維基百科：Virginia-Klasse (2004)",
+    "俄文維基百科：Подводные лодки типа «Вирджиния»",
+    "中文維基百科：弗吉尼亚级核潜艇",
+    "法文維基百科：Classe Virginia (sous-marin)"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Virginia-class submarine",
+    "日文維基百科：バージニア級原子力潜水艦",
+    "德文維基百科：Virginia-Klasse (2004)",
+    "俄文維基百科：Подводные лодки типа «Вирджиния»",
+    "中文維基百科：弗吉尼亚级核潜艇",
+    "法文維基百科：Classe Virginia (sous-marin)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "戰斧",
+   "12",
+   "枚",
+   "A"
+  ],
+  [
+   "已完工",
+   "27",
+   "艘",
+   "A"
+  ],
+  [
+   "潛航排水量",
+   "7,900",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block I",
+   "year": 2004,
+   "note": "4 艘",
+   "src": "A"
+  },
+  {
+   "name": "Block II",
+   "year": 2008,
+   "note": "6 艘",
+   "src": "A"
+  },
+  {
+   "name": "Block III",
+   "year": 2014,
+   "note": "8 艘，改用兩具大型酬載管",
+   "src": "A"
+  },
+  {
+   "name": "Block IV",
+   "year": 2020,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "大量採用民用現貨零件，壓低每艘的造價。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Virginia-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Virginia-class_submarine"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：バージニア級原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/バージニア級原子力潜水艦"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Virginia-Klasse (2004)",
+   "url": "https://de.wikipedia.org/wiki/Virginia-Klasse_(2004)"
+  }
+ },
+ "aliases": [
+  "virginia",
+  "ssn-774",
+  "維吉尼亞"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "S9G 反應爐 ×1（210 MW）、蒸汽渦輪 ×2",
+    "note": "40,000 shp，泵噴",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "src": "A"
+   },
+   {
+    "name": "垂直發射管 12 管",
+    "note": "Block III 起改為 2 具大型酬載管",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "note": "魚雷管武器共 25 枚",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "note": "12 枚垂直發射",
+    "src": "A"
+   },
+   {
+    "id": "harpoon",
+    "note": "魚雷管發射",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "AN/BYG-1",
+    "src": "ja"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "AN/BPS-16",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN/BQQ-10 艦艏聲納",
+    "src": "A"
+   },
+   {
+    "name": "大孔徑艦艏陣列（LAB）",
+    "note": "SSN-784 起",
+    "src": "A"
+   },
+   {
+    "name": "高頻避雷聲納",
+    "note": "下巴與帆罩",
+    "src": "ja"
+   }
+  ],
+  "ew": [
+   {
+    "name": "AN/BLQ-10",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "艦體外掛誘餌發射器 ×14",
+    "src": "de"
+   },
+   {
+    "name": "可再裝填的艦內誘餌發射口",
+    "src": "de"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "combat_note": "來源沒有列出這一級的實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "USS Virginia",
+   "zh": "維吉尼亞號",
+   "pennant": "SSN-774",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1999-09-02",
+   "launched": "2003-08-16",
+   "commissioned": "2004-10-23",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Texas",
+   "zh": "德克薩斯號",
+   "pennant": "SSN-775",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2002-07-12",
+   "launched": "2005-04-09",
+   "commissioned": "2006-09-09",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Hawaii",
+   "zh": "夏威夷號",
+   "pennant": "SSN-776",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2004-08-27",
+   "launched": "2006-06-17",
+   "commissioned": "2007-05-05",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS North Carolina",
+   "zh": "北卡羅來納號",
+   "pennant": "SSN-777",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2004-05-22",
+   "launched": "2007-05-05",
+   "commissioned": "2008-05-03",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS New Hampshire",
+   "zh": "新罕布夏號",
+   "pennant": "SSN-778",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2007-04-30",
+   "launched": "2008-02-21",
+   "commissioned": "2008-10-25",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS New Mexico",
+   "zh": "新墨西哥號",
+   "pennant": "SSN-779",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2008-04-12",
+   "launched": "2009-01-18",
+   "commissioned": "2010-03-27",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Missouri",
+   "zh": "密蘇里號",
+   "pennant": "SSN-780",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2008-09-27",
+   "launched": "2009-11-20",
+   "commissioned": "2010-07-31",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS California",
+   "zh": "加利福尼亞號",
+   "pennant": "SSN-781",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2009-05-01",
+   "launched": "2010-11-14",
+   "commissioned": "2011-10-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Mississippi",
+   "zh": "密西西比號",
+   "pennant": "SSN-782",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2010-06-09",
+   "launched": "2011-12-10",
+   "commissioned": "2012-06-02",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Minnesota",
+   "zh": "明尼蘇達號",
+   "pennant": "SSN-783",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2011-05-20",
+   "launched": "2012-11-10",
+   "commissioned": "2013-09-07",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS North Dakota",
+   "zh": "北達科他號",
+   "pennant": "SSN-784",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2012-05-11",
+   "launched": "2013-09-15",
+   "commissioned": "2014-10-25",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS John Warner",
+   "zh": "約翰·華納號",
+   "pennant": "SSN-785",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2013-03-16",
+   "launched": "2014-09-10",
+   "commissioned": "2015-08-01",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Illinois",
+   "zh": "伊利諾號",
+   "pennant": "SSN-786",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2014-06-02",
+   "launched": "2015-08-08",
+   "commissioned": "2016-10-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Washington",
+   "zh": "華盛頓號",
+   "pennant": "SSN-787",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2014-11-22",
+   "launched": "2016-03-25",
+   "commissioned": "2017-10-07",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Colorado",
+   "zh": "科羅拉多號",
+   "pennant": "SSN-788",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2015-03-07",
+   "launched": "2016-12-29",
+   "commissioned": "2018-03-17",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Indiana",
+   "zh": "印第安納號",
+   "pennant": "SSN-789",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2015-05-16",
+   "launched": "2017-06-09",
+   "commissioned": "2018-09-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS South Dakota",
+   "zh": "南達科他號",
+   "pennant": "SSN-790",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2016-04-04",
+   "launched": "2017-10-14",
+   "commissioned": "2019-02-02",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Delaware",
+   "zh": "德拉瓦號",
+   "pennant": "SSN-791",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2016-04-30",
+   "launched": "2018-12-17",
+   "commissioned": "2020-04-04",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Vermont",
+   "zh": "佛蒙特號",
+   "pennant": "SSN-792",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2017-02",
+   "launched": "2019-03-29",
+   "commissioned": "2020-04-18",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Oregon",
+   "zh": "奧勒岡號",
+   "pennant": "SSN-793",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2017-07-08",
+   "launched": "2020-06-25",
+   "commissioned": "2022-05-28",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Montana",
+   "zh": "蒙大拿號",
+   "pennant": "SSN-794",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2018-05-16",
+   "launched": "2021-02-08",
+   "commissioned": "2022-06-25",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Hyman G. Rickover",
+   "zh": "海曼·李高佛號",
+   "pennant": "SSN-795",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2018-05-11",
+   "launched": "2021-08-26",
+   "commissioned": "2023-10-14",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS New Jersey",
+   "zh": "新澤西號",
+   "pennant": "SSN-796",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2019-03-25",
+   "launched": "2022-04-14",
+   "commissioned": "2024-09-14",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Iowa",
+   "zh": "愛荷華號",
+   "pennant": "SSN-797",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2019-08-20",
+   "launched": "2023-06-18",
+   "commissioned": "2025-04-05",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Massachusetts",
+   "zh": "麻薩諸塞號",
+   "pennant": "SSN-798",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2020-12-11",
+   "launched": "2024-02-23",
+   "commissioned": "2026-03-28",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Idaho",
+   "zh": "愛達荷號",
+   "pennant": "SSN-799",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2020-08-24",
+   "launched": "2024-08-06",
+   "commissioned": "2026-04-25",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Arkansas",
+   "zh": "阿肯色號",
+   "pennant": "SSN-800",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2022-11-19",
+   "launched": "2025-07-02",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "USS Utah",
+   "zh": "猶他號",
+   "pennant": "SSN-801",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2021-09-01",
+   "launched": "2026-05-17",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "USS Oklahoma",
+   "zh": "奧克拉荷馬號",
+   "pennant": "SSN-802",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2023-08-02",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "USS Arizona",
+   "zh": "亞利桑那號",
+   "pennant": "SSGN-803",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2022-12-07",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "USS Barb",
+   "zh": "鲃魚號",
+   "pennant": "SSGN-804",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "laid_down": "2025-12-09",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "USS Tang",
+   "zh": "刺尾魚號",
+   "pennant": "SSGN-805",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "2023-08-17",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "USS Wahoo",
+   "zh": "刺鮁號",
+   "pennant": "SSGN-806",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "USS Silversides",
+   "zh": "銀邊魚號",
+   "pennant": "SSGN-807",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "USS John H. Dalton",
+   "zh": "約翰·道爾頓號",
+   "pennant": "SSGN-808",
+   "country": "US",
+   "builder": "通用動力電船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Long Island",
+   "zh": "長島號",
+   "pennant": "SSGN-809",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS San Francisco",
+   "zh": "舊金山號",
+   "pennant": "SSGN-810",
+   "country": "US",
+   "builder": "通用動力電船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Miami",
+   "zh": "邁阿密號",
+   "pennant": "SSGN-811",
+   "country": "US",
+   "builder": "紐波特紐斯造船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Baltimore",
+   "zh": "巴爾的摩號",
+   "pennant": "SSGN-812",
+   "country": "US",
+   "builder": "通用動力電船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Atlanta",
+   "zh": "亞特蘭大號",
+   "pennant": "SSGN-813",
+   "country": "US",
+   "builder": "通用動力電船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Potomac",
+   "zh": "波多馬克號",
+   "pennant": "SSGN-814",
+   "country": "US",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Norfolk",
+   "zh": "諾福克號",
+   "pennant": "SSGN-815",
+   "country": "US",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "USS Brooklyn",
+   "zh": "布魯克林號",
+   "pennant": "SSGN-816",
+   "country": "US",
+   "status": "planned",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

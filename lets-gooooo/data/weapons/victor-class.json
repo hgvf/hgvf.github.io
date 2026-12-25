@@ -1,0 +1,884 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "victor-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "勝利級核動力攻擊潛艦（671 型）",
+  "en": "Victor class (Project 671)"
+ },
+ "year": 1967,
+ "maker": "海軍部船廠",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第二代攻擊核潛艦，三種型號共 48 艘，專門保護水面艦隊、獵殺美國彈道飛彈潛艦。III 型尾舵上的水滴形莢艙是拖曳聲納。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 6990,
+   "text": "4,950（輕載）；6,990（正常）（III 型）",
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 7250,
+   "note": "III 型",
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 107.1,
+   "text": "92.5（I 型）；101.8（II 型）；107.1（III 型）",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 32,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 80,
+   "src": "A"
+  },
+  "crew": {
+   "value": 100,
+   "text": "約 100（軍官 27、士官 34、士兵 35）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "2 座 VM-4P 壓水式反應爐，推動 2 組渦輪，單軸",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "II 型起首次把機械裝在減震浮筏上；III 型又更安靜",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 48,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 400,
+   "text": "400（極限，I、II 型）；600（III 型）",
+   "src": "ja"
+  },
+  "integration": {
+   "value": "III 型換裝「公共馬車」系統，從收集資料、戰術運動到射控都參與",
+   "src": "ja"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Victor-class submarine",
+    "俄文維基百科：Подводные лодки проекта 671 «Ёрш»",
+    "俄文維基百科：Подводные лодки проекта 671РТ «Сёмга»",
+    "俄文維基百科：Подводные лодки проекта 671РТМ(К) «Щука»",
+    "日文維基百科：ヴィクター型原子力潜水艦",
+    "俄文維基百科：Подводные лодки проекта 671",
+    "中文維基百科：671型核潜艇",
+    "德文維基百科：Victor-Klasse",
+    "法文維基百科：Classe Victor"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Victor-class submarine",
+    "俄文維基百科：Подводные лодки проекта 671 «Ёрш»",
+    "俄文維基百科：Подводные лодки проекта 671РТ «Сёмга»",
+    "俄文維基百科：Подводные лодки проекта 671РТМ(К) «Щука»",
+    "日文維基百科：ヴィクター型原子力潜水艦",
+    "俄文維基百科：Подводные лодки проекта 671",
+    "中文維基百科：671型核潜艇",
+    "德文維基百科：Victor-Klasse",
+    "法文維基百科：Classe Victor"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Victor-class submarine",
+    "俄文維基百科：Подводные лодки проекта 671 «Ёрш»",
+    "俄文維基百科：Подводные лодки проекта 671РТ «Сёмга»",
+    "俄文維基百科：Подводные лодки проекта 671РТМ(К) «Щука»",
+    "日文維基百科：ヴィクター型原子力潜水艦",
+    "俄文維基百科：Подводные лодки проекта 671",
+    "中文維基百科：671型核潜艇",
+    "德文維基百科：Victor-Klasse",
+    "法文維基百科：Classe Victor"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "建造",
+   "48",
+   "艘",
+   "A"
+  ],
+  [
+   "潛速",
+   "32",
+   "節",
+   "A"
+  ],
+  [
+   "自持力",
+   "80",
+   "天",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "勝利 I 型（671）",
+   "year": 1967,
+   "src": "A"
+  },
+  {
+   "name": "勝利 II 型（671RT）",
+   "year": 1972,
+   "src": "C"
+  },
+  {
+   "name": "勝利 III 型（671RTM／RTMK）",
+   "year": 1977,
+   "src": "D"
+  }
+ ],
+ "usage": [
+  {
+   "text": "用水滴形艦體維持高速，跟蹤美國的飛彈潛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Victor-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Victor-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 671 «Ёрш»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_671_«Ёрш»"
+  },
+  "C": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 671РТ «Сёмга»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_671РТ_«Сёмга»"
+  },
+  "D": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 671РТМ(К) «Щука»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_671РТМ(К)_«Щука»"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ヴィクター型原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/ヴィクター型原子力潜水艦"
+  }
+ },
+ "aliases": [
+  "victor",
+  "671",
+  "671rtm",
+  "shchuka",
+  "勝利"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "VM-4P 壓水式反應爐 ×2",
+    "note": "各 75 MW",
+    "src": "A"
+   },
+   {
+    "name": "OK-300 蒸汽渦輪 ×2",
+    "note": "31,000 shp",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "MRK-50 信天翁",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-503 鯆魚-KS",
+    "src": "A"
+   },
+   {
+    "name": "梭魚拖曳陣列",
+    "note": "只有 III 型",
+    "src": "A"
+   },
+   {
+    "name": "MT-70 避冰聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "MRP-10 Zaliv-P",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "note": "18 枚",
+    "src": "A"
+   },
+   {
+    "name": "650 mm 魚雷管 ×2",
+    "note": "6 枚",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "type-53-torpedo",
+    "note": "53-65K",
+    "src": "A"
+   },
+   {
+    "name": "USET-80 魚雷",
+    "src": "A"
+   },
+   {
+    "name": "65-76 型 650 mm 魚雷",
+    "src": "A"
+   },
+   {
+    "name": "SS-N-16 反潛飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "SS-N-21 巡弋飛彈",
+    "note": "III 型",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「和弦」指揮系統",
+    "note": "II 型",
+    "src": "ja"
+   },
+   {
+    "name": "「公共馬車」作戰資訊系統",
+    "note": "III 型",
+    "src": "ja"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Victor-class submarine",
+    "俄文維基百科：Подводные лодки проекта 671 «Ёрш»",
+    "俄文維基百科：Подводные лодки проекта 671РТ «Сёмга»",
+    "俄文維基百科：Подводные лодки проекта 671РТМ(К) «Щука»",
+    "日文維基百科：ヴィクター型原子力潜水艦",
+    "俄文維基百科：Подводные лодки проекта 671",
+    "中文維基百科：671型核潜艇",
+    "德文維基百科：Victor-Klasse",
+    "法文維基百科：Classe Victor"
+   ]
+  }
+ },
+ "combat_note": "來源沒有列出實戰攻擊紀錄。1984 年 K-314 在日本海和美國航艦小鷹號相撞。",
+ "ships": [
+  {
+   "name": "K-38",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1991",
+   "status": "scrapped",
+   "note": "I 型；2005 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-69",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1991",
+   "status": "scrapped",
+   "note": "I 型；2007 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-147",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1997",
+   "status": "scrapped",
+   "note": "I 型；2008 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-53",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型；2004 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-306",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1991",
+   "status": "scrapped",
+   "note": "I 型；2009 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-323 50 Let SSSR",
+   "zh": "蘇聯五十週年號",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型；2006 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-370",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型；2006 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-438",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2005 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-367",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1994",
+   "status": "scrapped",
+   "note": "I 型；2006 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-314",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1989",
+   "status": "scrapped",
+   "note": "I 型；2011 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-398",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2004 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-454",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1994",
+   "status": "scrapped",
+   "note": "I 型；2006 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-462",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型",
+   "src": "B"
+  },
+  {
+   "name": "K-469",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型；2008 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-481",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "decommissioned": "1992",
+   "status": "scrapped",
+   "note": "I 型；2002 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-387",
+   "country": "SU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1971-04-02",
+   "launched": "1972-09-02",
+   "commissioned": "1972-12-30",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "II 型；2005 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-371",
+   "country": "SU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1973-02-27",
+   "launched": "1974-07-30",
+   "commissioned": "1974-12-29",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "II 型；2002 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-495",
+   "country": "SU",
+   "builder": "ЛАО",
+   "laid_down": "1974-09-28",
+   "launched": "1975-08-26",
+   "commissioned": "1975-12-30",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "II 型；2006 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-513",
+   "country": "SU",
+   "builder": "ЛАО",
+   "laid_down": "1975-07-22",
+   "launched": "1976-08-21",
+   "commissioned": "1976-12-27",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "II 型；2004 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-467",
+   "country": "SU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1974-11-19",
+   "launched": "1976-05-07",
+   "commissioned": "1976-12-29",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "II 型；2001 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-488",
+   "country": "SU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1976-12-15",
+   "launched": "1977-10-08",
+   "commissioned": "1978-10-29",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "II 型；2002 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-517",
+   "country": "SU",
+   "builder": "ЛАО",
+   "laid_down": "1977-03-23",
+   "launched": "1978-08-24",
+   "commissioned": "1978-12-31",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "II 型；2005 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-505",
+   "country": "SU",
+   "builder": "紅色索爾莫沃船廠（高爾基）",
+   "laid_down": "1975",
+   "status": "scrapped",
+   "note": "II 型",
+   "src": "C"
+  },
+  {
+   "name": "K-524",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1976-05-07",
+   "launched": "1977-07-31",
+   "commissioned": "1977-12-28",
+   "decommissioned": "2002",
+   "status": "scrapped",
+   "note": "III 型；2008 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-254",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1977-09-24",
+   "launched": "1979-09-06",
+   "commissioned": "1979-12-30",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2003 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-502",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1979-07-23",
+   "launched": "1980-08-17",
+   "commissioned": "1980-12-31",
+   "decommissioned": "2000",
+   "status": "scrapped",
+   "note": "III 型；2006 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-527",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1978-09-28",
+   "launched": "1981-07-24",
+   "commissioned": "1981-12-30",
+   "decommissioned": "1999",
+   "status": "scrapped",
+   "note": "III 型；2006 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-298",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1981-08-25",
+   "launched": "1982-07-14",
+   "commissioned": "1982-12-27",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2006 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-358",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1982-07-23",
+   "launched": "1983-07-15",
+   "commissioned": "1983-12-29",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2003 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-299",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1983-12-20",
+   "launched": "1984-06-29",
+   "commissioned": "1984-12-22",
+   "decommissioned": "2000",
+   "status": "scrapped",
+   "note": "III 型；2008 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-244",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1984-12-25",
+   "launched": "1985-07-09",
+   "commissioned": "1985-12-25",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2007 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-292",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1986-04-15",
+   "launched": "1987-04-29",
+   "commissioned": "1987-11-27",
+   "decommissioned": "2005",
+   "status": "scrapped",
+   "note": "III 型；2008 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-388 Petrozavodsk",
+   "zh": "彼得羅扎沃茨克號",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1987-05-08",
+   "launched": "1988-08-03",
+   "commissioned": "1988-11-30",
+   "decommissioned": "2013",
+   "status": "scrapped",
+   "note": "III 型；2017 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-138 Obninsk",
+   "zh": "奧布寧斯克號",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1988-12-07",
+   "launched": "1989-08-05",
+   "commissioned": "1990-05-10",
+   "decommissioned": "2026",
+   "status": "decommissioned",
+   "note": "III 型",
+   "src": "D"
+  },
+  {
+   "name": "K-414 Daniil Moskovsky",
+   "zh": "莫斯科的丹尼爾號",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1988-12-01",
+   "launched": "1990-08-31",
+   "commissioned": "1990-12-30",
+   "decommissioned": "2022",
+   "status": "decommissioned",
+   "note": "III 型",
+   "src": "D"
+  },
+  {
+   "name": "K-448 Tambov",
+   "zh": "坦波夫號",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1991-01-31",
+   "launched": "1991-10-17",
+   "commissioned": "1992-09-24",
+   "status": "active",
+   "note": "III 型",
+   "src": "D"
+  },
+  {
+   "name": "K-247",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1976-07-15",
+   "launched": "1978-08-13",
+   "commissioned": "1978-12-30",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "III 型；2007 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-507",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1977-11-02",
+   "launched": "1978-10-01",
+   "commissioned": "1979-11-30",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2010 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-492",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1978-02-23",
+   "launched": "1979-06-28",
+   "commissioned": "1979-12-30",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "III 型；2009 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-412",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1978-10-29",
+   "launched": "1979-07-06",
+   "commissioned": "1979-12-30",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "III 型；2003 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-251",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1979-07-29",
+   "launched": "1980-05-03",
+   "commissioned": "1980-09-30",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2010 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-255",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1979-11-07",
+   "launched": "1980-07-20",
+   "commissioned": "1980-12-28",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2005 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-324",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1980-02-23",
+   "launched": "1980-09-07",
+   "commissioned": "1980-12-30",
+   "decommissioned": "2000",
+   "status": "scrapped",
+   "note": "III 型；2006 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-305",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1980-07-27",
+   "launched": "1981-05-17",
+   "commissioned": "1981-09-30",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2007 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-355",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1980-12-31",
+   "launched": "1981-08-08",
+   "commissioned": "1981-12-29",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2009 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-360",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1981-05-09",
+   "launched": "1982-04-27",
+   "commissioned": "1982-09-29",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2010 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-218",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1981-11-07",
+   "launched": "1982-07-24",
+   "commissioned": "1983-12-28",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2001 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-242",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1982-06-12",
+   "launched": "1983-04-29",
+   "commissioned": "1983-10-25",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；2017 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-264",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1983-07-29",
+   "launched": "1984-06-08",
+   "commissioned": "1984-10-26",
+   "decommissioned": "2003",
+   "status": "scrapped",
+   "note": "III 型；2008 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-315",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1982",
+   "status": "cancelled",
+   "note": "III 型；未完工",
+   "src": "D"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

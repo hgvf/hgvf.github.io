@@ -1,0 +1,356 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "redoutable-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssbn",
+ "icon": "ship",
+ "name": {
+  "zh": "可畏級彈道飛彈潛艦",
+  "en": "Le Redoutable class"
+ },
+ "year": 1971,
+ "maker": "瑟堡海軍船廠（DCAN）",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "法國第一級彈道飛彈潛艦，完全自行研發，1971 年起構成法國海基核武。一共 6 艘，2008 年全部退役；首艦現在是瑟堡的博物館。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 8087,
+   "src": "R"
+  },
+  "displacement_sub_t": {
+   "value": 8913,
+   "src": "R"
+  },
+  "speed_sub_kn": {
+   "value": 25,
+   "src": "R"
+  },
+  "depth_m": {
+   "value": 250,
+   "src": "R"
+  },
+  "crew": {
+   "value": 128,
+   "text": "128（軍官 15）",
+   "src": "R"
+  },
+  "how_it_works": {
+   "value": "1 座壓水式反應爐與蒸汽渦輪，單軸",
+   "src": "R"
+  },
+  "built_count": {
+   "value": 6,
+   "src": "R"
+  },
+  "launchers": {
+   "value": "垂直發射筒 16 管",
+   "src": "R"
+  },
+  "length_ship_m": {
+   "value": 128,
+   "text": "128–128.7",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 10.6,
+   "src": "A"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "quieting": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "飛彈",
+   "16",
+   "枚",
+   "R"
+  ],
+  [
+   "建造",
+   "6",
+   "艘",
+   "R"
+  ],
+  [
+   "服役",
+   "1971–2008",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "核燃料與反應爐都由法國自行解決，因為美國拒絕提供濃縮鈾。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Redoutable-class submarine (1967)",
+   "url": "https://en.wikipedia.org/wiki/Redoutable-class_submarine_(1967)"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки типа «Редутабль»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_типа_«Редутабль»"
+  }
+ },
+ "aliases": [
+  "redoutable",
+  "snle",
+  "可畏級"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "壓水式反應爐 ×1",
+    "note": "16,000 匹馬力，單軸",
+    "src": "R"
+   }
+  ],
+  "strike": [
+   {
+    "name": "M1／M2／M20／M4 潛射彈道飛彈",
+    "note": "16 枚，逐代更換",
+    "src": "R"
+   },
+   {
+    "name": "M1／M2／M20／M4 潛射彈道飛彈",
+    "note": "16 枚，逐代更換",
+    "src": "R"
+   },
+   {
+    "id": "exocet",
+    "note": "SM39 潛射型",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "DMUX 21",
+    "src": "A"
+   },
+   {
+    "name": "DUUX 5",
+    "src": "A"
+   },
+   {
+    "name": "DSUV 61B 拖曳陣列",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "DRUA 33",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ARUR 12 雷達預警",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "F17 線導魚雷",
+    "src": "A"
+   },
+   {
+    "name": "L5 魚雷",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Redoutable-class submarine (1967)",
+    "俄文維基百科：Подводные лодки типа «Редутабль»",
+    "德文維基百科：Redoutable-Klasse"
+   ]
+  }
+ },
+ "variants_note": "第 6 艘不撓號改動較大，常被視為另一級。",
+ "combat_note": "沒有實戰使用。",
+ "ships": [
+  {
+   "name": "Le Redoutable",
+   "zh": "可畏號",
+   "pennant": "S611",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1964-03-30",
+   "launched": "1967-03-29",
+   "commissioned": "1971-12-01",
+   "decommissioned": "1991-12",
+   "status": "museum",
+   "note": "改為博物館",
+   "src": "A"
+  },
+  {
+   "name": "Le Terrible",
+   "zh": "可怖號",
+   "pennant": "S612",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1967-06-24",
+   "launched": "1969-12-12",
+   "commissioned": "1973-01-01",
+   "decommissioned": "1996",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Le Foudroyant",
+   "zh": "閃電號",
+   "pennant": "S610",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1969-12-12",
+   "launched": "1971-12-04",
+   "commissioned": "1974-07-06",
+   "decommissioned": "1998",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "L'Indomptable",
+   "zh": "不屈號",
+   "pennant": "S613",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1971-12-04",
+   "launched": "1974-08-17",
+   "commissioned": "1976-12-23",
+   "decommissioned": "2003",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Le Tonnant",
+   "zh": "雷鳴號",
+   "pennant": "S614",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1974-10",
+   "launched": "1977-09-17",
+   "commissioned": "1980-04-03",
+   "decommissioned": "1999-12",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "L'Inflexible",
+   "zh": "不撓號",
+   "pennant": "S615",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1980-03-27",
+   "launched": "1982-06-23",
+   "commissioned": "1985-04-01",
+   "decommissioned": "2008",
+   "status": "decommissioned",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

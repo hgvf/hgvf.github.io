@@ -1,0 +1,211 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-29",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-29 潛射彈道飛彈（SS-N-8）",
+  "en": "R-29 Vysota (SS-N-8 Sawfly)"
+ },
+ "year": 1974,
+ "maker": "馬克耶夫設計局（SKB-385）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第一種達到洲際射程的潛射飛彈，1974 年服役，裝在德爾塔 I、II 型上。D 型射程加長到 9,100 公里，也是蘇聯最早帶假目標的潛射飛彈。",
+ "specs": {
+  "range": {
+   "value": 9100,
+   "text": "7,800（R-29）–9,100（R-29D）",
+   "src": "R"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29 Vysota",
+    "俄文維基百科：Р-29"
+   ]
+  },
+  "weight_kg": {
+   "value": 33300,
+   "src": "R"
+  },
+  "length_m": {
+   "value": 13,
+   "src": "R"
+  },
+  "diameter_cm": {
+   "value": 180,
+   "src": "R"
+  },
+  "warhead_kg": {
+   "value": 1100,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 1500,
+   "text": "900–1,500",
+   "src": "R"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29 Vysota",
+    "俄文維基百科：Р-29"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29 Vysota",
+    "俄文維基百科：Р-29"
+   ]
+  },
+  "basing": {
+   "value": "潛艦，水下 50 公尺以內發射",
+   "src": "R"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29 Vysota",
+    "俄文維基百科：Р-29"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "R"
+  },
+  "stages": {
+   "value": "2 節液體燃料",
+   "src": "R"
+  },
+  "decoys": {
+   "value": "輕型假目標，摺疊收在第二節燃料箱的筒子裡",
+   "src": "R"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29 Vysota",
+    "俄文維基百科：Р-29"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "9,100",
+   "km",
+   "A"
+  ],
+  [
+   "CEP",
+   "0.9–1.5",
+   "km",
+   "A"
+  ],
+  [
+   "每艦",
+   "12–16",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-29",
+   "year": 1974,
+   "src": "A"
+  },
+  {
+   "name": "R-29D",
+   "year": 1978,
+   "note": "射程 9,100 km，精度提高",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "全部飛彈可在一次齊射中打完，潛艦保持 5 節以內、50 公尺以淺。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-29 Vysota",
+   "url": "https://en.wikipedia.org/wiki/R-29_Vysota"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-29",
+   "url": "https://ru.wikipedia.org/wiki/Р-29"
+  }
+ },
+ "aliases": [
+  "ss-n-8",
+  "sawfly",
+  "rsm-40",
+  "4k75",
+  "r-29d"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "4D75",
+    "note": "第一節",
+    "src": "R"
+   },
+   {
+    "name": "4D76",
+    "note": "第二節",
+    "src": "R"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "80–100 萬噸",
+    "src": "R"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29 Vysota",
+    "俄文維基百科：Р-29"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "德爾塔 I 型 12 管、II 型 16 管",
+    "src": "R"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見德爾塔級名冊。"
+}

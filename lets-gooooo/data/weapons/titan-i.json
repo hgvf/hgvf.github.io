@@ -1,0 +1,260 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "titan-i",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "泰坦一型洲際彈道飛彈",
+  "en": "HGM-25A Titan I"
+ },
+ "year": 1961,
+ "maker": "Martin Company",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "美國第一種多節式洲際飛彈，原本是擎天神的備案。用液態氧和煤油，平時藏在地下，要先加注燃料再用升降機升上地面才能發射，1965 年就被取代。",
+ "specs": {
+  "range": {
+   "value": 11300,
+   "text": "11,300（6,101 浬）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HGM-25A Titan I",
+    "俄文維基百科：HGM-25 Titan I",
+    "中文維基百科：泰坦1號運載火箭",
+    "日文維基百科：タイタンI (ミサイル)",
+    "法文維基百科：SM-68 Titan"
+   ]
+  },
+  "weight_kg": {
+   "value": 105140,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 31,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 305,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1800,
+   "src": "ja"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HGM-25A Titan I",
+    "俄文維基百科：HGM-25 Titan I",
+    "中文維基百科：泰坦1號運載火箭",
+    "日文維基百科：タイタンI (ミサイル)",
+    "法文維基百科：SM-68 Titan"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HGM-25A Titan I",
+    "俄文維基百科：HGM-25 Titan I",
+    "中文維基百科：泰坦1號運載火箭",
+    "日文維基百科：タイタンI (ミサイル)",
+    "法文維基百科：SM-68 Titan"
+   ]
+  },
+  "unit_cost": {
+   "value": "150 萬美元",
+   "note": "條目未註明年份",
+   "src": "A"
+  },
+  "basing": {
+   "value": "地下發射井，發射前升到地面",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 15,
+   "text": "加注約 15 分鐘",
+   "note": "之後還要逐枚升上地面",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料（RP-1／液態氧）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "Mk 4 重返載具會放出聚酯薄膜氣球，模仿彈頭的雷達訊號",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "11,300",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭當量",
+   "3.75",
+   "百萬噸",
+   "A"
+  ],
+  [
+   "加注",
+   "15",
+   "分鐘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "接到命令後先加注，再一枚一枚升到地面，由地面雷達導引發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：HGM-25A Titan I",
+   "url": "https://en.wikipedia.org/wiki/HGM-25A_Titan_I"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：タイタンI (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/タイタンI_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "titan 1",
+  "sm-68a",
+  "hgm-25a"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "貝爾實驗室無線電指令－慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一節 LR87-AJ-3",
+    "src": "A"
+   },
+   {
+    "name": "第二節 LR91-AJ-3",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W38 熱核彈頭",
+    "note": "3.75 百萬噸，裝在 Mk 4 重返載具",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "空爆或觸地引爆",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "地下發射井附升降機",
+    "note": "每處 3 枚",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國空軍 6 個戰略飛彈中隊",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有作戰改型，後繼的泰坦二型改用可長期儲存的燃料。",
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "568th Strategic Missile Squadron",
+   "zh": "第 568 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "華盛頓州拉森空軍基地",
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "569th Strategic Missile Squadron",
+   "zh": "第 569 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "愛達荷州蒙頓霍姆空軍基地",
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "724th Strategic Missile Squadron",
+   "zh": "第 724 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "科羅拉多州洛利空軍基地",
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "725th Strategic Missile Squadron",
+   "zh": "第 725 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "科羅拉多州洛利空軍基地",
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "850th Strategic Missile Squadron",
+   "zh": "第 850 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "南達科他州艾爾斯沃思空軍基地",
+   "status": "retired",
+   "note": "1960–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "851st Strategic Missile Squadron",
+   "zh": "第 851 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "加州比爾空軍基地",
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

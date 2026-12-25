@@ -1,0 +1,519 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "akula-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "鯊魚級核動力攻擊潛艦（971 型）",
+  "en": "Akula class (Project 971 Shchuka-B)"
+ },
+ "year": 1984,
+ "maker": "列寧共青團船廠",
+ "countries": [
+  "SU",
+  "RU",
+  "IN"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "俄羅斯攻擊核潛艦的主力。它的出現讓西方發現蘇聯潛艦的靜音追上來了；維普爾號據報比當時的改良洛杉磯級還安靜。印度租過一艘。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 8140,
+   "src": "B"
+  },
+  "displacement_sub_t": {
+   "value": 12770,
+   "text": "12,770–13,390",
+   "src": "B"
+  },
+  "length_ship_m": {
+   "value": 110.3,
+   "text": "110.3（I 型）；113.3（II、III 型）",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 13.6,
+   "text": "15.4（I 型）；13.6（II、III 型）",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 11.6,
+   "src": "B"
+  },
+  "speed_sub_kn": {
+   "value": 33,
+   "src": "B"
+  },
+  "depth_m": {
+   "value": 480,
+   "text": "480（I 型）；520（II、III 型）；600（極限）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 100,
+   "src": "A"
+  },
+  "crew": {
+   "value": 73,
+   "text": "73（軍官 31）",
+   "src": "B"
+  },
+  "how_it_works": {
+   "value": "1 座 OK-650 壓水式反應爐推動 1 具渦輪，單軸；另有 2 具可伸縮電動推進器供低速靜音航行",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "改良型起加強減震；II 型利用加長的空間再增加降噪設備",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 15,
+   "src": "A"
+  },
+  "integration": {
+   "value": "改良型「公共馬車」作戰資訊系統",
+   "src": "ja"
+  },
+  "datalink": {
+   "value": "閃電-MTS 自動通信與海嘯衛星通信",
+   "src": "ja"
+  },
+  "unit_cost": {
+   "value": "印度租借獵豹號 10 年約 6.5 億美元",
+   "src": "B"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "武器",
+   "40",
+   "枚",
+   "A"
+  ],
+  [
+   "潛速",
+   "33",
+   "節",
+   "A"
+  ],
+  [
+   "建造",
+   "15",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "971 型（鯊魚 I）",
+   "year": 1984,
+   "src": "A"
+  },
+  {
+   "name": "971I 型（改良鯊魚）",
+   "year": 1991,
+   "src": "A"
+  },
+  {
+   "name": "971U 型（鯊魚 II）",
+   "year": 1995,
+   "note": "維普爾號",
+   "src": "A"
+  },
+  {
+   "name": "971M 型（鯊魚 III）",
+   "year": 2001,
+   "note": "獵豹號",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "用低噪音跟蹤對方的飛彈潛艦與航艦戰鬥群。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Akula-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Akula-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 971 «Щука-Б»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_971_«Щука-Б»"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：アクラ型原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/アクラ型原子力潜水艦"
+  }
+ },
+ "aliases": [
+  "akula",
+  "971",
+  "shchuka-b",
+  "nerpa",
+  "chakra",
+  "鯊魚",
+  "獵豹"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "OK-650B／M 壓水式反應爐 ×1（190 MW）、OK-7 蒸汽渦輪 ×1",
+    "note": "43,000 匹馬力，單軸",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Chiblis 搜索雷達",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-540 鯆魚-3",
+    "src": "A"
+   },
+   {
+    "name": "MT-70 截收聲納",
+    "src": "A"
+   },
+   {
+    "name": "SOKS 水動力尾跡感測器",
+    "note": "改良型",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Bukhta 電子支援／反制",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "MG-74 Korund 噪音模擬誘餌",
+    "note": "外部發射管",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "note": "28 枚",
+    "src": "A"
+   },
+   {
+    "name": "650 mm 魚雷管 ×4",
+    "note": "12 枚",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "魚雷",
+    "note": "共 40 枚",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "取代原來的 Granat 巡弋飛彈",
+    "src": "A"
+   },
+   {
+    "name": "Igla-M 防空飛彈",
+    "note": "只能在水面使用",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「公共馬車」作戰資訊系統改良型",
+    "src": "ja"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "combat_note": "來源沒有列出實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "K-284 Akula",
+   "zh": "鯊魚號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1983-11-11",
+   "launched": "1984-06-27",
+   "commissioned": "1984-12-30",
+   "decommissioned": "2001",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-480 Ak Bars",
+   "zh": "雪豹號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1985-02-22",
+   "launched": "1988-04-16",
+   "commissioned": "1988-12-29",
+   "decommissioned": "2002",
+   "status": "scrapped",
+   "homeport": "北方艦隊",
+   "note": "2010 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-263 Barnaul",
+   "zh": "巴爾瑙爾號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1985-05-09",
+   "launched": "1986-05-28",
+   "commissioned": "1987-12-30",
+   "decommissioned": "2011",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-322 Kashalot",
+   "zh": "抹香鯨號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1986-09-05",
+   "launched": "1987-07-18",
+   "commissioned": "1988-12-30",
+   "decommissioned": "2019-10-09",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-317 Pantera",
+   "zh": "豹號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1986-11-06",
+   "launched": "1990-05-21",
+   "commissioned": "1990-12-27",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-461 Volk",
+   "zh": "狼號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1987-11-14",
+   "launched": "1991-06-11",
+   "commissioned": "1991-12-29",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "note": "大修與現代化中",
+   "src": "A"
+  },
+  {
+   "name": "K-391 Bratsk",
+   "zh": "布拉茨克號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1988-02-23",
+   "launched": "1989-04-14",
+   "commissioned": "1989-12-29",
+   "decommissioned": "2022",
+   "status": "scrapped",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-328 Leopard",
+   "zh": "花豹號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1988-10-26",
+   "launched": "1992-06-28",
+   "commissioned": "1992-12-30",
+   "status": "trials",
+   "homeport": "北方艦隊",
+   "note": "現代化後海試中",
+   "src": "A"
+  },
+  {
+   "name": "K-154 Tigr",
+   "zh": "虎號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1989-09-10",
+   "launched": "1993-06-26",
+   "commissioned": "1993-12-29",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "note": "大修與現代化中",
+   "src": "A"
+  },
+  {
+   "name": "K-331 Magadan",
+   "zh": "馬加丹號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1989-12-28",
+   "launched": "1990-06-23",
+   "commissioned": "1990-12-23",
+   "status": "reserve",
+   "homeport": "太平洋艦隊",
+   "note": "大修與現代化中",
+   "src": "A"
+  },
+  {
+   "name": "K-157 Vepr",
+   "zh": "野豬號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1990-07-13",
+   "launched": "1994-12-10",
+   "commissioned": "1995-11-25",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1990",
+   "status": "cancelled",
+   "note": "未完工",
+   "src": "A"
+  },
+  {
+   "name": "K-419 Kuzbass",
+   "zh": "庫茲巴斯號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1991-07-28",
+   "launched": "1992-05-18",
+   "commissioned": "1992-12-31",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-335 Gepard",
+   "zh": "獵豹號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1991-09-23",
+   "launched": "1999-09-17",
+   "commissioned": "2001-12-05",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1991",
+   "status": "cancelled",
+   "note": "未完工",
+   "src": "A"
+  },
+  {
+   "name": "K-337 Kuguar",
+   "zh": "美洲獅號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1992-08-18",
+   "status": "cancelled",
+   "note": "未完工",
+   "src": "A"
+  },
+  {
+   "name": "K-333 Rys",
+   "zh": "山貓號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1993-08-31",
+   "status": "cancelled",
+   "note": "未完工",
+   "src": "A"
+  },
+  {
+   "name": "K-295 Samara",
+   "zh": "薩馬拉號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1993-11-07",
+   "launched": "1994-08-05",
+   "commissioned": "1995-07-17",
+   "status": "reserve",
+   "homeport": "太平洋艦隊",
+   "note": "大修與現代化中",
+   "src": "A"
+  },
+  {
+   "name": "K-152 Nerpa",
+   "zh": "海豹號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1993",
+   "launched": "2006-07-26",
+   "commissioned": "2009-12-28",
+   "decommissioned": "2023",
+   "status": "active",
+   "note": "曾租借印度海軍，稱查克拉號",
+   "src": "A"
+  },
+  {
+   "name": "K-519 Iribis",
+   "zh": "雪豹號",
+   "country": "RU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1994",
+   "status": "cancelled",
+   "note": "未完工",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

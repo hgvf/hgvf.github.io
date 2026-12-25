@@ -1,0 +1,291 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-36m2",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-36M2「沃耶沃達」洲際彈道飛彈（SS-18 撒旦）",
+  "en": "R-36M2 Voevoda (SS-18 Satan)"
+ },
+ "year": 1988,
+ "maker": "南方設計局（南方機械製造廠）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ],
+  "RU": [
+   "rocket"
+  ]
+ },
+ "summary": "北約代號「撒旦」，服役中最重的洲際飛彈，一枚帶 10 顆彈頭和大量誘餌。烏克蘭的工廠製造，俄羅斯還留有約 40 枚，等薩爾馬特接替。",
+ "specs": {
+  "range": {
+   "value": 16000,
+   "text": "11,000（10 彈頭）–16,000（單彈頭）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36M",
+    "俄文維基百科：Р-36М",
+    "Wikipedia：Strategic Rocket Forces"
+   ]
+  },
+  "weight_kg": {
+   "value": 211100,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 34.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 300,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 8800,
+   "note": "投擲重量",
+   "src": "R"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36M",
+    "俄文維基百科：Р-36М",
+    "Wikipedia：Strategic Rocket Forces"
+   ]
+  },
+  "unit_cost": {
+   "value": "1,118 萬盧布（R-36M2）",
+   "src": "R"
+  },
+  "basing": {
+   "value": "強化發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 1,
+   "text": "約 62 秒",
+   "note": "前一型 R-36M UTTKh 的戰備時間",
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 10,
+   "text": "10（另有單彈頭型）",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料，加彈頭投放段",
+   "src": "R"
+  },
+  "decoys": {
+   "value": "重型與輕型假彈頭、雷達干擾絲，共約 40 具",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36M",
+    "俄文維基百科：Р-36М",
+    "Wikipedia：Strategic Rocket Forces"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "16,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "10",
+   "顆",
+   "A"
+  ],
+  [
+   "重量",
+   "211",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-36M",
+   "year": 1974,
+   "note": "單顆 2,000 萬噸或 8 顆彈頭",
+   "src": "A"
+  },
+  {
+   "name": "R-36M UTTKh",
+   "year": 1979,
+   "note": "10 顆彈頭，部署 278 座",
+   "src": "A"
+  },
+  {
+   "name": "R-36M2",
+   "year": 1988,
+   "note": "現役型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從儲運筒冷發射，離井後點火；能在核爆環境下照樣升空反擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-36M",
+   "url": "https://en.wikipedia.org/wiki/R-36M"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-36М",
+   "url": "https://ru.wikipedia.org/wiki/Р-36М"
+  },
+  "G": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Strategic Rocket Forces",
+   "url": "https://en.wikipedia.org/wiki/Strategic_Rocket_Forces"
+  }
+ },
+ "aliases": [
+  "ss-18",
+  "satan",
+  "撒旦",
+  "r-36m",
+  "15a18m",
+  "rs-20",
+  "voevoda",
+  "voyevoda"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "自主式慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "RD-264",
+    "note": "第一節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "十顆分導式熱核彈頭",
+    "note": "每顆 55–75 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "單顆熱核彈頭",
+    "note": "2,000 萬噸，已停用",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36M",
+    "俄文維基百科：Р-36М",
+    "Wikipedia：Strategic Rocket Forces"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "強化發射井內的儲運發射筒",
+    "note": "冷發射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "俄羅斯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用；退役的飛彈改裝成聶伯號衛星火箭。",
+ "units": [
+  {
+   "name": "13th Red Banner Rocket Division",
+   "zh": "第 13 紅旗飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "奧倫堡州亞斯內（東巴羅夫斯基）",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "62nd Rocket Division",
+   "zh": "第 62 飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "克拉斯諾亞爾斯克邊疆區烏茹爾",
+   "status": "converting",
+   "note": "6 座發射井改裝給薩爾馬特",
+   "src": "G"
+  },
+  {
+   "name": "57th Rocket Division",
+   "zh": "第 57 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "哈薩克將吉茲托別",
+   "qty": 54,
+   "status": "disbanded",
+   "src": "A"
+  },
+  {
+   "name": "38th Rocket Division",
+   "zh": "第 38 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "哈薩克傑爾扎溫斯克",
+   "status": "disbanded",
+   "src": "A"
+  },
+  {
+   "name": "59th Rocket Division",
+   "zh": "第 59 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "車里雅賓斯克州卡爾塔雷",
+   "status": "disbanded",
+   "src": "R"
+  },
+  {
+   "name": "41st Rocket Division",
+   "zh": "第 41 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "阿爾泰邊疆區阿列伊斯克",
+   "status": "disbanded",
+   "src": "R"
+  }
+ ],
+ "units_asof": "2026-12"
+}

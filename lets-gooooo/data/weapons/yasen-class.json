@@ -1,0 +1,361 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yasen-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "亞森級核動力攻擊潛艦（885／885M 型）",
+  "en": "Yasen class (Project 885/885M)"
+ },
+ "year": 2013,
+ "maker": "北方機械製造廠",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "俄羅斯最新的攻擊核潛艦，同時具備巡弋飛彈潛艦的火力：8 具垂直發射井可裝 32 枚縞瑪瑙或 40 枚口徑。俄羅斯第一種用球形聲納的潛艦。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 8600,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 13800,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 130,
+   "text": "139.2（亞森）；130（亞森-M）",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 13,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 20,
+   "text": "20（亞森）；15（亞森-M）",
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 35,
+   "text": "35（最高）；20–28（靜音）",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 600,
+   "text": "520（工作）；600（極限）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 100,
+   "src": "B"
+  },
+  "crew": {
+   "value": 64,
+   "text": "85（亞森）；64（亞森-M）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座壓水式反應爐推動渦輪，單軸",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "美國海軍情報局評估它是中俄核潛艦裡最安靜的，但仍不如美國第一線潛艦",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 6,
+   "text": "6（計畫 12）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "「區域」作戰資訊系統整合各系統",
+   "src": "B"
+  },
+  "datalink": {
+   "value": "閃電-MTS 自動通信與海嘯衛星通信",
+   "src": "ja"
+  },
+  "unit_cost": {
+   "value": "首艦約 500 億盧布",
+   "src": "A"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "飛彈",
+   "32",
+   "枚",
+   "A"
+  ],
+  [
+   "潛速",
+   "35",
+   "節",
+   "A"
+  ],
+  [
+   "現役",
+   "6",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "885 型（亞森）",
+   "year": 2013,
+   "src": "A"
+  },
+  {
+   "name": "885M 型（亞森-M）",
+   "year": 2021,
+   "note": "縮短艦體、換新反應爐",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "一艘就能攻擊陸地、艦艇與潛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Yasen-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Yasen-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 885 «Ясень»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_885_«Ясень»"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ヤーセン型原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/ヤーセン型原子力潜水艦"
+  }
+ },
+ "aliases": [
+  "yasen",
+  "885",
+  "885m",
+  "severodvinsk",
+  "北德文斯克",
+  "亞森"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "OK-650V 反應爐（190 MW）或 OK-650KPM（200 MW，亞森-M）",
+    "note": "43,000 shp，單軸",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "MRK-50 信天翁",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-600 額爾濟斯-安芙拉",
+    "note": "球形艦艏聲納",
+    "src": "A"
+   },
+   {
+    "name": "舷側與拖曳陣列",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Rim Hat 電子支援",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×10",
+    "note": "亞森",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "Futlyar（UGST-M）重型魚雷",
+    "note": "最多 30 枚",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "最多 40 枚",
+    "src": "A"
+   },
+   {
+    "name": "P-800 縞瑪瑙反艦飛彈",
+    "note": "最多 32 枚",
+    "src": "A"
+   },
+   {
+    "name": "3M22 鋯石極音速飛彈",
+    "note": "最多 32 枚",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「區域」作戰資訊系統",
+    "src": "B"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yasen-class submarine",
+    "俄文維基百科：Подводные лодки проекта 885 «Ясень»",
+    "日文維基百科：ヤーセン型原子力潜水艦",
+    "中文維基百科：855型核潛艇",
+    "德文維基百科：Projekt 885",
+    "法文維基百科：Classe Iassen"
+   ]
+  }
+ },
+ "combat_note": "來源沒有列出實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "K-560 Severodvinsk",
+   "zh": "北德文斯克號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1993-12-21",
+   "launched": "2010-06-15",
+   "commissioned": "2014-06-17",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-561 Kazan",
+   "zh": "喀山號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2009-07-24",
+   "launched": "2017-03-31",
+   "commissioned": "2021-05-05",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-573 Novosibirsk",
+   "zh": "新西伯利亞號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2013-07-26",
+   "launched": "2019-12-25",
+   "commissioned": "2021-12-21",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-571 Krasnoyarsk",
+   "zh": "克拉斯諾亞爾斯克號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2014-07-27",
+   "launched": "2021-07-30",
+   "commissioned": "2023-12-11",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-564 Arkhangelsk",
+   "zh": "阿爾漢格爾斯克號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2015-03-19",
+   "launched": "2023-11-29",
+   "commissioned": "2024-12-27",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-572 Perm",
+   "zh": "彼爾姆號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2016-07-29",
+   "launched": "2025-03-27",
+   "commissioned": "2026-11-27",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-564 Voronezh",
+   "zh": "沃羅涅日號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2020-07-20",
+   "status": "building",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-565 Vladivostok",
+   "zh": "海參崴號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2020-07-20",
+   "status": "building",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Murmansk",
+   "zh": "莫曼斯克號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2026-06-17",
+   "status": "building",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

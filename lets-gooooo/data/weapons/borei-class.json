@@ -1,0 +1,337 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "borei-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssbn",
+ "icon": "ship",
+ "name": {
+  "zh": "北風之神級彈道飛彈潛艦（955 型）",
+  "en": "Borei class (Project 955/955A)"
+ },
+ "year": 2012,
+ "maker": "北方機械製造廠",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "俄羅斯現役最新的彈道飛彈潛艦，每艘 16 枚布拉瓦。俄羅斯第一種用泵噴推進的核潛艦，正逐步取代德爾塔級。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 14720,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 24000,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 170,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 13.5,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 15,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 29,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 400,
+   "text": "400（工作）；480（極限）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 90,
+   "src": "B"
+  },
+  "crew": {
+   "value": 107,
+   "text": "107（軍官 55）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座 OK-650V 反應爐推動 1 具渦輪，單軸泵噴",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "流線外形與泵噴；俄媒稱噪音只有鯊魚級的五分之一",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 8,
+   "text": "8（計畫 12）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 230 億盧布（2010 年，約 7.3 億美元）",
+   "src": "A"
+  },
+  "launchers": {
+   "value": "布拉瓦垂直發射筒 16 管",
+   "src": "A"
+  },
+  "integration": {
+   "value": "「區域」作戰資訊系統；聲納能同時追蹤至少 30 個目標",
+   "src": "B"
+  },
+  "datalink": {
+   "value": "水下加密戰術資料傳輸系統",
+   "src": "B"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "布拉瓦",
+   "16",
+   "枚",
+   "A"
+  ],
+  [
+   "潛航排水量",
+   "24,000",
+   "噸",
+   "A"
+  ],
+  [
+   "現役",
+   "8",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "2018 年 5 月，尤里·多爾戈魯基號一次齊射 4 枚布拉瓦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Borei-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Borei-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 955 «Борей»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_955_«Борей»"
+  }
+ },
+ "aliases": [
+  "borei",
+  "955",
+  "955a",
+  "dolgorukiy",
+  "北風之神"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "OK-650V 反應爐 ×1、蒸汽渦輪 ×1",
+    "note": "50,000 shp，泵噴",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "REPS-324「攔路桿」反魚雷系統",
+    "note": "6 具外部 533 mm 管",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×8（955A 型 6 管）",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "菲茲克-2 魚雷",
+    "src": "B"
+   },
+   {
+    "name": "RPK-6M 反潛飛彈",
+    "src": "B"
+   }
+  ],
+  "strike": [
+   {
+    "id": "bulava",
+    "note": "16 枚",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「區域」作戰資訊系統",
+    "src": "B"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "導航雷達與敵我識別雷達",
+    "note": "型號未公布",
+    "src": "B"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-600B 額爾濟斯-雙耳瓶",
+    "note": "探測距離據稱 220 km 以上",
+    "src": "B"
+   },
+   {
+    "name": "舷側陣列 ×2",
+    "src": "B"
+   },
+   {
+    "name": "拖曳陣列",
+    "src": "B"
+   },
+   {
+    "name": "避雷聲納",
+    "src": "B"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子戰系統",
+    "note": "型號未公布",
+    "src": "B"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "variants_note": "前 3 艘是 955 型，之後是改良外形的 955A 型。",
+ "combat_note": "沒有實戰使用。",
+ "ships": [
+  {
+   "name": "K-535 Yury Dolgorukiy",
+   "zh": "尤里·多爾戈魯基號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1996-11-02",
+   "launched": "2008-02-12",
+   "commissioned": "2012-12-29",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-550 Alexander Nevsky",
+   "zh": "亞歷山大·涅夫斯基號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2004-03-19",
+   "launched": "2010-12-13",
+   "commissioned": "2013-12-23",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-551 Vladimir Monomakh",
+   "zh": "弗拉基米爾·莫諾馬赫號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2006-03-19",
+   "launched": "2012-12-30",
+   "commissioned": "2014-12-19",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-549 Knyaz Vladimir",
+   "zh": "弗拉基米爾大公號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2012-07-30",
+   "launched": "2017-11-17",
+   "commissioned": "2020-06-12",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-552 Knyaz Oleg",
+   "zh": "奧列格大公號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2014-07-27",
+   "launched": "2020-07-16",
+   "commissioned": "2021-12-21",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-553 Generalissimus Suvorov",
+   "zh": "蘇沃洛夫大元帥號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2014-12-26",
+   "launched": "2021-12-25",
+   "commissioned": "2022-12-29",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-554 Imperator Aleksandr III",
+   "zh": "亞歷山大三世皇帝號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2015-12-18",
+   "launched": "2022-12-29",
+   "commissioned": "2023-12-11",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "K-555 Knyaz Pozharskiy",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "2016-12-23",
+   "launched": "2024-02-03",
+   "commissioned": "2025-07-24",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

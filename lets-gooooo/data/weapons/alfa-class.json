@@ -1,0 +1,336 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "alfa-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "阿爾法級核動力攻擊潛艦（705 型）",
+  "en": "Alfa class (Project 705)"
+ },
+ "year": 1971,
+ "maker": "海軍部船廠",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "史上最快的量產潛艦，潛航 41 節。鈦合金艦體加上液態金屬冷卻反應爐，高度自動化，全艦只要三十多名軍官。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 2300,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 3200,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 81.4,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 9.5,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 12,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 41,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 350,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 50,
+   "src": "B"
+  },
+  "crew": {
+   "value": 31,
+   "text": "31（全是軍官）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座鉛鉍冷卻反應爐推動 1 具渦輪；反應爐體積小、出力大，但靠港也要保溫，否則冷卻劑會凝固",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "鈦合金艦體與小尺寸，降低磁異常與主動聲納的偵測機會",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 7,
+   "src": "A"
+  },
+  "integration": {
+   "value": "「和弦」作戰資訊系統高度自動化，大幅減少需要的乘員",
+   "src": "B"
+  },
+  "datalink": {
+   "value": "閃電衛星通信系統",
+   "src": "A"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Alfa-class submarine",
+    "俄文維基百科：Подводные лодки проекта 705(К) «Лира»",
+    "中文維基百科：705型核潜艇",
+    "日文維基百科：アルファ型原子力潜水艦",
+    "德文維基百科：Projekt 705",
+    "法文維基百科：Classe Alfa"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "潛速",
+   "41",
+   "節",
+   "A"
+  ],
+  [
+   "乘員",
+   "31",
+   "人",
+   "A"
+  ],
+  [
+   "建造",
+   "7",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "當作攔截艦：平時在港待命，接到警報再高速衝出去。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Alfa-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Alfa-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 705(К) «Лира»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_705(К)_«Лира»"
+  }
+ },
+ "aliases": [
+  "alfa",
+  "705",
+  "lira",
+  "阿爾法"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "OK-550 或 BM-40A 鉛鉍冷卻反應爐",
+    "note": "155 MW",
+    "src": "A"
+   },
+   {
+    "name": "蒸汽渦輪",
+    "note": "40,000 shp，單軸",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×6",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "SET-65 魚雷",
+    "note": "18 枚",
+    "src": "A"
+   },
+   {
+    "id": "type-53-torpedo",
+    "note": "53-65K",
+    "src": "A"
+   },
+   {
+    "name": "VA-111 暴風雪超空泡魚雷",
+    "note": "20 枚",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "cms": [
+   {
+    "name": "「和弦」作戰控制系統",
+    "src": "A"
+   },
+   {
+    "name": "列寧格勒-705 射控系統",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "MRK-50 白楊",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "「海洋」自動聲納系統",
+    "src": "A"
+   },
+   {
+    "name": "MG-24 射線避雷聲納",
+    "src": "A"
+   },
+   {
+    "name": "葉尼塞聲納截收",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "「海灣」電子支援與干擾系統",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Alfa-class submarine",
+    "俄文維基百科：Подводные лодки проекта 705(К) «Лира»",
+    "中文維基百科：705型核潜艇",
+    "日文維基百科：アルファ型原子力潜水艦",
+    "德文維基百科：Projekt 705",
+    "法文維基百科：Classe Alfa"
+   ]
+  }
+ },
+ "variants_note": "分為 705 型與 705K 型，差在反應爐。",
+ "combat_note": "沒有實戰使用。",
+ "ships": [
+  {
+   "name": "K-64",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1968-06-02",
+   "launched": "1969-04-22",
+   "commissioned": "1971-12-31",
+   "decommissioned": "1974",
+   "status": "scrapped",
+   "note": "1974 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-123",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1967-12-22",
+   "launched": "1976-04-04",
+   "commissioned": "1977-12-12",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "1996 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-316",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1969-04-26",
+   "launched": "1974-07-25",
+   "commissioned": "1978-09-30",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "note": "1990 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-432",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1967-11-12",
+   "launched": "1977-11-03",
+   "commissioned": "1978-12-31",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "note": "1990 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-373",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1972-06-26",
+   "launched": "1978-04-19",
+   "commissioned": "1979-12-29",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "note": "1990 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-493",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-01-21",
+   "launched": "1980-09-21",
+   "commissioned": "1981-09-30",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "note": "1990 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "K-463",
+   "country": "SU",
+   "builder": "海軍部船廠（聖彼得堡）",
+   "laid_down": "1975-06-26",
+   "launched": "1981-03-30",
+   "commissioned": "1981-12-30",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "note": "1990 年拆解",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

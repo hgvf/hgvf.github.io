@@ -1,0 +1,226 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bulava",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "RSM-56「布拉瓦」潛射彈道飛彈",
+  "en": "RSM-56 Bulava (SS-N-32)"
+ },
+ "year": 2018,
+ "maker": "莫斯科熱力工程研究所",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "北風之神級的主武器，由設計白楊-M 的同一個單位研發。早期試射近半失敗，讓第一艘潛艦等了好幾年；現在是俄羅斯海基核武的主力。",
+ "specs": {
+  "range": {
+   "value": 9300,
+   "text": "8,300–9,300",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RSM-56 Bulava",
+    "俄文維基百科：Булава (ракета)",
+    "中文維基百科：R-30潛射彈道飛彈",
+    "日文維基百科：R-30 (ミサイル)",
+    "德文維基百科：Bulawa (Rakete)",
+    "法文維基百科：R-30 Boulava"
+   ]
+  },
+  "weight_kg": {
+   "value": 36800,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 12.1,
+   "text": "11.5（不含彈頭）；12.1（發射筒）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 200,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1150,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 350,
+   "text": "120–350",
+   "src": "R"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RSM-56 Bulava",
+    "俄文維基百科：Булава (ракета)",
+    "中文維基百科：R-30潛射彈道飛彈",
+    "日文維基百科：R-30 (ミサイル)",
+    "德文維基百科：Bulawa (Rakete)",
+    "法文維基百科：R-30 Boulava"
+   ]
+  },
+  "unit_cost": {
+   "value": "3,220 萬美元（2012 年）",
+   "src": "A"
+  },
+  "basing": {
+   "value": "潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RSM-56 Bulava",
+    "俄文維基百科：Булава (ракета)",
+    "中文維基百科：R-30潛射彈道飛彈",
+    "日文維基百科：R-30 (ミサイル)",
+    "德文維基百科：Bulawa (Rakete)",
+    "法文維基百科：R-30 Boulava"
+   ]
+  },
+  "warhead_count": {
+   "value": 6,
+   "text": "6；俄文條目列 6–10",
+   "src": "A"
+  },
+  "stages": {
+   "value": "前兩節固體燃料、第三節液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RSM-56 Bulava",
+    "俄文維基百科：Булава (ракета)",
+    "中文維基百科：R-30潛射彈道飛彈",
+    "日文維基百科：R-30 (ミサイル)",
+    "德文維基百科：Bulawa (Rakete)",
+    "法文維基百科：R-30 Boulava"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RSM-56 Bulava",
+    "俄文維基百科：Булава (ракета)",
+    "中文維基百科：R-30潛射彈道飛彈",
+    "日文維基百科：R-30 (ミサイル)",
+    "德文維基百科：Bulawa (Rakete)",
+    "法文維基百科：R-30 Boulava"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "9,300",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "6",
+   "顆",
+   "A"
+  ],
+  [
+   "試射",
+   "32／39",
+   "成功",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "可以在移動中、水下傾斜發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RSM-56 Bulava",
+   "url": "https://en.wikipedia.org/wiki/RSM-56_Bulava"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Булава (ракета)",
+   "url": "https://ru.wikipedia.org/wiki/Булава_(ракета)"
+  }
+ },
+ "aliases": [
+  "bulava",
+  "rsm-56",
+  "ss-n-32",
+  "ss-nx-30",
+  "3m30",
+  "布拉瓦",
+  "圓錘"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引，可能加天文與格洛納斯修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節火箭",
+    "note": "前兩節固體，第三節液體以便投放彈頭時機動",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "六顆分導式熱核彈頭",
+    "note": "每顆 15 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RSM-56 Bulava",
+    "俄文維基百科：Булава (ракета)",
+    "中文維基百科：R-30潛射彈道飛彈",
+    "日文維基百科：R-30 (ミサイル)",
+    "德文維基百科：Bulawa (Rakete)",
+    "法文維基百科：R-30 Boulava"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有公開的改型。",
+ "combat_note": "沒有實戰使用；2018 年 5 月一次齊射 4 枚。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見北風之神級名冊。",
+ "suppliers": [
+  [
+   "量產",
+   "沃特金斯克機械製造廠",
+   "A"
+  ]
+ ]
+}

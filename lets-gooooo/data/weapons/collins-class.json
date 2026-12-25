@@ -1,0 +1,332 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "collins-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssk",
+ "icon": "ship",
+ "name": {
+  "zh": "柯林斯級柴電潛艦",
+  "en": "Collins class"
+ },
+ "year": 1996,
+ "maker": "澳洲潛艦公司",
+ "countries": [
+  "AU"
+ ],
+ "branches": {
+  "AU": [
+   "navy"
+  ]
+ },
+ "summary": "澳洲自己建造的第一級潛艦，瑞典考庫姆設計，6 艘。早期毛病多、挨了不少罵，後來在多次演習中「擊沉」美國航艦與核潛艦。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 3100,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 3407,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 77.42,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 7.8,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 10,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 20,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 180,
+   "text": "180 以上（實際數字保密）",
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 11500,
+   "text": "11,500（水面 10 節）；9,000（潛望鏡深度）",
+   "src": "A"
+  },
+  "submerged_range_nm": {
+   "value": 480,
+   "text": "480（4 節）",
+   "src": "A"
+  },
+  "submerged_days": {
+   "value": 5,
+   "text": "5（以 4 節航行 480 浬換算）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 70,
+   "src": "A"
+  },
+  "crew": {
+   "value": 58,
+   "text": "58（原編制 42）",
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "3 部柴油機發電，1 部直流電動機推動 7 葉螺旋槳",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "直徑 4.22 公尺的七葉大側斜螺旋槳",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "integration": {
+   "value": "由雷神 CCS Mk 2 改成的 AN/BYG-1 作戰系統整合",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "Link 11（只接收）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "整個計畫約 60 億澳元",
+   "src": "de"
+  },
+  "battery": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Collins-class submarine",
+    "德文維基百科：Collins-Klasse",
+    "俄文維基百科：Подводные лодки типа «Коллинз»",
+    "中文維基百科：柯林斯級潛艇",
+    "日文維基百科：コリンズ級潜水艦",
+    "法文維基百科：Classe Collins"
+   ]
+  },
+  "recharge": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Collins-class submarine",
+    "德文維基百科：Collins-Klasse",
+    "俄文維基百科：Подводные лодки типа «Коллинз»",
+    "中文維基百科：柯林斯級潛艇",
+    "日文維基百科：コリンズ級潜水艦",
+    "法文維基百科：Classe Collins"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "武器",
+   "22",
+   "枚",
+   "A"
+  ],
+  [
+   "航程",
+   "11,500",
+   "浬",
+   "A"
+  ],
+  [
+   "現役",
+   "6",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "遠程情報、監視與反艦；演習中多次突破美國航艦戰鬥群的防線。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Collins-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Collins-class_submarine"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Collins-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Collins-Klasse"
+  }
+ },
+ "aliases": [
+  "collins",
+  "柯林斯"
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "AN/BYG-1（改良 CCS Mk 2）",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Hedemora HV V18b/15Ub 柴油機 ×3",
+    "src": "A"
+   },
+   {
+    "name": "Jeumont-Schneider 直流電動機",
+    "note": "7,200 匹馬力",
+    "src": "A"
+   },
+   {
+    "name": "可伸縮緊急推進器",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Kelvin Hughes 1007",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Thomson Sintra Scylla 艦艏與分布陣列",
+    "src": "A"
+   },
+   {
+    "name": "SHORT-TAS 拖曳陣列",
+    "src": "A"
+   },
+   {
+    "name": "Thales 截收陣列",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Condor CS-5600",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "SSE 誘餌 ×2",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×6",
+    "note": "艦艏，武器共 22 枚",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "note": "Mod 7 CBASS",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "UGM-84C",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "variants_note": "6 艘設計相同，後續艦的作戰系統逐步換新。",
+ "combat_note": "來源沒有列出實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "HMAS Collins",
+   "zh": "柯林斯號",
+   "pennant": "S73",
+   "country": "AU",
+   "builder": "澳洲潛艦公司（阿德雷德）",
+   "laid_down": "1990-02-14",
+   "launched": "1993-08-28",
+   "commissioned": "1996-07-15",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "HMAS Farncomb",
+   "zh": "法恩科姆號",
+   "pennant": "S74",
+   "country": "AU",
+   "builder": "澳洲潛艦公司（阿德雷德）",
+   "laid_down": "1991-03-01",
+   "launched": "1995-12-15",
+   "commissioned": "1997-12-15",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "HMAS Waller",
+   "zh": "沃勒號",
+   "pennant": "S75",
+   "country": "AU",
+   "builder": "澳洲潛艦公司（阿德雷德）",
+   "laid_down": "1992-03-19",
+   "launched": "1997-03-14",
+   "commissioned": "1999-04-30",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "HMAS Dechaineux",
+   "zh": "德香努號",
+   "pennant": "S76",
+   "country": "AU",
+   "builder": "澳洲潛艦公司（阿德雷德）",
+   "laid_down": "1993-03-04",
+   "launched": "1998-03-12",
+   "commissioned": "2000-07-21",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "HMAS Sheean",
+   "zh": "希恩號",
+   "pennant": "S77",
+   "country": "AU",
+   "builder": "澳洲潛艦公司（阿德雷德）",
+   "laid_down": "1994-02-17",
+   "launched": "1999-05-01",
+   "commissioned": "2000-08-25",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "HMAS Rankin",
+   "zh": "藍欽號",
+   "pennant": "S78",
+   "country": "AU",
+   "builder": "澳洲潛艦公司（阿德雷德）",
+   "laid_down": "1995-05-12",
+   "launched": "2001-11-26",
+   "commissioned": "2003-03-18",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

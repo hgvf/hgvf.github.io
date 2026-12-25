@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kit
 from PIL import Image, ImageDraw
 from land_air import MODELS
-for m in ('ships', 'gear', 'modern', 'strike'):
+for m in ('ships', 'gear', 'modern', 'strike', 'strategic', 'subs'):
     try: MODELS.update(__import__(m).MODELS)
     except ModuleNotFoundError: pass
 ART = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'art')

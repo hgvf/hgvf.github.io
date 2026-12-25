@@ -1,0 +1,204 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-21",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-21 潛射彈道飛彈（SS-N-5）",
+  "en": "R-21 (SS-N-5 Sark/Serb)"
+ },
+ "year": 1963,
+ "maker": "馬克耶夫設計局（SKB-385）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第一種能在水下發射的核飛彈，射程是前一代的兩倍。先前的潛射飛彈都要潛艦浮出水面才能打。",
+ "specs": {
+  "range": {
+   "value": 1650,
+   "text": "1,300–1,650",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 10,
+   "text": "約 3,439 m/s（約 10 馬赫）",
+   "note": "發動機關閉時；馬赫數為換算",
+   "src": "R"
+  },
+  "weight_kg": {
+   "value": 16600,
+   "src": "R"
+  },
+  "length_m": {
+   "value": 12.9,
+   "src": "R"
+  },
+  "diameter_cm": {
+   "value": 140,
+   "text": "120–140",
+   "src": "R"
+  },
+  "warhead_kg": {
+   "value": 1200,
+   "src": "R"
+  },
+  "accuracy_cep_m": {
+   "value": 2800,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-21 (missile)",
+    "俄文維基百科：Р-21",
+    "日文維基百科：R-21 (ミサイル)",
+    "德文維基百科：R-21 (Rakete)",
+    "法文維基百科：R-21 (missile)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-21 (missile)",
+    "俄文維基百科：Р-21",
+    "日文維基百科：R-21 (ミサイル)",
+    "德文維基百科：R-21 (Rakete)",
+    "法文維基百科：R-21 (missile)"
+   ]
+  },
+  "basing": {
+   "value": "潛艦，水下約 40–60 公尺發射",
+   "src": "R"
+  },
+  "prep_time_min": {
+   "value": 30,
+   "text": "第一枚約 30；三枚打完不超過 10",
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "1 節液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-21 (missile)",
+    "俄文維基百科：Р-21",
+    "日文維基百科：R-21 (ミサイル)",
+    "德文維基百科：R-21 (Rakete)",
+    "法文維基百科：R-21 (missile)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-21 (missile)",
+    "俄文維基百科：Р-21",
+    "日文維基百科：R-21 (ミサイル)",
+    "德文維基百科：R-21 (Rakete)",
+    "法文維基百科：R-21 (missile)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1,650",
+   "km",
+   "A"
+  ],
+  [
+   "CEP",
+   "2.8",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭當量",
+   "0.8–1",
+   "百萬噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "先把發射筒灌水、開蓋，飛彈在水下直接點火衝出筒外。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-21 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-21_(missile)"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-21",
+   "url": "https://ru.wikipedia.org/wiki/Р-21"
+  }
+ },
+ "aliases": [
+  "ss-n-5",
+  "sark",
+  "serb",
+  "4k55"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "S5.3 液體火箭發動機",
+    "src": "R"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "80–100 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-21 (missile)",
+    "俄文維基百科：Р-21",
+    "日文維基百科：R-21 (ミサイル)",
+    "德文維基百科：R-21 (Rakete)",
+    "法文維基百科：R-21 (missile)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "帆罩內的垂直發射筒",
+    "note": "每艘 3 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "後期改良型射程加長到約 1,650 km，編號不變。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見各級潛艦的名冊。"
+}

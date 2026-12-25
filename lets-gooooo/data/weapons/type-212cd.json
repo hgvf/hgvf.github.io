@@ -1,0 +1,383 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-212cd",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssp",
+ "icon": "ship",
+ "name": {
+  "zh": "212CD 型 AIP 潛艦",
+  "en": "Type 212CD"
+ },
+ "maker": "TKMS",
+ "countries": [
+  "DE",
+  "NO"
+ ],
+ "branches": {
+  "DE": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ]
+ },
+ "summary": "德國與挪威合買的下一代潛艦，由 212A 型放大近一倍。艦體截面做成菱形，把對方主動聲納的回波往別處反射。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 2500,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 2800,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 73,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 20,
+   "text": "20 以上",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 41,
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電加燃料電池 AIP",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "菱形艦體截面，降低主動聲納回波",
+   "src": "A"
+  },
+  "aip": {
+   "value": "氫燃料電池",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 0,
+   "text": "0（德、挪各訂 6 艘）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "ORCCA 作戰系統整合感測器與武器",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "6 艘合約約 55 億歐元",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "submerged_range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "how_it_works": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "battery": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  },
+  "recharge": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 212CD submarine",
+    "德文維基百科：Klasse 212 CD"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "訂購",
+   "12",
+   "艘",
+   "A"
+  ],
+  [
+   "自持力",
+   "41",
+   "天",
+   "A"
+  ],
+  [
+   "潛航排水量",
+   "2,800",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "將接替挪威的烏拉級，並擴充德國的 212A 型。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 212CD submarine",
+   "url": "https://en.wikipedia.org/wiki/Type_212CD_submarine"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Klasse 212 CD",
+   "url": "https://de.wikipedia.org/wiki/Klasse_212_CD"
+  }
+ },
+ "aliases": [
+  "type-212cd",
+  "common-design",
+  "212cd"
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "ORCCA",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MTU 4000 系列柴油機 ×2",
+    "src": "A"
+   },
+   {
+    "name": "燃料電池 AIP",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Kongsberg SA9510S Mk II 避雷與導航聲納",
+    "src": "A"
+   },
+   {
+    "name": "EM2040 Mil 與 EA640 測深儀",
+    "src": "A"
+   },
+   {
+    "name": "作戰聲納",
+    "note": "尚未公布",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Indra 數位電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "海蜘蛛反魚雷魚雷",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×6",
+    "note": "武器共 14 件",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "CHWT（DM2A5）重型魚雷",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "IDAS 防空飛彈",
+    "src": "A"
+   },
+   {
+    "id": "nsm",
+    "note": "潛射型，評估中",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "光電桅杆內建雷達",
+    "src": "de"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "year_text": {
+  "text": "2029 年（預計）",
+  "src": "A"
+ },
+ "variants_note": "德挪採同一設計。",
+ "combat_note": "還沒有服役。",
+ "ships_note": "加拿大也打算採購，數量 8 到 12 艘，來源還沒有逐艦資料。",
+ "ships": [
+  {
+   "name": "未命名",
+   "pennant": "S187",
+   "country": "DE",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "building",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "pennant": "S188",
+   "country": "DE",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "pennant": "S189",
+   "country": "DE",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "pennant": "S190",
+   "country": "DE",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "pennant": "S191",
+   "country": "DE",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "pennant": "S192",
+   "country": "DE",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "NO",
+   "builder": "TKMS（基爾與維斯馬）",
+   "laid_down": "2023-09-12",
+   "status": "building",
+   "note": "挪威第 1 艘",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "NO",
+   "builder": "TKMS（基爾與維斯馬）",
+   "laid_down": "2024",
+   "status": "building",
+   "note": "挪威第 2 艘",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "NO",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "note": "挪威第 3 艘",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "NO",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "note": "挪威第 4 艘",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "NO",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "note": "挪威第 5 艘",
+   "src": "A"
+  },
+  {
+   "name": "未命名",
+   "country": "NO",
+   "builder": "TKMS（基爾與維斯馬）",
+   "status": "ordered",
+   "note": "挪威第 6 艘",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

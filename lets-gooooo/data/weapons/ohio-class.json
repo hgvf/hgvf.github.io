@@ -8,8 +8,8 @@
  "role": "ssgn",
  "icon": "ship",
  "name": {
-  "zh": "俄亥俄級核動力潛艦",
-  "en": "Ohio class"
+  "zh": "俄亥俄級巡弋飛彈潛艦",
+  "en": "Ohio class (SSGN)"
  },
  "year": 1981,
  "maker": "美國通用動力電船",
@@ -21,7 +21,7 @@
    "navy"
   ]
  },
- "summary": "美國海軍最大的潛艦，18 艘裡有 4 艘從彈道飛彈潛艦改成巡弋飛彈潛艦，一艘就能帶 154 枚戰斧。2025 年「午夜之錘」中，一艘美國潛艦朝伊斯法罕射了超過 24 枚戰斧。",
+ "summary": "美國海軍最大的潛艦，由 4 艘彈道飛彈潛艦改裝成巡弋飛彈潛艦，一艘就能帶 154 枚戰斧。2025 年「午夜之錘」中，一艘美國潛艦朝伊斯法罕射了超過 24 枚戰斧。",
  "specs": {
   "displacement_surf_t": {
    "value": 16764,
@@ -67,7 +67,7 @@
   "endurance_days": {
    "value": 70,
    "text": "70–90",
-   "note": "單次嚇阻巡邏；核動力，受限於糧食",
+   "note": "改裝前彈道飛彈型的單次巡邏天數；核動力，受限於糧食",
    "src": "A"
   },
   "crew": {
@@ -121,19 +121,20 @@
    "src": "A"
   },
   "armament": {
-   "value": "Mk 48 魚雷；戰斧 154 枚（SSGN）或三叉戟 II（SSBN）",
+   "value": "Mk 48 魚雷；戰斧 154 枚",
    "src": "A"
   },
   "built_count": {
-   "value": 18,
-   "src": "A"
+   "value": 4,
+   "src": "A",
+   "text": "4（由 18 艘彈道飛彈型改裝）"
   },
   "unit_cost": {
    "value": "約 20 億美元（1990 年代末）",
    "src": "A"
   },
   "launchers": {
-   "value": "SSGN：22 管，各裝 7 枚戰斧（共 154）；SSBN：三叉戟 II 最多 20 枚",
+   "value": "22 管，各裝 7 枚戰斧（共 154 枚）",
    "src": "A"
   }
  },
@@ -152,8 +153,8 @@
    "A"
   ],
   [
-   "艘數",
-   "18",
+   "改裝",
+   "4",
    "艘",
    "A"
   ]
@@ -185,9 +186,13 @@
    "zh": "俄亥俄號",
    "pennant": "SSGN-726",
    "country": "US",
-   "builder": "電船",
+   "builder": "通用動力電船",
+   "laid_down": "1976-04-10",
+   "launched": "1979-04-07",
+   "commissioned": "1981-11-11",
    "status": "active",
-   "note": "1981 年 11 月 11 日成軍；巡弋飛彈型",
+   "homeport": "基沙普海軍基地",
+   "note": "1981 年 11 月 11 日成軍",
    "src": "A"
   },
   {
@@ -195,9 +200,12 @@
    "zh": "密西根號",
    "pennant": "SSGN-727",
    "country": "US",
-   "builder": "電船",
+   "builder": "通用動力電船",
+   "laid_down": "1977-04-04",
+   "launched": "1980-04-26",
+   "commissioned": "1982-09-11",
    "status": "active",
-   "note": "巡弋飛彈型",
+   "homeport": "基沙普海軍基地",
    "src": "A"
   },
   {
@@ -205,9 +213,12 @@
    "zh": "佛羅里達號",
    "pennant": "SSGN-728",
    "country": "US",
-   "builder": "電船",
+   "builder": "通用動力電船",
+   "laid_down": "1976-07-04",
+   "launched": "1981-11-14",
+   "commissioned": "1983-06-18",
    "status": "active",
-   "note": "巡弋飛彈型",
+   "homeport": "國王灣基地",
    "src": "A"
   },
   {
@@ -215,19 +226,21 @@
    "zh": "喬治亞號",
    "pennant": "SSGN-729",
    "country": "US",
-   "builder": "電船",
-   "status": "active",
-   "note": "巡弋飛彈型",
+   "builder": "通用動力電船",
+   "laid_down": "1979-04-07",
+   "launched": "1982-11-06",
+   "commissioned": "1984-02-11",
+   "decommissioned": "2026-07-31",
+   "status": "decommissioned",
+   "homeport": "國王灣基地",
    "src": "A"
   }
  ],
  "ships_asof": "2026-12",
- "ships_note": "只列出 4 艘巡弋飛彈型；另外 14 艘為彈道飛彈型。",
  "aliases": [
   "ohio",
   "ssgn",
-  "俄亥俄",
-  "trident"
+  "俄亥俄"
  ],
  "sources": {
   "A": {
@@ -260,10 +273,6 @@
   "cms": [
    {
     "name": "Mk 118 魚雷射控系統",
-    "src": "A"
-   },
-   {
-    "name": "Mk 98 飛彈射控系統",
     "src": "A"
    }
   ],
@@ -323,11 +332,6 @@
     "id": "tomahawk",
     "note": "SSGN 22 管，最多 154 枚",
     "src": "A"
-   },
-   {
-    "name": "三叉戟 II D5 潛射彈道飛彈",
-    "note": "SSBN，最多 20 枚",
-    "src": "A"
    }
   ],
   "gun": {
@@ -351,5 +355,6 @@
     "src": "A"
    }
   ]
- }
+ },
+ "ships_note": "這裡列 4 艘巡弋飛彈型；14 艘彈道飛彈型見「俄亥俄級彈道飛彈潛艦」。"
 }

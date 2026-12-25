@@ -1,0 +1,316 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "suffren-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "絮弗倫級核動力攻擊潛艦（梭魚級）",
+  "en": "Suffren class (Barracuda)"
+ },
+ "year": 2020,
+ "maker": "Naval Group",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "法國接替紅寶石級的新攻擊核潛艦，計畫 6 艘。能從魚雷管發射射程一千公里以上的 MdCN 巡弋飛彈，法國潛艦第一次有對陸遠程打擊力。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 4765,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 5300,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 99.5,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 8.8,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 14,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 25,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 350,
+   "text": "350 以上",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 70,
+   "text": "約 70（可增加糧食延長）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 60,
+   "text": "60（軍官 12、士官 48）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "核反應爐帶動 2 組渦輪發電機，電動機驅動泵噴",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "泵噴推進",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "text": "4（計畫 6）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "SYCOBS 戰鬥管理系統整合感測器與武器",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "Link 11、Link 16、Link 22",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "量產單價約 10 億歐元，計畫總額 91 億歐元",
+   "src": "fr"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "武器架",
+   "20",
+   "個",
+   "A"
+  ],
+  [
+   "計畫",
+   "6",
+   "艘",
+   "A"
+  ],
+  [
+   "潛航排水量",
+   "5,300",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "可攻擊內陸目標、反潛與支援特戰。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Suffren-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Suffren-class_submarine"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Suffren (sous-marin)",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Suffren_(sous-marin)"
+  }
+ },
+ "aliases": [
+  "suffren",
+  "barracuda",
+  "梭魚",
+  "絮弗倫"
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "Naval Group SYCOBS",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "核反應爐 ×1（150 MW）、渦輪發電機 ×2",
+    "note": "各 10 MW，泵噴",
+    "src": "A"
+   },
+   {
+    "name": "SEMT Pielstick 緊急柴油發電機 ×2",
+    "note": "各 480 kW",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Sentinel-U",
+    "note": "裝在 Series 10 桅杆",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Thales UMS-3000 艦體與舷側陣列",
+    "src": "A"
+   },
+   {
+    "name": "Thales ETBF DSUV 62C 拖曳陣列",
+    "src": "A"
+   },
+   {
+    "name": "Thales SEACLEAR 避雷聲納",
+    "src": "A"
+   },
+   {
+    "name": "Thales VELOX-M8 截收聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "NEMESIS 反制系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "CANTO-S 誘餌",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "note": "武器架 20 個",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "F21 阿蒂米斯重型魚雷",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "MdCN 對陸巡弋飛彈",
+    "note": "射程 1,000 km 以上",
+    "src": "A"
+   },
+   {
+    "id": "exocet",
+    "note": "SM39 Mod 2 潛射型",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "variants_note": "6 艘設計相同。",
+ "combat_note": "來源沒有列出實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "Suffren",
+   "zh": "絮弗倫號",
+   "pennant": "S635",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "2007-12-19",
+   "launched": "2019-07-12",
+   "commissioned": "2020-11-06",
+   "status": "active",
+   "homeport": "土倫",
+   "src": "A"
+  },
+  {
+   "name": "Duguay-Trouin",
+   "zh": "迪蓋-特魯安號",
+   "pennant": "S636",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "2009-06",
+   "launched": "2022-09-09",
+   "commissioned": "2023-07-28",
+   "status": "active",
+   "homeport": "土倫",
+   "src": "A"
+  },
+  {
+   "name": "Tourville",
+   "zh": "圖爾維爾號",
+   "pennant": "S637",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "2011-06",
+   "launched": "2023",
+   "commissioned": "2024-11-16",
+   "status": "active",
+   "homeport": "土倫",
+   "src": "A"
+  },
+  {
+   "name": "De Grasse",
+   "zh": "德格拉斯號",
+   "pennant": "S638",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "2014",
+   "launched": "2025",
+   "commissioned": "2026-11-20",
+   "status": "active",
+   "homeport": "土倫",
+   "src": "A"
+  },
+  {
+   "name": "Rubis",
+   "zh": "紅寶石號",
+   "pennant": "S639",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "2019",
+   "launched": "2026",
+   "status": "trials",
+   "homeport": "土倫",
+   "src": "A"
+  },
+  {
+   "name": "Casabianca",
+   "zh": "卡薩畢昂卡號",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "2020",
+   "status": "building",
+   "homeport": "土倫",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

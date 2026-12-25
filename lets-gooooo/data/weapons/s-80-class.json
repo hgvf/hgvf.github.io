@@ -1,0 +1,328 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-80-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssp",
+ "icon": "ship",
+ "name": {
+  "zh": "S-80 改型潛艦（以撒·佩拉爾級）",
+  "en": "S-80 Plus class (Isaac Peral class)"
+ },
+ "year": 2023,
+ "maker": "納凡蒂亞",
+ "countries": [
+  "ES"
+ ],
+ "branches": {
+  "ES": [
+   "navy"
+  ]
+ },
+ "summary": "西班牙第一次自己設計的潛艦。建造中算錯重量、浮不起來，只好請美國電船幫忙、把艦體加長。AIP 用生質乙醇製氫，要到第三艘才裝上。",
+ "specs": {
+  "displacement_sub_t": {
+   "value": 2965,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 81.05,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 11.68,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 12,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 19,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 460,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 4320,
+   "text": "約 4,320（8,000 km）",
+   "src": "A"
+  },
+  "submerged_days": {
+   "value": 30,
+   "text": "30–55 天（潛航自持力）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 32,
+   "text": "32，另可載 8 名特戰人員",
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電加乙醇重組燃料電池 AIP",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "3 部柴油機發電；AIP 把生質乙醇重組成氫，再由燃料電池發電",
+   "src": "A"
+  },
+  "aip": {
+   "value": "生質乙醇重組、燃料電池 300 kW；從 S-83 起裝設，前兩艘之後補裝",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 2,
+   "text": "2（計畫 6）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "納凡蒂亞 ICSC 整合作戰系統核心",
+   "src": "A"
+  },
+  "submerged_range_nm": {
+   "value": 4224,
+   "text": "約 4,224（以 4 節潛航 44 天換算）",
+   "src": "de"
+  },
+  "quieting": {
+   "value": "柴油機以撓性聯軸器與減振座安裝，另有自身噪音監測系統",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "Link 11、Link 22",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "4 艘約 40 億歐元",
+   "src": "fr"
+  },
+  "displacement_surf_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-80 Plus-class submarine",
+    "德文維基百科：Isaac-Peral-Klasse",
+    "法文維基百科：Classe S-80",
+    "日文維基百科：S-80型潜水艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-80 Plus-class submarine",
+    "德文維基百科：Isaac-Peral-Klasse",
+    "法文維基百科：Classe S-80",
+    "日文維基百科：S-80型潜水艦"
+   ]
+  },
+  "battery": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-80 Plus-class submarine",
+    "德文維基百科：Isaac-Peral-Klasse",
+    "法文維基百科：Classe S-80",
+    "日文維基百科：S-80型潜水艦"
+   ]
+  },
+  "recharge": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-80 Plus-class submarine",
+    "德文維基百科：Isaac-Peral-Klasse",
+    "法文維基百科：Classe S-80",
+    "日文維基百科：S-80型潜水艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "潛航自持",
+   "30–55",
+   "天",
+   "A"
+  ],
+  [
+   "潛深",
+   "460",
+   "m",
+   "A"
+  ],
+  [
+   "計畫",
+   "6",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "接替阿戈斯塔級，負責地中海與大西洋巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：S-80 Plus-class submarine",
+   "url": "https://en.wikipedia.org/wiki/S-80_Plus-class_submarine"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Isaac-Peral-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Isaac-Peral-Klasse"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe S-80",
+   "url": "https://fr.wikipedia.org/wiki/Classe_S-80"
+  }
+ },
+ "aliases": [
+  "s-80",
+  "isaac-peral",
+  "佩拉爾"
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "ICSC",
+    "note": "含洛克希德·馬丁 SUBICS",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MTU 16V 396 SE-85L 柴油機 ×3",
+    "note": "各 1,200 kW",
+    "src": "A"
+   },
+   {
+    "name": "電動機",
+    "note": "3,500 kW",
+    "src": "A"
+   },
+   {
+    "name": "燃料電池",
+    "note": "300 kW",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "圓柱艦艏陣列",
+    "src": "A"
+   },
+   {
+    "name": "舷側陣列 ×2",
+    "src": "A"
+   },
+   {
+    "name": "SAES Solarsub 拖曳陣列",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Indra Pegaso",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×6",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "DM2A4 重型魚雷",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "nsm",
+    "note": "潛射型，評估中",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Aries-S",
+    "src": "fr"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-80 Plus-class submarine",
+    "德文維基百科：Isaac-Peral-Klasse",
+    "法文維基百科：Classe S-80",
+    "日文維基百科：S-80型潜水艦"
+   ]
+  }
+ },
+ "variants_note": "重新設計後稱 S-80 改型，比原設計加長。",
+ "combat_note": "沒有實戰使用。",
+ "ships_note": "第二批 S-85、S-86 還在規劃，不列入。",
+ "ships": [
+  {
+   "name": "Isaac Peral",
+   "zh": "伊薩克·佩拉爾號",
+   "pennant": "S-81",
+   "country": "ES",
+   "builder": "納凡蒂亞（卡塔赫納）",
+   "laid_down": "2007-12-13",
+   "launched": "2021-05-07",
+   "commissioned": "2023-11-30",
+   "status": "active",
+   "homeport": "卡塔赫納",
+   "src": "A"
+  },
+  {
+   "name": "Narciso Monturiol",
+   "zh": "納西索·蒙圖里奧爾號",
+   "pennant": "S-82",
+   "country": "ES",
+   "builder": "納凡蒂亞（卡塔赫納）",
+   "laid_down": "2009-02-19",
+   "launched": "2025-10-03",
+   "status": "trials",
+   "homeport": "卡塔赫納",
+   "src": "A"
+  },
+  {
+   "name": "Cosme García",
+   "zh": "科斯梅·賈西亞號",
+   "pennant": "S-83",
+   "country": "ES",
+   "builder": "納凡蒂亞（卡塔赫納）",
+   "laid_down": "2010-01-21",
+   "status": "building",
+   "homeport": "卡塔赫納",
+   "src": "A"
+  },
+  {
+   "name": "Mateo García de los Reyes",
+   "zh": "馬特奧·賈西亞號",
+   "pennant": "S-84",
+   "country": "ES",
+   "builder": "納凡蒂亞（卡塔赫納）",
+   "laid_down": "2011",
+   "status": "building",
+   "homeport": "卡塔赫納",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

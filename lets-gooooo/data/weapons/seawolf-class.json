@@ -1,0 +1,291 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "seawolf-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "海狼級核動力攻擊潛艦",
+  "en": "Seawolf class"
+ },
+ "year": 1997,
+ "maker": "通用動力電船",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "冷戰末期為壓過蘇聯最新潛艦而設計的攻擊潛艦，又快又安靜、帶 50 枚武器。每艘約 30 億美元，冷戰結束後只造 3 艘。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 8600,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 9138,
+   "text": "9,138；吉米·卡特號滿載 12,139",
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 107.6,
+   "text": "107.6（353 呎）；吉米·卡特號 138（452.8 呎）",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 12.2,
+   "text": "12.2（40 呎）",
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 35,
+   "text": "35（最高）；20（靜音）",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 488,
+   "text": "488（1,600 呎）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 140,
+   "text": "140（軍官 14、士兵 126）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座 S6W 反應爐推動泵噴推進器",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "低噪音泵噴；靜音航速可達 20 節，比洛杉磯級安靜得多",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 30 億美元（吉米·卡特號 35 億）",
+   "src": "A"
+  },
+  "integration": {
+   "value": "AN/BSY-2 戰鬥系統整合球形、寬孔徑與拖曳聲納",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "衛星通信天線，並有極低頻天線可在深海接收短電文",
+   "src": "de"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Seawolf-class submarine",
+    "德文維基百科：Seawolf-Klasse",
+    "日文維基百科：シーウルフ級原子力潜水艦",
+    "俄文維基百科：Подводные лодки типа «Сивулф»",
+    "中文維基百科：海狼級核動力攻擊潛艦",
+    "法文維基百科：Classe Seawolf"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Seawolf-class submarine",
+    "德文維基百科：Seawolf-Klasse",
+    "日文維基百科：シーウルフ級原子力潜水艦",
+    "俄文維基百科：Подводные лодки типа «Сивулф»",
+    "中文維基百科：海狼級核動力攻擊潛艦",
+    "法文維基百科：Classe Seawolf"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "武器",
+   "50",
+   "枚",
+   "A"
+  ],
+  [
+   "潛速",
+   "35",
+   "節",
+   "A"
+  ],
+  [
+   "建造",
+   "3",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "吉米·卡特號為特種任務改裝。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Seawolf-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Seawolf-class_submarine"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Seawolf-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Seawolf-Klasse"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：シーウルフ級原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/シーウルフ級原子力潜水艦"
+  }
+ },
+ "aliases": [
+  "seawolf",
+  "ssn-21",
+  "ssn-23",
+  "海狼",
+  "吉米卡特"
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "AN/BSY-2（ARCI 改良型）",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "S6W 反應爐",
+    "note": "45,000 匹馬力，泵噴",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "大型球形陣列",
+    "src": "A"
+   },
+   {
+    "name": "寬孔徑陣列",
+    "src": "A"
+   },
+   {
+    "name": "拖曳陣列",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "660 mm 魚雷管 ×8",
+    "note": "可套襯管發射 533 mm 武器",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "tomahawk",
+    "note": "與魚雷共 50 枚",
+    "src": "A"
+   },
+   {
+    "id": "harpoon",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "BPS-16",
+    "src": "de"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "AN/WLY-1 魚雷預警與誘餌系統",
+    "note": "可對付全方位威脅",
+    "src": "ja"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子偵蒐桅杆",
+    "note": "可定位無線電與雷達訊號",
+    "src": "de"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "variants_note": "吉米·卡特號加長約 30 公尺，增設多功能任務段。",
+ "combat_note": "來源沒有列出實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "USS Seawolf",
+   "zh": "海狼號",
+   "pennant": "SSN-21",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1989-10-25",
+   "launched": "1995-06-24",
+   "commissioned": "1997-07-19",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Connecticut",
+   "zh": "康乃狄克號",
+   "pennant": "SSN-22",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1992-09-14",
+   "launched": "1997-09-01",
+   "commissioned": "1998-12-11",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "USS Jimmy Carter",
+   "zh": "吉米·卡特號",
+   "pennant": "SSN-23",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1998-12-05",
+   "launched": "2004-05-13",
+   "commissioned": "2005-02-19",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

@@ -1,0 +1,286 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sarmat",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "RS-28「薩爾馬特」洲際彈道飛彈",
+  "en": "RS-28 Sarmat (SS-X-30)"
+ },
+ "maker": "馬克耶夫飛彈中心",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "rocket"
+  ]
+ },
+ "summary": "要接替撒旦的重型洲際飛彈，能帶 10 噸酬載，也能從南極方向繞過去攻擊。研發一再延誤，2024 年試射爆炸炸毀發射井；2026 年 5 月第二次試射成功。",
+ "specs": {
+  "range": {
+   "value": 18000,
+   "text": "18,000；次軌道飛行可達 35,000",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 20,
+   "text": "約 20",
+   "src": "ja"
+  },
+  "weight_kg": {
+   "value": 208100,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 35.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 300,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 10000,
+   "note": "投擲重量",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-28 Sarmat",
+    "俄文維基百科：Сармат (ракетный комплекс)",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：RS-28洲际弹道导弹",
+    "日文維基百科：RS-28 (ミサイル)",
+    "德文維基百科：RS-28 (Rakete)",
+    "法文維基百科：RS-28 Sarmat"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-28 Sarmat",
+    "俄文維基百科：Сармат (ракетный комплекс)",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：RS-28洲际弹道导弹",
+    "日文維基百科：RS-28 (ミサイル)",
+    "德文維基百科：RS-28 (Rakete)",
+    "法文維基百科：RS-28 Sarmat"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-28 Sarmat",
+    "俄文維基百科：Сармат (ракетный комплекс)",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：RS-28洲际弹道导弹",
+    "日文維基百科：RS-28 (ミサイル)",
+    "德文維基百科：RS-28 (Rakete)",
+    "法文維基百科：RS-28 Sarmat"
+   ]
+  },
+  "basing": {
+   "value": "發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-28 Sarmat",
+    "俄文維基百科：Сармат (ракетный комплекс)",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：RS-28洲际弹道导弹",
+    "日文維基百科：RS-28 (ミサイル)",
+    "德文維基百科：RS-28 (Rakete)",
+    "法文維基百科：RS-28 Sarmat"
+   ]
+  },
+  "warhead_count": {
+   "value": 16,
+   "text": "10 顆重型或 15–16 顆輕型",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "預留大量重量給假目標",
+   "src": "R"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-28 Sarmat",
+    "俄文維基百科：Сармат (ракетный комплекс)",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：RS-28洲际弹道导弹",
+    "日文維基百科：RS-28 (ミサイル)",
+    "德文維基百科：RS-28 (Rakete)",
+    "法文維基百科：RS-28 Sarmat"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "18,000",
+   "km",
+   "A"
+  ],
+  [
+   "酬載",
+   "10",
+   "噸",
+   "A"
+  ],
+  [
+   "重量",
+   "208",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "火藥蓄壓器先把飛彈彈出發射井，離井後才點燃主發動機。",
+   "src": "A"
+  },
+  {
+   "text": "射程夠遠，可以走南極航線避開北美的飛彈預警與攔截陣地。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RS-28 Sarmat",
+   "url": "https://en.wikipedia.org/wiki/RS-28_Sarmat"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Сармат (ракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Сармат_(ракетный_комплекс)"
+  },
+  "G": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Strategic Rocket Forces",
+   "url": "https://en.wikipedia.org/wiki/Strategic_Rocket_Forces"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：RS-28 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/RS-28_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "rs-28",
+  "ss-x-30",
+  "薩爾馬特",
+  "撒旦二型",
+  "satan 2"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引，加格洛納斯與天文修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "PDU-99",
+    "note": "第一節，由 RD-274 衍生",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "分導式熱核彈頭",
+    "note": "10 顆 75 萬噸級，或 15–16 顆較輕",
+    "src": "A"
+   },
+   {
+    "id": "avangard",
+    "note": "可改裝滑翔載具",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-28 Sarmat",
+    "俄文維基百科：Сармат (ракетный комплекс)",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：RS-28洲际弹道导弹",
+    "日文維基百科：RS-28 (ミサイル)",
+    "德文維基百科：RS-28 (Rakete)",
+    "法文維基百科：RS-28 Sarmat"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "發射井",
+    "note": "冷發射",
+    "src": "R"
+   }
+  ],
+  "platform": [
+   {
+    "name": "俄羅斯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "俄方稱 2023 年 9 月開始值班；2026 年 11 月 IISS 從衛星影像判斷正要進入部隊",
+  "src": "A"
+ },
+ "variants_note": "還沒有公開的改型。",
+ "combat_note": "沒有實戰使用。試射兩次成功（2022 年 4 月、2026 年 5 月），另有多次失敗。",
+ "units": [
+  {
+   "name": "62nd Rocket Division",
+   "zh": "第 62 飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "克拉斯諾亞爾斯克邊疆區烏茹爾",
+   "qty": 6,
+   "status": "converting",
+   "note": "6 座發射井改裝中，計畫共 46 枚",
+   "src": "G"
+  },
+  {
+   "name": "13th Red Banner Rocket Division",
+   "zh": "第 13 紅旗飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "奧倫堡州東巴羅夫斯基",
+   "status": "planned",
+   "note": "2025 年起在此試射",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "量產",
+   "克拉斯諾亞爾斯克機械製造廠",
+   "A"
+  ],
+  [
+   "第一節發動機",
+   "NPO 動力機械",
+   "A"
+  ]
+ ]
+}

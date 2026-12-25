@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "k-15",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "K-15「海洋」潛射彈道飛彈",
+  "en": "K-15 Sagarika"
+ },
+ "year": 2018,
+ "maker": "印度國防研究發展組織（DRDO）",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "印度第一種潛射彈道飛彈，射程只有 750 公里，主要意義是證明印度有海基核反擊能力。陸基版本叫 Shaurya。",
+ "specs": {
+  "range": {
+   "value": 750,
+   "text": "750–1,500（依彈頭重量）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6,
+   "src": "zh"
+  },
+  "weight_kg": {
+   "value": 7000,
+   "text": "6,000–7,000",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 74,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1000,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "text": "10 以內",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-15 Sagarika",
+    "中文維基百科：K-15海洋导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-15 Sagarika",
+    "中文維基百科：K-15海洋导弹"
+   ]
+  },
+  "basing": {
+   "value": "核動力潛艦，水下 20–40 公尺發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-15 Sagarika",
+    "中文維基百科：K-15海洋导弹"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-15 Sagarika",
+    "中文維基百科：K-15海洋导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-15 Sagarika",
+    "中文維基百科：K-15海洋导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "750",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "7.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "CEP",
+   "10 以內",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "燃氣先把飛彈推離水面，到固定高度才點燃火箭。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：K-15 Sagarika",
+   "url": "https://en.wikipedia.org/wiki/K-15_Sagarika"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：K-15海洋导弹",
+   "url": "https://zh.wikipedia.org/wiki/K-15海洋导弹"
+  }
+ },
+ "aliases": [
+  "sagarika",
+  "b-05",
+  "k15",
+  "pj-08"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "中段慣性加衛星導航，末段地形匹配",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "核彈頭或高爆彈頭",
+    "note": "最重 1 噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-15 Sagarika",
+    "中文維基百科：K-15海洋导弹"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "陸基版本為 Shaurya。",
+ "combat_note": "沒有實戰使用；2018 年 8 月三次試射後服役。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見殲敵者級名冊。",
+ "suppliers": [
+  [
+   "量產",
+   "Bharat Dynamics",
+   "A"
+  ]
+ ]
+}

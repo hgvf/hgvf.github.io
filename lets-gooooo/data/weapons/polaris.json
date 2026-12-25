@@ -1,0 +1,237 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "polaris",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "北極星潛射彈道飛彈",
+  "en": "UGM-27 Polaris"
+ },
+ "year": 1960,
+ "maker": "Lockheed",
+ "countries": [
+  "US",
+  "GB"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "美國第一種潛射彈道飛彈，也是英國第一種。1960 年從喬治·華盛頓號水下首射成功，讓核武可以藏進海裡，對手很難先發制人。",
+ "specs": {
+  "range": {
+   "value": 4600,
+   "text": "2,600（A-1）–4,600（A-3，2,500 浬）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 10.5,
+   "text": "約 12,900 km/h（約 10.5 馬赫）",
+   "note": "馬赫數為換算",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 16200,
+   "text": "16,200（A-3，35,700 磅）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 9.8,
+   "text": "8.7（A-1）–9.8（A-3）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 137,
+   "text": "122–137",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "text": "500（A-1、A-2）；760（A-3）",
+   "src": "ru"
+  },
+  "accuracy_cep_m": {
+   "value": 900,
+   "text": "1,800（A-1）；900（A-3）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 640,
+   "text": "640（A-1）；800（A-2、A-3）",
+   "src": "ru"
+  },
+  "unit_cost": {
+   "value": "估價約 970 萬美元",
+   "src": "de"
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-27 Polaris",
+    "俄文維基百科：Поларис",
+    "中文維基百科：UGM-27北极星导弹",
+    "日文維基百科：UGM-27 ポラリス",
+    "德文維基百科：UGM-27 Polaris",
+    "法文維基百科：Polaris (missile balistique)"
+   ]
+  },
+  "warhead_count": {
+   "value": 3,
+   "text": "1（A-1、A-2）；3（A-3，落在同一目標附近）",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "英國 Chevaline 改良型加裝多種誘餌與干擾絲",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-27 Polaris",
+    "俄文維基百科：Поларис",
+    "中文維基百科：UGM-27北极星导弹",
+    "日文維基百科：UGM-27 ポラリス",
+    "德文維基百科：UGM-27 Polaris",
+    "法文維基百科：Polaris (missile balistique)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "4,600",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "3",
+   "顆",
+   "A"
+  ],
+  [
+   "每艦",
+   "16",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Polaris A-1",
+   "year": 1960,
+   "src": "A"
+  },
+  {
+   "name": "Polaris A-2",
+   "year": 1961,
+   "note": "A-1 的改良型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "潛艦全程不必浮出，用氣體把飛彈推出水面後才點火。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UGM-27 Polaris",
+   "url": "https://en.wikipedia.org/wiki/UGM-27_Polaris"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Поларис",
+   "url": "https://ru.wikipedia.org/wiki/Поларис"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：UGM-27 Polaris",
+   "url": "https://de.wikipedia.org/wiki/UGM-27_Polaris"
+  }
+ },
+ "aliases": [
+  "polaris",
+  "ugm-27",
+  "a-1",
+  "a-3",
+  "chevaline",
+  "北極星"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一節 Aerojet 固體火箭",
+    "src": "A"
+   },
+   {
+    "name": "第二節 Hercules 固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W47 熱核彈頭",
+    "note": "60 萬或 120 萬噸，A-1／A-2",
+    "src": "A"
+   },
+   {
+    "name": "W58 熱核彈頭",
+    "note": "20 萬噸 ×3，A-3",
+    "src": "A"
+   },
+   {
+    "name": "ET.317 熱核彈頭",
+    "note": "英國",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-27 Polaris",
+    "俄文維基百科：Поларис",
+    "中文維基百科：UGM-27北极星导弹",
+    "日文維基百科：UGM-27 ポラリス",
+    "德文維基百科：UGM-27 Polaris",
+    "法文維基百科：Polaris (missile balistique)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "後續還有三彈頭的 A-3，以及英國專用、加裝誘餌的 A-3TK Chevaline。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見各級潛艦的逐艦名冊。"
+}

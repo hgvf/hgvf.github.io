@@ -1,0 +1,219 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "jl-2",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "巨浪二型潛射彈道飛彈",
+  "en": "JL-2 (CSS-N-14)"
+ },
+ "year": 2015,
+ "maker": "中國航天科技集團",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "中國第二代潛射彈道飛彈，和東風三十一型同源，讓中國第一次有了真正可用的海基核嚇阻。裝在 094 型上，一艘 12 枚。",
+ "specs": {
+  "range": {
+   "value": 7200,
+   "text": "約 7,200（3,900 浬）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：JL-2",
+    "俄文維基百科：Цзюйлан-2",
+    "中文維基百科：巨浪-2型潜射弹道导弹",
+    "日文維基百科：JL-2 (ミサイル)",
+    "德文維基百科：JuLang-2",
+    "法文維基百科：JL-2"
+   ]
+  },
+  "weight_kg": {
+   "value": 42000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 13,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 200,
+   "text": "200（另一說 225）",
+   "src": "ru"
+  },
+  "warhead_kg": {
+   "value": 700,
+   "src": "ru"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "src": "ru"
+  },
+  "apogee_km": {
+   "value": 1000,
+   "src": "ru"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：JL-2",
+    "俄文維基百科：Цзюйлан-2",
+    "中文維基百科：巨浪-2型潜射弹道导弹",
+    "日文維基百科：JL-2 (ミサイル)",
+    "德文維基百科：JuLang-2",
+    "法文維基百科：JL-2"
+   ]
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：JL-2",
+    "俄文維基百科：Цзюйлан-2",
+    "中文維基百科：巨浪-2型潜射弹道导弹",
+    "日文維基百科：JL-2 (ミサイル)",
+    "德文維基百科：JuLang-2",
+    "法文維基百科：JL-2"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1 顆大型或 3–8 顆小型",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：JL-2",
+    "俄文維基百科：Цзюйлан-2",
+    "中文維基百科：巨浪-2型潜射弹道导弹",
+    "日文維基百科：JL-2 (ミサイル)",
+    "德文維基百科：JuLang-2",
+    "法文維基百科：JL-2"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：JL-2",
+    "俄文維基百科：Цзюйлан-2",
+    "中文維基百科：巨浪-2型潜射弹道导弹",
+    "日文維基百科：JL-2 (ミサイル)",
+    "德文維基百科：JuLang-2",
+    "法文維基百科：JL-2"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "7,200",
+   "km",
+   "A"
+  ],
+  [
+   "重量",
+   "42",
+   "噸",
+   "A"
+  ],
+  [
+   "每艦",
+   "12",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從 094 型水下發射，每艘帶 12 枚。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：JL-2",
+   "url": "https://en.wikipedia.org/wiki/JL-2"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Цзюйлан-2",
+   "url": "https://ru.wikipedia.org/wiki/Цзюйлан-2"
+  }
+ },
+ "aliases": [
+  "css-n-14",
+  "巨浪2",
+  "巨浪二型",
+  "julang-2"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引，衛星修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "100 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "分導式多彈頭",
+    "note": "2、9 或 15 萬噸，3–8 顆",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：JL-2",
+    "俄文維基百科：Цзюйлан-2",
+    "中文維基百科：巨浪-2型潜射弹道导弹",
+    "日文維基百科：JL-2 (ミサイル)",
+    "德文維基百科：JuLang-2",
+    "法文維基百科：JL-2"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "094 型 12 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有公開的改型。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見 094 型名冊。"
+}

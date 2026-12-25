@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agni-v",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "烈火五型彈道飛彈",
+  "en": "Agni-V"
+ },
+ "year": 2018,
+ "maker": "印度國防研究發展組織（DRDO）",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "rocket"
+  ]
+ },
+ "summary": "印度射程最長的飛彈，三節固體燃料、裝在密封發射筒裡用卡車載。官方歸類為中程，但專家認為實際能打到約 8,000 公里。2024 年首次試射多彈頭版本。",
+ "specs": {
+  "range": {
+   "value": 8000,
+   "text": "官方 5,500 以上；估計 7,000–8,000",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 24,
+   "text": "24（末段）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 56000,
+   "text": "50,000–56,000",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 17.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 200,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 4000,
+   "text": "3,000–4,000",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Agni-V",
+    "俄文維基百科：Агни-V",
+    "中文維基百科：烈火-5洲際彈道飛彈",
+    "日文維基百科：アグニV",
+    "法文維基百科：Agni V"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Agni-V",
+    "俄文維基百科：Агни-V",
+    "中文維基百科：烈火-5洲際彈道飛彈",
+    "日文維基百科：アグニV",
+    "法文維基百科：Agni V"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 5 億盧比",
+   "src": "A"
+  },
+  "basing": {
+   "value": "公路機動，密封發射筒",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 5,
+   "text": "數分鐘",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1；多彈頭型試射過 3–6 顆",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "可在真彈頭之外施放誘餌",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Agni-V",
+    "俄文維基百科：Агни-V",
+    "中文維基百科：烈火-5洲際彈道飛彈",
+    "日文維基百科：アグニV",
+    "法文維基百科：Agni V"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "8,000",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "24",
+   "馬赫",
+   "A"
+  ],
+  [
+   "重量",
+   "50–56",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Agni-V 單彈頭型",
+   "year": 2018,
+   "note": "配發中",
+   "src": "A"
+  },
+  {
+   "name": "Agni-V 多彈頭型",
+   "year": 2024,
+   "note": "「神聖武器任務」試射，仍在測試",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從道路上任何合適地點，用密封發射筒直接發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Agni-V",
+   "url": "https://en.wikipedia.org/wiki/Agni-V"
+  }
+ },
+ "aliases": [
+  "agni 5",
+  "agni v",
+  "烈火5",
+  "अग्नि"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "環形雷射陀螺慣性導引",
+    "note": "加多重衛星導航與備援微慣性導航",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "note": "第二、三節為全複合材料殼體",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆核彈頭",
+    "src": "A"
+   },
+   {
+    "name": "分導式多彈頭",
+    "note": "試射中",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Agni-V",
+    "俄文維基百科：Агни-V",
+    "中文維基百科：烈火-5洲際彈道飛彈",
+    "日文維基百科：アグニV",
+    "法文維基百科：Agni V"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "七軸拖車運輸起豎發射車",
+    "note": "140 噸，發射筒冷發射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "印度戰略部隊司令部",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用；2012 年 4 月 19 日首射。",
+ "units": [
+  {
+   "name": "Strategic Forces Command",
+   "zh": "戰略部隊司令部",
+   "country": "IN",
+   "branch": "戰略部隊司令部",
+   "status": "active",
+   "note": "2018 年起接裝，負責部隊試射",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "量產",
+   "Bharat Dynamics",
+   "A"
+  ]
+ ]
+}

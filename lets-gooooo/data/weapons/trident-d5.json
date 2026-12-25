@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "trident-d5",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "三叉戟二型潛射彈道飛彈",
+  "en": "UGM-133A Trident II (D5)"
+ },
+ "year": 1990,
+ "maker": "Lockheed Martin",
+ "countries": [
+  "US",
+  "GB"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "美英兩國現役的潛射核武主力。精度高到能打發射井，射程依彈頭數量在 7,600 到 12,000 公里之間。美國 14 艘俄亥俄級和英國 4 艘先鋒級都用它。",
+ "specs": {
+  "range": {
+   "value": 12000,
+   "text": "7,600（8 彈頭）–12,000（較少彈頭）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 24,
+   "text": "約 29,000 km/h（約 24 馬赫）",
+   "note": "末段；馬赫數為換算",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 59000,
+   "text": "59,000（130,000 磅）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 13.4,
+   "text": "13.4（44 呎）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 211,
+   "text": "183–211",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2700,
+   "note": "滿載 8 具 Mk 5 重返載具的投擲重量",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 100,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-133 Trident II",
+    "俄文維基百科：UGM-133A Трайдент II (D5)",
+    "中文維基百科：三叉戟II型弹道导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": "3,090 萬美元（1987 年）",
+   "src": "A"
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 15,
+   "text": "15 分鐘內全部飛彈就緒",
+   "src": "ru"
+  },
+  "warhead_count": {
+   "value": 8,
+   "text": "最多 8（Mk 5）或 12（Mk 4）",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-133 Trident II",
+    "俄文維基百科：UGM-133A Трайдент II (D5)",
+    "中文維基百科：三叉戟II型弹道导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "12,000",
+   "km",
+   "A"
+  ],
+  [
+   "CEP",
+   "100",
+   "m",
+   "A"
+  ],
+  [
+   "彈頭",
+   "8–12",
+   "顆",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "氣體把飛彈推出水面，第一節點火，伸出減阻桿，再用星象修正誤差。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UGM-133 Trident II",
+   "url": "https://en.wikipedia.org/wiki/UGM-133_Trident_II"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：UGM-133A Трайдент II (D5)",
+   "url": "https://ru.wikipedia.org/wiki/UGM-133A_Трайдент_II_(D5)"
+  }
+ },
+ "aliases": [
+  "trident",
+  "ugm-133",
+  "d-5",
+  "d5",
+  "三叉戟",
+  "三叉戟二型"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "Mk 6 天文慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一、二節 Thiokol／Hercules 固體火箭",
+    "src": "A"
+   },
+   {
+    "name": "第三節 United Technologies 固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W88 熱核彈頭",
+    "note": "47.5 萬噸，Mk 5",
+    "src": "A"
+   },
+   {
+    "name": "W76-1 熱核彈頭",
+    "note": "9 萬噸，Mk 4A",
+    "src": "A"
+   },
+   {
+    "name": "W76-2 低當量彈頭",
+    "note": "5–7 千噸",
+    "src": "A"
+   },
+   {
+    "name": "Holbrook 彈頭",
+    "note": "英國，10 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "MC4700 引信與點火系統",
+    "note": "俗稱「超級引信」，可修正引爆高度",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "美國正在執行延壽（D5LE），外形與編號不變。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見各級潛艦的逐艦名冊。"
+}

@@ -1,0 +1,272 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "minuteman-iii",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "義勇兵三型洲際彈道飛彈",
+  "en": "LGM-30G Minuteman III"
+ },
+ "year": 1970,
+ "maker": "Boeing",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "美國目前唯一的陸基洲際飛彈，1970 年服役至今。它是第一種分導式多彈頭飛彈，現在依裁軍安排每枚只裝一顆彈頭，400 枚分散在三個基地的發射井。",
+ "specs": {
+  "range": {
+   "value": 14000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 23,
+   "note": "末段",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 36030,
+   "text": "36,030（79,432 磅）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 18.3,
+   "text": "18.3（59.9 呎）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 168,
+   "text": "約 1.7 m",
+   "note": "infobox 列 5 呎半（第一節）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1150,
+   "src": "ru"
+  },
+  "accuracy_cep_m": {
+   "value": 200,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 1120,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "700 萬美元（1978 年）",
+   "src": "A"
+  },
+  "basing": {
+   "value": "發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 1,
+   "text": "約 1 分鐘內",
+   "note": "固體燃料隨時待命",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1（原本最多 3）",
+   "note": "2016 年起全部改為單彈頭",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "有突防輔助裝置，重返大氣層時掩護彈頭",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "14,000",
+   "km",
+   "A"
+  ],
+  [
+   "CEP",
+   "200",
+   "m",
+   "A"
+  ],
+  [
+   "現役",
+   "400",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Minuteman I",
+   "year": 1962,
+   "note": "W59／W56 彈頭，1969 年退役",
+   "src": "A"
+  },
+  {
+   "name": "Minuteman II",
+   "year": 1965,
+   "note": "射程 6,300 浬，CEP 0.26 浬",
+   "src": "A"
+  },
+  {
+   "name": "Minuteman III",
+   "year": 1970,
+   "note": "首次使用分導式多彈頭",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "平時由地下管制中心遠端值班，每個中隊的管制中心只控制自己的 50 座發射井。",
+   "src": "A"
+  },
+  {
+   "text": "地面管制中心失效時，可由空中發射管制系統的飛機接手發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：LGM-30 Minuteman",
+   "url": "https://en.wikipedia.org/wiki/LGM-30_Minuteman"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：LGM-30 Minuteman",
+   "url": "https://ru.wikipedia.org/wiki/LGM-30_Minuteman"
+  }
+ },
+ "aliases": [
+  "minuteman",
+  "lgm-30",
+  "義勇兵",
+  "lgm-30g"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "NS-50 慣性導引",
+    "src": "A"
+   },
+   {
+    "name": "NS-20 慣性導引",
+    "note": "早期",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一節 Thiokol TU-122（M55）",
+    "src": "A"
+   },
+   {
+    "name": "第二節 Aerojet SR19-AJ-1",
+    "src": "A"
+   },
+   {
+    "name": "第三節 Aerojet／Thiokol SR73-AJ／TC-1",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W87 熱核彈頭",
+    "note": "300 千噸，現役",
+    "src": "A"
+   },
+   {
+    "name": "W78 熱核彈頭",
+    "note": "335 千噸，現役",
+    "src": "A"
+   },
+   {
+    "name": "W62 熱核彈頭",
+    "note": "已除役",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "空爆或觸地引爆",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "地下發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國空軍第 90、91、341 飛彈聯隊",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰發射，只有定期試射。",
+ "units": [
+  {
+   "name": "90th Missile Wing",
+   "zh": "第 90 飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "懷俄明州華倫空軍基地",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "91st Missile Wing",
+   "zh": "第 91 飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "北達科他州邁諾特空軍基地",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "341st Missile Wing",
+   "zh": "第 341 飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "蒙大拿州馬姆斯壯空軍基地",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "主承包",
+   "Boeing",
+   "A"
+  ],
+  [
+   "第一節發動機",
+   "Thiokol",
+   "A"
+  ],
+  [
+   "第二節發動機",
+   "Aerojet",
+   "A"
+  ]
+ ]
+}

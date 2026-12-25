@@ -1,0 +1,293 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rt-23",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "RT-23「好漢」鐵路機動洲際飛彈（SS-24）",
+  "en": "RT-23 Molodets (SS-24 Scalpel)"
+ },
+ "year": 1987,
+ "maker": "南方設計局（南方機械製造廠）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ],
+  "RU": [
+   "rocket"
+  ]
+ },
+ "summary": "裝在火車裡的洲際飛彈，外表像普通冷藏車廂，混在鐵路網裡很難找。每列車帶 3 枚、每枚 10 顆彈頭；另有發射井型。2005 年全部退役。",
+ "specs": {
+  "range": {
+   "value": 11000,
+   "text": "10,000–11,000",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-23 Molodets",
+    "俄文維基百科：РТ-23 УТТХ",
+    "中文維基百科：RT-23 UTTH",
+    "日文維基百科：RT-23 (ミサイル)",
+    "德文維基百科：RT-23",
+    "法文維基百科：RT-23 Molodets"
+   ]
+  },
+  "weight_kg": {
+   "value": 104500,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 23.4,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 241,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 4050,
+   "note": "投擲重量",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "text": "150–500",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-23 Molodets",
+    "俄文維基百科：РТ-23 УТТХ",
+    "中文維基百科：RT-23 UTTH",
+    "日文維基百科：RT-23 (ミサイル)",
+    "德文維基百科：RT-23",
+    "法文維基百科：RT-23 Molodets"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 2,200 萬盧布（1985 年）",
+   "src": "R"
+  },
+  "basing": {
+   "value": "飛彈列車或發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 3,
+   "text": "從收到命令到發射最多 3 分鐘",
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 10,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-23 Molodets",
+    "俄文維基百科：РТ-23 УТТХ",
+    "中文維基百科：RT-23 UTTH",
+    "日文維基百科：RT-23 (ミサイル)",
+    "德文維基百科：RT-23",
+    "法文維基百科：RT-23 Molodets"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-23 Molodets",
+    "俄文維基百科：РТ-23 УТТХ",
+    "中文維基百科：RT-23 UTTH",
+    "日文維基百科：RT-23 (ミサイル)",
+    "德文維基百科：RT-23",
+    "法文維基百科：RT-23 Molodets"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "11,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "10",
+   "顆",
+   "A"
+  ],
+  [
+   "每列車",
+   "3",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RT-23 UTTKh（鐵路型，SS-24 Mod 3）",
+   "year": 1987,
+   "src": "A"
+  },
+  {
+   "name": "RT-23 UTTKh（發射井型，SS-24 Mod 2）",
+   "year": 1988,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射前用機械臂把上方的電車線撥開，飛彈冷發射到 20–30 公尺高，傾斜後才點火，避免燒壞列車。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RT-23 Molodets",
+   "url": "https://en.wikipedia.org/wiki/RT-23_Molodets"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：РТ-23 УТТХ",
+   "url": "https://ru.wikipedia.org/wiki/РТ-23_УТТХ"
+  }
+ },
+ "aliases": [
+  "ss-24",
+  "scalpel",
+  "rs-22",
+  "bzhrk",
+  "rt-23 uttkh",
+  "鐵路飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "自主式慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "15D305",
+    "note": "第一節",
+    "src": "A"
+   },
+   {
+    "name": "15D339",
+    "note": "第二節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "十顆分導式熱核彈頭",
+    "note": "每顆 55 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-23 Molodets",
+    "俄文維基百科：РТ-23 УТТХ",
+    "中文維基百科：RT-23 UTTH",
+    "日文維基百科：RT-23 (ミサイル)",
+    "德文維基百科：RT-23",
+    "法文維基百科：RT-23 Molodets"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "可豎起的鐵路發射車",
+    "note": "每列車 3 輛",
+    "src": "A"
+   },
+   {
+    "name": "發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "飛彈列車",
+    "note": "附指揮車、通訊車、發電車",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "10th Rocket Division",
+   "zh": "第 10 飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "科斯特羅馬州",
+   "status": "disbanded",
+   "note": "鐵路型",
+   "src": "A"
+  },
+  {
+   "name": "52nd Rocket Division",
+   "zh": "第 52 飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "彼爾姆邊疆區茲維奧茲德內",
+   "status": "disbanded",
+   "note": "鐵路型",
+   "src": "A"
+  },
+  {
+   "name": "36th Rocket Division",
+   "zh": "第 36 飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "克拉斯諾亞爾斯克邊疆區克德羅維",
+   "status": "disbanded",
+   "note": "鐵路型",
+   "src": "A"
+  },
+  {
+   "name": "60th Rocket Division",
+   "zh": "第 60 飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "薩拉托夫州塔季謝沃",
+   "status": "converting",
+   "note": "發射井型，後來換裝白楊-M",
+   "src": "A"
+  },
+  {
+   "name": "46th Rocket Division",
+   "zh": "第 46 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "烏克蘭五一城",
+   "status": "disbanded",
+   "note": "發射井型",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

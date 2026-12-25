@@ -1,0 +1,358 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rubis-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssn",
+ "icon": "ship",
+ "name": {
+  "zh": "紅寶石級核動力攻擊潛艦",
+  "en": "Rubis class"
+ },
+ "year": 1983,
+ "maker": "瑟堡海軍船廠（DCAN）",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "法國第一級攻擊核潛艦，潛航只有 2,600 噸，比同期各國的核潛艦都小。原本噪音大，1989 年起全級做了「紫水晶」靜音改裝。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 2400,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 2600,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 73.6,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 7.6,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 25,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 300,
+   "text": "300 以上",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 45,
+   "src": "A"
+  },
+  "crew": {
+   "value": 70,
+   "text": "70（軍官 10、士官 52、士兵 8）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "反應爐產生的蒸汽帶動 2 組渦輪發電機，再由 1 部電動機推進",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "低速時反應爐靠自然循環，不開泵；改裝後機械加裝撓性基座",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 6,
+   "text": "6（另取消 2）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "首艦 8.5 億法郎",
+   "src": "A"
+  },
+  "integration": {
+   "value": "TITAC 作戰系統集中處理水下偵測、資料與武器發射",
+   "src": "fr"
+  },
+  "datalink": {
+   "value": "錫拉庫斯 2 衛星通信",
+   "src": "fr"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Rubis-class submarine",
+    "法文維基百科：Classe Rubis",
+    "俄文維基百科：Подводные лодки типа «Рюби»",
+    "中文維基百科：红宝石级攻击核潜艇",
+    "日文維基百科：リュビ級原子力潜水艦",
+    "德文維基百科：Rubis-Klasse"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "潛航排水量",
+   "2,600",
+   "噸",
+   "A"
+  ],
+  [
+   "建造",
+   "6",
+   "艘",
+   "A"
+  ],
+  [
+   "武器",
+   "14",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "全級以土倫為母港。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Rubis-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Rubis-class_submarine"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Rubis",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Rubis"
+  }
+ },
+ "aliases": [
+  "rubis",
+  "améthyste",
+  "紅寶石",
+  "紫水晶"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "CAS-48 壓水式反應爐（48 MW）",
+    "note": "單軸",
+    "src": "A"
+   },
+   {
+    "name": "電動機",
+    "note": "8,448 shp",
+    "src": "A"
+   },
+   {
+    "name": "SEMT Pielstick 輔助柴油發電機",
+    "note": "450 kW",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "DRUA 33",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "DMUX 20 主被動聲納",
+    "src": "A"
+   },
+   {
+    "name": "ETBF DSUV 62C 拖曳陣列",
+    "src": "A"
+   },
+   {
+    "name": "DSUV 22 圓柱陣列",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ARUR 13",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "note": "武器共 14 枚",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "F17 mod 2 重型魚雷",
+    "src": "A"
+   },
+   {
+    "name": "F21 阿蒂米斯重型魚雷",
+    "note": "珍珠號改裝後",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "SM39 潛射型",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "TITAC 作戰系統",
+    "src": "fr"
+   },
+   {
+    "name": "SEAO/OPSMER 指揮輔助系統",
+    "src": "fr"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Rubis-class submarine",
+    "法文維基百科：Classe Rubis",
+    "俄文維基百科：Подводные лодки типа «Рюби»",
+    "中文維基百科：红宝石级攻击核潜艇",
+    "日文維基百科：リュビ級原子力潜水艦",
+    "德文維基百科：Rubis-Klasse"
+   ]
+  }
+ },
+ "variants_note": "後兩艘出廠就是紫水晶改良型，前 4 艘再改裝跟進。",
+ "combat_note": "來源沒有列出實戰攻擊紀錄。",
+ "ships": [
+  {
+   "name": "Rubis",
+   "zh": "紅寶石號",
+   "pennant": "S601",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1976-12-11",
+   "launched": "1979-07-07",
+   "commissioned": "1983-02-23",
+   "decommissioned": "2022",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Saphir",
+   "zh": "藍寶石號",
+   "pennant": "S602",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1979-09-01",
+   "launched": "1981-09-01",
+   "commissioned": "1984-07-06",
+   "decommissioned": "2019",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Casabianca",
+   "zh": "卡薩畢昂卡號",
+   "pennant": "S603",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1981-09-19",
+   "launched": "1984-12-22",
+   "commissioned": "1987-04-21",
+   "decommissioned": "2023-09-27",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Émeraude",
+   "zh": "祖母綠號",
+   "pennant": "S604",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1983-03-04",
+   "launched": "1986-04-12",
+   "commissioned": "1988-09-15",
+   "decommissioned": "2024-12-12",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Améthyste",
+   "zh": "紫水晶號",
+   "pennant": "S605",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1984-10-31",
+   "launched": "1988-05-14",
+   "commissioned": "1992-03-03",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Perle",
+   "zh": "珍珠號",
+   "pennant": "S606",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1987-03-22",
+   "launched": "1990-09-22",
+   "commissioned": "1993-07-07",
+   "decommissioned": "2026-06-23",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Turquoise",
+   "zh": "綠松石號",
+   "pennant": "S607",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1991",
+   "launched": "1991",
+   "commissioned": "1991",
+   "status": "cancelled",
+   "src": "A"
+  },
+  {
+   "name": "Diamant",
+   "zh": "鑽石號",
+   "pennant": "S608",
+   "country": "FR",
+   "builder": "瑟堡海軍船廠",
+   "laid_down": "1992",
+   "launched": "1992",
+   "commissioned": "1992",
+   "status": "cancelled",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

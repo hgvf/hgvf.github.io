@@ -1,0 +1,276 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ur-100n",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "UR-100N 洲際彈道飛彈（SS-19）",
+  "en": "UR-100N UTTKh (SS-19 Stiletto)"
+ },
+ "year": 1975,
+ "maker": "NPO 機械製造（OKB-52）",
+ "countries": [
+  "SU",
+  "RU",
+  "UA"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ],
+  "RU": [
+   "rocket"
+  ],
+  "UA": [
+   "rocket"
+  ]
+ },
+ "summary": "蘇聯後期的主力分導式多彈頭飛彈，每枚 6 顆彈頭。大多已退役，剩下 12 枚改當先鋒滑翔載具的助推火箭。",
+ "specs": {
+  "range": {
+   "value": 10600,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 22,
+   "text": "約 7.64 km/s（約 22 馬赫）",
+   "note": "馬赫數為海平面音速換算",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 105600,
+   "note": "英文條目寫 126.3 噸",
+   "src": "R"
+  },
+  "length_m": {
+   "value": 27.5,
+   "text": "24–27.5",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 250,
+   "src": "R"
+  },
+  "warhead_kg": {
+   "value": 4950,
+   "text": "4,350–4,950",
+   "note": "投擲重量",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 300,
+   "text": "300–550",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100N",
+    "俄文維基百科：УР-100Н",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：UR-100N飛彈",
+    "日文維基百科：UR-100N",
+    "德文維基百科：UR-100N",
+    "法文維基百科：UR-100N"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100N",
+    "俄文維基百科：УР-100Н",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：UR-100N飛彈",
+    "日文維基百科：UR-100N",
+    "德文維基百科：UR-100N",
+    "法文維基百科：UR-100N"
+   ]
+  },
+  "basing": {
+   "value": "發射井",
+   "src": "R"
+  },
+  "prep_time_min": {
+   "value": 25,
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 6,
+   "text": "6（另有單彈頭型）",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料，加彈頭投放段",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "突防裝置，誘餌與彈頭一起釋放",
+   "src": "R"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100N",
+    "俄文維基百科：УР-100Н",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：UR-100N飛彈",
+    "日文維基百科：UR-100N",
+    "德文維基百科：UR-100N",
+    "法文維基百科：UR-100N"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "10,600",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "6",
+   "顆",
+   "A"
+  ],
+  [
+   "現役",
+   "12",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "UR-100N（15A30）",
+   "year": 1975,
+   "src": "A"
+  },
+  {
+   "name": "UR-100N UTTKh（15A35）",
+   "year": 1979,
+   "note": "精度與可靠度改良",
+   "src": "A"
+  },
+  {
+   "name": "搭載先鋒型",
+   "year": 2019,
+   "note": "SS-19 Mod 4",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "現在只負責把先鋒滑翔載具送上高空，再由載具自己滑翔攻擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UR-100N",
+   "url": "https://en.wikipedia.org/wiki/UR-100N"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：УР-100Н",
+   "url": "https://ru.wikipedia.org/wiki/УР-100Н"
+  },
+  "G": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Strategic Rocket Forces",
+   "url": "https://en.wikipedia.org/wiki/Strategic_Rocket_Forces"
+  }
+ },
+ "aliases": [
+  "ss-19",
+  "stiletto",
+  "rs-18",
+  "15a30",
+  "15a35"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "RD-0233（三具）加 RD-0234",
+    "note": "第一節",
+    "src": "A"
+   },
+   {
+    "name": "RD-0235 加 RD-0236 游動發動機",
+    "note": "第二節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "六顆分導式熱核彈頭",
+    "note": "每顆 40 萬噸",
+    "src": "A"
+   },
+   {
+    "id": "avangard",
+    "note": "2019 年起，每枚一具",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100N",
+    "俄文維基百科：УР-100Н",
+    "Wikipedia：Strategic Rocket Forces",
+    "中文維基百科：UR-100N飛彈",
+    "日文維基百科：UR-100N",
+    "德文維基百科：UR-100N",
+    "法文維基百科：UR-100N"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "發射井內的儲運發射筒",
+    "src": "R"
+   }
+  ],
+  "platform": [
+   {
+    "name": "俄羅斯戰略火箭軍第 13 飛彈師",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。退役飛彈改裝成呼嘯號、箭號衛星火箭。",
+ "units": [
+  {
+   "name": "13th Red Banner Rocket Division",
+   "zh": "第 13 紅旗飛彈師",
+   "country": "RU",
+   "branch": "戰略火箭軍",
+   "base": "奧倫堡州亞斯內",
+   "qty": 12,
+   "status": "active",
+   "note": "搭載先鋒滑翔載具",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "量產",
+   "赫魯尼契夫機械製造廠",
+   "A"
+  ]
+ ]
+}

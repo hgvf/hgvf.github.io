@@ -240,28 +240,692 @@
  ],
  "ships": [
   {
-   "name": "ARA Salta",
+   "name": "Salta",
    "zh": "薩爾塔號",
    "pennant": "S-31",
    "country": "AR",
-   "builder": "德國 HDW，阿根廷組裝",
+   "commissioned": "1974",
    "status": "reserve",
-   "note": "岸邊訓練用；2021 年起只在碼頭訓練",
-   "src": "A"
+   "note": "1200 型；岸邊訓練用；2021 年起只在碼頭訓練",
+   "src": "A",
+   "builder": "德國 HDW，阿根廷組裝"
   },
   {
-   "name": "ARA San Luis",
+   "name": "San Luis",
    "zh": "聖路易斯號",
    "pennant": "S-32",
    "country": "AR",
-   "builder": "德國 HDW，阿根廷組裝",
+   "commissioned": "1974",
+   "decommissioned": "1997-04-23",
    "status": "decommissioned",
-   "note": "1997 除籍；翻修沒有完成",
+   "note": "1200 型；1997 除籍；翻修沒有完成",
+   "src": "A",
+   "builder": "德國 HDW，阿根廷組裝"
+  },
+  {
+   "name": "Tupi",
+   "zh": "圖皮號",
+   "pennant": "S30",
+   "country": "BR",
+   "commissioned": "1989",
+   "status": "active",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Tamoio",
+   "zh": "塔莫約號",
+   "pennant": "S31",
+   "country": "BR",
+   "commissioned": "1994",
+   "decommissioned": "2023-09-14",
+   "status": "decommissioned",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Timbira",
+   "zh": "廷比拉號",
+   "pennant": "S32",
+   "country": "BR",
+   "commissioned": "1996",
+   "decommissioned": "2023-02-17",
+   "status": "target",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Tapajó",
+   "zh": "塔帕若號",
+   "pennant": "S33",
+   "country": "BR",
+   "commissioned": "1999",
+   "decommissioned": "2023-08-11",
+   "status": "decommissioned",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Tikuna",
+   "zh": "蒂庫納號",
+   "pennant": "S34",
+   "country": "BR",
+   "commissioned": "2005",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "Thomson",
+   "zh": "湯姆森號",
+   "pennant": "SS-20",
+   "country": "CL",
+   "commissioned": "1984",
+   "status": "active",
+   "note": "1400L 型",
+   "src": "A"
+  },
+  {
+   "name": "Simpson",
+   "zh": "辛普森號",
+   "pennant": "SS-21",
+   "country": "CL",
+   "commissioned": "1984",
+   "status": "active",
+   "note": "1400L 型",
+   "src": "A"
+  },
+  {
+   "name": "Pijao",
+   "zh": "皮豪號",
+   "pennant": "S-28",
+   "country": "CO",
+   "commissioned": "1975",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Tayrona",
+   "zh": "泰羅納號",
+   "pennant": "S-29",
+   "country": "CO",
+   "commissioned": "1975",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Shyri",
+   "zh": "希里號",
+   "pennant": "S101",
+   "country": "EC",
+   "commissioned": "1977",
+   "status": "active",
+   "note": "1300 型",
+   "src": "A"
+  },
+  {
+   "name": "Huancavilca",
+   "zh": "萬卡維爾卡號",
+   "pennant": "S102",
+   "country": "EC",
+   "commissioned": "1978",
+   "status": "active",
+   "note": "1300 型",
+   "src": "A"
+  },
+  {
+   "name": "S41",
+   "pennant": "861",
+   "country": "EG",
+   "commissioned": "2017",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "S42",
+   "pennant": "864",
+   "country": "EG",
+   "commissioned": "2017",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "S43",
+   "pennant": "867",
+   "country": "EG",
+   "commissioned": "2020",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "S44",
+   "country": "EG",
+   "commissioned": "2021",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "Glavkos",
+   "zh": "格拉夫科斯號",
+   "pennant": "S-110",
+   "country": "GR",
+   "commissioned": "1971",
+   "decommissioned": "2011-06-09",
+   "status": "decommissioned",
+   "note": "1100 型",
+   "src": "A"
+  },
+  {
+   "name": "Nirefs",
+   "zh": "尼雷夫斯號",
+   "pennant": "S-111",
+   "country": "GR",
+   "commissioned": "1972",
+   "status": "active",
+   "note": "1100 型",
+   "src": "A"
+  },
+  {
+   "name": "Triton",
+   "zh": "特里同號",
+   "pennant": "S-112",
+   "country": "GR",
+   "commissioned": "1972",
+   "status": "active",
+   "note": "1100 型",
+   "src": "A"
+  },
+  {
+   "name": "Proteus",
+   "zh": "普羅透斯號",
+   "pennant": "S-113",
+   "country": "GR",
+   "commissioned": "1972",
+   "decommissioned": "2022-05-16",
+   "status": "museum",
+   "note": "1100 型",
+   "src": "A"
+  },
+  {
+   "name": "Poseidon",
+   "zh": "波塞頓號",
+   "pennant": "S-116",
+   "country": "GR",
+   "commissioned": "1979",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Amfitriti",
+   "zh": "安菲特里忒號",
+   "pennant": "S-117",
+   "country": "GR",
+   "commissioned": "1979",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Okeanos",
+   "zh": "俄刻阿諾斯號",
+   "pennant": "S-118",
+   "country": "GR",
+   "commissioned": "1979",
+   "status": "active",
+   "note": "1200AIP 型",
+   "src": "A"
+  },
+  {
+   "name": "Pontos",
+   "zh": "蓬托斯號",
+   "pennant": "S-119",
+   "country": "GR",
+   "commissioned": "1979",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "INS Shishumar",
+   "zh": "希舒馬爾號",
+   "pennant": "S44",
+   "country": "IN",
+   "commissioned": "1986",
+   "status": "active",
+   "note": "1500 型",
+   "src": "A"
+  },
+  {
+   "name": "INS Shankush",
+   "zh": "尚庫什號",
+   "pennant": "S45",
+   "country": "IN",
+   "commissioned": "1986",
+   "status": "active",
+   "note": "1500 型",
+   "src": "A"
+  },
+  {
+   "name": "INS Shalki",
+   "zh": "沙爾基號",
+   "pennant": "S46",
+   "country": "IN",
+   "commissioned": "1992",
+   "status": "active",
+   "note": "1500 型",
+   "src": "A"
+  },
+  {
+   "name": "INS Shankul",
+   "zh": "尚庫爾號",
+   "pennant": "S47",
+   "country": "IN",
+   "commissioned": "1994",
+   "status": "active",
+   "note": "1500 型",
+   "src": "A"
+  },
+  {
+   "name": "Cakra",
+   "zh": "查克拉號",
+   "pennant": "401",
+   "country": "ID",
+   "commissioned": "1981",
+   "status": "active",
+   "note": "1300 型",
+   "src": "A"
+  },
+  {
+   "name": "Nanggala",
+   "zh": "南伽拉號",
+   "pennant": "402",
+   "country": "ID",
+   "commissioned": "1981",
+   "status": "lost",
+   "note": "1300 型；2021-04-21 失事沉沒，艦上 53 人罹難",
+   "src": "A"
+  },
+  {
+   "name": "Nagapasa",
+   "zh": "納加帕薩號",
+   "pennant": "403",
+   "country": "ID",
+   "commissioned": "2017",
+   "status": "active",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Ardadedali",
+   "zh": "阿達德達利號",
+   "pennant": "404",
+   "country": "ID",
+   "commissioned": "2018",
+   "status": "active",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Alugoro",
+   "zh": "阿魯戈羅號",
+   "pennant": "405",
+   "country": "ID",
+   "commissioned": "2021",
+   "status": "active",
+   "note": "1400 型",
+   "src": "A"
+  },
+  {
+   "name": "Angamos",
+   "zh": "安加莫斯號",
+   "pennant": "SS-31",
+   "country": "PE",
+   "commissioned": "1980",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Antofagasta",
+   "zh": "安托法加斯塔號",
+   "pennant": "SS-32",
+   "country": "PE",
+   "commissioned": "1980",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Pisagua",
+   "zh": "皮薩瓜號",
+   "pennant": "SS-33",
+   "country": "PE",
+   "commissioned": "1982",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Chipana",
+   "zh": "奇帕納號",
+   "pennant": "SS-34",
+   "country": "PE",
+   "commissioned": "1983",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Islay",
+   "zh": "伊斯萊號",
+   "pennant": "SS-35",
+   "country": "PE",
+   "commissioned": "1975",
+   "status": "active",
+   "note": "1100 型",
+   "src": "A"
+  },
+  {
+   "name": "Arica",
+   "zh": "阿里卡號",
+   "pennant": "SS-36",
+   "country": "PE",
+   "commissioned": "1975",
+   "status": "active",
+   "note": "1100 型",
+   "src": "A"
+  },
+  {
+   "name": "Manthatisi",
+   "zh": "曼塔蒂西號",
+   "pennant": "S101",
+   "country": "ZA",
+   "commissioned": "2005",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "Charlotte Maxeke",
+   "zh": "夏洛特·馬克塞克號",
+   "pennant": "S102",
+   "country": "ZA",
+   "commissioned": "2007",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "Queen Modjadji",
+   "zh": "莫賈吉女王號",
+   "pennant": "S103",
+   "country": "ZA",
+   "commissioned": "2008",
+   "status": "active",
+   "note": "1400mod 型",
+   "src": "A"
+  },
+  {
+   "name": "Jang Bogo",
+   "zh": "張保皋號",
+   "pennant": "SS-061",
+   "country": "KR",
+   "commissioned": "1993",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Lee Chun",
+   "zh": "李阡號",
+   "pennant": "SS-062",
+   "country": "KR",
+   "commissioned": "1994",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Choe Museon",
+   "zh": "崔茂宣號",
+   "pennant": "SS-063",
+   "country": "KR",
+   "commissioned": "1996",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Park Wi",
+   "zh": "朴葳號",
+   "pennant": "SS-065",
+   "country": "KR",
+   "commissioned": "1996",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Lee Jongmoo",
+   "zh": "李從茂號",
+   "pennant": "SS-066",
+   "country": "KR",
+   "commissioned": "1996",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Jung Woon",
+   "zh": "鄭運號",
+   "pennant": "SS-067",
+   "country": "KR",
+   "commissioned": "1998",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Yi Sun-sin",
+   "zh": "李舜臣號",
+   "pennant": "SS-068",
+   "country": "KR",
+   "commissioned": "2000",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Na Dae-yong",
+   "zh": "羅大用號",
+   "pennant": "SS-069",
+   "country": "KR",
+   "commissioned": "2000",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Yi Eokgi",
+   "zh": "李億祺號",
+   "pennant": "SS-071",
+   "country": "KR",
+   "commissioned": "2001",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Atılay",
+   "zh": "阿特萊號",
+   "pennant": "S-347",
+   "country": "TR",
+   "commissioned": "1976",
+   "decommissioned": "2016-11-30",
+   "status": "decommissioned",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Saldıray",
+   "zh": "薩爾德雷號",
+   "pennant": "S-348",
+   "country": "TR",
+   "commissioned": "1977",
+   "decommissioned": "2014-11-14",
+   "status": "decommissioned",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Batıray",
+   "zh": "巴特雷號",
+   "pennant": "S-349",
+   "country": "TR",
+   "commissioned": "1978",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Yıldıray",
+   "zh": "耶爾德雷號",
+   "pennant": "S-350",
+   "country": "TR",
+   "commissioned": "1981",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Doğanay",
+   "zh": "多安納伊號",
+   "pennant": "S-351",
+   "country": "TR",
+   "commissioned": "1984",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Dolunay",
+   "zh": "多盧納伊號",
+   "pennant": "S-352",
+   "country": "TR",
+   "commissioned": "1989",
+   "status": "active",
+   "note": "1200 型",
+   "src": "A"
+  },
+  {
+   "name": "Preveze",
+   "zh": "普雷韋扎號",
+   "pennant": "S-353",
+   "country": "TR",
+   "commissioned": "1994",
+   "status": "active",
+   "note": "1400.T1 型",
+   "src": "A"
+  },
+  {
+   "name": "Sakarya",
+   "zh": "薩卡里亞號",
+   "pennant": "S-354",
+   "country": "TR",
+   "commissioned": "1995",
+   "status": "active",
+   "note": "1400.T1 型",
+   "src": "A"
+  },
+  {
+   "name": "18 Mart",
+   "zh": "三月十八日號",
+   "pennant": "S-355",
+   "country": "TR",
+   "commissioned": "1998",
+   "status": "active",
+   "note": "1400.T1 型",
+   "src": "A"
+  },
+  {
+   "name": "Anafartalar",
+   "zh": "阿納法爾塔拉號",
+   "pennant": "S-356",
+   "country": "TR",
+   "commissioned": "1999",
+   "status": "active",
+   "note": "1400.T1 型",
+   "src": "A"
+  },
+  {
+   "name": "Gür",
+   "zh": "居爾號",
+   "pennant": "S-357",
+   "country": "TR",
+   "commissioned": "2003",
+   "status": "active",
+   "note": "1400.T2 型",
+   "src": "A"
+  },
+  {
+   "name": "Çanakkale",
+   "zh": "恰納卡萊號",
+   "pennant": "S-358",
+   "country": "TR",
+   "commissioned": "2005",
+   "status": "active",
+   "note": "1400.T2 型",
+   "src": "A"
+  },
+  {
+   "name": "Burakreis",
+   "zh": "布拉克雷斯號",
+   "pennant": "S-359",
+   "country": "TR",
+   "commissioned": "2006",
+   "status": "active",
+   "note": "1400.T2 型",
+   "src": "A"
+  },
+  {
+   "name": "Birinci İnönü",
+   "zh": "第一伊諾努號",
+   "pennant": "S-360",
+   "country": "TR",
+   "commissioned": "2007",
+   "status": "active",
+   "note": "1400.T2 型",
+   "src": "A"
+  },
+  {
+   "name": "Sabalo",
+   "zh": "薩巴洛號",
+   "pennant": "S-31",
+   "country": "VE",
+   "commissioned": "1976",
+   "status": "active",
+   "note": "1300 型",
+   "src": "A"
+  },
+  {
+   "name": "Caribe",
+   "zh": "加勒比號",
+   "pennant": "S-32",
+   "country": "VE",
+   "commissioned": "1977",
+   "status": "active",
+   "note": "1300 型",
    "src": "A"
   }
  ],
  "ships_asof": "2026-12",
- "ships_note": "全世界已建 68 艘，這裡只列本站戰例用到的阿根廷兩艘。",
  "aliases": [
   "type209",
   "209",

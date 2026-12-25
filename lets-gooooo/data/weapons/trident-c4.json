@@ -1,0 +1,204 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "trident-c4",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "三叉戟一型潛射彈道飛彈",
+  "en": "UGM-96 Trident I (C4)"
+ },
+ "year": 1979,
+ "maker": "Lockheed",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "第一代三叉戟，射程比海神遠得多，潛艦因此可以待在更遠、更安全的海域。先裝在 12 艘舊潛艦上，再用在頭 8 艘俄亥俄級，2005 年退役。",
+ "specs": {
+  "range": {
+   "value": 7400,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 33850,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10.39,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 188,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "text": "229–500",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "warhead_count": {
+   "value": 8,
+   "text": "最多 8",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "7,400",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "8",
+   "顆",
+   "A"
+  ],
+  [
+   "服役",
+   "1979–2005",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "發射後用星象校正慣性導引的誤差。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UGM-96 Trident I",
+   "url": "https://en.wikipedia.org/wiki/UGM-96_Trident_I"
+  }
+ },
+ "aliases": [
+  "trident",
+  "ugm-96",
+  "c-4",
+  "三叉戟"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W76 熱核彈頭",
+    "note": "10 萬噸，Mk 4 重返載具，最多 8 顆",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-96 Trident I",
+    "俄文維基百科：UGM-96A Трайдент I С-4",
+    "中文維基百科：三叉戟I型彈道導彈"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "ohio-ssbn",
+    "note": "前 8 艘",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "只有 C4 一種作戰型，後繼的 D5 是全新設計。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見各級潛艦的逐艦名冊。"
+}

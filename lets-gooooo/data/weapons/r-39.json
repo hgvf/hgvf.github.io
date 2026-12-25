@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-39",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-39 潛射彈道飛彈（SS-N-20）",
+  "en": "R-39 Rif (SS-N-20 Sturgeon)"
+ },
+ "year": 1983,
+ "maker": "馬克耶夫設計局",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "一枚重達 84 噸的固體燃料潛射飛彈，是布拉瓦的兩倍多，只有颱風級裝得下。全面部署時共 120 枚、1,200 顆彈頭，2004 年退役。",
+ "specs": {
+  "range": {
+   "value": 8300,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  },
+  "weight_kg": {
+   "value": 84000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 16.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 240,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2550,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  },
+  "basing": {
+   "value": "潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  },
+  "warhead_count": {
+   "value": 10,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料，加液體燃料彈頭投放段",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "84",
+   "噸",
+   "A"
+  ],
+  [
+   "彈頭",
+   "10",
+   "顆",
+   "A"
+  ],
+  [
+   "高峰部署",
+   "120",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "飛彈頂部有避震兼密封的裝置，掛在筒口，發射時先被氣體推出水面。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-39 Rif",
+   "url": "https://en.wikipedia.org/wiki/R-39_Rif"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-39",
+   "url": "https://ru.wikipedia.org/wiki/Р-39"
+  }
+ },
+ "aliases": [
+  "ss-n-20",
+  "sturgeon",
+  "rsm-52",
+  "3m65",
+  "rif"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "note": "離開發射筒後才點火",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "十顆分導式熱核彈頭",
+    "note": "每顆 10–20 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-39 Rif",
+    "俄文維基百科：Р-39"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "帆罩前方的垂直發射筒",
+    "note": "每艘 20 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "改良型 R-39UTTKh「樹皮」沒有完成試驗，1999 年決定改做布拉瓦。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見颱風級名冊。",
+ "suppliers": [
+  [
+   "量產",
+   "茲拉托烏斯特機械製造廠",
+   "A"
+  ]
+ ]
+}

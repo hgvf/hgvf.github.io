@@ -1,0 +1,357 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "typhoon-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssbn",
+ "icon": "ship",
+ "name": {
+  "zh": "颱風級彈道飛彈潛艦（941 型）",
+  "en": "Typhoon class (Project 941 Akula)"
+ },
+ "year": 1981,
+ "maker": "北方機械製造廠",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "人類造過最大的潛艦，潛航排水量 48,000 噸。兩個壓力殼並排，20 枚飛彈放在中間、帆罩前方。最後一艘 2023 年退役。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 23200,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 48000,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 175,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 23,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 12,
+   "text": "12（俄文條目）；英文條目列 22",
+   "src": "B"
+  },
+  "speed_sub_kn": {
+   "value": 27,
+   "text": "25–27",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 400,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 120,
+   "text": "120 以上；俄文條目列 180",
+   "src": "A"
+  },
+  "crew": {
+   "value": 160,
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "2 座 OK-650 壓水式反應爐，各推動 1 具渦輪，雙軸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "launchers": {
+   "value": "R-39 垂直發射筒 20 管，位在帆罩前方",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "雙重橡膠繩氣動避震、機械分塊安裝；艦體敷 800 噸吸音橡膠；7 葉低轉速螺旋槳",
+   "src": "B"
+  },
+  "integration": {
+   "value": "「公共馬車」作戰資訊系統整合各感測器資料",
+   "src": "B"
+  },
+  "datalink": {
+   "value": "兩具浮標天線可在水下 150 公尺或冰下接收無線電與衛星訊號",
+   "src": "B"
+  },
+  "unit_cost": {
+   "value": "維持費每艘每年約 3 億盧布",
+   "src": "B"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "潛航排水量",
+   "48,000",
+   "噸",
+   "A"
+  ],
+  [
+   "飛彈",
+   "20",
+   "枚",
+   "A"
+  ],
+  [
+   "建造",
+   "6",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "艦內空間大，乘員 160 人可以在水下待上好幾個月。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Typhoon-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Typhoon-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 941 «Акула»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_941_«Акула»"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 941",
+   "url": "https://de.wikipedia.org/wiki/Projekt_941"
+  }
+ },
+ "aliases": [
+  "typhoon",
+  "941",
+  "akula",
+  "颱風"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "OK-650 壓水式反應爐 ×2",
+    "note": "各 190 MW",
+    "src": "A"
+   },
+   {
+    "name": "蒸汽渦輪 ×2",
+    "note": "各 50,000 shp",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×6",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "type-53-torpedo",
+    "note": "與反潛飛彈共 22 枚",
+    "src": "A"
+   },
+   {
+    "name": "RPK-2／RPK-6 反潛飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "r-39",
+    "note": "20 枚",
+    "src": "A"
+   },
+   {
+    "id": "bulava",
+    "note": "只有頓斯科伊號改裝試射",
+    "src": "A"
+   },
+   {
+    "name": "9K38 針式防空飛彈",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "「公共馬車」作戰資訊系統",
+    "src": "B"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "MRKP-58 暴風雪",
+    "src": "B"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-501 鰩-KS",
+    "src": "de"
+   },
+   {
+    "name": "鰩-2M",
+    "note": "TK-17、TK-20",
+    "src": "B"
+   },
+   {
+    "name": "鰩-3",
+    "note": "TK-208",
+    "src": "B"
+   },
+   {
+    "name": "MG-519 豎琴避雷聲納",
+    "src": "B"
+   },
+   {
+    "name": "MG-518 北方冰層測深儀",
+    "src": "B"
+   }
+  ],
+  "ew": [
+   {
+    "name": "MRP-21A 海灣-P",
+    "src": "de"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Typhoon-class submarine",
+    "俄文維基百科：Подводные лодки проекта 941 «Акула»",
+    "德文維基百科：Projekt 941",
+    "中文維基百科：941型核潜艇",
+    "日文維基百科：タイフーン型原子力潜水艦",
+    "法文維基百科：Classe Typhoon"
+   ]
+  }
+ },
+ "variants_note": "頓斯科伊號改裝成 941UM 型，當布拉瓦的試射艦。",
+ "combat_note": "沒有實戰使用。",
+ "ships": [
+  {
+   "name": "TK-208 Dmitriy Donskoy",
+   "zh": "德米特里·頓斯科伊號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1976-06-30",
+   "launched": "1979-09-27",
+   "commissioned": "1981-12-23",
+   "decommissioned": "2023",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "note": "改裝為布拉瓦試射艦；規劃保存為博物館",
+   "src": "A"
+  },
+  {
+   "name": "TK-202",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1978-04-22",
+   "launched": "1982-09-23",
+   "commissioned": "1983-12-28",
+   "decommissioned": "1999",
+   "status": "scrapped",
+   "homeport": "北方艦隊",
+   "note": "2009 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "TK-12",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1980-04-19",
+   "launched": "1983-12-17",
+   "commissioned": "1984-12-26",
+   "status": "scrapped",
+   "homeport": "北方艦隊",
+   "note": "2009 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "TK-13",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1982-02-23",
+   "launched": "1985-04-30",
+   "commissioned": "1985-12-26",
+   "status": "scrapped",
+   "homeport": "北方艦隊",
+   "note": "2009 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "TK-17 Arkhangelsk",
+   "zh": "阿爾漢格爾斯克號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1983-08-09",
+   "launched": "1986-12-12",
+   "commissioned": "1987-12-15",
+   "decommissioned": "2015",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "TK-20 Severstal",
+   "zh": "北方鋼鐵號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1985-08-27",
+   "launched": "1989-04-11",
+   "commissioned": "1989-12-19",
+   "decommissioned": "2015",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "TK-210",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "status": "cancelled",
+   "note": "未完工，1990 年拆解",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}
