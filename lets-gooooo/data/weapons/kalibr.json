@@ -1,0 +1,185 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kalibr",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "口徑巡弋飛彈",
+  "en": "3M-14 Kalibr"
+ },
+ "year": 1994,
+ "maker": "俄羅斯新星設計局",
+ "countries": [
+  "RU",
+  "IN",
+  "CN",
+  "VN",
+  "DZ",
+  "IR"
+ ],
+ "summary": "俄國艦艇與潛艦用的巡弋飛彈家族，有打陸地與打軍艦的型號。黑海艦隊的護衛艦與基洛級潛艦用它攻擊烏克蘭全境。",
+ "specs": {
+  "range": {
+   "value": 220,
+   "text": "外銷反艦型 3M-54E 220；對地型射程各方說法不同",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.8,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1780,
+   "text": "1,300–2,300（依型號）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.2,
+   "text": "6.2–8.9（依型號）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 450,
+   "text": "400–500",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋GLONASS，末端主動雷達（反艦型）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 3,
+   "text": "2–3；無 GLONASS 的外銷型 50",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭助推＋渦輪噴射",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": 50,
+   "text": "陸上 50–150；海面約 20",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "艦艇垂直發射器、潛艦魚雷管、貨櫃、車輛",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "國內約 98 萬美元；外銷反艦型約 650 萬美元",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kalibr (missile family)",
+    "The War Zone：基輔遭遇最複雜的一次齊射",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "速度",
+   "0.8",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "400–500",
+   "kg",
+   "A"
+  ],
+  [
+   "誤差",
+   "2–3",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "3M-14 為對地型、3M-54 為反艦型、91R 為反潛型；Club 為外銷名稱。",
+ "usage": [
+  {
+   "text": "貼著地形低飛，尋找地面雷達的死角。",
+   "src": "A"
+  },
+  {
+   "text": "潛艦可從水下魚雷管發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-05-16",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "9 枚自黑海射向基輔，烏方稱全數擊落",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋GLONASS",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動雷達（反艦型）",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "admiral-grigorovich-class",
+   "note": "UKSK 垂直發射器 8 管",
+   "src": "A"
+  },
+  {
+   "id": "kilo-class",
+   "note": "魚雷管發射，4 枚",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "caliber",
+  "3m-14",
+  "3m-54",
+  "club",
+  "口徑"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Kalibr (missile family)",
+   "url": "https://en.wikipedia.org/wiki/Kalibr_(missile_family)"
+  },
+  "B": {
+   "type": "新聞",
+   "title": "The War Zone：基輔遭遇最複雜的一次齊射",
+   "url": "https://www.twz.com/dozens-of-interceptors-fired-as-kyiv-faced-most-complex-barrage-yet"
+  },
+  "C": {
+   "type": "新聞",
+   "title": "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+   "url": "https://kyivindependent.com/air-defense-downs-18-missiles/"
+  }
+ }
+}

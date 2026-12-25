@@ -423,6 +423,89 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "jan13-1967",
+   "title": {
+    "zh": "一一三空戰",
+    "en": "13 January 1967 air battle"
+   },
+   "date": "1967-01-13",
+   "date_label": "1967-01-13",
+   "war": {
+    "id": "taiwan-strait",
+    "zh": "台海衝突",
+    "en": "Taiwan Strait conflict"
+   },
+   "location": {
+    "lat": 24.8,
+    "lng": 118.75,
+    "name": "台灣海峽 · 金門與泉州灣上空"
+   },
+   "sides": {
+    "a": {
+     "zh": "中華民國",
+     "countries": [
+      "TW"
+     ]
+    },
+    "b": {
+     "zh": "中華人民共和國",
+     "countries": [
+      "CN"
+     ]
+    }
+   },
+   "domain": "空戰 · 偵察機掩護",
+   "summary": "RF-104G 偵察機闖進廈門、惠安上空照相，解放軍升空八架殲-6 攔截。掩護的四架 F-104G 轉頭迎戰，雙方在泉州灣上空打了大約兩分鐘。國軍說擊落兩架殲-6，解放軍說自己一架都沒少；能確定的是楊敬宗少校的 F-104G 沒有回來。這是兩岸空軍最後一次空戰。",
+   "result": "國軍損失 1 架 F-104G、楊敬宗少校殉職；國軍稱擊落 2 架殲-6，解放軍稱無損失",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "2 或 0",
+     "label": "被擊落的殲-6（國軍／解放軍說法）",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "F-104G 損失",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "1",
+     "label": "楊敬宗少校殉職",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "4 對 8",
+     "label": "F-104G 掩護機對殲-6",
+     "side": "hit"
+    },
+    {
+     "icon": "msl",
+     "value": "48 發",
+     "label": "解放軍稱擊中 F-104G 所用砲彈",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "aim-9b",
+    "f-104",
+    "mig-19"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
+  },
+  {
    "id": "eilat-1967",
    "title": {
     "zh": "艾拉特號擊沉戰",
@@ -504,6 +587,95 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "lang-vei-1968",
+   "title": {
+    "zh": "朗維之戰",
+    "en": "Battle of Lang Vei"
+   },
+   "date": "1968-02-06",
+   "date_label": "1968-02-06 ～ 02-07",
+   "war": {
+    "id": "vietnam-war",
+    "zh": "越南戰爭",
+    "en": "Vietnam War"
+   },
+   "location": {
+    "lat": 16.6,
+    "lng": 106.67,
+    "name": "南越 · 廣治省朗維"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國／南越",
+     "countries": [
+      "US",
+      "VN"
+     ]
+    },
+    "b": {
+     "zh": "北越",
+     "countries": [
+      "VN"
+     ]
+    }
+   },
+   "domain": "陸戰 · 戰車夜襲",
+   "summary": "北越第一次在南越戰場投入戰車，PT-76 水陸戰車趁夜霧衝進美軍特種部隊的朗維營地。守軍的 106 公厘無後座力砲打掉幾輛，但用來近戰的 M72 火箭一再失靈，營地一個半小時內失守。美軍困在水泥指揮碉堡裡撐到隔天下午，靠寮國部隊與空襲掩護才逃出來。",
+   "result": "北越攻占營地；美軍 7 人死亡、3 人被俘，當地民兵死傷數百人",
+   "tiles": [
+    {
+     "icon": "tank",
+     "value": "11～16",
+     "label": "投入的 PT-76（說法不一）",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "7",
+     "label": "美軍死亡",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "3",
+     "label": "美軍被俘",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "309",
+     "label": "民兵死亡（Wikipedia）",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "90",
+     "label": "北越死亡（北越方面）",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "m40-recoilless",
+    "m72-law",
+    "m30-mortar",
+    "pt-76",
+    "d-20",
+    "ac-47",
+    "a-1-skyraider",
+    "ch-46"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
   },
   {
    "id": "rimon20-1970",
@@ -1022,6 +1194,98 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "morvarid-1980",
+   "title": {
+    "zh": "珍珠行動",
+    "en": "Operation Morvarid"
+   },
+   "date": "1980-11-28",
+   "date_label": "1980-11-27 ～ 11-28",
+   "war": {
+    "id": "iran-iraq-war",
+    "zh": "兩伊戰爭",
+    "en": "Iran–Iraq War"
+   },
+   "location": {
+    "lat": 29.8,
+    "lng": 48.75,
+    "name": "波斯灣北端 · 法奧半島外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "伊朗",
+     "countries": [
+      "IR"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "海戰 · 飛彈快艇 · 空海聯合",
+   "summary": "伊朗先派陸戰隊炸掉伊拉克架在外海油井平台上的雷達，再用兩艘飛彈快艇堵住港口，把伊拉克海軍引出來打。伊朗的培肯號擊沉對手後被冥河飛彈擊沉，趕來的 F-4 幽靈隨即用小牛飛彈掃蕩伊拉克快艇。這一天之後，伊拉克海軍在整場戰爭中幾乎沒有再出海。",
+   "result": "兩座平台的雷達被毀，伊拉克飛彈艇與魚雷艇損失慘重；伊朗損失培肯號與 1 架 F-4",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "培肯號沉沒",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "2–5",
+     "label": "伊拉克飛彈艇沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "1–4",
+     "label": "P-6 魚雷艇沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "F-4 被擊落",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "2",
+     "label": "米格-23、Su-22 被擊落（伊方說法）",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "harpoon",
+    "p-15-termit",
+    "agm-65",
+    "mk75",
+    "bofors-40mm",
+    "strela-2",
+    "type-53-torpedo",
+    "kaman-class",
+    "osa-class",
+    "f-4c",
+    "f-14",
+    "mig-23"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
+  },
+  {
    "id": "opera-1981",
    "title": {
     "zh": "歌劇院行動 · 空襲奧西拉克反應爐",
@@ -1278,6 +1542,97 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "san-luis-1982",
+   "title": {
+    "zh": "聖路易斯號的獨自巡邏",
+    "en": "The patrol of ARA San Luis"
+   },
+   "date": "1982-05-01",
+   "date_label": "1982-05-01 ～ 05-11",
+   "war": {
+    "id": "falklands-war",
+    "zh": "福克蘭戰爭",
+    "en": "Falklands War"
+   },
+   "location": {
+    "lat": -51.02,
+    "lng": -57.75,
+    "name": "福克蘭群島以北海域"
+   },
+   "sides": {
+    "a": {
+     "zh": "阿根廷",
+     "countries": [
+      "AR"
+     ]
+    },
+    "b": {
+     "zh": "英國",
+     "countries": [
+      "GB"
+     ]
+    }
+   },
+   "domain": "潛艦戰 · 反潛",
+   "summary": "阿根廷潛艦聖路易斯號帶著壞掉的射控電腦和一批大多不熟悉這型潛艦的乘員，獨自在福克蘭群島北方躲了將近一個月。它兩次摸進射程對英國巡防艦發射魚雷，全部失靈；英國兩百多枚反潛彈藥也沒有一枚打中它，甚至從頭到尾沒有找到它。",
+   "result": "雙方都沒有損失：阿根廷魚雷全部失靈，英國始終沒有找到潛艦",
+   "tiles": [
+    {
+     "icon": "tor",
+     "value": "3",
+     "label": "魚雷射出（另 1 枚卡在管內）",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "0",
+     "label": "擊沉",
+     "side": "hit"
+    },
+    {
+     "icon": "boom",
+     "value": "200+",
+     "label": "英國消耗的反潛彈藥",
+     "side": "b"
+    },
+    {
+     "icon": "heli",
+     "value": "2,253",
+     "label": "英國反潛直升機架次",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "雙方艦艇損失",
+     "side": "ok"
+    }
+   ],
+   "weapons": [
+    "sst-4",
+    "mk37",
+    "mk46",
+    "limbo",
+    "mk11-depth-charge",
+    "mk8-45in",
+    "type-209",
+    "type22",
+    "rothesay-class",
+    "sh-3",
+    "type21"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
   },
   {
    "id": "belgrano-1982",
@@ -1761,6 +2116,99 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "el-dorado-canyon-1986",
+   "title": {
+    "zh": "黃金峽谷行動",
+    "en": "Operation El Dorado Canyon"
+   },
+   "date": "1986-04-15",
+   "date_label": "1986-04-15",
+   "war": {
+    "id": "us-libya-1986",
+    "zh": "美國與利比亞衝突",
+    "en": "US–Libya confrontation"
+   },
+   "location": {
+    "lat": 32.88,
+    "lng": 13.18,
+    "name": "利比亞 · 的黎波里與班加西"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "利比亞",
+     "countries": [
+      "LY"
+     ]
+    }
+   },
+   "domain": "空襲 · 夜間低空突防",
+   "summary": "美國認定利比亞策劃柏林夜店爆炸案，十天後動用英國起飛的 F-111 與兩艘航艦的艦載機，同一時刻轟炸的黎波里和班加西。法國與西班牙不准飛越，F-111 得繞過整個西歐，來回 13 小時、空中加油 8 到 12 次。轟炸只持續十幾分鐘，防空系統被電子戰與反輻射飛彈壓制，但打擊格達費住所的主攻隊大半沒有投彈。",
+   "result": "五個目標都遭到轟炸；美國損失 1 架 F-111F 與 2 名組員，利比亞傷亡各說 37 至 60 人死亡",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "45",
+     "label": "攻擊機（計畫數）",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "227",
+     "label": "命中的炸彈（來源統計）",
+     "side": "hit"
+    },
+    {
+     "icon": "sam",
+     "value": "48",
+     "label": "反輻射飛彈發射",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "F-111F 被擊落",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "37–60",
+     "label": "利比亞死亡人數（說法不一）",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "gbu-10",
+    "mk-82",
+    "f-111",
+    "agm-88",
+    "agm-45",
+    "ef-111a",
+    "s-75",
+    "s-125",
+    "s-200",
+    "kc-10",
+    "a-7",
+    "a-6e",
+    "f-a-18c"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
   },
   {
    "id": "stark-1987",
@@ -2633,6 +3081,196 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "khasham-2018",
+   "title": {
+    "zh": "哈沙姆之戰",
+    "en": "Battle of Khasham"
+   },
+   "date": "2018-02-07",
+   "date_label": "2018-02-07 ～ 02-08",
+   "war": {
+    "id": "syrian-civil-war",
+    "zh": "敘利亞內戰",
+    "en": "Syrian civil war"
+   },
+   "location": {
+    "lat": 35.34,
+    "lng": 40.31,
+    "name": "敘利亞 · 代爾祖爾省康菲天然氣廠"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國／敘利亞民主力量",
+     "countries": [
+      "US",
+      "SY"
+     ]
+    },
+    "b": {
+     "zh": "親政府部隊／瓦格納",
+     "countries": [
+      "SY",
+      "RU"
+     ]
+    }
+   },
+   "domain": "陸戰 · 無人機 · 空中支援",
+   "summary": "五百多名親阿薩德部隊帶著戰車和火砲，夜裡進攻一座只有約 30 名美軍的天然氣廠，其中許多人是俄國瓦格納傭兵。美軍手上沒有任何打得穿戰車的武器，飛機又因對方帶著防空飛彈而不敢靠近。等防空系統關機、阿帕契趕到時，戰車已逼近到一公里內，接下來不到一小時就被打光。",
+   "result": "進攻方 10 輛戰車毀 9 輛、6 門火砲全毀，死亡估計 55 至 200 多人；美軍零傷亡",
+   "tiles": [
+    {
+     "icon": "tank",
+     "value": "9 / 10",
+     "label": "戰車被毀",
+     "side": "b"
+    },
+    {
+     "icon": "gun",
+     "value": "6 / 6",
+     "label": "火砲被毀",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "55～200+",
+     "label": "進攻方死亡（說法不一）",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "0",
+     "label": "美軍傷亡",
+     "side": "a"
+    },
+    {
+     "icon": "heli",
+     "value": "2 對",
+     "label": "阿帕契直升機打掉戰車群",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "m2-browning",
+    "agm-114",
+    "ah-64",
+    "ac-130",
+    "himars",
+    "m777",
+    "t-72",
+    "t-55",
+    "zu-23",
+    "m-atv",
+    "mq-9",
+    "f-15e",
+    "f-22",
+    "b-52"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
+  },
+  {
+   "id": "swift-retort-2019",
+   "title": {
+    "zh": "克什米爾上空的報復空襲",
+    "en": "Operation Swift Retort"
+   },
+   "date": "2019-02-27",
+   "date_label": "2019-02-27",
+   "war": {
+    "id": "india-pakistan-2019",
+    "zh": "2019 年印巴衝突",
+    "en": "2019 India–Pakistan skirmishes"
+   },
+   "location": {
+    "lat": 33.2,
+    "lng": 74.1,
+    "name": "克什米爾 · 拉朱里以西的實際控制線"
+   },
+   "sides": {
+    "a": {
+     "zh": "巴基斯坦",
+     "countries": [
+      "PK"
+     ]
+    },
+    "b": {
+     "zh": "印度",
+     "countries": [
+      "IN"
+     ]
+    }
+   },
+   "domain": "空戰 · 視距外飛彈",
+   "summary": "印度空襲巴基斯坦境內隔天，巴基斯坦在大白天派出約 25 架戰機，隔著實際控制線向印軍陣地投射滑翔炸彈，然後等印度戰機來追。一架米格-21 野牛追過控制線被擊落，飛行員被俘。同一時間，印度自己的防空飛彈在斯利那加附近誤擊一架友軍 Mi-17 直升機，機上六人全數喪生。",
+   "result": "印度損失 1 架米格-21 與 1 架遭友軍擊落的 Mi-17；印度宣稱擊落的 F-16 沒有獲得證實",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "約 25",
+     "label": "巴方出動飛機",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "米格-21 被擊落",
+     "side": "b"
+    },
+    {
+     "icon": "heli",
+     "value": "1",
+     "label": "Mi-17 遭友軍擊落",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "7",
+     "label": "Mi-17 事故死亡（含 1 名平民）",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "F-16 損失（美方清點說法）",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "h-4-sow",
+    "aim-120",
+    "r-73",
+    "r-77",
+    "spyder",
+    "mirage-5",
+    "mirage-iii",
+    "jf-17",
+    "f-16c",
+    "erieye",
+    "mig-21",
+    "su-30mki",
+    "mirage-2000",
+    "mi-17"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
+  },
+  {
    "id": "abqaiq-2019",
    "title": {
     "zh": "布蓋格油廠空襲",
@@ -2885,6 +3523,183 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "kyiv-kinzhal-2023",
+   "title": {
+    "zh": "基輔之夜 · 攔截匕首飛彈",
+    "en": "Kyiv air defence against Kinzhal"
+   },
+   "date": "2023-05-16",
+   "date_label": "2023-05-16",
+   "war": {
+    "id": "russia-ukraine-war",
+    "zh": "俄烏戰爭",
+    "en": "Russo-Ukrainian War"
+   },
+   "location": {
+    "lat": 50.45,
+    "lng": 30.52,
+    "name": "烏克蘭 · 基輔"
+   },
+   "sides": {
+    "a": {
+     "zh": "烏克蘭",
+     "countries": [
+      "UA"
+     ]
+    },
+    "b": {
+     "zh": "俄羅斯",
+     "countries": [
+      "RU"
+     ]
+    }
+   },
+   "domain": "飛彈戰 · 防空反飛彈",
+   "summary": "俄軍在凌晨從北、東、南三個方向，用空射、艦射和陸射飛彈同時打基輔，目標很可能就是剛到貨的愛國者。烏克蘭說 18 枚飛彈全數擊落，其中六枚是號稱無法攔截的匕首極音速飛彈；俄方則說摧毀了一套愛國者。美方後來證實系統受了輕傷，修理後照常運作。",
+   "result": "烏克蘭宣稱 18 枚飛彈與 9 架無人機全數擊落；愛國者輕微受損，3 人受傷",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "18",
+     "label": "來襲飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "6",
+     "label": "匕首極音速飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "sam",
+     "value": "18",
+     "label": "烏方宣稱擊落",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "3",
+     "label": "受傷",
+     "side": "a"
+    },
+    {
+     "icon": "tank",
+     "value": "輕微",
+     "label": "愛國者受損（美方）",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "patriot",
+    "kinzhal",
+    "kalibr",
+    "iskander-m",
+    "s-400",
+    "mig-31",
+    "admiral-grigorovich-class",
+    "shahed-136",
+    "orlan-10"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
+  },
+  {
+   "id": "sevastopol-2023",
+   "title": {
+    "zh": "塞凡堡船塢空襲",
+    "en": "Missile strike on the Sevastopol Shipyard"
+   },
+   "date": "2023-09-13",
+   "date_label": "2023-09-13",
+   "war": {
+    "id": "russia-ukraine-war",
+    "zh": "俄烏戰爭",
+    "en": "Russo-Ukrainian War"
+   },
+   "location": {
+    "lat": 44.61,
+    "lng": 33.54,
+    "name": "克里米亞 · 塞凡堡船廠"
+   },
+   "sides": {
+    "a": {
+     "zh": "烏克蘭",
+     "countries": [
+      "UA"
+     ]
+    },
+    "b": {
+     "zh": "俄羅斯",
+     "countries": [
+      "RU"
+     ]
+    }
+   },
+   "domain": "飛彈戰 · 打擊船塢內的潛艦",
+   "summary": "烏克蘭用空射巡弋飛彈打進俄國黑海艦隊母港，擊中同在乾船塢維修的潛艦頓河畔羅斯托夫號與登陸艦明斯克號。媒體分析認為這是首次用巡弋飛彈攻擊停在港內的俄國軍艦；黑海沿岸也沒有第二座同等級的船塢能替俄方大修艦艇。",
+   "result": "登陸艦明斯克號與潛艦頓河畔羅斯托夫號重創；俄方說擊落 7 枚飛彈與 3 艘無人艇",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "10",
+     "label": "巡弋飛彈（俄方統計）",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "7",
+     "label": "俄方宣稱擊落",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "潛艦重創",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "登陸艦重創",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "24",
+     "label": "受傷（當地官員）",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "storm-shadow",
+    "s-400",
+    "pantsir",
+    "ak-176",
+    "su-24",
+    "kilo-class",
+    "ropucha-class",
+    "project-22160"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
   },
   {
    "id": "carney-2023",
@@ -3326,6 +4141,94 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "midnight-hammer-2025",
+   "title": {
+    "zh": "午夜之錘行動",
+    "en": "Operation Midnight Hammer"
+   },
+   "date": "2025-06-22",
+   "date_label": "2025-06-22",
+   "war": {
+    "id": "twelve-day-war-2025",
+    "zh": "十二日戰爭",
+    "en": "Twelve-Day War"
+   },
+   "location": {
+    "lat": 34.88,
+    "lng": 51,
+    "name": "伊朗 · 福爾多、納坦茲、伊斯法罕"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊朗",
+     "countries": [
+      "IR"
+     ]
+    }
+   },
+   "domain": "空襲 · 潛射巡弋飛彈",
+   "summary": "以色列與伊朗開戰九天後，美國動用 7 架 B-2 從密蘇里州直飛 18 小時，對埋在山裡的福爾多濃縮廠投下 13.6 噸重的鑽地彈，這是該彈首次實戰。一艘潛艦同時對伊斯法罕發射巡弋飛彈，另一批 B-2 往太平洋飛當誘餌。伊朗防空一發未射，但設施毀損到什麼程度至今仍有爭議。",
+   "result": "三處核設施遭轟炸；美方沒有損失，毀損程度各方評估不同",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "7",
+     "label": "B-2 主攻機",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "14",
+     "label": "GBU-57 鑽地彈（首次實戰）",
+     "side": "a"
+    },
+    {
+     "icon": "msl",
+     "value": "30",
+     "label": "潛射戰斧（美方只說超過 24 枚）",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "125+",
+     "label": "參與飛機",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "0",
+     "label": "伊朗防空射擊",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "gbu-57",
+    "tomahawk",
+    "agm-88",
+    "b-2",
+    "kc-135",
+    "f-35",
+    "f-22",
+    "ohio-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-25T08:00:00Z"
   },
   {
    "id": "dena-2026",

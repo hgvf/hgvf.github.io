@@ -1,0 +1,164 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gbu-57",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "penetrator",
+ "icon": "bomb",
+ "name": {
+  "zh": "GBU-57 巨型鑽地彈",
+  "en": "GBU-57 Massive Ordnance Penetrator"
+ },
+ "year": 2011,
+ "maker": "美國波音",
+ "countries": [
+  "US"
+ ],
+ "summary": "重 12 噸多的鑽地炸彈，只有 B-2 帶得動，專門打山裡和地底的設施。2025 年 6 月 22 日首次實戰，14 枚落在伊朗福爾多與納坦茲。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-57A/B MOP",
+    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
+    "The War Zone：午夜之錘行動已知細節"
+   ]
+  },
+  "weight_kg": {
+   "value": 12304,
+   "text": "規格表 27,125 lb（約 12,304），通稱 30,000 lb 級",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 80,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2423,
+   "text": "AFX-757 4,590 lb＋PBXN-114 752 lb（約 2,423）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Eglin 高強度合金鋼殼侵徹彈",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-57A/B MOP",
+    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
+    "The War Zone：午夜之錘行動已知細節"
+   ]
+  },
+  "guidance": {
+   "value": "GPS＋慣性",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-57A/B MOP",
+    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
+    "The War Zone：午夜之錘行動已知細節"
+   ]
+  },
+  "launch_platforms": {
+   "value": "B-2（2 枚）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-57A/B MOP",
+    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
+    "The War Zone：午夜之錘行動已知細節"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "約 12.3",
+   "噸",
+   "A"
+  ],
+  [
+   "長度",
+   "6.2",
+   "m",
+   "A"
+  ],
+  [
+   "首戰",
+   "14",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "改良到 GBU-57F/B，共七個版本。",
+ "usage": [
+  {
+   "text": "靠重量和硬鋼外殼衝進岩層，再讓延時引信在深處引爆。",
+   "src": "A"
+  },
+  {
+   "text": "福爾多那次，前一枚先炸開通風井的蓋子，後面幾枚順著井道往下打。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-06-22",
+   "conflict": "十二日戰爭",
+   "who": "美國空軍",
+   "result": "福爾多 12 枚、納坦茲 2 枚",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "GPS＋慣性",
+   "note": "尾部控制面修正",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "b-2",
+   "note": "2 枚",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "mop",
+  "bunker buster",
+  "鑽地彈",
+  "gbu57"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：GBU-57A/B MOP",
+   "url": "https://en.wikipedia.org/wiki/GBU-57A/B_MOP"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2025 United States strikes on Iranian nuclear sites",
+   "url": "https://en.wikipedia.org/wiki/2025_United_States_strikes_on_Iranian_nuclear_sites"
+  },
+  "C": {
+   "type": "新聞",
+   "title": "The War Zone：午夜之錘行動已知細節",
+   "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
+  }
+ }
+}

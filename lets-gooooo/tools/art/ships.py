@@ -117,7 +117,7 @@ def underwater(L):
         cyl((X(.30), y, -5.2), (X(.075), y, -6.4), .35, 'gun', n=10); cyl((X(.12), y, -3), (X(.12), y, -6), .3, 'gun', n=8); prism([(X(.03), -2), (X(.056), -2), (X(.052), -7.2), (X(.034), -7.2)], y - .3, y + .3, 'red')
         for k in range(5):
             with at(X(.072), y, -6.4, roll=k * 72): box(0, 0, 1.4, .5, .9, 2.2, 'brass')
-SCREWS = {'perry': (1, 1), 'ara-general-belgrano': (4, 1), 'saar3-class': (4, 2), 'osa-class': (3, 2), 'nimitz-class': (4, 2), 'ford': (4, 2)}  # shafts, rudders; everything else has two of each
+SCREWS = {'perry': (1, 1), 'kaman-class': (4, 2), 'ara-general-belgrano': (4, 1), 'saar3-class': (4, 2), 'osa-class': (3, 2), 'nimitz-class': (4, 2), 'ford': (4, 2)}  # shafts, rudders; everything else has two of each
 DOME = {'burke', 'kongo', 'atago', 'maya', 'sejong', 'tico', 'spruance', 'type26'}
 def underside(name, L):
     """Screws, shafts, rudders and bow sonar for the turnable model, scaled to the hull drawn when FULL is set."""
@@ -531,3 +531,39 @@ def tarangini():
         else: prism([(x - .3, 7), (x - 11, 7.6), (x - 8.4, 20), (x - .3, 18)], -.08, .08, 'cream'); prism([(x - .3, 18.8), (x - 7.6, 20.6), (x - .3, 28)], -.08, .08, 'cream')
     for a, b, c in (((27.2, 7.8), (s.x(.80), 27), (s.x(.86), 8.4)), ((24, 6.8), (s.x(.80), 19), (s.x(.84), 7))): prism([a, b, c], -.07, .07, 'cream')
     for a, b, c in (((s.x(.76), 26), (s.x(.52), 10), (s.x(.70), 11)), ((s.x(.48), 27), (s.x(.25), 9), (s.x(.42), 11))): prism([a, b, c], -.07, .07, 'cream')
+
+# ---------- fifth batch ----------
+@model('type-209', 55.9, plat='type209', **SUB)
+def type209(): boat(55.9, 3.1, m='subd', sail=(.50, .645, 4.0, 1.9), planes='hull', stern=.36, bow=.16, hump=1)
+@model('kilo-class', 73.8, plat='kilo', **SUB)
+def kilo():
+    boat(73.8, 4.95, m='subd', sail=(.47, .70, 4.6, 2.4), planes='hull', stern=.38, bow=.2, hump=1); box(11.6, 0, 8.7, 1.0, 2.0, .9, 'glass')
+@model('ohio-class', 170.7, plat='ohio', **SUB)
+def ohio():
+    boat(170.7, 6.4, sail=(.755, .81, 6.4, 2.2), planes='sail', stern=.24, bow=.1); X = lambda u: (u - .5) * 170.7; body([(X(.30), .3, .3, 5.6), (X(.34), 3.6, 2.0, 5.2), (X(.73), 3.6, 2.0, 5.2), (X(.752), .3, .3, 5.6)], 'sub', 20); [cyl((X(.36) + i * 5.3, s * 1.7, 6.6), (X(.36) + i * 5.3, s * 1.7, 7.35), 1.25, 'subd', n=16) for i in range(12) for s in S2]
+@model('kaman-class', 47, plat='kaman')
+def kaman():
+    s = Ship(47, 7, [(0, 1.9), (.6, 2.3), (1, 4.0)], keel=.6); s.blk(.46, .74, .62, 0, 2.0, i=.3, f=1.0, b=.3); s.bridge(.55, .71, .52, 1.9, 3.8, f=.9, i=.3); s.lat(.54, 2, 9.0, .9, .3, bays=4); s.pole(.54, 8.8, 11.6, .12, yards=((8, 1.6),)); s.put(g.nav_radar, .54, 9.2, k=.7); s.put(g.dome_small, .59, 3.7, k=.5); s.put(g.mk75, .865, .1, k=.85, name='gun'); s.put(g.bofors40, .07, .1, yaw=180, k=.62); s.blk(.36, .47, .4, 0, .9, i=.2)
+    for u, y in ((.2, 1), (.31, -1)): s.put(g.harpoon_quad, u, .1, yaw=y * 60, k=.72, name='harpoon')
+@model('_p6', 25.4, plat='p6')
+def p6():
+    s = Ship(25.4, 6.24, [(0, 1.3), (.6, 1.8), (1, 3.0)], keel=.45); s.blk(.42, .66, .46, 0, 1.4, i=.25, f=.8); s.bridge(.48, .6, .38, 1.3, 2.7, f=.6, i=.2); s.pole(.45, 1.4, 6.4, .14, yards=((4.8, 1.0),)); s.put(g.nav_radar, .45, 4.8, k=.55); s.put(g.oerlikon35, .78, .1, k=.85); s.put(g.oerlikon35, .2, .1, yaw=180, k=.85); [cyl((s.x(.36), k * 2.35, 2.35), (s.x(.68), k * 2.5, 2.75), .36, 'navyd') for k in S2]
+@model('admiral-grigorovich-class', 124.8, plat='grigorovich')
+def grigorovich():
+    s = Ship(124.8, 15.2, [(0, 5.6), (.6, 5.9), (.82, 7.6), (1, 10.6)]); s.ports(.25, .88); s.flight(.015, .14); s.blk(.15, .26, .84, 0, 5.8, i=.6, b=.3); s.blk(.147, .152, .42, .3, 4.8, 'gun'); s.blk(.25, .52, .74, 0, 3.8, i=.6); s.funnel(.36, .43, .46, 3.6, 9.6, b=1.6); s.blk(.33, .45, .5, 3.6, 6.4, i=.6)
+    s.blk(.50, .73, .9, 0, 5.6, i=1.0, f=1.4, b=.6); s.bridge(.585, .715, .74, 5.4, 9.0, f=1.8, i=.9); s.tower(.545, .615, .42, 5, 17.0, f=2.0, b=1.2, i=1.6); s.pole(.575, 17, 23, .35, yards=((18.4, 3.0),)); s.put(g.sps49, .575, 17.6, k=.75); s.tower(.455, .50, .3, 3.6, 11.4, f=1.0, b=1.0, i=1.0); s.put(g.dome_small, .478, 11.4, k=.9); s.put(g.dome_small, .66, 8.8, k=.9); [s.put(g.stir, .52, 5.6, y=k * 3.6, k=.7) for k in S2]
+    s.vls(.735, .765, .42, 1.0); s.vls(.775, .81, .46, .5); s.put(g.ak176, .885, .2, k=1.15, name='gun'); s.put(g.limbo, .83, .4, k=.9); [s.put(g.ak630, .235, 5.8, y=k * 4.2, yaw=180 - k * 40, k=.95) for k in S2]; [s.put(g.mk32_tubes, .31, 3.8, y=k * 5.0, yaw=k * 80, k=.9) for k in S2]; s.boats(.40, 4.4, .42, 7, 'orange')
+@model('ropucha-class', 112.5, plat='ropucha')
+def ropucha():
+    s = Ship(112.5, 15, [(0, 7.0), (.45, 7.2), (.8, 8.6), (.86, 10.2), (1, 11.6)], keel=1.2, fine=.72, rake=.03); s.ports(.06, .9, -2.6); s.blk(.09, .50, .86, 0, 3.4, i=.5); s.blk(.18, .48, .78, 3.2, 6.4, i=.5, f=.6); s.bridge(.36, .47, .84, 6.2, 9.6, f=1.0, i=.5); s.funnel(.215, .30, .56, 6.2, 11.0, b=1.4); s.lat(.395, 9.4, 20, 2.2, .8, bays=5); s.pole(.395, 20, 25, .25, yards=((21.4, 2.6),)); s.put(g.nav_radar, .395, 20.4, k=1.4); s.put(g.nav_radar, .44, 9.6)
+    s.put(g.ak230, .515, 3.4, k=1.5, name='gun'); s.blk(.50, .53, .42, 0, 3.4, i=.4); s.put(g.ak230, .13, 3.6, yaw=180, k=1.5); s.boats(.33, 5.0, .47, 7.5, 'orange'); [s.blk(.58 + i * .1, .655 + i * .1, .62, 0, .5, 'navyd') for i in range(3)]; s.put(g.crane, .56, .1, yaw=180, k=.8)
+    [s.put(lambda: (cyl((0, 0, 0), (0, 0, 1.4), .5, 'navyd'), box(.2, 0, 2.2, 1.8, 2.4, 1.2, 'gun')), .88, .1, y=k * 3.4, k=.9) for k in S2]; [cyl((s.x(.965), k * 1.6, 11.2), (s.x(.965), k * 1.6, 13.4), .16, 'navyd') for k in S2]
+@model('project-22160', 94, plat='bykov')
+def bykov():
+    s = Ship(94, 14, [(0, 4.6), (.2, 4.6), (.21, 5.8), (.7, 6.4), (1, 9.4)], fine=.5); s.flight(.015, .2); s.blk(.215, .50, .86, 0, 4.6, i=1.1, b=.3); s.blk(.212, .217, .46, .3, 4.0, 'gun'); s.blk(.48, .735, .9, 0, 4.8, i=1.2, f=2.0); s.bridge(.56, .71, .74, 4.6, 8.0, f=2.0, i=1.2); s.tower(.50, .60, .46, 7.0, 15.6, f=2.0, b=1.6, i=2.0); s.pole(.545, 15.4, 21, .3, yards=((17, 2.4),)); s.put(g.dome_small, .565, 15.6, k=.9); s.funnel(.36, .43, .44, 4.4, 7.4, b=1.2); s.put(g.dome_small, .655, 8.0, k=.8)
+    s.put(g.ak176, .85, .1, k=1.05, name='gun'); [s.put(g.oerlikon, .47, 4.8, y=k * 4.4, yaw=k * 80) for k in S2]; s.boats(.30, 1.6, .46, 6.5, 'orange')
+    with at(s.x(.11), 0, s.z(.1) + .1, yaw=180): box(0, 0, 1.0, 6.4, 2.6, 1.3, 'green'); [cyl((x, s_ * 1.1, .4), (x, s_ * 1.45, .4), .4, 'gun', n=14) for x in (-2.2, -1.1, 0, 1.1, 2.2) for s_ in S2]; box(-.3, 0, 2.6, 2.8, 2.3, 1.8, 'green'); box(1.4, 0, 3.0, .3, 1.5, 1.3, 'army'); box(-1.6, 0, 4.0, .4, 2.4, .8, 'army')
+@model('_type21-decoy', 117)
+def type21_decoy():
+    """Frigate with its noise-making decoy streaming astern."""
+    type21(); tube([(-57, 0, 4), (-64, 0, -3), (-82, 0, -9.4)], .22, 'gun'); body([(-79, .1, .1, -9.6), (-80, .7, .7, -9.8), (-84, .8, .8, -10), (-87, .3, .3, -10)], 'yellow', 16); [box(-86.6, 0, -10, 1.6, a, b, 'yellow') for a, b in ((2.6, .25), (.25, 2.6))]

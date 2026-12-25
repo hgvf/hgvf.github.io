@@ -1,0 +1,195 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-88",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-88 HARM 反輻射飛彈",
+  "en": "AGM-88 HARM"
+ },
+ "year": 1985,
+ "maker": "美國德州儀器，後為雷神與諾格",
+ "countries": [
+  "US",
+  "DE",
+  "IT",
+  "AU",
+  "JP",
+  "KR",
+  "TR",
+  "GR",
+  "ES",
+  "UA"
+ ],
+ "summary": "追著雷達電波飛的飛彈，對方只要開機就會被打。1986 年 3 月在錫德拉灣首次實戰，隔月轟炸利比亞那夜又打了 36 枚。",
+ "specs": {
+  "range": {
+   "value": 148,
+   "text": "高空 148；中空 80；低空 25",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.9,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 361,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.17,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 25.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 68,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "WAU-7/B 高爆破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動雷達尋標，可追干擾源；後期加 GPS/INS",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia：1986 United States bombing of Libya"
+   ]
+  },
+  "propulsion": {
+   "value": "Thiokol SR113-TC-1 雙推力固體火箭",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia：1986 United States bombing of Libya"
+   ]
+  },
+  "launch_platforms": {
+   "value": "F-4G、EA-6B、A-7E、F/A-18、F-16、F-15E、EA-18G、F-35、MiG-29、Su-27",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "28.4 萬美元（E 型 87 萬）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia：1986 United States bombing of Libya"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "148",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2.9",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "68",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AGM-88A",
+   "year": 1985,
+   "note": "首批量產型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "AGM-88E（AARGM）換新導引段；AGM-88G 為增程型。",
+ "usage": [
+  {
+   "text": "尋標器自己聽敵方雷達的電波，不需要載機照射。",
+   "src": "A"
+  },
+  {
+   "text": "對方一關雷達，早期型就容易失去目標；AGM-88E 加裝毫米波雷達來補這個弱點。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1986-03",
+   "conflict": "美國與利比亞衝突",
+   "who": "美國海軍",
+   "result": "首次實戰，A-7E 攻擊利比亞 S-200 陣地",
+   "src": "A"
+  },
+  {
+   "date": "1986-04-15",
+   "conflict": "美國與利比亞衝突",
+   "who": "美國海軍",
+   "result": "A-7E 與 F/A-18A 壓制班加西一帶防空",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "被動雷達尋標",
+   "note": "鎖定雷達電波",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "a-7",
+   "note": "首次實戰發射的載機",
+   "src": "A"
+  },
+  {
+   "id": "f-a-18c",
+   "note": "可掛載",
+   "src": "A"
+  },
+  {
+   "id": "f-15e",
+   "note": "可掛載",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "harm",
+  "哈姆",
+  "反輻射"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-88 HARM",
+   "url": "https://en.wikipedia.org/wiki/AGM-88_HARM"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：1986 United States bombing of Libya",
+   "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  }
+ }
+}

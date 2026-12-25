@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "iskander-m",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "9K720 伊斯坎德爾-M 飛彈系統",
+  "en": "9K720 Iskander-M (SS-26 Stone)"
+ },
+ "year": 2006,
+ "maker": "俄羅斯科洛姆納 KBM；沃特金斯克廠生產",
+ "countries": [
+  "RU",
+  "AM",
+  "DZ",
+  "BY"
+ ],
+ "summary": "俄國的車載短程彈道飛彈，彈道壓得低、飛行中會閃，還會放誘餌。2023 年 5 月 16 日與匕首、口徑一起射向基輔。",
+ "specs": {
+  "range": {
+   "value": 500,
+   "text": "400–500",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6.2,
+   "text": "2,100 m/s（約 6.2 馬赫，換算）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3800,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 92,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 700,
+   "text": "480–700",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "破片、子彈藥、侵徹、溫壓或核彈頭",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋GLONASS＋數位影像比對",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K720 Iskander",
+    "The War Zone：基輔遭遇最複雜的一次齊射",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
+   ]
+  },
+  "apogee_km": {
+   "value": 50,
+   "text": "壓低彈道，低於 50",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "單節固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "9P78-1 發射車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 300 萬美元（每枚）",
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "9P78-1，載 2 枚",
+   "src": "A"
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K720 Iskander",
+    "The War Zone：基輔遭遇最複雜的一次齊射",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
+   ]
+  },
+  "warhead_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K720 Iskander",
+    "The War Zone：基輔遭遇最複雜的一次齊射",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
+   ]
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "有，部分批次會釋放",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "500",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2,100",
+   "m/s",
+   "A"
+  ],
+  [
+   "彈頭",
+   "480–700",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "Iskander-K 為巡弋飛彈型（9M728／9M729），Iskander-E 為外銷型。",
+ "usage": [
+  {
+   "text": "一直在大氣層內飛，可以用尾翼轉彎，比一般彈道飛彈難預測。",
+   "src": "A"
+  },
+  {
+   "text": "同一套系統也能發射 Iskander-K 巡弋飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-05-16",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "3 枚地面發射彈道飛彈射向基輔，來源寫 S-400 或伊斯坎德爾",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "慣性＋GLONASS",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "光學影像比對",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "units": [
+  {
+   "name": "Russian missile brigades",
+   "zh": "俄軍飛彈旅",
+   "country": "RU",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 160,
+   "note": "13 個旅，每旅 12 套，另有 4 套在卡普斯京亞爾；飛彈庫存約 600 枚（2025 年 6 月）",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "ss-26",
+  "9m723",
+  "伊斯坎德爾",
+  "stone"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K720 Iskander",
+   "url": "https://en.wikipedia.org/wiki/9K720_Iskander"
+  },
+  "B": {
+   "type": "新聞",
+   "title": "The War Zone：基輔遭遇最複雜的一次齊射",
+   "url": "https://www.twz.com/dozens-of-interceptors-fired-as-kyiv-faced-most-complex-barrage-yet"
+  },
+  "C": {
+   "type": "新聞",
+   "title": "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+   "url": "https://kyivindependent.com/air-defense-downs-18-missiles/"
+  }
+ }
+}

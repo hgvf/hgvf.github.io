@@ -1,0 +1,304 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-200",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "S-200 安加拉防空系統（SA-5）",
+  "en": "S-200 Angara/Vega (SA-5 Gammon)"
+ },
+ "year": 1967,
+ "maker": "蘇聯阿爾馬茲（KB-1）",
+ "countries": [
+  "SU",
+  "RU",
+  "LY",
+  "SY",
+  "IR",
+  "UA",
+  "IN",
+  "KP",
+  "PL",
+  "KZ"
+ ],
+ "summary": "蘇聯為了打高空轟炸機造的巨型飛彈，一枚重七噸、射程兩百多公里。利比亞 1986 年 3 月用它打美國戰機，招來 HARM；一個月後的空襲夜，它又射了一輪沒有命中。",
+ "specs": {
+  "compat_missiles": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "range": {
+   "value": 255,
+   "text": "240–255（5V28E）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "ceiling_m": {
+   "value": 40800,
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "固定式發射架",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 1,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "radar": {
+   "value": "P-14 預警雷達＋PRV-17 測高雷達",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "5N62（Square Pair）H 波段連續波照射",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "mobility": {
+   "value": "固定陣地",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-200 missile system",
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia：AGM-88 HARM"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "255",
+   "km",
+   "A"
+  ],
+  [
+   "射高",
+   "40,800",
+   "m",
+   "A"
+  ],
+  [
+   "飛彈重",
+   "7,018",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "S-200A",
+   "year": 1967,
+   "note": "原始型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "S-200V、S-200M、S-200VE、S-200D 逐步加長射程。",
+ "usage": [
+  {
+   "text": "四根助推火箭先把它推到高速，主引擎再點火追目標。",
+   "src": "A"
+  },
+  {
+   "text": "對低空、會閃的戰機效果很差；它原本是要打高空大型機。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1986-03-24",
+   "conflict": "美國與利比亞衝突",
+   "who": "利比亞",
+   "result": "向美國 F-14 發射未中，陣地遭 HARM 攻擊",
+   "src": "C"
+  },
+  {
+   "date": "1986-04-15",
+   "conflict": "美國與利比亞衝突",
+   "who": "利比亞",
+   "result": "的黎波里一帶有 4 個單位、24 具發射架",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "半主動雷達",
+   "note": "靠 5N62 照射目標",
+   "src": "A"
+  }
+ ],
+ "units": [
+  {
+   "name": "Libyan Arab Air Defence",
+   "zh": "利比亞防空軍（1986 年）",
+   "country": "LY",
+   "branch": "防空",
+   "status": "disbanded",
+   "qty": 24,
+   "note": "的黎波里一帶 4 個單位、24 具發射架",
+   "src": "B"
+  },
+  {
+   "name": "Islamic Republic of Iran Air Defense Force",
+   "zh": "伊朗防空軍",
+   "country": "IR",
+   "branch": "防空",
+   "status": "active",
+   "qty": 10,
+   "note": "10 套（2026 年條目）",
+   "src": "A"
+  },
+  {
+   "name": "Bulgarian Air Force",
+   "zh": "保加利亞空軍",
+   "country": "BG",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 12,
+   "note": "12 具發射架（2026 年條目）",
+   "src": "A"
+  },
+  {
+   "name": "Kazakh Air Defense Forces",
+   "zh": "哈薩克防空軍",
+   "country": "KZ",
+   "branch": "防空",
+   "status": "active",
+   "qty": 3,
+   "note": "1 個連、3 套（2026 年條目）",
+   "src": "A"
+  },
+  {
+   "name": "Korean People's Army Air Force",
+   "zh": "北韓空軍",
+   "country": "KP",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 10,
+   "note": "10 套，妥善狀況存疑",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "sa-5",
+  "s200",
+  "gammon",
+  "安加拉"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：S-200 missile system",
+   "url": "https://en.wikipedia.org/wiki/S-200_missile_system"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：1986 United States bombing of Libya",
+   "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-88 HARM",
+   "url": "https://en.wikipedia.org/wiki/AGM-88_HARM"
+  }
+ }
+}

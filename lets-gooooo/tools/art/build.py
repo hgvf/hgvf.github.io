@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kit
 from PIL import Image, ImageDraw
 from land_air import MODELS
-for m in ('ships', 'gear', 'modern'):
+for m in ('ships', 'gear', 'modern', 'strike'):
     try: MODELS.update(__import__(m).MODELS)
     except ModuleNotFoundError: pass
 ART = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'art')
@@ -15,7 +15,7 @@ kit.THREADS = 1 if a.part != '1/1' else 0; what = a.what.split(','); i, n = map(
 def platform(im, a, b, top, air):
     """Unit-card picture on a 200-pixel-wide grid: hull from x=10 to 192, waterline at y=50 (or centred)."""
     H, gh = (65, 32.5) if top else (56, 33 if air else 50); L = (b[0] - a[0]) * im.width; k = 182 / L; up = a[1] * im.height * k; dn = (1 - a[1]) * im.height * k; W = im.width * k
-    k *= min(1, (gh - 1) / up, (H - 1 - gh) / dn if top or air else 1, 196 / W); s = kit.pixel(im, max(8, round(im.width * k))); q = (s.width - 2) / im.width; out = Image.new('RGBA', (200, H)); x = 101 - (a[0] + b[0]) / 2 * im.width * q - 1; x = round(min(max(x, 1), 199 - s.width)) if s.width < 198 else 1; y = round(gh - a[1] * im.height * q) - 1
+    k *= min(1, (gh - 1) / up, (H - 2 - gh) / dn if top or air else 1, 196 / W); s = kit.pixel(im, max(8, round(im.width * k))); q = (s.width - 2) / im.width; out = Image.new('RGBA', (200, H)); x = 101 - (a[0] + b[0]) / 2 * im.width * q - 1; x = round(min(max(x, 1), 199 - s.width)) if s.width < 198 else 1; y = round(gh - a[1] * im.height * q) - 1
     out.alpha_composite(s.crop((max(0, -x), max(0, -y), s.width, s.height)), (max(0, x), max(0, y))); return out
 def waves(im, y=50):
     d = ImageDraw.Draw(im)
@@ -24,7 +24,7 @@ def waves(im, y=50):
     im.paste((0, 0, 0, 0), (0, y + 4, im.width, im.height)); return im
 # Landing-gear doors etched on the belly, in metres from the middle of the aircraft: nose (x0, x1, half width), main (x0, x1, y0, y1). Approximate.
 DOORS = {'f-16c': ((1.2, 2.7, .28), (-1.7, .1, .2, .8)), 'f-15': ((3.0, 4.9, .3), (-2.9, -.9, .6, 1.4)), 'f-14': ((4.0, 6.1, .35), (-3.2, -.9, 1.2, 2.0)), 'f-ck-1': ((2.4, 3.9, .25), (-2.3, -.8, .55, 1.1)), 'a-6e': ((3.4, 5.0, .4), (-1.4, .4, .75, 1.4)), 'dagger': ((1.7, 3.4, .26), (-2.6, -1.0, .5, 1.3)), 'super-etendard': ((2.4, 4.0, .28), (-1.6, -.1, .4, 1.1)), 'sea-harrier': ((2.4, 3.9, .3), (-1.9, -.4, 0, .42)), 'kc-130h': ((9.4, 11.4, .6), (-3.2, 1.4, 1.5, 2.1)), 'sp-2h-neptune': ((6.4, 8.2, .5), (-2.6, .8, 3.3, 4.3)), 'learjet-35': ((3.9, 5.3, .25), (-1.0, .1, .35, 1.5))}
-SUBS = {'churchill', 'soryu-class', 'hai-kun-class', 'type-212a', 'daphne-class', 'balao-class', 'yono-class', 'magura-v5', 'foxtrot-class', 'los-angeles-class'}
+SUBS = {'churchill', 'soryu-class', 'hai-kun-class', 'type-212a', 'daphne-class', 'balao-class', 'yono-class', 'magura-v5', 'foxtrot-class', 'los-angeles-class', 'type-209', 'kilo-class', 'ohio-class'}
 def spin(name, m):
     """Model for the drag-to-rotate view: spin/<id>.bin with the whole hull, screws and gear doors. The Burke has one per flight."""
     import ships

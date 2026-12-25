@@ -1,0 +1,240 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aim-120",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIM-120 先進中程空對空飛彈",
+  "en": "AIM-120 AMRAAM"
+ },
+ "year": 1991,
+ "maker": "美國休斯，後為雷神",
+ "countries": [
+  "US",
+  "TW",
+  "JP",
+  "KR",
+  "PK",
+  "SA",
+  "TR",
+  "UA",
+  "GB",
+  "DE"
+ ],
+ "summary": "美國的射後不理中程飛彈，發射後自己開雷達找目標。2019 年 2 月 27 日，巴基斯坦用它擊落印度一架 MiG-21，印度軍方拿出彈體殘骸當證據。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "length_m": {
+   "value": 3.65,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 17.8,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.484,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 20,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "guidance": {
+   "value": "慣性＋資料鏈中段修正，末端主動雷達",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "F-15、F-16、F/A-18、F-22、F-35、NASAMS 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 109.5 萬美元",
+   "src": "A"
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-120 AMRAAM",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "印度政府新聞局：2019-02-28 三軍聯合聲明"
+   ]
+  },
+  "datalink": {
+   "value": "有",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "長度",
+   "3.65",
+   "m",
+   "A"
+  ],
+  [
+   "彈頭",
+   "20",
+   "kg",
+   "A"
+  ],
+  [
+   "單價",
+   "109.5",
+   "萬美元",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIM-120A",
+   "year": 1991,
+   "note": "首批",
+   "src": "A"
+  },
+  {
+   "name": "AIM-120C",
+   "year": 1996,
+   "note": "剪短彈翼，可放進 F-22 彈艙",
+   "src": "A"
+  }
+ ],
+ "variants_note": "射程依型號不同，本條目沒有單一數字，因此留空。",
+ "usage": [
+  {
+   "text": "先靠慣性導航與載機資料鏈飛近，最後自己打開雷達，載機可以提早轉身離開。",
+   "src": "A"
+  },
+  {
+   "text": "印度展示的殘骸證明 F-16 參戰；巴基斯坦原先說沒有用 F-16。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2019-02-27",
+   "conflict": "2019 年印巴衝突",
+   "who": "巴基斯坦",
+   "result": "擊落印度 MiG-21 Bison，飛行員被俘後獲釋",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋資料鏈",
+   "note": "由載機更新目標",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動雷達",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "f-16c",
+   "note": "巴基斯坦 F-16 使用",
+   "src": "B"
+  },
+  {
+   "id": "f-22",
+   "note": "機內 6 枚",
+   "src": "A"
+  },
+  {
+   "id": "f-35",
+   "note": "機內 4 枚",
+   "src": "A"
+  },
+  {
+   "id": "f-15e",
+   "note": "最多 8 枚",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "amraam",
+  "aim120",
+  "slammer"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-120 AMRAAM",
+   "url": "https://en.wikipedia.org/wiki/AIM-120_AMRAAM"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
+   "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
+  },
+  "C": {
+   "type": "政府",
+   "title": "印度政府新聞局：2019-02-28 三軍聯合聲明",
+   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1566724"
+  }
+ }
+}

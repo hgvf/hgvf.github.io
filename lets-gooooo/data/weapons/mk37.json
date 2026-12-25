@@ -1,0 +1,172 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk37",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 37 魚雷",
+  "en": "Mark 37 torpedo"
+ },
+ "year": 1956,
+ "maker": "美國西屋",
+ "countries": [
+  "US",
+  "AR",
+  "IL",
+  "NL"
+ ],
+ "summary": "美國潛艦用的電動反潛魚雷，靠聲納自己找安靜的目標。1982 年阿根廷潛艦聖路易斯號也用過，聽到爆炸聲卻沒有英國軍艦或潛艦受損。",
+ "specs": {
+  "range": {
+   "value": 21,
+   "text": "23,000 碼（約 21 km，17 節）；10,000 碼（約 9.1 km，26 節）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 26,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 305,
+   "text": "對深度 1,000 呎以內的目標有效（約 305）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 649,
+   "text": "1,430 lb（約 649）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.43,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 48.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 150,
+   "text": "330 lb HBX-3（約 150）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆，觸發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "陀螺儀直航，被動再轉主動聲納；Mod 1 線導",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Mk 46 銀鋅電池、雙速電動馬達",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦（21 吋管加導軌）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 37 torpedo",
+    "Wikipedia：ARA San Luis (S-32)",
+    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "26",
+   "節",
+   "A"
+  ],
+  [
+   "射程",
+   "21",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "150",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mod 0",
+   "year": 1956,
+   "note": "無線導",
+   "src": "A"
+  }
+ ],
+ "variants_note": "Mod 1 加線導；NT37C 至 F 為 1970 年代後的改裝型。",
+ "usage": [
+  {
+   "text": "先安靜游近，剩約 700 碼才打開主動聲納。",
+   "src": "A"
+  },
+  {
+   "text": "目標比 20 節快就很難追上。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-08",
+   "conflict": "福克蘭戰爭",
+   "who": "阿根廷",
+   "result": "聖路易斯號對疑似潛艦目標發射一枚，12 分鐘後聽到爆炸，沒有證實戰果",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "接近",
+   "method": "被動聲納",
+   "note": "聽目標噪音",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動聲納",
+   "note": "約 700 碼開始",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type-209",
+   "note": "阿根廷潛艦使用",
+   "src": "B"
+  }
+ ],
+ "aliases": [
+  "mark 37",
+  "nt37"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 37 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_37_torpedo"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：ARA San Luis (S-32)",
+   "url": "https://en.wikipedia.org/wiki/ARA_San_Luis_(S-32)"
+  },
+  "C": {
+   "type": "分析",
+   "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
+   "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
+  }
+ }
+}

@@ -301,7 +301,7 @@ def moskit():
     msl(9.4, .78, nose=.14, tail=(.11, .01, .06, .01, .75), wings_=(.55, .36, .42, .36, .95), nm='gun', m='jet', bands=((.82, .008, 'orange'),))
     for k in range(4):
         with at(roll=45 + 45 + k * 90 - 45): body([(-4.2, .1, .12, .5), (-3.4, .26, .26, .55), (.6, .26, .26, .55), (1.0, .24, .24, .55)], 'jet', 14); cyl((.98, 0, .55), (1.05, 0, .55), .2, 'black', n=14)
-rec('tomahawk', 6.25, .52, nose=.1, booster=(.12, 1.0, None, 'gun'), tail=(.19, .14, .16, .14, .85, 4, 45), wings_=(.56, .49, .53, .48, 2.4, 2, 90), blunt=True, m='jet', nm='jetd', intake=(.28, .38, .5, .4), bands=((.8, .008, 'yellow'),))
+rec('tomahawk', 6.25, .52, plat='tomahawk', nose=.1, booster=(.12, 1.0, None, 'gun'), tail=(.19, .14, .16, .14, .85, 4, 45), wings_=(.56, .49, .53, .48, 2.4, 2, 90), blunt=True, m='jet', nm='jetd', intake=(.28, .38, .5, .4), bands=((.8, .008, 'yellow'),))
 @model('asroc', 4.85, **MS)
 def asroc(): msl(4.85, .36, nose=.05, booster=(.48, .92, (.12, .8), 'white'), blunt=True, m='green', nm='black', bands=((.48, .03, 'gun'), (.93, .02, 'orange'), (.72, .012, 'gun')))
 def torpedo(l, d, m, nm, bands, n=2):

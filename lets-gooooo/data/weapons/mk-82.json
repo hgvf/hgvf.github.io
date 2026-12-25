@@ -1,0 +1,153 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk-82",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "unguided",
+ "icon": "bomb",
+ "name": {
+  "zh": "Mk 82 500 磅炸彈",
+  "en": "Mark 82"
+ },
+ "year": null,
+ "maker": "美國通用動力",
+ "countries": [
+  "US"
+ ],
+ "summary": "美國最常見的 500 磅通用炸彈，換上不同尾翼和導引套件就能變成減速彈、雷射炸彈或衛星炸彈。1986 年夜襲利比亞時，F-111F 與 A-6E 都帶了減速型。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 82 bomb",
+    "Wikipedia：1986 United States bombing of Libya"
+   ]
+  },
+  "weight_kg": {
+   "value": 241,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.21,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 27.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 89,
+   "text": "89（炸藥）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Tritonal、Comp H-6 或 PBXN-109 高爆",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 82 bomb",
+    "Wikipedia：1986 United States bombing of Libya"
+   ]
+  },
+  "guidance": {
+   "value": "無（可加裝 JDAM 或雷射套件）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 82 bomb",
+    "Wikipedia：1986 United States bombing of Libya"
+   ]
+  },
+  "launch_platforms": {
+   "value": "幾乎所有美製攻擊機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 4,000 美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "241",
+   "kg",
+   "A"
+  ],
+  [
+   "炸藥",
+   "89",
+   "kg",
+   "A"
+  ],
+  [
+   "單價",
+   "4,000",
+   "美元",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "衍生彈有 GBU-12、GBU-22、GBU-38 與 Paveway IV。1950 年代起服役，確切年份未查到。",
+ "usage": [
+  {
+   "text": "低空投放用減速型，張開尾翼慢慢落下，飛機才來得及飛遠。",
+   "src": "A"
+  },
+  {
+   "text": "加上衛星導引套件就變成 GBU-38 JDAM，加雷射尋標器就是 GBU-12。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1986-04-15",
+   "conflict": "美國與利比亞衝突",
+   "who": "美國空軍、海軍",
+   "result": "減速型投下約 180 枚，F-111F 帶 72 枚、A-6E 帶 108 枚",
+   "src": "B"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "f-111",
+   "note": "利比亞行動使用",
+   "src": "B"
+  },
+  {
+   "id": "a-6e",
+   "note": "利比亞行動使用",
+   "src": "B"
+  },
+  {
+   "id": "f-15e",
+   "note": "可掛載",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "mk82",
+  "snakeye",
+  "蛇眼",
+  "500磅"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 82 bomb",
+   "url": "https://en.wikipedia.org/wiki/Mark_82_bomb"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：1986 United States bombing of Libya",
+   "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  }
+ }
+}
