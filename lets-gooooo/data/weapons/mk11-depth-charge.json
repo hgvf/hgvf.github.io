@@ -1,0 +1,181 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk11-depth-charge",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "mortar",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 11 空投深水炸彈",
+  "en": "Mk 11 depth charge"
+ },
+ "year": null,
+ "maker": "英國",
+ "countries": [
+  "GB"
+ ],
+ "summary": "英國海軍直升機用的深水炸彈，設定深度後靠水壓引爆。1982 年兩枚就讓一艘潛艦再也不能下潛。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "speed_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆，水壓定深引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "無（空投後自由下沉）",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "威塞克斯、胡蜂、山貓、灰背隼、野貓直升機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Depth charge",
+    "Wikipedia：Operation Paraquet",
+    "Wikipedia：Westland Wasp"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "引爆方式",
+   "水壓",
+   "定深",
+   "A"
+  ],
+  [
+   "本戰投放",
+   "2",
+   "枚",
+   "B"
+  ],
+  [
+   "現役型",
+   "Mod 3",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "現役型為 Mk 11 Mod 3。",
+ "usage": [
+  {
+   "text": "從直升機投在潛艦前方或上方，靠水中衝擊波破壞壓力殼與壓載水艙。",
+   "src": "A"
+  },
+  {
+   "text": "對貼近水面的潛艦特別有效，魚雷在淺水反而難以搜索。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-04-25",
+   "conflict": "福克蘭戰爭 · 南喬治亞",
+   "who": "英國安特里姆號威塞克斯直升機",
+   "result": "2 枚炸傷聖塔菲號左舷壓載水艙、引擎座與螺旋槳軸",
+   "src": "B"
+  }
+ ],
+ "aliases": [
+  "深水炸彈",
+  "depth charge",
+  "mk 11"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Depth charge",
+   "url": "https://en.wikipedia.org/wiki/Depth_charge"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Paraquet",
+   "url": "https://en.wikipedia.org/wiki/Operation_Paraquet"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Westland Wasp",
+   "url": "https://en.wikipedia.org/wiki/Westland_Wasp"
+  }
+ },
+ "todo": [
+  "服役年份與裝藥量未查到"
+ ],
+ "mounted_on": [
+  {
+   "id": "wessex",
+   "note": "2 枚",
+   "src": "A"
+  },
+  {
+   "id": "wasp",
+   "note": "2 枚",
+   "src": "A"
+  }
+ ]
+}

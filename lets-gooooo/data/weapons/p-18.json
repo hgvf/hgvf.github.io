@@ -1,0 +1,146 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "p-18",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "ground",
+ "icon": "radar",
+ "name": {
+  "zh": "P-18 米波預警雷達",
+  "en": "P-18 Terek (Spoon Rest D)"
+ },
+ "year": 1970,
+ "maker": "蘇聯高爾基 SKB 設計局（今 NNIIRT）",
+ "countries": [
+  "RU",
+  "RS",
+  "UA",
+  "PL",
+  "HU",
+  "VN"
+ ],
+ "summary": "車載米波對空警戒雷達。波長約兩公尺，匿蹤外形對它的效果較差；1999 年 F-117 被擊落的那一夜，南斯拉夫飛彈營就有一部 P-18。",
+ "specs": {
+  "band": {
+   "value": "VHF（米波）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 250,
+   "src": "A",
+   "note": "最大值；目標高度越低距離越短"
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-18 radar",
+    "俄文維基百科：П-18"
+   ]
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-18 radar",
+    "俄文維基百科：П-18"
+   ]
+  },
+  "peak_power": {
+   "value": "260 kW",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "方位 360 度，仰角 −5 到 +15 度",
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-18 radar",
+    "俄文維基百科：П-18"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-18 radar",
+    "俄文維基百科：П-18"
+   ]
+  },
+  "radar_type": {
+   "value": "二維機械掃描，16 組八木天線",
+   "src": "A"
+  },
+  "role": {
+   "value": "對空預警、替防空飛彈指示目標",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "頻段",
+   "VHF",
+   "米波",
+   "A"
+  ],
+  [
+   "最大距離",
+   "250",
+   "km",
+   "A"
+  ],
+  [
+   "峰值功率",
+   "260",
+   "kW",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "P-18",
+   "year": 1970,
+   "note": "由 P-12 發展而來",
+   "src": "A"
+  }
+ ],
+ "variants_note": "各國有數位化升級型，例如 P-18M。",
+ "usage": [
+  {
+   "text": "兩輛卡車就能載走，一輛裝電子設備、一輛裝天線。",
+   "src": "A"
+  },
+  {
+   "text": "只給方位與距離，高度要靠另一部測高雷達。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1999-03-27",
+   "conflict": "科索沃戰爭",
+   "who": "南斯拉夫第 250 旅第 3 營",
+   "result": "參與偵測並擊落 F-117A",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "spoon rest",
+  "terek",
+  "1rl131"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：P-18 radar",
+   "url": "https://en.wikipedia.org/wiki/P-18_radar"
+  },
+  "B": {
+   "type": "維基",
+   "title": "俄文維基百科：П-18",
+   "url": "https://ru.wikipedia.org/wiki/П-18"
+  }
+ }
+}

@@ -1,0 +1,177 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tigerfish",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "虎魚重型魚雷",
+  "en": "Mk 24 Tigerfish"
+ },
+ "year": 1980,
+ "maker": "英國馬可尼水下系統",
+ "countries": [
+  "GB",
+  "BR",
+  "TR",
+  "CL",
+  "VE"
+ ],
+ "summary": "英國的線導聲響歸向魚雷，早期型可靠度很差，1982 年征服者號帶著它卻不敢用。",
+ "specs": {
+  "range": {
+   "value": 39,
+   "text": "39（低速）／13（高速）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 35,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tigerfish (torpedo)",
+    "Wikipedia：ARA General Belgrano"
+   ]
+  },
+  "weight_kg": {
+   "value": 1550,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 134,
+   "text": "134 起",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Torpex 高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導至被動聲納抓到目標，末段被動歸向，可選主動",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "銀鋅電池電動馬達",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tigerfish (torpedo)",
+    "Wikipedia：ARA General Belgrano"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13–39",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "35",
+   "節",
+   "A"
+  ],
+  [
+   "彈重",
+   "1,550",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mod 0",
+   "year": 1979,
+   "note": "只能反潛，可靠度約 40%",
+   "src": "A"
+  },
+  {
+   "name": "Mod 1",
+   "year": 1980,
+   "note": "加上反艦能力，1980 年先發給艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Mod 2",
+   "year": 1987,
+   "note": "鞏固計畫後的可靠版",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "潛艦透過導線修正航向，直到魚雷自己的聲納抓到目標。",
+   "src": "A"
+  },
+  {
+   "text": "早期型發射時容易往下沉而扯斷導線，Mod 0 只有約 40% 正常作動。",
+   "src": "A"
+  },
+  {
+   "text": "1980 年代「鞏固計畫」後可靠度才達標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-02",
+   "conflict": "福克蘭戰爭",
+   "who": "英國征服者號",
+   "result": "艦上備有虎魚，但因可靠度不足改用 Mk 8",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "線導",
+   "note": "由潛艦射控修正",
+   "src": "A"
+  },
+  {
+   "phase": "末段",
+   "method": "被動／主動聲納",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "mk24",
+  "mk 24",
+  "tigerfish"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Tigerfish (torpedo)",
+   "url": "https://en.wikipedia.org/wiki/Tigerfish_(torpedo)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：ARA General Belgrano",
+   "url": "https://en.wikipedia.org/wiki/ARA_General_Belgrano"
+  }
+ }
+}

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type42",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-24T17:51:15Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -245,6 +245,21 @@
    "type": "維基",
    "title": "Wikipedia：Sea Dart",
    "url": "https://en.wikipedia.org/wiki/Sea_Dart"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Oerlikon 20 mm cannon",
+   "url": "https://en.wikipedia.org/wiki/Oerlikon_20_mm_cannon"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Corvus chaff launcher",
+   "url": "https://en.wikipedia.org/wiki/Corvus_chaff_launcher"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
   }
  },
  "ships": [
@@ -523,5 +538,22 @@
    "src": "T42"
   }
  ],
- "ships_asof": "2026-12"
+ "ships_asof": "2026-12",
+ "loadout": [
+  {
+   "id": "oerlikon-20mm",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "corvus",
+   "note": "2 座",
+   "src": "B"
+  },
+  {
+   "id": "uaa1-abbey-hill",
+   "note": "1978 年起",
+   "src": "C"
+  }
+ ]
 }

@@ -1,0 +1,199 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "arrow-3",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "bmd",
+ "icon": "missile",
+ "name": {
+  "zh": "箭式 3 型反彈道飛彈",
+  "en": "Arrow 3 (Hetz 3)"
+ },
+ "year": 2017,
+ "maker": "以色列航太工業、美國波音",
+ "countries": [
+  "IL",
+  "DE"
+ ],
+ "summary": "專門在大氣層外攔截彈道飛彈，用直接撞擊摧毀目標。2024 年 4 月 13–14 日大量升空，攔截伊朗從一千多公里外打來的彈道飛彈。",
+ "specs": {
+  "range": {
+   "value": 2400,
+   "text": "約 2,400（報導值）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "ceiling_m": {
+   "value": 100000,
+   "text": "高於 100 公里（大氣層外）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "warhead_type": {
+   "value": "無炸藥，直接撞擊",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性導引＋萬向尋標頭，可轉 90 度",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩節火箭＋推力向量",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "固定式發射井",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Arrow 3",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "攔截高度",
+   "100+",
+   "km",
+   "A"
+  ],
+  [
+   "服役",
+   "2017",
+   "年",
+   "A"
+  ],
+  [
+   "段數",
+   "2",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "前一代箭式 2 型在大氣層內攔截、用破片彈頭；3 型改到大氣層外直接撞擊，兩者並用。",
+ "usage": [
+  {
+   "text": "越早在太空中攔下，彈頭碎片越不會落在自己國土。",
+   "src": "A"
+  },
+  {
+   "text": "2023 年 11 月首次實戰攔截成功，擊落葉門來襲飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-11-09",
+   "conflict": "紅海危機",
+   "who": "以色列",
+   "result": "首次攔截成功，擊落飛向艾拉特的飛彈",
+   "src": "A"
+  },
+  {
+   "date": "2024-04-14",
+   "conflict": "2024 年伊朗襲擊以色列",
+   "who": "以色列",
+   "result": "攔截伊朗彈道飛彈的主力之一",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性導引",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "萬向尋標頭、直接撞擊",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "hetz",
+  "箭3",
+  "arrow"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Arrow 3",
+   "url": "https://en.wikipedia.org/wiki/Arrow_3"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：April 2024 Iranian strikes on Israel",
+   "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  }
+ }
+}

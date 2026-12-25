@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sp-2h-neptune",
  "status": "draft",
- "revision": "2026-12-24T14:00:00Z",
+ "revision": "2026-12-24T17:51:15Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -259,6 +259,11 @@
    "type": "維基",
    "title": "Wikipedia：Lockheed P-2 Neptune",
    "url": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AN/APS-20",
+   "url": "https://en.wikipedia.org/wiki/AN/APS-20"
   }
  },
  "variants_note": "SP-2H 是 P-2H 的反潛升級型；日本另有川崎 P-2J",
@@ -275,5 +280,12 @@
    "note": "歷年各型合計至少 16 架；1982 年追蹤雪菲爾號"
   }
  ],
- "units_asof": "2026-12"
+ "units_asof": "2026-12",
+ "loadout": [
+  {
+   "id": "apr-neptune",
+   "note": "機腹雷達罩",
+   "src": "A"
+  }
+ ]
 }

@@ -1,0 +1,189 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk48",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 48 重型魚雷",
+  "en": "Mark 48 torpedo"
+ },
+ "year": 1972,
+ "maker": "美國 Gould、休斯、洛克希德馬丁",
+ "countries": [
+  "US",
+  "AU",
+  "BR",
+  "CA",
+  "NL",
+  "TW"
+ ],
+ "summary": "美國潛艦唯一的重型魚雷，1972 年服役後一直沒在實戰發射，直到 2026 年 3 月才由夏洛特號首次用於擊沉德納號。台灣也是使用國之一。",
+ "specs": {
+  "range": {
+   "value": 38,
+   "text": "38（55 節，估計）；50（40 節，估計）；官方只說 5 浬以上",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 65,
+   "text": "65（估計）；官方 28 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 800,
+   "text": "800（估計）；官方 366 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1676,
+   "text": "1,558（原型）／1,676（ADCAP）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.8,
+   "text": "5.8（19 呎）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 293,
+   "text": "293（647 磅）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆藥，設計在船底下方引爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導＋主被動聲納尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "往復式活塞引擎（Otto II 燃料）＋泵噴",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "539 萬美元（2022）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "293",
+   "kg",
+   "A"
+  ],
+  [
+   "直徑",
+   "53",
+   "cm",
+   "A"
+  ],
+  [
+   "重量",
+   "1,676",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 48 Mod 1",
+   "year": 1972,
+   "note": "首批服役型",
+   "src": "A"
+  },
+  {
+   "name": "Mk 48 ADCAP",
+   "year": 1988,
+   "note": "強化型，更快更深",
+   "src": "A"
+  },
+  {
+   "name": "Mk 48 Mod 7 CBASS",
+   "year": 2008,
+   "note": "寬頻聲納",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "拖著一條導線讓潛艦隨時修正；導線斷了也能自己找目標。",
+   "src": "A"
+  },
+  {
+   "text": "設計在龍骨下方爆炸，讓氣泡把船腰折斷。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2026-03-04",
+   "conflict": "2026 年伊朗戰爭",
+   "who": "美國",
+   "result": "首次實戰，發射兩枚命中一枚，德納號沉沒",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "發射後",
+   "method": "線導",
+   "note": "潛艦透過導線修正",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主被動聲納",
+   "note": "自行搜尋並追蹤",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "mk-48",
+  "adcap",
+  "mark 48"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Mark 48 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_48_torpedo"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Sinking of IRIS Dena",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_IRIS_Dena"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Ohio-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Ohio-class_submarine"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "los-angeles-class",
+   "note": "魚雷",
+   "src": "A"
+  },
+  {
+   "id": "ohio-class",
+   "note": "533 mm 魚雷管 4 具",
+   "src": "C"
+  }
+ ]
+}

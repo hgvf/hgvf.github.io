@@ -1,0 +1,195 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-114",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-114 地獄火飛彈",
+  "en": "AGM-114 Hellfire"
+ },
+ "year": 1984,
+ "maker": "美國洛克希德馬丁",
+ "countries": [
+  "US",
+  "GB",
+  "TW",
+  "AU",
+  "IL",
+  "JP",
+  "KR",
+  "IN",
+  "SA"
+ ],
+ "summary": "從直升機和無人機發射的雷射導引反裝甲飛彈。哈沙姆之戰中，一架 MQ-9 先打光所有地獄火，後來兩對阿帕契再用它打掉逼近的戰車。",
+ "specs": {
+  "range": {
+   "value": 11,
+   "text": "7.1–11（依彈道）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-114 Hellfire",
+    "Wikipedia：Battle of Khasham",
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+   ]
+  },
+  "weight_kg": {
+   "value": 47,
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-114 Hellfire",
+    "Wikipedia：Battle of Khasham",
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-114 Hellfire",
+    "Wikipedia：Battle of Khasham",
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+   ]
+  },
+  "warhead_kg": {
+   "value": 9,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "串聯高爆戰防、破片或金屬強化裝藥（依型號）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "半主動雷射；L 型為毫米波雷達",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-114 Hellfire",
+    "Wikipedia：Battle of Khasham",
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+   ]
+  },
+  "propulsion": {
+   "value": "Thiokol TX-657 固體火箭",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-114 Hellfire",
+    "Wikipedia：Battle of Khasham",
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+   ]
+  },
+  "launch_platforms": {
+   "value": "AH-64、MQ-9、MQ-1、AH-1W、MH-60 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 15 萬美元",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-114 Hellfire",
+    "Wikipedia：Battle of Khasham",
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "47",
+   "kg",
+   "A"
+  ],
+  [
+   "彈頭",
+   "9",
+   "kg",
+   "A"
+  ],
+  [
+   "單價",
+   "15",
+   "萬美元",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "AGM-114K 為雷射導引 II 型、L 為長弓雷達型、R 為多用途型、R9X 為無炸藥的刀片型。",
+ "usage": [
+  {
+   "text": "有人把雷射照在目標上，飛彈從上方俯衝打薄弱的車頂。",
+   "src": "A"
+  },
+  {
+   "text": "MQ-9 那一輪只打掉一門火砲，對方砲火沒有停。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2018-02-07",
+   "conflict": "敘利亞內戰",
+   "who": "美軍",
+   "result": "MQ-9 與 AH-64 發射，擊毀火砲與戰車",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "半主動雷射",
+   "note": "L 型改用主動毫米波雷達",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "ah-64",
+   "note": "最多 16 枚",
+   "src": "A"
+  },
+  {
+   "id": "mq-9",
+   "note": "對地主要武裝",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "hellfire",
+  "地獄火",
+  "agm114"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-114 Hellfire",
+   "url": "https://en.wikipedia.org/wiki/AGM-114_Hellfire"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Khasham",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  },
+  "C": {
+   "type": "報導",
+   "title": "Sandboxx：美軍特戰部隊如何擋住瓦格納",
+   "url": "https://www.sandboxx.us/news/how-us-special-forces-took-on-wagner-group-mercenaries-in-an-intense-4-hour-battle/"
+  }
+ }
+}

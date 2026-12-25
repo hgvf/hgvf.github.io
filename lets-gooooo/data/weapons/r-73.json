@@ -1,0 +1,204 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-73",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "R-73 射手空對空飛彈",
+  "en": "Vympel R-73 (AA-11 Archer)"
+ },
+ "year": 1984,
+ "maker": "蘇聯／俄羅斯 Vympel",
+ "countries": [
+  "SU",
+  "RU",
+  "IN",
+  "UA",
+  "CN",
+  "VN"
+ ],
+ "summary": "配合頭盔瞄準具的近距飛彈，飛行員轉頭看哪裡就能鎖哪裡。2019 年印度說一架 MiG-21 用 R-73E 擊落巴基斯坦 F-16，巴基斯坦否認。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "text": "30（R-74 為 40）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-73 (missile)",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 105,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.93,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 16.5,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.51,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 7.4,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-73 (missile)",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-73 (missile)",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "guidance": {
+   "value": "全向紅外線尋標",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": 40,
+   "text": "±40（R-73E ±45，R-74 ±60）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "MiG-21（升級）、MiG-29、MiG-31、Su-24、Su-27、Su-30、Su-35、幻象 2000（印度）、MAGURA V5 無人艇（烏克蘭）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-73 (missile)",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "helmet": {
+   "value": "可配頭盔瞄準具",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-73 (missile)",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "30",
+   "km",
+   "A"
+  ],
+  [
+   "離軸",
+   "40",
+   "度",
+   "A"
+  ],
+  [
+   "重量",
+   "105",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-73A",
+   "year": 1984,
+   "note": "原始型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "R-73E 為外銷型，R-74 離軸角更大。",
+ "usage": [
+  {
+   "text": "尋標器能看到偏離彈軸 40 度的目標，機頭不必對正敵機就能發射。",
+   "src": "A"
+  },
+  {
+   "text": "烏克蘭把它裝到 MAGURA 無人艇上打直升機與戰機。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2019-02-27",
+   "conflict": "2019 年印巴衝突",
+   "who": "印度",
+   "result": "官方稱擊落 1 架巴基斯坦 F-16；美方清點與巴方說法都不支持",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "紅外線尋標",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "mig-21",
+   "note": "印度升級型使用",
+   "src": "B"
+  },
+  {
+   "id": "su-24",
+   "note": "R-73E 自衛用",
+   "src": "A"
+  },
+  {
+   "id": "su-30mki",
+   "note": "可掛載",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "r73",
+  "archer",
+  "aa-11",
+  "射手"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：R-73 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-73_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
+   "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
+  }
+ }
+}

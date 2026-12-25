@@ -1,0 +1,166 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "corvus",
+ "status": "draft",
+ "revision": "2026-12-24T18:23:20Z",
+ "kind": "system",
+ "category": "ew",
+ "role": "decoy",
+ "icon": "ew",
+ "name": {
+  "zh": "烏鴉干擾絲發射器",
+  "en": "Corvus chaff launcher"
+ },
+ "year": 1967,
+ "maker": "維克斯（Vickers）",
+ "countries": [
+  "GB"
+ ],
+ "summary": "英國軍艦的八管干擾絲發射器。飛彈來襲時往空中射出金屬絲雲，讓飛彈雷達追錯目標。1982 年 5 月 4 日，格拉斯哥號一收到警示就發射它，謝菲爾德號卻沒有。",
+ "specs": {
+  "band": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Corvus chaff launcher",
+    "Wikipedia：Type 21 frigate",
+    "Wikipedia：HMS Coventry (D118)"
+   ]
+  },
+  "mode": {
+   "value": "質心干擾與分散誘餌兩種，射向與施放距離不同",
+   "src": "A"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Corvus chaff launcher",
+    "Wikipedia：Type 21 frigate",
+    "Wikipedia：HMS Coventry (D118)"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Corvus chaff launcher",
+    "Wikipedia：Type 21 frigate",
+    "Wikipedia：HMS Coventry (D118)"
+   ]
+  },
+  "ready_rounds": {
+   "value": 8,
+   "src": "A",
+   "note": "每座"
+  },
+  "role": {
+   "value": "反飛彈雷達誘餌",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "每座管數",
+   "8",
+   "管",
+   "A"
+  ],
+  [
+   "每艦",
+   "2",
+   "座",
+   "B"
+  ],
+  [
+   "射角",
+   "30",
+   "度",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "研發時稱 Knebworth；1967 年 2 月的海軍影片記錄了在驅逐艦欣喜號上的試射。",
+ "usage": [
+  {
+   "text": "旋轉基座帶八支固定 30 度仰角的發射管，由作戰中心按下按鈕發射。",
+   "src": "A"
+  },
+  {
+   "text": "射完要由水手從旁邊的彈藥箱用手重新裝填。",
+   "src": "A"
+  },
+  {
+   "text": "艦隊規定：確認超級軍旗雷達訊號後轉向威脅、加速並發射干擾絲。",
+   "src": "E"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭戰爭",
+   "who": "英國格拉斯哥號",
+   "result": "收到飛彈警示後立即發射干擾絲",
+   "src": "E"
+  },
+  {
+   "date": "1982-05-25",
+   "conflict": "福克蘭戰爭",
+   "who": "英國考文垂號",
+   "result": "裝有 2 座",
+   "src": "C"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type42",
+   "note": "2 座",
+   "src": "A"
+  },
+  {
+   "id": "type21",
+   "note": "2 座",
+   "src": "A"
+  },
+  {
+   "id": "rothesay-class",
+   "note": "2 座",
+   "src": "F"
+  }
+ ],
+ "aliases": [
+  "corvus",
+  "knebworth",
+  "干擾絲"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Corvus chaff launcher",
+   "url": "https://en.wikipedia.org/wiki/Corvus_chaff_launcher"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Type 21 frigate",
+   "url": "https://en.wikipedia.org/wiki/Type_21_frigate"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Coventry (D118)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Coventry_(D118)"
+  },
+  "D": {
+   "type": "影片",
+   "title": "帝國戰爭博物館：Knebworth – A Window Rocket System for the Royal Navy（1967 年 2 月）",
+   "url": "https://film.iwmcollections.org.uk/record/7516"
+  },
+  "E": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
+  },
+  "F": {
+   "type": "維基",
+   "title": "Wikipedia：Rothesay-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
+  }
+ }
+}

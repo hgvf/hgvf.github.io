@@ -1,0 +1,212 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "davids-sling",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "bmd",
+ "icon": "vls",
+ "name": {
+  "zh": "大衛投石索防空系統",
+  "en": "David's Sling (Magic Wand)"
+ },
+ "year": 2017,
+ "maker": "以色列拉斐爾、美國雷神",
+ "countries": [
+  "IL",
+  "FI",
+  "GR"
+ ],
+ "summary": "補上鐵穹與箭式中間那一層，攔截中程火箭、巡弋飛彈與短程彈道飛彈。攔截彈叫 Stunner，靠直接撞擊摧毀目標。",
+ "specs": {
+  "compat_missiles": {
+   "value": "Stunner",
+   "src": "A"
+  },
+  "range": {
+   "value": 180,
+   "text": "對飛機約 180、對彈道飛彈約 75（估計）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 40,
+   "text": "設計目標 40 起",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "missiles_per_launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "radar": {
+   "value": "EL/M-2084 AESA",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "EL/M-2084",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "mobility": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：David’s Sling",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "對空射程",
+   "180",
+   "km",
+   "A"
+  ],
+  [
+   "服役",
+   "2017",
+   "年",
+   "A"
+  ],
+  [
+   "單價",
+   "70",
+   "萬美元",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "公開資料沒有列出不同型號。",
+ "usage": [
+  {
+   "text": "攔截彈有兩種尋標頭，可以分辨誘餌與真目標。",
+   "src": "A"
+  },
+  {
+   "text": "2024 年 4 月與箭式 3 型一起對付伊朗飛彈。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-04-14",
+   "conflict": "2024 年伊朗襲擊以色列",
+   "who": "以色列",
+   "result": "多層防空的中間層",
+   "src": "B"
+  }
+ ],
+ "units_note": "以色列空軍防空部隊使用，部隊未逐一列出。",
+ "aliases": [
+  "大衛投石索",
+  "magic wand",
+  "stunner",
+  "大衛彈弓"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：David’s Sling",
+   "url": "https://en.wikipedia.org/wiki/David%27s_Sling"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：April 2024 Iranian strikes on Israel",
+   "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  }
+ }
+}

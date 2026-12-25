@@ -1,0 +1,227 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "magura-v5",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "MAGURA V5 無人艇",
+  "en": "MAGURA V5"
+ },
+ "year": 2023,
+ "maker": "烏克蘭（國防情報總局研製並使用）",
+ "countries": [
+  "UA"
+ ],
+ "summary": "裝滿炸藥、貼著海面衝向軍艦的烏克蘭遙控快艇。2024 年連續擊沉伊萬諾韋茨號等黑海艦隊艦艇。",
+ "specs": {
+  "range": {
+   "value": 833,
+   "text": "約 800（450 浬）",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAGURA V5",
+    "Wikipedia：Russian corvette Ivanovets"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": 78,
+   "text": "78（42 節；巡航 22 節）",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAGURA V5",
+    "Wikipedia：Russian corvette Ivanovets"
+   ]
+  },
+  "mtow_kg": {
+   "value": 1000,
+   "text": "不到 1,000",
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 320,
+   "text": "300–320",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.5,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAGURA V5",
+    "Wikipedia：Russian corvette Ivanovets"
+   ]
+  },
+  "warhead_kg": {
+   "value": 320,
+   "text": "300–320",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "衛星定位、慣性與影像，遙控操作",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAGURA V5",
+    "Wikipedia：Russian corvette Ivanovets"
+   ]
+  },
+  "sensors": {
+   "value": "攝影機，影像即時回傳",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "水面下水",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 27.3 萬美元",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAGURA V5",
+    "Wikipedia：Russian corvette Ivanovets"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAGURA V5",
+    "Wikipedia：Russian corvette Ivanovets"
+   ]
+  },
+  "autonomy": {
+   "value": "遠端遙控為主",
+   "src": "A"
+  },
+  "compat_weapons": {
+   "value": "改裝型可裝 R-73 改造的防空飛彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "艇長",
+   "5.5",
+   "m",
+   "A"
+  ],
+  [
+   "極速",
+   "42",
+   "節",
+   "A"
+  ],
+  [
+   "炸藥",
+   "320",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MAGURA V5",
+   "year": 2023,
+   "note": "自殺攻擊型",
+   "src": "A"
+  },
+  {
+   "name": "V5 防空型",
+   "year": 2024,
+   "note": "裝 R-73 改造的海龍防空飛彈",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "多艘成群，從不同方位在夜間接近，第一艘炸開缺口後，後面的瞄準同一處。",
+   "src": "A"
+  },
+  {
+   "text": "艇身低、雷達反射小，守方要靠目視與機砲攔截。",
+   "src": "A"
+  },
+  {
+   "text": "體積比 SBU 的海娃娃小，專門追擊航行中的軍艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-02-01",
+   "conflict": "俄烏戰爭 · 伊萬諾韋茨號",
+   "who": "烏克蘭國防情報總局第 13 小組",
+   "result": "擊沉飛彈艇伊萬諾韋茨號",
+   "src": "B"
+  },
+  {
+   "date": "2024-02-14",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "擊沉登陸艦凱薩庫尼科夫號",
+   "src": "A"
+  },
+  {
+   "date": "2024-03-05",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "擊沉巡邏艦謝爾蓋科托夫號",
+   "src": "A"
+  }
+ ],
+ "units": [
+  {
+   "name": "Group 13 (HUR)",
+   "zh": "國防情報總局第 13 特別小組",
+   "country": "UA",
+   "branch": "情報部門",
+   "status": "active",
+   "note": "執行伊萬諾韋茨號等攻擊",
+   "src": "B"
+  },
+  {
+   "name": "385th USV Brigade",
+   "zh": "第 385 無人水面艇旅",
+   "country": "UA",
+   "branch": "海軍",
+   "status": "active",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "magura",
+  "無人艇",
+  "海上無人機"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：MAGURA V5",
+   "url": "https://en.wikipedia.org/wiki/MAGURA_V5"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Russian corvette Ivanovets",
+   "url": "https://en.wikipedia.org/wiki/Russian_corvette_Ivanovets"
+  }
+ }
+}

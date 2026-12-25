@@ -2,7 +2,7 @@
 // Ported from the weapon demo; every fact now comes from data/weapons/*.json through js/adapt.js.
 import { FLG } from '../js/flags.js';
 import { DRAW } from '../js/engine/drawings.js';
-export function createApp({SRC,E,CC,CAT,DER,SUP,GRP,DIR,ALIAS,USE,SIM,PROF,GUIDE,GTERM},{NAMES,ART,SHAPE,MODEL,SPIN,CUT,specBox,onOpen,MK,onAdd}){
+export function createApp({SRC,E,CC,CAT,DER,SUP,GRP,DIR,ALIAS,USE,SIM,PROF,GUIDE,GTERM},{NAMES,ART,SHAPE,MODEL,SPIN,CUT,specBox,onOpen,onShow,MK,onAdd}){
 const F={
  I:{hull:'51–71',len:505,disp:8300,vls:90,fwd:29,heli:0,harp:1,radar:'spy1d',ciws:2,cal:54,crew:303},
  II:{hull:'72–78',len:505,disp:8400,vls:90,fwd:29,heli:0,harp:1,radar:'spy1d',ciws:2,cal:54,crew:0},
@@ -82,18 +82,6 @@ const shortName=id=>({spy1d:'SPY-1',spy6:'SPY-6',sqs53:'SQS-53',towed:'拖曳聲
 function gauge(v,max,label,txt){const a=Math.min(v/max,1),L=Math.PI*40;
  return '<div class="g glass"><svg viewBox="0 0 100 58"><path d="M10,52 A40,40 0 0 1 90,52" fill="none" stroke="#e3d3bd" stroke-width="8" stroke-linecap="round"/>'+(a>0?'<path d="M10,52 A40,40 0 0 1 90,52" fill="none" stroke="#b8562a" stroke-width="8" stroke-linecap="round" stroke-dasharray="'+(a*L).toFixed(1)+' 999"/>':'')+'</svg><div class="v">'+txt+'</div><div class="l">'+label+'</div></div>'}
 function gauges(){const s=F[fl];$('gauges').innerHTML=gauge(s.vls,122,'VLS 管',s.vls)+gauge(s.disp,10000,'排水量 t',fmt(Math.round(s.disp*1.01605)))+gauge(30,35,'航速 節','30')+gauge(s.len,520,'艦長 m',(s.len*.3048).toFixed(0))+gauge(s.crew||0,400,'乘員',s.crew||'—')}
-function viz(h){
- const s=F[fl];
- if(h==='mk41'){const cell=(n,c)=>Array.from({length:n},(_,i)=>'<rect x="'+(i%8*13)+'" y="'+(Math.floor(i/8)*13)+'" width="10" height="10" rx="2" fill="'+c+'"/>').join('');
-  const a=s.fwd,b=s.vls-s.fwd,hh=Math.ceil(b/8)*13;
-  return '<div class="vt">'+s.vls+'</div><div class="vs">艦艏 '+a+' + 艦艉 '+b+tag('Q')+'</div><svg width="240" viewBox="0 0 240 '+(hh+4)+'" style="margin-top:10px"><g>'+cell(a,'#b8562a')+'</g><g transform="translate(128,0)">'+cell(b,'#4f3a2a')+'</g></svg>'}
- if(h==='ciws'){const n=s.ciws==='2→1'?2:s.ciws;return '<div style="display:flex;gap:10px;align-items:center">'+[0,1].map(i=>'<svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="'+(i<n?'#b8562a':'#d8c6ae')+'" stroke-width="1.6"><path d="'+IC.ciws+'"/></svg>').join('')+'<div><div class="vt">'+s.ciws+'</div><div class="vs">座</div></div></div>'}
- if(h==='lm2500')return '<div style="display:flex;gap:6px">'+[0,1,2,3].map(()=>'<svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#b8562a" stroke-width="1.5"><path d="'+IC.engine+'"/></svg>').join('')+'</div><div class="vs" style="margin-top:6px">4 具 · 雙軸 · 100,000 shp'+tag('N')+'</div>';
- if(h==='mk45'){const cal=s.cal==='54→62'?62:s.cal,w=c=>c*3;return '<div class="vt">5"/'+cal+'</div><svg width="240" viewBox="0 0 240 40" style="margin-top:8px"><rect x="0" y="6" width="'+w(54)+'" height="8" rx="4" fill="'+(cal===54?'#b8562a':'#d8c6ae')+'"/><text x="'+(w(54)+6)+'" y="14" fill="#86695a" font-size="11">54 倍徑</text><rect x="0" y="24" width="'+w(62)+'" height="8" rx="4" fill="'+(cal===62?'#b8562a':'#d8c6ae')+'"/><text x="'+(w(62)+6)+'" y="32" fill="#86695a" font-size="11">62 倍徑</text></svg>'}
- if(h==='harp')return F[fl].harp?'<div style="display:flex;gap:2px;flex-wrap:wrap">'+Array.from({length:8},()=>'<svg width="22" height="32" viewBox="0 0 24 24" fill="none" stroke="#b8562a" stroke-width="1.5"><path d="'+IC.missile+'"/></svg>').join('')+'</div><div class="vs">最多 8 枚 · 2 × Mk 141'+tag('W')+'</div>':'';
- if(h==='heli')return '<div style="display:flex;gap:10px">'+[0,1].map(()=>'<svg width="54" height="40" viewBox="0 0 24 24" fill="none" stroke="#b8562a" stroke-width="1.4"><path d="'+IC.heli+'"/></svg>').join('')+'</div>';
- return '';
-}
 // statcast-style percentile
 function cohort(lb,u,id){
  let ks=pool(id).filter(k=>(E[k].st||[]).some(s=>s[0]===lb&&s[2]===u));
@@ -147,22 +135,14 @@ function tilesFor(list){
 function derived(id){ // for platforms: systems & munitions that list it
  const out=[];for(const k in E){const o=(E[k].on||[]).find(x=>x[0]===id);if(o&&!isShip(E[k]))out.push([k,o[1],o[2]])}return out;
 }
-function platCompare(id){
- const M=[['滿載排水量','t'],['艦長','m'],['航速','節'],['VLS','管'],['乘員','人']];
- const B=E.burke;const bv=lb=>{const s=B.st.find(x=>x[0]===lb);return s&&s[1]};
- if(id==='burke'){
-  return '<div class="sec"><h4>外國衍生與對照艦級</h4><div class="dcards">'+Object.keys(DER).map(k=>{const e=E[k];
-   return '<button class="dcard" data-e="'+k+'"><span class="row">'+sil(k,72,24)+'</span><b>'+esc(e.zh)+'</b><small>'+esc(DER[k].rel)+'</small>'+M.slice(0,4).map(([lb,u])=>{const s=e.st.find(x=>x[0]===lb);if(!s)return '';const d=(s[1]-bv(lb))/bv(lb)*100;return '<div class="dl"><span>'+lb+'</span><i class="'+(d>0.5?'up':d<-0.5?'dn':'eq')+'">'+(Math.abs(d)<0.5?'＝':(d>0?'+':'')+d.toFixed(0)+'%')+'</i></div>'}).join('')+'</button>'}).join('')+'</div></div>';
- }
- if(!DER[id]||!E[id].st.length)return '';
- const e=E[id];
- let h='<div class="sec"><h4>與原裝 Burke（Flight IIA）比較</h4>';
- h+=M.map(([lb,u])=>{const s=e.st.find(x=>x[0]===lb),b=bv(lb);if(!s||b==null)return '';const mx=Math.max(s[1],b),d=(s[1]-b)/b*100;
-  return '<div class="cmp2"><span class="lb">'+lb+'</span><div class="bb"><div class="trk"><i class="fill g" data-w="'+(b/mx*100).toFixed(1)+'"></i></div><span>'+fmt(b)+'</span><div class="trk"><i class="fill" data-w="'+(s[1]/mx*100).toFixed(1)+'"></i></div><span>'+fmt(s[1])+tag(s[3])+'</span></div><i class="dd '+(d>0.5?'up':d<-0.5?'dn':'eq')+'">'+(Math.abs(d)<0.5?'＝':(d>0?'+':'')+d.toFixed(0)+'%')+'</i></div>'}).join('');
- h+='<div class="vs" style="margin-top:4px"><span class="lgd g"></span>Burke　<span class="lgd"></span>'+esc(e.zh)+'　Burke 長噸已換算公噸</div></div>';
- h+='<div class="sec"><h4>模組換裝</h4><div class="swaps">'+DER[id].sw.map(([role,from,to,label,sr])=>'<div class="sw"><small>'+esc(role)+'</small><button class="chipb" data-e="'+from+'">'+ico(E[from].ic,16)+esc(shortName(from))+'</button><span class="ar">→</span>'+(to?'<button class="chipb cur2" data-e="'+to+'">'+ico(E[to].ic,16)+esc(label)+'</button>':'<span class="chipb off2">'+esc(label)+'</span>')+tag(sr)+'</div>').join('')+'</div></div>';
- return h;
+// Burke page: ships related to the class, as differences from it.
+function related(){
+ const M=[['滿載排水量','t'],['艦長','m'],['航速','節'],['VLS','管']],bv=lb=>{const s=E.burke.st.find(x=>x[0]===lb);return s&&s[1]};
+ return '<div class="sec"><h4>外國衍生與對照艦級</h4><div class="dcards">'+Object.keys(DER).map(k=>{const e=E[k];
+  return '<button class="dcard" data-e="'+k+'"><span class="row">'+sil(k,72,24)+'</span><b>'+esc(e.zh)+'</b><small>'+esc(DER[k].rel)+'</small>'+M.map(([lb,u])=>{const s=e.st.find(x=>x[0]===lb);if(!s)return '';const d=(s[1]-bv(lb))/bv(lb)*100;return '<div class="dl"><span>'+lb+'</span><i class="'+(d>0.5?'up':d<-0.5?'dn':'eq')+'">'+(Math.abs(d)<0.5?'＝':(d>0?'+':'')+d.toFixed(0)+'%')+'</i></div>'}).join('')+'</button>'}).join('')+'</div></div>';
 }
+// Other ships of that family: their own main equipment.
+function gear(id){const sw=DER[id]&&DER[id].sw;return sw&&sw.length?'<div class="sec"><h4>主要裝備</h4><div class="swaps">'+sw.map(([role,,to,label,sr])=>'<div class="sw"><small>'+esc(role)+'</small>'+(to?'<button class="chipb" data-e="'+to+'">'+ico(E[to].ic,16)+esc(label)+'</button>':'<span class="chipb off2">'+esc(label)+'</span>')+tag(sr)+'</div>').join('')+'</div></div>':''}
 function render(){
  const e=E[cur],P=$('panel');
  const crumbs=hist.slice(-3).map((k,i,a)=>(i?'<i>›</i>':'')+'<button data-e="'+k+'" data-crumb="'+(hist.length-a.length+i)+'">'+esc(shortName(k))+'</button>').join('');
@@ -173,11 +153,8 @@ function render(){
  h+=specBox(cur);
  if(e.st&&e.st.length){const L0=levels(cur)[0];h+='<button class="vsb" data-vs="'+cur+'"><span>同類完整比較</span><small>'+esc(L0.l)+' · '+(L0.ks.length>1?L0.ks.length+' 項 · 參數與外型':'目前只有這一項，可放寬範圍')+'</small><i>↗</i></button>'}
  h+=profSec(cur);
- const fls=onBurkeFlights(cur),hh=hsOf(cur);
- if(fls.length&&e.t!=='plat'){h+='<div class="sec"><h4>在 Arleigh Burke 上</h4><div class="here">'+Object.keys(F).map(f=>'<button class="fd'+(fls.includes(f)?' y':'')+(f===fl?' cur':'')+'" data-f="'+f+'">'+f+'</button>').join('')+'</div>';
-  const v=fls.includes(fl)?viz(hh):'';if(v)h+='<div class="viz">'+v+'</div>';h+='</div>'}
  if(e.st&&e.st.length)h+='<div class="sec"><h4>性能 PR</h4>'+cohBar(cur)+e.st.map(s=>statRow(s,cur)).join('')+(pool(cur).length>2?'<div class="vs">圓圈是百分位，紅高藍低；灰色代表數值大小不分好壞。細線是其他同類，可點</div>':'')+'</div>';
- if(e.t==='plat')h+=platCompare(cur);
+ h+=cur==='burke'?related():gear(cur);
  if(USE[cur]&&(USE[cur].use.length||USE[cur].war.length)){const U=USE[cur];h+='<div class="sec"><h4>用法與實戰</h4>'+(U.use.length?'<ul class="use">'+U.use.map(([t,sr])=>'<li>'+esc(t)+tag(sr)+'</li>').join('')+'</ul>':'')+(U.war.length?'<div class="war">'+U.war.map(([d,w,who,r,sr])=>'<div class="wv"><span class="wd">'+esc(d)+'</span><div><b>'+esc(w)+'</b>'+(who&&who!=='—'?'<small>'+esc(who)+'</small>':'')+'<p>'+esc(r)+tag(sr)+'</p></div></div>').join('')+'</div>'+(U.note?'<div class="vs">'+esc(U.note)+'</div>':''):'<div class="vs">'+esc(U.note||'查到的公開資料沒有實戰紀錄')+'</div>')+'</div>'}
  if(SIM[cur])h+='<button class="vsb sim" data-sim="'+cur+'"><span>攔截模擬</span><small>'+(isDef(cur)?'選一枚反艦飛彈來打':'選一種防空飛彈來攔')+' · 推算攔截率與要射幾枚</small><i>▶</i></button>';
  if(SUP[cur])h+='<div class="sec"><h4>廠商與供應鏈</h4><div class="sup"><div class="root">'+esc(e.zh)+'</div>'+SUP[cur].map(([r,c,sr])=>'<div class="nd2"><small>'+esc(r)+'</small><b>'+mkHtml(c)+'</b>'+tag(sr)+'</div>').join('')+'</div></div>';
@@ -204,15 +181,16 @@ const rid=k=>{k=(k||'').replace(/^vs-/,'');return E[k]?k:ALIAS[k]&&E[ALIAS[k]]?A
 function open(id,push){
  id=rid(id);if(!id)return;
  if(id!==cur){vsel=null;pv=0;lv=0;cut=true}
+ // The main view must be visible before the stage is drawn, and a pick from 目錄 starts a new trail.
+ if(onShow()&&push!==false&&!fromPanel)hist=[];
  cur=id;if(push!==false&&hist[hist.length-1]!==id)hist.push(id);
  if(hist.length>40)hist=hist.slice(-40);
  try{history.replaceState(null,'','#'+id)}catch(_){}
  drawShip();rail();stage();render();onOpen(id);
  if(push!==false&&!fromPanel){const r=$('panel').getBoundingClientRect();if(r.top>innerHeight*.5||r.top<-40&&r.bottom<innerHeight*.3){const pic=[...document.querySelectorAll('#own .own,#burke .stage')].find(e=>e.offsetParent),q=pic&&pic.getBoundingClientRect();if(!(q&&q.top>-20&&q.bottom<innerHeight))(pic||$('panel')).scrollIntoView({behavior:'smooth',block:pic?'center':'start'})}}
 }
-// 拆解圖 follows the selection: Burke parts light up on the ship, everything else gets its own stage
+// The Burke cutaway belongs to the Burke page only; every other entry shows itself.
 const DRAWN={type42:'type42',type22:'type22','county-class':'county',type21:'type21','hms-yarmouth':'rothesay','hms-hermes':'hermes','hms-invincible':'invincible','super-etendard':'superetendard','sea-harrier':'seaharrier','sp-2h-neptune':'neptune','kc-130h':'kc130h','learjet-35':'bizjet',dagger:'delta',lynx:'heli',mh60r:'heli','exocet-am39':'am39','f-15':'f15','f-16c':'f16','f-ck-1':'fck1','a-6e':'intruder','f-14':'f14','t-72':'t72','m2-bradley':'ifv','ara-general-belgrano':'belgrano','saar3-class':'saar3','osa-class':'osa','alvand-class':'alvand'};
-function onBurke(id){if(id==='burke')return true;if(!onBurkeFlights(id).length)return false;return E[id].t!=='mun'||(E[id].on||[]).some(o=>o[0]==='burke')}
 function picture(id,big){
  const e=E[id],a=ART(id)||(e.cls&&ART(e.cls));if(a)return [a,''];
  const sh=SHAPE(id);if(sh)return ['<img src="'+sh.src+'" alt="'+esc(e.zh)+'">',''];
@@ -229,11 +207,11 @@ function startSpin(){const b=[...document.querySelectorAll('.spinbox')].find(e=>
 function stage(){
  const e0=E[cur],L=levels(cur)[0],sib=L.ks.filter(k=>k!==cur).sort((a,b)=>Math.abs((E[a].yr||9999)-(e0.yr||1980))-Math.abs((E[b].yr||9999)-(e0.yr||1980))).slice(0,8);
  $('sibs').innerHTML=(sib.length?'<div class="box glass" style="margin-top:10px"><h2>同類：'+esc(L.l)+'</h2><div class="sib">'+sib.map(k=>'<button data-e="'+k+'"><span class="sp">'+picture(k)[0]+'</span><b>'+esc(E[k].zh)+'</b><small>'+(E[k].yr||'年份待補')+'</small></button>').join('')+'</div></div>':'');
- const b=onBurke(cur);$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b){const m=MODEL(cur,fl),on=!!m&&!cut;$('ship').toggleAttribute('hidden',on);$('cap').hidden=on;$('bigv').hidden=!on;$('bigv').innerHTML=on?spinBox(cur,picture(cur,true)[0]):'';$('to3d').hidden=!m;$('to3d').textContent=on?'拆解圖':'3D 轉動';if(on)startSpin();return}
+ const b=cur==='burke';$('burke').hidden=!b;$('flights').hidden=!b;$('own').hidden=b;if(b){const m=MODEL(cur,fl),on=!!m&&!cut;$('ship').toggleAttribute('hidden',on);$('cap').hidden=on;$('bigv').hidden=!on;$('bigv').innerHTML=on?spinBox(cur,picture(cur,true)[0]):'';$('to3d').hidden=!m;$('to3d').textContent=on?'拆解圖':'3D 轉動';if(on)startSpin();return}
  const e=E[cur],[p,kind]=picture(cur,true),cls=e.cls&&E[e.cls],own=(e.st||[]).length?e:cls&&cls.st.length?cls:null;
  const gs=own?own.st.map(s=>{const v=L.ks.map(k=>k===cur&&own===cls?e.cls:k).map(k=>(E[k].st.find(x=>x[0]===s[0]&&x[2]===s[2])||[])[1]).filter(x=>x!=null);return [s,Math.max(...v),v.length]}).filter(x=>x[1]>0&&x[0][1]>0).sort((a,b)=>b[2]-a[2]).slice(0,5):[];
  const links=[['搭載',[...(e.loads||[]),...(e.t==='plat'?derived(e.cls&&!derived(cur).length?e.cls:cur):[])]],['搭載平台',e.t==='plat'?[]:e.on||[]],['由誰發射',e.by||[]]].map(([t,l])=>[t,[...new Set(l.map(o=>o[0]))].filter(k=>E[k])]).filter(x=>x[1].length);
- $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span><button class="toburke" data-e="burke">柏克級拆解圖</button>'+spinBox(cur,p)+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
+ $('own').innerHTML='<div class="own glass"><span class="cap">'+esc(e.zh)+'</span>'+spinBox(cur,p)+(kind?'<span class="kind">'+esc(kind)+'</span>':'')+'</div>'+
   (links.length?'<div class="rail glass">'+links.map(([t,ids])=>'<div class="grp"><span>'+t+'</span><div>'+ids.map(k=>'<button class="chipb" data-e="'+k+'">'+sil(k,34,18)+esc(shortName(k))+'</button>').join('')+'</div></div>').join('')+'</div>':'')+
   (gs.length?'<div class="gauges">'+gs.map(([s,mx,n])=>gauge(n>1?s[1]:0,mx,s[0]+(s[2]?' '+s[2]:''),fmt(s[1]))).join('')+'</div><p class="vs" style="margin:6px 4px 0">'+(own===cls?'所屬艦級「'+esc(cls.zh)+'」的數值。':'')+(gs[0][2]>1?'滿格是「'+esc(L.l)+'」裡的最大值':'資料庫目前只有這一項「'+esc(L.l)+'」，所以只列數值、不畫比例')+'</p>':'');
  startSpin();
@@ -549,7 +527,7 @@ $('ship').addEventListener('click',e=>{const p=e.target.closest('.zone[data-c]')
 $('srcs').innerHTML=Object.keys(SRC).filter(k=>SRC[k][2]).map(k=>'<li>'+tag(k)+' <a href="'+SRC[k][2]+'">'+esc(SRC[k][1])+'</a></li>').join('');
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^sim-/.test(h)){simFromHash(h);return}if(/^maker-/.test(h)){mkOpen(h.slice(6));return}mkClose(true);const k=rid(h);if(!k)return;if(/^vs-/.test(h)){if(k!==cur)open(k);vsOpen(k);return}vsClose(true);if(k!==cur)open(k)});
 
-const start=d=>{const hk=location.hash.slice(1);if(d&&F[d.fl])fl=d.fl;if(d&&Array.isArray(d.pins))pins=d.pins.filter(k=>E[k]);if(d&&d.coh==='era')coh='era';if(d&&Array.isArray(d.folded))d.folded.forEach(k=>folded.add(k));const c=rid(hk.replace(/^add$/,''))||(d&&E[d.cur]?d.cur:'mk41');gauges();timeline();ops();tray();open(c);if(/^vs-/.test(hk))vsOpen(c);if(/^sim-/.test(hk))simFromHash(hk);if(/^maker-/.test(hk))mkOpen(hk.slice(6))};
+const start=d=>{const hk=location.hash.slice(1);if(d&&F[d.fl])fl=d.fl;if(d&&Array.isArray(d.pins))pins=d.pins.filter(k=>E[k]);if(d&&d.coh==='era')coh='era';if(d&&Array.isArray(d.folded))d.folded.forEach(k=>folded.add(k));const c=rid(hk.replace(/^add$/,''))||(d&&E[d.cur]?d.cur:'burke');gauges();timeline();ops();tray();open(c);if(/^vs-/.test(hk))vsOpen(c);if(/^sim-/.test(hk))simFromHash(hk);if(/^maker-/.test(hk))mkOpen(hk.slice(6))};
 const snapshot=()=>({fl,cur,pins,coh,folded:[...folded]});
 return {start,open,snapshot,flag,pic,ico,shortName,tag,mkHtml,mkOpen};
 }

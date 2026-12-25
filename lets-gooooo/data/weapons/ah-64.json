@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ah-64",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-25T09:15:44Z",
  "kind": "platform",
  "category": "heli",
  "role": "attack",
@@ -342,6 +342,11 @@
    "type": "媒體",
    "title": "Taipei Times：陸航 601 旅阿帕契",
    "url": "https://www.taipeitimes.com/News/front/archives/2018/07/02/2003695931"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-114 Hellfire",
+   "url": "https://en.wikipedia.org/wiki/AGM-114_Hellfire"
   }
  },
  "aliases": [
@@ -350,5 +355,12 @@
   "longbow"
  ],
  "count": 2700,
- "count_src": "WP"
+ "count_src": "WP",
+ "loadout": [
+  {
+   "id": "agm-114",
+   "note": "最多 16 枚",
+   "src": "A"
+  }
+ ]
 }

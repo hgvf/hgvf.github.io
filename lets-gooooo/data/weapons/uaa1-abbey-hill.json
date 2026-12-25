@@ -1,0 +1,132 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "uaa1-abbey-hill",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "ew",
+ "role": "esm",
+ "icon": "ew",
+ "name": {
+  "zh": "UAA-1 艾比山電子支援",
+  "en": "UAA(1) Abbey Hill"
+ },
+ "year": 1978,
+ "maker": "英國（廠商待查）",
+ "countries": [
+  "GB"
+ ],
+ "summary": "英國軍艦的雷達警示與電子偵收裝置。1982 年 5 月 4 日，謝菲爾德號的 UAA1 在 40 浬外就聽到敵機雷達，卻被自己的衛星通訊蓋掉。",
+ "specs": {
+  "band": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Sheffield (D80)",
+    "Wikipedia：Type 965 radar",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "mode": {
+   "value": "被動接收雷達訊號、測方位並比對訊號庫",
+   "src": "A"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Sheffield (D80)",
+    "Wikipedia：Type 965 radar",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Sheffield (D80)",
+    "Wikipedia：Type 965 radar",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HMS Sheffield (D80)",
+    "Wikipedia：Type 965 radar",
+    "Wikipedia：Type 42 destroyer"
+   ]
+  },
+  "role": {
+   "value": "電子支援（ESM）與飛彈告警",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "本戰警示距離",
+   "40",
+   "浬",
+   "A"
+  ],
+  [
+   "42 型裝備",
+   "1978",
+   "年起",
+   "B"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "42 型驅逐艦另有 UAA-2／UAF。公開資料很少，頻段與廠商查不到。",
+ "usage": [
+  {
+   "text": "它不發射訊號，只聽對方雷達，因此能比自己的雷達更早發現敵人。",
+   "src": "A"
+  },
+  {
+   "text": "同艦的 SCOT 衛星通訊會干擾它，兩者不能同時使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭戰爭",
+   "who": "英國謝菲爾德號",
+   "result": "先收到超級軍旗雷達訊號，後因衛星通訊發射而失去警示",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "hms-sheffield",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "type42",
+   "note": "1978 年起",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "uaa1",
+  "abbey hill",
+  "esm"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Type 965 radar",
+   "url": "https://en.wikipedia.org/wiki/Type_965_radar"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Type 42 destroyer",
+   "url": "https://en.wikipedia.org/wiki/Type_42_destroyer"
+  }
+ }
+}

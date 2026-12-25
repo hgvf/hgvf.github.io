@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "spyder",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "vls",
+ "name": {
+  "zh": "蜘蛛防空系統",
+  "en": "SPYDER"
+ },
+ "year": 2005,
+ "maker": "以色列拉斐爾、IAI",
+ "countries": [
+  "IL",
+  "IN",
+  "SG",
+  "VN",
+  "GE",
+  "AZ",
+  "CZ",
+  "PH"
+ ],
+ "summary": "把空對空飛彈怪蛇 5 和德比裝到卡車上打飛機。2019 年 2 月 27 日，印度空軍的一套誤把自己的 Mi-17 打了下來。",
+ "specs": {
+  "compat_missiles": {
+   "value": "怪蛇 5（Python-5）、德比（Derby）",
+   "src": "A"
+  },
+  "range": {
+   "value": 80,
+   "text": "德比 80；怪蛇 5 40",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "ceiling_m": {
+   "value": 16000,
+   "text": "德比 16,000；怪蛇 5 9,000",
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "Tatra 817、Mercedes-Benz Actros、MAN 等卡車",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "text": "4（SR 型）",
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "mobility": {
+   "value": "自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SPYDER",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "80",
+   "km",
+   "A"
+  ],
+  [
+   "待發飛彈",
+   "4",
+   "枚",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "SPYDER-SR",
+   "year": 2005,
+   "note": "短程型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "MR 型的飛彈加裝助推器，打得更遠更高；LR 型可對付戰術彈道飛彈。",
+ "usage": [
+  {
+   "text": "兩種飛彈混裝：怪蛇看熱源，德比靠自己的雷達。",
+   "src": "A"
+  },
+  {
+   "text": "誤擊發生在空戰最緊張的時候；印度調查認定飛彈連把直升機誤認成巴基斯坦的飛機。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2019-02-27",
+   "conflict": "2019 年印巴衝突",
+   "who": "印度",
+   "result": "在斯利那加附近誤擊己方 Mi-17，機上 6 人與地面 1 人死亡",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "怪蛇 5",
+   "method": "紅外線影像",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "德比",
+   "method": "主動雷達",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "units_note": "印度、新加坡、越南等國使用；印度 2019 年誤擊的是斯利那加基地的一套，部隊未逐一列出。",
+ "aliases": [
+  "spider",
+  "蜘蛛",
+  "python 5",
+  "derby"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：SPYDER",
+   "url": "https://en.wikipedia.org/wiki/SPYDER"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
+   "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
+  }
+ }
+}

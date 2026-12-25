@@ -1,0 +1,189 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tow",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "role": "infantry",
+ "icon": "missile",
+ "name": {
+  "zh": "BGM-71 拖式反裝甲飛彈",
+  "en": "BGM-71 TOW"
+ },
+ "year": 1970,
+ "maker": "美國休斯（後雷神）",
+ "countries": [
+  "US",
+  "TW",
+  "IL",
+  "SA",
+  "IR",
+  "JO",
+  "KR",
+  "EG"
+ ],
+ "summary": "西方最普遍的重型反裝甲飛彈，靠細線操縱，射手只要把十字線壓在目標上。卡夫吉之戰的觀察哨只有它能打戰車。",
+ "specs": {
+  "range": {
+   "value": 3.75,
+   "text": "3.0（基本型）／3.75（多數型號）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.065,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 320,
+   "text": "278–320",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 22.6,
+   "text": "18.9–22.6（依型號）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.51,
+   "text": "1.17（探針收起）／1.51（伸出）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 15.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 6.14,
+   "text": "3.9–6.14",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "錐形裝藥",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 900,
+   "text": "430–900",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "半自動線導（部分型號無線）",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BGM-71 TOW",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "launch_platforms": {
+   "value": "三腳架、悍馬車、LAV-AT、M2 布萊德雷、AH-1",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 93,640 美元（2B Aero，2021 年）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3.75",
+   "km",
+   "A"
+  ],
+  [
+   "穿深",
+   "430–900",
+   "mm",
+   "A"
+  ],
+  [
+   "產量",
+   "70 萬以上",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "BGM-71A",
+   "year": 1970,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "後續多型加大彈頭或改攻頂，年份未逐一查證。",
+ "usage": [
+  {
+   "text": "射手全程把瞄準線壓在目標上，飛彈自動修正。",
+   "src": "A"
+  },
+  {
+   "text": "1991 年 1 月 29 日，一枚 TOW 誤擊友軍的 LAV-AT。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-06-11",
+   "conflict": "1982 黎巴嫩戰爭",
+   "who": "以色列",
+   "result": "伏擊敘利亞裝甲部隊",
+   "src": "A"
+  },
+  {
+   "date": "1991-01-29",
+   "conflict": "1991 波斯灣戰爭 · 卡夫吉",
+   "who": "美國海軍陸戰隊",
+   "result": "擊毀 T-62，也誤擊友軍一輛",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "光學追蹤、有線修正",
+   "note": "射手把十字線壓在目標上",
+   "src": "A"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "拖式",
+  "bgm-71",
+  "bgm71"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：BGM-71 TOW",
+   "url": "https://en.wikipedia.org/wiki/BGM-71_TOW"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Khafji",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "m2-bradley",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "ah-1w",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "lav-25",
+   "note": "LAV-AT 型",
+   "src": "A"
+  }
+ ]
+}

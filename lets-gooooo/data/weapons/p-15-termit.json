@@ -1,0 +1,306 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "p-15-termit",
+ "status": "draft",
+ "revision": "2026-12-24T18:23:20Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "P-15 冥河反艦飛彈",
+  "en": "P-15 Termit (SS-N-2 Styx)"
+ },
+ "year": 1960,
+ "maker": "蘇聯彩虹設計局（MKB Raduga）",
+ "countries": [
+  "RU",
+  "EG",
+  "SY",
+  "IN",
+  "CN",
+  "CU",
+  "DZ",
+  "IQ",
+  "VN",
+  "KP",
+  "PL",
+  "DE",
+  "FI"
+ ],
+ "summary": "蘇聯第一種量產反艦飛彈，2.6 噸重、像一架小飛機。1967 年由埃及的蚊子級快艇擊沉艾拉特號，讓各國海軍開始認真看待反艦飛彈。",
+ "specs": {
+  "range": {
+   "value": 40,
+   "text": "40（P-15M 為 80）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.95,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 2580,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 76,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 454,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "錐形裝藥高爆彈頭",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-15 Termit",
+    "俄文維基百科：П-15 «Термит»"
+   ]
+  },
+  "guidance": {
+   "value": "自動駕駛儀 + 主動雷達尋標（部分改用紅外線）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "液體燃料火箭，發射時加掛固體助推器",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": 100,
+   "text": "100–200（P-15M 25–50）",
+   "src": "B"
+  },
+  "launch_platforms": {
+   "value": "飛彈快艇、驅逐艦、岸置發射車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-15 Termit",
+    "俄文維基百科：П-15 «Термит»"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-15 Termit",
+    "俄文維基百科：П-15 «Термит»"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "彈體大小",
+   "翼展 2.4 m，外形像小型噴射機",
+   "A"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "40–80",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "454",
+   "kg",
+   "A"
+  ],
+  [
+   "速度",
+   "0.95",
+   "Mach",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "P-15",
+   "year": 1960,
+   "note": "基本型，射程 40 km",
+   "src": "B"
+  },
+  {
+   "name": "P-15U",
+   "year": 1965,
+   "note": "折疊彈翼，可用較小的發射箱",
+   "src": "A"
+  },
+  {
+   "name": "P-15M",
+   "year": 1972,
+   "note": "射程 80 km，飛行高度更低",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "快艇衝到射程內，用艇上雷達抓到目標後發射，飛彈以自動駕駛儀飛向目標，末段再開雷達尋標。",
+   "src": "A"
+  },
+  {
+   "text": "彈頭是錐形裝藥，殘餘燃料會讓火勢更大。",
+   "src": "A"
+  },
+  {
+   "text": "尋標器抗干擾弱，1973 年後大多被干擾絲與電子干擾騙開。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1967-10-21",
+   "conflict": "塞得港外海 · 艾拉特號",
+   "who": "埃及蚊子級快艇",
+   "result": "4 枚擊沉以色列驅逐艦艾拉特號，史上第一次以反艦飛彈擊沉軍艦",
+   "src": "A"
+  },
+  {
+   "date": "1971-12-04",
+   "conflict": "第三次印巴戰爭 · 三叉戟行動",
+   "who": "印度飛彈艇",
+   "result": "擊沉驅逐艦開伯爾號、掃雷艦穆哈菲茲號與一艘貨輪，並打中喀拉蚩油槽",
+   "src": "A"
+  },
+  {
+   "date": "1971-12-08",
+   "conflict": "第三次印巴戰爭 · 蟒蛇行動",
+   "who": "印度飛彈艇",
+   "result": "再攻喀拉蚩油槽並擊中港外船隻",
+   "src": "A"
+  },
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭",
+   "who": "敘利亞、埃及",
+   "result": "發射大量飛彈，沒有打中以色列快艇",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "發射後",
+   "method": "自動駕駛儀",
+   "note": "依射前設定航向與高度",
+   "src": "B"
+  },
+  {
+   "phase": "末段",
+   "method": "主動雷達或紅外線",
+   "note": "P-15M 尋標器可在約 40 km 外抓到目標",
+   "src": "B"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "styx",
+  "ss-n-2",
+  "p-15",
+  "termit",
+  "冥河"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：P-15 Termit",
+   "url": "https://en.wikipedia.org/wiki/P-15_Termit"
+  },
+  "B": {
+   "type": "維基",
+   "title": "俄文維基百科：П-15 «Термит»",
+   "url": "https://ru.wikipedia.org/wiki/П-15_«Термит»"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Tarantul-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette"
+  }
+ },
+ "profile": {
+  "k": "asm",
+  "v": [
+   {
+    "n": "P-15 基本型",
+    "src": "B",
+    "pts": [
+     [
+      0,
+      10,
+      "自發射箱以助推器升空"
+     ],
+     [
+      0.08,
+      150,
+      "改平 100–200 m",
+      "a"
+     ],
+     [
+      0.75,
+      150,
+      "主動雷達尋標頭開機",
+      "s"
+     ],
+     [
+      1,
+      5,
+      "俯衝撞擊"
+     ]
+    ]
+   }
+  ],
+  "alt": [
+   [
+    "巡航高度",
+    "100–200 m",
+    "B"
+   ]
+  ]
+ },
+ "sim": {
+  "v": [
+   0.95,
+   "A"
+  ],
+  "alt": [
+   150,
+   "B"
+  ],
+  "g": [
+   3,
+   "unverified"
+  ]
+ },
+ "mounted_on": [
+  {
+   "id": "osa-class",
+   "note": "每艇 4 枚",
+   "src": "A"
+  },
+  {
+   "id": "komar-class",
+   "note": "每艇 2 枚",
+   "src": "A"
+  },
+  {
+   "id": "tarantul-class",
+   "note": "4 枚（1241.1／外銷型）",
+   "src": "C"
+  }
+ ]
+}

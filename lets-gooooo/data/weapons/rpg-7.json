@@ -1,0 +1,173 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rpg-7",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rocket",
+ "icon": "gun",
+ "name": {
+  "zh": "RPG-7 火箭推進榴彈",
+  "en": "RPG-7"
+ },
+ "year": 1961,
+ "maker": "蘇聯巴扎特設計局",
+ "countries": [
+  "RU",
+  "CN",
+  "VN",
+  "SY",
+  "IR",
+  "IQ",
+  "EG",
+  "PK",
+  "UA"
+ ],
+ "summary": "全世界最普遍的肩射反裝甲武器，便宜、耐用、訓練一天就會用。已生產九百萬具以上。",
+ "specs": {
+  "cartridge": {
+   "value": "40 mm 發射筒，PG-7V 彈頭 85 mm",
+   "src": "A"
+  },
+  "action": {
+   "value": "單發，彈體火箭助推",
+   "src": "A"
+  },
+  "feed": {
+   "value": "前膛裝填，每次 1 發",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RPG-7",
+    "Wikipedia：Valley of Tears"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": 115,
+   "text": "115（助推後 300）",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 330,
+   "text": "330（榴彈 700）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RPG-7",
+    "Wikipedia：Valley of Tears"
+   ]
+  },
+  "length_m": {
+   "value": 0.95,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 6.3,
+   "text": "6.3（含瞄準鏡 7）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "1–2",
+   "src": "A"
+  },
+  "sights": {
+   "value": "PGO-7 2.7 倍光學瞄準鏡、機械瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 9000000,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 350 美元",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RPG-7",
+    "Wikipedia：Valley of Tears"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲、縱列、溫壓、殺傷",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "有效射程",
+   "330",
+   "m",
+   "A"
+  ],
+  [
+   "筒重",
+   "6.3",
+   "kg",
+   "A"
+  ],
+  [
+   "產量",
+   "900 萬以上",
+   "具",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在城鎮、樹林或戰壕近距離攻擊車輛側面與後方。",
+   "src": "A"
+  },
+  {
+   "text": "榴彈飛到約 920 m 會自爆，有人拿來對低飛直升機。",
+   "src": "A"
+  },
+  {
+   "text": "1973 年敘軍步兵與戰車混編夜攻，用火箭彈在近距離擊毀以軍戰車。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭 · 淚谷",
+   "who": "敘利亞",
+   "result": "夜間近距離擊毀以色列戰車",
+   "src": "B"
+  },
+  {
+   "date": "1993-10-03",
+   "conflict": "摩加迪休之戰",
+   "who": "索馬利亞民兵",
+   "result": "擊落美軍黑鷹直升機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "rpg7",
+  "火箭筒",
+  "69式火箭筒"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：RPG-7",
+   "url": "https://en.wikipedia.org/wiki/RPG-7"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Valley of Tears",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_Tears"
+  }
+ },
+ "variants_note": "年份未查到的型號：RPG-7V2（現行生產型）、RPG-7D3（傘兵用可拆型）、69 式（中國）（中國仿製型）。"
+}

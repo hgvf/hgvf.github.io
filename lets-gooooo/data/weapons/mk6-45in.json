@@ -1,0 +1,163 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk6-45in",
+ "status": "draft",
+ "revision": "2026-12-24T18:23:20Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-large",
+ "icon": "gun",
+ "name": {
+  "zh": "4.5 吋 Mk 6 雙聯艦砲",
+  "en": "QF 4.5-inch Mark V in Mark 6 mounting"
+ },
+ "year": 1946,
+ "maker": "英國（皇家海軍 QF Mark V）",
+ "countries": [
+  "GB",
+  "IN"
+ ],
+ "summary": "英國戰後護航艦與驅逐艦的標準主砲，一座兩管。豹級巡防艦與郡級驅逐艦各裝 2 座，大膽級裝 3 座。",
+ "specs": {
+  "caliber_mm": {
+   "value": 113,
+   "src": "A",
+   "note": "名義 4.5 吋，實際 4.45 吋"
+  },
+  "barrel_calibers": {
+   "value": 45,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 18.97,
+   "text": "對海 18.97；對空射高 12.5",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 24,
+   "text": "每管 24（自動裝填）；人工裝填 12–14",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 746,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 24.9,
+   "src": "A",
+   "note": "55 磅"
+  },
+  "elevation_deg": {
+   "value": "0–80",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：QF 4.5-inch Mk I – V naval gun",
+    "Wikipedia：County-class destroyer"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：QF 4.5-inch Mk I – V naval gun",
+    "Wikipedia：County-class destroyer"
+   ]
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：QF 4.5-inch Mk I – V naval gun",
+    "Wikipedia：County-class destroyer"
+   ]
+  },
+  "fire_control": {
+   "value": "遙控伺服，跟隨射控指揮儀",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "113",
+   "mm",
+   "A"
+  ],
+  [
+   "射程",
+   "19",
+   "km",
+   "A"
+  ],
+  [
+   "單管射速",
+   "24",
+   "發/分",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "QF Mk V / Mk 6 砲座",
+   "year": 1946,
+   "note": "1950 年代改以砲座稱呼",
+   "src": "A"
+  }
+ ],
+ "variants_note": "原設計由 Mk IV 發展；後繼是 55 倍徑的 4.5 吋 Mk 8。",
+ "usage": [
+  {
+   "text": "對空彈與對海彈有各自的提彈機，可以快速換彈種。",
+   "src": "A"
+  },
+  {
+   "text": "福克蘭戰爭時主要用來支援陸上部隊的岸轟。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-06-12",
+   "conflict": "福克蘭戰爭 · 岸轟史坦利",
+   "who": "英國格拉摩根號",
+   "result": "岸轟返航時遭岸置飛魚擊中",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "county-class",
+   "note": "艦艏 2 座雙聯",
+   "src": "A"
+  },
+  {
+   "id": "rothesay-class",
+   "note": "1 座雙聯",
+   "src": "C"
+  }
+ ],
+ "aliases": [
+  "4.5 inch",
+  "mk 6",
+  "mark 6"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：QF 4.5-inch Mk I – V naval gun",
+   "url": "https://en.wikipedia.org/wiki/QF_4.5-inch_Mk_I_–_V_naval_gun"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：County-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/County-class_destroyer"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Rothesay-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Rothesay-class_frigate"
+  }
+ }
+}

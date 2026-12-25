@@ -1,0 +1,192 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m72-law",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rocket",
+ "icon": "gun",
+ "name": {
+  "zh": "M72 LAW 反戰車火箭",
+  "en": "M72 LAW"
+ },
+ "year": 1963,
+ "maker": "美國（多家）",
+ "countries": [
+  "US",
+  "TW",
+  "AU",
+  "GB",
+  "KR",
+  "NO",
+  "IL",
+  "UA"
+ ],
+ "summary": "打一發就丟的 66 mm 反戰車火箭，士兵可以一人背兩具。朗維之戰中，它在近距離多次落空、卡彈或不爆，留下很差的名聲。",
+ "specs": {
+  "cartridge": {
+   "value": "66 mm 火箭彈",
+   "src": "A"
+  },
+  "action": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "feed": {
+   "value": "單發，用後拋棄",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": 145,
+   "text": "145（A4 以後 200）",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 200,
+   "text": "200（A4 以後 220）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "length_m": {
+   "value": 0.88,
+   "text": "收起 0.63；展開 0.88",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 2.5,
+   "text": "2.5（A4 以後 3.6）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "penetration_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M72 LAW",
+    "Wikipedia：Battle of Lang Vei",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆戰防",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "66",
+   "mm",
+   "A"
+  ],
+  [
+   "有效射程",
+   "200",
+   "m",
+   "A"
+  ],
+  [
+   "重量",
+   "2.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M72",
+   "year": 1963,
+   "note": "原始型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "M72A1 到 A7 逐步改進火箭與彈頭。",
+ "usage": [
+  {
+   "text": "拉開伸縮筒就能發射，不需要另外裝彈。",
+   "src": "A"
+  },
+  {
+   "text": "火箭要飛出約 10 公尺才會備炸，貼身近戰時打不響。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1968-02-07",
+   "conflict": "越南戰爭",
+   "who": "美國",
+   "result": "獵殺小組近戰使用，多次失靈",
+   "src": "B"
+  }
+ ],
+ "aliases": [
+  "law",
+  "m72",
+  "66mm"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：M72 LAW",
+   "url": "https://en.wikipedia.org/wiki/M72_LAW"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Lang Vei",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Lang_Vei"
+  },
+  "C": {
+   "type": "史料",
+   "title": "ARSOF History：Lang Vei",
+   "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  }
+ }
+}

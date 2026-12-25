@@ -1,0 +1,175 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sst-4",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "SST-4 線導魚雷",
+  "en": "AEG SST-4"
+ },
+ "year": null,
+ "maker": "德國 AEG，後為 Atlas Elektronik",
+ "countries": [
+  "AR",
+  "GR",
+  "TR"
+ ],
+ "summary": "德國外銷的線導重型魚雷。1982 年聖路易斯號三次朝英國軍艦發射，不是斷線就是沒爆，戰後發現維修人員把魚雷電源線的極性接反了。",
+ "specs": {
+  "range": {
+   "value": 37,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 37,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SST torpedo",
+    "Wikipedia：ARA San Luis (S-32)",
+    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
+   ]
+  },
+  "weight_kg": {
+   "value": 1414,
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SST torpedo",
+    "Wikipedia：ARA San Luis (S-32)",
+    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
+   ]
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 260,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆，觸發或近炸引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導＋主／被動聲納尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電池電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "209 型潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SST torpedo",
+    "Wikipedia：ARA San Luis (S-32)",
+    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "37",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "37",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "260",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "SST-3 為前一型。土耳其 2018 年仍用 SST-4 Mod 0 擊沉靶船。服役年依家族資料為 1972 年，SST-4 本身未查到。",
+ "usage": [
+  {
+   "text": "潛艦拖著一條細線遙控，斷線後魚雷改靠自己的聲納。",
+   "src": "A"
+  },
+  {
+   "text": "聖路易斯號的火控電腦故障，只能手動算攻擊數據，而且一次只能導一枚。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-01",
+   "conflict": "福克蘭戰爭",
+   "who": "阿根廷",
+   "result": "對布里連特號與亞茅斯號發射，斷線未中",
+   "src": "B"
+  },
+  {
+   "date": "1982-05-11",
+   "conflict": "福克蘭戰爭",
+   "who": "阿根廷",
+   "result": "對箭號與活躍號發射，一枚擊中拖曳誘餌但沒有爆炸",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主／被動聲納",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "type-209",
+   "note": "阿根廷、希臘、土耳其使用",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "sst4",
+  "sst torpedo"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：SST torpedo",
+   "url": "https://en.wikipedia.org/wiki/SST_torpedo"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：ARA San Luis (S-32)",
+   "url": "https://en.wikipedia.org/wiki/ARA_San_Luis_(S-32)"
+  },
+  "C": {
+   "type": "分析",
+   "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
+   "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
+  }
+ }
+}

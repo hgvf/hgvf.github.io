@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-45",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-45 百舌鳥反輻射飛彈",
+  "en": "AGM-45 Shrike"
+ },
+ "year": 1965,
+ "maker": "美國德州儀器、斯佩里蘭德／Univac",
+ "countries": [
+  "US",
+  "GB",
+  "IL"
+ ],
+ "summary": "追著敵人雷達波飛過去的飛彈，專打防空陣地的雷達。越戰時期投入，1982 年以色列用它打貝卡谷地的防空飛彈。",
+ "specs": {
+  "range": {
+   "value": 40,
+   "text": "16（A 型）／40（B 型）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 177,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.05,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 20.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 67.5,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Mk 5 或 Mk 86 破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動雷達尋標",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-45 Shrike",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-45 Shrike",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-45 Shrike",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "launch_platforms": {
+   "value": "A-4、A-6、A-7、F-100、F-105、F-4、幼獅；以色列另有地面發射型 Kilshon",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-45 Shrike",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-45 Shrike",
+    "Wikipedia：Operation Mole Cricket 19"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "16–40",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "67.5",
+   "kg",
+   "A"
+  ],
+  [
+   "產量",
+   "18,500",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AGM-45A",
+   "year": 1965,
+   "note": "射程 16 km",
+   "src": "A"
+  }
+ ],
+ "variants_note": "AGM-45B 射程增為 40 km，服役年份未查到。",
+ "usage": [
+  {
+   "text": "發射前要先知道目標雷達的頻段；雷達一關機，飛彈就失去目標。",
+   "src": "A"
+  },
+  {
+   "text": "彈頭不大，常只打壞雷達天線，陣地可能很快修復。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1965",
+   "conflict": "越南戰爭",
+   "who": "美國海軍",
+   "result": "A-4 首次使用",
+   "src": "A"
+  },
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "who": "英國",
+   "result": "火神轟炸機少量使用",
+   "src": "A"
+  },
+  {
+   "date": "1982-06-09",
+   "conflict": "1982 黎巴嫩戰爭 · 貝卡谷地",
+   "who": "以色列",
+   "result": "F-4 用來攻擊敘利亞防空陣地",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "被動雷達尋標",
+   "note": "朝雷達電波來源飛",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "shrike",
+  "百舌鳥",
+  "agm45"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-45 Shrike",
+   "url": "https://en.wikipedia.org/wiki/AGM-45_Shrike"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Mole Cricket 19",
+   "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：LTV A-7 Corsair II",
+   "url": "https://en.wikipedia.org/wiki/LTV_A-7_Corsair_II"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "a-7",
+   "note": "百舌鳥反輻射飛彈",
+   "src": "C"
+  }
+ ]
+}

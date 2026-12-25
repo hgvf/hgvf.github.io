@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-77",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "R-77 蝰蛇空對空飛彈",
+  "en": "Vympel R-77 (AA-12 Adder)"
+ },
+ "year": 1994,
+ "maker": "蘇聯／俄羅斯 Vympel",
+ "countries": [
+  "RU",
+  "IN",
+  "CN",
+  "VN",
+  "MY"
+ ],
+ "summary": "俄國版的主動雷達中程飛彈，尾部有四片格子狀彈翼。印度的 Su-30MKI 與升級版 MiG-21 都能掛，2019 年空戰時也在現場。",
+ "specs": {
+  "range": {
+   "value": 80,
+   "text": "R-77 80；R-77-1 110；R-77M 190",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-77",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 175,
+   "text": "175（R-77-1 190）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.6,
+   "text": "3.6（R-77-1 3.71）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 20,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.7,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 22.5,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "雷射近炸",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋資料鏈中段更新，末端主動雷達",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-77",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "MiG-21 升級型、MiG-29、MiG-31BM、Su-27、Su-30、Su-34、Su-35、Su-57",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-77",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-77",
+    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+   ]
+  },
+  "datalink": {
+   "value": "有",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "80",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "22.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-77",
+   "year": 1994,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "R-77-1（RVV-SD）與 R-77M 射程更長。",
+ "usage": [
+  {
+   "text": "尾部用四片格子狀彈翼控制方向，是它最好認的特徵。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2019-02-27",
+   "conflict": "2019 年印巴衝突",
+   "who": "印度",
+   "result": "Su-30MKI 與 MiG-21 的可用武裝；沒有戰果紀錄",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋資料鏈",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動雷達",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "su-30mki",
+   "note": "主要中程飛彈",
+   "src": "A"
+  },
+  {
+   "id": "mig-31",
+   "note": "BM 型可掛 R-77M",
+   "src": "A"
+  },
+  {
+   "id": "mig-21",
+   "note": "印度升級型可掛",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "r77",
+  "adder",
+  "aa-12",
+  "rvv-ae"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：R-77",
+   "url": "https://en.wikipedia.org/wiki/R-77"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
+   "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
+  }
+ }
+}

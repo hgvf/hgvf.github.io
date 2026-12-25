@@ -1,0 +1,165 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gbu-16",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "bomb",
+ "name": {
+  "zh": "GBU-16 寶石路 II 雷射導引炸彈",
+  "en": "GBU-16 Paveway II"
+ },
+ "year": 1976,
+ "maker": "美國洛克希德馬丁、雷神",
+ "countries": [
+  "US",
+  "GB",
+  "AU"
+ ],
+ "summary": "一千磅的 Mk 83 炸彈加上雷射導引頭與尾翼，由戰機或地面人員用雷射照射目標。",
+ "specs": {
+  "range": {
+   "value": 14.8,
+   "text": "14.8 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 454,
+   "text": "454（1,000 磅）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 36,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 202,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆通用（Mk 83 彈體）",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-16 Paveway II",
+    "Wikipedia：Paveway",
+    "Wikipedia：Battle of Debecka Pass"
+   ]
+  },
+  "guidance": {
+   "value": "半主動雷射",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-16 Paveway II",
+    "Wikipedia：Paveway",
+    "Wikipedia：Battle of Debecka Pass"
+   ]
+  },
+  "launch_platforms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-16 Paveway II",
+    "Wikipedia：Paveway",
+    "Wikipedia：Battle of Debecka Pass"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GBU-16 Paveway II",
+    "Wikipedia：Paveway",
+    "Wikipedia：Battle of Debecka Pass"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈重",
+   "454",
+   "kg",
+   "A"
+  ],
+  [
+   "裝藥",
+   "202",
+   "kg",
+   "A"
+  ],
+  [
+   "射程",
+   ">14.8",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "寶石路 II 家族：GBU-10（2,000 磅）、GBU-12（500 磅）、GBU-16（1,000 磅）。",
+ "usage": [
+  {
+   "text": "投彈前後由飛機或地面人員以雷射照射目標，炸彈跟著反射光走。",
+   "src": "A"
+  },
+  {
+   "text": "2003 年德貝卡隘口，F-14 誤把己方集結處當成敵軍，投下一枚造成庫德族友軍重大傷亡。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2003-04-06",
+   "conflict": "伊拉克戰爭 · 德貝卡隘口",
+   "who": "美國海軍 F-14",
+   "result": "友軍誤擊；維基載 18 名庫德族戰士死亡、45 人受傷",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "末段",
+   "method": "半主動雷射",
+   "note": "追蹤反射的雷射光點",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "paveway",
+  "寶石路",
+  "mk 83"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：GBU-16 Paveway II",
+   "url": "https://en.wikipedia.org/wiki/GBU-16_Paveway_II"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Paveway",
+   "url": "https://en.wikipedia.org/wiki/Paveway"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Debecka Pass",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "f-a-18c",
+   "note": "4 枚",
+   "src": "A"
+  }
+ ]
+}

@@ -1,0 +1,243 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bmp-1",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "ifv",
+ "icon": "tank",
+ "name": {
+  "zh": "BMP-1 步兵戰鬥車",
+  "en": "BMP-1"
+ },
+ "year": 1966,
+ "maker": "蘇聯車里雅賓斯克設計局",
+ "countries": [
+  "RU",
+  "IQ",
+  "SY",
+  "EG",
+  "IN",
+  "CN",
+  "CZ",
+  "SK",
+  "PL",
+  "LY",
+  "UA"
+ ],
+ "summary": "世界第一種大量生產的步兵戰鬥車：步兵坐在車裡就能打，又能跟上戰車。卡夫吉之戰伊拉克第 5 機械化師的主力。",
+ "specs": {
+  "weight_t": {
+   "value": 13.2,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.735,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.94,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.068,
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "text": "3＋載員 8",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 65,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 600,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 300,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 22.7,
+   "text": "約 23",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "UTD-20 V6 柴油機",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "main_gun": {
+   "value": "73 mm 2A28 低壓滑膛砲（40 發）",
+   "src": "A"
+  },
+  "secondary_guns": {
+   "value": "9M14 反裝甲飛彈 ×4",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 40,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "bms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "armor": {
+   "value": "滾軋鋼板，最薄 6 mm",
+   "src": "A"
+  },
+  "era": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "aps": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "fording_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "obstacle": {
+   "value": "可浮渡，水上 7 km/h",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 20000,
+   "text": "蘇聯製 20,000 以上（全系列）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BMP-1",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "caliber_mm_main": {
+   "value": 73,
+   "src": "A"
+  },
+  "troops": {
+   "value": 8,
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "主砲",
+   "73",
+   "mm",
+   "A"
+  ],
+  [
+   "載員",
+   "8",
+   "人",
+   "A"
+  ],
+  [
+   "重量",
+   "13.2",
+   "t",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "後續有 BMP-1P 等改良型與 BMP-2。",
+ "usage": [
+  {
+   "text": "載一班步兵跟著戰車衝，用飛彈打遠處的戰車。",
+   "src": "A"
+  },
+  {
+   "text": "1 月 29 日夜，陸戰隊在第 1 觀察哨外回報 60–100 輛 BMP 縱隊。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-01-29",
+   "conflict": "1991 波斯灣戰爭 · 卡夫吉",
+   "who": "伊拉克",
+   "result": "縱隊遭 A-10 與鷂式攻擊後退回",
+   "src": "B"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "9m14-malyutka",
+   "note": "4 枚",
+   "src": "A"
+  }
+ ],
+ "units_note": "使用國眾多，部隊未逐一列出。",
+ "aliases": [
+  "bmp",
+  "bmp1"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：BMP-1",
+   "url": "https://en.wikipedia.org/wiki/BMP-1"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Khafji",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  }
+ }
+}

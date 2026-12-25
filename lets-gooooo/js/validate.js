@@ -212,12 +212,22 @@ export function validateBattle(r, { knownWeapons } = {}) {
   if (!V.map) E('views.map 必填（全域圖）');
   for (const k in V) if (!VIEWS.includes(k)) E(`views.${k} 不認得`);
   for (const k of ['map', 'tac']) if (V[k] && !(Array.isArray(V[k].bounds) && V[k].bounds.length === 4 && V[k].bounds.every(num) && V[k].bounds[0] < V[k].bounds[1] && V[k].bounds[2] > V[k].bounds[3])) E(`views.${k}.bounds 要是 [西經度, 東經度, 北緯度, 南緯度]`);
-  if (V.prof && !units[V.prof.ref]) E('views.prof.ref 要是一個單位代號');
+  if (V.prof && !units[V.prof.ref]) E('views.prof.ref 要是一個單位代號'); else if (V.prof && !units[V.prof.ref].pos && !(units[V.prof.ref].track?.length > 1)) E('views.prof.ref 的單位要有 pos 或 track');
   if (V.hit && !units[V.hit.unit]) E('views.hit.unit 要是一個單位代號');
   if (V.v3 && !ll(V.v3.origin)) E('views.v3.origin 要是 [經度, 緯度]');
   // optional blocks: a wrong shape here would break the page, so name the field instead
   const list = (v, at, ok, want) => { if (v == null) return; if (!Array.isArray(v)) E(`${at} 要是陣列`); else v.forEach((x, i) => { if (!ok(x)) E(`${at}[${i}] 要寫成 ${want}`); }); };
   const strs = v => Array.isArray(v) && v.every(str), poly = v => Array.isArray(v) && v.length > 2 && v.every(ll);
+  if (isObj(V.hit)) {
+    const H = V.hit, xy = p => Array.isArray(p) && num(p[0]) && num(p[1]), said = q => Array.isArray(q) && num(q[0]) && str(q[1]);
+    if (!xy(H.impact)) E('views.hit.impact 要是 [x, y]');
+    if (H.waterline != null && !(H.waterline >= 60 && H.waterline <= 500)) E('views.hit.waterline 要是 60 到 500 的數字（海面的 y，預設 330）');
+    list(H.notes, 'views.hit.notes', n => xy(n?.at) && str(n.text) && (!n.t || Array.isArray(n.t)), '{t:[起,迄], at:[x,y], text, side}');
+    list(H.chips, 'views.hit.chips', said, '[命中後分鐘, 文字]'); list(H.before, 'views.hit.before', said, '[分鐘, 文字]'); list(H.labels, 'views.hit.labels', l => xy(l) && str(l[2]), '[x, y, 文字]');
+    if (H.before?.some?.((q, i, a) => i && q[0] < a[i - 1][0])) E('views.hit.before 沒有照時間排');
+    if (H.callout && !(xy(H.callout.at) && strs(H.callout.lines))) E('views.hit.callout 要是 {at:[x,y], lines:[文字]}');
+    if (H.sunk && !str(H.sunk.title)) E('views.hit.sunk 要是 {title, note}（沉沒時刻寫在單位的 sunk）');
+  }
   list(r.tiles, 'tiles', t => isObj(t) && t.value != null && str(t.label), '{icon,value,label,side}');
   list(r.conditions, 'conditions', c => Array.isArray(c) && str(c[0]) && str(c[1]), '[項目, 值]');
   list(r.land, 'land', poly, '[[經,緯],…] 多邊形'); list(r.water, 'water', poly, '[[經,緯],…] 多邊形');

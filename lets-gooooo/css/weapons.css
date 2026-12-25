@@ -114,12 +114,6 @@ aside{align-self:start;position:sticky;top:84px;max-height:calc(100vh - 96px);ov
 .ccs{display:flex;flex-wrap:wrap;gap:4px}
 .ccs .cc{font-size:13px;padding:1px 6px}
 .q::after{content:"?";color:var(--warn);font-weight:700;margin-left:3px}
-.here{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
-.here .fd{font:700 15px var(--sans);min-width:46px;min-height:32px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--mut)}
-.here .fd.y{background:#f6d9c7;color:#8a3a16;border-color:#e9b896}
-.here .fd.cur{outline:2px solid var(--acc)}
-.viz{margin-top:10px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}
-.viz svg{display:block;max-width:100%;height:auto}
 .vt{font:700 25px var(--sans);color:var(--acc);line-height:1}
 .vs{color:var(--mut);font-size:13px}
 details{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
@@ -163,17 +157,10 @@ td:first-child{color:var(--mut);width:38%}
 .dl{display:flex;justify-content:space-between;font-size:12px;color:var(--mut)}
 .dl i,.dd{font-style:normal;font-weight:700;font-family:var(--sans);font-size:14px}
 .up{color:var(--acc)}.dn{color:var(--blue)}.eq{color:var(--mut)}
-.cmp2{display:grid;grid-template-columns:5.5em minmax(0,1fr) 3em;gap:8px;align-items:center;margin:8px 0}
-.cmp2 .lb{font-size:13px;color:var(--mut)}
-.bb{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 8px;align-items:center}
-.bb span{font:700 14px var(--sans);text-align:right}
 .fill.g{background:#b9aa98!important}
-.lgd{display:inline-block;width:10px;height:10px;border-radius:2px;background:var(--acc);margin:0 4px -1px 0}.lgd.g{background:#b9aa98}
 .swaps{display:grid;gap:8px}
 .sw{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .sw small{width:5.5em;color:var(--mut);font-size:12px}
-.sw .ar{color:var(--acc);font-weight:700}
-.chipb.cur2{border-color:var(--acc);background:#f6d9c7}
 .chipb.off2{border-style:dashed;color:var(--mut);background:transparent;cursor:default}
 .chipb.off2:hover{transform:none;border-color:var(--line)}
 /* lower */

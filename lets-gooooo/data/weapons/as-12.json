@@ -1,0 +1,185 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "as-12",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "AS.12 線導空對地飛彈",
+  "en": "Nord AS.12 / SS.12"
+ },
+ "year": 1960,
+ "maker": "法國北方航空（後法國航太）",
+ "countries": [
+  "FR",
+  "GB",
+  "AR"
+ ],
+ "summary": "射手用搖桿、靠兩條細線操縱的大型飛彈，用直升機或飛機發射，對付小船與據點。",
+ "specs": {
+  "range": {
+   "value": 8,
+   "text": "7–8",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.3,
+   "text": "約 0.3（370 km/h）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 76,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.87,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 21,
+   "text": "彈體 18，彈頭 21",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 28,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆、穿甲或破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "有線，射手手動修正（MCLOS）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS.12/AS.12",
+    "Wikipedia：Operation Paraquet",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS.12/AS.12",
+    "Wikipedia：Operation Paraquet",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "launch_platforms": {
+   "value": "直升機、海上巡邏機；SS.12 為艦射／地射型",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS.12/AS.12",
+    "Wikipedia：Operation Paraquet",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS.12/AS.12",
+    "Wikipedia：Operation Paraquet",
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "7–8",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "28",
+   "kg",
+   "A"
+  ],
+  [
+   "彈重",
+   "76",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "AS.12 空射、SS.12 地／艦射，彈體相同。",
+ "usage": [
+  {
+   "text": "射手盯著飛彈尾部的火炬，用搖桿把它開向目標，整段都要看得到。",
+   "src": "A"
+  },
+  {
+   "text": "攻擊聖塔菲號時，兩枚穿過玻璃纖維帆罩後才爆炸，沒造成嚴重結構損傷。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-04-25",
+   "conflict": "福克蘭戰爭 · 南喬治亞",
+   "who": "英國胡蜂直升機",
+   "result": "發射 9 枚，4 中、4 失、1 枚發射失敗",
+   "src": "B"
+  },
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "who": "英國、阿根廷",
+   "result": "雙方都曾使用",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "有線手動指揮（MCLOS）",
+   "note": "射手以搖桿修正",
+   "src": "A"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "as12",
+  "ss.12"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：SS.12/AS.12",
+   "url": "https://en.wikipedia.org/wiki/SS.12/AS.12"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Paraquet",
+   "url": "https://en.wikipedia.org/wiki/Operation_Paraquet"
+  },
+  "C": {
+   "type": "政府",
+   "title": "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
+   "url": "https://www.argentina.gob.ar/armada/ataque-al-submarino-ara-santa-fe"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "wasp",
+   "note": "2 枚",
+   "src": "A"
+  }
+ ]
+}

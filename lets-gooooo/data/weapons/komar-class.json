@@ -1,0 +1,294 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "komar-class",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "fast-attack",
+ "icon": "ship",
+ "name": {
+  "zh": "蚊子級飛彈快艇（183R 型）",
+  "en": "Komar-class missile boat"
+ },
+ "year": 1959,
+ "maker": "蘇聯多家船廠",
+ "countries": [
+  "RU",
+  "EG",
+  "SY",
+  "CN",
+  "CU",
+  "DZ",
+  "ID",
+  "IQ",
+  "KP",
+  "VN",
+  "MM"
+ ],
+ "summary": "把 P-6 魚雷艇改裝成兩枚冥河飛彈的發射平台，是世界第一種飛彈快艇。66 噸的小艇在 1967 年擊沉一艘驅逐艦，改變了海戰。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 61.5,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 66.5,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 25.4,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 6.24,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 1.24,
+   "text": "1.24（另有 2.0 的說法）",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 44,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 600,
+   "src": "A",
+   "note": "32 節時"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "crew": {
+   "value": 17,
+   "src": "A"
+  },
+  "vls_cells": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "propulsion": {
+   "value": "M-50F 柴油機 ×4，四軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 4800,
+   "src": "A"
+  },
+  "radar": {
+   "value": "MR-331 Rangout 搜索雷達",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "ew_suite": {
+   "value": "Nikhrom 敵我識別器",
+   "src": "A"
+  },
+  "armament": {
+   "value": "P-15 冥河反艦飛彈 ×2；25 mm 2M-3M 雙聯機砲 ×1（1,000 發）",
+   "src": "A"
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "built_count": {
+   "value": 112,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "launchers": {
+   "value": "KT-67 單聯發射箱 ×2",
+   "src": "A"
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Komar-class missile boat",
+    "Wikipedia：P-15 Termit"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "66.5",
+   "t",
+   "A"
+  ],
+  [
+   "反艦飛彈",
+   "2",
+   "枚",
+   "A"
+  ],
+  [
+   "極速",
+   "44",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "由 183 型（P-6）魚雷艇改裝；中國另造鋼殼的 024 型，埃及造了 6 艘改用西方裝備的十月級。",
+ "usage": [
+  {
+   "text": "停在港內或港口附近，等岸上雷達報目標後出港發射。",
+   "src": "A"
+  },
+  {
+   "text": "艇小、只有兩枚飛彈，發射後就得回港裝填。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1967-10-21",
+   "conflict": "艾拉特號擊沉戰",
+   "who": "埃及",
+   "result": "4 枚冥河擊沉以色列驅逐艦艾拉特號",
+   "src": "A"
+  },
+  {
+   "date": "1973-10-07",
+   "conflict": "拉塔基亞海戰",
+   "who": "敘利亞 2 艘",
+   "result": "遭以色列飛彈艇擊沉",
+   "src": "A"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "p-15-termit",
+   "note": "2 枚",
+   "src": "A"
+  }
+ ],
+ "ships": [
+  {
+   "name": "Egyptian Navy Komar",
+   "zh": "埃及",
+   "pennant": "",
+   "country": "EG",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "7 艘，1962–1967 年接收，1990 年代初除役",
+   "src": "A"
+  },
+  {
+   "name": "Syrian Navy Komar",
+   "zh": "敘利亞",
+   "pennant": "",
+   "country": "SY",
+   "builder": "蘇聯",
+   "status": "sunk",
+   "note": "9 艘，1973 年拉塔基亞海戰損失 2 艘",
+   "src": "A"
+  },
+  {
+   "name": "PLAN Komar / Type 024",
+   "zh": "中國",
+   "pennant": "",
+   "country": "CN",
+   "builder": "蘇聯、中國",
+   "status": "decommissioned",
+   "note": "1961 年接收 8 艘，另授權生產約 40 艘",
+   "src": "A"
+  },
+  {
+   "name": "Indonesian Navy Komar",
+   "zh": "印尼",
+   "pennant": "",
+   "country": "ID",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "12 艘，1961–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "Cuban Navy Komar",
+   "zh": "古巴",
+   "pennant": "",
+   "country": "CU",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "18 艘",
+   "src": "A"
+  },
+  {
+   "name": "Algerian Navy Komar",
+   "zh": "阿爾及利亞",
+   "pennant": "",
+   "country": "DZ",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "6 艘，1967 年",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "112 艘分散在十多國，只列各國艇隊。",
+ "aliases": [
+  "komar",
+  "183r",
+  "蚊子級"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Komar-class missile boat",
+   "url": "https://en.wikipedia.org/wiki/Komar-class_missile_boat"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：P-15 Termit",
+   "url": "https://en.wikipedia.org/wiki/P-15_Termit"
+  }
+ }
+}

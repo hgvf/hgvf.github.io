@@ -1,0 +1,177 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk19",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "grenade",
+ "icon": "gun",
+ "name": {
+  "zh": "Mk 19 自動榴彈發射器",
+  "en": "Mk 19 grenade launcher"
+ },
+ "year": 1968,
+ "maker": "美國 Saco Defense（今通用動力）",
+ "countries": [
+  "US",
+  "TW",
+  "IL",
+  "EG",
+  "SE",
+  "TR"
+ ],
+ "summary": "皮帶供彈的 40 mm 自動榴彈機槍，裝在車上或三腳架，用來壓制步兵與輕裝甲。",
+ "specs": {
+  "cartridge": {
+   "value": "40×53 mm 高速榴彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "槍機後座（提前擊發）",
+   "src": "A"
+  },
+  "feed": {
+   "value": "32 或 48 發彈鏈",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 350,
+   "text": "325–375（持續 40、急速 60）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 235,
+   "text": "230–240",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 1500,
+   "text": "1,500（最大 2,212）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 413,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.09,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 35.2,
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mk 19 grenade launcher",
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+   ]
+  },
+  "sights": {
+   "value": "機械瞄具；可加裝夜視與測距",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mk 19 grenade launcher",
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 20,000 美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "40",
+   "mm",
+   "A"
+  ],
+  [
+   "有效射程",
+   "1,500",
+   "m",
+   "A"
+  ],
+  [
+   "重量",
+   "35.2",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 19 Mod 0",
+   "year": 1968,
+   "note": "最早型",
+   "src": "A"
+  },
+  {
+   "name": "Mk 19 Mod 3",
+   "year": 1983,
+   "note": "美國陸軍 1983 年採用，現行主力型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "壓制步兵、開闊地上的車輛與散兵坑。",
+   "src": "A"
+  },
+  {
+   "text": "2003 年特戰隊在德貝卡山脊用車載 Mk 19 與 M2 掩護標槍射手。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2003-04-06",
+   "conflict": "伊拉克戰爭 · 德貝卡隘口",
+   "who": "美國陸軍特戰部隊",
+   "result": "車載壓制伊拉克步兵",
+   "src": "B"
+  },
+  {
+   "date": "1968 起",
+   "conflict": "越南戰爭",
+   "who": "美國",
+   "result": "由河川巡邏艇率先使用",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "40mm榴彈機槍",
+  "mk-19"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Mk 19 grenade launcher",
+   "url": "https://en.wikipedia.org/wiki/Mk_19_grenade_launcher"
+  },
+  "B": {
+   "type": "公開報告",
+   "title": "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+   "url": "https://arsof-history.org/articles/v1n1_debecka_crossroads_page_1.html"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Oshkosh M-ATV",
+   "url": "https://en.wikipedia.org/wiki/Oshkosh_M-ATV"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "m-atv",
+   "note": "可選裝",
+   "src": "C"
+  }
+ ]
+}

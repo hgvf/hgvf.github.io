@@ -1,0 +1,179 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "9m14-malyutka",
+ "status": "draft",
+ "revision": "2026-12-24T18:54:38Z",
+ "kind": "munition",
+ "category": "atgm",
+ "role": "infantry",
+ "icon": "missile",
+ "name": {
+  "zh": "9M14 嬰兒反裝甲飛彈（AT-3 紅蠍）",
+  "en": "9M14 Malyutka (AT-3 Sagger)"
+ },
+ "year": 1963,
+ "maker": "蘇聯科洛姆納機械設計局等",
+ "countries": [
+  "RU",
+  "SY",
+  "EG",
+  "VN",
+  "IQ",
+  "CN",
+  "KP",
+  "DZ",
+  "LY",
+  "RS"
+ ],
+ "summary": "裝在手提箱裡的有線導引反裝甲飛彈，1973 年贖罪日戰爭讓以色列戰車吃了大虧，各國從此認真看待單兵反戰車飛彈。",
+ "specs": {
+  "range": {
+   "value": 3,
+   "text": "0.5–3",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 115,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 10.9,
+   "text": "10.9（9M14M）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.86,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2.6,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲彈頭",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 200,
+   "text": "200（60° 斜角）",
+   "src": "A",
+   "note": "9M14M"
+  },
+  "guidance": {
+   "value": "有線，射手用搖桿手動修正（MCLOS）；後期型改半自動",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "手提箱發射架、BRDM 裝甲車、BMP-1、直升機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 10,500 美元（2019 年 AT-3D 外銷價）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "0.5–3",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "115",
+   "m/s",
+   "A"
+  ],
+  [
+   "彈重",
+   "10.9",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "射手躲在掩體，用搖桿從頭到尾把飛彈「開」向目標，最遠要飛約 30 秒。",
+   "src": "A"
+  },
+  {
+   "text": "500 m 以內打不到，所以小組會配 RPG-7 補近距離死角。",
+   "src": "A"
+  },
+  {
+   "text": "敘利亞第 121 機械化旅以 BRDM 車載型支援 1973 年的戈蘭高地夜攻。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭",
+   "who": "埃及、敘利亞",
+   "result": "擊毀大量以色列戰車",
+   "src": "A"
+  },
+  {
+   "date": "1972 起",
+   "conflict": "越南戰爭",
+   "who": "北越",
+   "result": "攻擊南越戰車與據點",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "有線手動指揮（MCLOS）",
+   "note": "射手同時看飛彈尾焰與目標",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "at-3",
+  "sagger",
+  "紅蠍",
+  "薩格爾",
+  "malyutka"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9M14 Malyutka",
+   "url": "https://en.wikipedia.org/wiki/9M14_Malyutka"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Valley of Tears",
+   "url": "https://en.wikipedia.org/wiki/Valley_of_Tears"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：BMP-1",
+   "url": "https://en.wikipedia.org/wiki/BMP-1"
+  }
+ },
+ "variants_note": "年份未查到的型號：9M14M（基本改良型，115 m/s）、9M14P1（重 11.4 kg）、Malyutka-2（彈頭 3.5 kg，130 m/s）。",
+ "mounted_on": [
+  {
+   "id": "bmp-1",
+   "note": "4 枚",
+   "src": "C"
+  }
+ ]
+}

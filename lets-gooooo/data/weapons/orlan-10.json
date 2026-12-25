@@ -1,0 +1,238 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "orlan-10",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "recon",
+ "icon": "jet",
+ "name": {
+  "zh": "海鷹-10 偵察無人機",
+  "en": "Orlan-10"
+ },
+ "year": 2010,
+ "maker": "俄羅斯聖彼得堡特種科技中心",
+ "countries": [
+  "RU",
+  "KZ",
+  "MM",
+  "BY"
+ ],
+ "summary": "俄軍最常見的小型偵察機，便宜、可以飛 16 小時，專門替火砲與飛彈找目標。基輔那夜，烏方一併擊落了 3 架作戰戰術無人機。",
+ "specs": {
+  "range": {
+   "value": 110,
+   "text": "110（可回傳影像）；自動飛行 600",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": 16,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 150,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "mtow_kg": {
+   "value": 15,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 6,
+   "text": "6（俄文條目寫 5）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "sensors": {
+   "value": "可見光相機、熱像儀、FPV 攝影機",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "彈射起飛，傘降回收",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "2013 年一套兩架含地面站約 500 萬盧布",
+   "src": "C"
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  },
+  "autonomy": {
+   "value": "可設定 100 個航點，無線電靜默自動飛行",
+   "src": "C"
+  },
+  "compat_weapons": {
+   "value": null,
+   "searched": [
+    "Wikipedia：STC Orlan-10",
+    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+    "俄文維基百科：Орлан-10"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滯空",
+   "16",
+   "小時",
+   "A"
+  ],
+  [
+   "最大起飛重",
+   "15",
+   "kg",
+   "A"
+  ],
+  [
+   "任務半徑",
+   "110",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "Orlan-30 為放大型，可用雷射標定目標。",
+ "usage": [
+  {
+   "text": "常兩、三架一組：一架偵察、一架干擾、一架轉送訊號。",
+   "src": "A"
+  },
+  {
+   "text": "飛得比肩射飛彈打得到的還高，用貴的飛彈打又不划算。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-05-16",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "3 架無人機在基輔齊射中被擊落，型號依烏方公布",
+   "src": "B"
+  }
+ ],
+ "units": [
+  {
+   "name": "Russian Armed Forces",
+   "zh": "俄羅斯武裝部隊",
+   "country": "RU",
+   "branch": "跨軍種",
+   "status": "active",
+   "note": "主要使用者",
+   "src": "A"
+  },
+  {
+   "name": "Kazakh Armed Forces",
+   "zh": "哈薩克武裝部隊",
+   "country": "KZ",
+   "branch": "跨軍種",
+   "status": "active",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "name": "Myanmar Armed Forces",
+   "zh": "緬甸軍隊",
+   "country": "MM",
+   "branch": "跨軍種",
+   "status": "active",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "name": "Syrian Army",
+   "zh": "敘利亞陸軍",
+   "country": "SY",
+   "branch": "陸軍",
+   "status": "retired",
+   "note": "2017 年曾被反抗軍擄獲一架",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "orlan",
+  "海鷹10",
+  "orlan10"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：STC Orlan-10",
+   "url": "https://en.wikipedia.org/wiki/STC_Orlan-10"
+  },
+  "B": {
+   "type": "新聞",
+   "title": "Kyiv Independent：防空一夜擊落 18 枚飛彈",
+   "url": "https://kyivindependent.com/air-defense-downs-18-missiles/"
+  },
+  "C": {
+   "type": "維基",
+   "title": "俄文維基百科：Орлан-10",
+   "url": "https://ru.wikipedia.org/wiki/Орлан-10"
+  }
+ }
+}

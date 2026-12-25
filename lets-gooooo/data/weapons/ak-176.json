@@ -1,0 +1,165 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ak-176",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-medium",
+ "icon": "gun",
+ "name": {
+  "zh": "AK-176 76 mm 艦砲",
+  "en": "AK-176"
+ },
+ "year": 1979,
+ "maker": "蘇聯 Burevestnik 設計局",
+ "countries": [
+  "RU",
+  "VN",
+  "IN",
+  "PL",
+  "BG",
+  "UA"
+ ],
+ "summary": "蘇聯小型艦艇的標準 76 mm 全自動砲，射速可達每分鐘 120 發。",
+ "specs": {
+  "caliber_mm": {
+   "value": 76.2,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-176",
+    "Wikipedia：Tarantul-class corvette"
+   ]
+  },
+  "range_gun": {
+   "value": 10,
+   "text": "10（最大 15.5）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 120,
+   "text": "30／60／120 三段",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-176",
+    "Wikipedia：Tarantul-class corvette"
+   ]
+  },
+  "shell_kg": {
+   "value": 12.4,
+   "src": "A",
+   "note": "整發彈重"
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-176",
+    "Wikipedia：Tarantul-class corvette"
+   ]
+  },
+  "ready_rounds": {
+   "value": 152,
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 16.8,
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-176",
+    "Wikipedia：Tarantul-class corvette"
+   ]
+  },
+  "fire_control": {
+   "value": "MR-123 Vympel 雷達（1241 型）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "76",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "120",
+   "發/分",
+   "A"
+  ],
+  [
+   "備射彈",
+   "152",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "後續有匿蹤外形的 AK-176MA。",
+ "usage": [
+  {
+   "text": "對空、對海與對岸射擊。",
+   "src": "A"
+  },
+  {
+   "text": "以最高射速連打 75 發後要冷卻約 30 分鐘。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "來源沒有單獨列出此砲的戰果。",
+ "fired_by": [],
+ "aliases": [
+  "ak176",
+  "76mm艦砲"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AK-176",
+   "url": "https://en.wikipedia.org/wiki/AK-176"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Tarantul-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Ropucha-class landing ship",
+   "url": "https://en.wikipedia.org/wiki/Ropucha-class_landing_ship"
+  },
+  "D": {
+   "type": "維基",
+   "title": "Wikipedia：Project 22160 patrol ship",
+   "url": "https://en.wikipedia.org/wiki/Project_22160_patrol_ship"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "tarantul-class",
+   "note": "1 門",
+   "src": "A"
+  },
+  {
+   "id": "ropucha-class",
+   "note": "II 型 1 門",
+   "src": "C"
+  },
+  {
+   "id": "project-22160",
+   "note": "艦艏 1 門",
+   "src": "D"
+  }
+ ]
+}

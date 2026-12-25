@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ak130",
  "status": "draft",
- "revision": "2026-12-24T10:00:00Z",
+ "revision": "2026-12-24T18:23:20Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -97,7 +97,13 @@
   ]
  ],
  "variants": [],
- "mounted_on": [],
+ "mounted_on": [
+  {
+   "id": "slava-class",
+   "note": "1 座",
+   "src": "A"
+  }
+ ],
  "usage": [
   {
    "text": "對海、對岸、對空；砲座三軸穩定",
@@ -115,6 +121,11 @@
    "type": "維基",
    "title": "Wikipedia：AK-130",
    "url": "https://en.wikipedia.org/wiki/AK-130"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Slava-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser"
   }
  },
  "variants_note": "中國仿製為單管 H/PJ-38，裝在 052D 型",

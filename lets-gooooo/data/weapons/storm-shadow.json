@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "storm-shadow",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "風暴陰影／SCALP-EG 巡弋飛彈",
+  "en": "Storm Shadow / SCALP-EG"
+ },
+ "year": 2003,
+ "maker": "英法 MBDA",
+ "countries": [
+  "GB",
+  "FR",
+  "IT",
+  "GR",
+  "IN",
+  "QA",
+  "SA",
+  "EG",
+  "AE",
+  "UA",
+  "HR"
+ ],
+ "summary": "英法合作的空射隱身巡弋飛彈，彈頭先在硬目標上開一個洞、再送主彈頭進去。烏克蘭 2023 年用它炸過連接克里米亞的瓊加爾公路橋；印度 2025 年由飆風掛載攻擊巴基斯坦。",
+ "specs": {
+  "range": {
+   "value": 550,
+   "text": "550",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.95,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1300,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 48,
+   "text": "高 48、寬 63",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 450,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "BROACH 兩段式穿透彈頭",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "GPS＋慣性＋地形比對＋紅外線成像",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Storm Shadow",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "propulsion": {
+   "value": "Microturbo TRI 60-30 渦噴",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Storm Shadow",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "launch_platforms": {
+   "value": "龍捲風、颱風、飆風、幻象 2000、Su-24",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 200 萬英鎊（2023）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Storm Shadow",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "550",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "450",
+   "kg",
+   "A"
+  ],
+  [
+   "重量",
+   "1,300",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "英國稱風暴陰影，法國稱 SCALP-EG。",
+ "usage": [
+  {
+   "text": "貼地飛行，最後一段用紅外線影像比對目標。",
+   "src": "A"
+  },
+  {
+   "text": "5 月 7 日印度打擊九個地點，部分由飆風發射 SCALP。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-05",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "英國提供，6 月 22 日擊中瓊加爾公路橋",
+   "src": "A"
+  },
+  {
+   "date": "2025-05-07",
+   "conflict": "2025 年印巴衝突",
+   "who": "印度",
+   "result": "飆風發射，打擊巴基斯坦境內目標",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "GPS、慣性與地形比對",
+   "note": "貼地飛行",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "紅外線成像",
+   "note": "比對目標影像",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "scalp",
+  "scalp-eg",
+  "風暴陰影"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Storm Shadow",
+   "url": "https://en.wikipedia.org/wiki/Storm_Shadow"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2025 India–Pakistan conflict",
+   "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Sukhoi Su-24",
+   "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "rafale",
+   "note": "SCALP-EG，最多 2 枚",
+   "src": "A"
+  },
+  {
+   "id": "su-24",
+   "note": "烏克蘭機，翼下 2 枚",
+   "src": "C"
+  }
+ ]
+}

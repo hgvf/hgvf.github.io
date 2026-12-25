@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nimitz-class",
  "status": "draft",
- "revision": "2026-12-24T16:00:00Z",
+ "revision": "2026-12-24T18:54:38Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -382,11 +382,23 @@
    "type": "維基",
    "title": "Wikipedia：Nimitz-class aircraft carrier",
    "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+  },
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Grumman E-2 Hawkeye",
+   "url": "https://en.wikipedia.org/wiki/Grumman_E-2_Hawkeye"
   }
  },
  "ships_note": "母港為摘要資料，待核對。",
  "aliases": [
   "nimitz",
   "cvn"
+ ],
+ "loadout": [
+  {
+   "id": "e-2",
+   "note": "艦載預警機",
+   "src": "A"
+  }
  ]
 }

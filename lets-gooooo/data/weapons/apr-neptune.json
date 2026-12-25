@@ -1,0 +1,157 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "apr-neptune",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "airborne",
+ "icon": "radar",
+ "name": {
+  "zh": "AN/APS-20 海上搜索雷達",
+  "en": "AN/APS-20"
+ },
+ "year": 1945,
+ "maker": "麻省理工輻射實驗室研發",
+ "countries": [
+  "US",
+  "AR",
+  "AU",
+  "BR",
+  "CA",
+  "FR",
+  "GB",
+  "JP",
+  "TW"
+ ],
+ "summary": "二戰末期為了預警神風攻擊而做的大型機載雷達，後來裝在海王星巡邏機上。1982 年阿根廷一架老舊海王星靠它幫超級軍旗找到謝菲爾德號。",
+ "specs": {
+  "band": {
+   "value": "S 頻段（E 型另有 L、X 頻段）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 370,
+   "text": "對艦 370；對低飛飛機 120",
+   "src": "A",
+   "note": "對艦 200 浬、對低飛飛機 65 浬"
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/APS-20",
+    "Wikipedia：Lockheed P-2 Neptune"
+   ]
+  },
+  "array_width_m": {
+   "value": 2.4,
+   "src": "A",
+   "note": "8 呎天線"
+  },
+  "peak_power": {
+   "value": "1 MW",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "方位 360 度，每分鐘 3 或 6 圈",
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/APS-20",
+    "Wikipedia：Lockheed P-2 Neptune"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/APS-20",
+    "Wikipedia：Lockheed P-2 Neptune"
+   ]
+  },
+  "radar_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/APS-20",
+    "Wikipedia：Lockheed P-2 Neptune"
+   ]
+  },
+  "role": {
+   "value": "海上巡邏、空中預警、氣象觀測",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "對艦距離",
+   "370",
+   "km",
+   "A"
+  ],
+  [
+   "峰值功率",
+   "1",
+   "MW",
+   "A"
+  ],
+  [
+   "天線",
+   "2.4",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AN/APS-20A",
+   "year": 1945,
+   "note": "S 頻段原型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "主要使用型是 AN/APS-20E，條目沒有寫明服役年份。",
+ "usage": [
+  {
+   "text": "裝在機腹大型雷達罩內，從高空搜尋水面目標。",
+   "src": "A"
+  },
+  {
+   "text": "先由巡邏機定位，再把座標交給攻擊機。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-04",
+   "conflict": "福克蘭戰爭",
+   "who": "阿根廷海軍 SP-2H 海王星",
+   "result": "標定英國艦隊位置，引導超級軍旗攻擊謝菲爾德號",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "sp-2h-neptune",
+   "note": "機腹雷達罩",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "aps-20",
+  "海王星雷達"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AN/APS-20",
+   "url": "https://en.wikipedia.org/wiki/AN/APS-20"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Lockheed P-2 Neptune",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune"
+  }
+ }
+}

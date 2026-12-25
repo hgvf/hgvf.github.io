@@ -1,0 +1,202 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m30-mortar",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "mortar",
+ "icon": "missile",
+ "name": {
+  "zh": "M30 4.2 吋迫擊砲",
+  "en": "M30 107 mm mortar"
+ },
+ "year": 1951,
+ "maker": "美國化學兵署設計",
+ "countries": [
+  "US",
+  "VN",
+  "KR",
+  "TW",
+  "TR",
+  "IR"
+ ],
+ "summary": "美軍的重型線膛迫擊砲，俗稱四點二吋。朗維營地用兩門發射照明彈，讓守軍看清霧裡的戰車，直到陣地被炸藥包炸毀。",
+ "specs": {
+  "caliber_mm": {
+   "value": 106.7,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "base_range_km": {
+   "value": 6.84,
+   "src": "A"
+  },
+  "ext_range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 18,
+   "text": "最高 18；持續 3",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆、照明、煙霧",
+   "src": "A"
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "loader": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "mobility": {
+   "value": "拆解搬運或裝在 M106 履帶車上",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.305,
+   "text": "305 kg",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.524,
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M30 mortar",
+    "ARSOF History：Lang Vei"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "106.7",
+   "mm",
+   "A"
+  ],
+  [
+   "射程",
+   "6.84",
+   "km",
+   "A"
+  ],
+  [
+   "重量",
+   "305",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "前身是二戰的 M2 4.2 吋迫擊砲；後由 120 mm 迫擊砲取代。",
+ "usage": [
+  {
+   "text": "砲管有膛線，砲彈靠自旋穩定，不像一般迫擊砲用尾翼。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1968-02-07",
+   "conflict": "越南戰爭",
+   "who": "美國、南越",
+   "result": "為朗維營地照明與支援，陣地後被摧毀",
+   "src": "B"
+  }
+ ],
+ "units": [
+  {
+   "name": "Camp Lang Vei",
+   "zh": "朗維特種部隊營地",
+   "country": "US",
+   "branch": "陸軍",
+   "status": "disbanded",
+   "qty": 2,
+   "note": "1968 年營內共 2 門",
+   "src": "B"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "4.2 inch",
+  "四點二吋",
+  "107mm"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：M30 mortar",
+   "url": "https://en.wikipedia.org/wiki/M30_mortar"
+  },
+  "B": {
+   "type": "史料",
+   "title": "ARSOF History：Lang Vei",
+   "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  }
+ }
+}

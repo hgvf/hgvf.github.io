@@ -1,0 +1,249 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m777",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "towed",
+ "icon": "missile",
+ "name": {
+  "zh": "M777 超輕型 155 mm 榴彈砲",
+  "en": "M777 howitzer"
+ },
+ "year": 2005,
+ "maker": "英國 BAE Systems",
+ "countries": [
+  "US",
+  "AU",
+  "CA",
+  "CO",
+  "IN",
+  "SA",
+  "UA"
+ ],
+ "summary": "大量使用鈦合金的 155 mm 牽引砲，只有 4.2 噸。哈沙姆之戰的美軍火砲名單裡有它。",
+ "specs": {
+  "caliber_mm": {
+   "value": 155,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 39,
+   "src": "C"
+  },
+  "base_range_km": {
+   "value": 23.5,
+   "text": "M107 21；M795 23.5",
+   "src": "A"
+  },
+  "ext_range": {
+   "value": "M795E1 底排彈 30 km；M982 神劍 40 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 8,
+   "text": "最高 8（不超過 2 分鐘）；一般 2–4",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 827,
+   "text": "827（8S 號裝藥）",
+   "src": "A"
+  },
+  "ammo_type": {
+   "value": "M107、M549、M795、M712、M982 神劍",
+   "src": "A"
+  },
+  "elevation_deg": {
+   "value": "0 ～ +71.7",
+   "src": "A"
+  },
+  "loader": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M777 howitzer",
+    "Wikipedia：Battle of Khasham",
+    "Army Technology：M777"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M777 howitzer",
+    "Wikipedia：Battle of Khasham",
+    "Army Technology：M777"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M777 howitzer",
+    "Wikipedia：Battle of Khasham",
+    "Army Technology：M777"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M777 howitzer",
+    "Wikipedia：Battle of Khasham",
+    "Army Technology：M777"
+   ]
+  },
+  "mobility": {
+   "value": "牽引，可由 CH-47 或 MV-22 吊運",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 4.2,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10.7,
+   "text": "放列 10.7；行軍 9.5",
+   "src": "A"
+  },
+  "crew": {
+   "value": 8,
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M777 howitzer",
+    "Wikipedia：Battle of Khasham",
+    "Army Technology：M777"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M777 howitzer",
+    "Wikipedia：Battle of Khasham",
+    "Army Technology：M777"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "4.2",
+   "噸",
+   "A"
+  ],
+  [
+   "增程",
+   "40",
+   "km",
+   "A"
+  ],
+  [
+   "砲班",
+   "7+1",
+   "人",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "M777A1 加數位火控，M777A2 可打神劍導引砲彈。",
+ "usage": [
+  {
+   "text": "大量用鈦合金，比前代 M198 輕了 41%，直升機吊著就能搬家。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2018-02-07",
+   "conflict": "敘利亞內戰",
+   "who": "美國",
+   "result": "砲擊進攻康菲天然氣廠的部隊",
+   "src": "B"
+  }
+ ],
+ "units": [
+  {
+   "name": "US Army",
+   "zh": "美國陸軍",
+   "country": "US",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 391,
+   "note": "M777A2（2025 年 1 月）；國民兵另採購 518 門",
+   "src": "A"
+  },
+  {
+   "name": "US Marine Corps",
+   "zh": "美國海軍陸戰隊",
+   "country": "US",
+   "branch": "海軍陸戰隊",
+   "status": "active",
+   "note": "共採購 481 門，2022 年捐 108 門給烏克蘭",
+   "src": "A"
+  },
+  {
+   "name": "Indian Army",
+   "zh": "印度陸軍",
+   "country": "IN",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 145,
+   "note": "120 門由馬恆達在印度組裝",
+   "src": "A"
+  },
+  {
+   "name": "Australian Army",
+   "zh": "澳洲陸軍",
+   "country": "AU",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 48,
+   "note": "原 54 門，捐 6 門給烏克蘭",
+   "src": "A"
+  },
+  {
+   "name": "Canadian Army",
+   "zh": "加拿大陸軍",
+   "country": "CA",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 33,
+   "note": "原 37 門，捐 4 門給烏克蘭",
+   "src": "A"
+  },
+  {
+   "name": "Ukrainian Ground Forces",
+   "zh": "烏克蘭陸軍",
+   "country": "UA",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 198,
+   "note": "各國援助合計，未扣戰損",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "m777a2",
+  "lightweight 155"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：M777 howitzer",
+   "url": "https://en.wikipedia.org/wiki/M777_howitzer"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Khasham",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  },
+  "C": {
+   "type": "介紹",
+   "title": "Army Technology：M777",
+   "url": "https://www.army-technology.com/projects/ufh/"
+  }
+ }
+}

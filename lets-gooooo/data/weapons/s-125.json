@@ -1,0 +1,303 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-125",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "S-125 涅瓦河／伯朝拉防空飛彈",
+  "en": "S-125 Neva/Pechora (SA-3 Goa)"
+ },
+ "year": 1961,
+ "maker": "蘇聯阿爾馬茲設計局；飛彈由火炬設計局設計",
+ "countries": [
+  "RU",
+  "RS",
+  "EG",
+  "IQ",
+  "SY",
+  "VN",
+  "IN",
+  "PL",
+  "CU",
+  "AO"
+ ],
+ "summary": "1960 年代的蘇聯中低空防空飛彈，專門補 S-75 打不到的低空。1999 年南斯拉夫一個老舊 S-125 營打下 F-117，成了它最有名的一戰。",
+ "specs": {
+  "compat_missiles": {
+   "value": "V-600（5V24）、V-601（5V27）",
+   "src": "A"
+  },
+  "range": {
+   "value": 35,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 2.5,
+   "text": "2.5–3.5",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 18000,
+   "text": "18,000（另有 14,000 的說法）",
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "固定式 2 聯或 4 聯轉塔；飛彈由 ZIL 卡車成對載運",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "text": "2 或 4",
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "radar": {
+   "value": "P-15 平面搜索雷達、PRV-11 測高雷達",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "SNR-125（Low Blow），追蹤距離約 40–85 km",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 1,
+   "src": "B"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "c2": {
+   "value": "營級指揮車",
+   "src": "A"
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "mobility": {
+   "value": "半機動，重新部署要數小時以上；波蘭、古巴等國改裝成車載",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-125 Neva/Pechora",
+    "德文維基百科：S-125 Newa",
+    "Wikipedia：1999 F-117A shootdown"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "35",
+   "km",
+   "A"
+  ],
+  [
+   "最大射高",
+   "18",
+   "km",
+   "A"
+  ],
+  [
+   "同時接戰",
+   "1",
+   "目標",
+   "B"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "S-125 Neva",
+   "year": 1961,
+   "note": "V-600 飛彈",
+   "src": "A"
+  },
+  {
+   "name": "S-125M1 Neva-M1",
+   "year": 1978,
+   "note": "5V27D 飛彈",
+   "src": "A"
+  }
+ ],
+ "variants_note": "俄羅斯另有數位化的 Pechora-2M，波蘭有裝在 T-55 底盤上的 Newa SC。",
+ "usage": [
+  {
+   "text": "搜索雷達先給方位，測高雷達補高度，射控雷達鎖定後以無線電指令導引飛彈。",
+   "src": "A"
+  },
+  {
+   "text": "1999 年的南斯拉夫部隊每次只短暫開機，並頻繁換陣地，避開反輻射飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1970-03 – 1970-07",
+   "conflict": "消耗戰爭",
+   "who": "埃及境內的蘇聯防空營",
+   "result": "宣稱擊落 9 架以色列飛機；以色列承認損失 5 架 F-4",
+   "src": "A"
+  },
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭",
+   "who": "埃及",
+   "result": "以色列承認再損失 6 架",
+   "src": "A"
+  },
+  {
+   "date": "1999-03-27",
+   "conflict": "科索沃戰爭",
+   "who": "南斯拉夫第 250 旅第 3 營",
+   "result": "擊落 F-117A，史上第一架在實戰被擊落的匿蹤機",
+   "src": "C"
+  },
+  {
+   "date": "1999-05-02",
+   "conflict": "科索沃戰爭",
+   "who": "同一個營",
+   "result": "擊落 1 架 F-16C",
+   "src": "C"
+  }
+ ],
+ "units": [
+  {
+   "name": "Serbian Air Force and Air Defence",
+   "zh": "塞爾維亞空軍防空軍",
+   "country": "RS",
+   "branch": "防空",
+   "status": "active",
+   "qty": 6,
+   "note": "S-125M ×6 個連（2024 年）",
+   "src": "A"
+  },
+  {
+   "name": "Egyptian Air Defence Command",
+   "zh": "埃及防空軍",
+   "country": "EG",
+   "branch": "防空",
+   "status": "active",
+   "qty": 160,
+   "note": "S-125-2M ×40、S-125M ×120 個連（2024 年）",
+   "src": "A"
+  },
+  {
+   "name": "Polish Armed Forces",
+   "zh": "波蘭",
+   "country": "PL",
+   "branch": "防空",
+   "status": "active",
+   "qty": 14,
+   "note": "S-125 Newa SC ×14 個連（2024 年）",
+   "src": "A"
+  },
+  {
+   "name": "Azerbaijan",
+   "zh": "亞塞拜然",
+   "country": "AZ",
+   "branch": "防空",
+   "status": "active",
+   "qty": 24,
+   "note": "S-125-2TM ×24 個連（2024 年）",
+   "src": "A"
+  },
+  {
+   "name": "Korean People's Army",
+   "zh": "北韓",
+   "country": "KP",
+   "branch": "防空",
+   "status": "active",
+   "qty": 20,
+   "note": "S-125M1 ×20 個連（2024 年），妥善率存疑",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "sa-3",
+  "goa",
+  "neva",
+  "pechora",
+  "薩姆-3"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：S-125 Neva/Pechora",
+   "url": "https://en.wikipedia.org/wiki/S-125_Neva/Pechora"
+  },
+  "B": {
+   "type": "維基",
+   "title": "德文維基百科：S-125 Newa",
+   "url": "https://de.wikipedia.org/wiki/S-125_Newa"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：1999 F-117A shootdown",
+   "url": "https://en.wikipedia.org/wiki/1999_F-117A_shootdown"
+  }
+ }
+}

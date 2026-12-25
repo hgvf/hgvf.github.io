@@ -15,7 +15,7 @@ node lets-gooooo/tools/lets.mjs build
 | `shapes/<武器 id>` | 同比例比較、清單縮圖 | 側視（飛機用俯視、機頭朝右），PNG，去背並**裁到貼邊**：圖寬會對應實際長度 |
 | `cutaway/burke-<I、II、IIA、III>` | 柏克級拆解圖 | 1000×300 的倍數，去背，水線在 y=216 |
 | `battles/<戰例 id>/cover` | 目錄卡片、每日三張、播放頁頁首 | 1600×800 |
-| `battles/<戰例 id>/hit` | 命中特寫的艦體 | 1000×520，去背，水線在 y=330 |
+| `battles/<戰例 id>/hit` | 命中特寫的艦體 | 1000×520，去背，水線在 y=330（潛航中的潛艦在 `views.hit.waterline` 另填海面高度） |
 | `platforms/<外型代號>` | 單位卡與交戰雙方 | 側視 400×112、俯視 400×130 的倍數，去背 |
 | `effects/explosion` | 命中特寫的爆炸 | PNG：12 格正方形橫向排成一條，依命中後的時間播放；或正方形的動態 WebP／GIF |
 | `models/<外型代號或種類>` | 3D 視角 | GLB，機頭／艦艏朝 +X |

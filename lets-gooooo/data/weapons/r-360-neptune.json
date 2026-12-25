@@ -1,0 +1,192 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-360-neptune",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "R-360 海王星反艦飛彈",
+  "en": "R-360 Neptune"
+ },
+ "year": 2021,
+ "maker": "烏克蘭光線設計局（Luch）",
+ "countries": [
+  "UA"
+ ],
+ "summary": "烏克蘭以蘇聯 Kh-35 為基礎自行研發的岸射反艦飛彈，2022 年 4 月擊沉黑海艦隊旗艦莫斯科號，一戰成名。",
+ "specs": {
+  "range": {
+   "value": 280,
+   "text": "280 以上（長程型 1,000）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "weight_kg": {
+   "value": 870,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.05,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "warhead_kg": {
+   "value": 150,
+   "text": "150（長程型 260）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "propulsion": {
+   "value": "Motor Sich MS400 渦輪扇引擎，發射時加助推器",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "launch_platforms": {
+   "value": "USPU-360 岸置發射車（太脫拉卡車，每車 4 枚）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-360 Neptune",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "280",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "150",
+   "kg",
+   "A"
+  ],
+  [
+   "彈重",
+   "870",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-360",
+   "year": 2021,
+   "note": "反艦型，彈頭 150 kg",
+   "src": "A"
+  },
+  {
+   "name": "對地型",
+   "year": 2023,
+   "note": "改尋標器攻擊地面目標",
+   "src": "A"
+  },
+  {
+   "name": "長程海王星",
+   "year": 2025,
+   "note": "加長加粗，射程 1,000 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "由機動發射車從海岸線內陸最遠約 25 km 處發射，打完就走。",
+   "src": "A"
+  },
+  {
+   "text": "莫斯科號一戰，一般認為先由無人機或友方情報找到目標，再由岸上齊射 2 枚。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-04-13",
+   "conflict": "俄烏戰爭 · 莫斯科號",
+   "who": "烏克蘭海軍",
+   "result": "2 枚命中巡洋艦莫斯科號，次日沉沒",
+   "src": "B"
+  },
+  {
+   "date": "2024-07-31",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "對地型擊中庫斯克空軍基地倉庫",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "neptune",
+  "海王星",
+  "r360"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：R-360 Neptune",
+   "url": "https://en.wikipedia.org/wiki/R-360_Neptune"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Sinking of the Moskva",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva"
+  }
+ }
+}

@@ -1,0 +1,206 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-53-torpedo",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "53 型重型魚雷家族",
+  "en": "Type 53 torpedo family"
+ },
+ "year": 1927,
+ "maker": "蘇聯／俄羅斯多家機構",
+ "countries": [
+  "RU",
+  "CN",
+  "KP",
+  "IN",
+  "CU"
+ ],
+ "summary": "蘇聯 533 毫米重型魚雷的總稱，從 1927 年用到今天，換過好幾代動力與尋標方式。1962 年前往古巴的狐步級潛艦，每艘帶 22 枚，其中一枚裝了核彈頭。",
+ "specs": {
+  "range": {
+   "value": 10,
+   "text": "10（53-38 型最大值，依型號差異大）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "53-27 型 45；53-39 型最高 51",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 53 torpedo",
+    "Wikipedia：Soviet submarine B-59"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 53 torpedo",
+    "Wikipedia：Soviet submarine B-59"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 53 torpedo",
+    "Wikipedia：Soviet submarine B-59"
+   ]
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 400,
+   "text": "265（53-27）–400（53-38U）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆藥；1962 年 B-59 帶的核彈頭約 1 萬噸當量",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "早期直航；戰後加入聲導引，53-65 起追尾流",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "煤油配氧化劑或電動，依型號",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦、驅逐艦、魚雷艇",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 53 torpedo",
+    "Wikipedia：Soviet submarine B-59"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "直徑",
+   "53",
+   "cm",
+   "A"
+  ],
+  [
+   "彈頭",
+   "265–400",
+   "kg",
+   "A"
+  ],
+  [
+   "服役",
+   "1927",
+   "年起",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "53-27",
+   "year": 1927,
+   "note": "第一種自製型",
+   "src": "A"
+  },
+  {
+   "name": "53-38",
+   "year": 1938,
+   "note": "二戰主力",
+   "src": "A"
+  },
+  {
+   "name": "53-39",
+   "year": 1939,
+   "note": "最高 51 節",
+   "src": "A"
+  }
+ ],
+ "variants_note": "戰後有 53-57、53-65（追尾流）、SET-53（反潛聲導引）、TEST-71（線導）與 UGST 等。",
+ "usage": [
+  {
+   "text": "同一種口徑裝進所有潛艦的魚雷管，換型號不必換艦。",
+   "src": "A"
+  },
+  {
+   "text": "1962 年的核魚雷是否真的差點發射，當事人說法不一。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1962-10-27",
+   "conflict": "古巴飛彈危機",
+   "who": "蘇聯",
+   "result": "B-59 艦內曾討論核魚雷，沒有發射",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "早期",
+   "method": "直航",
+   "note": "設定方向與深度後直走",
+   "src": "A"
+  },
+  {
+   "phase": "戰後",
+   "method": "被動／主動聲導引",
+   "note": "SET-53 起",
+   "src": "A"
+  },
+  {
+   "phase": "53-65",
+   "method": "追尾流",
+   "note": "跟著船後的氣泡航跡",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "53-38",
+  "53-65",
+  "set-65",
+  "核魚雷",
+  "t-5"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Type 53 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Type_53_torpedo"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Soviet submarine B-59",
+   "url": "https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Kilo-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Kilo-class_submarine"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "foxtrot-class",
+   "note": "22 枚，1962 年其中 1 枚為核彈頭",
+   "src": "B"
+  },
+  {
+   "id": "kilo-class",
+   "note": "533 mm 魚雷",
+   "src": "C"
+  }
+ ]
+}

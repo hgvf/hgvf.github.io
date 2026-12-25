@@ -1,0 +1,274 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pantsir",
+ "status": "draft",
+ "revision": "2026-12-25T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "vls",
+ "name": {
+  "zh": "鎧甲-S1 彈砲合一防空系統",
+  "en": "Pantsir-S1 (SA-22 Greyhound)"
+ },
+ "year": 2012,
+ "maker": "俄羅斯圖拉 KBP",
+ "countries": [
+  "RU",
+  "SY",
+  "AE",
+  "DZ",
+  "IR",
+  "LY",
+  "RS"
+ ],
+ "summary": "一輛卡車上裝 12 枚飛彈和兩門 30 mm 機砲，專門替 S-400 之類的大型系統擋低空目標。塞瓦斯托波爾之夜，俄方說防空擊落了 10 枚飛彈中的 7 枚。",
+ "specs": {
+  "compat_missiles": {
+   "value": "57E6、57E6-E、95Ya6",
+   "src": "A"
+  },
+  "range": {
+   "value": 18,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "8×8 卡車（另有履帶與固定型）",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 12,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "radar": {
+   "value": "1L36 或後期相位陣列搜索雷達",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "追蹤與導引雷達，另有光電",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "integration": {
+   "value": "可由 S-400 等上級指揮系統提供目標",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Pantsir missile system",
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+   ]
+  },
+  "mobility": {
+   "value": "自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 200,
+   "text": "200 以上",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "外銷 1,315–1,467 萬美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "飛彈",
+   "12",
+   "枚",
+   "A"
+  ],
+  [
+   "射程",
+   "18",
+   "km",
+   "A"
+  ],
+  [
+   "機砲",
+   "2×30",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Pantsir-S1",
+   "year": 2012,
+   "note": "量產型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "S2 與 SM 為改良型；2025 年公布可帶 48 枚小型反無人機飛彈的版本。",
+ "usage": [
+  {
+   "text": "飛彈打遠的，機砲補近的，一輛車自己就能打完。",
+   "src": "A"
+  },
+  {
+   "text": "兩次發射之間只要 1 到 1.5 秒，能接連對付好幾個目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-09-13",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "塞瓦斯托波爾防空的一部分；型號與陣位未公布，本站示意",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無線電指令",
+   "note": "地面雷達或光電追蹤後遙控",
+   "src": "A"
+  }
+ ],
+ "units": [
+  {
+   "name": "Russian Aerospace Forces",
+   "zh": "俄羅斯航太軍",
+   "country": "RU",
+   "branch": "航太軍",
+   "status": "active",
+   "qty": 116,
+   "note": "S1 與 S2 合計（2022 年 1 月）",
+   "src": "A"
+  },
+  {
+   "name": "UAE Armed Forces",
+   "zh": "阿聯武裝部隊",
+   "country": "AE",
+   "branch": "防空",
+   "status": "active",
+   "qty": 42,
+   "note": "首個客戶（2024 年）",
+   "src": "A"
+  },
+  {
+   "name": "Algerian People's National Army",
+   "zh": "阿爾及利亞軍隊",
+   "country": "DZ",
+   "branch": "防空",
+   "status": "active",
+   "qty": 38,
+   "note": "2024 年",
+   "src": "A"
+  },
+  {
+   "name": "Iraqi Armed Forces",
+   "zh": "伊拉克軍隊",
+   "country": "IQ",
+   "branch": "防空",
+   "status": "active",
+   "qty": 24,
+   "note": "2024 年",
+   "src": "A"
+  },
+  {
+   "name": "Serbian Armed Forces",
+   "zh": "塞爾維亞軍隊",
+   "country": "RS",
+   "branch": "防空",
+   "status": "active",
+   "qty": 18,
+   "note": "S1 型 6 套、S1-M 型 12 套",
+   "src": "A"
+  },
+  {
+   "name": "Ethiopian National Defense Force",
+   "zh": "衣索比亞國防軍",
+   "country": "ET",
+   "branch": "防空",
+   "status": "active",
+   "qty": 6,
+   "note": "2024 年",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "pantsir-s1",
+  "sa-22",
+  "鎧甲",
+  "彈砲合一"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Pantsir missile system",
+   "url": "https://en.wikipedia.org/wiki/Pantsir_missile_system"
+  },
+  "B": {
+   "type": "新聞",
+   "title": "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
+   "url": "https://www.twz.com/russian-submarine-landing-ship-struck-in-attack-on-sevastopol"
+  }
+ }
+}

@@ -1,0 +1,223 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "k-13",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "K-13 環礁飛彈",
+  "en": "K-13 / R-3S (AA-2 Atoll)"
+ },
+ "year": 1961,
+ "maker": "蘇聯信號旗設計局（Vympel）",
+ "countries": [
+  "RU",
+  "CN",
+  "VN",
+  "IN",
+  "EG",
+  "SY",
+  "PL",
+  "CU"
+ ],
+ "summary": "蘇聯取得一枚沒有爆炸的響尾蛇之後仿製出來的紅外線飛彈，來源就是 1958 年台海空戰。越戰時成了米格-21 的主要武器。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  },
+  "min_range_km": {
+   "value": 1,
+   "src": "A",
+   "note": "R-3S"
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 90,
+   "src": "A",
+   "note": "R-13M"
+  },
+  "length_m": {
+   "value": 2.74,
+   "src": "A",
+   "note": "R-13M，9 呎"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.631,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 7.4,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  },
+  "guidance": {
+   "value": "紅外線歸向",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "米格-17、19、21、23，蘇-17／20／22",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-13 (missile)",
+    "Wikipedia：AIM-9 Sidewinder"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "7.4",
+   "kg",
+   "A"
+  ],
+  [
+   "速度",
+   "2.5",
+   "Mach",
+   "A"
+  ],
+  [
+   "最小射程",
+   "1",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "K-13 (R-3)",
+   "year": 1960,
+   "note": "少量服役",
+   "src": "A"
+  },
+  {
+   "name": "K-13A (R-3S)",
+   "year": 1962,
+   "note": "第一種大量生產型",
+   "src": "A"
+  },
+  {
+   "name": "PL-2（中國）",
+   "year": 1967,
+   "note": "1962 年隨米格-21 技術轉移後國產",
+   "src": "A"
+  }
+ ],
+ "variants_note": "後續有雷達導引的 R-3R 與改良型 R-13M。",
+ "usage": [
+  {
+   "text": "越南的米格-21 以高速從美軍編隊後方接近，發射後立刻脫離。",
+   "src": "A"
+  },
+  {
+   "text": "R-3S 尋標器要約 22 秒才能穩定，出手時機很窄。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1960 年代",
+   "conflict": "越南戰爭",
+   "who": "北越米格-21",
+   "result": "一擊脫離，擊落多架美軍攻擊機與戰機",
+   "src": "A"
+  },
+  {
+   "date": "1967",
+   "conflict": "中國西南領空",
+   "who": "中國空軍",
+   "result": "PL-2 用於攔截美軍無人偵察機",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "紅外線歸向",
+   "note": "只能從後方鎖定",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "mig-21",
+   "note": "每機 2 枚",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "aa-2",
+  "atoll",
+  "r-3s",
+  "環礁",
+  "霹靂二"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：K-13 (missile)",
+   "url": "https://en.wikipedia.org/wiki/K-13_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  }
+ }
+}

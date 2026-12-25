@@ -1,0 +1,153 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "zu-23",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aa",
+ "icon": "gun",
+ "name": {
+  "zh": "ZU-23-2 雙管 23 mm 機砲",
+  "en": "ZU-23-2"
+ },
+ "year": 1960,
+ "maker": "蘇聯圖拉 KBP 設計局",
+ "countries": [
+  "RU",
+  "SY",
+  "EG",
+  "IQ",
+  "IR",
+  "LY",
+  "VN",
+  "PL",
+  "FI",
+  "UA"
+ ],
+ "summary": "輕便的雙管 23 mm 牽引高射砲，許多國家與民兵把它裝在卡車上。",
+ "specs": {
+  "caliber_mm": {
+   "value": 23,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 87.3,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 2.5,
+   "text": "2.5（有效）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 2000,
+   "text": "2,000（循環），實用每管 400",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZU-23-2",
+    "Wikipedia：Operation Praying Mantis"
+   ]
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZU-23-2",
+    "Wikipedia：Operation Praying Mantis"
+   ]
+  },
+  "elevation_deg": {
+   "value": "−10 至 +90",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 100,
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.95,
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "光學瞄準具；部分改良型加夜視或飛彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "23 ×2",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "2,000",
+   "發/分",
+   "A"
+  ],
+  [
+   "重量",
+   "0.95",
+   "t",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "改良型多為加裝飛彈、光電或換底座，沒有統一編號順序。",
+ "usage": [
+  {
+   "text": "對低空飛機與直升機，也常平射支援步兵。",
+   "src": "A"
+  },
+  {
+   "text": "卡車、裝甲車或石油平台上都能架設。",
+   "src": "A"
+  },
+  {
+   "text": "1988 年伊朗在波斯灣石油平台上架 ZU-23 對美軍開火。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1988-04-18",
+   "conflict": "螳螂行動",
+   "who": "伊朗",
+   "result": "平台上的 23 mm 機砲對美艦開火，遭艦砲壓制",
+   "src": "B"
+  },
+  {
+   "date": "1979–1989",
+   "conflict": "蘇聯阿富汗戰爭",
+   "who": "蘇聯",
+   "result": "裝在卡車上護衛車隊",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "zu-23-2",
+  "23mm",
+  "防空機砲"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：ZU-23-2",
+   "url": "https://en.wikipedia.org/wiki/ZU-23-2"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Praying Mantis",
+   "url": "https://en.wikipedia.org/wiki/Operation_Praying_Mantis"
+  }
+ }
+}

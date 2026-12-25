@@ -1,0 +1,222 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-300f",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "area",
+ "icon": "missile",
+ "name": {
+  "zh": "S-300F 堡壘艦載防空飛彈",
+  "en": "S-300F Fort (SA-N-6 Grumble)"
+ },
+ "year": 1984,
+ "maker": "蘇聯牛郎星設計局（Altair）、火炬設計局",
+ "countries": [
+  "RU"
+ ],
+ "summary": "S-300P 的艦載版，裝在光榮級與基洛夫級上的遠程區域防空飛彈。",
+ "specs": {
+  "range": {
+   "value": 90,
+   "text": "7–90（5V55RM）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 7,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "guidance": {
+   "value": "無線電指令，末段半主動雷達",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "launcher_type": {
+   "value": "轉輪式垂直發射器，冷發射",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "3R41 Volna（Top Dome）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：S-300 missile system",
+    "Wikipedia：Slava-class cruiser",
+    "Wikipedia：Sinking of the Moskva"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "90",
+   "km",
+   "A"
+  ],
+  [
+   "莫斯科號備彈",
+   "64",
+   "枚",
+   "B"
+  ],
+  [
+   "服役",
+   "1984",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "S-300F Fort",
+   "year": 1984,
+   "note": "5V55RM 飛彈",
+   "src": "A"
+  },
+  {
+   "name": "S-300FM Fort-M",
+   "year": 1990,
+   "note": "48N6 飛彈，射程延長，只裝彼得大帝號",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "替整個艦隊擋住高空飛機與巡弋飛彈。",
+   "src": "A"
+  },
+  {
+   "text": "莫斯科號沉沒前，沒有證據顯示它對兩枚海王星飛彈開火。",
+   "src": "C"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-04-13",
+   "conflict": "俄烏戰爭 · 莫斯科號",
+   "who": "俄羅斯",
+   "result": "沒有攔截紀錄，艦艇被擊中",
+   "src": "C"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無線電指令＋半主動雷達",
+   "note": "由 3R41 雷達照射與導引",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "s300f",
+  "sa-n-6",
+  "堡壘"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：S-300 missile system",
+   "url": "https://en.wikipedia.org/wiki/S-300_missile_system"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Slava-class cruiser",
+   "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Sinking of the Moskva",
+   "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "slava-class",
+   "note": "64 枚",
+   "src": "A"
+  }
+ ]
+}

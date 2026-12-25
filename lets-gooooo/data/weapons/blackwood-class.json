@@ -1,0 +1,424 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "blackwood-class",
+ "status": "draft",
+ "revision": "2026-12-24T18:23:20Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "黑木級反潛巡防艦（14 型）",
+  "en": "Blackwood-class (Type 14) frigate"
+ },
+ "year": 1955,
+ "maker": "英國 JS White、Yarrow、Thornycroft 等",
+ "countries": [
+  "GB",
+  "IN"
+ ],
+ "summary": "英國為了便宜大量造反潛艦而設計的二級巡防艦，全艦重心都放在兩座 Limbo 反潛迫砲。1971 年印度的庫克里號反被潛艦擊沉。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 1199,
+   "src": "B",
+   "note": "1,180 長噸，庫克里號"
+  },
+  "displacement_full_t": {
+   "value": 1479,
+   "src": "A",
+   "note": "1,456 長噸"
+  },
+  "length_ship_m": {
+   "value": 94.5,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 10.1,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 27,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 5200,
+   "src": "A",
+   "note": "12 節時"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "crew": {
+   "value": 112,
+   "src": "A"
+  },
+  "vls_cells": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "propulsion": {
+   "value": "蒸汽渦輪 ×1，單軸；艾克斯茅斯號 1966 年改燃氣渦輪",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 15000,
+   "src": "A"
+  },
+  "radar": {
+   "value": "974 型導航雷達",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "sonar_suite": {
+   "value": "174 型搜索、162 型目標識別、170 型瞄準聲納",
+   "src": "A"
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "armament": {
+   "value": "Limbo Mk 10 反潛迫砲 ×2、40 mm 波佛斯 ×3、21 吋雙聯魚雷管 ×2（部分艦）",
+   "src": "A"
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "built_count": {
+   "value": 15,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 141–196 萬英鎊（1950 年代）",
+   "src": "A"
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "launchers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blackwood-class frigate",
+    "Wikipedia：INS Khukri (F149)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "1,479",
+   "t",
+   "A"
+  ],
+  [
+   "極速",
+   "27",
+   "節",
+   "A"
+  ],
+  [
+   "建造數",
+   "15",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "英國 12 艘、印度 3 艘；沒有批次區分。",
+ "usage": [
+  {
+   "text": "成對以聲納搜索，確認後用 Limbo 迫砲齊射。",
+   "src": "A"
+  },
+  {
+   "text": "聲納作用距離不如後來的潛艦，沒有直升機，單靠艦砲與迫砲很難先發制人。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1971-12-09",
+   "conflict": "第三次印巴戰爭",
+   "who": "印度庫克里號",
+   "result": "遭潛艦漢果號以歸向魚雷擊沉，194 人死亡",
+   "src": "B"
+  }
+ ],
+ "loadout": [
+  {
+   "id": "limbo",
+   "note": "2 座",
+   "src": "A"
+  },
+  {
+   "id": "bofors-40mm",
+   "note": "3 門",
+   "src": "C"
+  }
+ ],
+ "ships": [
+  {
+   "name": "HMS Hardy",
+   "zh": "哈迪",
+   "pennant": "F54",
+   "country": "GB",
+   "builder": "Yarrow",
+   "laid_down": "1953-02-04",
+   "launched": "1953-11-25",
+   "commissioned": "1955-12-15",
+   "status": "target",
+   "note": "1984 年當靶艦擊沉",
+   "src": "A"
+  },
+  {
+   "name": "HMS Dundas",
+   "zh": "鄧達斯",
+   "pennant": "F48",
+   "country": "GB",
+   "builder": "JS White",
+   "laid_down": "1952-10-17",
+   "launched": "1953-09-25",
+   "commissioned": "1956-03-16",
+   "status": "scrapped",
+   "note": "1983 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Murray",
+   "zh": "莫瑞",
+   "pennant": "F91",
+   "country": "GB",
+   "builder": "Alexander Stephen",
+   "laid_down": "1953-11-30",
+   "launched": "1955-02-22",
+   "commissioned": "1956-06-05",
+   "status": "scrapped",
+   "note": "1970 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Keppel",
+   "zh": "凱佩爾",
+   "pennant": "F85",
+   "country": "GB",
+   "builder": "Yarrow",
+   "laid_down": "1953-03-27",
+   "launched": "1954-08-31",
+   "commissioned": "1956-07-06",
+   "status": "scrapped",
+   "note": "1979 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Pellew",
+   "zh": "佩盧",
+   "pennant": "F62",
+   "country": "GB",
+   "builder": "Swan Hunter",
+   "laid_down": "1953-11-05",
+   "launched": "1954-09-29",
+   "commissioned": "1956-07-26",
+   "status": "scrapped",
+   "note": "1971 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Grafton",
+   "zh": "格拉夫頓",
+   "pennant": "F51",
+   "country": "GB",
+   "builder": "JS White",
+   "laid_down": "1953-02-25",
+   "launched": "1954-02-13",
+   "commissioned": "1957-01-08",
+   "status": "scrapped",
+   "note": "1971 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Russell",
+   "zh": "羅素",
+   "pennant": "F97",
+   "country": "GB",
+   "builder": "Swan Hunter",
+   "laid_down": "1953-11-11",
+   "launched": "1954-12-10",
+   "commissioned": "1957-02-07",
+   "status": "scrapped",
+   "note": "1985 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Blackwood",
+   "zh": "黑木",
+   "pennant": "F78",
+   "country": "GB",
+   "builder": "Thornycroft",
+   "laid_down": "1953-09-14",
+   "launched": "1955-10-04",
+   "commissioned": "1957-08-22",
+   "status": "scrapped",
+   "note": "首艦，1976 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Malcolm",
+   "zh": "馬爾科姆",
+   "pennant": "F88",
+   "country": "GB",
+   "builder": "Yarrow",
+   "laid_down": "1954-02-01",
+   "launched": "1955-10-18",
+   "commissioned": "1957-12-12",
+   "status": "scrapped",
+   "note": "1978 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Palliser",
+   "zh": "帕利瑟",
+   "pennant": "F94",
+   "country": "GB",
+   "builder": "Alexander Stephen",
+   "laid_down": "1955-03-15",
+   "launched": "1956-05-10",
+   "commissioned": "1957-12-13",
+   "status": "scrapped",
+   "note": "1983 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Exmouth",
+   "zh": "艾克斯茅斯",
+   "pennant": "F84",
+   "country": "GB",
+   "builder": "JS White",
+   "laid_down": "1954-03-24",
+   "launched": "1955-11-16",
+   "commissioned": "1957-12-20",
+   "status": "scrapped",
+   "note": "1966 年改燃氣渦輪試驗艦，1979 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "HMS Duncan",
+   "zh": "鄧肯",
+   "pennant": "F80",
+   "country": "GB",
+   "builder": "Thornycroft",
+   "laid_down": "1953-12-17",
+   "launched": "1957-05-30",
+   "commissioned": "1958-10-21",
+   "status": "scrapped",
+   "note": "1985 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "INS Khukri",
+   "zh": "庫克里",
+   "pennant": "F149",
+   "country": "IN",
+   "builder": "JS White",
+   "laid_down": "1955-12-29",
+   "launched": "1956-11-20",
+   "commissioned": "1958-07-16",
+   "status": "sunk",
+   "note": "1971-12-09 遭漢果號以魚雷擊沉",
+   "src": "A"
+  },
+  {
+   "name": "INS Kirpan",
+   "zh": "奇爾潘",
+   "pennant": "F144",
+   "country": "IN",
+   "builder": "Alexander Stephen",
+   "laid_down": "1956-11-05",
+   "launched": "1958-08-19",
+   "commissioned": "1959-07",
+   "status": "decommissioned",
+   "note": "1978 年移交海岸防衛隊，1987 年除役",
+   "src": "A"
+  },
+  {
+   "name": "INS Kuthar",
+   "zh": "庫塔爾",
+   "pennant": "F146",
+   "country": "IN",
+   "builder": "JS White",
+   "laid_down": "1957-09-19",
+   "launched": "1958-10-14",
+   "commissioned": "1959-11",
+   "status": "decommissioned",
+   "note": "1978 年移交海岸防衛隊，1988 年除役",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "aliases": [
+  "type 14",
+  "blackwood",
+  "khukri",
+  "庫克里"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Blackwood-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Blackwood-class_frigate"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：INS Khukri (F149)",
+   "url": "https://en.wikipedia.org/wiki/INS_Khukri_(F149)"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Bofors 40 mm L/60 gun",
+   "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
+  }
+ }
+}

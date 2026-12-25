@@ -1,0 +1,205 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "strela-2",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "name": {
+  "zh": "9K32 箭二型肩射防空飛彈（SA-7）",
+  "en": "9K32 Strela-2 (SA-7 Grail)"
+ },
+ "year": 1968,
+ "maker": "蘇聯科洛姆納機械設計局（KBM）",
+ "countries": [
+  "RU",
+  "IQ",
+  "EG",
+  "SY",
+  "VN",
+  "CN"
+ ],
+ "summary": "一個人扛著就能打飛機的紅外線飛彈。1991 年天剛亮時，擊落了留下來掩護陸戰隊的 AC-130。",
+ "specs": {
+  "range": {
+   "value": 3.7,
+   "text": "3.7（Strela-2）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.8,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K32 Strela-2",
+    "Wikipedia：Lockheed AC-130",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K32 Strela-2",
+    "Wikipedia：Lockheed AC-130",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "weight_kg": {
+   "value": 9.8,
+   "text": "9.8（飛彈）／15（全系統）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.44,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 7.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.15,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "破片，含 370 g 高爆藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動紅外線尋標（未冷卻硫化鉛）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K32 Strela-2",
+    "Wikipedia：Lockheed AC-130",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K32 Strela-2",
+    "Wikipedia：Lockheed AC-130",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 7.5 萬美元（1972–73 年外銷價，含 5 枚飛彈）",
+   "src": "A"
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K32 Strela-2",
+    "Wikipedia：Lockheed AC-130",
+    "Wikipedia：Battle of Khafji"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3.7",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "1.15",
+   "kg",
+   "A"
+  ],
+  [
+   "系統重",
+   "15",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Strela-2",
+   "year": 1968,
+   "note": "最早型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "Strela-2M（SA-7b）射程與引信改良。",
+ "usage": [
+  {
+   "text": "追著引擎排氣的熱飛，最適合從後方打低空慢速的飛機。",
+   "src": "A"
+  },
+  {
+   "text": "尋標頭簡單，熱焰彈很有效。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-01-31",
+   "conflict": "1991 波斯灣戰爭 · 卡夫吉",
+   "who": "伊拉克",
+   "result": "擊落 AC-130H「Spirit 03」，14 人陣亡",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "紅外線尋標",
+   "note": "追引擎熱源",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "sa-7",
+  "grail",
+  "箭二",
+  "sa7"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K32 Strela-2",
+   "url": "https://en.wikipedia.org/wiki/9K32_Strela-2"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Lockheed AC-130",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_AC-130"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Khafji",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  },
+  "D": {
+   "type": "維基",
+   "title": "Wikipedia：Ropucha-class landing ship",
+   "url": "https://en.wikipedia.org/wiki/Ropucha-class_landing_ship"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "ropucha-class",
+   "note": "發射架 4 具",
+   "src": "D"
+  }
+ ]
+}

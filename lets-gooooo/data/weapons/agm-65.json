@@ -1,0 +1,206 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-65",
+ "status": "draft",
+ "revision": "2026-12-25T09:15:44Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-65 小牛飛彈",
+  "en": "AGM-65 Maverick"
+ },
+ "year": 1972,
+ "maker": "美國休斯（後雷神）",
+ "countries": [
+  "US",
+  "TW",
+  "IL",
+  "KR",
+  "SA",
+  "EG",
+  "JO",
+  "TR"
+ ],
+ "summary": "發射後不用管的空對地飛彈，用電視或紅外線鎖住目標。台灣的 F-16、F-5 也使用。",
+ "specs": {
+  "range": {
+   "value": 22,
+   "text": "22 以上（12 浬以上）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.94,
+   "text": "0.94（620 節）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 304,
+   "text": "210–304",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.44,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 30,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 136,
+   "text": "57（錐形裝藥）／136（穿甲破片）",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "錐形裝藥或延遲引信穿甲破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "電視、紅外線影像、雷射或 CCD，依型號",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-65 Maverick",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-65 Maverick",
+    "Wikipedia：Battle of Khafji"
+   ]
+  },
+  "launch_platforms": {
+   "value": "A-10、F-4、F-16、F/A-18 等 25 種飛機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "1.7–11 萬美元",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-65 Maverick",
+    "Wikipedia：Battle of Khafji"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "22+",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "57／136",
+   "kg",
+   "A"
+  ],
+  [
+   "產量",
+   "7 萬以上",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AGM-65A",
+   "year": 1972,
+   "note": "電視導引",
+   "src": "A"
+  },
+  {
+   "name": "AGM-65D",
+   "year": 1983,
+   "note": "紅外線影像",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "飛行員在座艙小螢幕上鎖定目標，發射後飛彈自己追。",
+   "src": "A"
+  },
+  {
+   "text": "卡夫吉之戰，一枚小牛打中友軍 LAV，只有駕駛生還。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-01-29",
+   "conflict": "1991 波斯灣戰爭 · 卡夫吉",
+   "who": "美國 A-10",
+   "result": "誤擊友軍 LAV-25",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "發射前",
+   "method": "飛行員鎖定目標",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "全程",
+   "method": "電視、紅外線或雷射尋標",
+   "note": "依型號",
+   "src": "A"
+  }
+ ],
+ "fired_by": [],
+ "aliases": [
+  "maverick",
+  "小牛",
+  "agm65"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：AGM-65 Maverick",
+   "url": "https://en.wikipedia.org/wiki/AGM-65_Maverick"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Battle of Khafji",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  },
+  "C": {
+   "type": "維基",
+   "title": "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
+   "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "a-10",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "f-16c",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "id": "f-15e",
+   "note": "6 枚",
+   "src": "C"
+  }
+ ]
+}

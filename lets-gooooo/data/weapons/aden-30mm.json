@@ -1,0 +1,163 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aden-30mm",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "ADEN 30 mm 機砲",
+  "en": "ADEN cannon"
+ },
+ "year": 1954,
+ "maker": "英國皇家輕兵器廠（Enfield）",
+ "countries": [
+  "GB",
+  "IN",
+  "SE",
+  "SG"
+ ],
+ "summary": "英國在二戰德國轉膛砲基礎上發展的戰機機砲，和法國 DEFA 同源。1954 年隨獵人戰機服役，英國此後到龍捲風之前的有砲戰機都用它。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 36,
+   "src": "A",
+   "note": "砲管 1,080 mm"
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ADEN cannon",
+    "德文維基百科：ADEN-Kanone",
+    "日文維基百科：ADEN 機関砲"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 1200,
+   "text": "1,200–1,500（Mk 4）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 795,
+   "text": "741–795",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ADEN cannon",
+    "德文維基百科：ADEN-Kanone",
+    "日文維基百科：ADEN 機関砲"
+   ]
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ADEN cannon",
+    "德文維基百科：ADEN-Kanone",
+    "日文維基百科：ADEN 機関砲"
+   ]
+  },
+  "ready_rounds": {
+   "value": 200,
+   "text": "每門約 100–200",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.0871,
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ADEN cannon",
+    "德文維基百科：ADEN-Kanone",
+    "日文維基百科：ADEN 機関砲"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ADEN cannon",
+    "德文維基百科：ADEN-Kanone",
+    "日文維基百科：ADEN 機関砲"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "30",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "1,200+",
+   "發/分",
+   "A"
+  ],
+  [
+   "砲重",
+   "87",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "量產最後型是 Mk 4；Mk 5 射速提高到每分鐘 1,500–1,700 發，但沒有造新砲。1980 年代嘗試的 25 mm 版因莢艙問題取消；印度、瑞典、新加坡的獵人、鷂式等都用過。",
+ "usage": [
+  {
+   "text": "五膛室的轉膛設計，用較輕的砲身得到高射速。",
+   "src": "A"
+  },
+  {
+   "text": "海鷂與獵鷹機（Harrier）把兩門裝在機腹莢艙，不占機內空間。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "who": "英國海鷂",
+   "result": "每機 2 門莢艙，搭配 AIM-9L 使用",
+   "src": "A"
+  }
+ ],
+ "mounted_on": [
+  {
+   "id": "sea-harrier",
+   "note": "機腹莢艙 ×2",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "aden",
+  "阿登機砲"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：ADEN cannon",
+   "url": "https://en.wikipedia.org/wiki/ADEN_cannon"
+  },
+  "B": {
+   "type": "維基",
+   "title": "德文維基百科：ADEN-Kanone",
+   "url": "https://de.wikipedia.org/wiki/ADEN-Kanone"
+  },
+  "C": {
+   "type": "維基",
+   "title": "日文維基百科：ADEN 機関砲",
+   "url": "https://ja.wikipedia.org/wiki/ADEN_機関砲"
+  }
+ }
+}

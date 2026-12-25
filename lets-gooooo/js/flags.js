@@ -64,6 +64,10 @@ export const FLG=(()=>{
   KW:H(['#007A3D','#fff','#CE1126'])+'<path d="M0,0L7.5,6.67V13.33L0,20Z" fill="#000"/>',
   LB:H(['#ED1C24',['#fff',2],'#ED1C24'])+'<path d="M15,5.6l3.8,5h-1.8l2.4,2.6h-3.6v1.4h-1.6v-1.4h-3.6l2.4-2.6h-1.8z" fill="#00A651"/>',
   AM:H(['#D90012','#0033A0','#F2A800']),AT:H(['#ED2939','#fff','#ED2939']),
-  CH:R(0,0,30,20,'#D52B1E')+R(13,4,4,12,'#fff')+R(9,8,12,4,'#fff')
+  CH:R(0,0,30,20,'#D52B1E')+R(13,4,4,12,'#fff')+R(9,8,12,4,'#fff'),
+  SU:R(0,0,30,20,'#CC0000')+S(6.5,3.2,1.4,'#FFD700')+'<path d="M8.6,5.6a3,3 0 1 1-4.2,4.2M4.2,10.2l1-1M5,6.6l3.8,3.8" fill="none" stroke="#FFD700" stroke-width="1"/>',
+  YU:H(['#003893','#fff','#DE0000'])+S(15,10,5.4,'#FCD115')+S(15,10,4.6,'#DE0000'),RS:H(['#C6363C','#0C4076','#fff'])+'<path d="M8.4,5h4.4v5q0,3-2.2,4.4q-2.2-1.4-2.2-4.4z" fill="#C6363C" stroke="#fff" stroke-width=".7"/>'+R(10.2,6.6,.8,5,'#fff')+R(8.9,8.3,3.4,.8,'#fff'),
+  YE:H(['#CE1126','#fff','#000']),
+  LK:R(0,0,30,20,'#FFBE29')+R(1.4,1.4,4,17.2,'#00534E')+R(5.4,1.4,4,17.2,'#EB7400')+R(11,1.4,17.6,17.2,'#8D153A')+'<path d="M14.6,14.4v-4l1.6-2.6l2-.6l1,1.4h3.6l1.6-2l.8,1.2l-1.2,2v4.6h-1.6v-3h-4v3z" fill="#FFBE29"/>'
  };D.IN2=D.IN;return D})();
 export const flag = (c, h = 14) => FLG[c] ? `<svg class="flag" width="${h * 1.5}" height="${h}" viewBox="0 0 30 20" role="img" aria-label="${esc(country(c))}">${FLG[c]}</svg>` : `<span class="cc">${esc(c)}</span>`;

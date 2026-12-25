@@ -1,0 +1,167 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "oerlikon-gdf",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aa",
+ "icon": "gun",
+ "name": {
+  "zh": "厄利空 GDF 35 mm 雙管高射砲（天衛）",
+  "en": "Oerlikon GDF / Skyguard"
+ },
+ "year": 1963,
+ "maker": "瑞士厄利空（今萊茵金屬）",
+ "countries": [
+  "CH",
+  "SA",
+  "AR",
+  "TW",
+  "GB",
+  "ZA",
+  "IR",
+  "PK",
+  "UA"
+ ],
+ "summary": "瑞士的 35 mm 雙管高射砲，搭配天衛（Skyguard）雷達可自動瞄準。台灣、沙烏地與許多國家用它保護基地。",
+ "specs": {
+  "caliber_mm": {
+   "value": 35,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 90,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "4（有效）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1100,
+   "text": "每管 550，合計 1,100",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1175,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 1.565,
+   "src": "A",
+   "note": "整發彈重"
+  },
+  "elevation_deg": {
+   "value": "−5 至 +92",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 112,
+   "text": "112（後期 280）",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 6.7,
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "天衛或 Super Fledermaus 雷達自動瞄準，也可光學操作",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "35 ×2",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "1,100",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "4",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "GDF-001",
+   "year": 1963,
+   "note": "最早型",
+   "src": "A"
+  },
+  {
+   "name": "GDF-002",
+   "year": 1980,
+   "note": "數位射控介面",
+   "src": "A"
+  },
+  {
+   "name": "GDF-005",
+   "year": 1985,
+   "note": "自動裝彈，備彈 280 發",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "一套天衛雷達帶兩座砲，保護機場、油廠等定點。",
+   "src": "A"
+  },
+  {
+   "text": "新型可用 AHEAD 空爆彈。台灣的系統搭配麻雀飛彈發射架。",
+   "src": "A"
+  },
+  {
+   "text": "2019 年布蓋格的三個天衛連沒有擊落任何來襲無人機或飛彈。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05",
+   "conflict": "福克蘭戰爭",
+   "who": "阿根廷",
+   "result": "1982-05-04 在鵝綠擊落海獵鷹 XZ450；戰後英軍擄獲 15 門",
+   "src": "A"
+  },
+  {
+   "date": "2019-09-14",
+   "conflict": "布蓋格油廠空襲",
+   "who": "沙烏地",
+   "result": "防守油廠，沒有攔下任何來襲目標",
+   "src": "B"
+  }
+ ],
+ "aliases": [
+  "skyguard",
+  "天衛",
+  "35快砲",
+  "35mm"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Oerlikon GDF",
+   "url": "https://en.wikipedia.org/wiki/Oerlikon_GDF"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Abqaiq–Khurais attack",
+   "url": "https://en.wikipedia.org/wiki/Abqaiq–Khurais_attack"
+  }
+ }
+}

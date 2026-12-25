@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "shafrir-2",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "蜻蜓 2 型空對空飛彈",
+  "en": "Rafael Shafrir-2"
+ },
+ "year": 1970,
+ "maker": "以色列拉斐爾",
+ "countries": [
+  "IL",
+  "AR",
+  "CL",
+  "CO"
+ ],
+ "summary": "以色列第一種真正好用的自製紅外線飛彈。前一代在實戰中很難命中；這一型在 1973 年贖罪日戰爭發射 176 枚，擊落 89 架。",
+ "specs": {
+  "range": {
+   "value": 5,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  },
+  "speed_mach": {
+   "value": 2.1,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 93,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 15,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.55,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 11,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  },
+  "guidance": {
+   "value": "紅外線尋標",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "幻象 III、鷲式（Nesher）、幼獅、F-4E",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "Wikipedia：Operation Rimon 20"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "長度",
+   "2.5",
+   "m",
+   "A"
+  ],
+  [
+   "1973 年擊落",
+   "89",
+   "架",
+   "A"
+  ],
+  [
+   "總擊落",
+   "106",
+   "架",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "前一代 Shafrir-1（1959–1964 年研製）性能不佳；後繼改名為怪蛇（Python）系列。服役年以 1970 年石榴 20 行動已實際發射為準。",
+ "usage": [
+  {
+   "text": "從後方追引擎熱源，需要飛到對手尾後才容易命中。",
+   "src": "A"
+  },
+  {
+   "text": "石榴 20 行動中發射過，沒有命中，由後方的 AIM-7 接手擊落。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1970-07-30",
+   "conflict": "消耗戰爭",
+   "who": "以色列",
+   "result": "F-4E 發射一枚未命中",
+   "src": "B"
+  },
+  {
+   "date": "1973-10",
+   "conflict": "贖罪日戰爭",
+   "who": "以色列",
+   "result": "176 枚擊落 89 架",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "紅外線尋標",
+   "note": "追引擎熱源",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "shafrir",
+  "python",
+  "蜻蜓2",
+  "怪蛇"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Python (missile)",
+   "url": "https://en.wikipedia.org/wiki/Python_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：Operation Rimon 20",
+   "url": "https://en.wikipedia.org/wiki/Operation_Rimon_20"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "mirage-iii",
+   "note": "以色列機使用",
+   "src": "B"
+  }
+ ]
+}

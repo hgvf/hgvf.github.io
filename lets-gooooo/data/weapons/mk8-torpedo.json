@@ -1,0 +1,168 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk8-torpedo",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 8 重型魚雷",
+  "en": "British 21-inch Mark VIII"
+ },
+ "year": 1927,
+ "maker": "英國皇家海軍魚雷廠",
+ "countries": [
+  "GB"
+ ],
+ "summary": "1920 年代設計的英國直航魚雷，用了超過半世紀。1982 年征服者號捨新式虎魚不用，用它擊沉貝爾格拉諾將軍號。",
+ "specs": {
+  "range": {
+   "value": 4.6,
+   "text": "4.6（45.5 節）–6.4（41 節）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45.5,
+   "text": "41–45.5",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 13,
+   "src": "A",
+   "note": "最大設定深度 44 呎"
+  },
+  "weight_kg": {
+   "value": 1566,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.4,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 365,
+   "text": "327–365",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Torpex 高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無，直航",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "燃燒循環引擎（英國首創）",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦、魚雷快艇",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：British 21-inch torpedo",
+    "Wikipedia：ARA General Belgrano"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "365",
+   "kg",
+   "A"
+  ],
+  [
+   "航速",
+   "45.5",
+   "節",
+   "A"
+  ],
+  [
+   "射程",
+   "4.6–6.4",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mark VIII",
+   "year": 1927,
+   "note": "40 節，5,000 碼",
+   "src": "A"
+  },
+  {
+   "name": "Mark VIII*",
+   "year": 1936,
+   "note": "41 節，7,000 碼",
+   "src": "A"
+  },
+  {
+   "name": "Mark VIII**",
+   "year": 1940,
+   "note": "二戰主力型，45.5 節",
+   "src": "A"
+  },
+  {
+   "name": "Mark VIII***",
+   "year": 1960,
+   "note": "戰後型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "靠近到 5 km 內，以扇形齊射補瞄準誤差。",
+   "src": "A"
+  },
+  {
+   "text": "1982 年征服者號因虎魚可靠度差，改以 3 枚 Mk 8 攻擊巡洋艦。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-02",
+   "conflict": "福克蘭戰爭",
+   "who": "英國征服者號",
+   "result": "3 枚中 2 枚命中，擊沉貝爾格拉諾將軍號",
+   "src": "B"
+  },
+  {
+   "date": "1939–1945",
+   "conflict": "第二次世界大戰",
+   "who": "英國潛艦",
+   "result": "到 1944 年 9 月共發射 3,732 枚，占英國魚雷 56.4%",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "mk viii",
+  "mark viii",
+  "mk8",
+  "直航魚雷"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：British 21-inch torpedo",
+   "url": "https://en.wikipedia.org/wiki/British_21-inch_torpedo"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：ARA General Belgrano",
+   "url": "https://en.wikipedia.org/wiki/ARA_General_Belgrano"
+  }
+ }
+}
