@@ -125,6 +125,23 @@ export const PROJECTS = [
     tags: ['PixiJS', 'TypeScript', 'Vite', 'Supabase', 'Vercel'],
   },
   {
+    name: 'Kaseball',
+    group: 'tool',
+    icon: '📈',
+    url: 'kaseball/index.html',
+    internal: true,
+    tagline: 'MLB 球員 K 線',
+    description: '把 MLB 打者和投手的每一場比賽畫成 K 線，看出漲跌來自實力、對手、球場、天氣還是手氣，並檢驗哪些訊號真的能預告下一場。',
+    features: [
+      '1,174 位球員的日、週、月 K，可換成 Barrel%、xwOBA、球速、初速等指標',
+      '每場漲跌拆成十個因素，開打前先算出盤前風向',
+      '心理面：被三振後、隊友失誤後、滿壘時，球員會不會變',
+      '44 個候選訊號用 2026 年的比賽重考，18 種 K 線型態逐一回測',
+      '22 種排行榜，可依球隊與標籤篩選',
+    ],
+    tags: ['Statcast', 'D3', 'Parquet', 'Python'],
+  },
+  {
     name: '下班倒數',
     group: 'tool',
     icon: '⏰',

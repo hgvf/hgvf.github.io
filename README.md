@@ -388,3 +388,27 @@ python earnings-guess/pipeline/cli.py plan --credentials scripts/serviceAccount.
 ```bash
 firebase deploy --only firestore:rules
 ```
+
+## 17. Side Project：Kaseball（`kaseball/`）
+
+把 MLB 球員的每一場比賽畫成 K 線的靜態頁面，直接在瀏覽器讀 Parquet，不需要後端。
+
+| 路徑 | 說明 |
+|---|---|
+| `kaseball/data/2026/pa_<bat\|pit>_<分區>.parquet` | 每個打席一列：結果（記錄縮寫，`KL` 是沒揮棒的三振）、十個因素、場面張力、盤前風向。數值存成整數，換算與畫 K 線都在 `js/core.js` |
+| `kaseball/data/2026/days_<bat\|pit>.parquet` | 每人每場一列，點日內 K 的條件標籤時才下載，用來比較同樣條件下的球員 |
+| `kaseball/data/2026/clutch.parquet` | 每人一列：關鍵時刻（場面張力 1.5 以上）和其他打席的出手與成績，欄名結尾 1 是關鍵、0 是平常 |
+| `kaseball/data/2026/` 其他檔 | 那一季的球員、標籤、排行榜、球場與對手強度。整季滿 50 個打席才收錄（`season` 的 `need`），滿 200 才進排行榜（`rank`） |
+| `kaseball/data/*.parquet` | 四季研究的統計檢定結果，不分球季，不會每天變 |
+| `kaseball/js/runtime.js` | 讀檔、球季清單、網址參數與重畫。換掉 `data/` 裡的檔案時把 `VERSION` 加 1，瀏覽器才會重抓 |
+| `kaseball/js/core.js`、`scene.js`、`chart.js`、`evidence.js` | 算 K 線、同條件比較、看盤分頁、其他分頁 |
+| `kaseball/js/icons.js` | 所有圖示和國旗（SVG 路徑）。每個圖示都有滑鼠提示和朗讀文字，新增出生地標籤時在 `FLAG` 加一面旗，沒有旗就顯示文字 |
+| `kaseball/js/vendor/` | D3（ISC）與 hyparquet（MIT）的打包檔 |
+
+### 每日更新
+
+`.github/workflows/kaseball_daily.yml` 在 3 到 10 月每天 18:47（台灣時間）執行：從 private repo `kaseball-data` 取得計算程式，補上前一天的比賽，重算當季，推到 orphan branch `kaseball-live`。網頁會自己去那個分支讀當季資料；讀不到就只顯示 2026 年。`main` 不會因此變大。
+
+需要設定一個 secret：`KASEBALL_DATA_TOKEN`，fine-grained token，只開 `kaseball-data` 的 Contents: Read and write。設定好之後到 Actions 手動按一次 Run workflow，會先檢查資料來源和寫入權限。
+
+逐球資料和計算程式只放在 `kaseball-data`，不要放進這個 repo。資料來自 MLB Statcast（Baseball Savant），僅供個人、非商業使用。
