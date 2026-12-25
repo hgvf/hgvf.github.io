@@ -60,4 +60,5 @@ export function battleSummary(r) {
   };
 }
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-export const country = c => { try { return new Intl.DisplayNames(['zh-Hant-TW'], { type: 'region' }).of(c); } catch { return c; } };
+const FORMER = { SU: '蘇聯', YU: '南斯拉夫', DD: '東德', CS: '捷克斯洛伐克', VD: '北越' };  // Intl maps these onto today's countries
+export const country = c => { if (FORMER[c]) return FORMER[c]; try { return new Intl.DisplayNames(['zh-Hant-TW'], { type: 'region' }).of(c); } catch { return c; } };

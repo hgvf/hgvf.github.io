@@ -70,7 +70,7 @@ try {
   function facets() {
     $('tabs').innerHTML = Object.entries(TABS).map(([k, l]) => `<button data-tab="${k}" aria-pressed="${k === tab}">依${l}</button>`).join('');
     let h = '';
-    if (tab === 'country') h = tally(B.filter(b => ok(b, 'c')), b => b.cc).map(([c, l]) => `<button class="fc" data-set="c" data-v="${c}" aria-pressed="${F.c === c}">${flag(c, 26)}<span><b>${esc(country(c))}</b><small>${l.length} 場</small></span></button>`).join('');
+    if (tab === 'country') h = tally(B.filter(b => ok(b, 'c')), b => [...new Set(b.cc.map(modern))]).map(([c, l]) => `<button class="fc" data-set="c" data-v="${c}" aria-pressed="${!!F.c && modern(F.c) === c}">${flag(c, 26)}<span><b>${esc(country(c))}</b><small>${l.length} 場</small></span></button>`).join('');
     if (tab === 'war') h = tally(B.filter(b => ok(b, 'war')), b => [b.war.id]).map(([w, l]) => `<button class="fc" data-set="war" data-v="${w}" aria-pressed="${F.war === w}"><span><b>${esc(l[0].war.zh)}</b><small>${l.length} 場 · ${Math.min(...l.map(b => b.y))}${l.length > 1 ? '–' + Math.max(...l.map(b => b.y)) : ''}</small></span></button>`).join('');
     if (tab === 'weapon') h = tally(B.filter(b => ok(b, 'w')), b => b.weapons.filter(w => WN[w])).map(([w, l]) => `<button class="fc sm" data-set="w" data-v="${w}" aria-pressed="${F.w === w}"><b>${esc(WN[w])}</b><small>${l.length}</small></button>`).join('');
     $('facets').innerHTML = h || '<p class="mut">目前的篩選沒有對應項目</p>';
