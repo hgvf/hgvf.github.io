@@ -182,6 +182,11 @@
    "type": "維基",
    "title": "中文維基百科：忠武公李舜臣級驅逐艦",
    "url": "https://zh.wikipedia.org/wiki/%E5%BF%A0%E6%AD%A6%E5%85%AC%E6%9D%8E%E8%88%9C%E8%87%A3%E7%B4%9A%E9%A9%85%E9%80%90%E8%89%A6"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：李舜臣級駆逐艦",
+   "url": "https://ja.wikipedia.org/wiki/李舜臣級駆逐艦"
   }
  },
  "ships": [
@@ -288,6 +293,16 @@
     "src": "KZ"
    }
   ],
+  "radar_sfc": [
+   {
+    "name": "DTR-92 導航雷達",
+    "src": "WJA"
+   },
+   {
+    "name": "MW08 目標指示雷達",
+    "src": "WJA"
+   }
+  ],
   "radar_fc": [
    {
     "name": "STIR-240 照射雷達",
@@ -295,10 +310,35 @@
     "src": "KZ"
    }
   ],
+  "sonar": [
+   {
+    "name": "DSQS-21BZ 艦體聲納",
+    "src": "WJA"
+   },
+   {
+    "name": "SQR-220K 拖曳陣列聲納",
+    "src": "WJA"
+   }
+  ],
   "ew": [
    {
     "name": "SLQ-200(V)5K Sonata 電子戰系統",
     "src": "KZ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "KDAGAIE Mk 2 誘餌發射器",
+    "note": "×4",
+    "src": "WJA"
+   },
+   {
+    "name": "SLQ-260K 魚雷誘餌",
+    "src": "WJA"
+   },
+   {
+    "name": "AN/SLQ-25 水精靈拖曳式魚雷誘餌",
+    "src": "WJA"
    }
   ],
   "launcher": [

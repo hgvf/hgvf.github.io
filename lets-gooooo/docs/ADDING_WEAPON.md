@@ -47,6 +47,12 @@ node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 
 表上沒有的公司也會有廠商頁，只是沒有介紹；`validate` 會提醒。武器收錄後，同名的 `products` 會自動不再列為「尚未收錄」。
 
+## 搭載元件與彈藥
+
+頁面右側的清單來自 `equip`。每個分類有哪些欄位、怎麼分組，寫在 `data/spec/weapon-spec.json` 的 `equip`、`equip_groups` 與各分類的 `equip`；某個用途本來就沒有的欄位列在 `equip_omit`。
+
+每一格不是「有哪些」就是「沒有」（附來源）或「查不到」（附查過哪裡），三種寫法與範例在 `skills/lets-weapon-json/SKILL.md` 的「搭載元件與彈藥」。兩件武器的關聯寫在其中一邊就好，另一邊的頁面會自動帶出來。
+
 ## 艦級要附逐艦名冊
 
 艦級的 `ships` 要列出每個使用國的每一艘：艦名、舷號、狀態、所屬艦隊、母港、服役與除役日期。編制只寫來源載明的，查不到就留空。欄位與範例在 `skills/lets-weapon-json/SKILL.md` 的「艦艇：逐艦名冊與單艦」。

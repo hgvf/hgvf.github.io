@@ -387,6 +387,11 @@
    "type": "維基",
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Dassault Mirage F1",
+   "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_F1"
   }
  },
  "equip": {
@@ -394,6 +399,30 @@
    {
     "name": "Cyrano IV 單脈衝雷達",
     "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "雷射測距儀",
+    "note": "F1CT，裝在機鼻下方",
+    "src": "WFR"
+   },
+   {
+    "name": "紅外線感測器",
+    "note": "F1CR 偵察型",
+    "src": "WFR"
+   }
+  ],
+  "ew": [
+   {
+    "name": "BF 型雷達警告接收機",
+    "note": "F1C 第 79 架起",
+    "src": "WFR"
+   },
+   {
+    "name": "Sherloc 雷達警告接收機",
+    "note": "F1CT",
+    "src": "WFR"
    }
   ],
   "decoy": [
@@ -435,6 +464,12 @@
    {
     "name": "AS-30L 雷射導引飛彈",
     "note": "×2",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "250 公斤無導引炸彈",
     "src": "A"
    }
   ],

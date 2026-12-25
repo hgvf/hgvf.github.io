@@ -532,9 +532,26 @@
    "type": "維基",
    "title": "Wikipedia：Sinking of ROKS Cheonan",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_ROKS_Cheonan"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：浦項級コルベット",
+   "url": "https://ja.wikipedia.org/wiki/浦項級コルベット"
   }
  },
  "equip": {
+  "radar_air": [
+   {
+    "name": "S-1810 對空對海搜索雷達",
+    "note": "後期批次",
+    "src": "WJA"
+   },
+   {
+    "name": "WM-28 低空警戒與射控雷達",
+    "note": "前期批次",
+    "src": "WJA"
+   }
+  ],
   "radar_sfc": [
    {
     "name": "SPS-64 對海搜索雷達",
@@ -606,6 +623,13 @@
    {
     "name": "魚叉或飛魚發射箱",
     "note": "部分艦",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "西北風肩射防空飛彈",
+    "note": "2000 年起",
     "src": "A"
    }
   ],

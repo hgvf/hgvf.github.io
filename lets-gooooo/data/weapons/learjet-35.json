@@ -260,6 +260,11 @@
    "type": "維基",
    "title": "Wikipedia：Garrett TFE731",
    "url": "https://en.wikipedia.org/wiki/Garrett_TFE731"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：リアジェット35",
+   "url": "https://ja.wikipedia.org/wiki/リアジェット35"
   }
  },
  "variants_note": "35A 為換裝發動機的主力型；Model 36 加大油箱；美軍編號 C-21A",
@@ -278,10 +283,36 @@
  "units_asof": "2026-12",
  "units_note": "只列有參戰紀錄的單位，其他操作國沒有逐一整理。",
  "equip": {
+  "radar": [
+   {
+    "name": "HPS-103 氣象與導航雷達",
+    "note": "海上自衛隊 U-36A",
+    "src": "WJA"
+   }
+  ],
   "sensor": {
    "none": "沒有",
    "src": "FLJ"
   },
+  "mission": [
+   {
+    "name": "照相偵察",
+    "note": "阿根廷空軍載攝影員執行",
+    "src": "WJA"
+   },
+   {
+    "name": "靶標拖曳裝置",
+    "note": "海上自衛隊 U-36A",
+    "src": "WJA"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ECM 莢艙",
+    "note": "海上自衛隊 U-36A",
+    "src": "WJA"
+   }
+  ],
   "decoy": {
    "none": "沒有",
    "src": "FLJ"
@@ -290,6 +321,13 @@
    {
     "name": "TFE731-2-2B 渦扇發動機",
     "note": "×2",
+    "src": "FLJ"
+   }
+  ],
+  "comms": [
+   {
+    "name": "特殊通訊系統",
+    "note": "海上自衛隊 U-36A",
     "src": "FLJ"
    }
   ]

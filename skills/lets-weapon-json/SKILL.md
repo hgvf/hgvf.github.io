@@ -58,8 +58,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
   "usage": [{"text": "通常怎麼用", "src": "s1"}],
   "combat": [{"date": "1982-05-04", "conflict": "福克蘭戰爭", "who": "發射方", "result": "結果", "src": "s2"}],
   "guidance": [{"phase": "末段", "method": "紅外線", "note": "", "src": "s1"}],
-  "mounted_on": [{"id": "arleigh-burke", "note": "", "src": "s1"}],
-  "fired_by": [],
+  "equip": {
+    "motor": [{"name": "固體火箭發動機", "src": "s1"}],
+    "launcher": [{"name": "Mk 49 發射器", "note": "21 聯裝", "src": "s1"}],
+    "platform": [{"id": "burke", "note": "", "src": "s1"}],
+    "fuze": {"value": null, "searched": ["navy.mil fact file", "Designation-Systems"]}
+  },
   "suppliers": [["子系統", "廠商", "s1"]],
   "sources": {"s1": {"type": "官方", "title": "頁面標題", "url": "https://…"}}
 }
@@ -76,9 +80,24 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `kpi`：最重要的 3 格 `[標籤, 顯示值, 單位, 出處]`。
 - `countries`：使用國 ISO 兩碼，研製國放第一個。
 - 沒有改型或實戰：陣列留空，另外填 `variants_note` 或 `combat_note` 說明。
-- 關聯要**雙向**：平台的 `loadout` 列了某飛彈，飛彈的 `mounted_on` 或 `fired_by` 也要列回去。對方也需要更新時，整包輸出 `{"weapons":[…]}`。
-- `mounted_on`／`fired_by`／`loadout` 的 `id` 必須是資料庫裡有的，或同一包新增的。
+- `equip`：搭載元件與彈藥，每一格都要處理，寫法見下節。
 - 更新既有資料時，`revision` 要比原本新；原本出處是 `unverified` 的數字要重新查。
+
+## 搭載元件與彈藥（`equip`）
+
+頁面右側的「搭載元件與彈藥」就是這一欄。每個分類有固定的欄位（下方規格表的「搭載 `equip`」那一行），**每一格都要落在三種狀態之一**：
+
+| 狀態 | 寫法 |
+|---|---|
+| 查到 | 陣列，一項一筆：`[{"id":"mk41","note":"90 管","src":"s1"},{"name":"AN/SPQ-9B 雷達","src":"s1"}]` |
+| 來源寫明沒有，或這型本來就不裝 | `{"none":"沒有艦砲","src":"s1"}` |
+| 查不到 | `{"value":null,"searched":["英文維基百科條目","NavWeaps"]}`，至少 2 個實際看過的地方 |
+
+- 資料庫有的裝備寫 `id`，頁面會連過去；沒有的寫 `name`。每一項都要有 `src`。
+- 關聯**寫一邊就好**：艦艇的 `sam` 列了 `sm2`，標準二型的頁面會自動出現那艘艦；反過來在飛彈的 `platform` 列了艦艇也一樣。兩邊都有來源時，寫在平台那邊。
+- 名稱寫型號加上是什麼：`AN/SLQ-32 電子戰系統`，不要只寫 `SLQ-32`。數量、批次、型別差異寫 `note`。
+- 只寫這一型真的裝過的。別的改型才有的要在 `note` 標明是哪一型。
+- 舊寫法 `mounted_on`、`fired_by`、`loadout` 不再使用；檢查時會提醒改寫。
 
 ## 艦艇：逐艦名冊與單艦
 

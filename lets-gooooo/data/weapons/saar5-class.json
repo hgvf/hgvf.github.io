@@ -230,6 +230,11 @@
    "type": "維基",
    "title": "Wikipedia：INS Hanit",
    "url": "https://en.wikipedia.org/wiki/INS_Hanit"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：サール5型コルベット",
+   "url": "https://ja.wikipedia.org/wiki/サール5型コルベット"
   }
  },
  "equip": {
@@ -242,6 +247,12 @@
     "name": "EL/M-2258 ALPHA 相位陣列雷達",
     "note": "埃拉特號與哈尼特號改裝",
     "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "AN/SPS-55 對海搜索雷達",
+    "src": "WJA"
    }
   ],
   "radar_fc": [
@@ -264,6 +275,10 @@
    {
     "name": "NS-9003A／9005 雷達警告接收機",
     "src": "B"
+   },
+   {
+    "name": "RAN-1010 電子干擾系統",
+    "src": "WJA"
    }
   ],
   "decoy": [
@@ -306,6 +321,10 @@
     "src": "B"
    }
   ],
+  "gun": {
+   "none": "原規劃裝 76 公厘砲，改裝 20 公厘方陣快砲",
+   "src": "WJA"
+  },
   "ciws": [
    {
     "id": "ciws",

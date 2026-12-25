@@ -131,13 +131,6 @@
    "src": "A"
   }
  ],
- "mounted_on": [
-  {
-   "id": "sp-2h-neptune",
-   "note": "機腹雷達罩",
-   "src": "A"
-  }
- ],
  "aliases": [
   "aps-20",
   "海王星雷達"
@@ -152,9 +145,21 @@
    "type": "維基",
    "title": "Wikipedia：Lockheed P-2 Neptune",
    "url": "https://en.wikipedia.org/wiki/Lockheed_P-2_Neptune"
+  },
+  "HMSS": {
+   "type": "維基",
+   "title": "Wikipedia：HMS Sheffield (D80)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
   }
  },
  "equip": {
+  "partner": [
+   {
+    "id": "super-etendard",
+    "note": "1982 年 SP-2H 定位雪菲爾號後，把位置傳給攻擊機",
+    "src": "HMSS"
+   }
+  ],
   "missile": {
    "none": "沒有，只做搜索",
    "src": "A"
