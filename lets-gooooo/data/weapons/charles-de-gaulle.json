@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "charles-de-gaulle",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -277,6 +277,11 @@
    "type": "資料庫",
    "title": "Navypedia：Charles de Gaulle",
    "url": "https://www.navypedia.org/ships/france/fr_cv_charles_de_gaulle.htm"
+  },
+  "WFRC": {
+   "type": "維基",
+   "title": "法文維基百科：Charles de Gaulle (porte-avions)",
+   "url": "https://fr.wikipedia.org/wiki/Charles_de_Gaulle_(porte-avions)"
   }
  },
  "variants_note": "單艦紀錄，沒有姊妹艦。",
@@ -288,7 +293,11 @@
   "cms": [
    {
     "name": "SENIT 8 戰鬥系統",
-    "note": "2027 年大修換 SETIS 3.0",
+    "src": "WFRC"
+   },
+   {
+    "name": "SETIS 3.0 戰鬥系統",
+    "note": "大修時換裝",
     "src": "WP"
    }
   ],

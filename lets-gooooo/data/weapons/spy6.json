@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "spy6",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "system",
  "category": "radar",
  "role": "multifunction",
@@ -130,6 +130,16 @@
    "type": "維基",
    "title": "Wikipedia：AN/SPY-6",
    "url": "https://en.wikipedia.org/wiki/AN/SPY-6"
+  },
+  "W174": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-174 Standard ERAM",
+   "url": "https://en.wikipedia.org/wiki/RIM-174_Standard_ERAM"
+  },
+  "WBK": {
+   "type": "維基",
+   "title": "Wikipedia：Arleigh Burke-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Arleigh_Burke-class_destroyer"
   }
  },
  "combat_note": "查到的來源沒有寫實戰紀錄",
@@ -148,19 +158,23 @@
   "missile": [
    {
     "id": "sm2",
-    "src": "W6"
+    "src": "WBK",
+    "note": "第三批伯克級搭載"
    },
    {
     "id": "sm3",
-    "src": "W6"
+    "src": "WBK",
+    "note": "第三批伯克級搭載"
    },
    {
     "id": "sm6",
-    "src": "W6"
+    "src": "W174",
+    "note": "傑克·盧卡斯號試射"
    },
    {
     "id": "essm",
-    "src": "W6"
+    "src": "WBK",
+    "note": "第三批伯克級搭載"
    }
   ],
   "platform": [

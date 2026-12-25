@@ -97,6 +97,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - 關聯**寫一邊就好**：艦艇的 `sam` 列了 `sm2`，標準二型的頁面會自動出現那艘艦；反過來在飛彈的 `platform` 列了艦艇也一樣。兩邊都有來源時，寫在平台那邊。
 - 名稱寫型號加上是什麼：`AN/SLQ-32 電子戰系統`，不要只寫 `SLQ-32`。數量、批次、型別差異寫 `note`。
 - 只寫這一型真的裝過的。別的改型才有的要在 `note` 標明是哪一型。
+- `src` 那一頁要真的寫到這個型號，填完回頭搜一次；在別頁看到的就掛那一頁。
 - 舊寫法 `mounted_on`、`fired_by`、`loadout` 不再使用；檢查時會提醒改寫。
 
 ## 艦艇：逐艦名冊與單艦

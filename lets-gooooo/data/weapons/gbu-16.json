@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "gbu-16",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "bomb",
  "role": "guided",
@@ -153,6 +153,11 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Debecka Pass",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
+  },
+  "DSFMU": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：FMU 引信編號表",
+   "url": "https://www.designation-systems.net/usmilav/asetds/u-f.html"
   }
  },
  "equip": {
@@ -167,6 +172,17 @@
     "name": "Mk 83 炸彈彈體",
     "note": "1,000 磅",
     "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-81/B 彈頭／彈尾引信",
+    "src": "DSFMU"
+   },
+   {
+    "name": "FMU-139/B 電子多模式引信",
+    "note": "觸發、近炸或延遲",
+    "src": "DSFMU"
    }
   ],
   "fc": [

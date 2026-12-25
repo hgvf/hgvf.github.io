@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "a-10",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -329,9 +329,21 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：A-10雷霆二式攻擊機",
+   "url": "https://zh.wikipedia.org/wiki/A-10雷霆二式攻擊機"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "雷達高度計",
+    "note": "低空防撞警示系統用",
+    "src": "WZH"
+   }
+  ],
   "sensor": [
    {
     "name": "AAQ-28(V)4 萊特寧瞄準莢艙",

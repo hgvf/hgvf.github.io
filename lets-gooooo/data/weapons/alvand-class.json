@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "alvand-class",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -293,6 +293,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：サーム級フリゲート",
    "url": "https://ja.wikipedia.org/wiki/サーム級フリゲート"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Фрегаты типа «Алванд»",
+   "url": "https://ru.wikipedia.org/wiki/Фрегаты_типа_«Алванд»"
   }
  },
  "variants_note": "革命後改裝中國 C-802 並拆除 Sea Killer，改裝年份還沒查到。",
@@ -302,6 +307,13 @@
   "sabalan"
  ],
  "equip": {
+  "cms": [
+   {
+    "name": "Sea Hunter 4 戰鬥資訊系統",
+    "note": "×1，配 2 部射控雷達",
+    "src": "WRU"
+   }
+  ],
   "radar_air": [
    {
     "name": "AWS 1 對空搜索雷達",
@@ -331,6 +343,13 @@
    {
     "name": "RDL 1 電子支援系統",
     "src": "WP"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 5 三聯裝 120 mm 干擾彈發射器",
+    "note": "×2",
+    "src": "WRU"
    }
   ],
   "launcher": [

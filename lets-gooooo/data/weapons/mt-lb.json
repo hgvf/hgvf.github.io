@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mt-lb",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "apc",
@@ -266,6 +266,11 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Debecka Pass",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：MT-LB装甲输送车",
+   "url": "https://zh.wikipedia.org/wiki/MT-LB装甲输送车"
   }
  },
  "equip": {
@@ -300,6 +305,13 @@
    {
     "name": "YaMZ-238 V8 柴油機",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-137 VHF 無線電",
+    "note": "波蘭 R-137T 通信車型",
+    "src": "WZH"
    }
   ]
  }

@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "agm-114",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -183,6 +183,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AGM-114 Hellfire",
    "url": "https://www.designation-systems.net/dusrm/m-114.html"
+  },
+  "WAH1": {
+   "type": "維基",
+   "title": "Wikipedia：Bell AH-1 SuperCobra",
+   "url": "https://en.wikipedia.org/wiki/Bell_AH-1_SuperCobra"
   }
  },
  "equip": {
@@ -230,8 +235,13 @@
   ],
   "launcher": [
    {
-    "name": "M272／M299 四聯裝發射架",
+    "name": "M299 四聯裝發射架",
     "src": "A"
+   },
+   {
+    "name": "M272 四聯裝發射架",
+    "note": "AH-1W",
+    "src": "WAH1"
    }
   ],
   "platform": [

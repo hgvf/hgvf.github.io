@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "erieye",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T13:34:30Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "aew",
@@ -309,6 +309,11 @@
    "type": "維基",
    "title": "Wikipedia：2025 India–Pakistan conflict",
    "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+  },
+  "SAABHES": {
+   "type": "廠商",
+   "title": "Saab：HES-21 電子支援、情報與自衛系統",
+   "url": "https://saab.com/products/hes-21"
   }
  },
  "equip": {
@@ -326,11 +331,30 @@
     "src": "A"
    }
   ],
+  "ew": [
+   {
+    "name": "HES-21 電子支援與情報系統",
+    "note": "Saab 2000 型",
+    "src": "SAABHES"
+   },
+   {
+    "name": "雷達、雷射與飛彈來襲警告",
+    "note": "Saab 2000 型",
+    "src": "SAABHES"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲與熱焰彈投放器",
+    "note": "Saab 2000 型，HES-21 系統",
+    "src": "SAABHES"
+   }
+  ],
   "engine": [
    {
     "name": "AE 2100P 渦槳發動機",
     "note": "×2",
-    "src": "A"
+    "src": "B"
    }
   ],
   "comms": [
