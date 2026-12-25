@@ -125,6 +125,7 @@ aside{align-self:start;position:sticky;top:84px;max-height:calc(100vh - 96px);ov
 .vs{color:var(--mut);font-size:13px}
 details{margin-top:14px;border-top:1px solid var(--line);padding-top:6px}
 summary{cursor:pointer;color:var(--mut);font-size:13px;min-height:34px;display:flex;align-items:center}
+.equip details.more>summary{list-style:none}.equip details.more>summary::-webkit-details-marker{display:none}.equip details.more>summary::after{content:"▾";margin-left:6px;transition:transform .2s}.equip details.more[open]>summary::after{transform:rotate(180deg)}
 table{width:100%;border-collapse:collapse;font-size:13px}
 td{padding:5px 4px;border-bottom:1px solid var(--line);vertical-align:top}
 td:first-child{color:var(--mut);width:38%}
