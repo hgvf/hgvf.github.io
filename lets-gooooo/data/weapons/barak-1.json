@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "barak-1",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -19,6 +19,20 @@
   "CL",
   "SG"
  ],
+ "branches": {
+  "IL": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "SG": [
+   "navy"
+  ]
+ },
  "summary": "垂直發射、專門擋反艦飛彈的短程飛彈，用來代替近迫砲。2006 年哈尼特號帶著 64 枚，卻因為系統待命而沒有發射。",
  "specs": {
   "range": {
@@ -30,12 +44,8 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Barak 1",
-    "Wikipedia：INS Hanit",
-    "Wikipedia：Sa'ar 5-class corvette"
-   ]
+   "value": 5500,
+   "src": "A"
   },
   "speed_mach": {
    "value": 2.1,
@@ -65,41 +75,24 @@
    "value": "雷達視線指令（CLOS）",
    "src": "A"
   },
-  "propulsion": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Barak 1",
-    "Wikipedia：INS Hanit",
-    "Wikipedia：Sa'ar 5-class corvette"
-   ]
-  },
   "launcher_type": {
    "value": "8 聯裝垂直發射模組（1,700 kg）",
    "src": "A"
-  },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Barak 1",
-    "Wikipedia：INS Hanit",
-    "Wikipedia：Sa'ar 5-class corvette"
-   ]
   },
   "reaction_time_s": {
    "value": null,
    "searched": [
     "Wikipedia：Barak 1",
     "Wikipedia：INS Hanit",
-    "Wikipedia：Sa'ar 5-class corvette"
+    "Wikipedia：Sa'ar 5-class corvette",
+    "Wikipedia（日文）：バラク 1 (ミサイル)",
+    "Wikipedia（俄文）：Барак (зенитный ракетный комплекс)",
+    "Wikipedia（法文）：Barak (missile)"
    ]
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Barak 1",
-    "Wikipedia：INS Hanit",
-    "Wikipedia：Sa'ar 5-class corvette"
-   ]
+   "value": "約 2,400 萬美元（整套含安裝）",
+   "src": "A"
   },
   "combat_system": {
    "value": "C3I 射控系統 1,300 kg，可獨立運作",
@@ -175,6 +168,11 @@
    "type": "維基",
    "title": "Wikipedia：Sa'ar 5-class corvette",
    "url": "https://en.wikipedia.org/wiki/Sa%27ar_5-class_corvette"
+  },
+  "J": {
+   "type": "專業媒體",
+   "title": "Janes：Israel using ground-based Barak air-defence system",
+   "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/israel-using-ground-based-barak-air-defence-system"
   }
  },
  "equip": {
@@ -226,5 +224,9 @@
     "src": "A"
    }
   ]
+ },
+ "year_text": {
+  "text": "1990 年代中期",
+  "src": "J"
  }
 }

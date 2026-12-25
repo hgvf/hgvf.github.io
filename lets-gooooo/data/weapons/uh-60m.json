@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "uh-60m",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "utility",
@@ -21,6 +21,27 @@
   "GR",
   "SK"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "TW": [
+   "army",
+   "air"
+  ],
+  "AU": [
+   "army"
+  ],
+  "SE": [
+   "air"
+  ],
+  "GR": [
+   "army"
+  ],
+  "SK": [
+   "air"
+  ]
+ },
  "summary": "美軍標準通用直升機的現代化版本，可載 11 名全副武裝士兵或外吊 4.1 噸。黑鷹家族到 2023 年已造 5,000 架；台灣買了 60 架，陸軍、空軍與空勤總隊分用。",
  "specs": {
   "first_flight": {
@@ -117,30 +138,17 @@
     "網路搜尋：UH-60M Black Hawk 規格"
    ]
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：UH-60M Black Hawk",
-    "網路搜尋：UH-60M Black Hawk 規格"
-   ]
-  },
   "compat_weapons": {
    "value": "裝 ESSS 短翼：地獄火、九頭蛇 70",
    "src": "WP"
   },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：UH-60M Black Hawk",
-    "網路搜尋：UH-60M Black Hawk 規格"
-   ]
+   "value": "有自動投放器",
+   "src": "WRU"
   },
   "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：UH-60M Black Hawk",
-    "網路搜尋：UH-60M Black Hawk 規格"
-   ]
+   "value": "有自動投放器",
+   "src": "WRU"
   },
   "refuel": {
    "value": "標準 M 型沒有空中受油管；特戰 MH-60M 才有",
@@ -331,6 +339,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Sikorsky UH-60 Black Hawk",
+   "url": "https://ru.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
   }
  },
  "aliases": [

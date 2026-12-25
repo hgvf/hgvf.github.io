@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "komar-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -26,6 +26,41 @@
   "VN",
   "MM"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "SY": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "IQ": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "MM": [
+   "navy"
+  ]
+ },
  "summary": "把 P-6 魚雷艇改裝成兩枚冥河飛彈的發射平台，是世界第一種飛彈快艇。66 噸的小艇在 1967 年擊沉一艘驅逐艦，改變了海戰。",
  "specs": {
   "displacement_std_t": {
@@ -59,22 +94,16 @@
    "note": "32 節時"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
+   "value": 5,
+   "src": "WRU"
   },
   "crew": {
    "value": 17,
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "M-50F 柴油機 ×4，四軸",
@@ -88,20 +117,6 @@
    "value": "MR-331 Rangout 搜索雷達",
    "src": "A"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
-  },
   "ew_suite": {
    "value": "Nikhrom 敵我識別器",
    "src": "A"
@@ -111,11 +126,7 @@
    "src": "A"
   },
   "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
+   "na": "快艇，沒有直升機甲板"
   },
   "built_count": {
    "value": 112,
@@ -125,33 +136,26 @@
    "value": null,
    "searched": [
     "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
+    "Wikipedia：P-15 Termit",
+    "Wikipedia（俄文）：Ракетные катера проекта 183-Р",
+    "Wikipedia（德文）：Komar-Klasse",
+    "Wikipedia（法文）：Classe Komar",
+    "Wikipedia（中文）：183R型导弹快艇",
+    "Wikipedia（日文）：コマール型ミサイル艇"
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "launchers": {
    "value": "KT-67 單聯發射箱 ×2",
    "src": "A"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Komar-class missile boat",
-    "Wikipedia：P-15 Termit"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "charles-de-gaulle",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -17,6 +17,11 @@
  "countries": [
   "FR"
  ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
  "summary": "法國唯一的航艦，也是美國以外唯一的核動力航艦。4 萬 2 千噸，用兩具蒸汽彈射器放飛疾風 M 與 E-2C，能與美國航艦互相起降。",
  "specs": {
   "namesake": {
@@ -63,7 +68,11 @@
    "value": null,
    "searched": [
     "Wikipedia：Charles de Gaulle (R91)",
-    "網路搜尋：Charles de Gaulle (R91) 規格"
+    "網路搜尋：Charles de Gaulle (R91) 規格",
+    "Wikipedia：French aircraft carrier Charles de Gaulle",
+    "Wikipedia（俄文）：Шарль де Голль (авианосец)",
+    "Wikipedia（德文）：Charles de Gaulle (Schiff)",
+    "Wikipedia（法文）：Charles de Gaulle (porte-avions)"
    ]
   },
   "displacement_full_t": {
@@ -88,19 +97,12 @@
    "src": "WP"
   },
   "range_nm": {
-   "value": null,
-   "src": "WP",
-   "searched": [
-    "Wikipedia：Charles de Gaulle（只寫不受燃料限制，食物 45 天）",
-    "Navypedia 搜尋摘要"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Charles de Gaulle (R91)",
-    "網路搜尋：Charles de Gaulle (R91) 規格"
-   ]
+   "value": 45,
+   "note": "以食物存量計算",
+   "src": "WP"
   },
   "crew": {
    "value": 1950,
@@ -178,11 +180,8 @@
    "src": "WP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Charles de Gaulle (R91)",
-    "網路搜尋：Charles de Gaulle (R91) 規格"
-   ]
+   "value": "SENIT 8 作戰管理系統",
+   "src": "WFRC"
   },
   "datalink": {
    "value": "Link 16",

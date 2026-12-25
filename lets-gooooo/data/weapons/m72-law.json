@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m72-law",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "infantry",
  "role": "rocket",
@@ -23,6 +23,32 @@
   "IL",
   "UA"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "打一發就丟的 66 mm 反戰車火箭，士兵可以一人背兩具。朗維之戰中，它在近距離多次落空、卡彈或不爆，留下很差的名聲。",
  "specs": {
   "cartridge": {
@@ -42,12 +68,7 @@
    "src": "A"
   },
   "rate_of_fire": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M72 LAW",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "單發拋棄式，射擊後丟棄"
   },
   "muzzle_velocity_ms": {
    "value": 145,
@@ -64,7 +85,8 @@
    "searched": [
     "Wikipedia：M72 LAW",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（德文）：M72 (Waffe)"
    ]
   },
   "length_m": {
@@ -81,29 +103,18 @@
    "value": 1,
    "src": "A"
   },
-  "sights": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M72 LAW",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
-  },
   "built_count": {
    "value": null,
    "searched": [
     "Wikipedia：M72 LAW",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（德文）：M72 (Waffe)"
    ]
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M72 LAW",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "59 美元（1972 年）；200 美元（1981 年）",
+   "src": "WRU"
   },
   "penetration_mm": {
    "value": null,
@@ -187,6 +198,11 @@
    "type": "史料",
    "title": "ARSOF History：Lang Vei",
    "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：M72 LAW",
+   "url": "https://ru.wikipedia.org/wiki/M72_LAW"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "crotale",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -24,6 +24,36 @@
   "PK",
   "UA"
  ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "SA": [
+   "ad"
+  ],
+  "KR": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "GR": [
+   "navy",
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
  "summary": "法國的短程防空飛彈系統，沙烏地用的是裝在 AMX-30 戰車底盤上的沙欣型。",
  "specs": {
   "compat_missiles": {
@@ -40,7 +70,8 @@
    "searched": [
     "Wikipedia：Crotale (missile)",
     "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
+    "法文維基百科：Crotale (missile)",
+    "Wikipedia（日文）：クロタル (ミサイル)"
    ]
   },
   "ceiling_m": {
@@ -82,45 +113,28 @@
    "value": "8 個",
    "src": "A"
   },
-  "c2": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Crotale (missile)",
-    "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
-   ]
-  },
   "integration": {
    "value": null,
    "searched": [
     "Wikipedia：Crotale (missile)",
     "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
+    "法文維基百科：Crotale (missile)",
+    "Wikipedia（日文）：クロタル (ミサイル)"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Crotale (missile)",
-    "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
-   ]
+   "value": "沙烏地的 Shahine 用 SHADL",
+   "src": "WRU"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Crotale (missile)",
-    "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
-   ]
+   "value": 5,
+   "src": "WRU"
   },
   "emplace_min": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Crotale (missile)",
-    "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
-   ]
+   "value": 5,
+   "text": "5 分內",
+   "note": "由行駛轉為射擊狀態",
+   "src": "WJA"
   },
   "mobility": {
    "value": "輪型或履帶，隨裝甲部隊機動",
@@ -131,7 +145,8 @@
    "searched": [
     "Wikipedia：Crotale (missile)",
     "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
+    "法文維基百科：Crotale (missile)",
+    "Wikipedia（日文）：クロタル (ミサイル)"
    ]
   },
   "built_count": {
@@ -140,12 +155,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Crotale (missile)",
-    "Wikipedia：Abqaiq–Khurais attack",
-    "法文維基百科：Crotale (missile)"
-   ]
+   "value": "每枚 13.59–52 萬美元",
+   "src": "WDE"
   }
  },
  "facts": [],
@@ -259,6 +270,21 @@
    "type": "維基",
    "title": "法文維基百科：Crotale (missile)",
    "url": "https://fr.wikipedia.org/wiki/Crotale_(missile)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Crotale",
+   "url": "https://ru.wikipedia.org/wiki/Crotale"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Crotale",
+   "url": "https://de.wikipedia.org/wiki/Crotale"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：クロタル (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/クロタル_(ミサイル)"
   }
  },
  "equip": {

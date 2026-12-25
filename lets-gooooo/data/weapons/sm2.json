@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -20,6 +20,23 @@
   "ES",
   "AU"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ]
+ },
  "summary": "神盾艦的主力區域防空飛彈，中段由艦上指令修正，末段才需要照射，可同時對付多個目標。",
  "specs": {
   "range": {
@@ -82,18 +99,11 @@
    "src": "R62"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-66 Standard",
-    "Designation-Systems：RIM-66"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-66 Standard",
-    "Designation-Systems：RIM-66"
-   ]
+   "value": "每枚約 240 萬美元",
+   "src": "W66"
   },
   "combat_system": {
    "value": "神盾；新威脅升級（NTU）",

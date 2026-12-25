@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm3",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "bmd",
@@ -17,6 +17,14 @@
   "US",
   "JP"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ]
+ },
  "summary": "專門攔截彈道飛彈的標準飛彈，在大氣層外以動能彈頭直接撞毀目標。2008 年也擊中過衛星。",
  "specs": {
   "range": {
@@ -28,7 +36,8 @@
    "value": null,
    "searched": [
     "Wikipedia：RIM-161 Standard Missile 3",
-    "Designation-Systems：RIM-161"
+    "Designation-Systems：RIM-161",
+    "Wikipedia（俄文）：SM-3"
    ]
   },
   "ceiling_m": {
@@ -55,11 +64,7 @@
    "text": "Block IIA：53"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-161 Standard Missile 3",
-    "Designation-Systems：RIM-161"
-   ]
+   "na": "直接撞擊目標，沒有炸藥彈頭"
   },
   "warhead_type": {
    "value": "動能撞擊（LEAP），無炸藥",
@@ -82,11 +87,7 @@
    "src": "D161"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-161 Standard Missile 3",
-    "Designation-Systems：RIM-161"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
    "value": "1,183 萬美元（FY2021）；1,840 萬（FY2018）",

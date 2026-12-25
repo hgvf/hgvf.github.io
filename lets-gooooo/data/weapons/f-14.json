@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-14",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -21,6 +21,14 @@
   "US",
   "IR"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "IR": [
+   "air"
+  ]
+ },
  "summary": "美國海軍的可變後掠翼艦隊防空戰機，配 AWG-9 或 APG-71 雷達與鳳凰長程飛彈。1981、1989 年兩度在錫德拉灣擊落利比亞戰機；伊朗在兩伊戰爭中也大量使用。",
  "specs": {
   "first_flight": {
@@ -109,11 +117,8 @@
    "note": "全系列"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-14D Super Tomcat",
-    "網路搜尋：F-14D Super Tomcat 規格"
-   ]
+   "value": "3,800 萬美元（1998 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "General Electric",
@@ -139,33 +144,15 @@
    "value": "AIM-54 鳳凰、AIM-7、AIM-9、JDAM、寶石路、Mk 80 系列、石眼",
    "src": "WP"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-14D Super Tomcat",
-    "網路搜尋：F-14D Super Tomcat 規格"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-14D Super Tomcat",
-    "網路搜尋：F-14D Super Tomcat 規格"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-14D Super Tomcat",
-    "網路搜尋：F-14D Super Tomcat 規格"
-   ]
+   "value": 762,
+   "note": "2,500 呎",
+   "src": "WP"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-14D Super Tomcat",
-    "網路搜尋：F-14D Super Tomcat 規格"
-   ]
+   "value": 732,
+   "note": "2,400 呎",
+   "src": "WP"
   },
   "stol": {
    "value": "可變後掠翼：起降時展開到 20°，配合航艦彈射與攔截",
@@ -207,11 +194,7 @@
    "note": "平時限制 6.5"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-14D Super Tomcat",
-    "網路搜尋：F-14D Super Tomcat 規格"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -344,6 +327,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Grumman F-14 Tomcat",
+   "url": "https://ru.wikipedia.org/wiki/Grumman_F-14_Tomcat"
   }
  },
  "aliases": [

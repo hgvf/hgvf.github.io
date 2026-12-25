@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "agm-114",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -24,6 +24,43 @@
   "IN",
   "SA"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "navy",
+   "air",
+   "marines"
+  ],
+  "GB": [
+   "army",
+   "air"
+  ],
+  "TW": [
+   "army",
+   "navy"
+  ],
+  "AU": [
+   "army"
+  ],
+  "IL": [
+   "air"
+  ],
+  "JP": [
+   "army",
+   "navy"
+  ],
+  "KR": [
+   "army"
+  ],
+  "IN": [
+   "army",
+   "navy",
+   "air"
+  ],
+  "SA": [
+   "army"
+  ]
+ },
  "summary": "從直升機和無人機發射的雷射導引反裝甲飛彈。哈沙姆之戰中，一架 MQ-9 先打光所有地獄火，後來兩對阿帕契再用它打掉逼近的戰車。",
  "specs": {
   "range": {
@@ -32,32 +69,20 @@
    "src": "A"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-114 Hellfire",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": 1.3,
+   "src": "A"
   },
   "weight_kg": {
    "value": 47,
    "src": "A"
   },
   "length_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-114 Hellfire",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": 1.63,
+   "src": "A"
   },
   "diameter_cm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-114 Hellfire",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": 17.8,
+   "src": "A"
   },
   "warhead_kg": {
    "value": 9,
@@ -72,24 +97,17 @@
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-114 Hellfire",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": 0.9,
+   "text": "不到 0.9",
+   "note": "3 呎",
+   "src": "A"
   },
   "propulsion": {
    "value": "Thiokol TX-657 固體火箭",
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-114 Hellfire",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "na": "飛行高度隨發射高度與距離改變，沒有固定巡航高度"
   },
   "launch_platforms": {
    "value": "AH-64、MQ-9、MQ-1、AH-1W、MH-60 等",

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mh60r",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "hotspot": "heli",
  "summary": "美國海軍現役艦載反潛直升機，結合 SH-60B 與 SH-60F 的功能，柏克級可搭載 2 架。",
  "specs": {
@@ -94,11 +99,8 @@
    "text": "條目統計"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-60 Seahawk",
-    "中文維基百科：SH-60 海鷹直升機"
-   ]
+   "value": "同系列 MH-60S 為 2,800 萬美元（2008 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "General Electric T700-GE-401C ×2",
@@ -129,11 +131,7 @@
    "src": "WSH"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-60 Seahawk",
-    "Wikipedia：General Electric T700"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "mission_sensors": {
    "value": "APS-147／153 雷達、AQS-22 吊放聲納、AAS-44 光電；2020 年起加 MAD-XR 磁探儀",
@@ -240,6 +238,11 @@
    "type": "官方",
    "title": "US Navy：Navy Establishes New Helicopter Squadron",
    "url": "https://www.navy.mil/Press-Office/News-Stories/Article/2795925/us-navy-establishes-new-helicopter-squadron/"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Sikorsky SH-60 Seahawk",
+   "url": "https://ru.wikipedia.org/wiki/Sikorsky_SH-60_Seahawk"
   }
  },
  "variants_note": "由 SH-60B 改裝的 YSH-60R 發展而來；MH-60S 為運補與通用型",

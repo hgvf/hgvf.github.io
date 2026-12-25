@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mirage-5",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -26,6 +26,41 @@
   "GA",
   "CD"
  ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "BE": [
+   "air"
+  ],
+  "CO": [
+   "air"
+  ],
+  "PE": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "GA": [
+   "air"
+  ],
+  "CD": [
+   "air"
+  ]
+ },
  "summary": "從幻象 III 拿掉雷達、改成多帶油彈的晴天對地型。巴基斯坦把它一路升級，2019 年 2 月就是用幻象機帶 H-4 滑翔炸彈飛到控制線附近投放。",
  "specs": {
   "first_flight": {
@@ -33,12 +68,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
+   "value": "阿根廷 2015 年 12 月全數除役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 2350,
@@ -57,12 +88,9 @@
    "src": "A"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
+   "value": 186,
+   "note": "海平面到 11,000 m",
+   "src": "WDE"
   },
   "empty_kg": {
    "value": 7150,
@@ -104,14 +132,6 @@
    "value": "41.97 kN，後燃 60.8 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
-  },
   "armament": {
    "value": "30 mm DEFA 552 機砲 ×2，各 125 發",
    "src": "A"
@@ -125,7 +145,8 @@
    "searched": [
     "Wikipedia：Dassault Mirage 5",
     "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
+    "Wikipedia：H-4 SOW",
+    "Wikipedia（日文）：ミラージュ5 (航空機)"
    ]
   },
   "engine_maker": {
@@ -136,81 +157,36 @@
    "value": "單座",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
+   "value": "巴基斯坦機可用資料鏈導引滑翔炸彈",
+   "src": "A"
   },
   "compat_weapons": {
    "value": "AIM-9、R.550 魔術、SNEB 火箭、炸彈；巴基斯坦機可掛 H-4",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
+   "value": 1450,
+   "note": "正常掛載",
+   "src": "WDE"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
+   "value": 1620,
+   "note": "不用減速傘",
+   "src": "WDE"
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage 5",
     "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
+    "Wikipedia：H-4 SOW",
+    "Wikipedia（日文）：ミラージュ5 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 5",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
-   ]
+   "value": "原型沒有；智利改裝的 Pantera 加裝受油管",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
@@ -221,7 +197,8 @@
    "searched": [
     "Wikipedia：Dassault Mirage 5",
     "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
+    "Wikipedia：H-4 SOW",
+    "Wikipedia（日文）：ミラージュ5 (航空機)"
    ]
   },
   "hobs": {
@@ -253,7 +230,8 @@
    "searched": [
     "Wikipedia：Dassault Mirage 5",
     "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：H-4 SOW"
+    "Wikipedia：H-4 SOW",
+    "Wikipedia（日文）：ミラージュ5 (航空機)"
    ]
   },
   "stealth": {
@@ -332,6 +310,11 @@
    "type": "Wikipedia",
    "title": "法文維基百科：Dassault Mirage 5",
    "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_5"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Dassault Mirage 5",
+   "url": "https://de.wikipedia.org/wiki/Dassault_Mirage_5"
   }
  },
  "equip": {

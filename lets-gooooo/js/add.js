@@ -19,12 +19,13 @@ export function weaponPrompt(spec, category, name, rec, role) {
 
 分類：${category}（${c.zh}）${role ? `，role 用 "${role}"（${c.roles[role].zh}）` : ''}${rec ? `，id 沿用 "${rec.id}"，原始資料在 ${SITE}data/weapons/${rec.id}.json` : ''}
 ${role ? '' : roleExtra(spec, c)}role 必填，照實際用途選一個：${Object.entries(c.roles || {}).map(([k, v]) => `${k}＝${v.zh}`).join('、')}。${Object.values(c.roles || {}).some(v => v.gen) ? '戰鬥機另外要填 generation（第幾代）與出處。' : ''}
-必須找齊的規格（每一項都要有數值＋出處；真的查不到就填 null 並列出至少 2 個查過的地方，不可以省略或猜）：
-${weaponFields(spec, category, rec?.single, role).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
+必須找齊的規格（每一項都要有數值＋出處；真的查不到就填 null 並列出至少 2 個查過的地方，不可以省略或猜；這型本來就不會有的寫 {"na":"理由"}；標「可由 equip 帶入」的，equip 填了就不用再寫）：
+${weaponFields(spec, category, rec?.single, role).map(f => `- ${f.key}：${f.label}${f.unit ? `（${f.unit}）` : ''}${f.from ? '（可由 equip 帶入）' : ''}${f.hint ? `　※${f.hint}` : ''}`).join('\n')}
 搭載（寫在 equip，每一格都要處理：有裝就列出全部項目，資料庫有的用 id、沒有的用 name；確認沒裝寫 none；查過仍找不到才留 null 並列出查過的地方）：
 ${equipSlots(spec, category, role).map(f => `- equip.${f.key}：${f.label}　※${f.hint}`).join('\n')}
 出處規則：可用 ${spec.source_policy.allowed.join('、')}。不可用 ${[...new Set(Object.values(spec.source_policy.banned))].join('、')}；${[...new Set(Object.values(spec.source_policy.reference_only))].join('、')} 只能參考，不能當出處。
 另外要有：${Object.values(spec.common).join('；')}。
+branches 寫每個使用國是哪些單位在用，例如 {"JP":["navy"]}，代號：${spec.branches.order.map(k => `${k}＝${spec.branches.zh[k]}`).join('、')}。
 ${rec ? `目前缺：${miss.map(m => m.label).join('、') || '無'}。原本標 unverified 或 status 是 demo 的數字也要重新查核。\n` : ''}全部處理完 status 才能填 "verified"，否則填 "draft"。
 最後只輸出一個 JSON，讓我貼到網站的「新增」。`;
 }

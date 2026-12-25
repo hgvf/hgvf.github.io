@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-31",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -18,6 +18,19 @@
   "RU",
   "KZ"
  ],
+ "branches": {
+  "SU": [
+   "air",
+   "ad"
+  ],
+  "RU": [
+   "navy",
+   "air"
+  ],
+  "KZ": [
+   "air"
+  ]
+ },
  "summary": "蘇聯為了守住北極領空造的雙座高速攔截機，極速近三馬赫。改裝成 MiG-31K 後，用高度與速度把 Kinzhal 匕首飛彈「甩」出去；2023 年 5 月 16 日凌晨就是這樣攻擊基輔。",
  "generation": {
   "value": 4,
@@ -30,11 +43,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": "仍在服役，預計至少到 2030 年",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 3000,
@@ -45,11 +55,8 @@
    "src": "A"
   },
   "ferry_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": 3300,
+   "src": "WDE"
   },
   "ceiling_m": {
    "value": 25000,
@@ -68,11 +75,8 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": 5000,
+   "src": "WRU"
   },
   "hardpoints": {
    "value": "機腹半埋 4 處、翼下 4 處",
@@ -115,11 +119,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": "約 4,210 萬歐元",
+   "src": "WFR"
   },
   "engine_maker": {
    "value": "俄羅斯 Soloviev（現 Aviadvigatel）",
@@ -133,20 +134,6 @@
    "value": "8TK 紅外線搜索追蹤",
    "src": "A"
   },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
-  },
   "compat_weapons": {
    "value": "R-37M、R-77M、R-40、R-60、Kh-58、Kinzhal ×1",
    "src": "A"
@@ -155,54 +142,48 @@
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
+    "The War Zone：基輔遭遇最複雜的一次齊射",
+    "Wikipedia（俄文）：МиГ-31",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-31",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-31",
+    "Wikipedia（日文）：MiG-31 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
+    "The War Zone：基輔遭遇最複雜的一次齊射",
+    "Wikipedia（俄文）：МиГ-31",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-31",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-31",
+    "Wikipedia（日文）：MiG-31 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": 1200,
+   "text": "950–1,200",
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": 800,
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": "沒有專門設計；著陸用 2 具減速傘",
+   "src": "WRU"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": "可；座艙前有可收放受油管",
+   "src": "WDE"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": "機身兩側矩形進氣口，可調節進氣量",
+   "src": "WRU"
   },
   "hobs": {
    "value": null,
@@ -219,11 +200,8 @@
    ]
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan MiG-31",
-    "The War Zone：基輔遭遇最複雜的一次齊射"
-   ]
+   "value": 0.85,
+   "src": "A"
   },
   "g_limit": {
    "value": 5,
@@ -299,6 +277,16 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：МиГ-31",
    "url": "https://ru.wikipedia.org/wiki/МиГ-31"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mikojan-Gurewitsch MiG-31",
+   "url": "https://de.wikipedia.org/wiki/Mikojan-Gurewitsch_MiG-31"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Mikoyan-Gourevitch MiG-31",
+   "url": "https://fr.wikipedia.org/wiki/Mikoyan-Gourevitch_MiG-31"
   }
  },
  "equip": {

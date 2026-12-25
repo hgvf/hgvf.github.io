@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "e-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "aew",
@@ -23,6 +23,34 @@
   "SG",
   "MX"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "coast"
+  ],
+  "IL": [
+   "air"
+  ],
+  "TW": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "FR": [
+   "navy"
+  ],
+  "SG": [
+   "air"
+  ],
+  "MX": [
+   "navy"
+  ]
+ },
  "summary": "背著大圓盤雷達的艦載預警機，能從空中指揮攔截。台灣的 E-2K 就是這一型；1982 年以色列用它帶戰鬥機打出懸殊比數。",
  "specs": {
   "first_flight": {
@@ -30,22 +58,17 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 648,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 320,
+   "note": "並可在該處巡邏 3–4 小時",
+   "src": "WRU"
   },
   "ferry_range_km": {
    "value": 2708,
@@ -56,11 +79,8 @@
    "src": "A"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 12.8,
+   "src": "WRU"
   },
   "empty_kg": {
    "value": 18235,
@@ -71,18 +91,10 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "預警機，不掛武器"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "預警機，不掛武器"
   },
   "length_air_m": {
    "value": 17.6,
@@ -106,22 +118,14 @@
    "src": "A"
   },
   "thrust": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "渦輪螺旋槳機，以馬力計"
   },
   "radar": {
    "value": "APS-125，後改 APS-139 等，旋轉雷達罩直徑 7.3 m",
    "src": "A"
   },
   "armament": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "預警機，沒有武裝"
   },
   "built_count": {
    "value": 313,
@@ -129,11 +133,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "8,000 萬美元；E-2D 1.76 億美元（2011 財年）",
+   "src": "WZH"
   },
   "engine_maker": {
    "value": "美國 Allison（後勞斯萊斯）",
@@ -143,75 +144,47 @@
    "value": "前座兩名飛行員，後艙三名任務人員",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
   "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "預警機，不掛武器"
   },
   "flares": {
    "value": null,
    "searched": [
     "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（中文）：E-2空中預警機",
+    "Wikipedia（日文）：E-2 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（中文）：E-2空中預警機",
+    "Wikipedia（日文）：E-2 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 610,
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 439,
+   "src": "WRU"
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（中文）：E-2空中預警機",
+    "Wikipedia（日文）：E-2 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman E-2 Hawkeye",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "E-2D 後期型才有",
+   "src": "A"
   },
   "mission_sensors": {
    "value": "旋轉雷達罩內的長程雷達與敵我識別",
@@ -319,6 +292,16 @@
    "type": "維基",
    "title": "Wikipedia：Operation Mole Cricket 19",
    "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Grumman E-2 Hawkeye",
+   "url": "https://ru.wikipedia.org/wiki/Grumman_E-2_Hawkeye"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：E-2空中預警機",
+   "url": "https://zh.wikipedia.org/wiki/E-2空中預警機"
   }
  },
  "equip": {

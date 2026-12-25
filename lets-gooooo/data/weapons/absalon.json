@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "absalon",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -16,6 +16,11 @@
  "countries": [
   "DK"
  ],
+ "branches": {
+  "DK": [
+   "navy"
+  ]
+ },
  "summary": "丹麥的多用途艦，有可載車輛與人員的彈性甲板；原屬支援艦，後改列巡防艦。",
  "specs": {
   "displacement_std_t": {
@@ -49,11 +54,8 @@
    "text": "15 節"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Absalon-class frigate",
-    "中文維基百科：阿布薩隆級巡防艦"
-   ]
+   "value": 28,
+   "src": "WRU"
   },
   "crew": {
    "value": 100,
@@ -173,6 +175,11 @@
    "type": "維基",
    "title": "Wikipedia：Absalon-class frigate",
    "url": "https://en.wikipedia.org/wiki/Absalon-class_frigate"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Корабли управления и поддержки типа «Абсалон»",
+   "url": "https://ru.wikipedia.org/wiki/Корабли_управления_и_поддержки_типа_«Абсалон»"
   }
  },
  "ships": [

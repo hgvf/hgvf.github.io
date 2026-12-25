@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "iai-scout",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "recon",
@@ -11,21 +11,26 @@
   "zh": "IAI 偵察兵無人機",
   "en": "IAI Scout (Zahavan)"
  },
- "year": null,
+ "year": 1981,
  "maker": "以色列航太工業（IAI）",
  "countries": [
   "IL",
   "SG"
  ],
+ "branches": {
+  "IL": [
+   "army",
+   "air"
+  ],
+  "SG": [
+   "army"
+  ]
+ },
  "summary": "雙尾桁、推進式螺旋槳的小型偵察無人機，用鏡頭把畫面即時傳回來。1982 年在貝卡谷地盯著防空飛彈陣地。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：IAI Scout",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：Tadiran Mastiff"
-   ]
+   "value": 100,
+   "src": "WRU"
   },
   "endurance_h": {
    "value": 7.5,
@@ -56,12 +61,7 @@
    "src": "A"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：IAI Scout",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：Tadiran Mastiff"
-   ]
+   "na": "偵察無人機，不帶彈頭"
   },
   "guidance": {
    "value": null,
@@ -88,7 +88,8 @@
    "searched": [
     "Wikipedia：IAI Scout",
     "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：Tadiran Mastiff"
+    "Wikipedia：Tadiran Mastiff",
+    "Wikipedia（日文）：スカウト (航空機・イスラエル)"
    ]
   },
   "engine_maker": {
@@ -96,7 +97,8 @@
    "searched": [
     "Wikipedia：IAI Scout",
     "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：Tadiran Mastiff"
+    "Wikipedia：Tadiran Mastiff",
+    "Wikipedia（日文）：スカウト (航空機・イスラエル)"
    ]
   },
   "datalink": {
@@ -108,14 +110,6 @@
    ]
   },
   "autonomy": {
-   "value": null,
-   "searched": [
-    "Wikipedia：IAI Scout",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：Tadiran Mastiff"
-   ]
-  },
-  "compat_weapons": {
    "value": null,
    "searched": [
     "Wikipedia：IAI Scout",
@@ -186,6 +180,16 @@
    "type": "維基",
    "title": "Wikipedia：Tadiran Mastiff",
    "url": "https://en.wikipedia.org/wiki/Tadiran_Mastiff"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：IAI Scout",
+   "url": "https://ru.wikipedia.org/wiki/IAI_Scout"
+  },
+  "S": {
+   "type": "新聞稿",
+   "title": "sUAS News：以色列空軍無人機作戰 40 年",
+   "url": "https://www.suasnews.com/2011/10/the-israeli-air-force-marks-40-years-of-uav-operational-use/"
   }
  },
  "todo": [

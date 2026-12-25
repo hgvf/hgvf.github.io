@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pt-76",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "light-tank",
@@ -23,6 +23,33 @@
   "KP",
   "PK"
  ],
+ "branches": {
+  "SU": [
+   "army"
+  ],
+  "RU": [
+   "army",
+   "marines"
+  ],
+  "VN": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "ID": [
+   "marines"
+  ],
+  "KP": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ]
+ },
  "summary": "能自己游過河的輕戰車，用噴水推進，代價是裝甲薄到擋不住重機槍。北越 1968 年在朗維第一次把它開上南越戰場。",
  "specs": {
   "weight_t": {
@@ -73,12 +100,8 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "V-6 柴油機（BZTM 等廠生產）",
+   "src": "WRU"
   },
   "main_gun": {
    "value": "D-56T 76.2 mm 線膛砲，40 發",
@@ -93,80 +116,32 @@
    "src": "A"
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "原型沒有；印尼升級案才裝新射控系統",
+   "src": "A"
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "早期沒有；PT-76B 起火砲有穩定器",
+   "src": "A"
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "均質鋼，很薄",
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
-  },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "輕裝甲車體，沒有反應裝甲"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "原始設計早於干擾式防護系統"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "兩棲車，直接浮在水上渡河"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "爬坡 38°、直牆 1.1 m、壕溝 2.8 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 12000,
@@ -178,7 +153,9 @@
    "searched": [
     "Wikipedia：PT-76",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：ПТ-76",
+    "Wikipedia（中文）：PT-76兩棲坦克"
    ]
   },
   "caliber_mm_main": {
@@ -188,14 +165,6 @@
   "gun_type": {
    "value": "線膛砲",
    "src": "A"
-  },
-  "main_round": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PT-76",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
   },
   "loader": {
    "value": "人工裝填",

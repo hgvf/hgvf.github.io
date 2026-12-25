@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-22",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
  "summary": "第一款服役的第五代匿蹤戰機，不開後燃器就能超音速巡航，禁止外銷。它在哈沙姆之戰擋在俄國戰機前面，在 2025 年伊朗行動中替 B-2 開路。",
  "generation": {
   "value": 5,
@@ -27,20 +32,13 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 2410,
+   "note": "Mach 2.25",
+   "src": "WRU"
   },
   "combat_radius_km": {
    "value": 852,
@@ -59,7 +57,8 @@
    "searched": [
     "Wikipedia：Lockheed Martin F-22 Raptor",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
+    "Wikipedia：Battle of Khasham",
+    "Wikipedia（日文）：F-22 (航空機)"
    ]
   },
   "empty_kg": {
@@ -71,12 +70,9 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 10370,
+   "note": "最大；一般掛載 1,116 kg",
+   "src": "WRU"
   },
   "hardpoints": {
    "value": "內彈艙 8 處，翼下 4 處",
@@ -120,12 +116,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "1.462 億美元（不含研發）；3.795 億美元（含研發）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "美國 Pratt & Whitney",
@@ -156,56 +148,38 @@
    "src": "A"
   },
   "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "有；由內部投放",
+   "src": "A"
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 450,
+   "text": "250–450",
+   "src": "WRU"
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed Martin F-22 Raptor",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
+    "Wikipedia：Battle of Khasham",
+    "Wikipedia（日文）：F-22 (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "原有短場起降需求，後來放寬並取消反推力裝置",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "可空中加油",
+   "src": "WRU"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "固定式，不可調",
+   "src": "WFR"
   },
   "hobs": {
    "value": null,
@@ -216,20 +190,13 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "Scorpion 頭盔顯示器",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-22 Raptor",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 1.08,
+   "note": "一般掛載、半油 1.25",
+   "src": "A"
   },
   "g_limit": {
    "value": 9,
@@ -311,6 +278,16 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khasham",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Lockheed Martin F-22 Raptor",
+   "url": "https://ru.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lockheed Martin F-22 Raptor",
+   "url": "https://fr.wikipedia.org/wiki/Lockheed_Martin_F-22_Raptor"
   }
  },
  "equip": {

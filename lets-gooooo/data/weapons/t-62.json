@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "t-62",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -24,6 +24,35 @@
   "CU",
   "IR"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "CU": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ]
+ },
  "summary": "世界第一種裝滑膛砲的量產戰車，115 mm 砲專門用來打西方的新戰車。1973 年敘利亞的 T-62 在戈蘭高地損失慘重。",
  "specs": {
   "weight_t": {
@@ -70,11 +99,8 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "車里雅賓斯克拖拉機廠 V-55V",
+   "src": "WRU"
   },
   "main_gun": {
    "value": "U-5TS（2A20）115 mm 滑膛砲",
@@ -88,29 +114,17 @@
    "value": null,
    "searched": [
     "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
+    "Wikipedia：Valley of Tears",
+    "Wikipedia（俄文）：Т-62"
    ]
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "後期改良型換新射控系統",
+   "src": "WRU"
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "有；Meteor 雙向穩定器，可行進間瞄準射擊",
+   "src": "A"
   },
   "bms": {
    "value": "基本型沒有",
@@ -121,36 +135,25 @@
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "T-62MV 起加裝 Kontakt-1（1985 年）",
+   "src": "A"
   },
   "aps": {
    "value": "基本型沒有",
    "src": "A"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "熱煙幕裝置；T-62M 加裝 902B Tucha 煙幕彈",
+   "src": "WRU"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": 1.4,
+   "note": "裝潛渡裝備 5 m",
+   "src": "WRU"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "爬坡 32°、直牆 0.8 m、壕溝 2.85 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 22700,
@@ -177,18 +180,13 @@
    "src": "A"
   },
   "armor_ke_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": 214,
+   "text": "214–242",
+   "note": "砲塔正面的實際厚度；1972 年後 242 mm",
+   "src": "A"
   },
   "armor_ce_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-62",
-    "Wikipedia：Valley of Tears"
-   ]
+   "na": "均質鋼裝甲，沒有複合層，抗破甲能力等於鋼板厚度"
   }
  },
  "facts": [],

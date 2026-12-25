@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tadiran-mastiff",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "recon",
@@ -16,6 +16,11 @@
  "countries": [
   "IL"
  ],
+ "branches": {
+  "IL": [
+   "army"
+  ]
+ },
  "summary": "常被稱為第一種現代戰場偵察無人機：有資料鏈、能即時傳高解析畫面。貝卡谷地之戰先由它引誘敵方雷達開機。",
  "specs": {
   "range": {
@@ -55,12 +60,7 @@
    "src": "A"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tadiran Mastiff",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：IAI Scout"
-   ]
+   "na": "偵察無人機，不帶彈頭"
   },
   "guidance": {
    "value": null,
@@ -87,36 +87,21 @@
    "searched": [
     "Wikipedia：Tadiran Mastiff",
     "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：IAI Scout"
+    "Wikipedia：IAI Scout",
+    "Wikipedia（日文）：マスティフ (航空機)"
    ]
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tadiran Mastiff",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：IAI Scout"
-   ]
+   "value": "Kolbo MK-1A 二缸活塞引擎",
+   "src": "WJA"
   },
   "datalink": {
    "value": "即時影像與資料鏈",
    "src": "A"
   },
   "autonomy": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tadiran Mastiff",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：IAI Scout"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tadiran Mastiff",
-    "Wikipedia：Operation Mole Cricket 19",
-    "Wikipedia：IAI Scout"
-   ]
+   "value": "地面人員遙控",
+   "src": "A"
   }
  },
  "facts": [],
@@ -180,6 +165,11 @@
    "type": "維基",
    "title": "Wikipedia：IAI Scout",
    "url": "https://en.wikipedia.org/wiki/IAI_Scout"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：マスティフ (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/マスティフ_(航空機)"
   }
  },
  "units_note": "以色列陸軍、新加坡空軍與美國海軍都用過，已除役。",

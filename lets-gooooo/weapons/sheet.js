@@ -1,24 +1,33 @@
 // sheet.js — the full record under the picture: grouped 規格表 (every required field, sourced, not
 // found, or still missing) and the ship-by-ship 逐艦名冊. Reads the raw records, not the compact tables.
-import { weaponFields } from '../js/validate.js';
+import { weaponFields, carried } from '../js/validate.js';
 import { typeLabel } from '../js/classify.js';
 
 const COLS = [['pennant', '舷號'], ['fleet', '所屬部隊'], ['homeport', '母港'], ['commissioned', '服役'], ['decommissioned', '除役'], ['note', '結局與備註'], ['batch', '批次'], ['builder', '建造'], ['ordered', '下訂'], ['laid_down', '動工'], ['launched', '下水']];
-const TONE = { active: 'ok', trials: 'wip', building: 'wip', ordered: 'wip', planned: 'wip', reserve: 'old', decommissioned: 'old', scrapped: 'old', target: 'old', cancelled: 'old', transferred: 'mv', museum: 'mv', sunk: 'hit', lost: 'hit' };
+const TONE = { active: 'ok', trials: 'wip', building: 'wip', ordered: 'wip', planned: 'wip', reserve: 'old', decommissioned: 'old', scrapped: 'old', target: 'old', cancelled: 'old', transferred: 'mv', museum: 'mv', sunk: 'hit', lost: 'hit', unknown: 'old' };
 
-export function createSheet(root, { map, spec, esc, tag, flag, country, mkHtml }) {
+export function createSheet(root, { map, spec, esc, tag, flag, country, mkHtml, slotsOf }) {
   let rec = null, cc = '', st = '';
   const n = v => typeof v === 'number' ? v.toLocaleString('en-US') : v;
   // a source key belongs to the record it is written in
   const src = (r, k) => tag(r.sources?.[k] ? `${r.id}:${k}` : 'Q');
 
   function cell(r, f) {
-    const c = r.specs?.[f.key];
+    const c = r.specs?.[f.key], by = c?.value == null ? carried(f, slotsOf(r.id)) : null;
+    if (by) return carry(by);
     if (!c) return `<dd class="no">待補</dd>`;
+    if (c.na) return `<dd class="na">不適用<small>${esc(c.na)}</small></dd>`;
     if (c.value == null) return `<dd class="no" title="${esc((c.searched || []).join('、'))}">查不到<small>已查 ${(c.searched || []).length} 處</small></dd>`;
     const u = f.unit ? ` ${f.unit}` : '', main = f.type === 'number' ? n(c.value) + u : c.value;
     const more = [f.type === 'number' ? c.text : '', c.note].filter(Boolean).join('；');
     return `<dd>${esc(main)}${src(r, c.src)}${more ? `<small>${esc(more)}</small>` : ''}</dd>`;
+  }
+  /** Answered by the 搭載 slots: each item opens its page, one source dot per source. */
+  function carry(by) {
+    if (by.none) return `<dd>${esc(by.none)}${tag(by.src)}</dd>`;
+    const L = by.items.slice(0, 6), g = [];
+    for (const x of L) (g.find(y => y[0] === x.src) || (g.push([x.src, []]), g[g.length - 1]))[1].push(x);
+    return `<dd>${g.map(([s, xs]) => xs.map(x => (x.id ? `<button class="mkl" data-e="${x.id}">${esc(x.name)}</button>` : esc(x.name)) + (x.note ? `<small class="in">（${esc(x.note)}）</small>` : '')).join('、') + tag(s)).join('、')}${by.items.length > L.length ? `<small>另有 ${by.items.length - L.length} 項，見右側「搭載元件與彈藥」</small>` : ''}</dd>`;
   }
   function specs(r) {
     const need = weaponFields(spec, r.category, r.single, r.role), by = Object.fromEntries(need.map(f => [f.key, f]));

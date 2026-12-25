@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "erieye",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "aew",
@@ -17,6 +17,14 @@
   "PK",
   "SA"
  ],
+ "branches": {
+  "PK": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ]
+ },
  "summary": "機背上一條長板狀雷達，向左右兩側各看 150 度。2025 年印巴衝突中巴基斯坦全程使用；印度飛彈擊中博拉里基地機庫，傷到一架，印度稱擊毀、巴方稱已修復。",
  "specs": {
   "first_flight": {
@@ -28,12 +36,8 @@
    ]
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "仍在服役（希臘等國）",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 685,
@@ -41,12 +45,7 @@
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "預警機，以滯空時間衡量"
   },
   "ferry_range_km": {
    "value": 2869,
@@ -70,20 +69,10 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "預警機，不掛武器"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "預警機，不掛武器"
   },
   "length_air_m": {
    "value": 27.28,
@@ -118,27 +107,21 @@
    "src": "A"
   },
   "armament": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "預警機，沒有武裝"
   },
   "built_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 12,
+   "note": "Saab 2000；另有 Saab 340 型 6 架、ERJ-145 型 10 架",
+   "src": "A"
   },
   "unit_cost": {
    "value": null,
    "searched": [
     "Wikipedia：Erieye",
     "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：愛立眼雷達系統",
+    "Wikipedia（日文）：エリアイ (レーダー)"
    ]
   },
   "engine_maker": {
@@ -153,60 +136,17 @@
     "Wikipedia：2025 India–Pakistan conflict"
    ]
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Erieye",
-    "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "預警機，不掛武器"
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Erieye",
     "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：愛立眼雷達系統",
+    "Wikipedia（日文）：エリアイ (レーダー)"
    ]
   },
   "landing_m": {
@@ -214,7 +154,9 @@
    "searched": [
     "Wikipedia：Erieye",
     "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：愛立眼雷達系統",
+    "Wikipedia（日文）：エリアイ (レーダー)"
    ]
   },
   "stol": {
@@ -222,7 +164,9 @@
    "searched": [
     "Wikipedia：Erieye",
     "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：愛立眼雷達系統",
+    "Wikipedia（日文）：エリアイ (レーダー)"
    ]
   },
   "refuel": {
@@ -230,7 +174,9 @@
    "searched": [
     "Wikipedia：Erieye",
     "Wikipedia：Saab 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：愛立眼雷達系統",
+    "Wikipedia（日文）：エリアイ (レーダー)"
    ]
   },
   "mission_sensors": {

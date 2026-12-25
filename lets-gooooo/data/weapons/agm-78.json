@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "agm-78",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "arm",
@@ -17,6 +17,16 @@
   "US",
   "IL"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "IL": [
+   "air"
+  ]
+ },
  "summary": "拿標準一型防空飛彈改成的大型反輻射飛彈，射程與彈頭都比百舌鳥大很多。",
  "specs": {
   "range": {
@@ -55,7 +65,9 @@
    "value": null,
    "searched": [
     "Wikipedia：AGM-78 Standard ARM",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（中文）：AGM-78标准反辐射导弹",
+    "Wikipedia（日文）：AGM-78 (ミサイル)"
    ]
   },
   "propulsion": {
@@ -63,11 +75,7 @@
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-78 Standard ARM",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "飛行高度隨發射高度與距離改變，沒有固定巡航高度"
   },
   "launch_platforms": {
    "value": "A-6B／E、F-105G、F-4",
@@ -77,15 +85,13 @@
    "value": null,
    "searched": [
     "Wikipedia：AGM-78 Standard ARM",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（中文）：AGM-78标准反辐射导弹",
+    "Wikipedia（日文）：AGM-78 (ミサイル)"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-78 Standard ARM",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "na": "被動雷達導引，發射後只靠自己的尋標器"
   }
  },
  "facts": [],

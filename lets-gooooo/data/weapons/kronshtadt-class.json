@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "kronshtadt-class",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -23,6 +23,32 @@
   "AL",
   "CU"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "RO": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "AL": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯戰後大量生產的木馬級近海獵潛艇，中國用蘇聯散件組裝，再自己造了 14 艘。西沙海戰的 271、274 號就是它，用 85 mm 砲貼近打大船。",
  "specs": {
   "displacement_std_t": {
@@ -58,12 +84,8 @@
    "src": "A"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "value": 10,
+   "src": "WRU"
   },
   "crew": {
    "value": 54,
@@ -71,12 +93,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "柴油機 ×3，三軸",
@@ -95,7 +113,11 @@
    "searched": [
     "Wikipedia：Kronshtadt-class submarine chaser",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（俄文）：Малые противолодочные корабли проекта 122-А",
+    "Wikipedia（德文）：Projekt 122bis",
+    "Wikipedia（法文）：Classe Kronshtadt",
+    "Wikipedia（中文）：6604型反潜护卫艇"
    ]
   },
   "sonar_suite": {
@@ -107,20 +129,16 @@
    "searched": [
     "Wikipedia：Kronshtadt-class submarine chaser",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（俄文）：Малые противолодочные корабли проекта 122-А",
+    "Wikipedia（德文）：Projekt 122bis",
+    "Wikipedia（法文）：Classe Kronshtadt",
+    "Wikipedia（中文）：6604型反潜护卫艇"
    ]
   },
   "armament": {
    "value": "85 mm 砲 ×1、37 mm 砲 ×2、12.7 mm 機槍 ×6、深水炸彈與反潛火箭",
    "src": "A"
-  },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
   },
   "built_count": {
    "value": 227,
@@ -132,40 +150,21 @@
    "searched": [
     "Wikipedia：Kronshtadt-class submarine chaser",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（俄文）：Малые противолодочные корабли проекта 122-А",
+    "Wikipedia（德文）：Projekt 122bis",
+    "Wikipedia（法文）：Classe Kronshtadt",
+    "Wikipedia（中文）：6604型反潜护卫艇"
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kronshtadt-class submarine chaser",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],
@@ -210,7 +209,7 @@
    "src": "B"
   }
  ],
- "ships_note": "參加西沙海戰的是 271（錦州，指揮艇）與 274（瀘州，預備指揮艇，中彈十餘發）；全級未逐艘列出。",
+ "ships_note": "全級 270 艘以上，列西沙海戰參戰艇與各國艇隊，不是逐艦名冊。",
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "6604",
@@ -233,6 +232,11 @@
    "type": "維基",
    "title": "Wikipedia：Battle of the Paracel Islands",
    "url": "https://en.wikipedia.org/wiki/Battle_of_the_Paracel_Islands"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Малые противолодочные корабли проекта 122-А",
+   "url": "https://ru.wikipedia.org/wiki/Малые_противолодочные_корабли_проекта_122-А"
   }
  },
  "equip": {
@@ -352,5 +356,108 @@
     "src": "A"
    }
   ]
- }
+ },
+ "ships": [
+  {
+   "name": "Soviet Navy Project 122bis",
+   "zh": "蘇聯",
+   "pennant": "",
+   "country": "RU",
+   "builder": "綠多利斯克、列寧格勒、共青城船廠",
+   "status": "decommissioned",
+   "note": "1946–1955 年下水；多數 1958–1970 年除役，少數作訓練用到 1990 年代",
+   "src": "A"
+  },
+  {
+   "name": "Jinzhou",
+   "zh": "錦州",
+   "pennant": "271",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "1974 年西沙海戰指揮艇",
+   "src": "C"
+  },
+  {
+   "name": "Luzhou",
+   "zh": "瀘州",
+   "pennant": "274",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "1974 年西沙海戰重創後自力返航",
+   "src": "C"
+  },
+  {
+   "name": "People's Liberation Army Navy Type 04 / 6604",
+   "zh": "中國其餘各艇",
+   "pennant": "",
+   "country": "CN",
+   "builder": "蘇聯（6 艘現貨、6 艘分段）、中國（14 艘）",
+   "status": "reserve",
+   "note": "1955 年起接收；列入預備役，供民兵訓練",
+   "src": "A"
+  },
+  {
+   "name": "Indonesian Navy",
+   "zh": "印尼",
+   "pennant": "",
+   "country": "ID",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "1958 年 4 艘、1963 年 6 艘",
+   "src": "A"
+  },
+  {
+   "name": "Polish Navy",
+   "zh": "波蘭",
+   "pennant": "",
+   "country": "PL",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "1955、1957 年各 4 艘",
+   "src": "A"
+  },
+  {
+   "name": "Cuban Navy",
+   "zh": "古巴",
+   "pennant": "",
+   "country": "CU",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "1962 年 6 艘",
+   "src": "A"
+  },
+  {
+   "name": "Albanian Navy",
+   "zh": "阿爾巴尼亞",
+   "pennant": "",
+   "country": "AL",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "1958 年 4 艘（2 艘 1960 年歸還）、1960 年 2 艘",
+   "src": "A"
+  },
+  {
+   "name": "Romanian Navy",
+   "zh": "羅馬尼亞",
+   "pennant": "V1–V3",
+   "country": "RO",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "1956 年 3 艘",
+   "src": "A"
+  },
+  {
+   "name": "Bulgarian Navy",
+   "zh": "保加利亞",
+   "pennant": "94、95",
+   "country": "BG",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "1957 年 2 艘",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

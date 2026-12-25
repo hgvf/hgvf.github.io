@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "jf-17",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -19,6 +19,20 @@
   "NG",
   "AZ"
  ],
+ "branches": {
+  "PK": [
+   "air"
+  ],
+  "MM": [
+   "air"
+  ],
+  "NG": [
+   "air"
+  ],
+  "AZ": [
+   "air"
+  ]
+ },
  "summary": "中巴合作的單引擎輕型戰機，價格約為同級西方機的一半，是巴基斯坦空軍的主力。2025 年 5 月 7 日夜裡也一同升空。",
  "generation": {
   "value": 4,
@@ -30,11 +44,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1910,
@@ -121,86 +132,33 @@
    "value": "單座（B 型雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "compat_weapons": {
    "value": "PL-15E（Block 3）、SD-10、PL-5",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 609,
+   "src": "WZH"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 823,
+   "src": "WZH"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可；支援短場起降",
+   "src": "WZH"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可；裝受油管",
+   "src": "WZH"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "有；開後燃 84.4 kN",
+   "src": "WRU"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "無邊界層隔板的超音速進氣道（DSI）",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -210,18 +168,13 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "Block III 起有頭盔顯示器",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：CAC/PAC JF-17 Thunder",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 1.07,
+   "note": "RD-93 發動機",
+   "src": "A"
   },
   "g_limit": {
    "value": 8,
@@ -306,6 +259,16 @@
    "type": "維基",
    "title": "Wikipedia：H-4 SOW",
    "url": "https://en.wikipedia.org/wiki/H-4_SOW"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：梟龍戰機",
+   "url": "https://zh.wikipedia.org/wiki/梟龍戰機"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Chengdu FC-1 Xiaolong",
+   "url": "https://ru.wikipedia.org/wiki/Chengdu_FC-1_Xiaolong"
   }
  },
  "equip": {

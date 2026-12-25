@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ak-176",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-medium",
@@ -21,6 +21,26 @@
   "BG",
   "UA"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯小型艦艇的標準 76 mm 全自動砲，射速可達每分鐘 120 發。",
  "specs": {
   "caliber_mm": {
@@ -28,11 +48,8 @@
    "src": "A"
   },
   "barrel_calibers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AK-176",
-    "Wikipedia：Tarantul-class corvette"
-   ]
+   "value": 60,
+   "src": "WJA"
   },
   "range_gun": {
    "value": 10,
@@ -45,11 +62,8 @@
    "src": "A"
   },
   "muzzle_velocity_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AK-176",
-    "Wikipedia：Tarantul-class corvette"
-   ]
+   "value": 980,
+   "src": "A"
   },
   "shell_kg": {
    "value": 12.4,
@@ -57,11 +71,8 @@
    "note": "整發彈重"
   },
   "elevation_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AK-176",
-    "Wikipedia：Tarantul-class corvette"
-   ]
+   "value": "−15° 至 +85°",
+   "src": "A"
   },
   "ready_rounds": {
    "value": 152,
@@ -72,11 +83,9 @@
    "src": "A"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AK-176",
-    "Wikipedia：Tarantul-class corvette"
-   ]
+   "value": 2,
+   "note": "手動操作時 4 人",
+   "src": "A"
   },
   "fire_control": {
    "value": "MR-123 Vympel 雷達（1241 型）",
@@ -142,6 +151,11 @@
    "type": "維基",
    "title": "Wikipedia：Project 22160 patrol ship",
    "url": "https://en.wikipedia.org/wiki/Project_22160_patrol_ship"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AK-176 (両用砲)",
+   "url": "https://ja.wikipedia.org/wiki/AK-176_(両用砲)"
   }
  },
  "equip": {

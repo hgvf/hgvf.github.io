@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-117",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
  "summary": "第一種實戰部署的匿蹤飛機。機身由許多平面拼成，把雷達波往別的方向反射。1991 年負責轟炸巴格達重點目標，1999 年一架在塞爾維亞被 S-125 擊落。",
  "specs": {
   "first_flight": {
@@ -31,12 +36,8 @@
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": 860,
+   "src": "WRU"
   },
   "ferry_range_km": {
    "value": 1722,
@@ -48,12 +49,9 @@
    "src": "A"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": 14.3,
+   "note": "每分鐘 2,820 呎",
+   "src": "A"
   },
   "empty_kg": {
    "value": 13381,
@@ -110,12 +108,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": "4,260 萬美元（生產成本）；1.112 億美元（含研發）",
+   "src": "WFR"
   },
   "engine_maker": {
    "value": "通用電氣",
@@ -137,14 +131,6 @@
     "Wikipedia：1999 F-117A shootdown"
    ]
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
-  },
   "compat_weapons": {
    "value": "GBU-10、GBU-12、GBU-27",
    "src": "A"
@@ -154,7 +140,8 @@
    "searched": [
     "Wikipedia：Lockheed F-117 Nighthawk",
     "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：F-117 (航空機)"
    ]
   },
   "chaff": {
@@ -162,7 +149,8 @@
    "searched": [
     "Wikipedia：Lockheed F-117 Nighthawk",
     "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：F-117 (航空機)"
    ]
   },
   "takeoff_m": {
@@ -170,7 +158,8 @@
    "searched": [
     "Wikipedia：Lockheed F-117 Nighthawk",
     "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：F-117 (航空機)"
    ]
   },
   "landing_m": {
@@ -178,7 +167,8 @@
    "searched": [
     "Wikipedia：Lockheed F-117 Nighthawk",
     "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：F-117 (航空機)"
    ]
   },
   "stol": {
@@ -186,36 +176,24 @@
    "searched": [
     "Wikipedia：Lockheed F-117 Nighthawk",
     "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：F-117 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": "可空中加油",
+   "src": "A"
   },
   "afterburner": {
    "value": "無",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": "機身兩側、機翼上方；用金屬格柵擋住雷達波",
+   "src": "A"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "na": "只掛炸彈，沒有空對空武裝"
   },
   "helmet": {
    "value": null,
@@ -230,12 +208,8 @@
    "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-117 Nighthawk",
-    "中文維基百科：F-117夜鷹攻擊機",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": 6,
+   "src": "WRU"
   },
   "stealth": {
    "value": "多平面外形，雷達截面約 0.001 m²",
@@ -358,6 +332,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：Lockheed F-117 Nighthawk",
    "url": "https://ru.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lockheed F-117 Nighthawk",
+   "url": "https://fr.wikipedia.org/wiki/Lockheed_F-117_Nighthawk"
   }
  },
  "equip": {

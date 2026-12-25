@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "blackwood-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -17,6 +17,14 @@
   "GB",
   "IN"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
  "summary": "英國為了便宜大量造反潛艦而設計的二級巡防艦，全艦重心都放在兩座 Limbo 反潛迫砲。1971 年印度的庫克里號反被潛艦擊沉。",
  "specs": {
   "displacement_std_t": {
@@ -54,7 +62,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
+    "Wikipedia：INS Khukri (F149)",
+    "Wikipedia（日文）：14型フリゲート"
    ]
   },
   "crew": {
@@ -62,11 +71,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "蒸汽渦輪 ×1，單軸；艾克斯茅斯號 1966 年改燃氣渦輪",
@@ -80,13 +86,6 @@
    "value": "974 型導航雷達",
    "src": "A"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
-  },
   "sonar_suite": {
    "value": "174 型搜索、162 型目標識別、170 型瞄準聲納",
    "src": "A"
@@ -95,19 +94,13 @@
    "value": null,
    "searched": [
     "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
+    "Wikipedia：INS Khukri (F149)",
+    "Wikipedia（日文）：14型フリゲート"
    ]
   },
   "armament": {
    "value": "Limbo Mk 10 反潛迫砲 ×2、40 mm 波佛斯 ×3、21 吋雙聯魚雷管 ×2（部分艦）",
    "src": "A"
-  },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
   },
   "built_count": {
    "value": 15,
@@ -117,33 +110,11 @@
    "value": "約 141–196 萬英鎊（1950 年代）",
    "src": "A"
   },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
-  },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Blackwood-class frigate",
-    "Wikipedia：INS Khukri (F149)"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],

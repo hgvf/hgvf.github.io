@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kc-10",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "tanker",
@@ -17,6 +17,14 @@
   "US",
   "NL"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ]
+ },
  "summary": "用 DC-10 客機改造的三引擎加油機，載油量比 KC-135 多得多。1986 年轟炸利比亞那夜，F-111 不能飛越法國，得靠 KC-10 與 KC-135 一路加油繞過直布羅陀。",
  "specs": {
   "first_flight": {
@@ -32,12 +40,7 @@
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "na": "加油機，以航程與可轉供油量衡量"
   },
   "ferry_range_km": {
    "value": 18507,
@@ -66,12 +69,7 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "na": "加油機，不掛武器"
   },
   "length_air_m": {
    "value": 55.35,
@@ -97,14 +95,6 @@
    "value": "每具 52,500 lbf",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
   "armament": {
    "value": "無",
    "src": "A"
@@ -115,32 +105,16 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "8,840 萬美元",
+   "src": "WFR"
   },
   "engine_maker": {
    "value": "美國 General Electric",
    "src": "A"
   },
   "seats": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "4 人：正駕駛、副駕駛、飛航工程師、加油桿操作員",
+   "src": "WDE"
   },
   "datalink": {
    "value": null,
@@ -155,23 +129,22 @@
    "searched": [
     "Wikipedia：McDonnell Douglas KC-10 Extender",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：KC-10加油机",
+    "Wikipedia（日文）：KC-10 (航空機)"
    ]
   },
   "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "na": "加油機，不掛武器"
   },
   "flares": {
    "value": null,
    "searched": [
     "Wikipedia：McDonnell Douglas KC-10 Extender",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：KC-10加油机",
+    "Wikipedia（日文）：KC-10 (航空機)"
    ]
   },
   "chaff": {
@@ -179,7 +152,9 @@
    "searched": [
     "Wikipedia：McDonnell Douglas KC-10 Extender",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：KC-10加油机",
+    "Wikipedia（日文）：KC-10 (航空機)"
    ]
   },
   "takeoff_m": {
@@ -187,7 +162,9 @@
    "searched": [
     "Wikipedia：McDonnell Douglas KC-10 Extender",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：KC-10加油机",
+    "Wikipedia（日文）：KC-10 (航空機)"
    ]
   },
   "landing_m": {
@@ -195,7 +172,9 @@
    "searched": [
     "Wikipedia：McDonnell Douglas KC-10 Extender",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：KC-10加油机",
+    "Wikipedia（日文）：KC-10 (航空機)"
    ]
   },
   "stol": {
@@ -203,16 +182,14 @@
    "searched": [
     "Wikipedia：McDonnell Douglas KC-10 Extender",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：KC-10加油机",
+    "Wikipedia（日文）：KC-10 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas KC-10 Extender",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "可；自己也能受油",
+   "src": "WDE"
   },
   "fuel_offload_kg": {
    "value": 165561,
@@ -292,6 +269,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：McDonnell Douglas KC-10",
+   "url": "https://de.wikipedia.org/wiki/McDonnell_Douglas_KC-10"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：McDonnell Douglas KC-10 Extender",
+   "url": "https://fr.wikipedia.org/wiki/McDonnell_Douglas_KC-10_Extender"
   }
  },
  "equip": {

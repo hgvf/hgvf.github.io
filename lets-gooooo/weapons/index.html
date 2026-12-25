@@ -17,7 +17,7 @@
 <div class="bar"><div class="barin glass">
  <div class="brand"><h1><a href="../index.html" aria-label="回 Let's gooooo 首頁">←</a> 軍武裝備速查</h1></div>
  <div class="seg" id="flights" role="group" aria-label="切換 Arleigh Burke 改型"></div>
- <div class="views" id="views" role="group" aria-label="切換檢視"><button data-view="cut" aria-pressed="true">拆解圖</button><button data-view="cat" aria-pressed="false">目錄</button></div>
+ <div class="views" id="views" role="group" aria-label="切換檢視"><button data-view="cut" aria-pressed="true">拆解圖</button><button data-view="cat" aria-pressed="false">目錄</button><button data-view="org" aria-pressed="false">國家與單位</button></div>
  <button class="kbtn" id="openPal" aria-label="搜尋"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>搜尋</span><kbd>Ctrl K</kbd></button>
  <button class="addb" id="add">＋ 新增武器</button>
 </div></div>
@@ -31,6 +31,7 @@
     <div class="cards" id="cards"></div>
     <div id="todo"></div>
    </section>
+   <section class="catalog glass" id="vOrg" aria-label="國家與單位" hidden></section>
    <div id="vCut">
     <div id="own" hidden></div>
     <div id="burke">
@@ -54,6 +55,7 @@
 
 <div class="ov" id="palOv"><div class="pal glass" role="dialog" aria-label="搜尋"><input id="q" placeholder="搜尋元件、彈藥、載台…（中英文、型號）" autocomplete="off" aria-label="搜尋"><div id="pres"></div></div></div>
 <div class="ov" id="vsOv"><div class="vsm" role="dialog" aria-label="同類完整比較"><div id="vsBody"></div></div></div>
+<div class="ov" id="rkOv"><div class="vsm rkm" role="dialog" aria-label="性能排名"><div id="rkBody"></div></div></div>
 <div class="ov" id="mkOv"><div class="vsm" role="dialog" aria-label="廠商武器列表"><div id="mkBody"></div></div></div>
 <div class="ov" id="simOv"><div class="vsm" role="dialog" aria-label="攔截模擬"><div id="simBody"></div></div></div>
 <div class="ov" id="cmpOv"><div class="cmpm glass" role="dialog" aria-label="並排比較"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h3 style="font-size:24px">並排比較</h3><button class="ib" id="cmpX" aria-label="關閉">✕</button></div><div id="cmpBody"></div></div></div>

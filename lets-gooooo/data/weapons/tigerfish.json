@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tigerfish",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -20,6 +20,23 @@
   "CL",
   "VE"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "VE": [
+   "navy"
+  ]
+ },
  "summary": "英國的線導聲響歸向魚雷，早期型可靠度很差，1982 年征服者號帶著它卻不敢用。",
  "specs": {
   "range": {
@@ -32,11 +49,10 @@
    "src": "A"
   },
   "depth_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tigerfish (torpedo)",
-    "Wikipedia：ARA General Belgrano"
-   ]
+   "value": 610,
+   "text": "約 610",
+   "note": "推估值",
+   "src": "WJA"
   },
   "weight_kg": {
    "value": 1550,
@@ -72,11 +88,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tigerfish (torpedo)",
-    "Wikipedia：ARA General Belgrano"
-   ]
+   "value": "84 萬美元（Mod 1，1987 年）",
+   "src": "WJA"
   }
  },
  "facts": [],

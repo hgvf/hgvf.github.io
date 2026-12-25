@@ -15,9 +15,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 1. 查 id 清單。已經有就沿用同一個 `id`，補齊原資料；不要另開一筆。
 2. 從最下方規格表選**一個** `category` 與 `role`，把共用欄位**加上該 `role` 多出來的欄位**列成清單，逐項去查（戰車有主動防禦與裝甲厚度，AIP 潛艦有燃料電池與充電方式）。
 3. 至少看兩個獨立來源。數字不同時採官方，另一個寫進 `facts`，例如 `["射程的另一說法","130 km（SIPRI）","s2"]`。
-4. 每項規格都要落在兩種狀態之一：
+4. 每項規格都要落在四種狀態之一：
    - 查到：`{"value":70,"src":"s1"}`。範圍或條件寫在 `text`：`{"value":50,"text":"50–70","src":"s1"}`，`value` 取保守值。
-   - 查不到：`{"value":null,"searched":["navy.mil fact file","NavWeaps"]}`，**至少 2 個實際查過的地方**。
+   - 查不到：`{"value":null,"searched":["navy.mil fact file","NavWeaps"]}`，**至少 2 個實際查過的地方**。英文條目沒有就看研製國語言的條目，常常寫得更細。
+   - 不適用：`{"na":"潛射型沒有起飛滑跑"}`。只用在分類、年代或設計本來就不會有這一項；理由要看得出為什麼，不能拿來代替「查不到」。
+   - 由搭載帶入：規格表註明「可由 `equip.…` 帶入」的欄位，`equip` 填了就不用再寫，頁面會自動顯示。留著空格反而會被擋。
 5. 換算成規格表的單位。原文是英制時在 `text` 保留原值。
 6. 檢查。有 repo：`node lets-gooooo/tools/lets.mjs validate 檔案.json`。沒有 repo：請使用者貼到網站按「檢查」。
 7. 交付 JSON，並列出仍是 `null` 的欄位。
@@ -79,6 +81,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `kind` 跟著分類（表內有寫）。`icon`：`missile torp gun ciws vls radar sonar ew engine ship tank heli jet`。
 - `kpi`：最重要的 3 格 `[標籤, 顯示值, 單位, 出處]`。
 - `countries`：使用國 ISO 兩碼，研製國放第一個。
+- `branches`：每個使用國是哪些單位在用，例如 `{"US":["navy","marines"],"IR":["irgc"]}`；「國家與單位」頁靠它分類。可用 `army navy air marines ad rocket irgc coast other`（`ad` 是獨立的防空軍、`rocket` 是火箭軍或戰略軍）。只寫來源看得出來的；整個不寫就依分類歸到最常見的軍種。
+- `year`：服役年。只查到大約年代時不要硬填，改用 `"year_text":{"text":"1950 年代","src":"s1"}`。
 - 沒有改型或實戰：陣列留空，另外填 `variants_note` 或 `combat_note` 說明。
 - `equip`：搭載元件與彈藥，每一格都要處理，寫法見下節。
 - 更新既有資料時，`revision` 要比原本新；原本出處是 `unverified` 的數字要重新查。
@@ -165,14 +169,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `diameter_cm` 彈徑：數字，cm
 - `wingspan_m` 翼展：數字，m
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `fuze` 引信：文字
-- `guidance` 導引：文字。分中段與末段寫
-- `propulsion` 動力：文字
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `fuze` 引信：文字（可由 `equip.fuze` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `flight_altitude_m` 飛行高度：數字，m。巡航高度；末段高度寫進 text
-- `launch_platforms` 發射平台：文字
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -195,14 +199,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `diameter_cm` 彈徑：數字，cm
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `guidance` 導引：文字。分中段與末段寫
-- `propulsion` 動力：文字
-- `launcher_type` 發射架：文字
-- `fire_control_radar` 射控雷達：文字
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
+- `launcher_type` 發射架：文字（可由 `equip.launcher` 帶入）
+- `fire_control_radar` 射控雷達：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
 - `reaction_time_s` 反應時間：數字，秒
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
-- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立
+- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立（可由 `equip.cms` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -218,20 +222,20 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 `role` 選一個：`shorad` 短程防空系統、`mrad` 中程防空系統、`lrad` 長程防空系統、`bmd` 反彈道飛彈系統
 
-- `compat_missiles` 使用飛彈：文字。能發射的每一種飛彈
+- `compat_missiles` 使用飛彈：文字。能發射的每一種飛彈（可由 `equip.missile` 帶入）
 - `range` 射程：數字，km。最大有效射程；有發射高度或彈種差異時寫進 text 與 note
 - `min_range_km` 最小射程：數字，km
 - `ceiling_m` 升限：數字，m
-- `launcher_vehicle` 發射車或發射井：文字。型號、每車幾枚
+- `launcher_vehicle` 發射車或發射井：文字。型號、每車幾枚（可由 `equip.launcher`、`equip.chassis` 帶入）
 - `missiles_per_launcher` 每車待射飛彈：數字，枚
 - `battery_layout` 營連編成：文字。一套有幾輛發射車、雷達、指揮車
-- `radar` 雷達：文字
-- `fire_control_radar` 射控雷達：文字
+- `radar` 雷達：文字（可由 `equip.radar`、`equip.radar_air`、`equip.radar_sfc` 帶入）
+- `fire_control_radar` 射控雷達：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
 - `engage_count` 同時接戰目標：數字，個
 - `tracks` 同時追蹤：文字
-- `c2` 指揮管制與網路：文字。指管系統、能否接入上層防空網
+- `c2` 指揮管制與網路：文字。指管系統、能否接入上層防空網（可由 `equip.c2` 帶入）
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 - `reaction_time_s` 反應時間：數字，秒
 - `emplace_min` 進入與撤出陣地：數字，分鐘。進入與撤出的時間不同就寫進 text
 - `mobility` 機動方式：文字。牽引、自走、空運、底盤型號
@@ -265,15 +269,15 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `diameter_cm` 彈徑：數字，cm
 - `wingspan_m` 翼展：數字，m
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `fuze` 引信：文字
-- `guidance` 導引：文字。分中段與末段寫
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `fuze` 引信：文字（可由 `equip.fuze` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
 - `off_boresight_deg` 離軸角：數字，度
-- `propulsion` 動力：文字
-- `launch_platforms` 發射平台：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
-- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明（可由 `equip.sensor`、`equip.mission` 帶入）
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -295,14 +299,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `diameter_cm` 彈徑：數字，cm
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `guidance` 導引：文字。分中段與末段寫
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
 - `accuracy_cep_m` 圓周誤差 CEP：數字，m
-- `propulsion` 動力：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `flight_altitude_m` 飛行高度：數字，m。巡航高度；末段高度寫進 text
-- `launch_platforms` 發射平台：文字
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -323,14 +327,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `diameter_cm` 彈徑：數字，cm
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `guidance` 導引：文字。分中段與末段寫
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
 - `accuracy_cep_m` 圓周誤差 CEP：數字，m
 - `apogee_km` 彈道頂點：數字，km
-- `propulsion` 動力：文字
-- `launch_platforms` 發射平台：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
-- `launcher_vehicle` 發射車或發射井：文字。型號、每車幾枚
+- `launcher_vehicle` 發射車或發射井：文字。型號、每車幾枚（可由 `equip.launcher`、`equip.chassis` 帶入）
 - `basing` 部署方式：文字。公路機動、鐵路、發射井、潛射、空射
 - `prep_time_min` 發射準備時間：數字，分鐘
 - `warhead_count` 彈頭數量：數字，枚。最多可攜；分導式寫進 text
@@ -357,11 +361,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `diameter_cm` 彈徑：數字，cm
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `fuze` 引信：文字
-- `guidance` 導引：文字。分中段與末段寫
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `fuze` 引信：文字（可由 `equip.fuze` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
 - `accuracy_cep_m` 圓周誤差 CEP：數字，m
-- `launch_platforms` 發射平台：文字
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 搭載（每一格都要填，寫法見「搭載」一節）：
@@ -383,11 +387,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `diameter_cm` 彈徑：數字，cm
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
 - `penetration_mm` 穿深：數字，mm
-- `guidance` 導引：文字。分中段與末段寫
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
 - `crew` 乘員：數字，人
-- `launch_platforms` 發射平台：文字
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 搭載（每一格都要填，寫法見「搭載」一節）：
@@ -413,7 +417,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `weight_kg` 全重：數字，kg
 - `crew` 乘員：數字，人
-- `sights` 瞄具與附件：文字
+- `sights` 瞄具與附件：文字（可由 `equip.sight` 帶入）
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
@@ -427,7 +431,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 `rocket` 火箭筒與無後座力砲另外要填：
 
 - `penetration_mm` 穿深：數字，mm
-- `warhead_type` 彈頭種類：文字
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
 
 ### `mine` 地雷、水雷與工兵裝備（kind: `munition`）
 
@@ -440,7 +444,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `lay_method` 佈設方式：文字
 - `countermeasure` 反制與掃除方式：文字
 - `treaty` 條約限制：文字。渥太華公約、集束彈藥公約
-- `launch_platforms` 發射平台：文字
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 搭載（每一格都要填，寫法見「搭載」一節）：
@@ -468,10 +472,10 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `diameter_cm` 彈徑：數字，cm
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `warhead_type` 彈頭種類：文字
-- `guidance` 導引：文字。分中段與末段寫
-- `propulsion` 動力：文字
-- `launch_platforms` 發射平台：文字
+- `warhead_type` 彈頭種類：文字（可由 `equip.warhead` 帶入）
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
+- `launch_platforms` 發射平台：文字（可由 `equip.platform`、`equip.launcher` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 搭載（每一格都要填，寫法見「搭載」一節）：
@@ -497,15 +501,15 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `length_m` 長度：數字，m
 - `wingspan_m` 翼展：數字，m
 - `warhead_kg` 彈頭：數字，kg。整個彈頭或裝藥量，note 註明是哪一種
-- `guidance` 導引：文字。分中段與末段寫
-- `propulsion` 動力：文字
-- `sensors` 感測器：文字
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
+- `sensors` 感測器：文字（可由 `equip.radar_air`、`equip.radar_sfc`、`equip.radar_fc`、`equip.radar`、`equip.sensor`、`equip.sonar` 帶入）
 - `launch_method` 發射與回收：文字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 - `engine_maker` 發動機廠牌：文字。公司正式名稱＋型號
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 - `autonomy` 自主與操控：文字。衛星或視距鏈路、自主程度、地面站
-- `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙
+- `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙（可由 `equip.aam`、`equip.strike`、`equip.atgm`、`equip.bomb`、`equip.torpedo`、`equip.asw`、`equip.payload` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -535,7 +539,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `ready_rounds` 待發彈藥：數字，發
 - `weight_t` 重量：數字，t
 - `crew` 乘員：數字，人
-- `fire_control` 射控：文字
+- `fire_control` 射控：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -554,12 +558,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `ext_range` 增程彈與射程：文字。底排、火箭增程、導引砲彈各自射程
 - `rate_of_fire` 射速：數字，發/分
 - `muzzle_velocity_ms` 初速：數字，m/s
-- `ammo_type` 彈種：文字
+- `ammo_type` 彈種：文字（可由 `equip.ammo` 帶入）
 - `elevation_deg` 仰角：文字
 - `loader` 裝填方式：文字。人工或自動裝彈機、每分鐘幾發
 - `ready_rounds` 待發彈藥：數字，發
 - `emplace_min` 進入與撤出陣地：數字，分鐘。進入與撤出的時間不同就寫進 text
-- `fire_control` 射控：文字
+- `fire_control` 射控：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
 - `mobility` 機動方式：文字。牽引、自走、空運、底盤型號
 - `weight_t` 重量：數字，t
 - `length_m` 長度：數字，m
@@ -589,7 +593,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `max_speed_kmh` 最大速度：數字，km/h
 - `road_range_km` 公路行程：數字，km
-- `compat_missiles` 使用飛彈：文字。能發射的每一種飛彈
+- `compat_missiles` 使用飛彈：文字。能發射的每一種飛彈（可由 `equip.missile` 帶入）
 
 還要附 `units` 部隊編制。
 
@@ -603,9 +607,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `muzzle_velocity_ms` 初速：數字，m/s
 - `ready_rounds` 待發彈藥：數字，發
 - `weight_kg` 全重：數字，kg
-- `guidance` 導引：文字。分中段與末段寫
+- `guidance` 導引：文字。分中段與末段寫（可由 `equip.seeker` 帶入）
 - `reaction_time_s` 反應時間：數字，秒
-- `ammo_type` 彈種：文字
+- `ammo_type` 彈種：文字（可由 `equip.ammo` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -677,11 +681,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `baselines` 軟體版本：文字。每一代多了什麼
 - `integrated_sensors` 整合的感測器：文字
 - `integrated_weapons` 整合的武器：文字
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 - `tracks` 同時追蹤：文字
 - `engage_count` 同時接戰目標：數字，個
 - `reaction_time_s` 反應時間：數字，秒
-- `users` 搭載平台：文字
+- `users` 搭載平台：文字（可由 `equip.platform` 帶入）
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
 搭載（每一格都要填，寫法見「搭載」一節）：
@@ -696,13 +700,13 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 `role` 選一個：`vls` 垂直發射系統、`canister` 固定式發射箱、`rail` 旋臂發射架
 
 - `cells` 管數：數字，管
-- `munitions` 可發射彈藥：文字
+- `munitions` 可發射彈藥：文字（可由 `equip.munition` 帶入）
 - `dimensions` 尺寸：文字
 - `weight_t` 重量：數字，t
 - `rate_of_fire_launch` 發射速率：文字
 - `role` 用途：文字
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
-- `users` 搭載平台：文字
+- `users` 搭載平台：文字（可由 `equip.platform` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -716,7 +720,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `diameter_cm` 彈徑：數字，cm
 - `cells` 管數：數字，管
-- `munitions` 可發射彈藥：文字
+- `munitions` 可發射彈藥：文字（可由 `equip.munition` 帶入）
 - `dimensions` 尺寸：文字
 - `weight_kg` 全重：數字，kg
 
@@ -736,7 +740,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `efficiency` 熱效率：文字
 - `fuel` 燃料：文字
 - `engine_type` 引擎種類：文字
-- `users` 搭載平台：文字
+- `users` 搭載平台：文字（可由 `equip.platform` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -764,20 +768,20 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `endurance_days` 自持力：數字，天
 - `crew` 乘員：數字，人
 - `vls_cells` VLS：數字，管。沒有就填 0
-- `propulsion` 動力：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `power_shp` 軸馬力：數字，shp
-- `radar` 雷達：文字
-- `fire_control` 射控：文字
-- `sonar_suite` 聲納：文字
-- `ew_suite` 電子戰系統：文字
-- `armament` 武裝：文字
-- `aviation` 艦載機設施：文字
+- `radar` 雷達：文字（可由 `equip.radar`、`equip.radar_air`、`equip.radar_sfc` 帶入）
+- `fire_control` 射控：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
+- `sonar_suite` 聲納：文字（可由 `equip.sonar` 帶入）
+- `ew_suite` 電子戰系統：文字（可由 `equip.ew` 帶入）
+- `armament` 武裝：文字（可由 `equip.gun`、`equip.ciws`、`equip.sam`、`equip.strike`、`equip.asw` 帶入）
+- `aviation` 艦載機設施：文字（可由 `equip.aircraft` 帶入）
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
-- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立
-- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼
+- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立（可由 `equip.cms` 帶入）
+- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼（可由 `equip.launcher` 帶入）
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -814,14 +818,14 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `range_nm` 續航距離：數字，浬。note 註明以幾節航行
 - `endurance_days` 自持力：數字，天
 - `crew` 乘員：數字，人
-- `propulsion` 動力：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `power_shp` 軸馬力：數字，shp
-- `radar` 雷達：文字
-- `fire_control` 射控：文字
-- `sonar_suite` 聲納：文字
-- `ew_suite` 電子戰系統：文字
-- `armament` 武裝：文字
-- `air_wing` 艦載機：文字
+- `radar` 雷達：文字（可由 `equip.radar`、`equip.radar_air`、`equip.radar_sfc` 帶入）
+- `fire_control` 射控：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
+- `sonar_suite` 聲納：文字（可由 `equip.sonar` 帶入）
+- `ew_suite` 電子戰系統：文字（可由 `equip.ew` 帶入）
+- `armament` 武裝：文字（可由 `equip.gun`、`equip.ciws`、`equip.sam`、`equip.strike`、`equip.asw` 帶入）
+- `air_wing` 艦載機：文字（可由 `equip.aircraft` 帶入）
 - `deck` 飛行甲板：文字
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
@@ -829,10 +833,10 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `arresting` 攔阻系統：文字。型號與攔阻索數量；垂直降落不需要就寫明
 - `elevators` 升降機：文字。飛機與彈藥升降機數量
 - `sortie_rate` 出擊架次：文字。每日持續與最高架次，註明是設計值還是實測
-- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立
-- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼
+- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立（可由 `equip.cms` 帶入）
+- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼（可由 `equip.launcher` 帶入）
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
 
 搭載（每一格都要填，寫法見「搭載」一節）：
 
@@ -871,17 +875,17 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `endurance_days` 自持力：數字，天
 - `crew` 乘員：數字，人
 - `drive_type` 推進型式：文字。核動力、柴電、柴電＋AIP
-- `propulsion` 動力：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `how_it_works` 運作原理：文字。從充電、潛航到長時間潛伏，用 2–3 句說清楚
 - `quieting` 靜音措施：文字。螺旋槳、浮筏、消音瓦、船體去磁
-- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立
+- `combat_system` 戰鬥系統：文字。名稱＋軟體版本或世代，例如「神盾 Baseline 9.C2」；沒有整合式系統就寫明各自獨立（可由 `equip.cms` 帶入）
 - `integration` 系統整合：文字。雷達、射控、發射架、飛彈怎麼接在同一套；協同接戰（CEC）、軟體升級
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
-- `sensors` 感測器：文字
-- `sonar_suite` 聲納：文字
-- `ew_suite` 電子戰系統：文字
-- `tubes` 魚雷管：文字
-- `armament` 武裝：文字
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
+- `sensors` 感測器：文字（可由 `equip.radar_air`、`equip.radar_sfc`、`equip.radar_fc`、`equip.radar`、`equip.sensor`、`equip.sonar` 帶入）
+- `sonar_suite` 聲納：文字（可由 `equip.sonar` 帶入）
+- `ew_suite` 電子戰系統：文字（可由 `equip.ew` 帶入）
+- `tubes` 魚雷管：文字（可由 `equip.asw`、`equip.tube`、`equip.torpedo` 帶入）
+- `armament` 武裝：文字（可由 `equip.gun`、`equip.ciws`、`equip.sam`、`equip.strike`、`equip.asw` 帶入）
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 
@@ -900,11 +904,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 `ssbn` 彈道飛彈潛艦另外要填：
 
-- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼
+- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼（可由 `equip.launcher` 帶入）
 
 `ssgn` 巡弋飛彈潛艦另外要填：
 
-- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼
+- `launchers` 發射系統：文字。每一種發射架的型號、數量、能裝什麼（可由 `equip.launcher` 帶入）
 
 `ssk` 柴電潛艦另外要填：
 
@@ -938,20 +942,20 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `wingspan_m` 翼展：數字，m
 - `height_m` 高度：數字，m
 - `crew` 乘員：數字，人
-- `propulsion` 動力：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `thrust` 推力：文字
-- `radar` 雷達：文字
-- `armament` 武裝：文字
+- `radar` 雷達：文字（可由 `equip.radar`、`equip.radar_air`、`equip.radar_sfc` 帶入）
+- `armament` 武裝：文字（可由 `equip.gun`、`equip.ciws`、`equip.sam`、`equip.strike`、`equip.asw` 帶入）
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 - `engine_maker` 發動機廠牌：文字。公司正式名稱＋型號
 - `seats` 座艙配置：文字。單座、雙座；哪個改型是雙座
-- `avionics` 任務與航電系統：文字。任務電腦、光電莢艙、軟體版本
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
-- `ew_suite` 電子戰系統：文字
-- `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙
-- `flares` 熱焰彈：文字。投放器型號與數量
-- `chaff` 箔條：文字。投放器型號與數量；其他誘餌也寫
+- `avionics` 任務與航電系統：文字。任務電腦、光電莢艙、軟體版本（可由 `equip.mission`、`equip.sensor`、`equip.comms` 帶入）
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
+- `ew_suite` 電子戰系統：文字（可由 `equip.ew` 帶入）
+- `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙（可由 `equip.aam`、`equip.strike`、`equip.atgm`、`equip.bomb`、`equip.torpedo`、`equip.asw`、`equip.payload` 帶入）
+- `flares` 熱焰彈：文字。投放器型號與數量（可由 `equip.decoy` 帶入）
+- `chaff` 箔條：文字。投放器型號與數量；其他誘餌也寫（可由 `equip.decoy` 帶入）
 - `takeoff_m` 起飛所需距離：數字，m。註明重量與條件；短場數值寫進 text
 - `landing_m` 落地所需距離：數字，m。註明重量與條件
 - `stol` 短場起降能力：文字。短場、垂直、滑躍、彈射、簡易跑道
@@ -980,7 +984,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `afterburner` 後燃器：文字。有無；開後燃與不開的推力
 - `intake` 進氣道設計：文字。位置、固定或可調、DSI、S 形
 - `hobs` 離軸鎖定與發射：文字。能否大角度離軸發射、搭配哪種飛彈與角度
-- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明
+- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明（可由 `equip.sensor`、`equip.mission` 帶入）
 - `twr` 推重比：數字。註明重量條件
 - `g_limit` 過載上限：數字，G
 - `stealth` 匿蹤設計：文字。外形、塗料、內置彈艙；沒有就寫明
@@ -994,7 +998,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `afterburner` 後燃器：文字。有無；開後燃與不開的推力
 - `intake` 進氣道設計：文字。位置、固定或可調、DSI、S 形
 - `hobs` 離軸鎖定與發射：文字。能否大角度離軸發射、搭配哪種飛彈與角度
-- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明
+- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明（可由 `equip.sensor`、`equip.mission` 帶入）
 - `twr` 推重比：數字。註明重量條件
 - `g_limit` 過載上限：數字，G
 - `stealth` 匿蹤設計：文字。外形、塗料、內置彈艙；沒有就寫明
@@ -1012,23 +1016,23 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 `patrol` 海上巡邏／反潛機另外要填：
 
-- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備
+- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備（可由 `equip.mission`、`equip.sensor`、`equip.radar`、`equip.sonar` 帶入）
 - `sonobuoys` 聲標：文字。攜帶數量與型號
 - `endurance_h` 滯空時間：數字，小時
 
 `aew` 空中預警機另外要填：
 
-- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備
+- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備（可由 `equip.mission`、`equip.sensor`、`equip.radar`、`equip.sonar` 帶入）
 - `endurance_h` 滯空時間：數字，小時
 
 `ew` 電子作戰機另外要填：
 
-- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備
+- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備（可由 `equip.mission`、`equip.sensor`、`equip.radar`、`equip.sonar` 帶入）
 - `endurance_h` 滯空時間：數字，小時
 
 `recon` 偵察機另外要填：
 
-- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備
+- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備（可由 `equip.mission`、`equip.sensor`、`equip.radar`、`equip.sonar` 帶入）
 - `endurance_h` 滯空時間：數字，小時
 
 `transport` 運輸機另外要填：
@@ -1042,7 +1046,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 `trainer` 教練機另外要填：
 
 - `intake` 進氣道設計：文字。位置、固定或可調、DSI、S 形
-- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明
+- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明（可由 `equip.sensor`、`equip.mission` 帶入）
 - `g_limit` 過載上限：數字，G
 
 還要附 `units` 部隊編制。
@@ -1064,18 +1068,18 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `rotor_m` 主旋翼直徑：數字，m
 - `height_m` 高度：數字，m
 - `crew` 乘員：數字，人
-- `propulsion` 動力：文字
-- `radar` 雷達：文字
-- `armament` 武裝：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
+- `radar` 雷達：文字（可由 `equip.radar`、`equip.radar_air`、`equip.radar_sfc` 帶入）
+- `armament` 武裝：文字（可由 `equip.gun`、`equip.ciws`、`equip.sam`、`equip.strike`、`equip.asw` 帶入）
 - `built_count` 建造數量：數字
 - `unit_cost` 單價：文字。幣別＋年份＋來源口徑
 - `engine_maker` 發動機廠牌：文字。公司正式名稱＋型號
-- `avionics` 任務與航電系統：文字。任務電腦、光電莢艙、軟體版本
-- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路
-- `ew_suite` 電子戰系統：文字
-- `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙
-- `flares` 熱焰彈：文字。投放器型號與數量
-- `chaff` 箔條：文字。投放器型號與數量；其他誘餌也寫
+- `avionics` 任務與航電系統：文字。任務電腦、光電莢艙、軟體版本（可由 `equip.mission`、`equip.sensor`、`equip.comms` 帶入）
+- `datalink` 資料鏈：文字。Link 11／16／22、CEC、專用鏈路（可由 `equip.comms`、`equip.mission`、`equip.c2` 帶入）
+- `ew_suite` 電子戰系統：文字（可由 `equip.ew` 帶入）
+- `compat_weapons` 相容武器：文字。逐類列出能掛的飛彈、炸彈、莢艙（可由 `equip.aam`、`equip.strike`、`equip.atgm`、`equip.bomb`、`equip.torpedo`、`equip.asw`、`equip.payload` 帶入）
+- `flares` 熱焰彈：文字。投放器型號與數量（可由 `equip.decoy` 帶入）
+- `chaff` 箔條：文字。投放器型號與數量；其他誘餌也寫（可由 `equip.decoy` 帶入）
 - `refuel` 空中加油：文字。能否受油、錐管或硬管；能否替別人加油
 
 搭載（每一格都要填，寫法見「搭載」一節）：
@@ -1096,13 +1100,13 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 `maritime` 海上／反潛直升機另外要填：
 
-- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備
+- `mission_sensors` 任務感測器：文字。搜潛、預警或偵察用的裝備（可由 `equip.mission`、`equip.sensor`、`equip.radar`、`equip.sonar` 帶入）
 - `sonobuoys` 聲標：文字。攜帶數量與型號
 - `shipborne` 上艦能力：文字。折疊旋翼、甲板固定、著艦輔助
 
 `attack` 攻擊直升機另外要填：
 
-- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明
+- `helmet` 頭盔瞄具：文字。型號，例如 JHMCS；沒有就寫明（可由 `equip.sensor`、`equip.mission` 帶入）
 - `protection` 防護：文字。裝甲座椅、自封油箱、耐墜
 
 `utility` 通用直升機另外要填：
@@ -1128,19 +1132,19 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `road_range_km` 公路行程：數字，km
 - `power_hp` 引擎馬力：數字，hp
 - `pwr` 功重比：數字，hp/t
-- `propulsion` 動力：文字
+- `propulsion` 動力：文字（可由 `equip.engine`、`equip.motor` 帶入）
 - `engine_maker` 發動機廠牌：文字。公司正式名稱＋型號
-- `main_gun` 主砲：文字
-- `secondary_guns` 副武裝：文字
+- `main_gun` 主砲：文字（可由 `equip.gun` 帶入）
+- `secondary_guns` 副武裝：文字（可由 `equip.mg`、`equip.ciws` 帶入）
 - `ready_rounds` 待發彈藥：數字，發
-- `fire_control` 射控：文字
-- `sensors` 感測器：文字
+- `fire_control` 射控：文字（可由 `equip.radar_fc`、`equip.fc` 帶入）
+- `sensors` 感測器：文字（可由 `equip.radar_air`、`equip.radar_sfc`、`equip.radar_fc`、`equip.radar`、`equip.sensor`、`equip.sonar` 帶入）
 - `stabilizer` 行進間射擊：文字。砲身穩定、獵殲能力
 - `bms` 戰場管理系統：文字
 - `armor` 裝甲：文字
-- `era` 反應裝甲：文字。型號與世代、覆蓋部位；沒有就寫明
-- `aps` 主動防禦系統（APS）：文字。硬殺：戰利品、鐵拳；軟殺：Shtora；標配或加裝
-- `soft_kill` 煙幕與警告：文字。煙幕發射器、雷射警告
+- `era` 反應裝甲：文字。型號與世代、覆蓋部位；沒有就寫明（可由 `equip.aps` 帶入）
+- `aps` 主動防禦系統（APS）：文字。硬殺：戰利品、鐵拳；軟殺：Shtora；標配或加裝（可由 `equip.aps` 帶入）
+- `soft_kill` 煙幕與警告：文字。煙幕發射器、雷射警告（可由 `equip.aps` 帶入）
 - `fording_m` 涉水深度：數字，m。不準備；加裝呼吸管的寫進 text
 - `obstacle` 越障能力：文字。爬坡、越牆、越壕
 - `built_count` 建造數量：數字
@@ -1164,7 +1168,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `caliber_mm_main` 主砲口徑：數字，mm
 - `gun_type` 主砲型式：文字。型號、滑膛或線膛、倍徑
-- `main_round` 主力彈種與穿深：文字。尾翼穩定脫殼穿甲彈、高爆彈；穿深註明距離
+- `main_round` 主力彈種與穿深：文字。尾翼穩定脫殼穿甲彈、高爆彈；穿深註明距離（可由 `equip.ammo` 帶入）
 - `loader` 裝填方式：文字。人工或自動裝彈機、每分鐘幾發
 - `armor_ke_mm` 正面抗穿甲彈：數字，mm。等效均質鋼甲（RHAe）；一定是估計值，註明是誰估的與部位
 - `armor_ce_mm` 正面抗化學能彈：數字，mm。等效均質鋼甲（RHAe）；估計值
@@ -1173,7 +1177,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `caliber_mm_main` 主砲口徑：數字，mm
 - `gun_type` 主砲型式：文字。型號、滑膛或線膛、倍徑
-- `main_round` 主力彈種與穿深：文字。尾翼穩定脫殼穿甲彈、高爆彈；穿深註明距離
+- `main_round` 主力彈種與穿深：文字。尾翼穩定脫殼穿甲彈、高爆彈；穿深註明距離（可由 `equip.ammo` 帶入）
 - `loader` 裝填方式：文字。人工或自動裝彈機、每分鐘幾發
 
 `ifv` 步兵戰鬥車另外要填：
@@ -1188,7 +1192,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 `spaa` 自走防空車另外要填：
 
 - `range_gun` 最大射程：數字，km。註明彈種與仰角
-- `radar` 雷達：文字
+- `radar` 雷達：文字（可由 `equip.radar`、`equip.radar_air`、`equip.radar_sfc` 帶入）
 
 還要附 `units` 部隊編制。
 

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-15",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -23,6 +23,20 @@
   "JP",
   "SA"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ]
+ },
  "summary": "美國空優戰機，推重比超過 1、機背大翼面積換來高空纏鬥能力。官方空戰紀錄 104 比 0；以色列 1979 年拿下首勝，1981 年護航 F-16 轟炸伊拉克反應爐。",
  "specs": {
   "first_flight": {
@@ -158,11 +172,8 @@
    "note": "搜尋或摘要取得，待核對原文"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-15C Eagle",
-    "網路搜尋：F-15C Eagle 規格"
-   ]
+   "value": "量產型沒有；F-15 STOL/MTD 試驗機驗證過",
+   "src": "WP"
   },
   "refuel": {
    "value": "可受油：硬管受油口，由 KC-135、KC-10 加油",
@@ -198,11 +209,8 @@
    "src": "WP"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-15C Eagle",
-    "網路搜尋：F-15C Eagle 規格"
-   ]
+   "value": "只有 F-15SE 概念機加入低可視設計",
+   "src": "WP"
   }
  },
  "facts": [],

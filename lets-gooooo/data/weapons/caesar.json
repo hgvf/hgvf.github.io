@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "caesar",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "spg",
@@ -27,6 +27,44 @@
   "EE",
   "DK"
  ],
+ "branches": {
+  "FR": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "MA": [
+   "army"
+  ],
+  "BE": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ],
+  "EE": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ]
+ },
  "summary": "法國卡車底盤自走砲，155 mm 52 倍徑長砲管。18 噸比履帶砲輕一半，60 秒放列、40 秒撤收，靠機動存活；烏克蘭用得最多。",
  "specs": {
   "caliber_mm": {
@@ -55,7 +93,10 @@
    "value": null,
    "searched": [
     "Wikipedia：CAESAR self-propelled howitzer",
-    "KNDS 型錄搜尋摘要"
+    "KNDS 型錄搜尋摘要",
+    "Wikipedia（日文）：カエサル 155mm自走榴弾砲",
+    "Wikipedia（俄文）：CAESAR (САУ)",
+    "Wikipedia（法文）：CAESAR (artillerie)"
    ]
   },
   "ammo_type": {
@@ -106,14 +147,20 @@
    "value": null,
    "searched": [
     "Wikipedia：CAESAR self-propelled howitzer",
-    "KNDS 型錄搜尋摘要"
+    "KNDS 型錄搜尋摘要",
+    "Wikipedia（日文）：カエサル 155mm自走榴弾砲",
+    "Wikipedia（俄文）：CAESAR (САУ)",
+    "Wikipedia（法文）：CAESAR (artillerie)"
    ]
   },
   "unit_cost": {
    "value": null,
    "searched": [
     "Wikipedia：CAESAR self-propelled howitzer",
-    "KNDS 型錄搜尋摘要"
+    "KNDS 型錄搜尋摘要",
+    "Wikipedia（日文）：カエサル 155mm自走榴弾砲",
+    "Wikipedia（俄文）：CAESAR (САУ)",
+    "Wikipedia（法文）：CAESAR (artillerie)"
    ]
   },
   "max_speed_kmh": {
@@ -126,12 +173,8 @@
    "src": "WP"
   },
   "power_hp": {
-   "value": null,
-   "src": "WP",
-   "searched": [
-    "Wikipedia：CAESAR（只寫 Mk 2 為 460 hp）",
-    "KNDS 型錄搜尋摘要"
-   ]
+   "value": 410,
+   "src": "WP"
   },
   "armor": {
    "value": "裝甲駕駛室；砲班操砲時沒有掩護",

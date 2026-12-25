@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "a-7",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -19,6 +19,21 @@
   "PT",
   "TH"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "PT": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ]
+ },
  "summary": "美國海軍的亞音速輕型攻擊機，便宜、載彈多、投彈準。1986 年 3 月它在錫德拉灣打出史上第一枚實戰 HARM 反輻射飛彈，四月又替轟炸班加西的 A-6E 壓制防空。",
  "specs": {
   "first_flight": {
@@ -103,11 +118,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "value": "286 萬美元",
+   "src": "WFR"
   },
   "engine_maker": {
    "value": "美國 Allison（英國 Rolls-Royce Spey 授權衍生）",
@@ -122,36 +134,12 @@
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "value": "有；可用資料鏈控制自動著艦",
+   "src": "A"
   },
   "compat_weapons": {
    "value": "AGM-88、AGM-45、AGM-65、AIM-9、Mk 80 系列與 Paveway 炸彈",
    "src": "A"
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
   },
   "takeoff_m": {
    "value": 1705,
@@ -159,36 +147,30 @@
    "src": "A"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "value": 945,
+   "src": "WRU"
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia（德文）：Vought A-7",
+    "Wikipedia（中文）：A-7海盜二式攻擊機",
+    "Wikipedia（日文）：A-7 (航空機・アメリカ)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "value": "可；受油管裝在機首右側",
+   "src": "A"
   },
   "afterburner": {
    "value": "無",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "value": "機鼻進氣",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -205,17 +187,18 @@
    ]
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "value": 0.5,
+   "note": "滿載內部燃油、不掛武器",
+   "src": "A"
   },
   "g_limit": {
    "value": null,
    "searched": [
     "Wikipedia：LTV A-7 Corsair II",
-    "Wikipedia：1986 United States bombing of Libya"
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia（德文）：Vought A-7",
+    "Wikipedia（中文）：A-7海盜二式攻擊機",
+    "Wikipedia（日文）：A-7 (航空機・アメリカ)"
    ]
   },
   "stealth": {
@@ -308,6 +291,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：LTV A-7 Corsair II",
+   "url": "https://ru.wikipedia.org/wiki/LTV_A-7_Corsair_II"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：LTV A-7 Corsair II",
+   "url": "https://fr.wikipedia.org/wiki/LTV_A-7_Corsair_II"
   }
  },
  "equip": {

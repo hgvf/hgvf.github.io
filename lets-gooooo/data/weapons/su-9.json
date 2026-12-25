@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "su-9",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -16,6 +16,11 @@
  "countries": [
   "RU"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ]
+ },
  "summary": "專門衝高攔截轟炸機的蘇聯三角翼戰鬥機，1960 年 U-2 事件前後都曾奉命去追 U-2。",
  "specs": {
   "first_flight": {
@@ -34,7 +39,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：Су-9",
+    "Wikipedia（德文）：Suchoi Su-9",
+    "Wikipedia（法文）：Soukhoï Su-9",
+    "Wikipedia（中文）：Su-9攔截機",
+    "Wikipedia（日文）：Su-9 (航空機)"
    ]
   },
   "ferry_range_km": {
@@ -46,11 +56,8 @@
    "src": "A"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 200,
+   "src": "WRU"
   },
   "empty_kg": {
    "value": 7675,
@@ -61,11 +68,8 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 1000,
+   "src": "WDE"
   },
   "hardpoints": {
    "value": "翼下 4 處掛飛彈，機腹 2 處掛副油箱",
@@ -95,13 +99,6 @@
    "value": "約 66.7 kN，後燃約 94.1 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
   "armament": {
    "value": "K-5 空對空飛彈 ×4，沒有機砲",
    "src": "A"
@@ -114,117 +111,96 @@
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：Су-9",
+    "Wikipedia（德文）：Suchoi Su-9",
+    "Wikipedia（法文）：Soukhoï Su-9",
+    "Wikipedia（中文）：Su-9攔截機",
+    "Wikipedia（日文）：Su-9 (航空機)"
    ]
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "留里卡 AL-7F-1",
+   "src": "WZH"
   },
   "seats": {
    "value": "單座",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
   "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：Су-9",
+    "Wikipedia（德文）：Suchoi Su-9",
+    "Wikipedia（法文）：Soukhoï Su-9",
+    "Wikipedia（中文）：Su-9攔截機",
+    "Wikipedia（日文）：Su-9 (航空機)"
    ]
   },
   "flares": {
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：Су-9",
+    "Wikipedia（德文）：Suchoi Su-9",
+    "Wikipedia（法文）：Soukhoï Su-9",
+    "Wikipedia（中文）：Su-9攔截機",
+    "Wikipedia（日文）：Su-9 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：Су-9",
+    "Wikipedia（德文）：Suchoi Su-9",
+    "Wikipedia（法文）：Soukhoï Su-9",
+    "Wikipedia（中文）：Su-9攔截機",
+    "Wikipedia（日文）：Su-9 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 1200,
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 1250,
+   "note": "不用減速傘",
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "沒有專門設計；著陸用減速傘",
+   "src": "WRU"
   },
   "refuel": {
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：Су-9",
+    "Wikipedia（德文）：Suchoi Su-9",
+    "Wikipedia（法文）：Soukhoï Su-9",
+    "Wikipedia（中文）：Su-9攔截機",
+    "Wikipedia（日文）：Su-9 (航空機)"
    ]
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "有；開後燃 94.1 kN",
+   "src": "WZH"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "機鼻進氣",
+   "src": "WRU"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "twr": {
    "value": 0.89,
@@ -235,11 +211,7 @@
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-9",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -305,6 +277,16 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：Су-9",
    "url": "https://ru.wikipedia.org/wiki/Су-9"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Suchoi Su-9",
+   "url": "https://de.wikipedia.org/wiki/Suchoi_Su-9"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：Su-9攔截機",
+   "url": "https://zh.wikipedia.org/wiki/Su-9攔截機"
   }
  },
  "equip": {
@@ -381,5 +363,9 @@
     "src": "WRU"
    }
   ]
+ },
+ "generation": {
+  "value": 2,
+  "src": "A"
  }
 }

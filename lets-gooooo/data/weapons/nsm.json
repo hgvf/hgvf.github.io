@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nsm",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -17,6 +17,15 @@
   "NO",
   "US"
  ],
+ "branches": {
+  "NO": [
+   "navy"
+  ],
+  "US": [
+   "navy",
+   "marines"
+  ]
+ },
  "summary": "挪威的隱形反艦與對地飛彈，用紅外線成像辨識目標，不發射雷達波。美國海軍陸戰隊與多國採用。",
  "specs": {
   "range": {
@@ -82,11 +91,8 @@
    "src": "WN"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Naval Strike Missile",
-    "Wikipedia：中文維基百科：海軍打擊飛彈"
-   ]
+   "value": "初期型沒有；JSM 型有雙向資料鏈",
+   "src": "WDE"
   }
  },
  "facts": [],
@@ -225,6 +231,11 @@
    "type": "維基",
    "title": "Wikipedia：Constellation-class frigate",
    "url": "https://en.wikipedia.org/wiki/Constellation-class_frigate"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Naval Strike Missile",
+   "url": "https://de.wikipedia.org/wiki/Naval_Strike_Missile"
   }
  },
  "combat_note": "查到的來源沒有寫實戰紀錄",

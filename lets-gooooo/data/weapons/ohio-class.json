@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ohio-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssgn",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "美國海軍最大的潛艦，18 艘裡有 4 艘從彈道飛彈潛艦改成巡弋飛彈潛艦，一艘就能帶 154 枚戰斧。2025 年「午夜之錘」中，一艘美國潛艦朝伊斯法罕射了超過 24 枚戰斧。",
  "specs": {
   "displacement_surf_t": {
@@ -51,36 +56,19 @@
    "src": "A"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "submerged_range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "核動力，不必浮出充電；受限於糧食"
   },
   "submerged_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "核動力，不必浮出充電；受限於糧食"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 70,
+   "text": "70–90",
+   "note": "單次嚇阻巡邏；核動力，受限於糧食",
+   "src": "A"
   },
   "crew": {
    "value": 155,
@@ -96,35 +84,24 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "1 座 S8G 壓水式反應爐，推動 2 具齒輪渦輪機",
+   "src": "A"
   },
   "quieting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "據報以 20 節以上航行仍與前一代潛艦低速時一樣安靜",
+   "src": "A"
   },
   "integration": {
    "value": null,
    "searched": [
     "Wikipedia：Ohio-class submarine",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（俄文）：Подводные лодки типа «Огайо»",
+    "Wikipedia（德文）：Ohio-Klasse",
+    "Wikipedia（法文）：Classe Ohio",
+    "Wikipedia（中文）：俄亥俄级核潜艇",
+    "Wikipedia（日文）：オハイオ級原子力潜水艦"
    ]
   },
   "datalink": {
@@ -135,25 +112,9 @@
     "The War Zone：午夜之錘行動已知細節"
    ]
   },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "sonar_suite": {
    "value": "BQQ-6 艦艏陣列、TB-16 或 BQR-23 拖曳陣列",
    "src": "A"
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ohio-class submarine",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
   },
   "tubes": {
    "value": "533 mm ×4",

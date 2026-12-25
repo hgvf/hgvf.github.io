@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-200",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "lrad",
@@ -25,28 +25,49 @@
   "PL",
   "KZ"
  ],
+ "branches": {
+  "SU": [
+   "ad"
+  ],
+  "RU": [
+   "air"
+  ],
+  "LY": [
+   "ad"
+  ],
+  "SY": [
+   "air"
+  ],
+  "IR": [
+   "ad"
+  ],
+  "UA": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "KZ": [
+   "ad"
+  ]
+ },
  "summary": "蘇聯為了打高空轟炸機造的巨型飛彈，一枚重七噸、射程兩百多公里。利比亞 1986 年 3 月用它打美國戰機，招來 HARM；一個月後的空襲夜，它又射了一輪沒有命中。",
  "specs": {
-  "compat_missiles": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-200 missile system",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
-   ]
-  },
   "range": {
    "value": 255,
    "text": "240–255（5V28E）",
    "src": "A"
   },
   "min_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-200 missile system",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
-   ]
+   "value": 17,
+   "note": "5V28E 飛彈",
+   "src": "A"
   },
   "ceiling_m": {
    "value": 40800,
@@ -61,12 +82,8 @@
    "src": "A"
   },
   "battery_layout": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-200 missile system",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
-   ]
+   "value": "每營 6 具發射架、1 座射控雷達",
+   "src": "A"
   },
   "radar": {
    "value": "P-14 預警雷達＋PRV-17 測高雷達",
@@ -81,7 +98,10 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   },
   "tracks": {
@@ -89,24 +109,15 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
-   ]
-  },
-  "c2": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-200 missile system",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-200 missile system",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
-   ]
+   "value": "可接其他更長程的搜索雷達",
+   "src": "A"
   },
   "datalink": {
    "value": null,
@@ -121,7 +132,10 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   },
   "emplace_min": {
@@ -129,7 +143,10 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   },
   "mobility": {
@@ -141,7 +158,10 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   },
   "built_count": {
@@ -149,7 +169,10 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   },
   "unit_cost": {
@@ -157,7 +180,10 @@
    "searched": [
     "Wikipedia：S-200 missile system",
     "Wikipedia：1986 United States bombing of Libya",
-    "Wikipedia：AGM-88 HARM"
+    "Wikipedia：AGM-88 HARM",
+    "Wikipedia（俄文）：С-200",
+    "Wikipedia（中文）：S-200导弹",
+    "Wikipedia（日文）：S-200 (ミサイル)"
    ]
   }
  },

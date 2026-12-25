@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "shahed-136",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -17,6 +17,14 @@
   "IR",
   "RU"
  ],
+ "branches": {
+  "IR": [
+   "irgc"
+  ],
+  "RU": [
+   "army"
+  ]
+ },
  "summary": "伊朗的低價長程自殺無人機，三角翼、活塞發動機，飛行聲像機車。俄國自產版叫天竺葵 2 型，每晚成批打烏克蘭，用便宜目標消耗昂貴的防空飛彈。",
  "specs": {
   "range": {
@@ -35,11 +43,9 @@
    "src": "WP"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HESA Shahed 136",
-    "網路搜尋：Shahed-136 Geran-2 altitude"
-   ]
+   "value": 4000,
+   "text": "60–4,000",
+   "src": "WRU"
   },
   "mtow_kg": {
    "value": 200,
@@ -88,11 +94,8 @@
    "src": "WP"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HESA Shahed 136",
-    "網路搜尋：Shahed-136 Geran-2 altitude"
-   ]
+   "value": "行動網路數據機；後期型加裝 Starlink",
+   "src": "WP"
   },
   "autonomy": {
    "value": "發射前輸入座標，全程自主；沒有人在迴路",
@@ -226,6 +229,11 @@
    "type": "官方",
    "title": "烏克蘭國防部情報總局：Geran-2",
    "url": "https://war-sanctions.gur.gov.ua/en/uav/336"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Shahed 136",
+   "url": "https://ru.wikipedia.org/wiki/Shahed_136"
   }
  },
  "aliases": [

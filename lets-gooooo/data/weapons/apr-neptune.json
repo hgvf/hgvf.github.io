@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "apr-neptune",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "radar",
  "role": "airborne",
@@ -24,6 +24,37 @@
   "JP",
   "TW"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "AU": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "CA": [
+   "navy",
+   "air"
+  ],
+  "FR": [
+   "navy"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "TW": [
+   "air"
+  ]
+ },
  "summary": "二戰末期為了預警神風攻擊而做的大型機載雷達，後來裝在海王星巡邏機上。1982 年阿根廷一架老舊海王星靠它幫超級軍旗找到謝菲爾德號。",
  "specs": {
   "band": {
@@ -71,11 +102,8 @@
    ]
   },
   "radar_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AN/APS-20",
-    "Wikipedia：Lockheed P-2 Neptune"
-   ]
+   "value": "脈衝雷達",
+   "src": "WJA"
   },
   "role": {
    "value": "海上巡邏、空中預警、氣象觀測",
@@ -155,6 +183,11 @@
    "type": "維基",
    "title": "日文維基百科：A-1 (航空機)",
    "url": "https://ja.wikipedia.org/wiki/A-1_(%E8%88%AA%E7%A9%BA%E6%A9%9F)"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AN/APS-20",
+   "url": "https://ja.wikipedia.org/wiki/AN/APS-20"
   }
  },
  "equip": {

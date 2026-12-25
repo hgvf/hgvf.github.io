@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-skua",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "light",
@@ -16,6 +16,11 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "英國輕型空射反艦飛彈，山貓直升機可掛 4 枚，福克蘭與波灣戰爭都有戰果。",
  "specs": {
   "range": {
@@ -75,11 +80,8 @@
    "src": "FSK"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sea Skua",
-    "日文維基百科：シースクア"
-   ]
+   "value": "31.6 萬美元（2009 年）",
+   "src": "WRU"
   },
   "datalink": {
    "value": "無；由直升機雷達持續照射目標",
@@ -231,6 +233,11 @@
    "type": "維基",
    "title": "日文維基百科：シースクア (ミサイル)",
    "url": "https://ja.wikipedia.org/wiki/シースクア_(ミサイル)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Sea Skua",
+   "url": "https://ru.wikipedia.org/wiki/Sea_Skua"
   }
  },
  "variants_note": "空射為主；科威特另有岸射與快艇發射型",

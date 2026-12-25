@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "aim-7",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -23,6 +23,35 @@
   "TW",
   "IT"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ]
+ },
  "summary": "越戰時期美軍主力的雷達導引中程飛彈。理論上能在視距外開火，實戰命中率卻不到一成，讓美軍重新重視近距離空戰訓練。",
  "specs": {
   "range": {
@@ -32,11 +61,9 @@
    "note": "同一條目的分型表寫 30，資訊欄寫 50"
   },
   "min_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-7 Sparrow",
-    "中文維基百科：AIM-7麻雀飛彈"
-   ]
+   "value": 0.45,
+   "note": "E-2 型的纏鬥模式；一般模式 0.9 km",
+   "src": "B"
   },
   "speed_mach": {
    "value": 4,
@@ -66,23 +93,12 @@
    "value": "Mk 38 連續桿",
    "src": "A"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-7 Sparrow",
-    "中文維基百科：AIM-7麻雀飛彈"
-   ]
-  },
   "guidance": {
    "value": "半主動雷達，發射機要持續照射目標",
    "src": "A"
   },
   "off_boresight_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-7 Sparrow",
-    "中文維基百科：AIM-7麻雀飛彈"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不以尋標器離軸角為規格"
   },
   "propulsion": {
    "value": "固體火箭 Rocketdyne Mk 38 / Mk 52",
@@ -97,18 +113,10 @@
    "src": "A"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-7 Sparrow",
-    "中文維基百科：AIM-7麻雀飛彈"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不靠頭盔指向"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-7 Sparrow",
-    "中文維基百科：AIM-7麻雀飛彈"
-   ]
+   "na": "半主動雷達導引，靠載機雷達持續照射目標"
   }
  },
  "facts": [],

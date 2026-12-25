@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "su-24",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -22,6 +22,31 @@
   "KZ",
   "SY"
  ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "navy",
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "KZ": [
+   "air",
+   "ad"
+  ],
+  "SY": [
+   "air"
+  ]
+ },
  "summary": "蘇聯的變後掠翼低空攻擊機，外形和任務都像 F-111。烏克蘭把倖存的 Su-24M 改成能掛暴風之影，2023 年 9 月據報就是它把飛彈打進塞瓦斯托波爾船塢。",
  "specs": {
   "first_flight": {
@@ -29,11 +54,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "俄羅斯、伊朗、烏克蘭、阿爾及利亞仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1654,
@@ -95,13 +117,6 @@
    "value": "後燃每具 109.8 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
-  },
   "armament": {
    "value": "23 mm GSh-6-23M 機砲，500 發",
    "src": "A"
@@ -115,7 +130,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
+    "Wikipedia（俄文）：Су-24",
+    "Wikipedia（德文）：Suchoi Su-24",
+    "Wikipedia（法文）：Soukhoï Su-24",
+    "Wikipedia（中文）：Su-24戰術轟炸機",
+    "Wikipedia（日文）：Su-24 (航空機)"
    ]
   },
   "engine_maker": {
@@ -131,75 +151,40 @@
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "Su-24MR 偵察型可經資料鏈把資料傳回地面",
+   "src": "WJA"
   },
   "compat_weapons": {
    "value": "Kh-25、Kh-29、Kh-58、KAB-500／1500；烏克蘭機可掛 Storm Shadow／SCALP",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 1150,
+   "text": "1,150–1,250",
+   "note": "正常起飛重量",
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 950,
+   "text": "950–1,000",
+   "note": "使用減速傘",
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "研發時就要求短場起降；另有減速傘",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "Su-24M 起有可收放受油管",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "原為可變進氣道；多飛低空，後來拆掉致動器減重",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -209,18 +194,12 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "Su-24M2 裝 Shchel 頭盔瞄具",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-24",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 0.6,
+   "src": "A"
   },
   "g_limit": {
    "value": 6,
@@ -294,6 +273,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：Су-24",
    "url": "https://ru.wikipedia.org/wiki/Су-24"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Su-24 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/Su-24_(航空機)"
   }
  },
  "equip": {

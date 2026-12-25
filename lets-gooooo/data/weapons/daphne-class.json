@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "daphne-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -20,6 +20,23 @@
   "ZA",
   "ES"
  ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ],
+  "PT": [
+   "navy"
+  ],
+  "ZA": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ]
+ },
  "summary": "法國 1960 年代的近海柴電潛艦，水下噪音極低，出口給四個國家。1971 年巴基斯坦的漢果號擊沉印度巡防艦庫克里號，是二戰後首例潛艦擊沉軍艦。",
  "specs": {
   "displacement_surf_t": {
@@ -56,12 +73,9 @@
    "note": "呼吸管航行 7.5 節"
   },
   "submerged_range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Daphné-class submarine",
-    "德文維基百科：Daphné-Klasse",
-    "Wikipedia：PNS Hangor (S131)"
-   ]
+   "value": 4300,
+   "note": "7.5 節、使用呼吸管",
+   "src": "A"
   },
   "submerged_days": {
    "value": null,
@@ -88,31 +102,22 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Daphné-class submarine",
-    "德文維基百科：Daphné-Klasse",
-    "Wikipedia：PNS Hangor (S131)"
-   ]
+   "value": "柴電：柴油機發電，電動機推進；可用呼吸管航行",
+   "src": "A"
   },
   "quieting": {
    "value": "以低噪音與易維護為設計重點，水下非常安靜",
    "src": "A"
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Daphné-class submarine",
-    "德文維基百科：Daphné-Klasse",
-    "Wikipedia：PNS Hangor (S131)"
-   ]
   },
   "integration": {
    "value": null,
    "searched": [
     "Wikipedia：Daphné-class submarine",
     "德文維基百科：Daphné-Klasse",
-    "Wikipedia：PNS Hangor (S131)"
+    "Wikipedia：PNS Hangor (S131)",
+    "Wikipedia（俄文）：Подводные лодки типа «Дафне»",
+    "Wikipedia（法文）：Classe Daphné",
+    "Wikipedia（日文）：ダフネ級潜水艦"
    ]
   },
   "datalink": {
@@ -152,7 +157,10 @@
    "searched": [
     "Wikipedia：Daphné-class submarine",
     "德文維基百科：Daphné-Klasse",
-    "Wikipedia：PNS Hangor (S131)"
+    "Wikipedia：PNS Hangor (S131)",
+    "Wikipedia（俄文）：Подводные лодки типа «Дафне»",
+    "Wikipedia（法文）：Classe Daphné",
+    "Wikipedia（日文）：ダフネ級潜水艦"
    ]
   },
   "battery": {
@@ -164,12 +172,8 @@
    ]
   },
   "recharge": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Daphné-class submarine",
-    "德文維基百科：Daphné-Klasse",
-    "Wikipedia：PNS Hangor (S131)"
-   ]
+   "value": "用呼吸管在潛望鏡深度開柴油機充電",
+   "src": "A"
   }
  },
  "facts": [],

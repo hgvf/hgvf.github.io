@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kc-135",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "tanker",
@@ -20,6 +20,23 @@
   "SG",
   "CL"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "FR": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ]
+ },
  "summary": "1957 年服役、至今仍是美軍主力的硬管加油機。2025 年「午夜之錘」行動中，幾十架加油機一站接一站，讓 B-2 從密蘇里州直飛伊朗再飛回去。",
  "specs": {
   "first_flight": {
@@ -27,24 +44,15 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "E 型 2009 年除役；R 型仍在服役",
+   "src": "WRU"
   },
   "max_speed_kmh": {
    "value": 933,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "加油機，以航程與可轉供油量衡量"
   },
   "ferry_range_km": {
    "value": 17727,
@@ -72,12 +80,7 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "加油機，不掛武器"
   },
   "length_air_m": {
    "value": 41.53,
@@ -104,14 +107,6 @@
    "value": "每具 96.2 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "armament": {
    "value": "無",
    "src": "A"
@@ -121,32 +116,16 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "3,960 萬美元（1998 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "CFM International（美法合資）",
    "src": "A"
   },
   "seats": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "4 人：正副駕駛、領航員、加油桿操作員",
+   "src": "WFR"
   },
   "datalink": {
    "value": null,
@@ -156,69 +135,42 @@
     "The War Zone：午夜之錘行動已知細節"
    ]
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "加油機，不掛武器"
   },
   "flares": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing KC-135 Stratotanker",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：KC-135空中加油机",
+    "Wikipedia（日文）：KC-135 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 2800,
+   "text": "2,800–3,300",
+   "note": "KC-135A 注水起飛",
+   "src": "WDE"
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing KC-135 Stratotanker",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：KC-135空中加油机",
+    "Wikipedia（日文）：KC-135 (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "沒有專門設計；E 型裝反推力裝置縮短著陸",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing KC-135 Stratotanker",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "本身就是加油機，可為他機空中加油",
+   "src": "A"
   },
   "fuel_offload_kg": {
    "value": 90718,
@@ -325,6 +277,21 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Boeing KC-135 Stratotanker",
+   "url": "https://fr.wikipedia.org/wiki/Boeing_KC-135_Stratotanker"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Boeing KC-135 Stratotanker",
+   "url": "https://ru.wikipedia.org/wiki/Boeing_KC-135_Stratotanker"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Boeing KC-135",
+   "url": "https://de.wikipedia.org/wiki/Boeing_KC-135"
   }
  },
  "equip": {

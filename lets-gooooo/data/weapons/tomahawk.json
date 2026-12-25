@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tomahawk",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -17,6 +17,14 @@
   "US",
   "GB"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "美國長程巡弋飛彈，由水面艦與潛艦發射，1991 年起參與歷次對地打擊。",
  "specs": {
   "range": {
@@ -60,11 +68,10 @@
    "src": "DT"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tomahawk",
-    "Designation-Systems：BGM-109"
-   ]
+   "value": 10,
+   "text": "約 10",
+   "note": "使用 GPS 或 DSMAC",
+   "src": "WTH"
   },
   "flight_altitude_m": {
    "value": 30,

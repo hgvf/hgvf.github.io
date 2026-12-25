@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hai-kun-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -16,6 +16,11 @@
  "countries": [
   "TW"
  ],
+ "branches": {
+  "TW": [
+   "navy"
+  ]
+ },
  "summary": "台灣第一種自製潛艦，外形參考荷蘭劍龍級並改用 X 型艉舵。原型艦海鯤號 2023 年下水，2026 年底仍在海試，已完成操雷試射，交艦時程延後。",
  "specs": {
   "displacement_surf_t": {
@@ -84,14 +89,24 @@
    "value": null,
    "searched": [
     "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
+    "網路搜尋：Hai Kun-class submarine 規格",
+    "Wikipedia（俄文）：Подводные лодки типа IDS",
+    "Wikipedia（德文）：Hai-Kun-Klasse",
+    "Wikipedia（法文）：Classe Hai Kun",
+    "Wikipedia（中文）：海鯤級潛艦",
+    "Wikipedia（日文）：海鯤級潜水艦"
    ]
   },
   "crew": {
    "value": null,
    "searched": [
     "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
+    "網路搜尋：Hai Kun-class submarine 規格",
+    "Wikipedia（俄文）：Подводные лодки типа IDS",
+    "Wikipedia（德文）：Hai-Kun-Klasse",
+    "Wikipedia（法文）：Classe Hai Kun",
+    "Wikipedia（中文）：海鯤級潛艦",
+    "Wikipedia（日文）：海鯤級潜水艦"
    ]
   },
   "drive_type": {
@@ -110,42 +125,11 @@
    "value": "X 型艉舵；水滴型船體",
    "src": "WP"
   },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
-   ]
-  },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
-   ]
+   "value": "中科院規劃，與洛克希德馬丁整合戰鬥系統",
+   "src": "WZH"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Hai Kun-class submarine",
-    "網路搜尋：Hai Kun-class submarine 規格"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Hai Kun-class submarine",
@@ -270,6 +254,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：海鯤級潜水艦",
    "url": "https://ja.wikipedia.org/wiki/海鯤級潜水艦"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：海鯤級潛艦",
+   "url": "https://zh.wikipedia.org/wiki/海鯤級潛艦"
   }
  },
  "variants_note": "目前只有原型艦；後續艦的預算與構型還在審議。",

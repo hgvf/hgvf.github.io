@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nasams",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -28,6 +28,47 @@
   "OM",
   "QA"
  ],
+ "branches": {
+  "NO": [
+   "air"
+  ],
+  "US": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "LT": [
+   "air"
+  ],
+  "AU": [
+   "army"
+  ],
+  "HU": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "OM": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ]
+ },
  "summary": "挪威與美國合作，把 AIM-120 空對空飛彈改成地面發射。發射架可分散到 25 公里外，靠網路連成一片；守華府，也守基輔，台灣已購三套。",
  "specs": {
   "compat_missiles": {
@@ -97,11 +138,8 @@
    "src": "WP"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：NASAMS",
-    "網路搜尋：NASAMS 規格"
-   ]
+   "value": 10,
+   "src": "WRU"
   },
   "emplace_min": {
    "value": null,

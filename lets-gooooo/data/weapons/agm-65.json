@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "agm-65",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -23,6 +23,34 @@
   "JO",
   "TR"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "TW": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ]
+ },
  "summary": "發射後不用管的空對地飛彈，用電視或紅外線鎖住目標。台灣的 F-16、F-5 也使用。",
  "specs": {
   "range": {
@@ -62,22 +90,16 @@
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-65 Maverick",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 1.5,
+   "text": "約 1.5",
+   "src": "WRU"
   },
   "propulsion": {
    "value": "固體火箭",
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-65 Maverick",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "飛行高度隨發射高度與距離改變，沒有固定巡航高度"
   },
   "launch_platforms": {
    "value": "A-10、F-4、F-16、F/A-18 等 25 種飛機",
@@ -88,11 +110,7 @@
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-65 Maverick",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "射後不理，由自身尋標器導引"
   }
  },
  "facts": [],
@@ -183,6 +201,11 @@
    "type": "維基",
    "title": "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
    "url": "https://en.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：AGM-65 Maverick",
+   "url": "https://ru.wikipedia.org/wiki/AGM-65_Maverick"
   }
  },
  "equip": {

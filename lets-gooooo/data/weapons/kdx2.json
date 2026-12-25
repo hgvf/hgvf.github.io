@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kdx2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -16,6 +16,11 @@
  "countries": [
   "KR"
  ],
+ "branches": {
+  "KR": [
+   "navy"
+  ]
+ },
  "summary": "韓國海軍遠洋派遣的主力驅逐艦，常輪派清海部隊。",
  "specs": {
   "displacement_std_t": {
@@ -44,17 +49,19 @@
    "src": "CY"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
-    "中文維基百科：忠武公李舜臣級驅逐艦"
-   ]
+   "value": 4500,
+   "note": "18 節",
+   "src": "WJA"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
-    "中文維基百科：忠武公李舜臣級驅逐艦"
+    "中文維基百科：忠武公李舜臣級驅逐艦",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа «Чхунмугон Ли Сунсин»",
+    "Wikipedia（德文）：Chungmugong-Yi-Sun-sin-Klasse",
+    "Wikipedia（法文）：Classe Chungmugong Yi Sun-sin",
+    "Wikipedia（日文）：李舜臣級駆逐艦"
    ]
   },
   "crew": {
@@ -82,13 +89,6 @@
    "value": "STIR-240 照射雷達 ×2",
    "src": "KZ"
   },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
-    "中文維基百科：忠武公李舜臣級驅逐艦"
-   ]
-  },
   "ew_suite": {
    "value": "SLQ-200(V)5K Sonata",
    "src": "KZ"
@@ -109,7 +109,11 @@
    "value": null,
    "searched": [
     "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
-    "中文維基百科：忠武公李舜臣級驅逐艦"
+    "中文維基百科：忠武公李舜臣級驅逐艦",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа «Чхунмугон Ли Сунсин»",
+    "Wikipedia（德文）：Chungmugong-Yi-Sun-sin-Klasse",
+    "Wikipedia（法文）：Classe Chungmugong Yi Sun-sin",
+    "Wikipedia（日文）：李舜臣級駆逐艦"
    ]
   },
   "combat_system": {
@@ -125,11 +129,8 @@
    "src": "CY"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chungmugong Yi Sun-sin-class destroyer",
-    "Wikipedia：Link 16"
-   ]
+   "value": "KNTDS 戰術資料鏈",
+   "src": "WJA"
   }
  },
  "facts": [

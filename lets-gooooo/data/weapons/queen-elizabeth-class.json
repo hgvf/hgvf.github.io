@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "queen-elizabeth-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "stovl",
@@ -16,13 +16,23 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "英國海軍史上最大的軍艦，滿載約 8 萬噸，兩艘都在服役。沒有彈射器與攔截索，靠 12° 滑躍甲板起降 F-35B，艦橋分成航行與航空管制兩座艦島。",
  "specs": {
   "displacement_std_t": {
    "value": null,
    "searched": [
     "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
+    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格",
+    "Wikipedia（俄文）：Авианосцы типа «Куин Элизабет»",
+    "Wikipedia（德文）：Queen-Elizabeth-Klasse (2017)",
+    "Wikipedia（法文）：Classe Queen Elizabeth (porte-avions)",
+    "Wikipedia（中文）：伊莉莎白女王級航空母艦",
+    "Wikipedia（日文）：クイーン・エリザベス級航空母艦"
    ]
   },
   "displacement_full_t": {
@@ -56,7 +66,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
+    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格",
+    "Wikipedia（俄文）：Авианосцы типа «Куин Элизабет»",
+    "Wikipedia（德文）：Queen-Elizabeth-Klasse (2017)",
+    "Wikipedia（法文）：Classe Queen Elizabeth (porte-avions)",
+    "Wikipedia（中文）：伊莉莎白女王級航空母艦",
+    "Wikipedia（日文）：クイーン・エリザベス級航空母艦"
    ]
   },
   "crew": {
@@ -69,36 +84,16 @@
    "src": "WP"
   },
   "power_shp": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
+   "value": 108000,
+   "src": "WJA"
   },
   "radar": {
    "value": "S1850M 長程對空、Type 997 Artisan 三維",
    "src": "WP"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
-  },
   "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
+   "value": "艦上沒有列出專屬系統；艦載 Merlin 直升機帶完整電戰裝備",
+   "src": "WP"
   },
   "armament": {
    "value": "方陣 ×3、12.7 mm 機槍；30 mm 砲預留",
@@ -148,11 +143,8 @@
    "src": "WP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
+   "value": "設計時就把與美國海軍互通列入考量",
+   "src": "WP"
   },
   "datalink": {
    "value": null,

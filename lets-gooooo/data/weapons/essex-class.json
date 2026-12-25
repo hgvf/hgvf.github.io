@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "essex-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "二戰美國的主力航艦，完成 24 艘。冷戰時其中一批改成反潛航艦（CVS），帶追蹤者反潛機與海王直升機獵潛艦；藍道夫號的編隊在 1962 年逼出 B-59。",
  "specs": {
   "displacement_std_t": {
@@ -52,12 +57,9 @@
    "src": "A"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 42,
+   "note": "設計值 6 週",
+   "src": "WRU"
   },
   "crew": {
    "value": 2631,
@@ -80,22 +82,6 @@
    "value": "Mk 4 或 Mk 12 射控雷達",
    "src": "A"
   },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
   "armament": {
    "value": "完工時：127 mm 砲 ×12、40 mm 砲 32–72 門、20 mm 砲 55–76 門",
    "src": "A"
@@ -105,48 +91,28 @@
    "src": "A"
   },
   "deck": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "飛行甲板長 262.7 m、寬 32.9 m",
+   "src": "WJA"
   },
   "built_count": {
    "value": 24,
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "約 6,800–7,600 萬美元（非官方估計）",
+   "src": "WDE"
   },
   "catapult": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "油壓彈射器；原計畫飛行甲板 2 具、機庫甲板 1 具",
+   "src": "WJA"
   },
   "arresting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "前後兩端原本都裝攔阻索，前端約 1944 年拆除",
+   "src": "WJA"
   },
   "elevators": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "3 部：前、後各 1 部舷內升降機，左舷中部 1 部舷側升降機",
+   "src": "WJA"
   },
   "sortie_rate": {
    "value": null,
@@ -157,36 +123,14 @@
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Essex-class aircraft carrier",
-    "Wikipedia：USS Randolph (CV-15)",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "CADILLAC 系統：把早期警戒機的雷達影像即時傳回航艦",
+   "src": "WJA"
   }
  },
  "facts": [],
@@ -290,6 +234,11 @@
    "type": "Wikipedia",
    "title": "德文維基百科：Essex-Klasse (1942)",
    "url": "https://de.wikipedia.org/wiki/Essex-Klasse_(1942)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Авианосцы типа «Эссекс»",
+   "url": "https://ru.wikipedia.org/wiki/Авианосцы_типа_«Эссекс»"
   }
  },
  "equip": {

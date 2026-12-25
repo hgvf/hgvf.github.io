@@ -73,7 +73,7 @@ function build() {
   console.log(`已更新 data/generated：武器 ${W.length}、戰例 ${B.length}、圖檔 ${Object.keys(files).length}`);
 }
 const roles = c => Object.entries(c.roles || {}).map(([k, v]) => `\`${k}\` ${v.zh}${v.gen ? `（另填 \`generation\`：${v.gen.join('、')}）` : ''}${v.add ? '（要多填，見下）' : ''}`).join('、');
-const line = x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`;
+const line = x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}${x.from ? `（可由 ${x.from.map(s => `\`equip.${s}\``).join('、')} 帶入）` : ''}`;
 const omit = c => { const l = Object.entries(c.roles || {}).filter(([, v]) => v.equip_omit); return l.length ? `\n\n不用填的格子：${l.map(([r, v]) => `\`${r}\` 免 ${v.equip_omit.map(k => SPEC.equip[k].label).join('、')}`).join('；')}。` : ''; };
 const slotLine = f => `- \`equip.${f.key}\` ${f.label}：${f.hint}`;
 /** Keeps the spec tables inside the skill in step with weapon-spec.json. */

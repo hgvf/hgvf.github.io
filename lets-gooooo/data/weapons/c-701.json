@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "c-701",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "light",
@@ -17,6 +17,14 @@
   "CN",
   "IR"
  ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "IR": [
+   "irgc"
+  ]
+ },
  "summary": "用來打小艇的輕型飛彈，可從直升機、卡車或快艇發射。有分析認為 2006 年打中哈尼特號的是它，不是 C-802。",
  "specs": {
   "range": {
@@ -56,7 +64,9 @@
    "value": null,
    "searched": [
     "Wikipedia：YJ-7",
-    "Wikipedia：INS Hanit"
+    "Wikipedia：INS Hanit",
+    "Wikipedia（法文）：C-701",
+    "Wikipedia（日文）：YJ-7 (ミサイル)"
    ]
   },
   "guidance": {
@@ -82,15 +92,14 @@
    "value": null,
    "searched": [
     "Wikipedia：YJ-7",
-    "Wikipedia：INS Hanit"
+    "Wikipedia：INS Hanit",
+    "Wikipedia（法文）：C-701",
+    "Wikipedia（日文）：YJ-7 (ミサイル)"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：YJ-7",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": "有簡單資料鏈，可在飛行中更換目標",
+   "src": "WFR"
   }
  },
  "facts": [],
@@ -160,6 +169,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：YJ-7 (ミサイル)",
    "url": "https://ja.wikipedia.org/wiki/YJ-7_(ミサイル)"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：C-701",
+   "url": "https://fr.wikipedia.org/wiki/C-701"
   }
  },
  "equip": {
@@ -211,5 +225,9 @@
     "src": "A"
    }
   ]
+ },
+ "year_text": {
+  "text": "1990 年代（珠海航展公開）",
+  "src": "A"
  }
 }

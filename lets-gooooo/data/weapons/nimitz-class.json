@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "nimitz-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -16,14 +16,17 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "10 萬噸核動力航艦，造了 10 艘，1975 年起是美國海軍的主力。4 具蒸汽彈射器、可載約 64 到 90 架飛機，反應爐 20 到 25 年才換一次燃料。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Nimitz-class aircraft carrier",
-    "網路搜尋：Nimitz-class aircraft carrier 規格"
-   ]
+   "value": 74086,
+   "text": "74,086 以上",
+   "src": "WJA"
   },
   "displacement_full_t": {
    "value": 101600,
@@ -50,19 +53,12 @@
    "text": "30+"
   },
   "range_nm": {
-   "value": null,
-   "src": "WP",
-   "searched": [
-    "Wikipedia：Nimitz-class（只寫不受燃料限制，20–25 年換料一次）",
-    "網路搜尋：Nimitz-class range"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Nimitz-class aircraft carrier",
-    "網路搜尋：Nimitz-class aircraft carrier 規格"
-   ]
+   "value": 100,
+   "note": "依糧食計；航空燃油約 30 天",
+   "src": "WRU"
   },
   "crew": {
    "value": 6012,
@@ -136,30 +132,17 @@
     "網路搜尋：Nimitz-class aircraft carrier 規格"
    ]
   },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Nimitz-class aircraft carrier",
-    "網路搜尋：Nimitz-class aircraft carrier 規格"
-   ]
-  },
   "launchers": {
    "value": "Mk 29 八聯裝、Mk 49 21 聯裝；沒有垂直發射系統",
    "src": "WP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Nimitz-class aircraft carrier",
-    "網路搜尋：Nimitz-class aircraft carrier 規格"
-   ]
+   "value": "NTDS／ACDS",
+   "src": "WRU"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Nimitz-class aircraft carrier",
-    "網路搜尋：Nimitz-class aircraft carrier 規格"
-   ]
+   "value": "Link 4A、Link 11、Link 14、Link 16",
+   "src": "WRU"
   }
  },
  "facts": [
@@ -392,6 +375,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：ニミッツ級航空母艦",
    "url": "https://ja.wikipedia.org/wiki/ニミッツ級航空母艦"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Авианосцы типа «Нимиц»",
+   "url": "https://ru.wikipedia.org/wiki/Авианосцы_типа_«Нимиц»"
   }
  },
  "ships_note": "母港為摘要資料，待核對。",

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mi-17",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "transport",
@@ -23,6 +23,32 @@
   "EG",
   "VN"
  ],
+ "branches": {
+  "SU": [
+   "army"
+  ],
+  "RU": [
+   "army"
+  ],
+  "IN": [
+   "air"
+  ],
+  "PK": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ]
+ },
  "summary": "Mi-8 換上更強引擎的外銷型，全球產量超過一萬架的運輸直升機。2019 年 2 月 27 日，印度自己的防空飛彈把一架 Mi-17 誤打下來，機上六人與地面一人死亡。",
  "specs": {
   "first_flight": {
@@ -30,12 +56,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 280,
@@ -112,34 +134,14 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
+   "value": "約 1,800 萬美元（2014 年）",
+   "src": "WZH"
   },
   "engine_maker": {
    "value": "俄羅斯 Klimov",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Mil Mi-17",
@@ -155,29 +157,8 @@
     "Wikipedia：SPYDER"
    ]
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
-  },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mil Mi-17",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "Wikipedia：SPYDER"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "cabin": {
    "value": "士兵 24 名或擔架 12 副",
@@ -260,6 +241,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：Mi-17 (航空機)",
    "url": "https://ja.wikipedia.org/wiki/Mi-17_(航空機)"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：Mi-17直昇機",
+   "url": "https://zh.wikipedia.org/wiki/Mi-17直昇機"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "slq32",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "ew",
  "role": "suite",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "hotspot": "slq32",
  "summary": "美國軍艦的標準電子戰系統，能告警、辨識雷達並自動施放誘餌，部分型號可主動干擾。",
  "specs": {
@@ -24,11 +29,8 @@
    "src": "WS"
   },
   "band": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AN/SLQ-32",
-    "中文維基百科：AN/SLQ-32 電子戰系統"
-   ]
+   "value": "Band 1：0.25–2 GHz；Band 2：2–10 GHz；Band 3 更高頻",
+   "src": "WJA"
   },
   "mode": {
    "value": "(V)1／2 只偵收；(V)3、4、5、7 可主動干擾",
@@ -45,15 +47,13 @@
    "value": null,
    "searched": [
     "Wikipedia：AN/SLQ-32",
-    "中文維基百科：AN/SLQ-32 電子戰系統"
+    "中文維基百科：AN/SLQ-32 電子戰系統",
+    "Wikipedia：AN/SLQ-32 electronic warfare suite",
+    "Wikipedia（中文）：AN/SLQ-32電子戰系統"
    ]
   },
   "ready_rounds": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AN/SLQ-32",
-    "中文維基百科：AN/SLQ-32 電子戰系統"
-   ]
+   "na": "電子戰系統，不發射彈藥"
   }
  },
  "facts": [
@@ -137,6 +137,11 @@
    "type": "維基",
    "title": "Wikipedia：Nimitz-class aircraft carrier",
    "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AN/SLQ-32",
+   "url": "https://ja.wikipedia.org/wiki/AN/SLQ-32"
   }
  },
  "equip": {

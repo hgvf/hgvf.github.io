@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ghadr-110",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "mrbm",
@@ -16,6 +16,11 @@
  "countries": [
   "IR"
  ],
+ "branches": {
+  "IR": [
+   "irgc"
+  ]
+ },
  "summary": "流星 3 型的加長改良版，射程約 1,800–2,000 公里，發射準備時間縮到約半小時。2024 年 4 月齊射列名的型號之一。",
  "specs": {
   "range": {
@@ -41,34 +46,22 @@
    "src": "A"
   },
   "diameter_cm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 125,
+   "src": "WDE"
   },
   "warhead_kg": {
    "value": 1000,
    "text": "650–1,000",
    "src": "A"
   },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
   "guidance": {
    "value": "慣性＋GPS",
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 30,
+   "text": "30–50",
+   "src": "A"
   },
   "apogee_km": {
    "value": null,
@@ -92,13 +85,6 @@
     "Wikipedia：April 2024 Iranian strikes on Israel"
    ]
   },
-  "launcher_vehicle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
   "basing": {
    "value": null,
    "searched": [
@@ -112,25 +98,17 @@
    "src": "A"
   },
   "warhead_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 1,
+   "note": "500–800 kg 破片彈頭",
+   "src": "WDE"
   },
   "stages": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "2 節：第一節液態、第二節固態",
+   "src": "A"
   },
   "decoys": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ghadr-110",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "機動性比 Shahab-3 高",
+   "src": "A"
   }
  },
  "facts": [],
@@ -198,6 +176,11 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Ghadr-110",
+   "url": "https://de.wikipedia.org/wiki/Ghadr-110"
   }
  },
  "equip": {

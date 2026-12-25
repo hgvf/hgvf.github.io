@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type-209",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -31,6 +31,56 @@
   "ZA",
   "EG"
  ],
+ "branches": {
+  "AR": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "CO": [
+   "navy"
+  ],
+  "VE": [
+   "navy"
+  ],
+  "EC": [
+   "navy"
+  ],
+  "PT": [
+   "navy"
+  ],
+  "ZA": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ]
+ },
  "summary": "德國專做外銷的柴電潛艦，蓋了六十多艘，十幾國海軍在用。1982 年阿根廷的聖路易斯號單艘出海，讓英國特遣艦隊花了大量反潛彈藥去找它，卻始終沒找到。",
  "specs": {
   "displacement_surf_t": {
@@ -85,12 +135,8 @@
    ]
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
+   "value": 50,
+   "src": "WRU"
   },
   "crew": {
    "value": 33,
@@ -105,62 +151,18 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
+   "value": "柴電：4 具柴油機發電，單軸電動機推進",
+   "src": "A"
   },
   "quieting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
+   "value": "所有機械裝在與艇殼隔離的底座上",
+   "src": "WRU"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
+   "value": "智利艇 2009 年改裝 SUBTICS 戰鬥管理系統",
+   "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Type 209 submarine",
@@ -182,24 +184,16 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
+   "value": "2.85 億美元（南非 209／1400，2006 年）",
+   "src": "A"
   },
   "battery": {
    "value": "120 芯電池組 4 組",
    "src": "A"
   },
   "recharge": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 209 submarine",
-    "Wikipedia：ARA San Luis (S-32)",
-    "Warrior Maven：便宜的柴電潛艦能對付任何海軍"
-   ]
+   "value": "用呼吸管或浮出水面充電",
+   "src": "WRU"
   }
  },
  "facts": [],
@@ -290,6 +284,11 @@
    "type": "分析",
    "title": "Warrior Maven：便宜的柴電潛艦能對付任何海軍",
    "url": "https://warriormaven.com/news/sea/how-history-proves-cheap-diesel-submarines-can-take-on-any-navy"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки типа 209",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_типа_209"
   }
  },
  "equip": {

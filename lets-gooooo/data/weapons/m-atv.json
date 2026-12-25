@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m-atv",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "apc",
@@ -21,6 +21,27 @@
   "PL",
   "HR"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "marines"
+  ],
+  "AE": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "HR": [
+   "army"
+  ]
+ },
  "summary": "為了阿富汗山路做的小型防地雷車，V 形車底可以把爆炸往兩側推。哈沙姆之戰的快反部隊開著五輛趕去支援，車頂 .50 機槍擋得住步兵，打不穿戰車。",
  "specs": {
   "weight_t": {
@@ -75,49 +96,25 @@
    "value": "美國 Caterpillar",
    "src": "A"
   },
-  "main_gun": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Oshkosh M-ATV",
-    "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
-   ]
-  },
   "secondary_guns": {
    "value": "7.62 mm M240、.50 M2 或 40 mm Mk 19（可遙控）",
    "src": "A"
   },
   "ready_rounds": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Oshkosh M-ATV",
-    "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "na": "沒有主砲彈艙，車頂只裝機槍或榴彈發射器"
   },
   "fire_control": {
    "value": null,
    "searched": [
     "Wikipedia：Oshkosh M-ATV",
     "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Oshkosh M-ATV",
-    "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
+    "Wikipedia：Battle of Khasham",
+    "Wikipedia（中文）：奥什科什M-ATV"
    ]
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Oshkosh M-ATV",
-    "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "遙控武器站為三軸穩定（R400S-Mk2 型）",
+   "src": "A"
   },
   "bms": {
    "value": null,
@@ -139,14 +136,6 @@
     "Wikipedia：Battle of Khasham"
    ]
   },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Oshkosh M-ATV",
-    "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
-   ]
-  },
   "soft_kill": {
    "value": null,
    "searched": [
@@ -156,12 +145,8 @@
    ]
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Oshkosh M-ATV",
-    "The War Horse：特戰隊員首度公開細節",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 1.4,
+   "src": "WRU"
   },
   "obstacle": {
    "value": null,
@@ -314,6 +299,11 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khasham",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Oshkosh M-ATV",
+   "url": "https://ru.wikipedia.org/wiki/Oshkosh_M-ATV"
   }
  },
  "equip": {

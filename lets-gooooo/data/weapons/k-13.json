@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "k-13",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -23,14 +23,41 @@
   "PL",
   "CU"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "navy",
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "SY": [
+   "air"
+  ],
+  "PL": [
+   "navy",
+   "air"
+  ],
+  "CU": [
+   "air"
+  ]
+ },
  "summary": "蘇聯取得一枚沒有爆炸的響尾蛇之後仿製出來的紅外線飛彈，來源就是 1958 年台海空戰。越戰時成了米格-21 的主要武器。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：K-13 (missile)",
-    "Wikipedia：AIM-9 Sidewinder"
-   ]
+   "value": 7.6,
+   "text": "0.9–7.6",
+   "note": "R-3S 型",
+   "src": "WRU"
   },
   "min_range_km": {
    "value": 1,
@@ -63,20 +90,6 @@
    "value": 7.4,
    "src": "A"
   },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：K-13 (missile)",
-    "Wikipedia：AIM-9 Sidewinder"
-   ]
-  },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：K-13 (missile)",
-    "Wikipedia：AIM-9 Sidewinder"
-   ]
-  },
   "guidance": {
    "value": "紅外線歸向",
    "src": "A"
@@ -100,22 +113,19 @@
    "value": null,
    "searched": [
     "Wikipedia：K-13 (missile)",
-    "Wikipedia：AIM-9 Sidewinder"
+    "Wikipedia：AIM-9 Sidewinder",
+    "Wikipedia（俄文）：К-13 (авиационная ракета)",
+    "Wikipedia（德文）：Wympel R-3",
+    "Wikipedia（法文）：Vympel K-13",
+    "Wikipedia（中文）：AA-2飛彈",
+    "Wikipedia（日文）：R-3 (ミサイル)"
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：K-13 (missile)",
-    "Wikipedia：AIM-9 Sidewinder"
-   ]
+   "na": "1960 年代的飛彈，早於頭盔瞄具"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：K-13 (missile)",
-    "Wikipedia：AIM-9 Sidewinder"
-   ]
+   "na": "紅外線尋標，發射後自己追熱源"
   }
  },
  "facts": [],
@@ -211,6 +221,11 @@
    "type": "維基",
    "title": "Wikipedia：AIM-9 Sidewinder",
    "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：К-13 (авиационная ракета)",
+   "url": "https://ru.wikipedia.org/wiki/К-13_(авиационная_ракета)"
   }
  },
  "equip": {

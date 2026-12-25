@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm6",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "標準飛彈的多用途型，換主動雷達導引頭，可防空、末段攔截彈道飛彈，也能反艦。",
  "specs": {
   "weight_kg": {
@@ -35,7 +40,8 @@
    "value": null,
    "searched": [
     "Wikipedia：RIM-174 Standard ERAM",
-    "Designation-Systems：RIM-174"
+    "Designation-Systems：RIM-174",
+    "Wikipedia（俄文）：SM-6"
    ]
   },
   "ceiling_m": {
@@ -71,19 +77,8 @@
    "value": "Mk 41 垂直發射；陸基 Typhon",
    "src": "W174"
   },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-174 Standard ERAM",
-    "Designation-Systems：RIM-174"
-   ]
-  },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-174 Standard ERAM",
-    "Designation-Systems：RIM-174"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
    "value": "約 432 萬美元（FY2021 平均）",

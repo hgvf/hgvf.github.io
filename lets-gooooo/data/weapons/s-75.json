@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-75",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -26,6 +26,41 @@
   "PL",
   "DE"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "SY": [
+   "ad"
+  ],
+  "CU": [
+   "air"
+  ],
+  "IQ": [
+   "ad"
+  ],
+  "IN": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ]
+ },
  "summary": "冷戰最有名的高空防空飛彈。第一個戰果是 1959 年在北京附近擊落中華民國空軍的 RB-57D，隔年又擊落鮑爾斯的 U-2。",
  "specs": {
   "compat_missiles": {
@@ -37,20 +72,13 @@
    "src": "A"
   },
   "min_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-75 Dvina",
-    "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 7,
+   "src": "WRU"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-75 Dvina",
-    "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 30000,
+   "text": "1,000–30,000",
+   "src": "WDE"
   },
   "launcher_vehicle": {
    "value": "單軌地面發射架（固定陣地）",
@@ -64,48 +92,28 @@
    "value": "發射架 ×6 圍繞導引雷達，另有約 6 枚備彈在拖車上",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-75 Dvina",
-    "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
   "fire_control_radar": {
    "value": "Fan Song（北約代號）",
    "src": "A"
   },
   "engage_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-75 Dvina",
-    "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 1,
+   "note": "可同時導引 3 枚飛彈打同一目標",
+   "src": "WJA"
   },
   "tracks": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-75 Dvina",
-    "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "c2": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-75 Dvina",
-    "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "後期中國型同時追蹤 6 個目標、導引 3 枚飛彈",
+   "src": "A"
   },
   "integration": {
    "value": null,
    "searched": [
     "Wikipedia：S-75 Dvina",
     "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：С-75",
+    "Wikipedia（中文）：S-75导弹",
+    "Wikipedia（日文）：S-75 (ミサイル)"
    ]
   },
   "datalink": {
@@ -121,7 +129,10 @@
    "searched": [
     "Wikipedia：S-75 Dvina",
     "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：С-75",
+    "Wikipedia（中文）：S-75导弹",
+    "Wikipedia（日文）：S-75 (ミサイル)"
    ]
   },
   "emplace_min": {
@@ -129,7 +140,10 @@
    "searched": [
     "Wikipedia：S-75 Dvina",
     "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：С-75",
+    "Wikipedia（中文）：S-75导弹",
+    "Wikipedia（日文）：S-75 (ミサイル)"
    ]
   },
   "mobility": {
@@ -141,7 +155,10 @@
    "searched": [
     "Wikipedia：S-75 Dvina",
     "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：С-75",
+    "Wikipedia（中文）：S-75导弹",
+    "Wikipedia（日文）：S-75 (ミサイル)"
    ]
   },
   "built_count": {
@@ -154,7 +171,10 @@
    "searched": [
     "Wikipedia：S-75 Dvina",
     "Wikipedia：1960 U-2 incident",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：С-75",
+    "Wikipedia（中文）：S-75导弹",
+    "Wikipedia（日文）：S-75 (ミサイル)"
    ]
   }
  },
@@ -245,6 +265,21 @@
    "type": "維基",
    "title": "Wikipedia：Operation Mole Cricket 19",
    "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：S-75",
+   "url": "https://de.wikipedia.org/wiki/S-75"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：С-75",
+   "url": "https://ru.wikipedia.org/wiki/С-75"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：S-75 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/S-75_(ミサイル)"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-ck-1",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -20,6 +20,11 @@
  "countries": [
   "TW"
  ],
+ "branches": {
+  "TW": [
+   "air"
+  ]
+ },
  "summary": "台灣自製的雙發輕型戰機。因為買不到 F-16 才自行開發，搭配天劍一型與天劍二型飛彈；131 架撥交空軍，現在由台南與清泉崗的聯隊使用。",
  "specs": {
   "first_flight": {
@@ -36,11 +41,9 @@
    "note": "1.8 馬赫，高空"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": 1100,
+   "note": "帶 3 具副油箱；無副油箱緊急攔截 130 km",
+   "src": "WZH"
   },
   "ferry_range_km": {
    "value": 1100,
@@ -52,11 +55,8 @@
    "src": "WP"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": 254,
+   "src": "WDE"
   },
   "empty_kg": {
    "value": 6486,
@@ -67,11 +67,8 @@
    "src": "WP"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": 4000,
+   "src": "WZH"
   },
   "hardpoints": {
    "value": "9 處",
@@ -117,11 +114,8 @@
    "note": "含原型機；空軍 131 架，內含預量產 6 架"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": "C 型新台幣 6 億 6,063 萬元；D 型 6 億 8,044 萬元",
+   "src": "WZH"
   },
   "engine_maker": {
    "value": "Honeywell／ITEC",
@@ -154,42 +148,59 @@
    "value": null,
    "searched": [
     "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
+    "網路搜尋：F-CK-1 Ching-kuo 規格",
+    "Wikipedia：AIDC F-CK-1 Ching-kuo",
+    "Wikipedia（法文）：AIDC F-CK-1 Ching-Kuo",
+    "Wikipedia（中文）：F-CK-1經國號戰鬥機",
+    "Wikipedia（日文）：F-CK-1 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
+    "網路搜尋：F-CK-1 Ching-kuo 規格",
+    "Wikipedia：AIDC F-CK-1 Ching-kuo",
+    "Wikipedia（法文）：AIDC F-CK-1 Ching-Kuo",
+    "Wikipedia（中文）：F-CK-1經國號戰鬥機",
+    "Wikipedia（日文）：F-CK-1 (航空機)"
    ]
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
+    "網路搜尋：F-CK-1 Ching-kuo 規格",
+    "Wikipedia：AIDC F-CK-1 Ching-kuo",
+    "Wikipedia（法文）：AIDC F-CK-1 Ching-Kuo",
+    "Wikipedia（中文）：F-CK-1經國號戰鬥機",
+    "Wikipedia（日文）：F-CK-1 (航空機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
+    "網路搜尋：F-CK-1 Ching-kuo 規格",
+    "Wikipedia：AIDC F-CK-1 Ching-kuo",
+    "Wikipedia（法文）：AIDC F-CK-1 Ching-Kuo",
+    "Wikipedia（中文）：F-CK-1經國號戰鬥機",
+    "Wikipedia（日文）：F-CK-1 (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": "C／D 型改良時加強短場起降能力",
+   "src": "WZH"
   },
   "refuel": {
    "value": null,
    "searched": [
     "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
+    "網路搜尋：F-CK-1 Ching-kuo 規格",
+    "Wikipedia：AIDC F-CK-1 Ching-kuo",
+    "Wikipedia（法文）：AIDC F-CK-1 Ching-Kuo",
+    "Wikipedia（中文）：F-CK-1經國號戰鬥機",
+    "Wikipedia（日文）：F-CK-1 (航空機)"
    ]
   },
   "afterburner": {
@@ -220,18 +231,13 @@
    "note": "乾淨構型"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": 9,
+   "text": "+9／−3",
+   "src": "WZH"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-CK-1 Ching-kuo",
-    "網路搜尋：F-CK-1 Ching-kuo 規格"
-   ]
+   "value": "沒有整體匿蹤設計；S 形進氣道減少雷達回波",
+   "src": "WZH"
   }
  },
  "facts": [
@@ -339,6 +345,16 @@
    "type": "資料庫",
    "title": "MILAVIA：F-CK-1 specifications",
    "url": "https://milavia.net/aircraft/ching-kuo/ching-kuo_specs.htm"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：F-CK-1經國號戰鬥機",
+   "url": "https://zh.wikipedia.org/wiki/F-CK-1經國號戰鬥機"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AIDC F-CK-1",
+   "url": "https://de.wikipedia.org/wiki/AIDC_F-CK-1"
   }
  },
  "combat_note": "沒有實戰紀錄；日常執行對共機的攔截監視。",

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "bmp-1",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "ifv",
@@ -26,6 +26,41 @@
   "LY",
   "UA"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "SK": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "世界第一種大量生產的步兵戰鬥車：步兵坐在車裡就能打，又能跟上戰車。卡夫吉之戰伊拉克第 5 機械化師的主力。",
  "specs": {
   "weight_t": {
@@ -71,11 +106,8 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "UTD-20（V 型 6 缸柴油機）",
+   "src": "A"
   },
   "main_gun": {
    "value": "73 mm 2A28 低壓滑膛砲（40 發）",
@@ -90,32 +122,15 @@
    "src": "A"
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "原型沒有電腦射控；Kliver 砲塔改良案才有",
+   "src": "A"
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "沒有；行進間無法準確射擊",
+   "src": "A"
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "滾軋鋼板，最薄 6 mm",
@@ -128,26 +143,8 @@
     "Wikipedia：Battle of Khafji"
    ]
   },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "兩棲車，直接浮在水上渡河"
   },
   "obstacle": {
    "value": "可浮渡，水上 7 km/h",
@@ -162,7 +159,8 @@
    "value": null,
    "searched": [
     "Wikipedia：BMP-1",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：БМП-1"
    ]
   },
   "caliber_mm_main": {

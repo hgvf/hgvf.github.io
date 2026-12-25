@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "balao-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -27,6 +27,44 @@
   "ES",
   "NL"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "VE": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "NL": [
+   "navy"
+  ]
+ },
  "summary": "美國二戰建造最多的潛艦，戰後改裝流線外殼、大電池與呼吸管，賣給許多盟國。阿根廷聖塔菲號 1982 年被英國直升機打殘；台灣的海豹號至今仍在服役。",
  "specs": {
   "displacement_surf_t": {
@@ -76,12 +114,9 @@
    ]
   },
   "submerged_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "value": 2,
+   "note": "潛航 2 節可撐 48 小時",
+   "src": "WJA"
   },
   "endurance_days": {
    "value": 75,
@@ -101,64 +136,26 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "value": "4 具柴油機帶動發電機，電動機推進；潛航靠蓄電池",
+   "src": "WRU"
   },
   "quieting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "value": "後期改用低速雙電樞電動機直接帶動軸，拿掉減速齒輪，安靜許多",
+   "src": "A"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   },
   "sensors": {
    "value": "潛望鏡、水面搜索雷達",
    "src": "A"
   },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
-  },
   "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Balao-class submarine",
-    "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "value": "戰後 Fleet Snorkel 等改裝加裝電子支援系統（ESM）",
+   "src": "A"
   },
   "tubes": {
    "value": "533 mm 魚雷管 ×10（艦艏 6、艦艉 4）",
@@ -177,7 +174,12 @@
    "searched": [
     "Wikipedia：Balao-class submarine",
     "Wikipedia：ARA Santa Fe (S-21)",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
+    "Wikipedia（俄文）：Подводные лодки типа «Балао»",
+    "Wikipedia（德文）：Balao-Klasse",
+    "Wikipedia（法文）：Classe Balao",
+    "Wikipedia（中文）：巴劳鱵级潜艇",
+    "Wikipedia（日文）：バラオ級潜水艦"
    ]
   },
   "battery": {
@@ -319,6 +321,16 @@
    "type": "政府",
    "title": "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
    "url": "https://www.argentina.gob.ar/armada/ataque-al-submarino-ara-santa-fe"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：バラオ級潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/バラオ級潜水艦"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки типа «Балао»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_типа_«Балао»"
   }
  },
  "equip": {

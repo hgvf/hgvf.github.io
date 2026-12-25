@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "rafale",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -21,6 +21,28 @@
   "GR",
   "HR"
  ],
+ "branches": {
+  "FR": [
+   "navy",
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "IN": [
+   "navy",
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "HR": [
+   "air"
+  ]
+ },
  "summary": "法國的雙引擎前翼三角翼戰機，陸基與航艦都能用。印度購入 36 架；2025 年 5 月首夜空戰後，巴基斯坦宣稱擊落多架，國際查證至少有一架失落的證據。",
  "generation": {
   "value": 4.5,
@@ -32,11 +54,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1912,
@@ -115,11 +134,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "1.011 億歐元（F3+，2010 年）",
+   "src": "A"
   },
   "engine_maker": {
    "value": "法國 Safran",
@@ -134,11 +150,8 @@
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "Link 16（MIDS-LVT 終端機）",
+   "src": "WFR"
   },
   "ew_suite": {
    "value": "SPECTRA",
@@ -149,60 +162,38 @@
    "src": "A"
   },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "4 具模組化干擾彈發射器，向上彈射",
+   "src": "WFR"
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 400,
+   "text": "約 400",
+   "note": "不用彈射器",
+   "src": "WDE"
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（日文）：ラファール (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "不用彈射器約 400 m 起飛",
+   "src": "WDE"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可空中加油",
+   "src": "A"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "有（M88 渦扇）",
+   "src": "WFR"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "機翼下方兩側，S 形進氣道遮住壓縮機葉片",
+   "src": "WRU"
   },
   "hobs": {
    "value": null,
@@ -212,18 +203,12 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "有頭盔顯示器，F4 標準再強化",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 1.03,
+   "src": "WRU"
   },
   "g_limit": {
    "value": 9,
@@ -231,11 +216,8 @@
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Rafale",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "不是全向匿蹤；外形與材料降低雷達與紅外線訊號",
+   "src": "A"
   }
  },
  "facts": [],
@@ -307,6 +289,16 @@
    "type": "Wikipedia",
    "title": "法文維基百科：Dassault Rafale",
    "url": "https://fr.wikipedia.org/wiki/Dassault_Rafale"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Dassault Rafale",
+   "url": "https://de.wikipedia.org/wiki/Dassault_Rafale"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Dassault Rafale",
+   "url": "https://ru.wikipedia.org/wiki/Dassault_Rafale"
   }
  },
  "equip": {

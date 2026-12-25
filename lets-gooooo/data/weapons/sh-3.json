@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sh-3",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -26,6 +26,45 @@
   "DE",
   "NO"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "CA": [
+   "navy",
+   "air"
+  ],
+  "IT": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ]
+ },
  "summary": "第一種能同時搜索又攻擊的全天候反潛直升機，可以懸停把聲納放進海裡。1962 年與反潛航艦一起在加勒比海找蘇聯潛艦。",
  "specs": {
   "first_flight": {
@@ -41,18 +80,12 @@
    "src": "A"
   },
   "ferry_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 970,
+   "src": "WJA"
   },
   "endurance_h": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 4,
+   "src": "A"
   },
   "ceiling_m": {
    "value": 4481,
@@ -70,7 +103,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：SH-3海王直昇機",
+    "Wikipedia（日文）：SH-3 (航空機)"
    ]
   },
   "length_air_m": {
@@ -95,13 +130,6 @@
    "value": "通用電氣 T58 渦軸 ×2",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
   "armament": {
    "value": "魚雷或深水炸彈最多 4 枚；部分型號可帶反艦飛彈",
    "src": "A"
@@ -115,60 +143,22 @@
    "value": null,
    "searched": [
     "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：SH-3海王直昇機",
+    "Wikipedia（日文）：SH-3 (航空機)"
    ]
   },
   "engine_maker": {
    "value": "美國通用電氣",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
   "refuel": {
    "value": null,
    "searched": [
     "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：SH-3海王直昇機",
+    "Wikipedia（日文）：SH-3 (航空機)"
    ]
   },
   "mission_sensors": {
@@ -176,11 +166,8 @@
    "src": "A"
   },
   "sonobuoys": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sikorsky SH-3 Sea King",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "ARR-75 系統，可用多種聲納浮標",
+   "src": "A"
   },
   "shipborne": {
    "value": null,
@@ -268,6 +255,11 @@
    "type": "Wikipedia",
    "title": "中文維基百科：SH-3海王直昇機",
    "url": "https://zh.wikipedia.org/wiki/SH-3海王直昇機"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：SH-3 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/SH-3_(航空機)"
   }
  },
  "equip": {

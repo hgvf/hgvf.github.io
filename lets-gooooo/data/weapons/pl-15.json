@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pl-15",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -17,6 +17,15 @@
   "CN",
   "PK"
  ],
+ "branches": {
+  "CN": [
+   "navy",
+   "air"
+  ],
+  "PK": [
+   "air"
+  ]
+ },
  "summary": "中國的長程主動雷達導引飛彈，外銷型 PL-15E 射程約 145 公里。2025 年 5 月由巴基斯坦殲-10C 發射，是它第一次實戰。",
  "specs": {
   "range": {
@@ -28,7 +37,8 @@
    "value": null,
    "searched": [
     "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：霹靂-15"
    ]
   },
   "speed_mach": {
@@ -53,14 +63,16 @@
    "value": null,
    "searched": [
     "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：霹靂-15"
    ]
   },
   "warhead_kg": {
    "value": null,
    "searched": [
     "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：霹靂-15"
    ]
   },
   "warhead_type": {
@@ -74,7 +86,8 @@
    "value": null,
    "searched": [
     "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：霹靂-15"
    ]
   },
   "guidance": {
@@ -82,11 +95,7 @@
    "src": "A"
   },
   "off_boresight_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不以尋標器離軸角為規格"
   },
   "propulsion": {
    "value": "雙脈衝固體火箭",
@@ -100,22 +109,16 @@
    "value": null,
    "searched": [
     "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：霹靂-15"
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不靠頭盔指向"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PL-15",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可由預警機經 XS-3 戰術資料鏈導引",
+   "src": "A"
   }
  },
  "facts": [],

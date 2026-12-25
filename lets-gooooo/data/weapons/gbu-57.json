@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "gbu-57",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "bomb",
  "role": "penetrator",
@@ -16,15 +16,15 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
  "summary": "重 12 噸多的鑽地炸彈，只有 B-2 帶得動，專門打山裡和地底的設施。2025 年 6 月 22 日首次實戰，14 枚落在伊朗福爾多與納坦茲。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-57A/B MOP",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "自由落體炸彈，距離取決於投放高度與速度"
   },
   "weight_kg": {
    "value": 12304,
@@ -48,14 +48,6 @@
    "value": "Eglin 高強度合金鋼殼侵徹彈",
    "src": "A"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-57A/B MOP",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "guidance": {
    "value": "GPS＋慣性",
    "src": "A"
@@ -65,7 +57,8 @@
    "searched": [
     "Wikipedia：GBU-57A/B MOP",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（德文）：GBU-57 Massive Ordnance Penetrator"
    ]
   },
   "launch_platforms": {
@@ -73,12 +66,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-57A/B MOP",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "350 萬美元",
+   "src": "WDE"
   }
  },
  "facts": [],
@@ -152,6 +141,11 @@
    "type": "新聞",
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：GBU-57 Massive Ordnance Penetrator",
+   "url": "https://de.wikipedia.org/wiki/GBU-57_Massive_Ordnance_Penetrator"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "2k12-kub",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -31,6 +31,56 @@
   "CU",
   "VN"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "SY": [
+   "ad"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "LY": [
+   "ad"
+  ],
+  "IQ": [
+   "ad"
+  ],
+  "RS": [
+   "air"
+  ],
+  "PL": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "SK": [
+   "air"
+  ],
+  "HU": [
+   "air"
+  ],
+  "BG": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "CU": [
+   "army"
+  ],
+  "VN": [
+   "air"
+  ]
+ },
  "summary": "跟著裝甲部隊走的履帶防空系統，一輛雷達車帶四輛三聯裝發射車。1973 年讓以色列空軍吃足苦頭，1982 年在貝卡谷地幾乎全滅。",
  "specs": {
   "compat_missiles": {
@@ -45,15 +95,15 @@
    "value": null,
    "searched": [
     "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：Куб (зенитный ракетный комплекс)",
+    "Wikipedia（法文）：2K12 Koub",
+    "Wikipedia（中文）：SA-6导弹"
    ]
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 14000,
+   "src": "A"
   },
   "launcher_vehicle": {
    "value": "2P25 履帶發射車",
@@ -76,64 +126,40 @@
    "src": "A"
   },
   "engage_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 1,
+   "note": "每個連；Kub-M4 為 2 個",
+   "src": "A"
   },
   "tracks": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "c2": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "每個連同時接戰 1 個目標；Kub-M4 為 2 個",
+   "src": "A"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "Kub-M4 能與後繼的 Buk 系統混編",
+   "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "1S61 傳輸裝置，以資料鏈把方位、距離與高度送到發射車",
+   "src": "WDE"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 26,
+   "text": "26–28",
+   "note": "初代；Kub-M1／M3 為 22–24 秒",
+   "src": "WRU"
   },
   "emplace_min": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 5,
+   "src": "A"
   },
   "mobility": {
    "value": "履帶自走",
    "src": "A"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 3,
+   "note": "發射車；導引雷達車 4 人",
+   "src": "A"
   },
   "built_count": {
    "value": 500,
@@ -144,7 +170,10 @@
    "value": null,
    "searched": [
     "Wikipedia：2K12 Kub",
-    "Wikipedia：Operation Mole Cricket 19"
+    "Wikipedia：Operation Mole Cricket 19",
+    "Wikipedia（俄文）：Куб (зенитный ракетный комплекс)",
+    "Wikipedia（法文）：2K12 Koub",
+    "Wikipedia（中文）：SA-6导弹"
    ]
   }
  },
@@ -238,6 +267,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：Куб (зенитный ракетный комплекс)",
    "url": "https://ru.wikipedia.org/wiki/Куб_(зенитный_ракетный_комплекс)"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：2K12 Kub",
+   "url": "https://de.wikipedia.org/wiki/2K12_Kub"
   }
  },
  "equip": {

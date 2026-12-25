@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "p-15-termit",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -28,6 +28,47 @@
   "DE",
   "FI"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "SY": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "IQ": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "FI": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯第一種量產反艦飛彈，2.6 噸重、像一架小飛機。1967 年由埃及的蚊子級快艇擊沉艾拉特號，讓各國海軍開始認真看待反艦飛彈。",
  "specs": {
   "range": {
@@ -64,11 +105,8 @@
    "src": "A"
   },
   "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P-15 Termit",
-    "俄文維基百科：П-15 «Термит»"
-   ]
+   "value": "改良型用穿甲引信",
+   "src": "WDE"
   },
   "guidance": {
    "value": "自動駕駛儀 + 主動雷達尋標（部分改用紅外線）",
@@ -91,15 +129,14 @@
    "value": null,
    "searched": [
     "Wikipedia：P-15 Termit",
-    "俄文維基百科：П-15 «Термит»"
+    "俄文維基百科：П-15 «Термит»",
+    "Wikipedia（德文）：SS-N-2 Styx",
+    "Wikipedia（中文）：P-15导弹",
+    "Wikipedia（日文）：P-15 (ミサイル)"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P-15 Termit",
-    "俄文維基百科：П-15 «Термит»"
-   ]
+   "na": "射後不理，慣性飛行加末端主動雷達"
   }
  },
  "facts": [
@@ -229,6 +266,11 @@
    "type": "維基",
    "title": "Wikipedia：Tarantul-class corvette",
    "url": "https://en.wikipedia.org/wiki/Tarantul-class_corvette"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：SS-N-2 Styx",
+   "url": "https://de.wikipedia.org/wiki/SS-N-2_Styx"
   }
  },
  "profile": {

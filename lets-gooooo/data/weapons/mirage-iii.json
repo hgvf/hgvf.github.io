@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mirage-iii",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -26,6 +26,41 @@
   "CL",
   "LB"
  ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "CH": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ],
+  "LB": [
+   "air"
+  ]
+ },
  "summary": "第一架平飛超過兩倍音速的西歐戰機，三角翼、單引擎。以色列用它打下六日戰爭的空優；1970 年又在石榴 20 行動中與蘇聯飛行員駕駛的米格-21 對決。",
  "generation": {
   "value": 2,
@@ -37,11 +72,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": "澳洲 1988 年除役；僅巴基斯坦仍在服役",
+   "src": "WZH"
   },
   "max_speed_kmh": {
    "value": 2350,
@@ -72,18 +104,12 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": 4000,
+   "src": "WRU"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": "5 處",
+   "src": "A"
   },
   "length_air_m": {
    "value": 15.03,
@@ -109,13 +135,6 @@
    "value": "41.97 kN，後燃 60.8 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
   "armament": {
    "value": "30 mm DEFA 552 機砲 ×2，各 125 發",
    "src": "A"
@@ -129,7 +148,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
+    "Wikipedia：Operation Rimon 20",
+    "Wikipedia（中文）：幻象3型戰鬥機",
+    "Wikipedia（日文）：ミラージュIII (戦闘機)"
    ]
   },
   "engine_maker": {
@@ -140,83 +161,47 @@
    "value": "單座（IIIB／D 雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": "巴基斯坦機可用資料鏈導引滑翔炸彈",
+   "src": "A"
   },
   "compat_weapons": {
    "value": "石榴 20 時以色列機：AIM-9D、Shafrir-2（B）",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
+    "Wikipedia：Operation Rimon 20",
+    "Wikipedia（中文）：幻象3型戰鬥機",
+    "Wikipedia（日文）：ミラージュIII (戦闘機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
+    "Wikipedia：Operation Rimon 20",
+    "Wikipedia（中文）：幻象3型戰鬥機",
+    "Wikipedia（日文）：ミラージュIII (戦闘機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": "沒有專門設計；減速傘縮短著陸距離",
+   "src": "WRU"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": "阿根廷的 IIIEA 沒有受油能力",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": "兩側進氣，內有可前移的半圓錐激波體",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -233,25 +218,15 @@
    ]
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": 0.7,
+   "src": "WJA"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "value": 7.9,
+   "src": "WRU"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage III",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -341,6 +316,16 @@
    "type": "Wikipedia",
    "title": "日文維基百科：ミラージュIII (戦闘機)",
    "url": "https://ja.wikipedia.org/wiki/ミラージュIII_(戦闘機)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Dassault Mirage III",
+   "url": "https://ru.wikipedia.org/wiki/Dassault_Mirage_III"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：幻象3型戰鬥機",
+   "url": "https://zh.wikipedia.org/wiki/幻象3型戰鬥機"
   }
  },
  "equip": {

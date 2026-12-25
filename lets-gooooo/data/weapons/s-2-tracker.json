@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-2-tracker",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -25,6 +25,41 @@
   "TR",
   "UY"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "BR": [
+   "air"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "KR": [
+   "navy",
+   "air"
+  ],
+  "TW": [
+   "navy",
+   "air"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "UY": [
+   "navy"
+  ]
+ },
  "summary": "第一架把「找潛艦」和「打潛艦」放在同一架飛機上的艦載反潛機。1962 年它在夜裡用照明彈照亮浮起的 B-59；台灣也用過。",
  "specs": {
   "first_flight": {
@@ -40,11 +75,7 @@
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "na": "巡邏機，以滯空時間衡量"
   },
   "ferry_range_km": {
    "value": 2172,
@@ -59,7 +90,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：S-2搜索者巡邏機",
+    "Wikipedia（日文）：S-2 (航空機)"
    ]
   },
   "empty_kg": {
@@ -71,11 +104,8 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 1400,
+   "src": "WRU"
   },
   "hardpoints": {
    "value": "翼下 6 處",
@@ -102,11 +132,7 @@
    "src": "A"
   },
   "thrust": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "na": "活塞螺旋槳機，以馬力計"
   },
   "radar": {
    "value": "AN/APS-38（可收放雷達罩）",
@@ -124,88 +150,49 @@
    "value": null,
    "searched": [
     "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：S-2搜索者巡邏機",
+    "Wikipedia（日文）：S-2 (航空機)"
    ]
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": "萊特 R-1820-82WA ×2",
+   "src": "WRU"
   },
   "seats": {
    "value": "4（正副駕駛、2 名感測器操作員）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 340,
+   "note": "最短距離",
+   "src": "WRU"
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：S-2搜索者巡邏機",
+    "Wikipedia（日文）：S-2 (航空機)"
    ]
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：S-2搜索者巡邏機",
+    "Wikipedia（日文）：S-2 (航空機)"
    ]
   },
   "refuel": {
    "value": null,
    "searched": [
     "Wikipedia：Grumman S-2 Tracker",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（中文）：S-2搜索者巡邏機",
+    "Wikipedia（日文）：S-2 (航空機)"
    ]
   },
   "mission_sensors": {
@@ -299,6 +286,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/AAA to AN/ADW 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-aa2ad.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Grumman S-2 Tracker",
+   "url": "https://ru.wikipedia.org/wiki/Grumman_S-2_Tracker"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ac-130",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
  "summary": "在 C-130 運輸機左側裝上大砲，繞著目標轉圈打。卡夫吉之戰擋下伊拉克車隊，代號 Spirit 03 的一架天亮後仍留守，被肩射飛彈擊落。",
  "specs": {
   "first_flight": {
@@ -32,11 +37,7 @@
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "砲艇機在目標上空盤旋，以滯空時間衡量"
   },
   "ferry_range_km": {
    "value": null,
@@ -53,15 +54,15 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Lockheed AC-130 Spectre",
+    "Wikipedia（中文）：AC-130空中砲艇",
+    "Wikipedia（日文）：AC-130 (航空機)"
    ]
   },
   "empty_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 28575,
+   "src": "WDE"
   },
   "mtow_kg": {
    "value": 70307,
@@ -71,7 +72,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Lockheed AC-130 Spectre",
+    "Wikipedia（中文）：AC-130空中砲艇",
+    "Wikipedia（日文）：AC-130 (航空機)"
    ]
   },
   "hardpoints": {
@@ -103,29 +107,15 @@
    "src": "A"
   },
   "thrust": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "渦輪螺旋槳機，以馬力計"
   },
   "armament": {
    "value": "105 mm 榴彈砲 ×1、40 mm 波佛斯 ×1、20 mm 火神 ×2（1994 年後拆除）",
    "src": "A"
   },
   "built_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 47,
+   "src": "WRU"
   },
   "unit_cost": {
    "value": "H 型約 1.324 億美元（2001 年幣值）",
@@ -136,48 +126,10 @@
    "src": "A"
   },
   "seats": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "13 人",
+   "src": "WDE"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
@@ -188,78 +140,64 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Lockheed AC-130 Spectre",
+    "Wikipedia（中文）：AC-130空中砲艇",
+    "Wikipedia（日文）：AC-130 (航空機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Lockheed AC-130 Spectre",
+    "Wikipedia（中文）：AC-130空中砲艇",
+    "Wikipedia（日文）：AC-130 (航空機)"
    ]
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Lockheed AC-130 Spectre",
+    "Wikipedia（中文）：AC-130空中砲艇",
+    "Wikipedia（日文）：AC-130 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "可；上方受油口，由硬管加油",
+   "src": "WDE"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "渦輪螺旋槳機"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "螺旋槳機，沒有噴射機的進氣道設計"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "對地砲艇機，不掛空對空飛彈"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "整合式飛行員頭盔顯示器（HMCS）",
+   "src": "WZH"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "渦輪螺旋槳機，沒有推力數字"
   },
   "g_limit": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Lockheed AC-130 Spectre",
+    "Wikipedia（中文）：AC-130空中砲艇",
+    "Wikipedia（日文）：AC-130 (航空機)"
    ]
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -373,6 +311,21 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Lockheed AC-130",
+   "url": "https://de.wikipedia.org/wiki/Lockheed_AC-130"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Lockheed AC-130 Spectre",
+   "url": "https://ru.wikipedia.org/wiki/Lockheed_AC-130_Spectre"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：AC-130空中砲艇",
+   "url": "https://zh.wikipedia.org/wiki/AC-130空中砲艇"
   }
  },
  "equip": {

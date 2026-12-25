@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "saar5-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -16,6 +16,11 @@
  "countries": [
   "IL"
  ],
+ "branches": {
+  "IL": [
+   "navy"
+  ]
+ },
  "summary": "以色列海軍當年最大的水面艦，美國建造。哈尼特號 2006 年在貝魯特外海被真主黨的反艦飛彈擊中，防空系統當時是關著的。",
  "specs": {
   "displacement_std_t": {
@@ -48,11 +53,9 @@
    "src": "A"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sa'ar 5-class corvette",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": 24,
+   "note": "糧食存量",
+   "src": "WFR"
   },
   "crew": {
    "value": 74,
@@ -69,11 +72,9 @@
    "src": "A"
   },
   "power_shp": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sa'ar 5-class corvette",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": 30000,
+   "note": "LM2500 燃氣渦輪 1 具",
+   "src": "WJA"
   },
   "radar": {
    "value": "EL/M-2218S（後換 EL/M-2258 或 EL/M-2248）",
@@ -108,25 +109,12 @@
    "src": "A"
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sa'ar 5-class corvette",
-    "Wikipedia：INS Hanit"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sa'ar 5-class corvette",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": "AIO-III 戰術資訊處理系統",
+   "src": "WJA"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sa'ar 5-class corvette",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": "AIO-III 戰術資訊處理系統",
+   "src": "WJA"
   },
   "datalink": {
    "value": null,
@@ -235,6 +223,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：サール5型コルベット",
    "url": "https://ja.wikipedia.org/wiki/サール5型コルベット"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Sa'ar V",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Sa%27ar_V"
   }
  },
  "equip": {

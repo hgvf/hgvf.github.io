@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ara-general-belgrano",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "cruiser",
@@ -17,6 +17,11 @@
  "countries": [
   "AR"
  ],
+ "branches": {
+  "AR": [
+   "navy"
+  ]
+ },
  "summary": "阿根廷的二手巡洋艦，前身是躲過珍珠港空襲的美軍鳳凰城號。1982 年 5 月 2 日被英國核潛艦征服者號擊沉，323 人陣亡，是第一艘在實戰中被核動力潛艦擊沉的軍艦。",
  "specs": {
   "namesake": {
@@ -51,11 +56,8 @@
    "src": "WP"
   },
   "homeport": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
+   "value": "貝爾格拉諾港（Puerto Belgrano）",
+   "src": "WRU"
   },
   "fleet": {
    "value": "第 79 特遣艦隊 79.3 支隊（1982 年 5 月）",
@@ -92,17 +94,19 @@
    "note": "設計值；1982 年船齡 44 年，實際較慢"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
+   "value": 7600,
+   "note": "15 節",
+   "src": "WJA"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
+    "網路搜尋：ARA General Belgrano (C-4) 規格",
+    "Wikipedia（俄文）：Генерал Бельграно",
+    "Wikipedia（德文）：General Belgrano (Schiff, 1938)",
+    "Wikipedia（中文）：貝爾格拉諾將軍號巡洋艦",
+    "Wikipedia（日文）：ヘネラル・ベルグラノ (巡洋艦)"
    ]
   },
   "crew": {
@@ -124,32 +128,26 @@
    "src": "WP",
    "note": "布魯克林級共通值；搜尋或摘要取得，待核對原文"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
-  },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
-  },
   "sonar_suite": {
    "value": null,
    "searched": [
     "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
+    "網路搜尋：ARA General Belgrano (C-4) 規格",
+    "Wikipedia（俄文）：Генерал Бельграно",
+    "Wikipedia（德文）：General Belgrano (Schiff, 1938)",
+    "Wikipedia（中文）：貝爾格拉諾將軍號巡洋艦",
+    "Wikipedia（日文）：ヘネラル・ベルグラノ (巡洋艦)"
    ]
   },
   "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
+    "網路搜尋：ARA General Belgrano (C-4) 規格",
+    "Wikipedia（俄文）：Генерал Бельграно",
+    "Wikipedia（德文）：General Belgrano (Schiff, 1938)",
+    "Wikipedia（中文）：貝爾格拉諾將軍號巡洋艦",
+    "Wikipedia（日文）：ヘネラル・ベルグラノ (巡洋艦)"
    ]
   },
   "armament": {
@@ -161,36 +159,18 @@
    "src": "WP"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
+   "value": "1,197.5 萬美元（建造合約價）",
+   "src": "WZH"
   },
   "launchers": {
    "value": "海貓四聯裝發射架 ×2；沒有垂直發射系統",
    "src": "WP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ARA General Belgrano (C-4)",
-    "網路搜尋：ARA General Belgrano (C-4) 規格"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [
@@ -279,6 +259,21 @@
    "type": "維基",
    "title": "Wikipedia：Brooklyn-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Brooklyn-class_cruiser"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ヘネラル・ベルグラノ (巡洋艦)",
+   "url": "https://ja.wikipedia.org/wiki/ヘネラル・ベルグラノ_(巡洋艦)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Генерал Бельграно",
+   "url": "https://ru.wikipedia.org/wiki/Генерал_Бельграно"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：貝爾格拉諾將軍號巡洋艦",
+   "url": "https://zh.wikipedia.org/wiki/貝爾格拉諾將軍號巡洋艦"
   }
  },
  "variants_note": "單艦紀錄。原屬美國海軍布魯克林級輕巡洋艦。",

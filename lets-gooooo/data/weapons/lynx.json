@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "lynx",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -16,6 +16,12 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "army",
+   "navy"
+  ]
+ },
  "summary": "英法合作的艦載直升機，42 型、21 型與 22 型都搭載，可反潛也可發射海鷗飛彈。",
  "specs": {
   "max_speed_kmh": {
@@ -55,7 +61,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Westland Lynx",
-    "中文維基百科：韋斯特蘭山貓直升機"
+    "中文維基百科：韋斯特蘭山貓直升機",
+    "Wikipedia（日文）：アグスタウェストランド リンクス"
    ]
   },
   "empty_kg": {
@@ -97,7 +104,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Westland Lynx",
-    "中文維基百科：韋斯特蘭山貓直升機"
+    "中文維基百科：韋斯特蘭山貓直升機",
+    "Wikipedia（日文）：アグスタウェストランド リンクス"
    ]
   },
   "engine_maker": {
@@ -132,11 +140,7 @@
    "src": "FLY"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Lynx",
-    "Wikipedia：Rolls-Royce Gem"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "mission_sensors": {
    "value": "Seaspray 雷達；部分型號有吊放聲納或拖曳磁探儀",

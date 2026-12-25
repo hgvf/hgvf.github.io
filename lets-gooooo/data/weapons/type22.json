@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type22",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -19,14 +19,27 @@
   "RO",
   "CL"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "RO": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ]
+ },
  "summary": "原為反潛設計的英國巡防艦，以 Sea Wolf 近程飛彈自衛；後兩批加長並加裝拖曳聲納。",
  "specs": {
   "displacement_full_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 22 frigate",
-    "Wikipedia：HMS Brilliant (F90)"
-   ]
+   "value": 4400,
+   "text": "4,400–4,850",
+   "note": "Batch 1 為 4,400",
+   "src": "WJA"
   },
   "length_ship_m": {
    "value": 131.2,
@@ -58,17 +71,21 @@
    "src": "T22"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 22 frigate",
-    "Wikipedia：HMS Broadsword (F88)"
-   ]
+   "value": 4500,
+   "text": "4,500–7,000",
+   "note": "18 節；Batch 1 為 4,500，後兩批 7,000",
+   "src": "WJA"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：Type 22 frigate",
-    "Wikipedia：HMS Broadsword (F88)"
+    "Wikipedia：HMS Broadsword (F88)",
+    "Wikipedia（俄文）：Фрегаты типа 22",
+    "Wikipedia（德文）：Broadsword-Klasse",
+    "Wikipedia（法文）：Type 22 (frégate)",
+    "Wikipedia（中文）：22型巡防舰",
+    "Wikipedia（日文）：22型フリゲート"
    ]
   },
   "vls_cells": {

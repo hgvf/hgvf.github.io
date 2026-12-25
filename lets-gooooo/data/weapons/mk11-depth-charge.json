@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk11-depth-charge",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "asw",
  "role": "mortar",
@@ -16,23 +16,18 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "英國海軍直升機用的深水炸彈，設定深度後靠水壓引爆。1982 年兩枚就讓一艘潛艦再也不能下潛。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Depth charge",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
-   ]
+   "na": "從艦上或飛機投下後直接下沉"
   },
   "speed_kn": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Depth charge",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
-   ]
+   "na": "無動力，入水後靠重力下沉"
   },
   "depth_m": {
    "value": null,
@@ -47,7 +42,10 @@
    "searched": [
     "Wikipedia：Depth charge",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
+    "Wikipedia：Westland Wasp",
+    "Wikipedia（日文）：爆雷",
+    "Wikipedia（俄文）：Глубинная бомба",
+    "Wikipedia（法文）：Grenade anti-sous-marine"
    ]
   },
   "length_m": {
@@ -55,7 +53,10 @@
    "searched": [
     "Wikipedia：Depth charge",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
+    "Wikipedia：Westland Wasp",
+    "Wikipedia（日文）：爆雷",
+    "Wikipedia（俄文）：Глубинная бомба",
+    "Wikipedia（法文）：Grenade anti-sous-marine"
    ]
   },
   "diameter_cm": {
@@ -63,7 +64,10 @@
    "searched": [
     "Wikipedia：Depth charge",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
+    "Wikipedia：Westland Wasp",
+    "Wikipedia（日文）：爆雷",
+    "Wikipedia（俄文）：Глубинная бомба",
+    "Wikipedia（法文）：Grenade anti-sous-marine"
    ]
   },
   "warhead_kg": {
@@ -71,7 +75,10 @@
    "searched": [
     "Wikipedia：Depth charge",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
+    "Wikipedia：Westland Wasp",
+    "Wikipedia（日文）：爆雷",
+    "Wikipedia（俄文）：Глубинная бомба",
+    "Wikipedia（法文）：Grenade anti-sous-marine"
    ]
   },
   "warhead_type": {
@@ -95,7 +102,10 @@
    "searched": [
     "Wikipedia：Depth charge",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：Westland Wasp"
+    "Wikipedia：Westland Wasp",
+    "Wikipedia（日文）：爆雷",
+    "Wikipedia（俄文）：Глубинная бомба",
+    "Wikipedia（法文）：Grenade anti-sous-marine"
    ]
   }
  },
@@ -161,6 +171,11 @@
    "type": "維基",
    "title": "Wikipedia：Westland Wasp",
    "url": "https://en.wikipedia.org/wiki/Westland_Wasp"
+  },
+  "NA": {
+   "type": "官方",
+   "title": "英國國家檔案館：Depth charge Mk. XI … trials（1944）",
+   "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C2378256"
   }
  },
  "todo": [
@@ -211,5 +226,9 @@
    "none": "沒有，由機組員設定深度",
    "src": "A"
   }
+ },
+ "year_text": {
+  "text": "1944 年已在試驗",
+  "src": "NA"
  }
 }

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "iron-dome",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -18,6 +18,17 @@
   "US",
   "SG"
  ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "US": [
+   "army"
+  ],
+  "SG": [
+   "air"
+  ]
+ },
  "summary": "打短程火箭與砲彈的系統，會先算落點，沒有威脅的就不攔。2011 年起實戰使用，伊朗媒體稱，2024 年 4 月先用大批無人機消耗它與大衛投石索。",
  "specs": {
   "compat_missiles": {
@@ -34,11 +45,8 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 10000,
+   "src": "WDE"
   },
   "launcher_vehicle": {
    "value": "拖曳式或固定式發射架",
@@ -64,26 +72,24 @@
    "value": null,
    "searched": [
     "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Железный купол",
+    "Wikipedia（法文）：Dôme de fer",
+    "Wikipedia（中文）：铁穹",
+    "Wikipedia（日文）：アイアンドーム"
    ]
   },
   "tracks": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "可同時攔截多個目標",
+   "src": "WDE"
   },
   "c2": {
    "value": "BMC 作戰管理中心，計算落點後決定攔不攔",
    "src": "A"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "可與雷神的 C-RAM 系統整合成多層防禦",
+   "src": "A"
   },
   "datalink": {
    "value": null,
@@ -96,36 +102,43 @@
    "value": null,
    "searched": [
     "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Железный купол",
+    "Wikipedia（法文）：Dôme de fer",
+    "Wikipedia（中文）：铁穹",
+    "Wikipedia（日文）：アイアンドーム"
    ]
   },
   "emplace_min": {
    "value": null,
    "searched": [
     "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Железный купол",
+    "Wikipedia（法文）：Dôme de fer",
+    "Wikipedia（中文）：铁穹",
+    "Wikipedia（日文）：アイアンドーム"
    ]
   },
   "mobility": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "機動式全天候防空系統",
+   "src": "A"
   },
   "crew": {
    "value": null,
    "searched": [
     "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Железный купол",
+    "Wikipedia（法文）：Dôme de fer",
+    "Wikipedia（中文）：铁穹",
+    "Wikipedia（日文）：アイアンドーム"
    ]
   },
   "built_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Iron Dome",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 10,
+   "note": "已部署的連；預計 15 個",
+   "src": "A"
   },
   "unit_cost": {
    "value": "每連約 5,000 萬美元",
@@ -203,6 +216,11 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Iron Dome",
+   "url": "https://de.wikipedia.org/wiki/Iron_Dome"
   }
  },
  "equip": {

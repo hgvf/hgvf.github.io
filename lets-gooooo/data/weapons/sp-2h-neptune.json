@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sp-2h-neptune",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -17,6 +17,15 @@
   "AR",
   "US"
  ],
+ "branches": {
+  "AR": [
+   "navy"
+  ],
+  "US": [
+   "army",
+   "navy"
+  ]
+ },
  "summary": "美國製海上巡邏機，活塞加噴射雙動力。阿根廷 2-P-112 號追蹤英艦，引導超級軍旗攻擊謝菲爾德號。",
  "specs": {
   "max_speed_kmh": {
@@ -48,11 +57,7 @@
    "src": "FNP"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed P-2 Neptune",
-    "中文維基百科：P-2 海王星巡邏機"
-   ]
+   "na": "巡邏機，以滯空時間衡量"
   },
   "ceiling_m": {
    "value": 6800,
@@ -62,7 +67,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed P-2 Neptune",
-    "中文維基百科：P-2 海王星巡邏機"
+    "中文維基百科：P-2 海王星巡邏機",
+    "Wikipedia（中文）：P-2海王星巡邏機",
+    "Wikipedia（日文）：P-2 (航空機)"
    ]
   },
   "empty_kg": {
@@ -113,7 +120,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed P-2 Neptune",
-    "中文維基百科：P-2 海王星巡邏機"
+    "中文維基百科：P-2 海王星巡邏機",
+    "Wikipedia（中文）：P-2海王星巡邏機",
+    "Wikipedia（日文）：P-2 (航空機)"
    ]
   },
   "engine_maker": {
@@ -135,13 +144,6 @@
     "Wikipedia：Wright R-3350 Duplex-Cyclone"
    ]
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed P-2 Neptune",
-    "Wikipedia：HMS Sheffield (D80)"
-   ]
-  },
   "compat_weapons": {
    "value": "魚雷、深水炸彈、2.75 吋火箭，合計約 3,630 kg",
    "src": "FNP"
@@ -150,28 +152,27 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed P-2 Neptune",
-    "Wikipedia：Wright R-3350 Duplex-Cyclone"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed P-2 Neptune",
-    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+    "Wikipedia：Wright R-3350 Duplex-Cyclone",
+    "Wikipedia（中文）：P-2海王星巡邏機",
+    "Wikipedia（日文）：P-2 (航空機)"
    ]
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed P-2 Neptune",
-    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+    "Wikipedia：Wright R-3350 Duplex-Cyclone",
+    "Wikipedia（中文）：P-2海王星巡邏機",
+    "Wikipedia（日文）：P-2 (航空機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed P-2 Neptune",
-    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+    "Wikipedia：Wright R-3350 Duplex-Cyclone",
+    "Wikipedia（中文）：P-2海王星巡邏機",
+    "Wikipedia（日文）：P-2 (航空機)"
    ]
   },
   "stol": {
@@ -182,7 +183,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed P-2 Neptune",
-    "Wikipedia：Wright R-3350 Duplex-Cyclone"
+    "Wikipedia：Wright R-3350 Duplex-Cyclone",
+    "Wikipedia（中文）：P-2海王星巡邏機",
+    "Wikipedia（日文）：P-2 (航空機)"
    ]
   },
   "mission_sensors": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "u-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "recon",
@@ -18,6 +18,17 @@
   "TW",
   "GB"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "GB": [
+   "air"
+  ]
+ },
  "summary": "飛在兩萬公尺以上的偵察機。1960 年在蘇聯上空被擊落，成了冷戰的外交風暴；中華民國空軍黑貓中隊也用它偵察中國大陸。",
  "specs": {
   "first_flight": {
@@ -25,25 +36,15 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 821,
+   "src": "WFR"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "偵察機，以航程與滯空時間衡量"
   },
   "ferry_range_km": {
    "value": 11280,
@@ -71,11 +72,7 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "偵察機，不掛武器"
   },
   "length_air_m": {
    "value": 19.2,
@@ -101,13 +98,6 @@
    "value": "17,000 lbf（約 75.6 kN）",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
   "armament": {
    "value": "無",
    "src": "A"
@@ -117,11 +107,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "4 億美元（U-2S）",
+   "src": "WZH"
   },
   "engine_maker": {
    "value": "美國通用電氣",
@@ -131,75 +118,52 @@
    "value": "單座（教練型雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
   "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "偵察機，不掛武器"
   },
   "flares": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（中文）：U-2偵察機",
+    "Wikipedia（日文）：U-2 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（中文）：U-2偵察機",
+    "Wikipedia（日文）：U-2 (航空機)"
    ]
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（中文）：U-2偵察機",
+    "Wikipedia（日文）：U-2 (航空機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（中文）：U-2偵察機",
+    "Wikipedia（日文）：U-2 (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "有減速傘；3 架 U-2A 加裝攔阻鉤改成 U-2G，可上航艦",
+   "src": "WZH"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed U-2",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "只有改裝的 6 架 U-2F 可以",
+   "src": "A"
   },
   "mission_sensors": {
    "value": "高空照相機、雷達、訊號情報裝備（依任務換裝）",
@@ -320,6 +284,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lockheed U-2",
+   "url": "https://fr.wikipedia.org/wiki/Lockheed_U-2"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：U-2偵察機",
+   "url": "https://zh.wikipedia.org/wiki/U-2偵察機"
   }
  },
  "equip": {

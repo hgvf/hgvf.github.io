@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pc-461-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -25,15 +25,43 @@
   "IL",
   "DO"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ],
+  "TH": [
+   "navy"
+  ],
+  "FR": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ],
+  "IL": [
+   "navy"
+  ],
+  "DO": [
+   "navy"
+  ]
+ },
  "summary": "美國二戰大量建造的 173 呎獵潛艦。中華民國海軍接收後以「江」字命名，擔任巡邏與近岸作戰；沱江、章江等艦都在台海戰鬥中留名。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
+   "value": 414,
+   "src": "WJA"
   },
   "displacement_full_t": {
    "value": 457,
@@ -65,7 +93,10 @@
    "searched": [
     "Wikipedia：PC-461-class submarine chaser",
     "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
+    "中文維基百科：八六海戰",
+    "Wikipedia（法文）：Classe PC-461",
+    "Wikipedia（中文）：PC-461級獵潛艦",
+    "Wikipedia（日文）：173フィート型駆潜艇"
    ]
   },
   "crew": {
@@ -73,12 +104,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "柴油機 ×2，雙軸",
@@ -89,45 +116,24 @@
    "src": "A",
    "note": "2 × 1,440 制動馬力"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
-  },
   "fire_control": {
    "value": null,
    "searched": [
     "Wikipedia：PC-461-class submarine chaser",
     "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
+    "中文維基百科：八六海戰",
+    "Wikipedia（法文）：Classe PC-461",
+    "Wikipedia（中文）：PC-461級獵潛艦",
+    "Wikipedia（日文）：173フィート型駆潜艇"
    ]
   },
   "sonar_suite": {
    "value": "全部裝聲納；1942 年底起加裝雷達",
    "src": "A"
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
-  },
   "armament": {
    "value": "3 吋 50 倍徑砲 ×1–2、40 mm 波佛斯 ×1、20 mm 機砲 ×3–5、深水炸彈與捕鼠器反潛火箭",
    "src": "A"
-  },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
   },
   "built_count": {
    "value": 341,
@@ -139,36 +145,13 @@
    "src": "A"
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：PC-461-class submarine chaser",
-    "德文維基百科：PC-461-Klasse",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],
@@ -335,6 +318,11 @@
    "type": "維基",
    "title": "Wikipedia：Bofors 40 mm L/60 gun",
    "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_L/60_gun"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：173フィート型駆潜艇",
+   "url": "https://ja.wikipedia.org/wiki/173フィート型駆潜艇"
   }
  },
  "equip": {

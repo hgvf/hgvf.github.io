@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-17",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -24,6 +24,37 @@
   "AL",
   "DZ"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "navy",
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "SY": [
+   "air"
+  ],
+  "PL": [
+   "navy",
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "AL": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ]
+ },
  "summary": "米格-15 的改良型，翼面後掠更大、加了後燃器。速度不快但轉得很小，越戰時常讓美軍超音速戰機吃虧；中國仿製為殲-5。",
  "generation": {
   "value": 1,
@@ -36,12 +67,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "多國已退役；北韓仍在使用",
+   "src": "WFR"
   },
   "max_speed_kmh": {
    "value": 1100,
@@ -52,7 +79,11 @@
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-17",
     "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-17",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-17",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-17",
+    "Wikipedia（日文）：MiG-17 (航空機)"
    ]
   },
   "ferry_range_km": {
@@ -108,14 +139,6 @@
    "value": "26.5 kN（後燃 33.8 kN）",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "armament": {
    "value": "N-37 37 mm 機砲 ×1（40 發）、NR-23 23 mm 機砲 ×2（各 80 發）",
    "src": "A"
@@ -130,7 +153,11 @@
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-17",
     "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-17",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-17",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-17",
+    "Wikipedia（日文）：MiG-17 (航空機)"
    ]
   },
   "engine_maker": {
@@ -141,29 +168,8 @@
    "value": "1",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1950 年代以前的設計，早於戰術資料鏈"
   },
   "compat_weapons": {
    "value": "250 kg 炸彈 ×2、S-5 火箭莢艙；部分型號掛 K-5 飛彈",
@@ -174,7 +180,11 @@
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-17",
     "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-17",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-17",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-17",
+    "Wikipedia（日文）：MiG-17 (航空機)"
    ]
   },
   "chaff": {
@@ -182,31 +192,31 @@
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-17",
     "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-17",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-17",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-17",
+    "Wikipedia（日文）：MiG-17 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 535,
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 825,
+   "src": "WRU"
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-17",
     "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-17",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-17",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-17",
+    "Wikipedia（日文）：MiG-17 (航空機)"
    ]
   },
   "refuel": {
@@ -214,7 +224,11 @@
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-17",
     "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-17",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-17",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-17",
+    "Wikipedia（日文）：MiG-17 (航空機)"
    ]
   },
   "afterburner": {
@@ -222,28 +236,14 @@
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "機鼻進氣",
+   "src": "B"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "twr": {
    "value": 0.63,
@@ -254,12 +254,7 @@
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-17",
-    "中文維基百科：米格-17战斗机",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -363,6 +358,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：МиГ-17",
    "url": "https://ru.wikipedia.org/wiki/МиГ-17"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Mikoyan-Gourevitch MiG-17",
+   "url": "https://fr.wikipedia.org/wiki/Mikoyan-Gourevitch_MiG-17"
   }
  },
  "equip": {

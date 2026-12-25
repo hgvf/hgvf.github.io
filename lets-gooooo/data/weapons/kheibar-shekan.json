@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kheibar-shekan",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "mrbm",
@@ -17,6 +17,14 @@
   "IR",
   "YE"
  ],
+ "branches": {
+  "IR": [
+   "irgc"
+  ],
+  "YE": [
+   "other"
+  ]
+ },
  "summary": "2022 年亮相的固體燃料中程彈道飛彈，不用臨時加注燃料，發射準備時間短。2024 年 1 月首次實戰，4 月用於攻擊以色列。",
  "specs": {
   "range": {
@@ -25,11 +33,10 @@
    "src": "A"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 5,
+   "text": "2–5",
+   "note": "末段撞擊時約 2–3",
+   "src": "WDE"
   },
   "weight_kg": {
    "value": 4500,
@@ -51,26 +58,14 @@
    "text": "約 500（另有估 450–600）",
    "src": "A"
   },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
   "guidance": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "慣性＋衛星導航（GNSS）",
+   "src": "WDE"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 20,
+   "text": "不到 20",
+   "src": "WDE"
   },
   "apogee_km": {
    "value": null,
@@ -91,7 +86,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（法文）：Kheibar Shekan (missile balistique)",
+    "Wikipedia（中文）：海巴尔导弹"
    ]
   },
   "launcher_vehicle": {
@@ -99,11 +96,8 @@
    "src": "A"
   },
   "basing": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "卡車底盤發射車，可偽裝成民用車輛",
+   "src": "A"
   },
   "prep_time_min": {
    "value": null,
@@ -113,11 +107,9 @@
    ]
   },
   "warhead_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 1,
+   "note": "500 kg 破片彈頭",
+   "src": "WDE"
   },
   "stages": {
    "value": null,
@@ -127,11 +119,8 @@
    ]
   },
   "decoys": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kheibar Shekan",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "彈頭末段可機動，用來閃避攔截",
+   "src": "A"
   }
  },
  "facts": [],
@@ -206,6 +195,11 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Kheibar Shekan",
+   "url": "https://de.wikipedia.org/wiki/Kheibar_Shekan"
   }
  },
  "equip": {

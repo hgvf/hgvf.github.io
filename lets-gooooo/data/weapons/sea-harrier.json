@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-harrier",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -22,6 +22,14 @@
   "GB",
   "IN"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
  "summary": "鷂式的艦載戰鬥型，可短場起飛、垂直降落。1982 年空戰擊落 20 架，自己沒有空戰損失。",
  "specs": {
   "max_speed_kmh": {
@@ -135,20 +143,6 @@
    "value": "空對空：AIM-9 響尾蛇、Magic（印度）、AMRAAM（FA2）；反艦：海鷹；反輻射：ALARM、Martel；對地：炸彈、集束彈、68 mm 火箭；30 mm ADEN 機砲莢艙",
    "src": "FSH"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：British Aerospace Sea Harrier",
-    "Wikipedia：Rolls-Royce Pegasus"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：British Aerospace Sea Harrier",
-    "Wikipedia：Rolls-Royce Pegasus"
-   ]
-  },
   "takeoff_m": {
    "value": 137,
    "src": "FSH",
@@ -169,11 +163,7 @@
    "src": "FSH"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：British Aerospace Sea Harrier",
-    "Wikipedia：Rolls-Royce Pegasus"
-   ]
+   "na": "Pegasus 是向量推力渦扇，沒有後燃器"
   },
   "intake": {
    "value": "單發動機配兩側進氣口，由 4 個可轉向噴嘴排氣",
@@ -191,25 +181,16 @@
    ]
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：British Aerospace Sea Harrier",
-    "Wikipedia：Rolls-Royce Pegasus"
-   ]
+   "value": 0.822,
+   "src": "FSH"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：British Aerospace Sea Harrier",
-    "Wikipedia：Rolls-Royce Pegasus"
-   ]
+   "value": 7.8,
+   "text": "+7.8／−4.2",
+   "src": "FSH"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：British Aerospace Sea Harrier",
-    "Wikipedia：Rolls-Royce Pegasus"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [

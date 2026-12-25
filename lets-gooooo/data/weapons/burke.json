@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "burke",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -16,17 +16,20 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "badge": "以 Flight IIA 比較",
  "count": 76,
  "count_src": "W",
  "summary": "美國海軍的主力神盾驅逐艦，從 1988 年建造至今，仍在增購。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arleigh Burke-class destroyer",
-    "中文維基百科：阿利·伯克級驅逐艦"
-   ]
+   "value": 6630,
+   "note": "Flight I；公噸",
+   "src": "WRU"
   },
   "displacement_full_t": {
    "value": 9652,
@@ -62,7 +65,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Arleigh Burke-class destroyer",
-    "中文維基百科：阿利·伯克級驅逐艦"
+    "中文維基百科：阿利·伯克級驅逐艦",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа «Арли Бёрк»",
+    "Wikipedia（德文）：Arleigh-Burke-Klasse",
+    "Wikipedia（法文）：Classe Arleigh Burke"
    ]
   },
   "crew": {
@@ -345,6 +351,11 @@
    "type": "維基",
    "title": "Wikipedia：Destroyer Squadron 26",
    "url": "https://en.wikipedia.org/wiki/Destroyer_Squadron_26"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Эскадренные миноносцы типа «Арли Бёрк»",
+   "url": "https://ru.wikipedia.org/wiki/Эскадренные_миноносцы_типа_«Арли_Бёрк»"
   }
  },
  "ships": [

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ak130",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -16,6 +16,11 @@
  "countries": [
   "RU"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
  "summary": "俄羅斯 130 mm 雙聯裝自動艦砲，水冷砲管，裝在現代級等大型艦。",
  "specs": {
   "range_gun": {
@@ -58,11 +63,9 @@
    "text": "150–180"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "NavWeaps：130 mm/70 AK-130",
-    "中文維基百科：AK-130 艦砲"
-   ]
+   "value": 0,
+   "note": "砲塔內無人",
+   "src": "WJA"
   },
   "fire_control": {
    "value": "MR-184 雙波段雷達、電視、雷射測距",
@@ -119,6 +122,11 @@
    "type": "維基",
    "title": "Wikipedia：Slava-class cruiser",
    "url": "https://en.wikipedia.org/wiki/Slava-class_cruiser"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AK-130",
+   "url": "https://ja.wikipedia.org/wiki/AK-130"
   }
  },
  "variants_note": "中國仿製為單管 H/PJ-38，裝在 052D 型",

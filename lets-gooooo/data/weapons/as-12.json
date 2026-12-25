@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "as-12",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "agm",
@@ -18,6 +18,17 @@
   "GB",
   "AR"
  ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "AR": [
+   "air"
+  ]
+ },
  "summary": "射手用搖桿、靠兩條細線操縱的大型飛彈，用直升機或飛機發射，對付小船與據點。",
  "specs": {
   "range": {
@@ -60,7 +71,8 @@
    "searched": [
     "Wikipedia：SS.12/AS.12",
     "Wikipedia：Operation Paraquet",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
+    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”",
+    "Wikipedia（法文）：SS-12"
    ]
   },
   "propulsion": {
@@ -68,32 +80,18 @@
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SS.12/AS.12",
-    "Wikipedia：Operation Paraquet",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "na": "飛行高度隨發射高度與距離改變，沒有固定巡航高度"
   },
   "launch_platforms": {
    "value": "直升機、海上巡邏機；SS.12 為艦射／地射型",
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SS.12/AS.12",
-    "Wikipedia：Operation Paraquet",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "value": "約 3,000 英鎊（1968 年）；約 7.6 萬美元（1987 年）",
+   "src": "WDE"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SS.12/AS.12",
-    "Wikipedia：Operation Paraquet",
-    "阿根廷海軍：Ataque al submarino ARA “Santa Fe”"
-   ]
+   "na": "用導線傳送操控指令，不用資料鏈"
   }
  },
  "facts": [],

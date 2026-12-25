@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "foxtrot-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -21,6 +21,26 @@
   "PL",
   "UA"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ],
+  "LY": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯冷戰前期的遠洋柴電潛艦，航程兩萬浬，可以一路開到古巴。1962 年四艘帶著核魚雷前往加勒比海，其中 B-59 被美國艦隊圍到電池耗盡、被迫浮起。",
  "specs": {
   "displacement_surf_t": {
@@ -71,12 +91,9 @@
    "src": "A"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "value": 90,
+   "note": "連續潛航 3–5 天",
+   "src": "WRU"
   },
   "crew": {
    "value": 78,
@@ -92,68 +109,21 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "value": "柴電三軸：3 具柴油機、3 具電動機；潛航靠蓄電池",
+   "src": "WRU"
   },
   "quieting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "value": "潛航巡邏時改用較安靜的小電動機",
+   "src": "WDE"
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   },
   "tubes": {
    "value": "533 mm 魚雷管 ×10（艦首 6、艦尾 4）",
@@ -172,24 +142,21 @@
    "searched": [
     "Wikipedia：Foxtrot-class submarine",
     "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
+    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）",
+    "Wikipedia（俄文）：Подводные лодки проекта 641",
+    "Wikipedia（德文）：Projekt 641",
+    "Wikipedia（法文）：Classe Foxtrot",
+    "Wikipedia（中文）：641型潜艇",
+    "Wikipedia（日文）：フォックストロット型潜水艦"
    ]
   },
   "battery": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "value": "3 層甲板中有 2 層放蓄電池，可潛航約 10 天",
+   "src": "A"
   },
   "recharge": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Foxtrot-class submarine",
-    "Wikipedia：Soviet submarine B-59",
-    "美國國家安全檔案館：古巴危機中的潛艦（NSAEBB 75）"
-   ]
+   "value": "用呼吸管或浮出水面開柴油機充電",
+   "src": "WDE"
   }
  },
  "facts": [],
@@ -278,6 +245,11 @@
    "type": "Wikipedia",
    "title": "德文維基百科：Projekt 641",
    "url": "https://de.wikipedia.org/wiki/Projekt_641"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 641",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_641"
   }
  },
  "equip": {

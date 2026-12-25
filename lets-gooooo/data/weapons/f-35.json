@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-35",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -27,6 +27,48 @@
   "BE",
   "PL"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "IT": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "NO": [
+   "air"
+  ],
+  "DK": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ],
+  "BE": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ]
+ },
  "summary": "目前數量最多的匿蹤戰機，三種型號分別給空軍、陸戰隊短場起降與航艦使用。2025 年攻擊伊朗核設施時，它和 F-22 飛在 B-2 前面清空域。",
  "generation": {
   "value": 5,
@@ -38,20 +80,13 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 1976,
+   "note": "高空 Mach 1.6",
+   "src": "A"
   },
   "combat_radius_km": {
    "value": 1239,
@@ -70,12 +105,9 @@
    "src": "A"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 240,
+   "note": "海平面",
+   "src": "WRU"
   },
   "empty_kg": {
    "value": 13290,
@@ -159,28 +191,14 @@
    "value": "AIM-120、AIM-9X、JDAM、JSOW、GBU-39、B61-12",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed Martin F-35 Lightning II",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：F-35閃電II戰鬥機",
+    "Wikipedia（日文）：F-35 (航空機)"
    ]
   },
   "landing_m": {
@@ -188,7 +206,9 @@
    "searched": [
     "Wikipedia：Lockheed Martin F-35 Lightning II",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：F-35閃電II戰鬥機",
+    "Wikipedia（日文）：F-35 (航空機)"
    ]
   },
   "stol": {
@@ -196,48 +216,29 @@
    "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "A 型用硬管受油口，B、C 型用軟管受油管",
+   "src": "WRU"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "無邊界層隔板的超音速進氣道（DSI），開口為三邊形",
+   "src": "A"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "可；頭盔能指引飛彈鎖定大離軸角目標",
+   "src": "A"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "HMDS；取代抬頭顯示器，每頂約 40 萬美元",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin F-35 Lightning II",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 0.87,
+   "note": "A 型；B 型 0.90、C 型 0.75",
+   "src": "WZH"
   },
   "g_limit": {
    "value": 9,
@@ -329,6 +330,16 @@
    "type": "新聞",
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：F-35閃電II戰鬥機",
+   "url": "https://zh.wikipedia.org/wiki/F-35閃電II戰鬥機"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Lockheed Martin F-35 Lightning II",
+   "url": "https://ru.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
   }
  },
  "equip": {

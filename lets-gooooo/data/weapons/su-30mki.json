@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "su-30mki",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -16,6 +16,11 @@
  "countries": [
   "IN"
  ],
+ "branches": {
+  "IN": [
+   "air"
+  ]
+ },
  "summary": "印度空軍的主力戰機，雙座、雙引擎、可帶布拉莫斯超音速巡弋飛彈。2025 年巴基斯坦宣稱擊落一架，印度沒有承認具體機型。",
  "generation": {
   "value": 4.5,
@@ -27,11 +32,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "仍在服役，升級後預計用到 2055 年以後",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 2120,
@@ -41,7 +43,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（法文）：Soukhoï Su-30MKI",
+    "Wikipedia（中文）：Su-30MKI戰鬥機",
+    "Wikipedia（日文）：Su-30MKI (航空機)"
    ]
   },
   "ferry_range_km": {
@@ -111,11 +116,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "4,000 萬美元（2007 年）；後批 1.02 億美元",
+   "src": "A"
   },
   "engine_maker": {
    "value": "俄羅斯 UEC 土星",
@@ -125,21 +127,7 @@
    "value": "雙座",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Sukhoi Su-30MKI",
@@ -150,58 +138,32 @@
    "value": "R-77、阿斯特拉、R-27、R-73、布拉莫斯",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 750,
+   "note": "使用後燃器",
+   "src": "WJA"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 700,
+   "text": "650–700",
+   "note": "使用減速傘",
+   "src": "WJA"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "著陸用減速傘，滑行 650–700 m",
+   "src": "WJA"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可；座艙旁有可收放受油管",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "發動機艙進氣口帶斜板",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -211,29 +173,20 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "Topsight-I，採 Thales 技術",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 1,
+   "src": "WZH"
   },
   "g_limit": {
    "value": 9,
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sukhoi Su-30MKI",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "沒有；雷達截面約 4–20 m²",
+   "src": "A"
   }
  },
  "facts": [],
@@ -304,6 +257,16 @@
    "type": "維基",
    "title": "Wikipedia：R-77",
    "url": "https://en.wikipedia.org/wiki/R-77"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Su-30MKI (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/Su-30MKI_(航空機)"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：Su-30MKI戰鬥機",
+   "url": "https://zh.wikipedia.org/wiki/Su-30MKI戰鬥機"
   }
  },
  "equip": {

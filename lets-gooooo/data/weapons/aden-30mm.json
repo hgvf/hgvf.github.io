@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "aden-30mm",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "aircraft",
@@ -19,6 +19,22 @@
   "SE",
   "SG"
  ],
+ "branches": {
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "IN": [
+   "navy",
+   "air"
+  ],
+  "SE": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ]
+ },
  "summary": "英國在二戰德國轉膛砲基礎上發展的戰機機砲，和法國 DEFA 同源。1954 年隨獵人戰機服役，英國此後到龍捲風之前的有砲戰機都用它。",
  "specs": {
   "caliber_mm": {
@@ -53,16 +69,14 @@
    "searched": [
     "Wikipedia：ADEN cannon",
     "德文維基百科：ADEN (Kanone)",
-    "日文維基百科：ADEN 機関砲"
+    "日文維基百科：ADEN 機関砲",
+    "Wikipedia（法文）：Canon ADEN de 30 mm",
+    "Wikipedia（中文）：亞丁轉輪式機炮",
+    "Wikipedia（日文）：ADEN (機関砲)"
    ]
   },
   "elevation_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN (Kanone)",
-    "日文維基百科：ADEN 機関砲"
-   ]
+   "na": "固定朝前，靠飛機對準目標"
   },
   "ready_rounds": {
    "value": 200,
@@ -74,20 +88,10 @@
    "src": "A"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN (Kanone)",
-    "日文維基百科：ADEN 機関砲"
-   ]
+   "na": "機載機砲，由飛行員操作"
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ADEN cannon",
-    "德文維基百科：ADEN (Kanone)",
-    "日文維基百科：ADEN 機関砲"
-   ]
+   "na": "由載機的瞄準具與雷達提供"
   }
  },
  "facts": [],

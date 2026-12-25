@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "t-72",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -27,6 +27,44 @@
   "BY",
   "AZ"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ],
+  "AZ": [
+   "army"
+  ]
+ },
  "summary": "蘇聯量產最多的現代戰車之一，約造 25,000 輛，40 國使用。轉盤式自動裝彈省下一名裝填手，但彈藥圍在乘員腳下，被擊穿時容易殉爆。",
  "specs": {
   "weight_t": {
@@ -103,11 +141,7 @@
    "note": "搜尋或摘要取得，待核對原文"
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-72 main battle tank",
-    "網路搜尋：T-72 main battle tank 規格"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "鋼與複合材料夾層",
@@ -116,13 +150,6 @@
   "era": {
    "value": "Kontakt-1、Kontakt-5、Relikt（依型別）",
    "src": "WP"
-  },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-72 main battle tank",
-    "網路搜尋：T-72 main battle tank 規格"
-   ]
   },
   "soft_kill": {
    "value": "902B 煙幕彈發射器",
@@ -135,11 +162,8 @@
    "note": "裝呼吸管；搜尋或摘要取得，待核對原文"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-72 main battle tank",
-    "網路搜尋：T-72 main battle tank 規格"
-   ]
+   "value": "爬坡 30°、直牆 0.85 m、壕溝 2.6–2.8 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 25000,
@@ -307,6 +331,11 @@
    "type": "維基",
    "title": "Wikipedia：T-72 tanks in Iraqi service",
    "url": "https://en.wikipedia.org/wiki/T-72_tanks_in_Iraqi_service"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Т-72",
+   "url": "https://ru.wikipedia.org/wiki/Т-72"
   }
  },
  "aliases": [

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "agm-88",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "arm",
@@ -25,6 +25,41 @@
   "ES",
   "UA"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "DE": [
+   "air"
+  ],
+  "IT": [
+   "navy",
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
  "summary": "追著雷達電波飛的飛彈，對方只要開機就會被打。1986 年 3 月在錫德拉灣首次實戰，隔月轟炸利比亞那夜又打了 36 枚。",
  "specs": {
   "range": {
@@ -64,7 +99,9 @@
    "value": null,
    "searched": [
     "Wikipedia：AGM-88 HARM",
-    "Wikipedia：1986 United States bombing of Libya"
+    "Wikipedia：1986 United States bombing of Libya",
+    "Wikipedia（中文）：AGM-88飛彈",
+    "Wikipedia（日文）：AGM-88 (ミサイル)"
    ]
   },
   "propulsion": {
@@ -72,11 +109,7 @@
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AGM-88 HARM",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "na": "飛行高度隨發射高度與距離改變，沒有固定巡航高度"
   },
   "launch_platforms": {
    "value": "F-4G、EA-6B、A-7E、F/A-18、F-16、F-15E、EA-18G、F-35、MiG-29、Su-27",

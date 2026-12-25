@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "gbu-10",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "bomb",
  "role": "guided",
@@ -21,6 +21,29 @@
   "SA",
   "TR"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ]
+ },
  "summary": "在 2,000 磅的 Mk 84 炸彈頭尾裝上雷射尋標器與彈翼就成了它，沒有動力。1986 年 F-111F 帶著它攻擊的黎波里的阿齊齊亞兵營。",
  "specs": {
   "range": {
@@ -46,23 +69,8 @@
    "searched": [
     "Wikipedia：GBU-10 Paveway II",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-10 Paveway II",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-10 Paveway II",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：GBU-10鋪路二式激光制導炸彈"
    ]
   },
   "guidance": {
@@ -70,12 +78,9 @@
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-10 Paveway II",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": 1.1,
+   "note": "3.6 呎；無導引炸彈約 94 m",
+   "src": "A"
   },
   "launch_platforms": {
    "value": "F-111F、F-15E、A-6E 等",
@@ -86,7 +91,8 @@
    "searched": [
     "Wikipedia：GBU-10 Paveway II",
     "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
+    "Air & Space Forces Magazine：El Dorado Canyon",
+    "Wikipedia（中文）：GBU-10鋪路二式激光制導炸彈"
    ]
   }
  },

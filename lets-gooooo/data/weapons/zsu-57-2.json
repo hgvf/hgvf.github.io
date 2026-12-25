@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "zsu-57-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "spaa",
@@ -24,6 +24,35 @@
   "CU",
   "RS"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "CU": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ]
+ },
  "summary": "把兩門 57 mm 高射砲裝上 T-54 底盤的自走防空車，沒有雷達、砲塔沒有頂。後來多半改打地面目標。",
  "specs": {
   "weight_t": {
@@ -67,22 +96,12 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "車里雅賓斯克拖拉機廠 V-54",
+   "src": "WRU"
   },
   "main_gun": {
    "value": "S-68A 57 mm 機砲 ×2",
    "src": "A"
-  },
-  "secondary_guns": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
   },
   "ready_rounds": {
    "value": 300,
@@ -92,13 +111,6 @@
    "value": "光學瞄準，沒有雷達",
    "src": "A"
   },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
-  },
   "stabilizer": {
    "value": null,
    "searched": [
@@ -107,47 +119,29 @@
    ]
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "8–15 mm 鋼，砲塔開頂",
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "na": "輕裝甲車體，沒有反應裝甲"
   },
   "aps": {
    "value": "沒有",
    "src": "A"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "na": "原始設計早於干擾式防護系統"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": 1.4,
+   "src": "WRU"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "爬坡 30°、直牆 0.8 m、壕溝 2.7 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 2023,
@@ -158,7 +152,9 @@
    "value": null,
    "searched": [
     "Wikipedia：ZSU-57-2",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+    "Wikipedia（俄文）：ЗСУ-57-2",
+    "Wikipedia（中文）：ZSU-57-2自行防空炮"
    ]
   },
   "range_gun": {

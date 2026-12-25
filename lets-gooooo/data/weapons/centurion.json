@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "centurion",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -26,6 +26,41 @@
   "EG",
   "SG"
  ],
+ "branches": {
+  "GB": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ],
+  "ZA": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SG": [
+   "army"
+  ]
+ },
  "summary": "英國二戰末設計、打遍冷戰的主力戰車。以色列換上 105 mm 砲與柴油引擎，改稱 Sho’t，1973 年在戈蘭高地的淚谷擋下數倍敘利亞戰車。",
  "specs": {
   "weight_t": {
@@ -89,58 +124,37 @@
    "value": null,
    "searched": [
     "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
+    "Wikipedia：Valley of Tears",
+    "Wikipedia（日文）：センチュリオン (戦車)",
+    "Wikipedia（俄文）：Центурион (танк)",
+    "Wikipedia（法文）：Centurion (char)"
    ]
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "以色列 Shot Kal 改良型裝現代化射控系統",
+   "src": "A"
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "Mk 3 起有全自動穩定系統，可行進間射擊",
+   "src": "A"
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "51–152 mm 鋼裝甲",
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": "以色列改良型加裝",
+   "src": "A"
   },
   "aps": {
    "value": "基本型沒有",
    "src": "A"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "na": "原始設計早於干擾式防護系統"
   },
   "fording_m": {
    "value": null,
@@ -172,30 +186,18 @@
    "value": "線膛砲",
    "src": "A"
   },
-  "main_round": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
-  },
   "loader": {
    "value": "人工裝填",
    "src": "A"
   },
   "armor_ke_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": 152,
+   "text": "51–152",
+   "note": "實際厚度",
+   "src": "A"
   },
   "armor_ce_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Centurion (tank)",
-    "Wikipedia：Valley of Tears"
-   ]
+   "na": "均質鋼裝甲，沒有複合層，抗破甲能力等於鋼板厚度"
   }
  },
  "facts": [],

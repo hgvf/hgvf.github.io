@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-broadsword",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -16,6 +16,11 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "class": "type22",
  "summary": "22 型首艦。福克蘭戰爭中與 42 型驅逐艦搭配防空；1995 年售予巴西。",
  "specs": {
@@ -25,11 +30,8 @@
    "src": "T22"
   },
   "displacement_full_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Brilliant (F90)",
-    "Wikipedia：Type 22 frigate"
-   ]
+   "value": 4400,
+   "src": "BRO"
   },
   "length_ship_m": {
    "value": 131.2,
@@ -49,17 +51,16 @@
    "src": "BRO"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Broadsword (F88)",
-    "Wikipedia：Type 22 frigate"
-   ]
+   "value": 4500,
+   "note": "18 節",
+   "src": "WDE"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：HMS Broadsword (F88)",
-    "Wikipedia：Type 22 frigate"
+    "Wikipedia：Type 22 frigate",
+    "Wikipedia（德文）：Broadsword (Schiff, 1979)"
    ]
   },
   "crew": {
@@ -232,6 +233,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：22型フリゲート",
    "url": "https://ja.wikipedia.org/wiki/22型フリゲート"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Broadsword (Schiff, 1979)",
+   "url": "https://de.wikipedia.org/wiki/Broadsword_(Schiff,_1979)"
   }
  },
  "single": true,

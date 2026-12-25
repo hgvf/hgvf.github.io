@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mt-lb",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "apc",
@@ -24,6 +24,35 @@
   "AM",
   "KZ"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "BG": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ],
+  "KZ": [
+   "army"
+  ]
+ },
  "summary": "低矮的兩棲履帶車，原本是拖砲車，後來拿來載人、裝機槍與各種武器。伊拉克與俄烏戰爭都大量出現。",
  "specs": {
   "weight_t": {
@@ -67,42 +96,29 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "雅羅斯拉夫爾引擎廠 YaMZ-238V",
+   "src": "WRU"
   },
   "main_gun": {
    "value": "7.62 mm PKT 機槍（部分改 12.7 mm 或 30 mm）",
    "src": "A"
   },
-  "secondary_guns": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
-  },
   "ready_rounds": {
    "value": null,
    "searched": [
     "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
+    "Wikipedia：Battle of Debecka Pass",
+    "Wikipedia（俄文）：МТ-ЛБ",
+    "Wikipedia（中文）：MT-LB装甲输送车"
    ]
   },
   "fire_control": {
    "value": null,
    "searched": [
     "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
+    "Wikipedia：Battle of Debecka Pass",
+    "Wikipedia（俄文）：МТ-ЛБ",
+    "Wikipedia（中文）：MT-LB装甲输送车"
    ]
   },
   "stabilizer": {
@@ -113,40 +129,24 @@
    ]
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "最厚 14 mm 鋼",
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "na": "輕裝甲車體，沒有反應裝甲"
   },
   "aps": {
    "value": "沒有",
    "src": "A"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "na": "原始設計早於干擾式防護系統"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "na": "兩棲車，直接浮在水上渡河"
   },
   "obstacle": {
    "value": "可浮渡，水上 5–6 km/h",
@@ -161,7 +161,9 @@
    "value": null,
    "searched": [
     "Wikipedia：MT-LB",
-    "Wikipedia：Battle of Debecka Pass"
+    "Wikipedia：Battle of Debecka Pass",
+    "Wikipedia（俄文）：МТ-ЛБ",
+    "Wikipedia（中文）：MT-LB装甲输送车"
    ]
   },
   "troops": {
@@ -271,6 +273,11 @@
    "type": "Wikipedia",
    "title": "中文維基百科：MT-LB装甲输送车",
    "url": "https://zh.wikipedia.org/wiki/MT-LB装甲输送车"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МТ-ЛБ",
+   "url": "https://ru.wikipedia.org/wiki/МТ-ЛБ"
   }
  },
  "equip": {

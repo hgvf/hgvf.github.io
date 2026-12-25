@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "lav-25",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "ifv",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "marines"
+  ]
+ },
  "summary": "美國海軍陸戰隊的八輪裝甲車，快、能浮渡，靠 25 mm 機砲。卡夫吉之戰頂住伊拉克戰車，但兩次友軍誤擊造成 11 人死亡。",
  "specs": {
   "weight_t": {
@@ -28,11 +33,8 @@
    "src": "A"
   },
   "width_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 2.5,
+   "src": "A"
   },
   "height_m": {
    "value": 2.69,
@@ -81,18 +83,8 @@
    "src": "A"
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "A2 型 ITSS：熱像、雷射測距、射控解算",
+   "src": "A"
   },
   "stabilizer": {
    "value": null,
@@ -119,23 +111,12 @@
     "Wikipedia：Battle of Khafji"
    ]
   },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
   "soft_kill": {
    "value": "砲塔前側煙幕彈",
    "src": "A"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "兩棲車，直接浮在水上渡河"
   },
   "obstacle": {
    "value": "可浮渡，水上 10.4 km/h",
@@ -145,14 +126,18 @@
    "value": null,
    "searched": [
     "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（德文）：Light Armored Vehicle-25",
+    "Wikipedia（中文）：LAV-25裝甲車"
    ]
   },
   "unit_cost": {
    "value": null,
    "searched": [
     "Wikipedia：LAV-25",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（德文）：Light Armored Vehicle-25",
+    "Wikipedia（中文）：LAV-25裝甲車"
    ]
   },
   "caliber_mm_main": {

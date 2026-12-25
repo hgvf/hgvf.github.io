@@ -1,7 +1,7 @@
 {
  "schema": "lets-weapon/1",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "id": "f-16c",
  "kind": "platform",
  "category": "aircraft",
@@ -47,6 +47,92 @@
   "PE",
   "BE"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ],
+  "PT": [
+   "air"
+  ],
+  "RO": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "BH": [
+   "air"
+  ],
+  "OM": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "SK": [
+   "air"
+  ],
+  "BG": [
+   "air"
+  ],
+  "PE": [
+   "air"
+  ],
+  "BE": [
+   "air"
+  ]
+ },
  "summary": "單發多用途戰鬥機，第一種採用線傳飛控與放寬靜穩定性的量產戰機，可承受 9G。1976 年以來造了 4,600 架以上，台灣把既有機隊升級成 F-16V，並另購 66 架 Block 70。",
  "specs": {
   "first_flight": {
@@ -77,11 +163,8 @@
    "src": "F16"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-16 Fighting Falcon",
-    "Wikipedia：F-16 variants"
-   ]
+   "value": 254,
+   "src": "WDE"
   },
   "empty_kg": {
    "value": 8573,
@@ -174,18 +257,12 @@
    "src": "F16"
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-16 Fighting Falcon",
-    "Wikipedia：F-16 variants"
-   ]
+   "value": 533,
+   "src": "WDE"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：F-16 Fighting Falcon",
-    "Wikipedia：F-16 variants"
-   ]
+   "value": 762,
+   "src": "WDE"
   },
   "stol": {
    "value": "部分機尾裝減速傘，縮短落地滑行",
@@ -489,6 +566,11 @@
    "type": "維基",
    "title": "Wikipedia：2019 Jammu and Kashmir airstrikes",
    "url": "https://en.wikipedia.org/wiki/2019_Jammu_and_Kashmir_airstrikes"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：General Dynamics F-16",
+   "url": "https://de.wikipedia.org/wiki/General_Dynamics_F-16"
   }
  },
  "equip": {

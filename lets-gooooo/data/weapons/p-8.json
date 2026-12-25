@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "p-8",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "patrol",
@@ -23,6 +23,32 @@
   "NZ",
   "DE"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "AU": [
+   "air"
+  ],
+  "GB": [
+   "air"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "NO": [
+   "air"
+  ],
+  "NZ": [
+   "air"
+  ],
+  "DE": [
+   "navy"
+  ]
+ },
  "summary": "用 737 客機改造的反潛與海上偵察機，能丟魚雷、反艦飛彈與聲納浮標。印度的 P-8I 在德納號沉沒後，飛到現場協助搜救。",
  "specs": {
   "first_flight": {
@@ -30,11 +56,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 907,
@@ -57,7 +80,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（中文）：P-8波賽頓海上巡邏機",
+    "Wikipedia（日文）：P-8 (航空機)"
    ]
   },
   "empty_kg": {
@@ -73,11 +98,8 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "11 處：彈艙內 5、機外 6",
+   "src": "A"
   },
   "length_air_m": {
    "value": 39.47,
@@ -118,103 +140,63 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "1.15–1.5 億美元",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "CFM 國際",
    "src": "A"
   },
   "seats": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "9 人：2 名飛行員、7 名操作員",
+   "src": "WFR"
   },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "有",
+   "src": "A"
   },
   "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "有",
+   "src": "A"
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（中文）：P-8波賽頓海上巡邏機",
+    "Wikipedia（日文）：P-8 (航空機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（中文）：P-8波賽頓海上巡邏機",
+    "Wikipedia（日文）：P-8 (航空機)"
    ]
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（中文）：P-8波賽頓海上巡邏機",
+    "Wikipedia（日文）：P-8 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "可；機身前上方硬管受油口，不能用海軍的軟管式",
+   "src": "A"
   },
   "mission_sensors": {
    "value": "聲納浮標、AN/APY-10 雷達；印度 P-8I 另有磁異探測器",
    "src": "A"
   },
   "sonobuoys": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing P-8 Poseidon",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "攜帶並投放聲納浮標，可即時監聽",
+   "src": "A"
   },
   "endurance_h": {
    "value": null,
@@ -288,6 +270,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ASR to AN/ASY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-asr2asy.html"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Boeing P-8 Poseidon",
+   "url": "https://fr.wikipedia.org/wiki/Boeing_P-8_Poseidon"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Boeing P-8 Poseidon",
+   "url": "https://ru.wikipedia.org/wiki/Boeing_P-8_Poseidon"
   }
  },
  "equip": {

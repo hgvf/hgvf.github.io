@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-86f",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -24,6 +24,35 @@
   "AR",
   "NO"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "PH": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "NO": [
+   "air"
+  ]
+ },
  "summary": "韓戰時對抗米格-15 的美國後掠翼戰機。中華民國空軍接收 320 架 F-86F，1958 年台海空戰的主力，也是第一種用空對空飛彈擊落敵機的戰鬥機。",
  "generation": {
   "value": 1,
@@ -47,12 +76,8 @@
    "src": "A"
   },
   "ferry_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 2454,
+   "src": "WRU"
   },
   "ceiling_m": {
    "value": 15118,
@@ -116,12 +141,8 @@
    "note": "所有軍刀機與衍生型合計"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "211,111 美元（1950 年幣值）",
+   "src": "A"
   },
   "engine_maker": {
    "value": "通用電氣",
@@ -131,29 +152,8 @@
    "value": "1",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1950 年代以前的設計，早於戰術資料鏈"
   },
   "compat_weapons": {
    "value": "AIM-9B、450 kg 炸彈、5 吋 HVAR 火箭",
@@ -220,20 +220,10 @@
    ]
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "twr": {
    "value": 0.39,
@@ -248,12 +238,7 @@
    ]
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：North American F-86 Sabre",
-    "中文維基百科：F-86軍刀戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -371,6 +356,11 @@
    "type": "維基",
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：North American F-86 Sabre",
+   "url": "https://ru.wikipedia.org/wiki/North_American_F-86_Sabre"
   }
  },
  "equip": {

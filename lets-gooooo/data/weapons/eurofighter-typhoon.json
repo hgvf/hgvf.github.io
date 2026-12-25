@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "eurofighter-typhoon",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -24,6 +24,35 @@
   "QA",
   "KW"
  ],
+ "branches": {
+  "GB": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "AT": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "OM": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ]
+ },
  "summary": "英德義西合作的雙引擎前翼三角翼戰機。2024 年 4 月英國從塞浦路斯起飛，用它攔截飛向以色列的無人機。",
  "generation": {
   "value": 4.5,
@@ -35,11 +64,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 2495,
@@ -117,11 +143,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "1.23 億美元（2012 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "歐洲 Eurojet",
@@ -131,107 +154,48 @@
    "value": "單座（雙座型另有）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
   "compat_weapons": {
    "value": "AMRAAM、ASRAAM、IRIS-T、流星、鋪路 IV",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 700,
+   "text": "不到 700",
+   "src": "WDE"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 600,
+   "text": "不到 600",
+   "src": "WDE"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "設計之初就要求短場起降，並備有減速傘",
+   "src": "WDE"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "可空中加油",
+   "src": "WDE"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "有；每具開後燃超過 90 kN",
+   "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "進氣道遮住發動機正面，降低雷達回波",
+   "src": "A"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "可；頭盔配 ASRAAM 等大離軸角飛彈",
+   "src": "A"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "Striker；後續為 Striker II",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 1.15,
+   "note": "攔截構型",
+   "src": "A"
   },
   "g_limit": {
    "value": 9,
@@ -239,11 +203,8 @@
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Eurofighter Typhoon",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "不是匿蹤機；外形設計降低正面雷達截面",
+   "src": "A"
   }
  },
  "facts": [],
@@ -310,6 +271,16 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Eurofighter Typhoon",
+   "url": "https://de.wikipedia.org/wiki/Eurofighter_Typhoon"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Eurofighter Typhoon",
+   "url": "https://ru.wikipedia.org/wiki/Eurofighter_Typhoon"
   }
  },
  "equip": {

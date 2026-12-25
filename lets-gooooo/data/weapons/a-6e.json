@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "a-6e",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -16,6 +16,12 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ]
+ },
  "summary": "美國海軍全天候艦載攻擊機，並排雙座。靠雷達與 TRAM 光電轉塔在夜間低空投彈，載彈 8 噸；1988 年螳螂行動擊沉薩罕德號，1997 年退役。",
  "specs": {
   "first_flight": {
@@ -102,11 +108,8 @@
    "note": "A-6 全系列"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：A-6E Intruder",
-    "網路搜尋：A-6E Intruder 規格"
-   ]
+   "value": "4,300 萬美元（1998 年）",
+   "src": "WZH"
   },
   "engine_maker": {
    "value": "Pratt & Whitney",
@@ -193,11 +196,7 @@
    "text": "+6.5／−2.4"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：A-6E Intruder",
-    "網路搜尋：A-6E Intruder 規格"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -345,6 +344,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：A-6入侵者式攻擊機",
+   "url": "https://zh.wikipedia.org/wiki/A-6入侵者式攻擊機"
   }
  },
  "variants_note": "KA-6D 是加油型，EA-6B 徘徊者是電戰型。",

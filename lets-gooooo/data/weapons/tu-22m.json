@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tu-22m",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -17,6 +17,16 @@
   "RU",
   "UA"
  ],
+ "branches": {
+  "RU": [
+   "navy",
+   "air"
+  ],
+  "UA": [
+   "navy",
+   "air"
+  ]
+ },
  "summary": "可變後掠翼的超音速轟炸機，冷戰時專門威脅美國航空母艦戰鬥群。2025 年在西伯利亞的別拉亞基地被無人機炸毀多架。",
  "specs": {
   "first_flight": {
@@ -24,11 +34,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "M2 型 1990 年代中期除役；M3 型仍在服役",
+   "src": "WRU"
   },
   "max_speed_kmh": {
    "value": 1997,
@@ -63,11 +70,8 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "機翼與機身掛架，加內部彈艙",
+   "src": "A"
   },
   "length_air_m": {
    "value": 42.46,
@@ -93,13 +97,6 @@
    "value": "後燃 247.9 kN ×2",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
   "armament": {
    "value": "23 mm GSh-23 尾砲；飛彈或炸彈最多 24 t",
    "src": "A"
@@ -109,11 +106,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "1,200 萬盧布（1970 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "蘇聯庫茲涅佐夫",
@@ -123,13 +117,6 @@
    "value": "4 名組員（正副駕駛、領航、武器官）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
   "datalink": {
    "value": null,
    "searched": [
@@ -137,79 +124,44 @@
     "Wikipedia：Operation Spiderweb"
    ]
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "進氣道與尾翼附近裝干擾彈發射器",
+   "src": "WJA"
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": 2300,
+   "text": "2,300–2,400",
+   "note": "早期 M0 型實測；設計要求不超過 1,600 m",
+   "src": "WRU"
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia（俄文）：Ту-22М",
+    "Wikipedia（德文）：Tupolew Tu-22M",
+    "Wikipedia（日文）：Tu-22M (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "可變翼縮短起飛距離；另有減速傘",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "依 START I 條約拆除受油能力",
+   "src": "A"
   },
   "bomb_bay": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "機身內彈艙；機翼與進氣道下另有外掛",
+   "src": "A"
   },
   "intake": {
    "value": "機身兩側進氣道",
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tupolev Tu-22M",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -309,6 +261,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：Ту-22М",
    "url": "https://ru.wikipedia.org/wiki/Ту-22М"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Tu-22M (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/Tu-22M_(航空機)"
   }
  },
  "equip": {

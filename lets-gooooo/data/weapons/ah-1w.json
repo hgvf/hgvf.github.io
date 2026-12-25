@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ah-1w",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "attack",
@@ -18,6 +18,17 @@
   "TW",
   "TR"
  ],
+ "branches": {
+  "US": [
+   "marines"
+  ],
+  "TW": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ]
+ },
  "summary": "美國陸戰隊用的雙發眼鏡蛇，能同時帶拖式、地獄火與響尾蛇飛彈。美軍 2020 年退役換成 AH-1Z，台灣陸軍 602 旅的 60 多架仍在役。",
  "specs": {
   "first_flight": {
@@ -38,11 +49,9 @@
    "note": "條目寫航程"
   },
   "endurance_h": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bell AH-1 SuperCobra",
-    "網路搜尋：AH-1W countermeasures／NTS／helmet sight"
-   ]
+   "value": 2.8,
+   "note": "2 小時 48 分",
+   "src": "WRU"
   },
   "ceiling_m": {
    "value": 3700,
@@ -57,11 +66,8 @@
    "src": "WP"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bell AH-1 SuperCobra",
-    "網路搜尋：AH-1W countermeasures／NTS／helmet sight"
-   ]
+   "value": 1736,
+   "src": "WRU"
   },
   "length_air_m": {
    "value": 17.68,
@@ -69,11 +75,8 @@
    "note": "含旋翼；機身 14 m"
   },
   "rotor_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bell AH-1 SuperCobra",
-    "網路搜尋：AH-1W countermeasures／NTS／helmet sight"
-   ]
+   "value": 14.63,
+   "src": "WRU"
   },
   "height_m": {
    "value": 4.19,
@@ -101,22 +104,12 @@
    "note": "SuperCobra 全系列；W 型新造 179 架、升級 43 架"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bell AH-1 SuperCobra",
-    "網路搜尋：AH-1W countermeasures／NTS／helmet sight"
-   ]
+   "value": "1,070 萬美元",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "General Electric",
    "src": "WP"
-  },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bell AH-1 SuperCobra",
-    "網路搜尋：AH-1W countermeasures／NTS／helmet sight"
-   ]
   },
   "datalink": {
    "value": null,
@@ -145,11 +138,7 @@
    "note": "搜尋或摘要取得，待核對原文"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bell AH-1 SuperCobra",
-    "網路搜尋：AH-1W countermeasures／NTS／helmet sight"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "helmet": {
    "value": null,
@@ -323,6 +312,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Bell AH-1 Super Cobra",
+   "url": "https://ru.wikipedia.org/wiki/Bell_AH-1_Super_Cobra"
   }
  },
  "aliases": [

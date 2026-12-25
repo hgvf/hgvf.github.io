@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-23",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -27,6 +27,44 @@
   "ET",
   "SD"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "SY": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "CU": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "AO": [
+   "air"
+  ],
+  "ET": [
+   "air"
+  ],
+  "SD": [
+   "air"
+  ]
+ },
  "summary": "可變後掠翼的第三代戰鬥機，蘇聯第一種能從上往下看、往下打的戰鬥機。1982 年在黎巴嫩上空吃了大虧。",
  "generation": {
   "value": 3,
@@ -38,11 +76,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "東歐各國 1996–2000 年陸續除役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 2500,
@@ -65,29 +100,22 @@
    "src": "A"
   },
   "empty_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 10900,
+   "text": "8,700–10,900",
+   "note": "依型號",
+   "src": "WDE"
   },
   "mtow_kg": {
    "value": 17800,
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 4000,
+   "src": "WDE"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "5 處（ML 型）",
+   "src": "WRU"
   },
   "length_air_m": {
    "value": 16.7,
@@ -126,103 +154,44 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "360–660 萬美元（依型號不同，未註明年份）",
+   "src": "WZH"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "卡恰圖羅夫 R-35-300",
+   "src": "WFR"
   },
   "seats": {
    "value": "單座（MiG-23UB 雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
   "compat_weapons": {
    "value": "R-23、R-24、R-60、K-13",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 450,
+   "src": "A"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 690,
+   "src": "A"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "設計要求之一就是大幅縮短起飛滑跑，因此採可變翼",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "伊拉克 MiG-23BN 改裝受油裝置",
+   "src": "WRU"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "有；開後燃 122.6 kN",
+   "src": "WDE"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "機身兩側（原型機改自機首）",
+   "src": "WFR"
   },
   "hobs": {
    "value": null,
@@ -243,18 +212,13 @@
    "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": 8.5,
+   "note": "Mach 0.85 以下；以上為 7.5",
+   "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-23",
-    "Wikipedia：Operation Mole Cricket 19"
-   ]
+   "value": "沒有；1983 年有 1 架試過吸波塗層",
+   "src": "WRU"
   }
  },
  "facts": [],
@@ -365,6 +329,21 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：МиГ-23",
    "url": "https://ru.wikipedia.org/wiki/МиГ-23"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mikojan-Gurewitsch MiG-23",
+   "url": "https://de.wikipedia.org/wiki/Mikojan-Gurewitsch_MiG-23"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Mikoyan-Gourevitch MiG-23",
+   "url": "https://fr.wikipedia.org/wiki/Mikoyan-Gourevitch_MiG-23"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：米格-23战斗机",
+   "url": "https://zh.wikipedia.org/wiki/米格-23战斗机"
   }
  },
  "variants_note": "年份未查到的型號：MiG-23M（首款能發射 R-23 的主力型）。",

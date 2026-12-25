@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-19",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -22,6 +22,29 @@
   "KP",
   "VN"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "SY": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ]
+ },
  "summary": "蘇聯第一種能平飛超音速的量產戰鬥機。追鮑爾斯的 U-2 時，一架被自己人的飛彈打下來；中國仿製成殲-6。",
  "generation": {
   "value": 2,
@@ -44,7 +67,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：МиГ-19",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-19",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-19",
+    "Wikipedia（中文）：米格-19战斗机",
+    "Wikipedia（日文）：MiG-19 (航空機)"
    ]
   },
   "ferry_range_km": {
@@ -68,11 +96,8 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 2000,
+   "src": "WDE"
   },
   "hardpoints": {
    "value": "4 處，外掛約 500 kg",
@@ -102,13 +127,6 @@
    "value": "每具 25.5 kN，後燃 31.8 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
   "armament": {
    "value": "30 mm NR-30 機砲 ×3",
    "src": "A"
@@ -122,135 +140,89 @@
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：МиГ-19",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-19",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-19",
+    "Wikipedia（中文）：米格-19战斗机",
+    "Wikipedia（日文）：MiG-19 (航空機)"
    ]
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "圖曼斯基 RD-9B",
+   "src": "WZH"
   },
   "seats": {
    "value": "單座",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
-  },
   "flares": {
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：МиГ-19",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-19",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-19",
+    "Wikipedia（中文）：米格-19战斗机",
+    "Wikipedia（日文）：MiG-19 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
+    "Wikipedia：1960 U-2 incident",
+    "Wikipedia（俄文）：МиГ-19",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-19",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-19",
+    "Wikipedia（中文）：米格-19战斗机",
+    "Wikipedia（日文）：MiG-19 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 900,
+   "note": "帶副油箱；開後燃、不帶副油箱 515 m",
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 890,
+   "note": "使用減速傘 610 m",
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "第一款配備減速傘的蘇聯戰鬥機",
+   "src": "WRU"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "量產型沒有；1955 年有 1 架改裝試驗",
+   "src": "A"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "有；每具開後燃 31.8 kN",
+   "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": "機鼻進氣",
+   "src": "A"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "twr": {
    "value": 0.85,
    "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "value": 8,
+   "note": "帶副油箱 5 G",
+   "src": "WRU"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-19",
-    "Wikipedia：1960 U-2 incident"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -318,6 +290,16 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：МиГ-19",
    "url": "https://ru.wikipedia.org/wiki/МиГ-19"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mikojan-Gurewitsch MiG-19",
+   "url": "https://de.wikipedia.org/wiki/Mikojan-Gurewitsch_MiG-19"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：米格-19战斗机",
+   "url": "https://zh.wikipedia.org/wiki/米格-19战斗机"
   }
  },
  "equip": {

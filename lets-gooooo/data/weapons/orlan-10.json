@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "orlan-10",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "recon",
@@ -19,6 +19,20 @@
   "MM",
   "BY"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "KZ": [
+   "army"
+  ],
+  "MM": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ]
+ },
  "summary": "俄軍最常見的小型偵察機，便宜、可以飛 16 小時，專門替火砲與飛彈找目標。基輔那夜，烏方一併擊落了 3 架作戰戰術無人機。",
  "specs": {
   "range": {
@@ -35,12 +49,8 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
+   "value": 5000,
+   "src": "A"
   },
   "mtow_kg": {
    "value": 15,
@@ -52,44 +62,19 @@
    "src": "A"
   },
   "length_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
+   "value": 1.8,
+   "src": "C"
   },
   "wingspan_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
+   "value": 3.1,
+   "src": "C"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
+   "na": "偵察無人機，不帶彈頭"
   },
   "guidance": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
-  },
-  "propulsion": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
+   "value": "衛星導航（Kometa-M 抗干擾天線）配自動駕駛與遙控",
+   "src": "WDE"
   },
   "sensors": {
    "value": "可見光相機、熱像儀、FPV 攝影機",
@@ -104,32 +89,12 @@
    "src": "C"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
+   "value": "齋藤製作所（Saito）活塞引擎",
+   "src": "A"
   },
   "autonomy": {
    "value": "可設定 100 個航點，無線電靜默自動飛行",
    "src": "C"
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：STC Orlan-10",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈",
-    "俄文維基百科：Орлан-10"
-   ]
   }
  },
  "facts": [],
@@ -233,6 +198,11 @@
    "type": "維基",
    "title": "俄文維基百科：Орлан-10",
    "url": "https://ru.wikipedia.org/wiki/Орлан-10"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Orlan-10",
+   "url": "https://de.wikipedia.org/wiki/Orlan-10"
   }
  },
  "equip": {

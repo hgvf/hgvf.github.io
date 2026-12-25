@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk42",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "美國第一代高射速自動五吋艦砲，冷戰期間裝在多型驅逐艦與巡防艦，後由 Mk 45 取代。",
  "specs": {
   "range_gun": {
@@ -56,22 +61,17 @@
    "value": null,
    "searched": [
     "Wikipedia：5-inch/54-caliber Mark 42 gun",
-    "中文維基百科：Mk 42 艦砲"
+    "中文維基百科：Mk 42 艦砲",
+    "Wikipedia（俄文）：5\"/54 Mark 42",
+    "Wikipedia（德文）：Mark-42-Mehrzweckgeschütz",
+    "Wikipedia（法文）：Canon de 5 pouces/54 calibres Mark 42",
+    "Wikipedia（中文）：Mk 42艦砲",
+    "Wikipedia（日文）：Mk 42 5インチ砲"
    ]
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：5-inch/54-caliber Mark 42 gun",
-    "中文維基百科：Mk 42 艦砲"
-   ]
-  },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：5-inch/54-caliber Mark 42 gun",
-    "中文維基百科：Mk 42 艦砲"
-   ]
+   "value": 20,
+   "src": "WDE"
   }
  },
  "facts": [
@@ -124,6 +124,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：Mk 42 5インチ砲",
    "url": "https://ja.wikipedia.org/wiki/Mk_42_5インチ砲"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mark-42-Mehrzweckgeschütz",
+   "url": "https://de.wikipedia.org/wiki/Mark-42-Mehrzweckgeschütz"
   }
  },
  "variants_note": "1968 年起射速由 40 降為 28 發／分",

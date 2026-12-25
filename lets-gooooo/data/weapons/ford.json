@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ford",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -16,14 +16,18 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "美國新一代核動力航艦，用電磁彈射取代蒸汽彈射。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Gerald R. Ford-class aircraft carrier",
-    "中文維基百科：福特級核動力航空母艦"
-   ]
+   "value": 100000,
+   "text": "約 100,000",
+   "note": "長噸",
+   "src": "WRU"
   },
   "displacement_full_t": {
    "value": 101605,
@@ -51,17 +55,17 @@
    "text": "超過 30 節"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Gerald R. Ford-class aircraft carrier（只寫無限）",
-    "Wikipedia：各艦條目"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：Gerald R. Ford-class aircraft carrier",
-    "中文維基百科：福特級核動力航空母艦"
+    "中文維基百科：福特級核動力航空母艦",
+    "Wikipedia（俄文）：Авианосцы типа «Джеральд Р. Форд»",
+    "Wikipedia（德文）：Gerald-R.-Ford-Klasse",
+    "Wikipedia（法文）：Classe Gerald R. Ford",
+    "Wikipedia（日文）：ジェラルド・R・フォード級航空母艦"
    ]
   },
   "crew": {
@@ -82,7 +86,11 @@
    "value": null,
    "searched": [
     "Wikipedia：Gerald R. Ford-class aircraft carrier",
-    "中文維基百科：福特級核動力航空母艦"
+    "中文維基百科：福特級核動力航空母艦",
+    "Wikipedia（俄文）：Авианосцы типа «Джеральд Р. Форд»",
+    "Wikipedia（德文）：Gerald-R.-Ford-Klasse",
+    "Wikipedia（法文）：Classe Gerald R. Ford",
+    "Wikipedia（日文）：ジェラルド・R・フォード級航空母艦"
    ]
   },
   "radar": {
@@ -93,14 +101,11 @@
    "value": null,
    "searched": [
     "Wikipedia：Gerald R. Ford-class aircraft carrier",
-    "中文維基百科：福特級核動力航空母艦"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Gerald R. Ford-class aircraft carrier",
-    "中文維基百科：福特級核動力航空母艦"
+    "中文維基百科：福特級核動力航空母艦",
+    "Wikipedia（俄文）：Авианосцы типа «Джеральд Р. Форд»",
+    "Wikipedia（德文）：Gerald-R.-Ford-Klasse",
+    "Wikipedia（法文）：Classe Gerald R. Ford",
+    "Wikipedia（日文）：ジェラルド・R・フォード級航空母艦"
    ]
   },
   "ew_suite": {
@@ -226,6 +231,11 @@
    "type": "維基",
    "title": "Wikipedia：Advanced Arresting Gear",
    "url": "https://en.wikipedia.org/wiki/Advanced_Arresting_Gear"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Авианосцы типа «Джеральд Р. Форд»",
+   "url": "https://ru.wikipedia.org/wiki/Авианосцы_типа_«Джеральд_Р._Форд»"
   }
  },
  "ships": [

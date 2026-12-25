@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "moskit",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "supersonic",
@@ -17,6 +17,14 @@
   "RU",
   "CN"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯超音速反艦飛彈，用衝壓發動機貼海飛行，留給防空的反應時間很短。",
  "specs": {
   "range": {
@@ -53,13 +61,6 @@
    "value": "侵徹爆破（裝藥 150 kg）或 120 kt 核彈頭",
    "src": "WM"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P-270 Moskit",
-    "中文維基百科：P-270 蚊子導彈"
-   ]
-  },
   "guidance": {
    "value": "慣性中段，主動雷達末段",
    "src": "WM"
@@ -81,15 +82,16 @@
    "value": null,
    "searched": [
     "Wikipedia：P-270 Moskit",
-    "中文維基百科：P-270 蚊子導彈"
+    "中文維基百科：P-270 蚊子導彈",
+    "Wikipedia（俄文）：Москит (ракета)",
+    "Wikipedia（德文）：SS-N-22 Sunburn",
+    "Wikipedia（中文）：P-270蚊子导弹",
+    "Wikipedia（日文）：P-270 (ミサイル)"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P-270 Moskit",
-    "Wikipedia：中文維基百科：P-270 白蛉"
-   ]
+   "value": "發射平台可經資料鏈更新目標資料",
+   "src": "WDE"
   }
  },
  "facts": [

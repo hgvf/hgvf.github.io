@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "a-50",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "aew",
@@ -17,6 +17,15 @@
   "RU",
   "IN"
  ],
+ "branches": {
+  "RU": [
+   "air",
+   "ad"
+  ],
+  "IN": [
+   "air"
+  ]
+ },
  "summary": "以 Il-76 運輸機改裝、背著大圓盤雷達的預警機。俄羅斯只剩少數幾架，2024 年起接連損失。",
  "specs": {
   "first_flight": {
@@ -24,22 +33,15 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 850,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "na": "預警機，以滯空時間衡量"
   },
   "ferry_range_km": {
    "value": 7500,
@@ -53,7 +55,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia（俄文）：А-50",
+    "Wikipedia（德文）：Berijew A-50",
+    "Wikipedia（法文）：Iliouchine A-50",
+    "Wikipedia（中文）：A-50預警機",
+    "Wikipedia（日文）：A-50 (航空機)"
    ]
   },
   "empty_kg": {
@@ -66,18 +73,10 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "na": "預警機，不掛武器"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "na": "預警機，不掛武器"
   },
   "length_air_m": {
    "value": 46.6,
@@ -109,11 +108,7 @@
    "src": "A"
   },
   "armament": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "na": "預警機，沒有武裝"
   },
   "built_count": {
    "value": 42,
@@ -121,87 +116,50 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "3.3 億美元",
+   "src": "WRU"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "索洛維約夫 D-30KP；A-50EI 用 Aviadvigatel PS-90A-76",
+   "src": "WDE"
   },
   "seats": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "15 人，含任務操作員",
+   "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "印度的 A-50EI 有 Vega 資料鏈",
+   "src": "A"
   },
   "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "na": "預警機，不掛武器"
   },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "有紅外線干擾彈",
+   "src": "WDE"
   },
   "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": "有雷達干擾彈",
+   "src": "WDE"
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": 1540,
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
-   ]
+   "value": 1050,
+   "src": "WRU"
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Beriev A-50",
-    "Wikipedia：Operation Spiderweb"
+    "Wikipedia：Operation Spiderweb",
+    "Wikipedia（俄文）：А-50",
+    "Wikipedia（德文）：Berijew A-50",
+    "Wikipedia（法文）：Iliouchine A-50",
+    "Wikipedia（中文）：A-50預警機",
+    "Wikipedia（日文）：A-50 (航空機)"
    ]
   },
   "refuel": {
@@ -298,6 +256,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：А-50",
    "url": "https://ru.wikipedia.org/wiki/А-50"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Berijew A-50",
+   "url": "https://de.wikipedia.org/wiki/Berijew_A-50"
   }
  },
  "equip": {

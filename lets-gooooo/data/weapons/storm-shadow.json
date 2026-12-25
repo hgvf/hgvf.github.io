@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "storm-shadow",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -26,6 +26,42 @@
   "UA",
   "HR"
  ],
+ "branches": {
+  "GB": [
+   "air"
+  ],
+  "FR": [
+   "navy",
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "HR": [
+   "air"
+  ]
+ },
  "summary": "英法合作的空射隱身巡弋飛彈，彈頭先在硬目標上開一個洞、再送主彈頭進去。烏克蘭 2023 年用它炸過連接克里米亞的瓊加爾公路橋；印度 2025 年由飆風掛載攻擊巴基斯坦。",
  "specs": {
   "range": {
@@ -66,7 +102,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Storm Shadow",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（法文）：SCALP-EG",
+    "Wikipedia（日文）：SCALP-EG/ストーム・シャドウ"
    ]
   },
   "propulsion": {
@@ -74,11 +112,9 @@
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Storm Shadow",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 30,
+   "text": "30–40",
+   "src": "WDE"
   },
   "launch_platforms": {
    "value": "龍捲風、颱風、飆風、幻象 2000、Su-24",
@@ -89,11 +125,8 @@
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Storm Shadow",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "單向回傳，把命中前的畫面資料送回載機",
+   "src": "A"
   }
  },
  "facts": [],
@@ -179,6 +212,11 @@
    "type": "維基",
    "title": "Wikipedia：Sukhoi Su-24",
    "url": "https://en.wikipedia.org/wiki/Sukhoi_Su-24"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Storm Shadow",
+   "url": "https://de.wikipedia.org/wiki/Storm_Shadow"
   }
  },
  "equip": {

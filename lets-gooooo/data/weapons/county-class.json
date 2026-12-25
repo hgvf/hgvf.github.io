@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "county-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -18,6 +18,17 @@
   "CL",
   "PK"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
  "summary": "英國第一批飛彈驅逐艦，為搭載 Seaslug 防空飛彈而設計。",
  "specs": {
   "displacement_full_t": {
@@ -40,11 +51,8 @@
    "src": "CTY"
   },
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：County-class destroyer",
-    "Wikipedia：HMS Glamorgan"
-   ]
+   "value": 5440,
+   "src": "WRU"
   },
   "beam_m": {
    "value": 16.5,
@@ -64,7 +72,10 @@
    "value": null,
    "searched": [
     "Wikipedia：County-class destroyer",
-    "Wikipedia：HMS Glamorgan"
+    "Wikipedia：HMS Glamorgan",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа «Каунти»",
+    "Wikipedia（德文）：County-Klasse (1962)",
+    "Wikipedia（日文）：カウンティ級駆逐艦"
    ]
   },
   "vls_cells": {
@@ -217,6 +228,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：カウンティ級駆逐艦",
    "url": "https://ja.wikipedia.org/wiki/カウンティ級駆逐艦"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Эскадренные миноносцы типа «Каунти»",
+   "url": "https://ru.wikipedia.org/wiki/Эскадренные_миноносцы_типа_«Каунти»"
   }
  },
  "ships": [

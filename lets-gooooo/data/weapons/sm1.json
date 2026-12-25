@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm1",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "標準飛彈的第一代艦隊防空型，取代韃靼飛彈，由 Mk 13／Mk 26 發射架發射。",
  "specs": {
   "range": {
@@ -73,19 +78,8 @@
    "value": "Mk 13 等韃靼飛彈發射架",
    "src": "W66"
   },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-66 Standard",
-    "Designation-Systems：RIM-66"
-   ]
-  },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-66 Standard",
-    "Designation-Systems：RIM-66"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
    "value": null,

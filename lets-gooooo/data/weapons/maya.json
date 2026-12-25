@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "maya",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -16,6 +16,11 @@
  "countries": [
   "JP"
  ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
  "count": 2,
  "count_src": "MC",
  "summary": "日本最新的神盾驅逐艦，服役時就具備彈道飛彈防禦能力，並改用燃氣渦輪與電動混合動力。",
@@ -45,17 +50,17 @@
    "src": "MC"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Maya-class destroyer",
-    "日文維基百科：まや型護衛艦"
-   ]
+   "value": 4500,
+   "note": "20 節",
+   "src": "WRU"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：Maya-class destroyer",
-    "日文維基百科：まや型護衛艦"
+    "日文維基百科：まや型護衛艦",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа «Мая»",
+    "Wikipedia（法文）：Classe Maya"
    ]
   },
   "crew": {
@@ -215,6 +220,11 @@
    "type": "維基",
    "title": "Wikipedia：Cooperative Engagement Capability",
    "url": "https://en.wikipedia.org/wiki/Cooperative_Engagement_Capability"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Эскадренные миноносцы типа «Мая»",
+   "url": "https://ru.wikipedia.org/wiki/Эскадренные_миноносцы_типа_«Мая»"
   }
  },
  "ships": [

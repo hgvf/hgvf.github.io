@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "r-77",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -20,6 +20,24 @@
   "VN",
   "MY"
  ],
+ "branches": {
+  "RU": [
+   "navy",
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ]
+ },
  "summary": "俄國版的主動雷達中程飛彈，尾部有四片格子狀彈翼。印度的 Su-30MKI 與升級版 MiG-21 都能掛，2019 年空戰時也在現場。",
  "specs": {
   "range": {
@@ -31,7 +49,12 @@
    "value": null,
    "searched": [
     "Wikipedia：R-77",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "Wikipedia（俄文）：Р-77",
+    "Wikipedia（德文）：Wympel R-77",
+    "Wikipedia（法文）：Vympel R-77",
+    "Wikipedia（中文）：R-77導彈",
+    "Wikipedia（日文）：R-77 (ミサイル)"
    ]
   },
   "speed_mach": {
@@ -73,11 +96,7 @@
    "src": "A"
   },
   "off_boresight_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-77",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不以尋標器離軸角為規格"
   },
   "propulsion": {
    "value": "固體火箭",
@@ -88,18 +107,11 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-77",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": "約 10 萬美元",
+   "src": "WFR"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-77",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不靠頭盔指向"
   },
   "datalink": {
    "value": "有",
@@ -186,6 +198,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：R-77 (ミサイル)",
    "url": "https://ja.wikipedia.org/wiki/R-77_(ミサイル)"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Vympel R-77",
+   "url": "https://fr.wikipedia.org/wiki/Vympel_R-77"
   }
  },
  "equip": {

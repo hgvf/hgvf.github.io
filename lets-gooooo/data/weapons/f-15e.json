@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-15e",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -21,6 +21,26 @@
   "SG",
   "QA"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ]
+ },
  "summary": "把空優戰機 F-15 改成雙座全天候攻擊機，機身兩側貼上順形油箱再掛滿炸彈。哈沙姆之戰中，它等對方防空飛彈關機後才進場轟炸火砲陣地。",
  "specs": {
   "first_flight": {
@@ -28,20 +48,13 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": 2655,
+   "text": "約 2,655",
+   "src": "WRU"
   },
   "combat_radius_km": {
    "value": 1272,
@@ -114,12 +127,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": "1 億美元（韓國 F-15K，2006 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "美國 Pratt & Whitney 或 General Electric",
@@ -132,14 +141,6 @@
   "avionics": {
    "value": "LANTIRN、Sniper 或 Litening 瞄準莢艙",
    "src": "A"
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
   },
   "ew_suite": {
    "value": "AN/ALQ-135、AN/ALR-56；新機 AN/ALQ-250",
@@ -162,7 +163,9 @@
    "searched": [
     "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
     "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納",
+    "Wikipedia（中文）：F-15E打擊鷹式戰鬥轟炸機",
+    "Wikipedia（日文）：F-15E (航空機)"
    ]
   },
   "landing_m": {
@@ -170,36 +173,26 @@
    "searched": [
     "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
     "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
+    "Sandboxx：美軍特戰部隊如何擋住瓦格納",
+    "Wikipedia（中文）：F-15E打擊鷹式戰鬥轟炸機",
+    "Wikipedia（日文）：F-15E (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": "量產型沒有；F-15 STOL/MTD 試驗機驗證過",
+   "src": "WFR"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": "可；伊拉克任務每趟加油約 2 次",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": "機身兩側，帶可調斜板",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -210,20 +203,12 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": "以色列 F-15I 用 DASH，前後座都能指向目標",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-15E Strike Eagle",
-    "Wikipedia：Battle of Khasham",
-    "Sandboxx：美軍特戰部隊如何擋住瓦格納"
-   ]
+   "value": 0.93,
+   "src": "A"
   },
   "g_limit": {
    "value": 9,
@@ -314,6 +299,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：McDonnell Douglas F-15E Strike Eagle",
+   "url": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：McDonnell Douglas F-15E Strike Eagle",
+   "url": "https://fr.wikipedia.org/wiki/McDonnell_Douglas_F-15E_Strike_Eagle"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "lm2500",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "engine",
  "role": "gas-turbine",
@@ -30,6 +30,53 @@
   "NO",
   "TH"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "DK": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "FR": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ],
+  "TH": [
+   "navy"
+  ]
+ },
  "hotspot": "lm2500",
  "summary": "由 CF6 航空發動機改成的艦用燃氣渦輪，美國與另外至少 29 國海軍採用。",
  "specs": {
@@ -38,29 +85,21 @@
    "src": "WL"
   },
   "weight_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Electric LM2500",
-    "中文維基百科：通用電氣 LM2500 燃氣輪機"
-   ]
+   "value": 4.67,
+   "note": "10,300 磅",
+   "src": "WJA"
   },
   "dimensions": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Electric LM2500",
-    "中文維基百科：通用電氣 LM2500 燃氣輪機"
-   ]
+   "value": "長 6.52 m、高 2.04 m",
+   "src": "WJA"
   },
   "efficiency": {
    "value": "37%（ISO 條件）",
    "src": "WL"
   },
   "fuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Electric LM2500",
-    "中文維基百科：通用電氣 LM2500 燃氣輪機"
-   ]
+   "value": "耗油率 226.9 g/kW·h",
+   "src": "WJA"
   },
   "engine_type": {
    "value": "航改型燃氣渦輪，源自 CF6",
@@ -176,6 +215,11 @@
    "type": "維基",
    "title": "Wikipedia：Pohang-class corvette",
    "url": "https://en.wikipedia.org/wiki/Pohang-class_corvette"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ゼネラル・エレクトリック LM2500",
+   "url": "https://ja.wikipedia.org/wiki/ゼネラル・エレクトリック_LM2500"
   }
  },
  "combat_note": "動力系統，不適用",

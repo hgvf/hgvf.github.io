@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "arrow-3",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "bmd",
@@ -17,6 +17,14 @@
   "IL",
   "DE"
  ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ]
+ },
  "summary": "專門在大氣層外攔截彈道飛彈，用直接撞擊摧毀目標。2024 年 4 月 13–14 日大量升空，攔截伊朗從一千多公里外打來的彈道飛彈。",
  "specs": {
   "range": {
@@ -28,7 +36,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Стрела-3 (противоракетный комплекс)"
    ]
   },
   "ceiling_m": {
@@ -37,39 +46,24 @@
    "src": "A"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 7.2,
+   "note": "2,500 m/s",
+   "src": "WDE"
   },
   "weight_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 2500,
+   "src": "WDE"
   },
   "length_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 7,
+   "src": "WDE"
   },
   "diameter_cm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 80,
+   "src": "WDE"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "na": "直接撞擊目標，沒有炸藥彈頭"
   },
   "warhead_type": {
    "value": "無炸藥，直接撞擊",
@@ -87,32 +81,24 @@
    "value": "固定式發射井",
    "src": "A"
   },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
   "reaction_time_s": {
    "value": null,
    "searched": [
     "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Стрела-3 (противоракетный комплекс)"
    ]
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "200–300 萬美元（2010 年報導）",
+   "src": "A"
   },
   "combat_system": {
    "value": null,
    "searched": [
     "Wikipedia：Arrow 3",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（俄文）：Стрела-3 (противоракетный комплекс)"
    ]
   }
  },
@@ -194,6 +180,11 @@
    "type": "維基",
    "title": "Wikipedia：April 2024 Iranian strikes on Israel",
    "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Arrow 3",
+   "url": "https://de.wikipedia.org/wiki/Arrow_3"
   }
  },
  "equip": {

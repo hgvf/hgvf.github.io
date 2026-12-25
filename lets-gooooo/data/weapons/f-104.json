@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-104",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -30,6 +30,53 @@
   "PK",
   "JO"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "CA": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ],
+  "BE": [
+   "air"
+  ],
+  "NO": [
+   "air"
+  ],
+  "DK": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ]
+ },
  "summary": "機身像飛彈、機翼又短又薄的兩馬赫攔截機，台灣一直用到 1997 年。1967 年一一三空戰是台灣 F-104 唯一一次空戰。",
  "generation": {
   "value": 2,
@@ -107,14 +154,6 @@
    "value": "10,000 lbf，後燃 15,600 lbf",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
-  },
   "armament": {
    "value": "20 mm M61A1 機砲，725 發",
    "src": "A"
@@ -124,12 +163,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "value": "142 萬美元（F-104G）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "美國 General Electric",
@@ -139,23 +174,7 @@
    "value": "單座（TF-104 雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed F-104 Starfighter",
@@ -168,19 +187,17 @@
    "src": "A"
   },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "value": "義大利 F-104S 裝有熱焰彈發射器",
+   "src": "WJA"
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed F-104 Starfighter",
     "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
+    "戰略風格：台灣海峽迄今最後一次空戰",
+    "Wikipedia（中文）：F-104星式戰鬥機",
+    "Wikipedia（日文）：F-104 (航空機)"
    ]
   },
   "takeoff_m": {
@@ -188,7 +205,9 @@
    "searched": [
     "Wikipedia：Lockheed F-104 Starfighter",
     "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
+    "戰略風格：台灣海峽迄今最後一次空戰",
+    "Wikipedia（中文）：F-104星式戰鬥機",
+    "Wikipedia（日文）：F-104 (航空機)"
    ]
   },
   "landing_m": {
@@ -196,24 +215,18 @@
    "searched": [
     "Wikipedia：Lockheed F-104 Starfighter",
     "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
+    "戰略風格：台灣海峽迄今最後一次空戰",
+    "Wikipedia（中文）：F-104星式戰鬥機",
+    "Wikipedia（日文）：F-104 (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "value": "沒有專門設計；大功率煞車加減速傘縮短著陸滾行",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "value": "F-104C 有受油設備",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
@@ -224,39 +237,30 @@
    "searched": [
     "Wikipedia：Lockheed F-104 Starfighter",
     "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
+    "戰略風格：台灣海峽迄今最後一次空戰",
+    "Wikipedia（中文）：F-104星式戰鬥機",
+    "Wikipedia（日文）：F-104 (航空機)"
    ]
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "na": "1960 年以前的設計，早於頭盔瞄具"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed F-104 Starfighter",
-    "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
-   ]
+   "value": 0.54,
+   "note": "最大起飛重量；一般掛載 0.76",
+   "src": "A"
   },
   "g_limit": {
    "value": null,
    "searched": [
     "Wikipedia：Lockheed F-104 Starfighter",
     "中文維基百科：一一三空戰",
-    "戰略風格：台灣海峽迄今最後一次空戰"
+    "戰略風格：台灣海峽迄今最後一次空戰",
+    "Wikipedia（中文）：F-104星式戰鬥機",
+    "Wikipedia（日文）：F-104 (航空機)"
    ]
   },
   "stealth": {
@@ -355,6 +359,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Lockheed F-104 Starfighter",
+   "url": "https://ru.wikipedia.org/wiki/Lockheed_F-104_Starfighter"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：F-104 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/F-104_(航空機)"
   }
  },
  "equip": {

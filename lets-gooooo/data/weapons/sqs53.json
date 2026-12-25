@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sqs53",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "sonar",
  "role": "hull",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "hotspot": "sonar",
  "summary": "美國巡洋艦與驅逐艦的艦艏大型聲納，由 SQS-26 發展而來，是 SQQ-89 反潛系統的核心。",
  "specs": {
@@ -33,11 +38,8 @@
    "src": "WS5"
   },
   "coverage": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AN/SQS-26 與 SQS-53",
-    "Wikipedia：Arleigh Burke-class destroyer"
-   ]
+   "value": "360°",
+   "src": "WJA"
   },
   "weight_t": {
    "value": 27.2,
@@ -102,6 +104,11 @@
    "type": "維基",
    "title": "Wikipedia：AN/SQS-26（含 SQS-53）",
    "url": "https://en.wikipedia.org/wiki/AN/SQS-53"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AN/SQS-26",
+   "url": "https://ja.wikipedia.org/wiki/AN/SQS-26"
   }
  },
  "variants_note": "53A 類比式（CG-47 至 55）；53B 數位化（CG-56 至 67）；53C 體積重量減半（CG-68 至 73、柏克級）",

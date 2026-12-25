@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "f-a-18c",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -23,6 +23,33 @@
   "KW",
   "MY"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ],
+  "AU": [
+   "air"
+  ],
+  "CA": [
+   "air"
+  ],
+  "FI": [
+   "air"
+  ],
+  "CH": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ]
+ },
  "summary": "美國海軍陸戰隊與航艦的多用途戰機，能空戰也能對地攻擊。",
  "specs": {
   "first_flight": {
@@ -30,12 +57,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "美國海軍 2019 年除役；其他使用者仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1912,
@@ -67,20 +90,12 @@
    "src": "A"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": 7711,
+   "src": "WDE"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "9 處",
+   "src": "WRU"
   },
   "length_air_m": {
    "value": 17.1,
@@ -124,12 +139,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "2,900–5,700 萬美元",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "美國 GE",
@@ -143,52 +154,14 @@
    "value": "AAS-38 夜鷹瞄準莢艙，C 型 1989 年起具夜間攻擊能力",
    "src": "A"
   },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
-  },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：McDonnell Douglas F/A-18 Hornet",
     "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+    "Wikipedia（中文）：F/A-18黃蜂式戰鬥攻擊機",
+    "Wikipedia（日文）：F/A-18 (航空機)"
    ]
   },
   "landing_m": {
@@ -196,7 +169,9 @@
    "searched": [
     "Wikipedia：McDonnell Douglas F/A-18 Hornet",
     "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+    "Wikipedia（中文）：F/A-18黃蜂式戰鬥攻擊機",
+    "Wikipedia（日文）：F/A-18 (航空機)"
    ]
   },
   "stol": {
@@ -204,7 +179,9 @@
    "searched": [
     "Wikipedia：McDonnell Douglas F/A-18 Hornet",
     "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+    "Wikipedia（中文）：F/A-18黃蜂式戰鬥攻擊機",
+    "Wikipedia（日文）：F/A-18 (航空機)"
    ]
   },
   "refuel": {
@@ -216,40 +193,24 @@
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "固定式皮托進氣口",
+   "src": "A"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "可；JHMCS 配 AIM-9X",
+   "src": "A"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": "JHMCS",
+   "src": "A"
   },
   "twr": {
    "value": 0.96,
    "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F/A-18 Hornet",
-    "Wikipedia：Battle of Debecka Pass",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": 7.5,
+   "src": "WRU"
   },
   "stealth": {
    "value": null,
@@ -383,6 +344,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ASR to AN/ASY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-asr2asy.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：McDonnell Douglas F/A-18 Hornet",
+   "url": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_F/A-18_Hornet"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：McDonnell Douglas F/A-18",
+   "url": "https://de.wikipedia.org/wiki/McDonnell_Douglas_F/A-18"
   }
  },
  "equip": {
@@ -524,5 +495,9 @@
     "src": "DSASW"
    }
   ]
+ },
+ "generation": {
+  "value": 4,
+  "src": "A"
  }
 }

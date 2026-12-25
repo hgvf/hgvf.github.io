@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pns-khaibar",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -17,6 +17,14 @@
   "PK",
   "GB"
  ],
+ "branches": {
+  "PK": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "原英國戰役級驅逐艦加的斯號，1956 年賣給巴基斯坦。1971 年 12 月 4 日夜在喀拉蚩西南被印度飛彈艇以兩枚冥河擊沉，222 人死亡。",
  "single": true,
  "specs": {
@@ -63,11 +71,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "蒸汽渦輪 ×2，雙軸，鍋爐 ×2",
@@ -76,20 +81,6 @@
   "power_shp": {
    "value": 50000,
    "src": "A"
-  },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
-  },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
   },
   "sonar_suite": {
    "value": null,
@@ -109,13 +100,6 @@
    "value": "4.5 吋雙聯砲 ×2、40 mm 波佛斯 ×14、21 吋魚雷管 ×10、Squid 反潛迫砲 ×1",
    "src": "A"
   },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
-  },
   "unit_cost": {
    "value": null,
    "searched": [
@@ -123,40 +107,15 @@
     "Wikipedia：Operation Trident (1971)"
    ]
   },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
-  },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   },
   "namesake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
+   "value": "原名 HMS Cadiz，取自 1587 年突襲加的斯之戰",
+   "src": "A"
   },
   "pennant": {
    "value": "D79（英國時期）",
@@ -190,11 +149,8 @@
    "src": "A"
   },
   "fleet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Cadiz (D79)",
-    "Wikipedia：Operation Trident (1971)"
-   ]
+   "value": "英國時期屬第 5 驅逐艦支隊",
+   "src": "A"
   },
   "fate": {
    "value": "1971-12-04 遭印度飛彈艇尼格特號擊沉",

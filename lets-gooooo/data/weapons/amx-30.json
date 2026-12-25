@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "amx-30",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -24,6 +24,35 @@
   "CL",
   "AE"
  ],
+ "branches": {
+  "FR": [
+   "army"
+  ],
+  "QA": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "CY": [
+   "army"
+  ],
+  "VE": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ]
+ },
  "summary": "法國以機動換裝甲的戰車，賣到中東許多國家。卡達的 AMX-30 在卡夫吉外圍擊毀伊拉克 T-55。",
  "specs": {
   "weight_t": {
@@ -84,75 +113,41 @@
    "value": null,
    "searched": [
     "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：AMX 30",
+    "Wikipedia（中文）：AMX-30主战坦克"
    ]
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "AMX-30B2 換裝新型射控系統",
+   "src": "WFR"
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "沒有",
+   "src": "WRU"
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "最厚 80 mm",
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "B2 Brenus 型加裝",
+   "src": "A"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "原始設計早於干擾式防護系統"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 1.3,
+   "note": "裝潛渡裝備 4 m",
+   "src": "WRU"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "爬坡 30°、直牆 0.9 m、壕溝 2.9 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 3571,
@@ -162,7 +157,9 @@
    "value": null,
    "searched": [
     "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：AMX 30",
+    "Wikipedia（中文）：AMX-30主战坦克"
    ]
   },
   "caliber_mm_main": {
@@ -170,11 +167,8 @@
    "src": "A"
   },
   "gun_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "105 mm Modèle F1 戰車砲",
+   "src": "A"
   },
   "main_round": {
    "value": "Obus G 破甲彈",
@@ -185,18 +179,12 @@
    "src": "A"
   },
   "armor_ke_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 80,
+   "note": "砲塔與車體正面最厚處的實際厚度",
+   "src": "WJA"
   },
   "armor_ce_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AMX-30",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "均質鋼裝甲，沒有複合層，抗破甲能力等於鋼板厚度"
   }
  },
  "facts": [],
@@ -271,6 +259,16 @@
    "type": "Wikipedia",
    "title": "法文維基百科：AMX-30",
    "url": "https://fr.wikipedia.org/wiki/AMX-30"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：AMX 30",
+   "url": "https://ru.wikipedia.org/wiki/AMX_30"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AMX-30",
+   "url": "https://ja.wikipedia.org/wiki/AMX-30"
   }
  },
  "equip": {

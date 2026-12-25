@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "p-4-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "fast-attack",
@@ -25,14 +25,43 @@
   "BG",
   "CY"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "SY": [
+   "navy"
+  ],
+  "AL": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "CY": [
+   "navy"
+  ]
+ },
  "summary": "只有 22 噸的鋁殼魚雷艇，靠 46 節高速衝近後發射兩枚 450 mm 魚雷。1965 年八六海戰，解放軍以這型艇擊沉劍門艦。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "value": 19.2,
+   "src": "WRU"
   },
   "displacement_full_t": {
    "value": 22,
@@ -61,11 +90,9 @@
    "src": "A"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "value": 1.5,
+   "note": "36 小時",
+   "src": "WRU"
   },
   "crew": {
    "value": 12,
@@ -73,11 +100,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "M-50 柴油機 ×2，雙軸",
@@ -91,37 +115,12 @@
    "value": "Zarnitsa（Skin Head）導航雷達，僅 123K 型",
    "src": "A"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
-  },
   "armament": {
    "value": "450 mm 魚雷 ×2、12.7 mm 或 14.5 mm 雙聯機槍 ×1–2、BM-1 深水炸彈 ×6",
    "src": "A"
   },
   "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "快艇，沒有直升機甲板"
   },
   "built_count": {
    "value": 336,
@@ -132,36 +131,19 @@
    "value": null,
    "searched": [
     "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
+    "中文維基百科：八六海戰",
+    "Wikipedia（俄文）：Торпедные катера типа «Комсомолец»",
+    "Wikipedia（法文）：Classe P-4"
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P 4-class torpedo boat",
-    "中文維基百科：八六海戰"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],
@@ -280,6 +262,11 @@
    "type": "維基",
    "title": "中文維基百科：八六海戰",
    "url": "https://zh.wikipedia.org/wiki/八六海戰"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Торпедные катера типа «Комсомолец»",
+   "url": "https://ru.wikipedia.org/wiki/Торпедные_катера_типа_«Комсомолец»"
   }
  },
  "equip": {

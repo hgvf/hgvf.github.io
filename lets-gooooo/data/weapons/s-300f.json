@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-300f",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -16,6 +16,11 @@
  "countries": [
   "RU"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
  "summary": "S-300P 的艦載版，裝在光榮級與基洛夫級上的遠程區域防空飛彈。",
  "specs": {
   "range": {
@@ -28,72 +33,40 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 25000,
+   "src": "WDE"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 5.9,
+   "text": "最高約 5.9",
+   "note": "5V55RM 飛彈，最高 2,000 m/s",
+   "src": "WRU"
   },
   "weight_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 1664,
+   "text": "1,664–1,665",
+   "note": "5V55RM 飛彈",
+   "src": "WRU"
   },
   "length_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 7.25,
+   "note": "5V55RM 飛彈",
+   "src": "WRU"
   },
   "diameter_cm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 50.8,
+   "note": "5V55RM 飛彈",
+   "src": "WRU"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
-  },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 133,
+   "text": "130–133",
+   "note": "5V55RM 飛彈",
+   "src": "WRU"
   },
   "guidance": {
    "value": "無線電指令，末段半主動雷達",
    "src": "A"
-  },
-  "propulsion": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
   },
   "launcher_type": {
    "value": "轉輪式垂直發射器，冷發射",
@@ -108,23 +81,27 @@
    "searched": [
     "Wikipedia：S-300 missile system",
     "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：С-300",
+    "Wikipedia（德文）：S-300 (Flugabwehrraketensystem)",
+    "Wikipedia（中文）：S-300导弹",
+    "Wikipedia（日文）：S-300 (ミサイル)"
    ]
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-300 missile system",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": "出口價 1.2–1.5 億美元（2010 年，整營）",
+   "src": "A"
   },
   "combat_system": {
    "value": null,
    "searched": [
     "Wikipedia：S-300 missile system",
     "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：С-300",
+    "Wikipedia（德文）：S-300 (Flugabwehrraketensystem)",
+    "Wikipedia（中文）：S-300导弹",
+    "Wikipedia（日文）：S-300 (ミサイル)"
    ]
   }
  },
@@ -215,6 +192,16 @@
    "type": "Wikipedia",
    "title": "中文維基百科：S-300导弹",
    "url": "https://zh.wikipedia.org/wiki/S-300导弹"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：S-300 (Flugabwehrraketensystem)",
+   "url": "https://de.wikipedia.org/wiki/S-300_(Flugabwehrraketensystem)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：С-300",
+   "url": "https://ru.wikipedia.org/wiki/С-300"
   }
  },
  "equip": {

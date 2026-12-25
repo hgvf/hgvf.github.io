@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pohang-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -21,6 +21,26 @@
   "EG",
   "CO"
  ],
+ "branches": {
+  "KR": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "CO": [
+   "navy"
+  ]
+ },
  "summary": "南韓 1980 年代大量建造的沿岸護衛艦，用來守北方限界線。2010 年天安號在白翎島外海斷成兩截沉沒，46 人死亡。",
  "specs": {
   "displacement_std_t": {
@@ -57,7 +77,10 @@
    "searched": [
     "Wikipedia：Pohang-class corvette",
     "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
+    "Wikipedia：Sinking of ROKS Cheonan",
+    "Wikipedia（德文）：Pohang-Klasse",
+    "Wikipedia（法文）：Classe Pohang",
+    "Wikipedia（日文）：浦項級コルベット"
    ]
   },
   "crew": {
@@ -66,24 +89,16 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pohang-class corvette",
-    "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "CODOG：LM2500 燃氣渦輪 ×1 ＋ MTU 12V 956 柴油機 ×2",
    "src": "A"
   },
   "power_shp": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pohang-class corvette",
-    "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
-   ]
+   "value": 26820,
+   "src": "WZH"
   },
   "radar": {
    "value": "WM28 或 S1810 等（依批次）",
@@ -93,14 +108,6 @@
    "value": "WM28（II–III 批）、WSA-423（IV–VI 批）",
    "src": "A"
   },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pohang-class corvette",
-    "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
-   ]
-  },
   "ew_suite": {
    "value": "ULQ-12K、SLQ-261K 魚雷反制（2012 年後）、Mk 36 SRBOC",
    "src": "A"
@@ -108,14 +115,6 @@
   "armament": {
    "value": "76 mm 艦砲 ×1–2、40 mm 雙聯或 30 mm 雙聯機砲 ×2、Mk 46 魚雷 ×6、深水炸彈 ×12、魚叉或飛魚反艦飛彈（部分艦）",
    "src": "A"
-  },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pohang-class corvette",
-    "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
-   ]
   },
   "built_count": {
    "value": 24,
@@ -126,28 +125,19 @@
    "searched": [
     "Wikipedia：Pohang-class corvette",
     "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
+    "Wikipedia：Sinking of ROKS Cheonan",
+    "Wikipedia（德文）：Pohang-Klasse",
+    "Wikipedia（法文）：Classe Pohang",
+    "Wikipedia（日文）：浦項級コルベット"
    ]
   },
   "combat_system": {
    "value": "SEWACO ZK（II–III 批）、WSA-423（IV–VI 批）",
    "src": "A"
   },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pohang-class corvette",
-    "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
-   ]
-  },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pohang-class corvette",
-    "Wikipedia：ROKS Cheonan (PCC-772)",
-    "Wikipedia：Sinking of ROKS Cheonan"
-   ]
+   "value": "SEWACO ZK 戰鬥管理系統",
+   "src": "A"
   },
   "datalink": {
    "value": null,
@@ -537,6 +527,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：浦項級コルベット",
    "url": "https://ja.wikipedia.org/wiki/浦項級コルベット"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：浦项级轻型护卫舰",
+   "url": "https://zh.wikipedia.org/wiki/浦项级轻型护卫舰"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "moudge-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -16,15 +16,17 @@
  "countries": [
   "IR"
  ],
+ "branches": {
+  "IR": [
+   "navy"
+  ]
+ },
  "summary": "伊朗以英製阿凡德級為藍本自製的輕型巡防艦。德納號 2026 年參加印度國際觀艦式返航途中，在斯里蘭卡外海被美國潛艦擊沉。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Moudge-class frigate",
-    "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": 1420,
+   "text": "1,420–1,500",
+   "src": "WRU"
   },
   "displacement_full_t": {
    "value": 1500,
@@ -47,20 +49,14 @@
    "src": "A"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Moudge-class frigate",
-    "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": 3650,
+   "note": "18 節",
+   "src": "WJA"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Moudge-class frigate",
-    "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": 133,
+   "note": "「薩漢德號」2021 年實際遠航紀錄",
+   "src": "WJA"
   },
   "crew": {
    "value": 140,
@@ -86,20 +82,17 @@
    "value": "Asr 被動相位陣列雷達",
    "src": "A"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Moudge-class frigate",
-    "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
   "sonar_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Moudge-class frigate",
     "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（俄文）：Фрегаты типа Moudge",
+    "Wikipedia（德文）：Moudsch-Klasse",
+    "Wikipedia（法文）：Classe Moudge",
+    "Wikipedia（中文）：穆奇级巡防舰",
+    "Wikipedia（日文）：モッジ型フリゲート"
    ]
   },
   "ew_suite": {
@@ -124,7 +117,12 @@
    "searched": [
     "Wikipedia：Moudge-class frigate",
     "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（俄文）：Фрегаты типа Moudge",
+    "Wikipedia（德文）：Moudsch-Klasse",
+    "Wikipedia（法文）：Classe Moudge",
+    "Wikipedia（中文）：穆奇级巡防舰",
+    "Wikipedia（日文）：モッジ型フリゲート"
    ]
   },
   "combat_system": {
@@ -132,15 +130,12 @@
    "searched": [
     "Wikipedia：Moudge-class frigate",
     "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Moudge-class frigate",
-    "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（俄文）：Фрегаты типа Moudge",
+    "Wikipedia（德文）：Moudsch-Klasse",
+    "Wikipedia（法文）：Classe Moudge",
+    "Wikipedia（中文）：穆奇级巡防舰",
+    "Wikipedia（日文）：モッジ型フリゲート"
    ]
   },
   "integration": {
@@ -148,7 +143,12 @@
    "searched": [
     "Wikipedia：Moudge-class frigate",
     "Wikipedia：IRIS Dena",
-    "Wikipedia：Sinking of IRIS Dena"
+    "Wikipedia：Sinking of IRIS Dena",
+    "Wikipedia（俄文）：Фрегаты типа Moudge",
+    "Wikipedia（德文）：Moudsch-Klasse",
+    "Wikipedia（法文）：Classe Moudge",
+    "Wikipedia（中文）：穆奇级巡防舰",
+    "Wikipedia（日文）：モッジ型フリゲート"
    ]
   },
   "datalink": {
@@ -277,6 +277,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：モッジ型フリゲート",
    "url": "https://ja.wikipedia.org/wiki/モッジ型フリゲート"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Фрегаты типа Moudge",
+   "url": "https://ru.wikipedia.org/wiki/Фрегаты_типа_Moudge"
   }
  },
  "equip": {

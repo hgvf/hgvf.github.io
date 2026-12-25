@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "aim-9l",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -20,6 +20,28 @@
   "DE",
   "TW"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "navy",
+   "air",
+   "marines"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "TW": [
+   "army",
+   "air"
+  ]
+ },
  "summary": "第一種能從任何角度鎖定的響尾蛇。1982 年福克蘭戰爭，英國海鷂戰機用它擊落多數阿根廷軍機。",
  "specs": {
   "range": {
@@ -100,11 +122,8 @@
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-9 Sidewinder",
-    "中文維基百科：AIM-9響尾蛇飛彈"
-   ]
+   "value": "沒有；後來的 AIM-9X Block II 才有",
+   "src": "A"
   }
  },
  "facts": [],

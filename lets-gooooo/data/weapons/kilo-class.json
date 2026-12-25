@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kilo-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssk",
@@ -25,6 +25,38 @@
   "RO",
   "MM"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "SU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "IR": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "RO": [
+   "navy"
+  ],
+  "MM": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯設計、建了 75 艘的柴電潛艦，中國、印度、越南都在用。2023 年 9 月 13 日，黑海艦隊的頓河畔羅斯托夫號在乾船塢裡被巡弋飛彈打出大洞。",
  "specs": {
   "displacement_surf_t": {
@@ -94,62 +126,27 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
+   "value": "柴電，全電力推進：2 具柴油發電機充電，1 具電動機帶動螺旋槳",
+   "src": "WRU"
   },
   "quieting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
+   "value": "艇殼與舵面貼吸音瓦；六葉低轉速低噪音螺旋槳",
+   "src": "A"
   },
   "integration": {
    "value": null,
    "searched": [
     "Wikipedia：Kilo-class submarine",
     "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
+    "RFE/RL：俄國海軍的乾船塢難題",
+    "Wikipedia（俄文）：Подводные лодки проекта 877 «Палтус»",
+    "Wikipedia（德文）：Projekt 877",
+    "Wikipedia（法文）：Classe Kilo",
+    "Wikipedia（中文）：基洛级潜艇",
+    "Wikipedia（日文）：キロ型潜水艦"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Kilo-class submarine",
@@ -170,28 +167,16 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
+   "value": "每艘 6 億美元（伊朗採購價）",
+   "src": "A"
   },
   "battery": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
+   "value": "2 組，每組 120 個電池",
+   "src": "WRU"
   },
   "recharge": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kilo-class submarine",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
-    "RFE/RL：俄國海軍的乾船塢難題"
-   ]
+   "value": "用呼吸管或浮出水面開 2 具柴油機充電",
+   "src": "WDE"
   }
  },
  "facts": [],
@@ -335,6 +320,11 @@
    "type": "Wikipedia",
    "title": "法文維基百科：Classe Kilo",
    "url": "https://fr.wikipedia.org/wiki/Classe_Kilo"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 877",
+   "url": "https://de.wikipedia.org/wiki/Projekt_877"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "churchill",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssn",
@@ -16,14 +16,16 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "英國第二批量產核動力攻擊潛艦，共三艘。征服者號 1982 年擊沉貝爾格拉諾將軍號，是第一艘在實戰中擊沉敵艦的核動力潛艦。",
  "specs": {
   "displacement_surf_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
+   "value": 4200,
+   "src": "WJA"
   },
   "displacement_sub_t": {
    "value": 4900,
@@ -56,32 +58,16 @@
    ]
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "submerged_range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
+   "na": "核動力，不必浮出充電；受限於糧食"
   },
   "submerged_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
+   "na": "核動力，不必浮出充電；受限於糧食"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
+   "na": "核動力，不受燃料限制，只受艦上糧食限制"
   },
   "crew": {
    "value": 103,
@@ -103,18 +89,15 @@
    "value": "邱吉爾號試裝過全尺寸泵噴推進器",
    "src": "WP"
   },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
-  },
   "integration": {
    "value": null,
    "searched": [
     "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
+    "網路搜尋：Churchill-class submarine 規格",
+    "Wikipedia（俄文）：Подводные лодки типа «Черчилль»",
+    "Wikipedia（德文）：Churchill-Klasse",
+    "Wikipedia（法文）：Classe Churchill",
+    "Wikipedia（日文）：チャーチル級原子力潜水艦"
    ]
   },
   "datalink": {
@@ -131,13 +114,6 @@
   "sonar_suite": {
    "value": "Type 2001 艦殼聲納，後換 Type 2020；Type 2026 拖曳陣列",
    "src": "WP"
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Churchill-class submarine",
-    "網路搜尋：Churchill-class submarine 規格"
-   ]
   },
   "tubes": {
    "value": "533 mm ×6（艦艏）",

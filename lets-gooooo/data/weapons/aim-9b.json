@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "aim-9b",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -20,15 +20,33 @@
   "DE",
   "JP"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "TW": [
+   "air"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ]
+ },
  "summary": "第一種大量服役的紅外線空對空飛彈。1958 年 9 月 24 日中華民國空軍 F-86F 用它在溫州灣擊落米格機，是世界首次飛彈空戰戰果。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-9 Sidewinder",
-    "中文維基百科：AIM-9響尾蛇飛彈",
-    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
-   ]
+   "value": 4.8,
+   "text": "4.8–17.7",
+   "note": "依型號；B 型為低值",
+   "src": "WDE"
   },
   "min_range_km": {
    "value": null,
@@ -39,12 +57,10 @@
    ]
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-9 Sidewinder",
-    "中文維基百科：AIM-9響尾蛇飛彈",
-    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
-   ]
+   "value": 1.7,
+   "text": "1.7–2.7",
+   "note": "依型號；B 型為低值",
+   "src": "WDE"
   },
   "weight_kg": {
    "value": 70.39,
@@ -96,12 +112,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-9 Sidewinder",
-    "中文維基百科：AIM-9響尾蛇飛彈",
-    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
-   ]
+   "value": "約 1.5 萬美元（A／B 型）",
+   "src": "WRU"
   },
   "helmet": {
    "value": null,
@@ -112,12 +124,8 @@
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-9 Sidewinder",
-    "中文維基百科：AIM-9響尾蛇飛彈",
-    "Alert 5：The most detailed account of the 1st AIM-9 dogfight"
-   ]
+   "value": "沒有；後來的 AIM-9X Block II 才有",
+   "src": "A"
   }
  },
  "facts": [],
@@ -231,6 +239,16 @@
    "type": "維基",
    "title": "Wikipedia：North American F-100 Super Sabre",
    "url": "https://en.wikipedia.org/wiki/North_American_F-100_Super_Sabre"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：AIM-9 Sidewinder",
+   "url": "https://ru.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AIM-9 Sidewinder",
+   "url": "https://de.wikipedia.org/wiki/AIM-9_Sidewinder"
   }
  },
  "equip": {

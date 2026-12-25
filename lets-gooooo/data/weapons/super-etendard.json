@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "super-etendard",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -17,6 +17,14 @@
   "FR",
   "AR"
  ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ]
+ },
  "summary": "法國艦載攻擊機。阿根廷 1982 年只有 4 架可用，掛飛魚擊中謝菲爾德號與大西洋運送者號。",
  "specs": {
   "max_speed_kmh": {
@@ -103,7 +111,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Dassault-Breguet Super Étendard",
-    "中文維基百科：超級軍旗攻擊機"
+    "中文維基百科：超級軍旗攻擊機",
+    "Wikipedia（德文）：Dassault Super Étendard",
+    "Wikipedia（法文）：Dassault Super-Étendard",
+    "Wikipedia（日文）：シュペルエタンダール"
    ]
   },
   "engine_maker": {
@@ -125,50 +136,38 @@
     "Wikipedia：Snecma Atar"
    ]
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
-   ]
-  },
   "compat_weapons": {
    "value": "AM39 飛魚、Magic 空對空飛彈、AS-30L 雷射導引飛彈、雷射導引炸彈；法軍另有 ASMP 核飛彈",
    "src": "FSE"
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
-   ]
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
+    "Wikipedia：Snecma Atar",
+    "Wikipedia（德文）：Dassault Super Étendard",
+    "Wikipedia（法文）：Dassault Super-Étendard",
+    "Wikipedia（日文）：シュペルエタンダール"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
+    "Wikipedia：Snecma Atar",
+    "Wikipedia（德文）：Dassault Super Étendard",
+    "Wikipedia（法文）：Dassault Super-Étendard",
+    "Wikipedia（日文）：シュペルエタンダール"
    ]
   },
   "stol": {
    "value": null,
    "searched": [
     "Dassault-Breguet Super Étendard",
-    "Snecma Atar"
+    "Snecma Atar",
+    "Wikipedia（德文）：Dassault Super Étendard",
+    "Wikipedia（法文）：Dassault Super-Étendard",
+    "Wikipedia（日文）：シュペルエタンダール"
    ]
   },
   "refuel": {
@@ -183,7 +182,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
+    "Wikipedia：Snecma Atar",
+    "Wikipedia（德文）：Dassault Super Étendard",
+    "Wikipedia（法文）：Dassault Super-Étendard",
+    "Wikipedia（日文）：シュペルエタンダール"
    ]
   },
   "hobs": {
@@ -206,18 +208,11 @@
    "text": "0.42（最大起飛重量）／0.77（空重）"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
-   ]
+   "value": 7,
+   "src": "WFR"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault-Breguet Super Étendard",
-    "Wikipedia：Snecma Atar"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [

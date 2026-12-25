@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "magura-v5",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -16,6 +16,12 @@
  "countries": [
   "UA"
  ],
+ "branches": {
+  "UA": [
+   "navy",
+   "other"
+  ]
+ },
  "summary": "裝滿炸藥、貼著海面衝向軍艦的烏克蘭遙控快艇。2024 年連續擊沉伊萬諾韋茨號等黑海艦隊艦艇。",
  "specs": {
   "range": {
@@ -24,11 +30,9 @@
    "src": "A"
   },
   "endurance_h": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MAGURA V5",
-    "Wikipedia：Russian corvette Ivanovets"
-   ]
+   "value": 60,
+   "text": "最多 60",
+   "src": "WDE"
   },
   "max_speed_kmh": {
    "value": 78,
@@ -99,11 +103,8 @@
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：MAGURA V5",
-    "Wikipedia：Russian corvette Ivanovets"
-   ]
+   "value": "經 Starlink 遙控",
+   "src": "WRU"
   },
   "autonomy": {
    "value": "遠端遙控為主",
@@ -227,6 +228,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：MAGURA V5",
    "url": "https://ru.wikipedia.org/wiki/MAGURA_V5"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：MAGURA V5",
+   "url": "https://de.wikipedia.org/wiki/MAGURA_V5"
   }
  },
  "equip": {

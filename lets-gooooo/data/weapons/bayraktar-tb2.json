@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "bayraktar-tb2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "ucav",
@@ -24,6 +24,39 @@
   "QA",
   "LT"
  ],
+ "branches": {
+  "TR": [
+   "army",
+   "navy",
+   "coast"
+  ],
+  "UA": [
+   "navy",
+   "air"
+  ],
+  "AZ": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "RO": [
+   "army"
+  ],
+  "MA": [
+   "air"
+  ],
+  "PK": [
+   "army",
+   "air"
+  ],
+  "QA": [
+   "other"
+  ],
+  "LT": [
+   "other"
+  ]
+ },
  "summary": "土耳其中空長航時攻擊無人機，便宜、能帶 4 枚雷射導引小炸彈。2020 年在納戈爾諾-卡拉巴赫大量擊毀防空車與戰車，2022 年烏克蘭開戰初期也打出名號。",
  "specs": {
   "range": {
@@ -62,11 +95,7 @@
    "src": "WP"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bayraktar TB2",
-    "網路搜尋：Bayraktar TB2 規格"
-   ]
+   "na": "可重複使用的無人機；彈藥另外掛載，見右側搭載欄"
   },
   "guidance": {
    "value": "地面站操控，自動滑行、起降與巡航",

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "t-55",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -27,6 +27,44 @@
   "KP",
   "LY"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ]
+ },
  "summary": "史上產量最多的戰車，估計將近十萬輛。冷戰時期幾乎每一場區域戰爭都有它。",
  "specs": {
   "weight_t": {
@@ -73,12 +111,8 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "車里雅賓斯克拖拉機廠 V-55",
+   "src": "WRU"
   },
   "main_gun": {
    "value": "D-10T 100 mm 線膛砲",
@@ -93,28 +127,12 @@
    "src": "A"
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
-  },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "原型沒有電腦射控；埃及 Ramses II 改裝比利時 Titan Mk1",
+   "src": "WRU"
   },
   "stabilizer": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "早期 T-54 沒有；T-55AM 改良型用 Tsiklon M1 穩定器",
+   "src": "WRU"
   },
   "bms": {
    "value": "基本型沒有",
@@ -125,40 +143,25 @@
    "src": "A"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "後期改良型加裝",
+   "src": "WRU"
   },
   "aps": {
    "value": "基本型沒有",
    "src": "A"
   },
   "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "熱煙幕裝置，把柴油噴進排氣管產生煙幕",
+   "src": "WRU"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": 1.4,
+   "note": "裝潛渡裝備 5 m",
+   "src": "WRU"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": "爬坡 32°、直牆 0.8 m、壕溝 2.7 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 96500,
@@ -177,33 +180,17 @@
    "value": "線膛砲",
    "src": "A"
   },
-  "main_round": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
-  },
   "loader": {
    "value": "人工裝填",
    "src": "A"
   },
   "armor_ke_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": 205,
+   "note": "砲塔正面的實際厚度",
+   "src": "A"
   },
   "armor_ce_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-54/T-55",
-    "Wikipedia：Valley of Tears",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "na": "均質鋼裝甲，沒有複合層，抗破甲能力等於鋼板厚度"
   }
  },
  "facts": [],
@@ -327,6 +314,11 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Debecka Pass",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Debecka_Pass"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Т-55",
+   "url": "https://ru.wikipedia.org/wiki/Т-55"
   }
  },
  "equip": {

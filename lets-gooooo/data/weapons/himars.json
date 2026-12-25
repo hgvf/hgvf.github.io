@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "himars",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "mlrs",
@@ -27,6 +27,45 @@
   "LT",
   "LV"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "marines"
+  ],
+  "TW": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "SG": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ],
+  "EE": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "LV": [
+   "army"
+  ]
+ },
  "summary": "輪式精準火箭砲，一個發射箱裝 6 枚 GMLRS 或 1 枚 ATACMS。打完就跑，可用 C-130 空運；2022 年起在烏克蘭專打後方彈藥庫與橋梁，台灣也已接裝。",
  "specs": {
   "caliber_mm": {
@@ -35,12 +74,7 @@
    "note": "ATACMS 為 610 mm"
   },
   "barrel_calibers": {
-   "value": null,
-   "src": "WP",
-   "searched": [
-    "Wikipedia：M142 HIMARS（火箭砲沒有砲管）",
-    "網路搜尋：HIMARS specifications"
-   ]
+   "na": "火箭發射車，沒有砲管"
   },
   "base_range_km": {
    "value": 92,
@@ -58,11 +92,7 @@
    "note": "6 枚約 30 秒射完，換算每分鐘；搜尋或摘要取得，待核對原文"
   },
   "muzzle_velocity_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M142 HIMARS",
-    "網路搜尋：M142 HIMARS 規格"
-   ]
+   "na": "火箭發射車，沒有砲管"
   },
   "ammo_type": {
    "value": "單一戰鬥部或替代彈頭 GMLRS、ATACMS、PrSM",
@@ -72,7 +102,8 @@
    "value": null,
    "searched": [
     "Wikipedia：M142 HIMARS",
-    "網路搜尋：M142 HIMARS 規格"
+    "網路搜尋：M142 HIMARS 規格",
+    "Wikipedia（中文）：M142高机动性多管火箭系统"
    ]
   },
   "loader": {
@@ -94,7 +125,8 @@
    "value": null,
    "searched": [
     "Wikipedia：M142 HIMARS",
-    "網路搜尋：M142 HIMARS 規格"
+    "網路搜尋：M142 HIMARS 規格",
+    "Wikipedia（中文）：M142高机动性多管火箭系统"
    ]
   },
   "mobility": {

@@ -31,6 +31,16 @@ export function equipSlots(spec, category, role) {
 }
 /** What one slot says: 'has' items, 'none' fitted, 'unk' (looked for, not found), or '' when nobody answered it. */
 export const slotState = v => Array.isArray(v) ? (v.length ? 'has' : '') : isObj(v) ? (str(v.none) ? 'none' : 'value' in v && v.value === null ? 'unk' : '') : '';
+/** A 規格表 field the 搭載 slots already answer (`from`, narrowed by `match`): { items } or { none, src }, else null.
+ *  slots = [{ key, items: [{ id, name, note, src }], none, src }]. Such a field is never typed a second time. */
+export function carried(f, slots) {
+  if (!f?.from) return null;
+  const re = f.match && new RegExp(f.match, 'i'), mine = f.from.map(k => slots.find(s => s.key === k)).filter(Boolean);
+  const seen = new Set(), items = mine.flatMap(s => s.items || []).filter(x => (!re || re.test([x.id, x.name, x.note].join(' '))) && !seen.has(x.id || x.name) && seen.add(x.id || x.name));
+  if (items.length) return { items };
+  return !re && mine.length && mine.every(s => s.none) ? { none: mine[0].none, src: mine[0].src } : null;
+}
+const rawSlots = equip => Object.entries(equip).map(([key, v]) => Array.isArray(v) ? { key, items: v } : { key, none: v?.none, src: v?.src });
 /** Ids that some other record carries: their 搭載平台 slot is filled in from the carrier's side. */
 export function linkedIds(records) {
   const s = new Set();
@@ -46,7 +56,7 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
   if (!isObj(r)) { errors.push('不是一個 JSON 物件'); return out(); }
   if (r.schema !== 'lets-weapon/1') errors.push('schema 必須是 "lets-weapon/1"');
   if (!ID.test(r.id || '')) errors.push('id 只能用小寫英數與連字號，例如 "rim-116-ram"');
-  if (spec.reserved_ids?.includes(r.id) || /^(?:vs|sim|maker|comment)-/.test(r.id || '')) errors.push(`id「${r.id}」是保留字`);
+  if (spec.reserved_ids?.includes(r.id) || /^(?:vs|sim|maker|org|comment)-|^org$/.test(r.id || '')) errors.push(`id「${r.id}」是保留字`);
   if (!spec.statuses[r.status]) errors.push('status 必須是 draft 或 verified');
   const cat = spec.categories[r.category];
   if (!cat) { errors.push(`category 不認得「${r.category}」，可用：${Object.keys(spec.categories).join('、')}`); return out(); }
@@ -82,11 +92,20 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
     if (r.generation != null && !role.gen.includes(r.generation?.value)) errors.push(`generation.value 只能是 ${role.gen.join('、')}`);
     else if (r.generation) checkSrc(r.generation.src, 'generation');
   } else if (r.generation != null) errors.push('generation 只用在戰鬥機');
-  need(Number.isInteger(r.year), 'year', '服役年份');
+  need(Number.isInteger(r.year) || str(r.year_text?.text), 'year', '服役年份');
   if (r.year != null && !Number.isInteger(r.year)) errors.push('year 要是整數或 null');
+  if (r.year_text != null) { if (!str(r.year_text?.text)) errors.push('year_text 要寫成 {"text":"1950 年代","src":"出處"}'); else checkSrc(r.year_text.src, 'year_text'); if (Number.isInteger(r.year)) errors.push('year 查到了就不要再寫 year_text'); }
   need(str(r.maker), 'maker', '製造商');
   need(Array.isArray(r.countries) && r.countries.length > 0, 'countries', '使用國');
   if (!Array.isArray(r.countries) || r.countries.some(c => !/^[A-Z]{2}$/.test(c))) errors.push('countries 要是 ISO 兩碼大寫陣列，例如 ["US","JP"]');
+  if (r.branches != null) {
+    const B = spec.branches;
+    if (!isObj(r.branches)) errors.push('branches 要寫成 {"JP":["navy"]}');
+    else for (const [c, l] of Object.entries(r.branches)) {
+      if (!r.countries?.includes(c)) errors.push(`branches.${c}：countries 裡沒有這個國家`);
+      if (!Array.isArray(l) || !l.length || l.some(k => !B.order.includes(k))) errors.push(`branches.${c} 只能用 ${B.order.map(k => `${k}（${B.zh[k]}）`).join('、')}`);
+    }
+  }
   need(str(r.summary), 'summary', '摘要');
   need(Array.isArray(r.variants) && r.variants.length > 0 || str(r.variants_note), 'variants', '改型');
   need(Array.isArray(r.usage) && r.usage.length > 0, 'usage', '使用方式');
@@ -97,6 +116,7 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
   for (const k in specs) {
     const f = spec.fields[k], c = specs[k];
     if (!f) { errors.push(`specs.${k}：沒有這個規格欄位`); continue; }
+    if (isObj(c) && 'na' in c) { if (!str(c.na) || 'value' in c) errors.push(`specs.${k}（${f.label}）：不適用時只寫 {"na":"原因"}`); continue; }
     if (!isObj(c) || !('value' in c)) { errors.push(`specs.${k} 要寫成 {"value":…,"src":"…"}`); continue; }
     if (c.value === null) {
       if (!Array.isArray(c.searched) || c.searched.filter(str).length < 2) errors.push(`specs.${k}（${f.label}）：查不到時要在 searched 列出至少 2 個查過的地方`);
@@ -105,7 +125,11 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
     if (f.type === 'number' ? !num(c.value) : !str(c.value)) errors.push(`specs.${k}（${f.label}）：value 要是${f.type === 'number' ? '數字，範圍寫進 text' : '文字'}`);
     checkSrc(c.src, `specs.${k}（${f.label}）`);
   }
-  for (const f of weaponFields(spec, r.category, r.single, r.role)) need(isObj(specs[f.key]) && 'value' in specs[f.key], `specs.${f.key}`, f.label);
+  for (const f of weaponFields(spec, r.category, r.single, r.role)) {
+    const have = isObj(specs[f.key]) && ('value' in specs[f.key] || 'na' in specs[f.key]), by = isObj(r.equip) ? carried(f, rawSlots(r.equip)) : null;
+    if (have && specs[f.key].value == null && by) errors.push(`specs.${f.key}（${f.label}）：搭載欄已有答案，會自動帶入；請刪掉這格的「查不到」或「不適用」`);
+    need(have || !!by || f.from?.includes('platform') && !!linked?.has(r.id), `specs.${f.key}`, f.label);
+  }
 
   const rows = (key, fn) => { if (r[key] == null) return; if (!Array.isArray(r[key])) errors.push(`${key} 要是陣列`); else r[key].forEach((x, i) => fn(x, `${key}[${i}]`)); };
   rows('variants', (v, p) => { if (!str(v?.name) || !num(v?.year)) errors.push(`${p} 需要 name 與 year（數字）`); else checkSrc(v.src, p); });

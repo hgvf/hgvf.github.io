@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "r-360-neptune",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -16,6 +16,11 @@
  "countries": [
   "UA"
  ],
+ "branches": {
+  "UA": [
+   "navy"
+  ]
+ },
  "summary": "烏克蘭以蘇聯 Kh-35 為基礎自行研發的岸射反艦飛彈，2022 年 4 月擊沉黑海艦隊旗艦莫斯科號，一戰成名。",
  "specs": {
   "range": {
@@ -24,11 +29,9 @@
    "src": "A"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 0.8,
+   "text": "0.8–0.85",
+   "src": "WRU"
   },
   "weight_kg": {
    "value": 870,
@@ -43,36 +46,23 @@
    "src": "A"
   },
   "wingspan_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 1.33,
+   "src": "WRU"
   },
   "warhead_kg": {
    "value": 150,
    "text": "150（長程型 260）",
    "src": "A"
   },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
-   ]
-  },
   "fuze": {
    "value": null,
    "searched": [
     "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
-   ]
-  },
-  "guidance": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：Нептун (крылатая ракета)",
+    "Wikipedia（德文）：Neptun (Marschflugkörper)",
+    "Wikipedia（中文）：海王星导弹",
+    "Wikipedia（日文）：ネプチューン (巡航ミサイル)"
    ]
   },
   "propulsion": {
@@ -80,11 +70,10 @@
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 10,
+   "text": "10–300",
+   "note": "巡航；末段 3–10 m",
+   "src": "WRU"
   },
   "launch_platforms": {
    "value": "USPU-360 岸置發射車（太脫拉卡車，每車 4 枚）",
@@ -94,7 +83,11 @@
    "value": null,
    "searched": [
     "Wikipedia：R-360 Neptune",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：Нептун (крылатая ракета)",
+    "Wikipedia（德文）：Neptun (Marschflugkörper)",
+    "Wikipedia（中文）：海王星导弹",
+    "Wikipedia（日文）：ネプチューン (巡航ミサイル)"
    ]
   },
   "datalink": {
@@ -187,6 +180,11 @@
    "type": "維基",
    "title": "Wikipedia：Sinking of the Moskva",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Нептун (крылатая ракета)",
+   "url": "https://ru.wikipedia.org/wiki/Нептун_(крылатая_ракета)"
   }
  },
  "equip": {

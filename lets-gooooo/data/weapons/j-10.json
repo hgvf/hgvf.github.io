@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "j-10",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -19,6 +19,21 @@
   "UZ",
   "BD"
  ],
+ "branches": {
+  "CN": [
+   "navy",
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "UZ": [
+   "air"
+  ],
+  "BD": [
+   "air"
+  ]
+ },
  "summary": "中國自製的單引擎前翼三角翼戰機。巴基斯坦 2022 年購入 C 型，2025 年 5 月 7 日夜間據美方官員說，至少擊落兩架印度飛機，是它的首次空戰戰果。",
  "generation": {
   "value": 4.5,
@@ -30,11 +45,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1900,
@@ -50,29 +62,20 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 18000,
+   "src": "WRU"
   },
   "climb_ms": {
    "value": 300,
    "src": "A"
   },
   "empty_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 8840,
+   "src": "WRU"
   },
   "mtow_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 19277,
+   "src": "WRU"
   },
   "payload_kg": {
    "value": 5600,
@@ -106,13 +109,6 @@
    "value": "WS-10B 後燃前 89.17 kN；AL-31FN 後燃 12,500 kgf",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "armament": {
    "value": "23 mm GSh-23 機砲 ×1",
    "src": "A"
@@ -123,11 +119,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "2,800 萬美元（2010 年）；外銷 4,100 萬美元",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "中國黎明",
@@ -137,27 +130,6 @@
    "value": "單座（S 型雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "compat_weapons": {
    "value": "PL-15、PL-12、PL-10、PL-8",
    "src": "A"
@@ -166,57 +138,51 @@
    "value": null,
    "searched": [
     "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：歼-10",
+    "Wikipedia（日文）：J-10 (航空機)"
    ]
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：歼-10",
+    "Wikipedia（日文）：J-10 (航空機)"
    ]
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 350,
+   "note": "最短起飛滑跑距離",
+   "src": "WZH"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 650,
+   "text": "400–650",
+   "note": "最短著陸滑跑距離",
+   "src": "WZH"
   },
   "stol": {
    "value": null,
    "searched": [
     "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：歼-10",
+    "Wikipedia（日文）：J-10 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可；駕駛艙旁裝受油管",
+   "src": "WZH"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "有；開後燃 135–144 kN",
+   "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "機腹進氣；J-10B 起改用 DSI",
+   "src": "WZH"
   },
   "hobs": {
    "value": null,
@@ -226,32 +192,21 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "中國製頭盔瞄具",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 1.04,
+   "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 9,
+   "text": "+9／−3",
+   "src": "WZH"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Chengdu J-10",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "J-10C 用斜置雷達天線與 DSI 進氣道降低雷達截面",
+   "src": "WRU"
   }
  },
  "facts": [],
@@ -324,6 +279,11 @@
    "type": "Wikipedia",
    "title": "俄文維基百科：Chengdu J-10",
    "url": "https://ru.wikipedia.org/wiki/Chengdu_J-10"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：歼-10",
+   "url": "https://zh.wikipedia.org/wiki/歼-10"
   }
  },
  "equip": {

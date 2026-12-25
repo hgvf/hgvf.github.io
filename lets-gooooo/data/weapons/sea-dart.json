@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-dart",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -17,6 +17,14 @@
   "GB",
   "AR"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ]
+ },
  "summary": "英國中程艦隊防空飛彈，用衝壓發動機。福克蘭戰爭擊落多架阿根廷軍機，1991 年擊落蠶式飛彈。",
  "specs": {
   "range": {
@@ -60,7 +68,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Sea Dart",
-    "日文維基百科：シーダート"
+    "日文維基百科：シーダート",
+    "Wikipedia（日文）：シーダート (ミサイル)",
+    "Wikipedia（法文）：Sea Dart (missile)"
    ]
   },
   "ceiling_m": {
@@ -76,18 +86,11 @@
    "src": "FSD"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sea Dart",
-    "日文維基百科：シーダート"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sea Dart",
-    "日文維基百科：シーダート"
-   ]
+   "value": "25.2 萬美元（1989 年）",
+   "src": "WRU"
   },
   "combat_system": {
    "value": "GWS.30：909 型照射雷達 ×2；艦上接 ADAWS",
@@ -280,6 +283,11 @@
    "type": "維基",
    "title": "Wikipedia：HMS Invincible (R05)",
    "url": "https://en.wikipedia.org/wiki/HMS_Invincible_(R05)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Sea Dart",
+   "url": "https://ru.wikipedia.org/wiki/Sea_Dart"
   }
  },
  "todo": [

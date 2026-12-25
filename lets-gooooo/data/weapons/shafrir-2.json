@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "shafrir-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "wvr",
@@ -19,6 +19,20 @@
   "CL",
   "CO"
  ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ],
+  "CO": [
+   "air"
+  ]
+ },
  "summary": "以色列第一種真正好用的自製紅外線飛彈。前一代在實戰中很難命中；這一型在 1973 年贖罪日戰爭發射 176 枚，擊落 89 架。",
  "specs": {
   "range": {
@@ -29,7 +43,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Python (missile)",
-    "Wikipedia：Operation Rimon 20"
+    "Wikipedia：Operation Rimon 20",
+    "Wikipedia（日文）：パイソン (ミサイル)",
+    "Wikipedia（德文）：Python-3",
+    "Wikipedia（法文）：Rafael Python"
    ]
   },
   "speed_mach": {
@@ -56,20 +73,6 @@
    "value": 11,
    "src": "A"
   },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Python (missile)",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Python (missile)",
-    "Wikipedia：Operation Rimon 20"
-   ]
-  },
   "guidance": {
    "value": "紅外線尋標",
    "src": "A"
@@ -93,22 +96,17 @@
    "value": null,
    "searched": [
     "Wikipedia：Python (missile)",
-    "Wikipedia：Operation Rimon 20"
+    "Wikipedia：Operation Rimon 20",
+    "Wikipedia（日文）：パイソン (ミサイル)",
+    "Wikipedia（德文）：Python-3",
+    "Wikipedia（法文）：Rafael Python"
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Python (missile)",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "na": "1960 年代的飛彈，早於頭盔瞄具"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Python (missile)",
-    "Wikipedia：Operation Rimon 20"
-   ]
+   "na": "紅外線尋標，發射後自己追熱源"
   }
  },
  "facts": [],

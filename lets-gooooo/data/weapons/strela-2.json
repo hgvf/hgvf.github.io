@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "strela-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "manpads",
@@ -21,6 +21,27 @@
   "VN",
   "CN"
  ],
+ "branches": {
+  "RU": [
+   "army",
+   "navy"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "SY": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ]
+ },
  "summary": "一個人扛著就能打飛機的紅外線飛彈。1991 年天剛亮時，擊落了留下來掩護陸戰隊的 AC-130。",
  "specs": {
   "range": {
@@ -33,20 +54,14 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K32 Strela-2",
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 2300,
+   "note": "Strela-2M；初代 1,500 m",
+   "src": "WDE"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K32 Strela-2",
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 1.26,
+   "note": "430 m/s",
+   "src": "A"
   },
   "weight_kg": {
    "value": 9.8,
@@ -81,33 +96,17 @@
    "value": "肩射發射筒",
    "src": "A"
   },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K32 Strela-2",
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K32 Strela-2",
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 13,
+   "note": "從揹負狀態到發射，需熟練射手",
+   "src": "A"
   },
   "unit_cost": {
    "value": "約 7.5 萬美元（1972–73 年外銷價，含 5 枚飛彈）",
    "src": "A"
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K32 Strela-2",
-    "Wikipedia：Lockheed AC-130",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "單兵肩射，沒有作戰系統"
   }
  },
  "facts": [],
@@ -193,6 +192,11 @@
    "type": "維基",
    "title": "Wikipedia：Ropucha-class landing ship",
    "url": "https://en.wikipedia.org/wiki/Ropucha-class_landing_ship"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：9K32 Strela-2",
+   "url": "https://de.wikipedia.org/wiki/9K32_Strela-2"
   }
  },
  "equip": {

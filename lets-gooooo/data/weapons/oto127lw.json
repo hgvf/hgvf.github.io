@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "oto127lw",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-large",
@@ -18,6 +18,17 @@
   "DE",
   "NL"
  ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "NL": [
+   "navy"
+  ]
+ },
  "summary": "義大利輕量型五吋艦砲，64 倍徑，可發射 Vulcano 增程導引彈。",
  "specs": {
   "range_gun": {
@@ -58,17 +69,15 @@
    "text": "彈鼓"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Otobreda 127/64",
-    "NavWeaps：127 mm/64 LW"
-   ]
+   "na": "無人砲塔，由艦上遙控"
   },
   "fire_control": {
    "value": null,
    "searched": [
     "Wikipedia：Otobreda 127/64",
-    "NavWeaps：127 mm/64 LW"
+    "NavWeaps：127 mm/64 LW",
+    "Wikipedia（日文）：オート・メラーラ 127 mm 砲",
+    "Wikipedia（德文）：127/64 Lightweight"
    ]
   }
  },

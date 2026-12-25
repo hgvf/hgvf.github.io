@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "v-150",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "apc",
@@ -11,7 +11,7 @@
   "zh": "V-150 突擊隊裝甲車",
   "en": "Cadillac Gage Commando V-150"
  },
- "year": null,
+ "year": 1971,
  "maker": "美國凱迪拉克蓋奇",
  "countries": [
   "US",
@@ -21,6 +21,29 @@
   "TH",
   "ID"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "air"
+  ],
+  "SA": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "PH": [
+   "army",
+   "air",
+   "marines"
+  ],
+  "TH": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ]
+ },
  "summary": "四輪裝甲車，便宜、好維修、能浮渡，賣給許多盟國，台灣也有。沙烏地國民警衛隊開著它攻進卡夫吉。",
  "specs": {
   "weight_t": {
@@ -53,11 +76,8 @@
    "src": "A"
   },
   "power_hp": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": 202,
+   "src": "WDE"
   },
   "pwr": {
    "value": null,
@@ -66,43 +86,34 @@
     "Wikipedia：Battle of Khafji"
    ]
   },
-  "propulsion": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "康明斯 V-504 柴油機；早期 V-100 用克萊斯勒 361 汽油機",
+   "src": "WZH"
   },
   "main_gun": {
    "value": "90 mm、20 mm 機砲、40 mm 榴彈槍或 12.7 mm 機槍（依型號）",
    "src": "A"
   },
-  "secondary_guns": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
   "ready_rounds": {
    "value": null,
    "searched": [
     "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Кадиллак Коммандо",
+    "Wikipedia（德文）：M706",
+    "Wikipedia（中文）：V-100裝甲車",
+    "Wikipedia（日文）：コマンドウ (装甲車)"
    ]
   },
   "fire_control": {
    "value": null,
    "searched": [
     "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
+    "Wikipedia：Battle of Khafji",
+    "Wikipedia（俄文）：Кадиллак Коммандо",
+    "Wikipedia（德文）：M706",
+    "Wikipedia（中文）：V-100裝甲車",
+    "Wikipedia（日文）：コマンドウ (装甲車)"
    ]
   },
   "sensors": {
@@ -120,11 +131,7 @@
    ]
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": null,
@@ -134,39 +141,14 @@
    ]
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
-  },
-  "soft_kill": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "輕裝甲車體，沒有反應裝甲"
   },
   "fording_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "na": "兩棲車，直接浮在水上渡河"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "直牆 0.6 m、壕溝 0.45 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 3200,
@@ -174,11 +156,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Cadillac Gage Commando",
-    "Wikipedia：Battle of Khafji"
-   ]
+   "value": "3 萬美元（1967 年）",
+   "src": "A"
   },
   "troops": {
    "value": 9,
@@ -243,6 +222,26 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khafji",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khafji"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Кадиллак Коммандо",
+   "url": "https://ru.wikipedia.org/wiki/Кадиллак_Коммандо"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M706",
+   "url": "https://de.wikipedia.org/wiki/M706"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：V-100裝甲車",
+   "url": "https://zh.wikipedia.org/wiki/V-100裝甲車"
+  },
+  "WS": {
+   "type": "專業資料庫",
+   "title": "weaponsystems.net：V-150 Commando",
+   "url": "https://weaponsystems.net/system/1451-V-150%20Commando"
   }
  },
  "equip": {

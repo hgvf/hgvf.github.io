@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "spyder",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -23,6 +23,32 @@
   "CZ",
   "PH"
  ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "GE": [
+   "army"
+  ],
+  "AZ": [
+   "air"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "PH": [
+   "air"
+  ]
+ },
  "summary": "把空對空飛彈怪蛇 5 和德比裝到卡車上打飛機。2019 年 2 月 27 日，印度空軍的一套誤把自己的 Mi-17 打了下來。",
  "specs": {
   "compat_missiles": {
@@ -38,7 +64,10 @@
    "value": null,
    "searched": [
     "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "Wikipedia（俄文）：Spyder",
+    "Wikipedia（法文）：Spyder (missile)",
+    "Wikipedia（日文）：SPYDER 地対空ミサイルシステム"
    ]
   },
   "ceiling_m": {
@@ -56,73 +85,44 @@
    "src": "A"
   },
   "battery_layout": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
-  },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
-  },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": "1 輛指管車，最多 6 輛發射車",
+   "src": "WRU"
   },
   "engage_count": {
    "value": null,
    "searched": [
     "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "Wikipedia（俄文）：Spyder",
+    "Wikipedia（法文）：Spyder (missile)",
+    "Wikipedia（日文）：SPYDER 地対空ミサイルシステム"
    ]
   },
   "tracks": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
-  },
-  "c2": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": "最多同時追蹤 60 個目標",
+   "src": "WRU"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": "網路化：一輛指管車連接多輛發射車",
+   "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": "各車之間用無線資料鏈",
+   "src": "A"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": 5,
+   "text": "5 秒內",
+   "src": "WFR"
   },
   "emplace_min": {
    "value": null,
    "searched": [
     "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "Wikipedia（俄文）：Spyder",
+    "Wikipedia（法文）：Spyder (missile)",
+    "Wikipedia（日文）：SPYDER 地対空ミサイルシステム"
    ]
   },
   "mobility": {
@@ -133,22 +133,25 @@
    "value": null,
    "searched": [
     "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "Wikipedia（俄文）：Spyder",
+    "Wikipedia（法文）：Spyder (missile)",
+    "Wikipedia（日文）：SPYDER 地対空ミサイルシステム"
    ]
   },
   "built_count": {
    "value": null,
    "searched": [
     "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
+    "Wikipedia：2019 Jammu and Kashmir airstrikes",
+    "Wikipedia（俄文）：Spyder",
+    "Wikipedia（法文）：Spyder (missile)",
+    "Wikipedia（日文）：SPYDER 地対空ミサイルシステム"
    ]
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：SPYDER",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes"
-   ]
+   "value": "5,555 萬美元（整套系統）",
+   "src": "WDE"
   }
  },
  "facts": [],
@@ -236,6 +239,16 @@
    "type": "Wikipedia",
    "title": "德文維基百科：SPYDER",
    "url": "https://de.wikipedia.org/wiki/SPYDER"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Spyder",
+   "url": "https://ru.wikipedia.org/wiki/Spyder"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Spyder (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Spyder_(missile)"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-111",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -17,6 +17,14 @@
   "US",
   "AU"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ]
+ },
  "summary": "世界第一款量產的可變後掠翼戰機，靠地形追蹤雷達在夜裡貼地高速突防。1986 年 18 架 F-111F 從英國繞過法國，飛 13 個多小時轟炸的黎波里，一架沒有回來。",
  "specs": {
   "first_flight": {
@@ -32,12 +40,8 @@
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": 2140,
+   "src": "WRU"
   },
   "ferry_range_km": {
    "value": 5945,
@@ -106,12 +110,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "980 萬美元（FB-111A）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "美國 Pratt & Whitney",
@@ -125,85 +125,35 @@
    "value": "地形追蹤雷達連動自動駕駛",
    "src": "A"
   },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
   "compat_weapons": {
    "value": "Mk 82／83／84、GBU-10／12／28、BLU-109、GBU-15、AIM-9",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": 910,
+   "text": "900–910",
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": 915,
+   "text": "730–915",
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "規格要求短場起降",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "可空中加油",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": "可調式，稱為 Triple Plow I",
+   "src": "WRU"
   },
   "hobs": {
    "value": null,
@@ -222,12 +172,8 @@
    ]
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：General Dynamics F-111 Aardvark",
-    "Wikipedia：1986 United States bombing of Libya",
-    "Air & Space Forces Magazine：El Dorado Canyon"
-   ]
+   "value": 0.61,
+   "src": "A"
   },
   "g_limit": {
    "value": 7.33,
@@ -343,6 +289,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/AW to AN/AY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-aw2ay.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：General Dynamics F-111",
+   "url": "https://ru.wikipedia.org/wiki/General_Dynamics_F-111"
   }
  },
  "equip": {

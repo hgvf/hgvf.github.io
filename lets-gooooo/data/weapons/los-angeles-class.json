@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "los-angeles-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssn",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "冷戰後期美國造最多的核動力攻擊潛艦，共 62 艘，到 2026 年仍約占攻擊潛艦的一半。2026 年 3 月夏洛特號用 Mk 48 魚雷擊沉伊朗巡防艦德納號，是二戰後美國潛艦首次用魚雷擊沉敵艦。",
  "specs": {
   "displacement_surf_t": {
@@ -51,28 +56,13 @@
    "src": "A"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "submerged_range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "na": "核動力，不必浮出充電；受限於糧食"
   },
   "submerged_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "na": "核動力，不必浮出充電；受限於糧食"
   },
   "endurance_days": {
    "value": 90,
@@ -91,44 +81,20 @@
    "src": "A"
   },
   "how_it_works": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "1 座 S6G 核反應爐產生蒸汽，推動 2 具渦輪機",
+   "src": "A"
   },
   "quieting": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "改良型 688i 噪音更低",
+   "src": "A"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "AN/BSY-1（688i 改良型）",
+   "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Los Angeles-class submarine",
-    "Wikipedia：USS Charlotte (SSN-766)",
-    "Wikipedia：Sinking of IRIS Dena"
-   ]
+   "value": "Link 11",
+   "src": "A"
   },
   "sensors": {
    "value": "BPS-15 雷達、WLR-8 電子偵測",

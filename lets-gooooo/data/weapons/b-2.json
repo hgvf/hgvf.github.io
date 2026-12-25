@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "b-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
  "summary": "美國的飛翼匿蹤戰略轟炸機，只造了 21 架。2025 年 6 月，七架 B-2 從密蘇里州直飛伊朗，投下 14 枚 GBU-57 巨型鑽地彈，來回 37 小時。",
  "specs": {
   "first_flight": {
@@ -23,32 +28,20 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1010,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 5300,
+   "src": "WRU"
   },
   "ferry_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": 11105,
+   "src": "WRU"
   },
   "ceiling_m": {
    "value": 15200,
@@ -59,7 +52,9 @@
    "searched": [
     "Wikipedia：Northrop B-2 Spirit",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：B-2幽灵战略轰炸机",
+    "Wikipedia（日文）：B-2 (航空機)"
    ]
   },
   "empty_kg": {
@@ -76,12 +71,7 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "na": "武器全放在內部彈艙"
   },
   "length_air_m": {
    "value": 21,
@@ -107,14 +97,6 @@
    "value": "每具 77 kN",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "armament": {
    "value": "無機砲",
    "src": "A"
@@ -135,30 +117,6 @@
    "value": "雙座",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
-  },
   "compat_weapons": {
    "value": "GBU-57 ×2、2,000 lb 炸彈 ×16、500 lb 炸彈 ×80、B61／B83、JSOW、JASSM",
    "src": "A"
@@ -168,7 +126,9 @@
    "searched": [
     "Wikipedia：Northrop B-2 Spirit",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：B-2幽灵战略轰炸机",
+    "Wikipedia（日文）：B-2 (航空機)"
    ]
   },
   "chaff": {
@@ -176,7 +136,9 @@
    "searched": [
     "Wikipedia：Northrop B-2 Spirit",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：B-2幽灵战略轰炸机",
+    "Wikipedia（日文）：B-2 (航空機)"
    ]
   },
   "takeoff_m": {
@@ -184,7 +146,9 @@
    "searched": [
     "Wikipedia：Northrop B-2 Spirit",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：B-2幽灵战略轰炸机",
+    "Wikipedia（日文）：B-2 (航空機)"
    ]
   },
   "landing_m": {
@@ -192,7 +156,9 @@
    "searched": [
     "Wikipedia：Northrop B-2 Spirit",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：B-2幽灵战略轰炸机",
+    "Wikipedia（日文）：B-2 (航空機)"
    ]
   },
   "stol": {
@@ -200,28 +166,22 @@
    "searched": [
     "Wikipedia：Northrop B-2 Spirit",
     "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
+    "The War Zone：午夜之錘行動已知細節",
+    "Wikipedia（中文）：B-2幽灵战略轰炸机",
+    "Wikipedia（日文）：B-2 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "可；曾靠空中加油飛 44 小時任務",
+   "src": "WRU"
   },
   "bomb_bay": {
    "value": "機腹 2 個內彈艙",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Northrop B-2 Spirit",
-    "Wikipedia：2025 United States strikes on Iranian nuclear sites",
-    "The War Zone：午夜之錘行動已知細節"
-   ]
+   "value": "開在機背上方，避開地面雷達",
+   "src": "WDE"
   },
   "stealth": {
    "value": "匿蹤（飛翼構型）",
@@ -311,6 +271,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Northrop B-2 Spirit",
+   "url": "https://ru.wikipedia.org/wiki/Northrop_B-2_Spirit"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Northrop B-2",
+   "url": "https://de.wikipedia.org/wiki/Northrop_B-2"
   }
  },
  "equip": {

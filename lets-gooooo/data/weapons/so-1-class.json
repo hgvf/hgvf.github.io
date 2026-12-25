@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "so-1-class",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -25,6 +25,38 @@
   "DZ",
   "IQ"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "IQ": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯 1950 年代的小型獵潛艇，外銷很多。北韓把艦首砲換成 T-34 戰車的 85 mm 砲，2002 年登山串 684 號就是用它擊穿南韓快艇艦橋。",
  "specs": {
   "displacement_std_t": {
@@ -72,11 +104,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "俄文維基百科：201 型小型反潛艦",
-    "Wikipedia：Battle of Yeonpyeong (2002)"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "柴油機 ×3",
@@ -113,13 +142,6 @@
    "value": "201M：雙聯 25 mm 砲 ×2、RBU-1200 反潛火箭 ×4；北韓 684 號改 85 mm 戰車砲與 37 mm 砲",
    "src": "A"
   },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "俄文維基百科：201 型小型反潛艦",
-    "Wikipedia：Battle of Yeonpyeong (2002)"
-   ]
-  },
   "built_count": {
    "value": 192,
    "src": "A"
@@ -132,32 +154,13 @@
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "俄文維基百科：201 型小型反潛艦",
-    "Wikipedia：Battle of Yeonpyeong (2002)"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "俄文維基百科：201 型小型反潛艦",
-    "Wikipedia：Battle of Yeonpyeong (2002)"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "俄文維基百科：201 型小型反潛艦",
-    "Wikipedia：Battle of Yeonpyeong (2002)"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "俄文維基百科：201 型小型反潛艦",
-    "Wikipedia：Battle of Yeonpyeong (2002)"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],
@@ -215,7 +218,7 @@
    "src": "B"
   }
  ],
- "ships_note": "參加第二延坪海戰的是北韓登山串 684 號，重創後拖回，後續狀態未查到公開資料；全級未逐艘列出。",
+ "ships_note": "列第二延坪海戰參戰艇與各國艇隊，不是逐艦名冊。",
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "so1",
@@ -335,5 +338,118 @@
     "src": "A"
    }
   ]
- }
+ },
+ "ships": [
+  {
+   "name": "Tungsan-got 684",
+   "zh": "登山串 684 號",
+   "pennant": "684",
+   "country": "KP",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "2002 年第二延坪海戰重創後拖回",
+   "src": "B"
+  },
+  {
+   "name": "Soviet Navy Project 201",
+   "zh": "蘇聯",
+   "pennant": "",
+   "country": "RU",
+   "builder": "蘇聯第 340、368、532、876 廠",
+   "status": "decommissioned",
+   "note": "本國艦隊與邊防軍用，1955–1991 年在役",
+   "src": "A"
+  },
+  {
+   "name": "East German Navy",
+   "zh": "東德",
+   "pennant": "",
+   "country": "DE",
+   "builder": "蘇聯、東德",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "Vietnamese Navy",
+   "zh": "越南",
+   "pennant": "",
+   "country": "VN",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "Cuban Navy",
+   "zh": "古巴",
+   "pennant": "",
+   "country": "CU",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "Bulgarian Navy",
+   "zh": "保加利亞",
+   "pennant": "",
+   "country": "BG",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "People's Liberation Army Navy",
+   "zh": "中國",
+   "pennant": "",
+   "country": "CN",
+   "builder": "蘇聯、中國",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "Korean People's Navy",
+   "zh": "北韓其餘各艇",
+   "pennant": "",
+   "country": "KP",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "Algerian Navy",
+   "zh": "阿爾及利亞",
+   "pennant": "",
+   "country": "DZ",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "Iraqi Navy",
+   "zh": "伊拉克",
+   "pennant": "",
+   "country": "IQ",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  },
+  {
+   "name": "South Yemen Navy",
+   "zh": "南葉門",
+   "pennant": "",
+   "country": "YE",
+   "builder": "蘇聯",
+   "status": "unknown",
+   "note": "外銷九國合計 83 艘之一",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

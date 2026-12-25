@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "a-4",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "attack",
@@ -25,6 +25,40 @@
   "ID",
   "MY"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ],
+  "AR": [
+   "navy",
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "NZ": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "ID": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ]
+ },
  "summary": "小到不必折翼就能上航艦的輕型攻擊機。1982 年阿根廷以無導引炸彈低空攻擊英國艦隊，擊沉考文垂號與熱心號。",
  "specs": {
   "first_flight": {
@@ -44,7 +78,8 @@
    "searched": [
     "Wikipedia：Douglas A-4 Skyhawk",
     "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
+    "Wikipedia：HMS Coventry (D118)",
+    "Wikipedia（日文）：A-4 (航空機)"
    ]
   },
   "ferry_range_km": {
@@ -52,12 +87,8 @@
    "src": "A"
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
+   "value": 14600,
+   "src": "WDE"
   },
   "climb_ms": {
    "value": 29.2,
@@ -103,14 +134,6 @@
    "value": "37.8 kN（8,500 磅）",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
-  },
   "armament": {
    "value": "Colt Mk 12 20 mm 機砲 ×2（各 100 發）；炸彈、火箭、AGM-12、AGM-45、AIM-9",
    "src": "A"
@@ -120,12 +143,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
+   "value": "86 萬美元（最早 500 架）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "普惠",
@@ -135,56 +154,21 @@
    "value": "1",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
+   "value": "原型沒有列出；民間假想敵部隊改裝型有戰術資料鏈",
+   "src": "A"
   },
   "compat_weapons": {
    "value": "Mk 80 系列炸彈、AGM-45 百舌鳥、AIM-9 響尾蛇",
    "src": "A"
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Douglas A-4 Skyhawk",
     "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
+    "Wikipedia：HMS Coventry (D118)",
+    "Wikipedia（日文）：A-4 (航空機)"
    ]
   },
   "landing_m": {
@@ -192,16 +176,13 @@
    "searched": [
     "Wikipedia：Douglas A-4 Skyhawk",
     "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
+    "Wikipedia：HMS Coventry (D118)",
+    "Wikipedia（日文）：A-4 (航空機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
+   "value": "A-4M 起加裝減速傘",
+   "src": "WRU"
   },
   "refuel": {
    "value": "機頭右側固定受油管",
@@ -212,12 +193,8 @@
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
+   "value": "機身兩側各一個",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -244,12 +221,7 @@
    "src": "A"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Douglas A-4 Skyhawk",
-    "中文維基百科：A-4天鷹式攻擊機",
-    "Wikipedia：HMS Coventry (D118)"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -398,6 +370,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Douglas A-4",
+   "url": "https://de.wikipedia.org/wiki/Douglas_A-4"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Douglas A-4 Skyhawk",
+   "url": "https://ru.wikipedia.org/wiki/Douglas_A-4_Skyhawk"
   }
  },
  "equip": {

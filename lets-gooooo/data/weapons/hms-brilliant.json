@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "hms-brilliant",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -16,6 +16,11 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "class": "type22",
  "summary": "22 型 Batch 1。福克蘭戰爭中以 Sea Wolf 護衛航艦與 42 型。",
  "specs": {
@@ -25,11 +30,8 @@
    "src": "T22"
   },
   "displacement_full_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Brilliant (F90)",
-    "Wikipedia：Type 22 frigate"
-   ]
+   "value": 4400,
+   "src": "BRI"
   },
   "length_ship_m": {
    "value": 131.2,
@@ -49,17 +51,17 @@
    "src": "BRI"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Broadsword (F88)",
-    "Wikipedia：Type 22 frigate"
-   ]
+   "value": 4500,
+   "note": "18 節；Batch 1",
+   "src": "JT22"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：HMS Broadsword (F88)",
-    "Wikipedia：Type 22 frigate"
+    "Wikipedia：Type 22 frigate",
+    "Wikipedia：HMS Brilliant (F90)",
+    "Wikipedia（德文）：Brilliant (Schiff, 1981)"
    ]
   },
   "crew": {
@@ -96,11 +98,8 @@
    "src": "T22"
   },
   "namesake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Brilliant (F90)",
-    "Wikipedia：Type 22 frigate"
-   ]
+   "value": "依 22 型最初的命名慣例，取 B 字頭艦名",
+   "src": "BRI"
   },
   "pennant": {
    "value": "F90",

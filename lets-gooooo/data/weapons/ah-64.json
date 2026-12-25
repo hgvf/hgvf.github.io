@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ah-64",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "attack",
@@ -30,6 +30,54 @@
   "GR",
   "SG"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "IL": [
+   "air"
+  ],
+  "TW": [
+   "army"
+  ],
+  "JP": [
+   "army"
+  ],
+  "NL": [
+   "air"
+  ],
+  "IN": [
+   "army",
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "ID": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "EG": [
+   "air"
+  ],
+  "GR": [
+   "army"
+  ],
+  "SG": [
+   "air"
+  ]
+ },
  "summary": "美國陸軍主力攻擊直升機，累計生產 2,700 架以上。桅頂長弓雷達可一次標定多個目標，配 16 枚地獄火與 30 mm 鏈砲；台灣買了 30 架 E 型。",
  "specs": {
   "first_flight": {
@@ -71,7 +119,11 @@
    "value": null,
    "searched": [
     "Wikipedia：AH-64E Apache",
-    "網路搜尋：AH-64E Apache 規格"
+    "網路搜尋：AH-64E Apache 規格",
+    "Wikipedia：Boeing AH-64 Apache",
+    "Wikipedia（俄文）：McDonnell Douglas AH-64 Apache",
+    "Wikipedia（中文）：AH-64阿帕契直升機",
+    "Wikipedia（日文）：AH-64 (航空機)"
    ]
   },
   "length_air_m": {
@@ -125,37 +177,27 @@
    "value": "JTIDS；MUMT-X 可接收並控制無人機",
    "src": "WP"
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AH-64E Apache",
-    "網路搜尋：AH-64E Apache 規格"
-   ]
-  },
   "compat_weapons": {
    "value": "AGM-114 地獄火、AGM-179 JAGM、九頭蛇 70、刺針、Spike NLOS",
    "src": "WP"
   },
   "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AH-64E Apache",
-    "網路搜尋：AH-64E Apache 規格"
-   ]
+   "value": "有自動投放器，另有 ALQ-144 紅外線干擾",
+   "src": "WRU"
   },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：AH-64E Apache",
-    "網路搜尋：AH-64E Apache 規格"
+    "網路搜尋：AH-64E Apache 規格",
+    "Wikipedia：Boeing AH-64 Apache",
+    "Wikipedia（俄文）：McDonnell Douglas AH-64 Apache",
+    "Wikipedia（中文）：AH-64阿帕契直升機",
+    "Wikipedia（日文）：AH-64 (航空機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AH-64E Apache",
-    "網路搜尋：AH-64E Apache 規格"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "helmet": {
    "value": "IHADSS：機砲跟著頭盔視線轉",
@@ -362,6 +404,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/AT to AN/AV 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-at2av.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：McDonnell Douglas AH-64 Apache",
+   "url": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_AH-64_Apache"
   }
  },
  "aliases": [

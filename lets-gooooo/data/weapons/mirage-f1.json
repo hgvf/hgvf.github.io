@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mirage-f1",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -28,6 +28,47 @@
   "IR",
   "GA"
  ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ],
+  "EC": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "GA": [
+   "air"
+  ]
+ },
  "summary": "達梭放棄三角翼、改用後掠翼加水平尾翼的戰機。伊拉克的 F1EQ 能掛飛魚反艦飛彈，1987 年在波斯灣打中美國巡防艦史塔克號。",
  "generation": {
   "value": 3,
@@ -120,7 +161,8 @@
    "searched": [
     "Wikipedia：Dassault Mirage F1",
     "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（日文）：ミラージュF1 (戦闘機)"
    ]
   },
   "engine_maker": {
@@ -131,81 +173,25 @@
    "value": "1",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "compat_weapons": {
    "value": "AIM-9、R.550、超級 530F、AM39 飛魚、AS-30L",
    "src": "A"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 640,
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 610,
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "起飛滑跑比幻象 III 短",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "F1C-200 起有固定式受油管",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
@@ -216,24 +202,17 @@
    "searched": [
     "Wikipedia：Dassault Mirage F1",
     "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（日文）：ミラージュF1 (戦闘機)"
    ]
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "南非 F1AZ 可用頭盔瞄具離軸接戰",
+   "src": "A"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "南非 F1AZ 有頭盔瞄具",
+   "src": "A"
   },
   "twr": {
    "value": 0.66,
@@ -244,16 +223,12 @@
    "searched": [
     "Wikipedia：Dassault Mirage F1",
     "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（日文）：ミラージュF1 (戦闘機)"
    ]
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage F1",
-    "中文維基百科：幻象F1型戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -392,6 +367,11 @@
    "type": "Wikipedia",
    "title": "法文維基百科：Dassault Mirage F1",
    "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_F1"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Dassault Mirage F1",
+   "url": "https://ru.wikipedia.org/wiki/Dassault_Mirage_F1"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kinzhal",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "srbm",
@@ -16,6 +16,11 @@
  "countries": [
   "RU"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ]
+ },
  "summary": "俄國稱作極音速飛彈，其實是從高空高速戰機投放的彈道飛彈。2023 年 5 月 4 日烏克蘭用愛國者打下第一枚，5 月 16 日又宣稱攔下 6 枚。",
  "specs": {
   "range": {
@@ -43,12 +48,8 @@
    "src": "A"
   },
   "warhead_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": 500,
+   "src": "WRU"
   },
   "warhead_type": {
    "value": "傳統高爆或小當量核彈頭（5～50 kt）",
@@ -59,20 +60,12 @@
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": 1,
+   "src": "WRU"
   },
   "apogee_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": 20,
+   "src": "WDE"
   },
   "propulsion": {
    "value": "固體火箭",
@@ -86,52 +79,27 @@
    "value": "約 1,000 萬美元",
    "src": "A"
   },
-  "launcher_vehicle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
-  },
   "basing": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": "空射：MiG-31K 帶 1 枚，Tu-22M3 也可攜帶",
+   "src": "WRU"
   },
   "prep_time_min": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "na": "空射飛彈，由載機帶到發射點，沒有地面準備時間"
   },
   "warhead_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": 1,
+   "note": "高爆或核彈頭",
+   "src": "A"
   },
   "stages": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": "1 節固態；MiG-31K 載機等於第一節",
+   "src": "WRU"
   },
   "decoys": {
    "value": null,
    "searched": [
-    "Wikipedia：Kh-47M2 Kinzhal",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
+    "英文維基百科 Kh-47M2 Kinzhal",
+    "俄文維基百科 Кинжал (авиационный ракетный комплекс)"
    ]
   }
  },
@@ -214,6 +182,16 @@
    "type": "新聞",
    "title": "Kyiv Independent：防空一夜擊落 18 枚飛彈",
    "url": "https://kyivindependent.com/air-defense-downs-18-missiles/"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Кинжал (авиационный ракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Кинжал_(авиационный_ракетный_комплекс)"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Ch-47M2 Kinschal",
+   "url": "https://de.wikipedia.org/wiki/Ch-47M2_Kinschal"
   }
  },
  "equip": {

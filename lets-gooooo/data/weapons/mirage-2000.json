@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mirage-2000",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -25,6 +25,38 @@
   "BR",
   "UA"
  ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "PE": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
  "summary": "法國 1980 年代的單引擎三角翼戰機，台灣購入 60 架擔任攔截。2025 年一架在印度喀什米爾武揚墜毀，照片顯示殘骸，印度沒有說明原因。",
  "generation": {
   "value": 4,
@@ -36,22 +68,18 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "法國 2000N 於 2018 年除役；2000D 仍在服役",
+   "src": "WZH"
   },
   "max_speed_kmh": {
    "value": 2336,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 900,
+   "text": "約 900",
+   "note": "攔截任務",
+   "src": "WDE"
   },
   "ferry_range_km": {
    "value": 3335,
@@ -122,7 +150,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：幻影2000战斗机",
+    "Wikipedia（日文）：ミラージュ2000 (戦闘機)"
    ]
   },
   "engine_maker": {
@@ -133,121 +163,64 @@
    "value": "單座（B／D／N 雙座）",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
   "compat_weapons": {
    "value": "MICA、Super 530D、Magic 2",
    "src": "A"
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
   },
   "takeoff_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：幻影2000战斗机",
+    "Wikipedia（日文）：ミラージュ2000 (戦闘機)"
    ]
   },
   "landing_m": {
    "value": null,
    "searched": [
     "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
+    "Wikipedia：2025 India–Pakistan conflict",
+    "Wikipedia（中文）：幻影2000战斗机",
+    "Wikipedia（日文）：ミラージュ2000 (戦闘機)"
    ]
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "沒有專門設計；碳煞車縮短著陸距離",
+   "src": "A"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "可；座艙前方裝可拆式受油管",
+   "src": "A"
   },
   "afterburner": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "有；開後燃 95.1 kN",
+   "src": "WRU"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "兩側進氣，內有可移動的半圓錐",
+   "src": "WRU"
   },
   "hobs": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "配 TopSight E 頭盔時可用 MICA IR 離軸攻擊",
+   "src": "WJA"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "2000-5 Mk2 起相容頭盔瞄具",
+   "src": "A"
   },
   "twr": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 0.7,
+   "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": 9,
+   "text": "+9／−3.2",
+   "src": "WRU"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Dassault Mirage 2000",
-    "Wikipedia：2025 India–Pakistan conflict"
-   ]
+   "value": "沒有專門設計；三角翼機身的雷達截面較小",
+   "src": "A"
   }
  },
  "facts": [],
@@ -319,6 +292,26 @@
    "type": "Wikipedia",
    "title": "法文維基百科：Dassault Mirage 2000",
    "url": "https://fr.wikipedia.org/wiki/Dassault_Mirage_2000"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Dassault Mirage 2000",
+   "url": "https://de.wikipedia.org/wiki/Dassault_Mirage_2000"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Dassault Mirage 2000",
+   "url": "https://ru.wikipedia.org/wiki/Dassault_Mirage_2000"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：幻影2000战斗机",
+   "url": "https://zh.wikipedia.org/wiki/幻影2000战斗机"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ミラージュ2000 (戦闘機)",
+   "url": "https://ja.wikipedia.org/wiki/ミラージュ2000_(戦闘機)"
   }
  },
  "equip": {

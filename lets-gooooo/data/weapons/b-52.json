@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "b-52",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "bomber",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
  "summary": "1955 年服役的八引擎戰略轟炸機，現役的 B-52H 仍是美軍主力。哈沙姆之戰那夜，它也出現在支援名單上。",
  "specs": {
   "first_flight": {
@@ -23,22 +28,16 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "B–F 型 1965–84 年、G 型 1994 年除役；H 型仍在服役",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 1046,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 7210,
+   "src": "WRU"
   },
   "ferry_range_km": {
    "value": 16327,
@@ -67,11 +66,8 @@
    "src": "A"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "內部彈艙，加翼下 2 處掛架",
+   "src": "WDE"
   },
   "length_air_m": {
    "value": 48.5,
@@ -97,13 +93,6 @@
    "value": "每具 17,000 lbf",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
-  },
   "armament": {
    "value": "原有機尾 20 mm M61 砲塔，1991 年拆除",
    "src": "A"
@@ -113,11 +102,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "1,443 萬美元（B 型）；928 萬美元（H 型，1962 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "美國 Pratt & Whitney",
@@ -135,11 +121,8 @@
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "有；後期升級換新資料鏈、無線電與伺服器",
+   "src": "A"
   },
   "ew_suite": {
    "value": "AN/ALQ-155、AN/ALQ-172 等",
@@ -158,32 +141,21 @@
    "src": "A"
   },
   "takeoff_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 2900,
+   "src": "WRU"
   },
   "landing_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": 1433,
+   "note": "乾跑道、不用減速傘；濕跑道 2,500 m",
+   "src": "WRU"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "沒有專門設計；起飛滑跑 2,900 m，著陸時用減速傘",
+   "src": "WRU"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
-   ]
+   "value": "可；不加油的典型航程約 14,200 km",
+   "src": "A"
   },
   "bomb_bay": {
    "value": "機腹彈艙，另有翼下掛架",
@@ -193,7 +165,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Boeing B-52 Stratofortress",
-    "Wikipedia：Battle of Khasham"
+    "Wikipedia：Battle of Khasham",
+    "Wikipedia（中文）：B-52同溫層堡壘戰略轟炸機",
+    "Wikipedia（日文）：B-52 (航空機)"
    ]
   },
   "stealth": {
@@ -271,6 +245,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APQ 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Boeing B-52 Stratofortress",
+   "url": "https://ru.wikipedia.org/wiki/Boeing_B-52_Stratofortress"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Boeing B-52",
+   "url": "https://de.wikipedia.org/wiki/Boeing_B-52"
   }
  },
  "equip": {

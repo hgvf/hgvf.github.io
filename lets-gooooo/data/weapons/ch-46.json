@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ch-46",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "transport",
@@ -20,6 +20,27 @@
   "SE",
   "SA"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ],
+  "JP": [
+   "army",
+   "navy",
+   "air"
+  ],
+  "CA": [
+   "air"
+  ],
+  "SE": [
+   "navy",
+   "air"
+  ],
+  "SA": [
+   "army"
+  ]
+ },
  "summary": "雙旋翼中型運輸直升機，在美國陸戰隊從越戰一直飛到 2015 年。朗維之戰最後，HMM-262 的 CH-46 載著 50 名接應部隊把倖存者撤出來。",
  "specs": {
   "first_flight": {
@@ -68,12 +89,9 @@
    "src": "A"
   },
   "rotor_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing Vertol CH-46 Sea Knight",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": 15.24,
+   "note": "兩組旋翼，各 15.24 m",
+   "src": "WRU"
   },
   "height_m": {
    "value": 5.11,
@@ -105,30 +123,17 @@
    "searched": [
     "Wikipedia：Boeing Vertol CH-46 Sea Knight",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（德文）：Boeing-Vertol CH-46",
+    "Wikipedia（法文）：Boeing CH-46 Sea Knight",
+    "Wikipedia（中文）：CH-46海骑士直升机"
    ]
   },
   "engine_maker": {
    "value": "美國 General Electric",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing Vertol CH-46 Sea Knight",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing Vertol CH-46 Sea Knight",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
-  },
-  "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing Vertol CH-46 Sea Knight",
@@ -144,20 +149,15 @@
     "ARSOF History：Lang Vei"
    ]
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Boeing Vertol CH-46 Sea Knight",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
-  },
   "chaff": {
    "value": null,
    "searched": [
     "Wikipedia：Boeing Vertol CH-46 Sea Knight",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（德文）：Boeing-Vertol CH-46",
+    "Wikipedia（法文）：Boeing CH-46 Sea Knight",
+    "Wikipedia（中文）：CH-46海骑士直升机"
    ]
   },
   "refuel": {
@@ -165,7 +165,10 @@
    "searched": [
     "Wikipedia：Boeing Vertol CH-46 Sea Knight",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（德文）：Boeing-Vertol CH-46",
+    "Wikipedia（法文）：Boeing CH-46 Sea Knight",
+    "Wikipedia（中文）：CH-46海骑士直升机"
    ]
   },
   "cabin": {
@@ -245,6 +248,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Boeing Vertol CH-46 Sea Knight",
+   "url": "https://ru.wikipedia.org/wiki/Boeing_Vertol_CH-46_Sea_Knight"
   }
  },
  "equip": {

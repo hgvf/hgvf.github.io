@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "c-802",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -22,6 +22,31 @@
   "ID",
   "TH"
  ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "IR": [
+   "navy"
+  ],
+  "PK": [
+   "navy",
+   "air"
+  ],
+  "BD": [
+   "navy",
+   "air"
+  ],
+  "MM": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "TH": [
+   "navy"
+  ]
+ },
  "summary": "中國外銷的渦輪噴射反艦飛彈，伊朗仿製成「努爾」。2006 年外界長期認為擊中哈尼特號的就是它。",
  "specs": {
   "range": {
@@ -59,14 +84,6 @@
    "value": "高爆破片或半穿甲",
    "src": "A"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：YJ-83",
-    "Wikipedia：Noor (missile)",
-    "Wikipedia：INS Hanit"
-   ]
-  },
   "guidance": {
    "value": "慣性中段＋主動雷達終端",
    "src": "A"
@@ -76,12 +93,9 @@
    "src": "A"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：YJ-83",
-    "Wikipedia：Noor (missile)",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": 20,
+   "note": "巡航；末段再降低",
+   "src": "WDE"
   },
   "launch_platforms": {
    "value": "艦艇、岸置發射車、飛機",
@@ -92,16 +106,14 @@
    "searched": [
     "Wikipedia：YJ-83",
     "Wikipedia：Noor (missile)",
-    "Wikipedia：INS Hanit"
+    "Wikipedia：INS Hanit",
+    "Wikipedia（中文）：鹰击83反舰导弹",
+    "Wikipedia（日文）：YJ-83 (ミサイル)"
    ]
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：YJ-83",
-    "Wikipedia：Noor (missile)",
-    "Wikipedia：INS Hanit"
-   ]
+   "value": "YJ-83 彈體有資料鏈天線，巡航中可接收目標更新",
+   "src": "WZH"
   }
  },
  "facts": [],
@@ -200,6 +212,16 @@
    "type": "Wikipedia",
    "title": "日文維基百科：YJ-83 (ミサイル)",
    "url": "https://ja.wikipedia.org/wiki/YJ-83_(ミサイル)"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：鹰击83反舰导弹",
+   "url": "https://zh.wikipedia.org/wiki/鹰击83反舰导弹"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：YJ-83",
+   "url": "https://de.wikipedia.org/wiki/YJ-83"
   }
  },
  "equip": {
