@@ -1,0 +1,208 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pl-15",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "霹靂-15 空對空飛彈",
+  "en": "PL-15"
+ },
+ "year": 2016,
+ "maker": "中國空空導彈研究院",
+ "countries": [
+  "CN",
+  "PK"
+ ],
+ "summary": "中國的長程主動雷達導引飛彈，外銷型 PL-15E 射程約 145 公里。2025 年 5 月由巴基斯坦殲-10C 發射，是它第一次實戰。",
+ "specs": {
+  "range": {
+   "value": 200,
+   "text": "國內型 200–300（各方說法不一）；外銷 PL-15E 145",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "speed_mach": {
+   "value": 5,
+   "text": "5 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 200,
+   "text": "200（PL-15E 約 210）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.996,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 20.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "guidance": {
+   "value": "主動雷達尋標＋雙向資料鏈中段更新",
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "propulsion": {
+   "value": "雙脈衝固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "J-20、J-35、J-10C、J-16、JF-17 Block 3 等",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-15",
+    "Wikipedia：2025 India–Pakistan conflict"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "外銷型射程",
+   "145",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "5+",
+   "馬赫",
+   "A"
+  ],
+  [
+   "長度",
+   "4.0",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "PL-15",
+   "year": 2016,
+   "note": "國內型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "外銷型 PL-15E 射程約 145 km。",
+ "usage": [
+  {
+   "text": "第二段火箭留到最後才點火，讓飛彈在末端還有力氣轉彎。",
+   "src": "A"
+  },
+  {
+   "text": "印度旁遮普邦霍希亞爾普爾找到相當完整的後段殘骸，各國分析人員都想研究。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-05-07",
+   "conflict": "2025 年印巴衝突",
+   "who": "巴基斯坦",
+   "result": "殲-10C 首次實戰發射，戰果各方說法不同",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋資料鏈",
+   "note": "由載機或預警機更新目標位置",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動雷達尋標",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "霹靂15",
+  "pl15",
+  "ch-aa-10"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：PL-15",
+   "url": "https://en.wikipedia.org/wiki/PL-15"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：2025 India–Pakistan conflict",
+   "url": "https://en.wikipedia.org/wiki/2025_India%E2%80%93Pakistan_conflict"
+  }
+ },
+ "mounted_on": [
+  {
+   "id": "j-10",
+   "note": "巴基斯坦用 PL-15E",
+   "src": "B"
+  }
+ ]
+}

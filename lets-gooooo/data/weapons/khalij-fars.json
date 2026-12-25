@@ -1,0 +1,205 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "khalij-fars",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "波斯灣反艦彈道飛彈",
+  "en": "Khalij Fars (Persian Gulf)"
+ },
+ "year": 2011,
+ "maker": "伊朗",
+ "countries": [
+  "IR"
+ ],
+ "summary": "伊朗把 Fateh-110 地對地彈道飛彈改成能打船的型號，彈頭裝了光電尋標器。2023 年底起葉門青年運動向紅海商船發射的反艦彈道飛彈，美軍沒有公布型號；這裡收錄的是伊朗這類飛彈的代表。",
+ "specs": {
+  "range": {
+   "value": 300,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "text": "4",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3730,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.86,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 61,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 650,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆或子母彈",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性導引＋終端光電尋標",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "text": "小於 10（伊朗方說法）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "propulsion": {
+   "value": "單節固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "陸基機動發射車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "basing": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "warhead_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "stages": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Persian Gulf (missile)",
+    "Wikipedia：USS Carney"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "300",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "650",
+   "kg",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Khalij Fars",
+   "year": 2011,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "與 Fateh-110 共用彈體。",
+ "usage": [
+  {
+   "text": "從高空快速俯衝，留給船艦的反應時間很短。",
+   "src": "A"
+  },
+  {
+   "text": "2023 年 12 月 3 日紅海攻擊中，美軍只說是反艦彈道飛彈，沒有公布型號。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-12-03",
+   "conflict": "紅海危機",
+   "who": "葉門青年運動",
+   "result": "三艘商船遭飛彈攻擊；是否為此型未經證實",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "慣性導引",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "光電尋標",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "波斯灣",
+  "fateh-110",
+  "asbm",
+  "persian gulf"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Persian Gulf (missile)",
+   "url": "https://en.wikipedia.org/wiki/Persian_Gulf_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：USS Carney",
+   "url": "https://en.wikipedia.org/wiki/USS_Carney"
+  }
+ }
+}

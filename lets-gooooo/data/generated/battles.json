@@ -168,6 +168,92 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "b59-1962",
+   "title": {
+    "zh": "B-59 潛艦事件",
+    "en": "The B-59 incident"
+   },
+   "date": "1962-10-27",
+   "date_label": "1962-10-27",
+   "war": {
+    "id": "cold-war",
+    "zh": "冷戰 · 古巴飛彈危機",
+    "en": "Cold War (Cuban Missile Crisis)"
+   },
+   "location": {
+    "lat": 27.6,
+    "lng": -66,
+    "name": "大西洋 · 馬尾藻海"
+   },
+   "sides": {
+    "a": {
+     "zh": "蘇聯",
+     "countries": [
+      "SU"
+     ]
+    },
+    "b": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    }
+   },
+   "domain": "潛艦戰 · 反潛追蹤",
+   "summary": "古巴飛彈危機最緊張的一天，美國驅逐艦在馬尾藻海抓到一艘蘇聯潛艦，往水裡丟手榴彈示意它上浮。艇內又熱又缺氧，和莫斯科失聯好幾天，不知道是不是已經開戰，而且艇上有一枚美軍不知道的核魚雷。四小時後它浮出水面，沒有開火。",
+   "result": "B-59 電池耗盡後上浮，表明蘇聯身分，隔天在監視下重新下潛離開；雙方都沒有開火",
+   "tiles": [
+    {
+     "icon": "tor",
+     "value": "1",
+     "label": "核魚雷，美軍不知情",
+     "side": "hit"
+    },
+    {
+     "icon": "tor",
+     "value": "22",
+     "label": "B-59 魚雷總數",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "10",
+     "label": "兩輪投下的手榴彈",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "4 小時",
+     "label": "從接觸到上浮",
+     "side": "mut"
+    },
+    {
+     "icon": "skull",
+     "value": "0",
+     "label": "傷亡",
+     "side": "mut"
+    }
+   ],
+   "weapons": [
+    "type-53-torpedo",
+    "fletcher-class",
+    "s-2-tracker",
+    "foxtrot-class",
+    "essex-class",
+    "sh-3"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "dongshan-1965",
    "title": {
     "zh": "八六海戰",
@@ -407,6 +493,96 @@
     "p-15-termit",
     "komar-class",
     "ins-eilat"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "rimon20-1970",
+   "title": {
+    "zh": "石榴 20 行動",
+    "en": "Operation Rimon 20"
+   },
+   "date": "1970-07-30",
+   "date_label": "1970-07-30",
+   "war": {
+    "id": "war-of-attrition",
+    "zh": "消耗戰爭",
+    "en": "War of Attrition"
+   },
+   "location": {
+    "lat": 29.55,
+    "lng": 31.95,
+    "name": "埃及 · 蘇伊士灣以西上空"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列",
+     "countries": [
+      "IL"
+     ]
+    },
+    "b": {
+     "zh": "蘇聯／埃及",
+     "countries": [
+      "SU",
+      "EG"
+     ]
+    }
+   },
+   "domain": "空戰 · 誘敵伏擊",
+   "summary": "蘇聯派了一整個米格-21 團替埃及防空，而且越來越靠近運河。以色列決定正面教訓一次：四架幻象排成緊密隊形，在雷達上看起來像一架偵察機。蘇聯米格升空攔截，低空躲著的幽靈戰機與其他幻象一起衝上來，不到三分鐘就擊落五架。",
+   "result": "蘇聯損失 5 架米格-21、4 名飛行員死亡；以色列一架幻象受傷降落，沒有損失",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "5",
+     "label": "米格-21 被擊落",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "4",
+     "label": "蘇聯飛行員死亡",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "以色列損失",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "幻象受傷降落",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "不到 3 分",
+     "label": "空戰時間",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "aim-9b",
+    "aim-7",
+    "shafrir-2",
+    "defa-552",
+    "k-13",
+    "mirage-iii",
+    "f-4c",
+    "mig-21",
+    "p-18"
    ],
    "views": [
     "map",
@@ -745,6 +921,94 @@
     "bofors-40mm",
     "saar3-class",
     "osa-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "paracel-1974",
+   "title": {
+    "zh": "西沙海戰",
+    "en": "Battle of the Paracel Islands"
+   },
+   "date": "1974-01-19",
+   "date_label": "1974-01-19–20",
+   "war": {
+    "id": "paracel-1974",
+    "zh": "西沙群島衝突",
+    "en": "Paracel Islands conflict"
+   },
+   "location": {
+    "lat": 16.45,
+    "lng": 111.68,
+    "name": "西沙群島 · 永樂群島"
+   },
+   "sides": {
+    "a": {
+     "zh": "中華人民共和國",
+     "countries": [
+      "CN"
+     ]
+    },
+    "b": {
+     "zh": "越南共和國（南越）",
+     "countries": [
+      "VN"
+     ]
+    }
+   },
+   "domain": "海戰 · 近距離砲戰",
+   "summary": "中國與南越各派四艘軍艦，在永樂群島的島礁間對峙。南越艦又大又重，中國的獵潛艇與掃雷艦小而矮，就衝到幾十公尺內，讓大艦的砲打不到。打了約四十分鐘，南越三艦重傷撤離，落單的日早號被晚到的增援擊沉。",
+   "result": "日早號沉沒，南越 75 人陣亡、48 人被俘；中國 18 人陣亡、67 人受傷，隔天占領整個永樂群島",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "南越軍艦沉沒",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "75",
+     "label": "南越陣亡",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "18",
+     "label": "中國陣亡",
+     "side": "a"
+    },
+    {
+     "icon": "gun",
+     "value": "約 40 分",
+     "label": "砲戰時間",
+     "side": "mut"
+    },
+    {
+     "icon": "ship",
+     "value": "4 對 4",
+     "label": "主戰艦數",
+     "side": "n"
+    }
+   ],
+   "weapons": [
+    "kronshtadt-class",
+    "type-010",
+    "type-037",
+    "barnegat-class",
+    "edsall-class",
+    "bofors-40mm",
+    "admirable-class",
+    "mig-19"
    ],
    "views": [
     "map",
@@ -1939,6 +2203,92 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "yeonpyeong-2002",
+   "title": {
+    "zh": "第二延坪海戰",
+    "en": "Second Battle of Yeonpyeong"
+   },
+   "date": "2002-06-29",
+   "date_label": "2002-06-29",
+   "war": {
+    "id": "korean-conflict",
+    "zh": "朝鮮半島衝突",
+    "en": "Korean conflict"
+   },
+   "location": {
+    "lat": 37.66,
+    "lng": 125.41,
+    "name": "黃海 · 延坪島以西"
+   },
+   "sides": {
+    "a": {
+     "zh": "南韓",
+     "countries": [
+      "KR"
+     ]
+    },
+    "b": {
+     "zh": "北韓",
+     "countries": [
+      "KP"
+     ]
+    }
+   },
+   "domain": "海戰 · 巡邏艇近戰",
+   "summary": "世界盃季軍戰當天，北韓巡邏艇越過北方限界線。南韓高速艇依規定用船身擋路，在 450 公尺外被改裝戰車砲直擊艦橋。艇長陣亡，其他艇趕來集火，18 分鐘後護衛艦才加入，北韓艇起火被拖回北邊。",
+   "result": "南韓 6 人陣亡、18 人受傷，357 號艇沉沒；南韓宣稱北韓 13 死 25 傷",
+   "tiles": [
+    {
+     "icon": "skull",
+     "value": "6",
+     "label": "南韓陣亡",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "18",
+     "label": "南韓受傷",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "南韓高速艇沉沒",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "13",
+     "label": "北韓陣亡（南韓宣稱）",
+     "side": "b"
+    },
+    {
+     "icon": "gun",
+     "value": "450 m",
+     "label": "開火距離",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "bofors-40mm",
+    "chamsuri-class",
+    "mk75",
+    "so-1-class",
+    "rpg-7",
+    "pohang-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "debecka-2003",
    "title": {
     "zh": "德貝卡隘口之戰",
@@ -2455,6 +2805,91 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "carney-2023",
+   "title": {
+    "zh": "紅海卡尼號護航戰",
+    "en": "USS Carney in the Red Sea"
+   },
+   "date": "2023-12-03",
+   "date_label": "2023-12-03",
+   "war": {
+    "id": "red-sea-crisis",
+    "zh": "紅海危機",
+    "en": "Red Sea crisis"
+   },
+   "location": {
+    "lat": 14.4,
+    "lng": 42.1,
+    "name": "南紅海 · 葉門以西"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國與商船",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "胡塞武裝",
+     "countries": [
+      "YE"
+     ]
+    }
+   },
+   "domain": "飛彈戰 · 商船護航",
+   "summary": "胡塞武裝一天內四次以飛彈攻擊三艘商船。美國驅逐艦卡尼號一整天在南紅海來回，接求救電話、評估損傷，途中擊落三架朝它飛來的無人機。它七個月的部署一共和胡塞武裝交手 51 次，這是其中一天。",
+   "result": "三艘商船中彈、損傷輕微、無人傷亡；卡尼號擊落 3 架無人機，沒有受損",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "4",
+     "label": "對商船的攻擊",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "3",
+     "label": "中彈的商船",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "3",
+     "label": "卡尼號擊落的無人機",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "0",
+     "label": "傷亡",
+     "side": "mut"
+    },
+    {
+     "icon": "rad",
+     "value": "約 7 小時",
+     "label": "攻擊持續",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "sm2",
+    "mk45",
+    "spy1d",
+    "khalij-fars",
+    "burke"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "ivanovets-2024",
    "title": {
     "zh": "伊凡諾維茨號無人艇襲擊戰",
@@ -2540,6 +2975,193 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "iran-israel-2024",
+   "title": {
+    "zh": "真實承諾行動",
+    "en": "Operation True Promise"
+   },
+   "date": "2024-04-13",
+   "date_label": "2024-04-13–14",
+   "war": {
+    "id": "iran-israel-2024",
+    "zh": "以伊衝突",
+    "en": "Iran–Israel conflict"
+   },
+   "location": {
+    "lat": 31.5,
+    "lng": 35.2,
+    "name": "以色列、約旦、敘利亞、伊拉克上空"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列與盟友",
+     "countries": [
+      "IL",
+      "US",
+      "GB",
+      "FR",
+      "JO"
+     ]
+    },
+    "b": {
+     "zh": "伊朗與盟友",
+     "countries": [
+      "IR",
+      "LB",
+      "YE"
+     ]
+    }
+   },
+   "domain": "飛彈戰 · 多國聯合防空",
+   "summary": "伊朗第一次從本土直接攻擊以色列。先放慢速無人機，再接巡弋飛彈，最後彈道飛彈，想讓三種武器同時到達、塞爆防空網。以色列、美國、英國、法國、約旦沿途攔截，大多數在到達前就被打下，仍有九枚彈道飛彈落在兩座空軍基地。",
+   "result": "以色列說攔下 99%，美國官員說至少 9 枚彈道飛彈擊中兩座基地；一名 7 歲女孩重傷，無人死亡",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "170",
+     "label": "無人機",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "30",
+     "label": "巡弋飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "120",
+     "label": "彈道飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "9",
+     "label": "落在兩座基地",
+     "side": "hit"
+    },
+    {
+     "icon": "sam",
+     "value": "84–99%",
+     "label": "攔截率說法",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "shahed-136",
+    "quds-1",
+    "emad",
+    "arrow-3",
+    "davids-sling",
+    "iron-dome",
+    "sm3",
+    "patriot",
+    "aim-9l",
+    "kheibar-shekan",
+    "ghadr-110",
+    "f-15",
+    "eurofighter-typhoon",
+    "burke"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "india-pakistan-2025",
+   "title": {
+    "zh": "印巴超視距空戰",
+    "en": "India–Pakistan air battle"
+   },
+   "date": "2025-05-07",
+   "date_label": "2025-05-07",
+   "war": {
+    "id": "india-pakistan-2025",
+    "zh": "2025 年印巴衝突",
+    "en": "2025 India–Pakistan conflict"
+   },
+   "location": {
+    "lat": 32.6,
+    "lng": 74.4,
+    "name": "印巴邊界 · 旁遮普與喀什米爾"
+   },
+   "sides": {
+    "a": {
+     "zh": "印度",
+     "countries": [
+      "IN"
+     ]
+    },
+    "b": {
+     "zh": "巴基斯坦",
+     "countries": [
+      "PK"
+     ]
+    }
+   },
+   "domain": "空戰 · 超視距飛彈",
+   "summary": "印度以飛彈空襲巴基斯坦境內九處目標，立刻引來雙方一百多架戰機隔著邊界對射。誰都沒有飛越邊界，有時相距超過 100 公里。殲-10C 第一次在實戰發射霹靂-15，飆風第一次在空戰中被擊落。戰損到今天都還各說各話。",
+   "result": "殘骸證實印度至少損失 3 架戰機（飆風、幻象 2000，另一架可能是米格-29）；巴基斯坦當晚沒有證實的損失",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "114+",
+     "label": "雙方參戰戰機",
+     "side": "mut"
+    },
+    {
+     "icon": "jet",
+     "value": "3",
+     "label": "殘骸證實的印度損失",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "6",
+     "label": "巴基斯坦宣稱擊落",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "100+ km",
+     "label": "有時的交戰距離",
+     "side": "hit"
+    },
+    {
+     "icon": "esm",
+     "value": "約 52 分",
+     "label": "巴方說的交戰時間",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "storm-shadow",
+    "rafale",
+    "pl-15",
+    "mirage-2000",
+    "su-30mki",
+    "s-400",
+    "j-10"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
    "id": "spiderweb-2025",
    "title": {
     "zh": "蛛網行動",
@@ -2611,6 +3233,98 @@
     "tu-95",
     "tu-22m",
     "a-50"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "dena-2026",
+   "title": {
+    "zh": "德納號擊沉事件",
+    "en": "Sinking of IRIS Dena"
+   },
+   "date": "2026-03-04",
+   "date_label": "2026-03-04",
+   "war": {
+    "id": "iran-war-2026",
+    "zh": "2026 年伊朗戰爭",
+    "en": "2026 Iran war"
+   },
+   "location": {
+    "lat": 6.01,
+    "lng": 79.87,
+    "name": "印度洋 · 斯里蘭卡加勒外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊朗",
+     "countries": [
+      "IR"
+     ]
+    },
+    "n": {
+     "zh": "斯里蘭卡與印度",
+     "countries": [
+      "LK",
+      "IN"
+     ]
+    }
+   },
+   "domain": "潛艦戰 · 魚雷",
+   "summary": "伊朗巡防艦德納號參加完印度主辦的國際艦隊校閱，正要回國。清晨在斯里蘭卡外海 19 浬的國際水域，美國核潛艦夏洛特號沒有警告就發射兩枚 Mk 48 魚雷。德納號兩三分鐘內沉沒，136 人中只有 32 人獲救。這是二戰後美國潛艦第一次用魚雷擊沉水面艦。",
+   "result": "德納號沉沒，104 人死亡（含 20 人失蹤），32 人由斯里蘭卡海軍救起",
+   "tiles": [
+    {
+     "icon": "skull",
+     "value": "104",
+     "label": "死亡（含 20 人失蹤）",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "32",
+     "label": "獲救",
+     "side": "n"
+    },
+    {
+     "icon": "tor",
+     "value": "2",
+     "label": "發射的 Mk 48 魚雷",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "2–3 分",
+     "label": "命中到沉沒",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "二戰後美軍首次",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "mk48",
+    "c-802",
+    "moudge-class",
+    "los-angeles-class",
+    "p-8"
    ],
    "views": [
     "map",

@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "emad",
+ "status": "draft",
+ "revision": "2026-12-24T18:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "mrbm",
+ "icon": "missile",
+ "name": {
+  "zh": "伊瑪德彈道飛彈",
+  "en": "Emad"
+ },
+ "year": 2015,
+ "maker": "伊朗",
+ "countries": [
+  "IR"
+ ],
+ "summary": "伊朗中程液體燃料彈道飛彈，由流星 3 型改良，彈頭重返大氣層時還能修正方向。2024 年 4 月對以色列的齊射使用過。",
+ "specs": {
+  "range": {
+   "value": 1700,
+   "text": "1,700",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "diameter_cm": {
+   "value": 125,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 750,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "guidance": {
+   "value": "慣性導引＋可機動重返載具",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "text": "約 500（國際估計）；伊朗稱 50",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "propulsion": {
+   "value": "液體燃料單節",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "公路機動發射車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "basing": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "warhead_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "stages": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Emad (missile)",
+    "Wikipedia：April 2024 Iranian strikes on Israel"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1,700",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "750",
+   "kg",
+   "A"
+  ],
+  [
+   "直徑",
+   "125",
+   "cm",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "由流星 3 型改良而來；2025 年 10 月伊朗宣布加裝精準導引套件。",
+ "usage": [
+  {
+   "text": "液體燃料發射前要準備，較容易被提早發現。",
+   "src": "A"
+  },
+  {
+   "text": "以色列研究者從殘骸判斷，2024 年 4 月用過它。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-04-14",
+   "conflict": "2024 年伊朗襲擊以色列",
+   "who": "伊朗",
+   "result": "列為齊射型號之一",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "上升段",
+   "method": "慣性導引",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "重返段",
+   "method": "可機動彈頭修正",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "units_note": "伊朗革命衛隊航太部隊使用，部隊未公布。",
+ "aliases": [
+  "流星3改",
+  "shahab"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Emad (missile)",
+   "url": "https://en.wikipedia.org/wiki/Emad_(missile)"
+  },
+  "B": {
+   "type": "維基",
+   "title": "Wikipedia：April 2024 Iranian strikes on Israel",
+   "url": "https://en.wikipedia.org/wiki/April_2024_Iranian_strikes_on_Israel"
+  }
+ }
+}

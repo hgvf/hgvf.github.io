@@ -221,6 +221,7 @@ export function validateBattle(r, { knownWeapons } = {}) {
   if (isObj(V.hit)) {
     const H = V.hit, xy = p => Array.isArray(p) && num(p[0]) && num(p[1]), said = q => Array.isArray(q) && num(q[0]) && str(q[1]);
     if (!xy(H.impact)) E('views.hit.impact 要是 [x, y]');
+    if (H.waterline != null && !(H.waterline >= 60 && H.waterline <= 500)) E('views.hit.waterline 要是 60 到 500 的數字（海面的 y，預設 330）');
     list(H.notes, 'views.hit.notes', n => xy(n?.at) && str(n.text) && (!n.t || Array.isArray(n.t)), '{t:[起,迄], at:[x,y], text, side}');
     list(H.chips, 'views.hit.chips', said, '[命中後分鐘, 文字]'); list(H.before, 'views.hit.before', said, '[分鐘, 文字]'); list(H.labels, 'views.hit.labels', l => xy(l) && str(l[2]), '[x, y, 文字]');
     if (H.before?.some?.((q, i, a) => i && q[0] < a[i - 1][0])) E('views.hit.before 沒有照時間排');

@@ -107,7 +107,7 @@ description: "Research one engagement (局部衝突、海空戰、單次交戰) 
 
 **`v3` 3D**：`origin`、`ground`、`focus` `[[分鐘,單位]]`（鏡頭跟誰）、`bridge`、`trail` `{單位:分鐘}`、`rings`、`effects` `[{k:"flash"|"splash",t,at}]`、`note`。
 
-**`hit` 命中特寫**（1000×520）：`unit`、`missile`、`impact` `[x,y]`、`approach` `{from,weapon,label,note}`、`title`、`subtitle`、`topview`、`fire` `[x,y,w,h]`（沒有起火寫 `false`）、`callout` `{at,lines}`、`chips` `[[命中後分鐘, 文字]]`、`before` `[[分鐘, 文字]]`（照時間排）、`notes` `[{t:[起,迄],at:[x,y],text,side}]`、`list` `{t0,t1,drop,deg,pivot}`、`sunk` `{title,note}`（沉沒時刻寫在單位的 `sunk`）、`labels` `[[x,y,文字]]`、`modules` `[[武器代號,x,y,w,h]]`。沒有這場的艦體圖時會用外型圖代替。 `mirror:true` 把外型左右翻轉（命中左舷時用）；`approach.straight:true` 讓來襲武器走直線（魚雷、炸彈、砲彈）。
+**`hit` 命中特寫**（1000×520）：`unit`、`missile`、`impact` `[x,y]`、`approach` `{from,weapon,label,note}`、`title`、`subtitle`、`topview`、`fire` `[x,y,w,h]`（沒有起火寫 `false`）、`callout` `{at,lines}`、`chips` `[[命中後分鐘, 文字]]`、`before` `[[分鐘, 文字]]`（照時間排）、`notes` `[{t:[起,迄],at:[x,y],text,side}]`、`list` `{t0,t1,drop,deg,pivot}`、`sunk` `{title,note}`（沉沒時刻寫在單位的 `sunk`）、`labels` `[[x,y,文字]]`、`modules` `[[武器代號,x,y,w,h]]`。沒有這場的艦體圖時會用外型圖代替。 `mirror:true` 把外型左右翻轉（命中左舷時用）；`approach.straight:true` 讓來襲武器走直線（魚雷、炸彈、砲彈）。 `waterline` 是海面的 y（預設 330）：潛在水下的潛艦填小一點，例如 130。
 
 沒有依據就**不要寫那個視角**，頁面會自動收掉分頁。
 

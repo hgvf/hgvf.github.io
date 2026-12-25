@@ -141,12 +141,12 @@ function pix(x, y, r, fill, op) {
 }
 
 export function hitView(B, svg, S) {
-  const V = B.views.hit, u = B.units[V.unit], m = B.units[V.missile], tH = u.hit ?? m?.track?.at(-1)[0], tL = m?.track?.[0][0] ?? tH, tS = u.sunk ?? Infinity, [IX, IY] = V.impact;
+  const V = B.views.hit, u = B.units[V.unit], m = B.units[V.missile], tH = u.hit ?? m?.track?.at(-1)[0], tL = m?.track?.[0][0] ?? tH, tS = u.sunk ?? Infinity, [IX, IY] = V.impact, WL = V.waterline ?? 330;
   const file = artFile(`battles/${B.id}/hit`), sea = ['ship', 'sub'].includes(u.kind), air = ['jet', 'prop', 'heli', 'uav'].includes(u.kind);
   svg.setAttribute('viewBox', '0 0 1000 520');
-  let s = `<rect width="1000" height="520" fill="var(--card)"/>${air ? '' : `<rect y="330" width="1000" height="190" fill="var(--${sea ? 'sea' : 'land'})"/>`}<g data-hull data-u="${V.unit}">`;
+  let s = `<rect width="1000" height="520" fill="var(--card)"/>${air ? '' : `<rect y="${WL}" width="1000" height="${520 - WL}" fill="var(--${sea ? 'sea' : 'land'})"/>`}<g data-hull data-u="${V.unit}">`;
   s += file ? `<image href="${file}" width="1000" height="520"/>` : `<g transform="${V.mirror ? 'translate(940 110) scale(-2.2 2.2)' : 'translate(60 110) scale(2.2)'}">${DRAW[B.drawings?.[u.drawing]?.base || u.drawing]?.svg() || DRAW[GENERIC[u.kind]].svg()}</g>`;
-  s += '<g data-in></g></g>' + (sea ? '<rect y="330" width="1000" height="190" fill="var(--sea)" opacity=".55" pointer-events="none"/><path d="' + Array.from({ length: 63 }, (_, i) => `M${i * 16} ${i % 2 ? 330 : 326}h16v4h-16z`).join('') + '" fill="#fff" opacity=".55" pointer-events="none"/>' : '') + (V.labels || []).map(l => T(l[0], l[1], l[2], { a: 'middle', w: 600 })).join('') + T(20, 30, V.title || u.zh, { size: 15, c: 'var(--ink)', w: 800 }) + T(20, 48, V.subtitle || '', { w: 400 });
+  s += '<g data-in></g></g>' + (sea ? `<rect y="${WL}" width="1000" height="${520 - WL}" fill="var(--sea)" opacity=".55" pointer-events="none"/><path d="` + Array.from({ length: 63 }, (_, i) => `M${i * 16} ${i % 2 ? WL : WL - 4}h16v4h-16z`).join('') + '" fill="#fff" opacity=".55" pointer-events="none"/>' : '') + (V.labels || []).map(l => T(l[0], l[1], l[2], { a: 'middle', w: 600 })).join('') + T(20, 30, V.title || u.zh, { size: 15, c: 'var(--ink)', w: 800 }) + T(20, 48, V.subtitle || '', { w: 400 });
   if (V.topview) s += `<g transform="translate(770 40)">${T(70, -6, '俯視', { size: 11, a: 'middle', w: 400 })}<path d="M0 20L110 20L140 30L110 40L0 40Z" fill="#8e979a"/>${T(120, 56, '艦艏', { size: 10, w: 400 })}${T(56, 64, V.topview, { size: 10, a: 'middle', c: 'var(--hit)' })}<g data-inset></g></g>`;
   s += (V.modules || []).map(q => `<g data-w="${q[0]}" class="mod"><rect x="${q[1]}" y="${q[2]}" width="${q[3]}" height="${q[4]}" rx="6"/></g>`).join('') + '<g data-top></g>';
   svg.innerHTML = s; const $ = q => svg.querySelector(q), hull = $('[data-hull]'), inn = $('[data-in]'), top = $('[data-top]'), ins = $('[data-inset]');
