@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-13",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-13 潛射彈道飛彈（SS-N-4）",
+  "en": "R-13"
+ },
+ "year": 1961,
+ "maker": "馬克耶夫設計局",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第一種專為潛艦設計的彈道飛彈，裝在高爾夫級與旅館級上。射程只有 600 公里，潛艦得逼近敵岸、浮出水面才能發射，1960 年代中期起被可以水下發射的 R-21 取代。",
+ "specs": {
+  "range": {
+   "value": 600,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 13700,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11.8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 130,
+   "text": "130；含穩定翼 190",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 4000,
+   "text": "4,000（俄文條目）；另一說 1,800 以上",
+   "src": "ru"
+  },
+  "warhead_kg": {
+   "value": 1600,
+   "src": "ru"
+  },
+  "prep_time_min": {
+   "value": 60,
+   "text": "約 60（發射前才加注燃料）；浮出後 4 分鐘射出第一枚",
+   "src": "ru"
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，浮出水面後從升出的發射架射出",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節液體燃料",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-13 (missile)",
+    "俄文維基百科：Р-13"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-13 (missile)",
+    "俄文維基百科：Р-13"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-13 (missile)",
+    "俄文維基百科：Р-13"
+   ]
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-13 (missile)",
+    "俄文維基百科：Р-13"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-13 (missile)",
+    "俄文維基百科：Р-13"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "600",
+   "km",
+   "A"
+  ],
+  [
+   "實射成功",
+   "225/311",
+   "次",
+   "A"
+  ],
+  [
+   "三枚齊射",
+   "12",
+   "分鐘",
+   "ru"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "開發由柯羅列夫的第一設計局開始，後來交給馬克耶夫。1961 到 1975 年共發射 311 次，成功 225 次（72%）。",
+   "src": "A"
+  },
+  {
+   "text": "1961 年 10 月 20 日「彩虹」演習中，K-102 對新地島靶場射出一枚帶實彈頭的 R-13，是蘇聯唯一一次從潛艦發射核彈頭彈道飛彈。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-13 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-13_(missile)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-13",
+   "url": "https://ru.wikipedia.org/wiki/Р-13"
+  }
+ },
+ "aliases": [
+  "ss-n-4",
+  "sark",
+  "4k50",
+  "賽克"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "note": "四具可轉向的小燃燒室修正航向",
+    "src": "ru"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Isaev S2.713 液體火箭發動機",
+    "note": "推力 252 kN；AK-27I 氧化劑配 TG-02 燃料",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "熱核彈頭",
+    "note": "100 萬到 200 萬噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "SM-60 發射架",
+    "note": "升出帆罩上緣後發射，每艘 3 座",
+    "src": "ru"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-13 (missile)",
+    "俄文維基百科：Р-13"
+   ]
+  }
+ },
+ "variants_note": "只有一種量產型，由茲拉托烏斯特機械廠在 1959 年起生產。",
+ "combat_note": "沒有實戰使用，只有試射與訓練。",
+ "units_note": "由高爾夫級與旅館級潛艦攜帶，每艘 3 枚；艦艇見兩級的名冊。"
+}

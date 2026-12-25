@@ -1,0 +1,200 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-11fm",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-11FM 潛射彈道飛彈（飛毛腿 A 海軍型）",
+  "en": "R-11FM"
+ },
+ "year": 1959,
+ "maker": "馬克耶夫設計局",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "世界第一種從潛艦發射的彈道飛彈，由陸軍的 R-11（飛毛腿 A）改成。1955 年 9 月 16 日從 B-67 首次射出，1959 年服役。只能浮出水面發射，射程 150 公里，1960 年代由 R-13 與 R-21 取代。",
+ "specs": {
+  "range": {
+   "value": 150,
+   "src": "ru"
+  },
+  "weight_kg": {
+   "value": 5500,
+   "src": "ru"
+  },
+  "length_m": {
+   "value": 10.3,
+   "src": "ru"
+  },
+  "diameter_cm": {
+   "value": 88,
+   "src": "ru"
+  },
+  "warhead_kg": {
+   "value": 975,
+   "src": "ru"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  },
+  "basing": {
+   "value": "柴電飛彈潛艦，浮出水面後把加滿燃料的飛彈升到發射管頂端再射出",
+   "src": "ru"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "ru"
+  },
+  "stages": {
+   "value": "單節液體燃料",
+   "src": "ru"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "150",
+   "km",
+   "ru"
+  ],
+  [
+   "實射成功",
+   "59",
+   "次，共射 77 次",
+   "ru"
+  ],
+  [
+   "首次潛艦發射",
+   "1955",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "柯羅列夫主持開發，首次發射時就在艦上；1955 年起交給馬克耶夫的 SKB-385。",
+   "src": "ru"
+  },
+  {
+   "text": "1958 到 1967 年共發射 77 次，59 次成功，1967 年除役。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-11 Zemlya",
+   "url": "https://en.wikipedia.org/wiki/R-11_Zemlya"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-11ФМ",
+   "url": "https://ru.wikipedia.org/wiki/Р-11ФМ"
+  }
+ },
+ "aliases": [
+  "scud-a naval",
+  "8a61fm",
+  "d-1",
+  "r-11",
+  "飛毛腿"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "note": "燃氣舵控制方向",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節液體火箭",
+    "note": "煤油配硝酸氧化劑",
+    "src": "ru"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "核彈頭",
+    "note": "1 萬噸，不與彈體分離",
+    "src": "ru"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "D-1 發射系統",
+    "note": "升降式發射台，可抵銷艦身搖晃",
+    "src": "ru"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-11 Zemlya",
+    "俄文維基百科：Р-11ФМ"
+   ]
+  }
+ },
+ "variants_note": "陸軍型 R-11 與 R-11M 由車輛發射，海軍型只有 R-11FM 一種。 ^ru",
+ "combat_note": "沒有實戰使用，只有試射與訓練。",
+ "units_note": "由祖魯級改裝艦與早期的高爾夫級攜帶，艦艇見兩級的名冊。 ^ru"
+}

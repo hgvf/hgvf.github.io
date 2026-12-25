@@ -1,0 +1,408 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tang-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssk",
+ "icon": "ship",
+ "name": {
+  "zh": "刺尾魚級柴電潛艦",
+  "en": "Tang class"
+ },
+ "year": 1951,
+ "maker": "朴茨茅斯海軍造船廠、通用動力電船",
+ "countries": [
+  "US",
+  "TR",
+  "IT"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ]
+ },
+ "summary": "美國戰後第一種全新設計的潛艦，吸收德國 XXI 型的水下高速概念，潛深加到 213 公尺。不過核潛艦隨即登場，只造了 6 艘；兩艘移交土耳其，除役後保存成博物館。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 1585,
+   "text": "1,560 長噸",
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 2296,
+   "text": "2,260 長噸",
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 81.7,
+   "text": "81.7（268 呎）；加長後 89",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 8.2,
+   "text": "8.2（27 呎）",
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 15.5,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 18.3,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 213,
+   "text": "213（700 呎）",
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 11500,
+   "text": "11,500（水面 10 節）",
+   "src": "A"
+  },
+  "submerged_range_nm": {
+   "value": 17.5,
+   "text": "約 17.5（17.5 節航行 1 小時）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 83,
+   "text": "83（軍官 8、士兵 75）",
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "柴油機帶發電機，充電給 4 組各 126 顆的電池，再推動 2 部電動機、雙軸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "battery": {
+   "value": "4 組，每組 126 顆",
+   "src": "ru"
+  },
+  "recharge": {
+   "value": "可用通氣管在潛望鏡深度充電",
+   "src": "ru"
+  },
+  "quieting": {
+   "value": "每部柴油機裝在各自的橡膠基座上",
+   "src": "ru"
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tang-class submarine",
+    "俄文維基百科：Подводные лодки типа «Тэнг»"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tang-class submarine",
+    "俄文維基百科：Подводные лодки типа «Тэнг»"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tang-class submarine",
+    "俄文維基百科：Подводные лодки типа «Тэнг»"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tang-class submarine",
+    "俄文維基百科：Подводные лодки типа «Тэнг»"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tang-class submarine",
+    "俄文維基百科：Подводные лодки типа «Тэнг»"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "建造",
+   "6",
+   "艘",
+   "A"
+  ],
+  [
+   "潛深",
+   "213",
+   "m",
+   "A"
+  ],
+  [
+   "魚雷",
+   "26",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Tang",
+   "year": 1951,
+   "note": "原始型，81.7 公尺",
+   "src": "A"
+  },
+  {
+   "name": "Tang（加長）",
+   "year": 1957,
+   "note": "換柴油機，前 4 艘加長約 9 呎",
+   "src": "A"
+  },
+  {
+   "name": "Tang（PUFFS）",
+   "year": 1967,
+   "note": "再加長 15 呎，加裝被動測距聲納",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "用活塞把水推出魚雷管的發射方式就是從這一級開始，比壓縮空氣安靜，也不會冒出氣泡，之後的潛艦大多沿用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Tang-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Tang-class_submarine"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки типа «Тэнг»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_типа_«Тэнг»"
+  }
+ },
+ "aliases": [
+  "tang",
+  "ss-563",
+  "刺尾魚"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "GM 16-338 鬆餅式柴油機 ×4",
+    "note": "原始配置，共 4,000 匹馬力；故障多",
+    "src": "A"
+   },
+   {
+    "name": "Fairbanks Morse 38D8-1/8 柴油機 ×3",
+    "note": "1956 年起更換，共 4,800 匹馬力",
+    "src": "A"
+   },
+   {
+    "name": "主電動機 ×2",
+    "note": "共 4,700 匹馬力",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×8",
+    "note": "艦艏 6、艦艉 2",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "Mk 27 魚雷",
+    "note": "艦艉管",
+    "src": "A"
+   },
+   {
+    "id": "mk37",
+    "note": "艦艉管",
+    "src": "A"
+   },
+   {
+    "name": "Mk 45 核魚雷",
+    "note": "1967 年改裝後",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Mk 101 射控系統",
+    "src": "ru"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "AN/BPS-12 搜索雷達",
+    "src": "ru"
+   }
+  ],
+  "ew": [
+   {
+    "name": "AN/BRD-6 無線電測向機",
+    "src": "ru"
+   },
+   {
+    "name": "AN/CRL-1、CRL-3、CRL-10 雷達告警接收機",
+    "src": "ru"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN/BQS-4 主動聲納",
+    "src": "ru"
+   },
+   {
+    "name": "AN/BQR-2 被動聲納",
+    "note": "48 個水聽器",
+    "src": "ru"
+   },
+   {
+    "name": "AN/QHB-1 主動聲納",
+    "note": "最初配備",
+    "src": "ru"
+   },
+   {
+    "name": "BQG-4 PUFFS 被動測距聲納",
+    "note": "1967 年改裝的 4 艘",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有飛彈；最多帶 26 枚魚雷",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tang-class submarine",
+    "俄文維基百科：Подводные лодки типа «Тэнг»"
+   ]
+  }
+ },
+ "combat_note": "沒有查到擊沉紀錄。",
+ "ships": [
+  {
+   "name": "USS Tang",
+   "zh": "刺尾魚號",
+   "pennant": "SS-563",
+   "country": "US",
+   "builder": "朴茨茅斯海軍造船廠",
+   "laid_down": "1949-04-18",
+   "launched": "1951-06-19",
+   "commissioned": "1951-10-25",
+   "decommissioned": "1980-02-08",
+   "status": "museum",
+   "src": "A",
+   "note": "1987 年正式移交土耳其，2004 年除役後在伊茲密爾陳列"
+  },
+  {
+   "name": "USS Trigger",
+   "zh": "扳機魚號",
+   "pennant": "SS-564",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1949-02-24",
+   "launched": "1951-06-14",
+   "commissioned": "1952-03-31",
+   "decommissioned": "1973-07-02",
+   "status": "transferred",
+   "note": "1973 年移交義大利，1986 年除役",
+   "src": "A"
+  },
+  {
+   "name": "USS Wahoo",
+   "zh": "刺鮁號",
+   "pennant": "SS-565",
+   "country": "US",
+   "builder": "朴茨茅斯海軍造船廠",
+   "laid_down": "1949-10-24",
+   "launched": "1951-10-16",
+   "commissioned": "1952-05-30",
+   "decommissioned": "1980-06-27",
+   "status": "scrapped",
+   "note": "1984 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "USS Trout",
+   "zh": "鱒魚號",
+   "pennant": "SS-566",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1949-12-01",
+   "launched": "1951-08-21",
+   "commissioned": "1952-06-27",
+   "decommissioned": "1977-01-02",
+   "status": "scrapped",
+   "note": "1978 年移交伊朗後取消，2008 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "USS Gudgeon",
+   "zh": "鮈魚號",
+   "pennant": "SS-567",
+   "country": "US",
+   "builder": "朴茨茅斯海軍造船廠",
+   "laid_down": "1950-05-20",
+   "launched": "1952-06-11",
+   "commissioned": "1952-11-21",
+   "decommissioned": "1983-09-30",
+   "status": "museum",
+   "src": "A",
+   "note": "1983 年移交土耳其，2004 年除役後在伊茲米特陳列"
+  },
+  {
+   "name": "USS Harder",
+   "zh": "梭魚號",
+   "pennant": "SS-568",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1950-06-30",
+   "launched": "1951-12-03",
+   "commissioned": "1952-08-19",
+   "decommissioned": "1974-01-31",
+   "status": "scrapped",
+   "note": "1974 年移交義大利，1988 年拆解",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "suppliers": [
+  [
+   "建造",
+   "朴茨茅斯海軍造船廠",
+   "A"
+  ],
+  [
+   "建造",
+   "通用動力電船",
+   "A"
+  ]
+ ]
+}

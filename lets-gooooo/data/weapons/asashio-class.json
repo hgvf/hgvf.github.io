@@ -1,0 +1,352 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "asashio-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssk",
+ "icon": "ship",
+ "name": {
+  "zh": "朝潮級潛艦",
+  "en": "Asashio class"
+ },
+ "year": 1966,
+ "maker": "川崎重工、三菱重工",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "日本戰後第一種能出遠洋的艦隊型潛艦，共 4 艘，下一代渦潮級改成淚滴型。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 1676,
+   "text": "1,650 長噸",
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 2286,
+   "text": "2,250 噸",
+   "src": "ja"
+  },
+  "length_ship_m": {
+   "value": 88,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 8.2,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 14,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 18,
+   "src": "A"
+  },
+  "quieting": {
+   "value": "降低主電動機轉速，並加裝多種防振與防音措施",
+   "src": "ja"
+  },
+  "battery": {
+   "value": "鉛酸電池；最後一艦改用編組型玻璃纖維包覆式，後續各型沿用",
+   "src": "ja"
+  },
+  "crew": {
+   "value": 80,
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "2 部柴油機發電，推動 2 部電動機、雙軸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "submerged_range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  },
+  "recharge": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "建造",
+   "4",
+   "艘",
+   "A"
+  ],
+  [
+   "水下航速",
+   "18",
+   "節",
+   "A"
+  ],
+  [
+   "魚雷管",
+   "8",
+   "具",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從這一級起以作戰任務為主，當反潛演習靶艦的比重降低。",
+   "src": "ja"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Asashio-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Asashio-class_submarine"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：あさしお型潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/あさしお型潜水艦"
+  }
+ },
+ "aliases": [
+  "asashio",
+  "ss-562",
+  "朝潮"
+ ],
+ "equip": {
+  "cms": [
+   {
+    "name": "CG-5 魚雷射控裝置",
+    "src": "ja"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "ZPS-3 對海搜索雷達",
+    "src": "ja"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN/SQS-4 主動聲納",
+    "src": "ja"
+   },
+   {
+    "name": "JQO-3B 被動聲納",
+    "note": "艦艏上部",
+    "src": "ja"
+   },
+   {
+    "name": "JQO-4B 被動聲納",
+    "note": "帆罩前端；2 號艦起改 JQO-5",
+    "src": "ja"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ZLR-1B 電波偵測裝置",
+    "src": "ja"
+   }
+  ],
+  "engine": [
+   {
+    "name": "川崎／MAN V8V 24/30mMAL 柴油機 ×2",
+    "note": "水面各 1,800 匹馬力",
+    "src": "ja"
+   },
+   {
+    "name": "SG-3B 主發電機 ×2",
+    "note": "2 號艦起改 SG-3C",
+    "src": "ja"
+   },
+   {
+    "name": "SM-3B 推進電動機 ×2",
+    "note": "水下各 3,150 匹馬力",
+    "src": "ja"
+   }
+  ],
+  "tube": [
+   {
+    "name": "HU-601 魚雷管 ×6",
+    "note": "533 mm，艦艏，水壓發射",
+    "src": "ja"
+   },
+   {
+    "name": "HU-201 魚雷管 ×2",
+    "note": "533 mm，艦艉，魚雷自行游出",
+    "src": "ja"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "試製 54 式電動魚雷",
+    "note": "艦艏管",
+    "src": "ja"
+   },
+   {
+    "name": "72 式長魚雷",
+    "note": "2 號艦起後來改裝",
+    "src": "ja"
+   },
+   {
+    "id": "mk37",
+    "note": "艦艉管",
+    "src": "ja"
+   }
+  ],
+  "strike": {
+   "none": "沒有飛彈",
+   "src": "A"
+  },
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Asashio-class submarine",
+    "日文維基百科：あさしお型潜水艦"
+   ]
+  }
+ },
+ "variants_note": "四艘設計相同，以大潮號為基礎加長，耐壓殼內改成兩層甲板。 ^ja",
+ "combat_note": "沒有參加過實戰。",
+ "ships": [
+  {
+   "name": "JDS Asashio",
+   "zh": "朝潮號",
+   "pennant": "SS-562",
+   "country": "JP",
+   "builder": "川崎重工（神戶）",
+   "laid_down": "1964-10-15",
+   "launched": "1965-11-27",
+   "commissioned": "1966-10-13",
+   "decommissioned": "1983-03-30",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "JDS Harushio",
+   "zh": "春潮號",
+   "pennant": "SS-563",
+   "country": "JP",
+   "builder": "三菱重工（神戶）",
+   "laid_down": "1965-10-12",
+   "launched": "1967-02-25",
+   "commissioned": "1967-12-01",
+   "decommissioned": "1984-03-30",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "JDS Michishio",
+   "zh": "滿潮號",
+   "pennant": "SS-564",
+   "country": "JP",
+   "builder": "川崎重工（神戶）",
+   "laid_down": "1966-07-26",
+   "launched": "1967-12-05",
+   "commissioned": "1968-08-29",
+   "decommissioned": "1985-03-27",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "JDS Arashio",
+   "zh": "荒潮號",
+   "pennant": "SS-565",
+   "country": "JP",
+   "builder": "三菱重工（神戶）",
+   "laid_down": "1967-07-05",
+   "launched": "1968-10-24",
+   "commissioned": "1969-07-25",
+   "decommissioned": "1986-03-27",
+   "status": "decommissioned",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "suppliers": [
+  [
+   "建造",
+   "川崎重工",
+   "A"
+  ],
+  [
+   "建造",
+   "三菱重工",
+   "A"
+  ]
+ ]
+}

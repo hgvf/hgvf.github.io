@@ -1,0 +1,644 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "quebec-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssp",
+ "icon": "ship",
+ "name": {
+  "zh": "魁北克級近岸潛艦（615 型）",
+  "en": "Quebec class (Project 615)"
+ },
+ "year": 1952,
+ "maker": "蘇聯列寧格勒船廠",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "最早量產的絕氣推進潛艦，用液態氧讓柴油機在水下繼續運轉。液氧會不斷蒸發又容易起火，官兵叫它「打火機」；1957 年連失兩艘，原訂 100 艘只造了 30 艘。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 460,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 540,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 56,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 5.1,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 18,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 16,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 100,
+   "src": "ru"
+  },
+  "range_nm": {
+   "value": 3150,
+   "text": "3,150（A615 型）；615 型 1,700",
+   "src": "de"
+  },
+  "endurance_days": {
+   "value": 14,
+   "note": "液氧蒸發，最多撐 14 天",
+   "src": "A"
+  },
+  "crew": {
+   "value": 30,
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電加絕氣推進",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "水面用 2 部一般柴油機；水下用第 3 部閉循環柴油機，把廢氣中的二氧化碳除去後混入液態氧再燃燒",
+   "src": "A"
+  },
+  "aip": {
+   "value": "閉循環柴油機（液態氧）",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 30,
+   "src": "A"
+  },
+  "submerged_range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "quieting": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "battery": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "recharge": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "建造",
+   "30",
+   "艘",
+   "A"
+  ],
+  [
+   "水下航速",
+   "16",
+   "節",
+   "A"
+  ],
+  [
+   "自持力",
+   "14",
+   "天",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "615",
+   "year": 1953,
+   "note": "首艦 M-254",
+   "src": "ru"
+  },
+  {
+   "name": "A615",
+   "year": 1955,
+   "note": "量產型 29 艘，液氧槽由兩個改成一個",
+   "src": "ru"
+  }
+ ],
+ "usage": [
+  {
+   "text": "近岸防禦，以波羅的海與黑海為主。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1956-08",
+   "conflict": "M-259 艙內爆炸",
+   "who": "蘇聯海軍",
+   "result": "柴油機艙氣體爆炸，4 人喪生，拖回喀琅施塔得",
+   "src": "ru"
+  },
+  {
+   "date": "1957-09",
+   "conflict": "M-256 失火沉沒",
+   "who": "蘇聯海軍",
+   "result": "在塔林外海因氧氣系統起火爆炸後沉沒，35 人罹難",
+   "src": "A"
+  },
+  {
+   "date": "1957",
+   "conflict": "M-351 沉沒",
+   "who": "蘇聯海軍",
+   "result": "在黑海下沉，無人罹難",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Quebec-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Quebec-class_submarine"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 615",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_615"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt A615",
+   "url": "https://de.wikipedia.org/wiki/Projekt_A615"
+  }
+ },
+ "aliases": [
+  "quebec",
+  "615",
+  "a615",
+  "魁北克"
+ ],
+ "equip": {
+  "radar_sfc": [
+   {
+    "name": "「旗」雷達",
+    "src": "de"
+   }
+  ],
+  "ew": [
+   {
+    "name": "「鉚釘」電波偵測裝置",
+    "src": "de"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Tamir-5L 主動聲納",
+    "src": "ru"
+   },
+   {
+    "name": "鳳凰被動聲納",
+    "src": "de"
+   }
+  ],
+  "engine": [
+   {
+    "name": "M50P 柴油機 ×2",
+    "note": "各 700 匹馬力",
+    "src": "ru"
+   },
+   {
+    "name": "32D 閉循環柴油機 ×1",
+    "note": "900 匹馬力，用液態氧",
+    "src": "ru"
+   },
+   {
+    "name": "PG-106 電動機 ×1",
+    "src": "ru"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "note": "艦艏，沒有備用魚雷",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "533 mm 魚雷",
+    "note": "4 枚",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有飛彈",
+   "src": "A"
+  },
+  "gun": [
+   {
+    "name": "25 mm 雙聯裝防空砲",
+    "note": "早期幾艘，裝在帆罩前端",
+    "src": "A"
+   }
+  ],
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Quebec-class submarine",
+    "俄文維基百科：Подводные лодки проекта 615",
+    "德文維基百科：Projekt A615"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "M-254",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1950-03",
+   "launched": "1950-08",
+   "status": "decommissioned",
+   "note": "原型艦（615 型）",
+   "src": "ru"
+  },
+  {
+   "name": "M-255",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1953-09-08",
+   "launched": "1954-09-16",
+   "commissioned": "1955-12-10",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-256",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1953-09-23",
+   "launched": "1954-09-15",
+   "commissioned": "1955-12-21",
+   "status": "lost",
+   "note": "1957 年 9 月 26 日在塔林外海起火爆炸後沉沒，35 人罹難",
+   "src": "ru"
+  },
+  {
+   "name": "M-257",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1953-11-10",
+   "launched": "1954-09-30",
+   "commissioned": "1955-12-10",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-258",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1953-11-18",
+   "launched": "1954-11-04",
+   "commissioned": "1955-12-21",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-259",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-01-12",
+   "launched": "1954-11-05",
+   "commissioned": "1955-12-13",
+   "status": "decommissioned",
+   "note": "1956 年 8 月柴油機艙爆炸，4 人喪生",
+   "src": "ru"
+  },
+  {
+   "name": "M-260",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-02-14",
+   "launched": "1955-05-21",
+   "commissioned": "1956-07-31",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-261",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-02-23",
+   "launched": "1955-05-21",
+   "commissioned": "1956-07-31",
+   "status": "museum",
+   "note": "在俄羅斯克拉斯諾達爾展示",
+   "src": "ru"
+  },
+  {
+   "name": "M-262",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-03-20",
+   "launched": "1955-07-12",
+   "commissioned": "1956-07-31",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-263",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-04-08",
+   "launched": "1955-08-02",
+   "commissioned": "1956-11-02",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-264",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-06-04",
+   "launched": "1955-09-14",
+   "commissioned": "1956-10-03",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-265",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-07-15",
+   "launched": "1955-09-09",
+   "commissioned": "1956-09-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-266",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-08-30",
+   "launched": "1955-10-30",
+   "commissioned": "1956-09-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-267",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-10-15",
+   "launched": "1956-01-14",
+   "commissioned": "1956-09-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-268",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-11-20",
+   "launched": "1956-04-16",
+   "commissioned": "1956-12-26",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-269",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1954-11-30",
+   "launched": "1956-03-17",
+   "commissioned": "1957-08-27",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-295",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-01-10",
+   "launched": "1956-04-03",
+   "commissioned": "1957-08-16",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-296",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-02-01",
+   "launched": "1956-04-04",
+   "commissioned": "1958-12-23",
+   "status": "museum",
+   "note": "以 M-305 的編號在烏克蘭敖德薩展示",
+   "src": "ru"
+  },
+  {
+   "name": "M-297",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-08-05",
+   "launched": "1956-07-29",
+   "commissioned": "1957-08-29",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-298",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-08-02",
+   "launched": "1956-06-30",
+   "commissioned": "1957-08-31",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-299",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-09-19",
+   "launched": "1956-10-04",
+   "commissioned": "1957-11-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-300",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-09-27",
+   "launched": "1956-10-12",
+   "commissioned": "1957-11-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-301",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1956-01-07",
+   "launched": "1957-02-23",
+   "commissioned": "1958-12-27",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-321",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1955-12-24",
+   "launched": "1957-02-23",
+   "commissioned": "1958-12-23",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-351",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1954-03-24",
+   "launched": "1955-07-04",
+   "commissioned": "1956-08-03",
+   "status": "lost",
+   "note": "在黑海沉沒，無人罹難",
+   "src": "ru"
+  },
+  {
+   "name": "M-352",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1954-04-10",
+   "launched": "1955-10-07",
+   "commissioned": "1956-09-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-353",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1955-05-15",
+   "launched": "1956-04-26",
+   "commissioned": "1956-09-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-354",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1955-06-23",
+   "launched": "1956-06-05",
+   "commissioned": "1956-11-25",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-355",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1955-07-08",
+   "launched": "1957-04-17",
+   "commissioned": "1957-08-01",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-356",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1956-04-05",
+   "launched": "1957-04-27",
+   "commissioned": "1957-08-20",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "M-361",
+   "country": "SU",
+   "builder": "海軍部造船廠（列寧格勒）",
+   "laid_down": "1955-05",
+   "launched": "1957-03",
+   "commissioned": "1962-08",
+   "status": "decommissioned",
+   "note": "完工時改成 637 型試驗艦",
+   "src": "ru"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

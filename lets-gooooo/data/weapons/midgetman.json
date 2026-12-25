@@ -1,0 +1,232 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "midgetman",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "侏儒小型洲際彈道飛彈",
+  "en": "MGM-134A Midgetman"
+ },
+ "maker": "Martin Marietta",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "冷戰末期為了躲過蘇聯第一擊而設計的公路機動小型洲際飛彈，只帶一顆彈頭，發射車能用犁把自己埋進土裡抗核爆。1991 年試射成功，隔年因冷戰結束取消。",
+ "specs": {
+  "range": {
+   "value": 11000,
+   "text": "約 11,000（7,000 哩）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "weight_kg": {
+   "value": 13600,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 14,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 117,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 90,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "basing": {
+   "value": "公路機動發射車，平時留在基地，危機時才散開",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "11,000",
+   "km",
+   "A"
+  ],
+  [
+   "CEP",
+   "90",
+   "m",
+   "A"
+  ],
+  [
+   "重量",
+   "13.6",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "XMGM-134A",
+   "year": 1989,
+   "note": "首次試射，偏離航向後在太平洋上空自毀",
+   "src": "A"
+  },
+  {
+   "name": "XMGM-134A",
+   "year": 1991,
+   "note": "4 月 18 日首次試射成功",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "靠機動求生：收到敵方來襲警報後開走，對方得用大量彈頭覆蓋整片區域才打得到。",
+   "src": "A"
+  },
+  {
+   "text": "發射時先用高壓氣體把飛彈推出發射筒，離開後才點火。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MGM-134 Midgetman",
+   "url": "https://en.wikipedia.org/wiki/MGM-134_Midgetman"
+  }
+ },
+ "aliases": [
+  "mgm-134",
+  "sicbm",
+  "侏儒"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性加 GPS 導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "note": "石墨纖維纏繞外殼，冷發射後才點火",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W87-1 熱核彈頭",
+    "note": "47.5 萬噸，Mk 21 重返載具",
+    "src": "A"
+   },
+   {
+    "name": "W61 鑽地核彈頭",
+    "note": "34 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-134 Midgetman",
+    "俄文維基百科：MGM-134 Midgetman"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "強化機動發射車",
+    "note": "8 輪驅動，附犁可挖土固定，抗輻射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國空軍",
+    "note": "只有原型，未部署",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "未部署（1989 年首次試射）",
+  "src": "A"
+ },
+ "combat_note": "沒有服役，1992 年 1 月取消。",
+ "suppliers": [
+  [
+   "系統工程",
+   "TRW",
+   "A"
+  ],
+  [
+   "參與開發",
+   "Thiokol、Hercules、Aerojet、Boeing、奇異、洛克威爾、Logicon",
+   "A"
+  ]
+ ],
+ "units_note": "計畫取消，沒有部署過單位。"
+}
