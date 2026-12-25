@@ -391,9 +391,47 @@
    "type": "維基",
    "title": "Wikipedia：R-77",
    "url": "https://en.wikipedia.org/wiki/R-77"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-21",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-21"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "RP-21 截擊雷達",
+    "note": "MiG-21PF 起",
+    "src": "WRU"
+   },
+   {
+    "name": "SRD-5 測距雷達",
+    "note": "早期型",
+    "src": "WRU"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASP-5N 光學瞄準具",
+    "src": "WRU"
+   },
+   {
+    "name": "ASP-PF-21 光學瞄準具",
+    "src": "WRU"
+   },
+   {
+    "name": "SIV-52 紅外線瞄準具",
+    "src": "WRU"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Sirena-3M 雷達警告接收機",
+    "note": "早期為 Sirena-2",
+    "src": "WRU"
+   }
+  ],
   "gun": [
    {
     "name": "GSh-23L 23 mm 機砲",
@@ -445,6 +483,20 @@
     "name": "R-25-300 後燃渦噴發動機",
     "note": "×1",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-802V VHF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "src": "WRU"
+   },
+   {
+    "name": "SRZO-2 敵我識別器",
+    "src": "WRU"
    }
   ]
  }

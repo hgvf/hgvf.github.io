@@ -294,6 +294,11 @@
    "type": "新聞",
    "title": "The War Zone：基輔遭遇最複雜的一次齊射",
    "url": "https://www.twz.com/dozens-of-interceptors-fired-as-kyiv-faced-most-complex-barrage-yet"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-31",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-31"
   }
  },
  "equip": {
@@ -307,6 +312,22 @@
    {
     "name": "8TK 紅外線搜索追蹤系統",
     "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SPO-15SL 雷達警告接收機",
+    "src": "WRU"
+   },
+   {
+    "name": "電磁干擾系統",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "紅外線干擾彈投放系統",
+    "src": "WRU"
    }
   ],
   "gun": [
@@ -350,10 +371,27 @@
    "none": "沒有，專責攔截",
    "src": "A"
   },
+  "pod": [
+   {
+    "name": "翼下副油箱",
+    "src": "A"
+   }
+  ],
   "engine": [
    {
     "name": "D-30F6 後燃渦扇發動機",
     "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "APD-518 機隊數位資料鏈",
+    "note": "4 機相距 200 km",
+    "src": "A"
+   },
+   {
+    "name": "RK-RLDN 地面引導資料鏈",
     "src": "A"
    }
   ]

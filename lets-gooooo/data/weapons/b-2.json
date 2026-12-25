@@ -291,9 +291,41 @@
    "type": "新聞",
    "title": "The War Zone：午夜之錘行動已知細節",
    "url": "https://www.twz.com/air/b-2-strikes-on-iran-what-we-know-about-operation-midnight-hammer"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "APQ-181 合成孔徑雷達",
+    "src": "DSAPQ"
+   }
+  ],
+  "ew": [
+   {
+    "name": "APR-50 雷達分析與警告系統",
+    "src": "DSAPR"
+   }
+  ],
   "gun": {
    "none": "沒有",
    "src": "A"
@@ -355,6 +387,28 @@
     "name": "F118-GE-100 渦扇發動機",
     "note": "×4",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-211 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-215 VHF／UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-234 衛星通信",
+    "src": "DSARC"
+   },
+   {
+    "name": "Link 16 資料鏈",
+    "src": "A"
+   },
+   {
+    "name": "APX-108 敵我識別應答器",
+    "src": "DSAPX"
    }
   ]
  }

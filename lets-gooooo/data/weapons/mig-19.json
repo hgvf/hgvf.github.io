@@ -313,14 +313,55 @@
    "type": "維基",
    "title": "Wikipedia：1960 U-2 incident",
    "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-19",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-19"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "RP-1 Izumrud 截擊雷達",
+    "note": "MiG-19P",
+    "src": "A"
+   },
+   {
+    "name": "RP-2U Izumrud-2 截擊雷達",
+    "note": "MiG-19PM",
+    "src": "WRU"
+   },
+   {
+    "name": "SRD-3M 測距雷達",
+    "note": "MiG-19S",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASP-5N-V3 光學瞄準具",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Sirena-2 雷達警告接收機",
+    "src": "A"
+   }
+  ],
   "gun": [
    {
     "name": "NR-30 30 mm 機砲",
     "note": "×3",
     "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "name": "RS-2US 波束導引飛彈",
+    "note": "MiG-19PM ×4",
+    "src": "WRU"
    }
   ],
   "strike": {
@@ -346,6 +387,21 @@
     "name": "RD-9B 後燃渦噴發動機",
     "note": "×2",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "RSIU-4 VHF 無線電",
+    "src": "A"
+   },
+   {
+    "name": "SRO-1 敵我識別器",
+    "src": "A"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "note": "MiG-19PML",
+    "src": "WRU"
    }
   ]
  }

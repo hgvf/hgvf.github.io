@@ -263,9 +263,43 @@
    "type": "維基",
    "title": "Wikipedia：1986 United States bombing of Libya",
    "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "APQ-160 攻擊與測繪雷達",
+    "src": "DSAPQ"
+   },
+   {
+    "name": "APQ-146 地形追隨雷達",
+    "src": "A"
+   },
+   {
+    "name": "APN-218 都卜勒雷達",
+    "src": "A"
+   }
+  ],
   "mission": [
    {
     "name": "ALQ-99E 干擾系統",
@@ -278,6 +312,12 @@
     "name": "ALQ-99E 干擾系統",
     "note": "全套約 6,000 磅",
     "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-40 干擾絲投放器",
+    "src": "DSALE"
    }
   ],
   "aam": {
@@ -293,6 +333,16 @@
     "name": "TF30-P-9 後燃渦扇發動機",
     "note": "×2，早期為 P-3",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-112 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-64 敵我識別器",
+    "src": "DSAPX"
    }
   ]
  }

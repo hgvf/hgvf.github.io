@@ -289,14 +289,52 @@
    "type": "新聞",
    "title": "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
    "url": "https://www.twz.com/russian-submarine-landing-ship-struck-in-attack-on-sevastopol"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Су-24",
+   "url": "https://ru.wikipedia.org/wiki/Су-24"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "Orion-A 前視雷達",
+    "src": "WRU"
+   },
+   {
+    "name": "Relief 地形追隨雷達",
+    "src": "WRU"
+   }
+  ],
   "sensor": [
    {
     "name": "SVP-24 瞄準系統",
     "note": "部分俄軍機",
     "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SPO-15 雷達警告接收機",
+    "note": "早期為 SPO-10",
+    "src": "WRU"
+   },
+   {
+    "name": "Siren 干擾機",
+    "note": "後改 Geran／Gardenia",
+    "src": "WRU"
+   },
+   {
+    "name": "Mak-UL 飛彈發射偵測器",
+    "note": "Su-24M",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "APP-50 干擾絲與熱焰彈投放器",
+    "src": "WRU"
    }
   ],
   "gun": [
@@ -346,11 +384,37 @@
     "src": "A"
    }
   ],
+  "pod": [
+   {
+    "name": "PTB-3000 副油箱",
+    "note": "翼下 ×2",
+    "src": "WRU"
+   },
+   {
+    "name": "PTB-2000 副油箱",
+    "note": "機腹",
+    "src": "WRU"
+   }
+  ],
   "engine": [
    {
     "name": "AL-21F-3A 後燃渦噴發動機",
     "note": "×2",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-832M 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "R-847 HF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "SRZO-2M 敵我識別器",
+    "src": "WRU"
    }
   ]
  }

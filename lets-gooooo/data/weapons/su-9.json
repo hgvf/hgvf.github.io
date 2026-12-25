@@ -300,9 +300,24 @@
    "type": "維基",
    "title": "Wikipedia：1960 U-2 incident",
    "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Су-9",
+   "url": "https://ru.wikipedia.org/wiki/Су-9"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "TsD-30 截擊雷達",
+    "src": "WRU"
+   }
+  ],
+  "sensor": {
+   "none": "沒有另外的光電裝置，靠雷達瞄準",
+   "src": "WRU"
+  },
   "gun": {
    "none": "沒有",
    "src": "A"
@@ -334,6 +349,16 @@
     "name": "AL-7F-1-100 後燃渦噴發動機",
     "note": "×1",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "VHF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "src": "WRU"
    }
   ]
  }

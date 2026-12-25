@@ -288,6 +288,26 @@
    "type": "維基",
    "title": "Wikipedia：1986 United States bombing of Libya",
    "url": "https://en.wikipedia.org/wiki/1986_United_States_bombing_of_Libya"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
  },
  "equip": {
@@ -301,6 +321,36 @@
    {
     "name": "AVQ-7 抬頭顯示器",
     "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALQ-100／126 欺騙式干擾機",
+    "note": "海軍型",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-119／131 干擾莢艙",
+    "note": "空軍型",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALR-45 雷達警告接收機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALR-46／69 雷達警告接收機",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-29 與 ALE-39 干擾絲與熱焰彈投放器",
+    "src": "DSALE"
+   },
+   {
+    "name": "ALE-40 干擾絲投放器",
+    "src": "DSALE"
    }
   ],
   "gun": [
@@ -359,6 +409,24 @@
     "name": "TF41-A-2 渦扇發動機",
     "note": "×1",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-51 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-159 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-54 VHF／FM 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-64 敵我識別器",
+    "src": "DSAPX"
    }
   ]
  }

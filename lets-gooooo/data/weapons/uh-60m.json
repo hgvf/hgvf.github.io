@@ -311,6 +311,26 @@
    "type": "維基",
    "title": "Wikipedia：Sikorsky UH-60 Black Hawk",
    "url": "https://en.wikipedia.org/wiki/Sikorsky_UH-60_Black_Hawk"
+  },
+  "DSAAR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AAA to AN/ADW 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-aa2ad.html"
+  },
+  "DSAVQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/AT to AN/AV 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-at2av.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
   }
  },
  "aliases": [
@@ -321,6 +341,30 @@
  "count": 5000,
  "count_src": "WP",
  "equip": {
+  "ew": [
+   {
+    "name": "AAR-57 飛彈來襲警告系統",
+    "note": "MH-60K",
+    "src": "DSAAR"
+   },
+   {
+    "name": "AVR-2 雷射警告器",
+    "note": "MH-60K",
+    "src": "DSAVQ"
+   },
+   {
+    "name": "ALQ-211 整合射頻反制系統",
+    "note": "MH-60K",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALQ-144 紅外線干擾器",
+    "note": "MH-60、HH-60 型",
+    "src": "DSALQ"
+   }
+  ],
   "mg": [
    {
     "name": "M240 7.62 mm 機槍",
@@ -355,6 +399,20 @@
     "name": "T700-GE-701D 渦軸發動機",
     "note": "×2，各約 2,000 shp",
     "src": "WP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-201 SINCGARS 跳頻無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-220 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-210 UHF／VHF 無線電",
+    "src": "DSARC"
    }
   ]
  }

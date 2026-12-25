@@ -287,9 +287,20 @@
    "type": "雜誌",
    "title": "Air & Space Forces Magazine：El Dorado Canyon",
    "url": "https://www.airandspaceforces.com/article/0399canyon/"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "APS-133 X 波段多功能雷達",
+    "src": "DSAPR"
+   }
+  ],
   "mission": [
    {
     "name": "硬管加油系統",
@@ -297,6 +308,13 @@
    },
    {
     "name": "軟管浮錨加油系統",
+    "src": "A"
+   }
+  ],
+  "pod": [
+   {
+    "name": "翼下軟管加油莢艙",
+    "note": "最後 20 架",
     "src": "A"
    }
   ],

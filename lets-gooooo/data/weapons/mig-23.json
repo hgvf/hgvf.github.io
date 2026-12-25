@@ -360,6 +360,11 @@
    "type": "維基",
    "title": "Wikipedia：Operation Mole Cricket 19",
    "url": "https://en.wikipedia.org/wiki/Operation_Mole_Cricket_19"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-23",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-23"
   }
  },
  "variants_note": "年份未查到的型號：MiG-23M（首款能發射 R-23 的主力型）。",
@@ -368,6 +373,34 @@
    {
     "name": "Sapfir-23 雷達",
     "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "TP-23 紅外線搜索儀",
+    "src": "WRU"
+   },
+   {
+    "name": "ASP-17ML 抬頭瞄準具",
+    "note": "MiG-23ML，早期為 ASP-PF",
+    "src": "WRU"
+   }
+  ],
+  "ew": [
+   {
+    "name": "雷達警告系統",
+    "src": "WRU"
+   },
+   {
+    "name": "Reper-N 主動干擾機",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "BVP-50-60 干擾絲與熱焰彈投放器",
+    "note": "後期型",
+    "src": "WRU"
    }
   ],
   "gun": [
@@ -391,11 +424,32 @@
     "src": "A"
    }
   ],
+  "pod": [
+   {
+    "name": "副油箱",
+    "note": "1–3 具",
+    "src": "WRU"
+   },
+   {
+    "name": "Delta-NG 飛彈導引莢艙",
+    "src": "WRU"
+   }
+  ],
   "engine": [
    {
     "name": "R-35-300 後燃渦噴發動機",
     "note": "×1",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-832M／R-862 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "Lazur 地面引導資料鏈",
+    "src": "WRU"
    }
   ]
  }

@@ -248,9 +248,31 @@
    "type": "維基",
    "title": "Wikipedia：Soviet submarine B-59",
    "url": "https://en.wikipedia.org/wiki/Soviet_submarine_B-59"
+  },
+  "DSAPN": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apn.html"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSALE": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALA to AN/ALN 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ala2aln.html"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "APN-195 機鼻雷達",
+    "note": "SH-3D",
+    "src": "DSAPN"
+   }
+  ],
   "sensor": {
    "none": "沒有",
    "src": "A"
@@ -267,6 +289,28 @@
    {
     "name": "ASQ-81 磁異探測器",
     "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ALR-54 雷達警告接收機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALR-66 電子支援系統",
+    "note": "SH-3H",
+    "src": "DSALQ"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "ALE-37 干擾絲投放器",
+    "note": "SH-3H",
+    "src": "DSALE"
+   },
+   {
+    "name": "ALQ-157 紅外線干擾系統",
+    "src": "DSALQ"
    }
   ],
   "strike": {

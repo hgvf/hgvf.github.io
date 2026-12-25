@@ -264,6 +264,31 @@
    "type": "維基",
    "title": "Wikipedia：AN/APS-20",
    "url": "https://en.wikipedia.org/wiki/AN/APS-20"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSAPR": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APR to AN/APS 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apr2aps.html"
+  },
+  "DSAPA": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APA to AN/APD 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apa2apd.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "DSAPX": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
   }
  },
  "variants_note": "SP-2H 是 P-2H 的反潛升級型；日本另有川崎 P-2J",
@@ -307,6 +332,20 @@
     "src": "FNP"
    }
   ],
+  "ew": [
+   {
+    "name": "ALR-3 與 ALR-8 電子反制接收機",
+    "src": "DSALQ"
+   },
+   {
+    "name": "APR-9／13 雷達截收接收機",
+    "src": "DSAPR"
+   },
+   {
+    "name": "APA-69 測向機",
+    "src": "DSAPA"
+   }
+  ],
   "strike": {
    "none": "沒有",
    "src": "FNP"
@@ -343,6 +382,25 @@
     "name": "J34-WE-34 渦噴發動機",
     "note": "×2",
     "src": "FNP"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-52 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-38 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-552 VHF／UHF 無線電",
+    "note": "P-2J",
+    "src": "DSARC"
+   },
+   {
+    "name": "APX-6 敵我識別器",
+    "src": "DSAPX"
    }
   ]
  }

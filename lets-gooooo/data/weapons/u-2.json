@@ -310,9 +310,25 @@
    "type": "維基",
    "title": "Wikipedia：1960 U-2 incident",
    "url": "https://en.wikipedia.org/wiki/1960_U-2_incident"
+  },
+  "DSALQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ALQ to AN/ALY 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-alq2aly.html"
+  },
+  "DSARC": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "ASARS-2 側視雷達",
+    "src": "A"
+   }
+  ],
   "sensor": [
    {
     "name": "SYERS-2C 光電偵察相機",
@@ -326,10 +342,34 @@
     "src": "A"
    }
   ],
+  "ew": [
+   {
+    "name": "ALQ-221 防禦反制系統",
+    "src": "DSALQ"
+   },
+   {
+    "name": "ALQ-110 訊號蒐集系統",
+    "src": "DSALQ"
+   }
+  ],
   "engine": [
    {
     "name": "F118-101 渦扇發動機",
     "note": "×1，早期為 J57、J75",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-34 UHF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "ARC-217 HF 無線電",
+    "src": "DSARC"
+   },
+   {
+    "name": "視距與超視距資料鏈",
     "src": "A"
    }
   ]

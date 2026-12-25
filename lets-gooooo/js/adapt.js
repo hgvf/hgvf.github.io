@@ -48,9 +48,16 @@ function slots(r, spec, map, sk) {
       items: st === 'has' ? v.map(x => map[x.id] ? [x.id, map[x.id].name.zh, x.note || '', sk(x.src)] : [null, x.name || x.id, x.note || '', sk(x.src)]) : [] };
   });
 }
-/** Each link is written once, on the carrier; the part's page (搭載平台、發射器、整合於) is filled in from here. */
+/** Each link is written once, on either side; the other side's page is filled in from here. */
 function link(D, map, spec) {
   const back = {};
+  // a part that names its carrier under 搭載平台: add it to the slot of the carrier where that kind of part belongs
+  for (const r of Object.values(map)) for (const [id, , note, src] of D.E[r.id].eq.find(s => s.key === 'platform')?.items || []) {
+    const c = id && map[id], eq = c && D.E[id].eq; if (!c || eq.some(s => s.items.some(x => x[0] === r.id))) continue;
+    const key = (spec.equip_home[r.category] || []).find(k => spec.categories[c.category].equip.includes(k)); if (!key) continue;
+    const f = spec.equip[key], item = [r.id, r.name.zh, note, src], s = eq.find(x => x.key === key);
+    if (s) { s.items.push(item); s.none = ''; s.unk = null; } else eq.push({ key, label: f.label, group: f.group, icon: f.icon, none: '', src: '', unk: null, items: [item] });
+  }
   for (const r of Object.values(map)) for (const s of D.E[r.id].eq) if (s.key !== 'platform') for (const [id, , note, src] of s.items) if (id && !(back[id] ??= []).some(x => x[0] === r.id)) back[id].push([r.id, note, src]);
   for (const r of Object.values(map)) {
     const e = D.E[r.id], own = new Set(e.eq.flatMap(s => s.items.map(x => x[0]))), kindOf = id => map[id].kind, firing = id => ['launcher', 'tube'].includes(map[id].category);

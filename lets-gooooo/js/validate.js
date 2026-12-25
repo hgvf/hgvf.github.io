@@ -117,6 +117,8 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
     if (!ID.test(v?.id || '')) errors.push(`${p}.id 要是資料庫裡的 id`);
     else { checkSrc(v.src, p); if (known && !known.has(v.id)) warnings.push(`${p}：「${v.id}」還不在資料庫，頁面會先略過這個連結`); }
   });
+  const legacy = ['mounted_on', 'fired_by', 'loadout'].filter(k => r[k]?.length);
+  if (legacy.length) warnings.push(`${legacy.join('、')} 是舊寫法，請改寫進 equip 的對應欄位`);
   if (r.equip != null && !isObj(r.equip)) errors.push('equip 要是物件');
   const equip = isObj(r.equip) ? r.equip : {};
   for (const k in equip) {

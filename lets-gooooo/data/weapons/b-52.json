@@ -266,9 +266,25 @@
    "type": "維基",
    "title": "Wikipedia：Battle of Khasham",
    "url": "https://en.wikipedia.org/wiki/Battle_of_Khasham"
+  },
+  "DSAPQ": {
+   "type": "Designation-Systems",
+   "title": "Designation-Systems：AN/APQ 裝備清單",
+   "url": "https://www.designation-systems.net/usmilav/jetds/an-apq.html"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "APQ-166 轟炸導航雷達",
+    "src": "DSAPQ"
+   },
+   {
+    "name": "APQ-188 相位陣列雷達",
+    "note": "換裝中",
+    "src": "A"
+   }
+  ],
   "sensor": [
    {
     "name": "ASQ-151 光電觀視系統",
@@ -355,6 +371,12 @@
    {
     "name": "TF33-P-3/103 渦扇發動機",
     "note": "×8",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "ARC-210 超視距軟體無線電",
     "src": "A"
    }
   ]

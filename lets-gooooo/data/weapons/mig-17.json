@@ -358,9 +358,32 @@
    "type": "維基",
    "title": "Wikipedia：Jet fighter generations",
    "url": "https://en.wikipedia.org/wiki/Jet_fighter_generations"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：МиГ-17",
+   "url": "https://ru.wikipedia.org/wiki/МиГ-17"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "RP-1 Izumrud 截擊雷達",
+    "note": "MiG-17PF",
+    "src": "WRU"
+   },
+   {
+    "name": "SRD-3 測距雷達",
+    "note": "日間型",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "ASP-4N 光學瞄準具",
+    "src": "A"
+   }
+  ],
   "ew": {
    "none": "沒有",
    "src": "A"
@@ -403,10 +426,27 @@
     "src": "A"
    }
   ],
+  "pod": [
+   {
+    "name": "400 公升副油箱",
+    "note": "×2",
+    "src": "WRU"
+   }
+  ],
   "engine": [
    {
     "name": "VK-1F 後燃渦噴發動機",
     "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "RSIU-3 VHF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "SRO-1 敵我識別器",
     "src": "A"
    }
   ]

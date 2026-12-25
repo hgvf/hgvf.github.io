@@ -322,9 +322,53 @@
    "type": "維基",
    "title": "Wikipedia：Operation Spiderweb",
    "url": "https://en.wikipedia.org/wiki/Operation_Spiderweb"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Ту-95",
+   "url": "https://ru.wikipedia.org/wiki/Ту-95"
   }
  },
  "equip": {
+  "radar": [
+   {
+    "name": "Rubin 轟炸雷達",
+    "note": "Tu-95M",
+    "src": "WRU"
+   },
+   {
+    "name": "Obzor 雷達",
+    "note": "Tu-95MS",
+    "src": "WRU"
+   },
+   {
+    "name": "PRS-1 尾砲瞄準雷達",
+    "src": "WRU"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OPB-5 光學轟炸瞄準具",
+    "note": "後改 OPB-112",
+    "src": "WRU"
+   }
+  ],
+  "ew": [
+   {
+    "name": "SPO-2 Sirena-2 雷達警告接收機",
+    "src": "WRU"
+   },
+   {
+    "name": "SPS-1／SPS-2 干擾機",
+    "src": "WRU"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "干擾絲自動投放器",
+    "src": "WRU"
+   }
+  ],
   "gun": [
    {
     "name": "GSh-23 23 mm 尾砲",
@@ -356,11 +400,37 @@
     "src": "A"
    }
   ],
+  "bomb": [
+   {
+    "name": "炸彈",
+    "note": "正常 6 噸，最多 12 噸",
+    "src": "WRU"
+   }
+  ],
+  "pod": {
+   "none": "沒有，武器放在彈艙與翼下",
+   "src": "WRU"
+  },
   "engine": [
    {
     "name": "NK-12 渦槳發動機",
     "note": "×4，反轉螺旋槳",
     "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "R-832M VHF 無線電",
+    "note": "Tu-95MS ×2",
+    "src": "WRU"
+   },
+   {
+    "name": "R-857G HF 無線電",
+    "src": "WRU"
+   },
+   {
+    "name": "SRZO-2M 敵我識別器",
+    "src": "WRU"
    }
   ]
  }
