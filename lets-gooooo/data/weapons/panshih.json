@@ -1,0 +1,288 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "panshih",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "replenishment",
+ "icon": "ship",
+ "name": {
+  "zh": "磐石號油彈補給艦",
+  "en": "Panshih-class fast combat support ship"
+ },
+ "year": 2015,
+ "maker": "台灣國際造船",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "navy"
+  ]
+ },
+ "summary": "中華民國海軍的快速戰鬥支援艦，2015 年成軍。除了補給油料與彈藥，艦上還有手術室、三間普通病房與一間隔離病房。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 21193,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 196,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 25,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 8.53,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 22,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 8000,
+   "src": "A"
+  },
+  "crew": {
+   "value": 165,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "LM2500 燃氣渦輪",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "21,193",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "22",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "為海軍編隊補充油料、彈藥與物資，可同時替兩艘艦加油。",
+   "src": "A"
+  },
+  {
+   "text": "也執行軍事運輸、海上救援與人道救援。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Panshih-class fast combat support ship",
+   "url": "https://en.wikipedia.org/wiki/Panshih-class_fast_combat_support_ship"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：磐石油彈補給艦",
+   "url": "https://zh.wikipedia.org/wiki/磐石油彈補給艦"
+  }
+ },
+ "aliases": [
+  "Pan Shih",
+  "AOE-532",
+  "磐石軍艦"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "id": "lm2500",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "海檞樹防空飛彈",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "bofors-40mm",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60／MH-60 海鷹直升機",
+    "src": "A"
+   },
+   {
+    "name": "契努克直升機",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "防空飛彈發射架",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目列出的武裝裡沒有大口徑艦砲",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Panshih-class fast combat support ship",
+    "中文維基百科：磐石油彈補給艦"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Pan Shih",
+   "pennant": "AOE-532",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "launched": "2013-11-05",
+   "commissioned": "2015-03-31",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

@@ -1,0 +1,320 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hida-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "飛驒級巡視船",
+  "en": "Hida-class patrol vessel"
+ },
+ "year": 2006,
+ "maker": "三菱重工（長崎）",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "coast"
+  ]
+ },
+ "summary": "日本海上保安廳為對付北韓武裝間諜船設計的高速巡視船，噴水推進，航速超過 30 節，裝 40 mm 機砲。",
+ "specs": {
+  "crew": {
+   "value": 30,
+   "src": "ja"
+  },
+  "draft_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "length_ship_m": {
+   "value": 95,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 12.6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "柴油機 ×4",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "30",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "高速追上可疑船隻，在對方射程外用 40 mm 機砲制止。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Hida-class patrol vessel",
+   "url": "https://en.wikipedia.org/wiki/Hida-class_patrol_vessel"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ひだ型巡視船",
+   "url": "https://ja.wikipedia.org/wiki/ひだ型巡視船"
+  }
+ },
+ "aliases": [
+  "Hida",
+  "飛驒號",
+  "赤石號",
+  "紀伊號",
+  "PL51"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "bofors-40mm",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "海火神 20 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "gun": {
+   "none": "條目列出的武裝裡沒有大口徑艦砲",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  },
+  "aircraft": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hida-class patrol vessel",
+    "日文維基百科：ひだ型巡視船"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Hida",
+   "pennant": "PL51",
+   "country": "JP",
+   "builder": "三菱重工長崎造船所",
+   "commissioned": "2006-04-18",
+   "status": "active",
+   "homeport": "新潟",
+   "src": "A"
+  },
+  {
+   "name": "Akaishi",
+   "pennant": "PL52",
+   "country": "JP",
+   "builder": "石川島播磨重工",
+   "commissioned": "2006-04-18",
+   "status": "active",
+   "homeport": "鹿兒島",
+   "src": "A"
+  },
+  {
+   "name": "Kiso",
+   "pennant": "PL53",
+   "country": "JP",
+   "builder": "石川島播磨重工",
+   "commissioned": "2008-03-11",
+   "status": "active",
+   "homeport": "境港",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

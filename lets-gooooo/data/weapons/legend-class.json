@@ -1,0 +1,442 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "legend-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "傳奇級巡邏艦",
+  "en": "Legend-class cutter"
+ },
+ "year": 2008,
+ "maker": "英格爾斯造船",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "coast"
+  ]
+ },
+ "summary": "美國海岸防衛隊最大、最新的主力巡邏艦，大小接近巡防艦，可連續出海 60～90 天，已完成 10 艘。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 4674,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 127.4,
+   "src": "de"
+  },
+  "beam_m": {
+   "value": 16.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 6.86,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 28,
+   "text": "超過 28",
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 12000,
+   "src": "A"
+  },
+  "crew": {
+   "value": 113,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "燃氣渦輪、柴油機 ×2、LM2500 燃氣渦輪 ×1",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 10,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "4,674",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "28",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "負責遠洋緝毒、漁業執法、搜救與海上反恐，也能編入海軍艦隊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Legend-class cutter",
+   "url": "https://en.wikipedia.org/wiki/Legend-class_cutter"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Legend-Klasse (2008)",
+   "url": "https://de.wikipedia.org/wiki/Legend-Klasse_(2008)"
+  }
+ },
+ "aliases": [
+  "NSC",
+  "National Security Cutter",
+  "WMSL-750",
+  "Bertholf",
+  "國家安全巡防艦"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "id": "lm2500",
+    "src": "A"
+   },
+   {
+    "name": "柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "AN/SPS-75（TRS-3D）三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "AN/SPQ-9B 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "Mk 46 或 Mk 20 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "AN/SPS-79 對海搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "Furuno X／S 波段導航雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Sea Commander 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "bofors57",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "AS365／AS565 海豚與黑豹直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Legend-class cutter",
+    "德文維基百科：Legend-Klasse (2008)",
+    "法文維基百科：Classe Legend",
+    "日文維基百科：バーソルフ級カッター",
+    "中文維基百科：传奇级巡逻舰"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Bertholf",
+   "zh": "巴索夫號",
+   "pennant": "WMSL-750",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2006-09-29",
+   "commissioned": "2008-08-04",
+   "status": "active",
+   "homeport": "加州阿拉米達",
+   "src": "A"
+  },
+  {
+   "name": "Waesche",
+   "zh": "韋舍號",
+   "pennant": "WMSL-751",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2008-07-12",
+   "commissioned": "2010-05-07",
+   "status": "active",
+   "homeport": "加州阿拉米達",
+   "src": "A"
+  },
+  {
+   "name": "Stratton",
+   "zh": "斯特拉頓號",
+   "pennant": "WMSL-752",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2010-07-23",
+   "commissioned": "2012-03-31",
+   "status": "active",
+   "homeport": "加州阿拉米達",
+   "src": "A"
+  },
+  {
+   "name": "Hamilton",
+   "zh": "漢密爾頓號",
+   "pennant": "WMSL-753",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2013-08-10",
+   "commissioned": "2014-12-06",
+   "status": "active",
+   "homeport": "南卡查爾斯頓",
+   "src": "A"
+  },
+  {
+   "name": "James",
+   "zh": "詹姆斯號",
+   "pennant": "WMSL-754",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2014-05-03",
+   "commissioned": "2015-08-08",
+   "status": "active",
+   "homeport": "南卡查爾斯頓",
+   "src": "A"
+  },
+  {
+   "name": "Munro",
+   "zh": "門羅號",
+   "pennant": "WMSL-755",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2015-09-12",
+   "commissioned": "2017-04-01",
+   "status": "active",
+   "homeport": "加州阿拉米達",
+   "src": "A"
+  },
+  {
+   "name": "Kimball",
+   "zh": "金博爾號",
+   "pennant": "WMSL-756",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2016-12-17",
+   "commissioned": "2019-08-24",
+   "status": "active",
+   "homeport": "夏威夷檀香山",
+   "src": "A"
+  },
+  {
+   "name": "Midgett",
+   "zh": "米吉特號",
+   "pennant": "WMSL-757",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2017-11-22",
+   "commissioned": "2019-08-24",
+   "status": "active",
+   "homeport": "夏威夷檀香山",
+   "src": "A"
+  },
+  {
+   "name": "Stone",
+   "zh": "斯通號",
+   "pennant": "WMSL-758",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "launched": "2019-10-04",
+   "commissioned": "2021-03-19",
+   "status": "active",
+   "homeport": "南卡查爾斯頓",
+   "src": "A"
+  },
+  {
+   "name": "Calhoun",
+   "zh": "卡爾霍恩號",
+   "pennant": "WMSL-759",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "laid_down": "2019",
+   "launched": "2022-04-03",
+   "commissioned": "2024-04-20",
+   "status": "active",
+   "homeport": "南卡查爾斯頓",
+   "src": "A"
+  },
+  {
+   "name": "Friedman",
+   "zh": "弗里德曼號",
+   "pennant": "WMSL-760",
+   "country": "US",
+   "builder": "英格爾斯造船",
+   "status": "cancelled",
+   "homeport": "南卡查爾斯頓",
+   "src": "A"
+  },
+  {
+   "name": "Unnamed",
+   "pennant": "WMSL--761",
+   "country": "US",
+   "status": "ordered",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

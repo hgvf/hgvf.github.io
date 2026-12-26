@@ -1,0 +1,381 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "heritage-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "遺產級巡邏艦",
+  "en": "Heritage-class cutter"
+ },
+ "year": null,
+ "maker": "東方造船（巴拿馬城）、奧斯塔美國（莫比爾）",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "coast"
+  ]
+ },
+ "summary": "美國海岸防衛隊的新型遠洋巡邏艦，接替名人級與信賴級。東方造船的進度延誤，部分艦已取消，後續改由奧斯塔建造。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 4572,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 109.7,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 16.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 5.18,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 22.5,
+   "src": "de"
+  },
+  "range_nm": {
+   "value": 10200,
+   "text": "10,200（14 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 60,
+   "src": "A"
+  },
+  "crew": {
+   "value": 126,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Fairbanks Morse 16V28/33D 柴油機 ×2；2 軸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 9,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "4,572",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "22.5",
+   "節",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "預定執行緝毒、漁業執法、搜救與北極巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Heritage-class cutter",
+   "url": "https://en.wikipedia.org/wiki/Heritage-class_cutter"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Heritage-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Heritage-Klasse"
+  }
+ },
+ "aliases": [
+  "OPC",
+  "Offshore Patrol Cutter",
+  "WMSM-915",
+  "Argus"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "Fairbanks Morse 16V28/33D 柴油機",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "AN/SPS-77（Sea Giraffe AMB）搜索雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Nulka 主動誘餌",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "bofors57",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "Mk 38 25 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "Mk 50／54 輕型魚雷",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "AS365／AS565 海豚與黑豹直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  },
+  "radar_fc": [
+   {
+    "name": "Mk 20 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heritage-class cutter",
+    "德文維基百科：Heritage-Klasse",
+    "中文維基百科：傳承級巡邏艦"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "建造中",
+  "src": "A"
+ },
+ "ships": [
+  {
+   "name": "Argus",
+   "zh": "阿爾戈斯號",
+   "pennant": "WMSM-915",
+   "country": "US",
+   "builder": "東方造船（佛羅里達）",
+   "laid_down": "2020-04-28",
+   "launched": "2023-10-27",
+   "status": "building",
+   "homeport": "加州聖佩德羅",
+   "src": "A"
+  },
+  {
+   "name": "Chase",
+   "zh": "蔡斯號",
+   "pennant": "WMSM-916",
+   "country": "US",
+   "builder": "東方造船（佛羅里達）",
+   "laid_down": "2021-05-17",
+   "status": "building",
+   "homeport": "加州聖佩德羅",
+   "src": "A"
+  },
+  {
+   "name": "Pickering",
+   "zh": "皮克林號",
+   "pennant": "WMSM-919",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "laid_down": "2025-12-08",
+   "status": "building",
+   "homeport": "羅德島州新港",
+   "src": "A"
+  },
+  {
+   "name": "Icarus",
+   "zh": "伊卡洛斯號",
+   "pennant": "WMSM-920",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "building",
+   "homeport": "羅德島州新港",
+   "src": "A"
+  },
+  {
+   "name": "Ingham",
+   "zh": "英厄姆號",
+   "pennant": "WMSM-917",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "building",
+   "homeport": "阿拉斯加科迪亞克",
+   "src": "A"
+  },
+  {
+   "name": "Rush",
+   "zh": "拉什號",
+   "pennant": "WMSM-918",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "cancelled",
+   "homeport": "阿拉斯加科迪亞克",
+   "src": "A"
+  },
+  {
+   "name": "Active",
+   "zh": "積極號",
+   "pennant": "WMSM-921",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "planned",
+   "homeport": "羅德島州新港",
+   "src": "A"
+  },
+  {
+   "name": "Diligence",
+   "zh": "迪利金斯號",
+   "pennant": "WMSM-922",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "planned",
+   "homeport": "羅德島州新港",
+   "src": "A"
+  },
+  {
+   "name": "Alert",
+   "zh": "阿勒特號",
+   "pennant": "WMSM-923",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "Vigilant",
+   "zh": "維吉蘭特號",
+   "pennant": "WMSM-924",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "planned",
+   "src": "A"
+  },
+  {
+   "name": "Reliance",
+   "zh": "里萊恩斯號",
+   "pennant": "WMSM-925",
+   "country": "US",
+   "builder": "奧斯塔造船",
+   "status": "planned",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

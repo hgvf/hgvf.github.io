@@ -1,0 +1,328 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "koster-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "mine",
+ "icon": "ship",
+ "name": {
+  "zh": "科斯特級反水雷艦",
+  "en": "Koster-class mine countermeasures vessel"
+ },
+ "year": 1986,
+ "maker": "考庫姆（卡爾斯克魯納）",
+ "countries": [
+  "SE"
+ ],
+ "branches": {
+  "SE": [
+   "navy"
+  ]
+ },
+ "summary": "瑞典把五艘蘭索特級掃雷艦升級而成，換上新的反水雷系統、聲納與導航雷達，並加裝 Link 16 資料鏈。",
+ "specs": {
+  "draft_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "displacement_full_t": {
+   "value": 350,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 47.5,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 9.6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 15,
+   "src": "A"
+  },
+  "crew": {
+   "value": 28,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 5,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "endurance_days": {
+   "value": 14,
+   "src": "B"
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "propulsion": {
+   "value": "Scania DSI 14 柴油機 ×4，驅動兩具 Voith-Schneider 推進器",
+   "src": "B"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "350",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "15",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在波羅的海搜尋並清除水雷。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Koster-class mine countermeasures vessel",
+   "url": "https://en.wikipedia.org/wiki/Koster-class_mine_countermeasures_vessel"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "瑞典文維基百科：Koster-klass",
+   "url": "https://sv.wikipedia.org/wiki/Koster-klass"
+  }
+ },
+ "aliases": [
+  "Koster",
+  "Landsort",
+  "蘭索特級"
+ ],
+ "equip": {
+  "ciws": [
+   {
+    "id": "bofors-40mm",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "水雷",
+    "src": "A"
+   },
+   {
+    "name": "深水炸彈",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "gun": {
+   "none": "條目列出的武裝裡沒有大口徑艦砲",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Koster-class mine countermeasures vessel",
+    "瑞典文維基百科：Koster-klass"
+   ]
+  },
+  "engine": [
+   {
+    "name": "Scania DSI 14 柴油機",
+    "note": "×4",
+    "src": "B"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "Koster",
+   "pennant": "M73",
+   "country": "SE",
+   "launched": "1986-08-15",
+   "commissioned": "1986-11-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Kullen",
+   "pennant": "M74",
+   "country": "SE",
+   "launched": "1986-08-15",
+   "commissioned": "1986-11-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Vinga",
+   "pennant": "M75",
+   "country": "SE",
+   "launched": "1987-08-14",
+   "commissioned": "1987-11-27",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Ven",
+   "pennant": "M76",
+   "country": "SE",
+   "launched": "1988-08-18",
+   "commissioned": "1988-12-12",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Ulvön",
+   "pennant": "M77",
+   "country": "SE",
+   "launched": "1992-03-04",
+   "commissioned": "1992-10-09",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

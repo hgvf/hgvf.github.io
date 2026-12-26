@@ -1,0 +1,335 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ivan-papanin-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "伊萬·帕帕寧級破冰巡邏艦（23550 型）",
+  "en": "Project 23550 patrol ship"
+ },
+ "year": 2025,
+ "maker": "海軍部造船廠（聖彼得堡）、維堡造船廠",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "coast"
+  ]
+ },
+ "summary": "俄羅斯的武裝破冰巡邏艦，能一邊破冰一邊作戰，艦尾可放貨櫃式巡弋飛彈。海軍與邊防軍各訂兩艘。",
+ "signature": [
+  {
+   "name": "帶飛彈的破冰船",
+   "text": "船身能破 1.7 公尺厚的冰，同時裝 76 mm 艦砲，艦尾可放貨櫃式巡弋飛彈。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "displacement_full_t": {
+   "value": 8500,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 6800,
+   "src": "B"
+  },
+  "length_ship_m": {
+   "value": 114,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 18,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 18,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 10000,
+   "text": "10,000（10 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 60,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "柴電推進：Kolomna 28-9DG 柴油發電機 ×4；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 4690,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": 70,
+   "src": "B"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "8,500",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "18",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在北極航道與俄羅斯專屬經濟區巡邏、破冰與護航。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2026",
+   "conflict": "俄烏戰爭",
+   "who": "維堡造船廠內的一艘同級艦",
+   "result": "據報在烏克蘭攻擊造船廠時受損，可能是邊防軍的普爾加號。",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Project 23550 patrol ship",
+   "url": "https://en.wikipedia.org/wiki/Project_23550_patrol_ship"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Универсальные патрульные корабли проекта 23550",
+   "url": "https://ru.wikipedia.org/wiki/Универсальные_патрульные_корабли_проекта_23550"
+  }
+ },
+ "aliases": [
+  "23550 型",
+  "Arktika",
+  "北極型",
+  "Ermak",
+  "Purga"
+ ],
+ "equip": {
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "×8，貨櫃式，只有海軍型",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "×2，只有邊防軍型",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2～4",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Kolomna 28-9DG 柴油發電機",
+    "src": "A",
+    "note": "×4"
+   }
+  ],
+  "gun": [
+   {
+    "id": "ak-176",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Project 23550 patrol ship",
+    "俄文維基百科：Универсальные патрульные корабли проекта 23550"
+   ]
+  },
+  "aircraft": [
+   {
+    "name": "卡-27 或卡-226 直升機",
+    "note": "×1，設有機庫",
+    "src": "B"
+   },
+   {
+    "name": "無人機",
+    "src": "B"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "Ivan Papanin",
+   "country": "RU",
+   "builder": "海軍部造船廠",
+   "laid_down": "2017-04-19",
+   "launched": "2019-10-25",
+   "commissioned": "2025-09-05",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Nikolay Zubov",
+   "country": "RU",
+   "builder": "海軍部造船廠",
+   "laid_down": "2019-11-27",
+   "launched": "2024-12-25",
+   "status": "building",
+   "src": "B",
+   "note": "已下水，舾裝中"
+  },
+  {
+   "name": "Purga",
+   "country": "RU",
+   "builder": "維堡造船廠",
+   "laid_down": "2020-07-25",
+   "launched": "2022-10-07",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "Dzerzhinsky",
+   "country": "RU",
+   "builder": "維堡造船廠",
+   "laid_down": "2023-12-22",
+   "status": "building",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}
