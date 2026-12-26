@@ -1,0 +1,445 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "talwar-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "塔爾瓦級巡防艦（11356 型）",
+  "en": "Talwar-class frigate"
+ },
+ "year": 2003,
+ "maker": "波羅的海船廠、揚塔爾船廠、果阿造船廠",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "俄羅斯替印度建造的匿蹤巡防艦，由克里瓦克 III 級改良。後三艘起改裝布拉莫斯飛彈，第三批四艘由俄、印各造兩艘。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 4035,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3850,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 124.8,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 15.2,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.2,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 32,
+   "src": "de"
+  },
+  "range_nm": {
+   "value": 4215,
+   "text": "4,215（14 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 30,
+   "src": "A"
+  },
+  "crew": {
+   "value": 180,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "COGAG 全燃氣渦輪：DS-71 燃氣渦輪 ×2、DT-59 燃氣渦輪 ×2",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 22180,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 8,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Talwar-class frigate",
+    "德文維基百科：Talwar-Klasse",
+    "法文維基百科：Classe Talwar",
+    "義大利文維基百科：Classe Talwar",
+    "日文維基百科：タルワー級フリゲート",
+    "韓文維基百科：탈와르급 구축함",
+    "俄文維基百科：Фрегаты типа «Тальвар»",
+    "中文維基百科：塔爾瓦級巡防艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Talwar-class frigate",
+    "德文維基百科：Talwar-Klasse",
+    "法文維基百科：Classe Talwar",
+    "義大利文維基百科：Classe Talwar",
+    "日文維基百科：タルワー級フリゲート",
+    "韓文維基百科：탈와르급 구축함",
+    "俄文維基百科：Фрегаты типа «Тальвар»",
+    "中文維基百科：塔爾瓦級巡防艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Talwar-class frigate",
+    "德文維基百科：Talwar-Klasse",
+    "法文維基百科：Classe Talwar",
+    "義大利文維基百科：Classe Talwar",
+    "日文維基百科：タルワー級フリゲート",
+    "韓文維基百科：탈와르급 구축함",
+    "俄文維基百科：Фрегаты типа «Тальвар»",
+    "中文維基百科：塔爾瓦級巡防艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "4,035",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "32",
+   "節",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "印度西部艦隊的主力護衛艦，負責防空、反艦與反潛。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Talwar-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Talwar-class_frigate"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Talwar-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Talwar-Klasse"
+  }
+ },
+ "aliases": [
+  "11356 型",
+  "Talwar",
+  "特里舒爾級"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "A-190 100 mm 艦砲",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kalibr",
+    "note": "前三艘",
+    "src": "A"
+   },
+   {
+    "id": "brahmos",
+    "note": "後續艦",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "施基利防空飛彈（Shtil-1）",
+    "src": "A"
+   },
+   {
+    "name": "針式短程防空飛彈",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "卡什坦彈砲合一近迫系統",
+    "src": "A"
+   },
+   {
+    "id": "ak630",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "RBU-6000 反潛火箭發射器",
+    "src": "A"
+   },
+   {
+    "name": "533 mm 雙聯裝魚雷發射管",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "DS-71 燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "DT-59 燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Trebovaniye-M 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Garpun-B（3Ts-25E）對海搜索雷達",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "MR-212/201-1 導航雷達",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "Ladoga-ME-11356 導航雷達",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Kelvin Hughes Nucleus-2 6000A 搜索雷達",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "Fregat M2EM 三維雷達",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "5P-10E Puma 射控雷達",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "3R14N-11356 射控系統",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "MR-90 Orekh 射控雷達",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "BEL HUMSA 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "BEL HUMSA-NG 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "TK-25E-5 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "DRDO Shakti 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "PK-10 干擾彈發射器",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "KT-216 誘餌發射器",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "ka-27",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "dhruv",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   },
+   {
+    "name": "防空飛彈發射架",
+    "src": "A"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "Talwar",
+   "zh": "塔爾瓦號",
+   "pennant": "F40",
+   "country": "IN",
+   "builder": "波羅的海造船廠",
+   "laid_down": "1999-03-10",
+   "launched": "2000-05-12",
+   "commissioned": "2003-06-18",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Trishul",
+   "zh": "三叉戟號",
+   "pennant": "F43",
+   "country": "IN",
+   "builder": "波羅的海造船廠",
+   "laid_down": "1999-09-24",
+   "launched": "2000-11-24",
+   "commissioned": "2003-06-25",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tabar",
+   "zh": "塔巴爾號",
+   "pennant": "F44",
+   "country": "IN",
+   "builder": "波羅的海造船廠",
+   "laid_down": "2000-05-26",
+   "launched": "2001-05-25",
+   "commissioned": "2004-04-19",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Teg",
+   "zh": "特格號",
+   "pennant": "F45",
+   "country": "IN",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2007-07",
+   "launched": "2009-11-27",
+   "commissioned": "2012-04-27",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tarkash",
+   "zh": "塔爾卡什號",
+   "pennant": "F50",
+   "country": "IN",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2007-11",
+   "launched": "2010-06-23",
+   "commissioned": "2012-11-09",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Trikand",
+   "zh": "特里坎德號",
+   "pennant": "F51",
+   "country": "IN",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2008-06-11",
+   "launched": "2011-05-25",
+   "commissioned": "2013-06-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tushil",
+   "zh": "圖希爾號",
+   "pennant": "F70",
+   "country": "IN",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2013-07-13",
+   "launched": "2021-10-28",
+   "commissioned": "2024-12-09",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tamal",
+   "zh": "塔馬爾號",
+   "pennant": "F71",
+   "country": "IN",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2013-11-15",
+   "launched": "2022-02-24",
+   "commissioned": "2025-07-01",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Triput",
+   "country": "IN",
+   "builder": "果阿造船廠",
+   "laid_down": "2021-01-29",
+   "launched": "2024-07-23",
+   "commissioned": "2026-10",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tavasya",
+   "country": "IN",
+   "builder": "果阿造船廠",
+   "laid_down": "2021-06-18",
+   "launched": "2025-03-22",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

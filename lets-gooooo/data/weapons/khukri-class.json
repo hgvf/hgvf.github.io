@@ -1,0 +1,338 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "khukri-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "corvette",
+ "icon": "ship",
+ "name": {
+  "zh": "庫克里級護衛艦（25 型）",
+  "en": "Khukri-class corvette"
+ },
+ "year": 1989,
+ "maker": "馬扎岡船塢、加登里奇造船",
+ "countries": [
+  "IN",
+  "VN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ]
+ },
+ "summary": "印度第一種自行設計的飛彈護衛艦，1989–1991 年服役四艘，裝白蟻反艦飛彈。其中一艘在 2023 年贈送越南。",
+ "specs": {
+  "length_ship_m": {
+   "value": 91.1,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 10.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 24,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 4000,
+   "text": "4,000（16 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 112,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "SEMT Pielstick/Kirloskar PA6V 柴油機 ×2；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 14400,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "24",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在印度近海執行反艦與巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Khukri-class corvette",
+   "url": "https://en.wikipedia.org/wiki/Khukri-class_corvette"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Khukri",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Khukri"
+  }
+ },
+ "aliases": [
+  "P-25",
+  "Project 25",
+  "Khukri"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "SEMT Pielstick/Kirloskar PA6V 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "MR-352 Pozitiv（Cross Dome）對空搜索雷達",
+    "note": "MR-352 (NATO",
+    "src": "A"
+   },
+   {
+    "name": "Garpun-B（Plank Shave）對海搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "MR-123（Bass Tilt）射控雷達",
+    "note": "MR-123 (NATO",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "BEL 導航雷達",
+    "note": "MR-123 (NATO",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "BEL Ajanta P 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "PK-16 干擾彈發射器",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "NPOL 魚雷誘餌",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "p-15-termit",
+    "note": "4 座",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "人攜式防空飛彈",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "ak-176",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "alouette-iii",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "dhruv",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Khukri-class corvette",
+    "法文維基百科：Classe Khukri",
+    "日文維基百科：ククリ級コルベット"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Khukri",
+   "pennant": "P49",
+   "country": "IN",
+   "builder": "馬扎岡船塢",
+   "laid_down": "1985-09-27",
+   "launched": "1986-12-03",
+   "commissioned": "1989-08-23",
+   "decommissioned": "2021-12-23",
+   "status": "museum",
+   "src": "A"
+  },
+  {
+   "name": "Kuthar",
+   "pennant": "P46",
+   "country": "IN",
+   "builder": "馬扎岡船塢",
+   "laid_down": "1986-09-13",
+   "launched": "1989-04-15",
+   "commissioned": "1990-06-07",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Kirpan",
+   "pennant": "P44",
+   "country": "IN",
+   "builder": "加登里奇造船（加爾各答）",
+   "laid_down": "1985-11-15",
+   "launched": "1988-08-16",
+   "commissioned": "1991-01-12",
+   "decommissioned": "2023-07-22",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Khanjar",
+   "pennant": "P47",
+   "country": "IN",
+   "builder": "加登里奇造船（加爾各答）",
+   "laid_down": "1985-11-15",
+   "launched": "1988-08-16",
+   "commissioned": "1991-10-22",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Ship 26",
+   "pennant": "26",
+   "country": "IN",
+   "builder": "加登里奇造船（加爾各答）",
+   "laid_down": "1985-11-15",
+   "launched": "1988-08-16",
+   "commissioned": "2023-07-22",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

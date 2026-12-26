@@ -1,0 +1,350 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "brahmaputra-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "布拉馬普特拉級巡防艦（16A 型）",
+  "en": "Brahmaputra-class frigate"
+ },
+ "year": 2000,
+ "maker": "加登里奇造船（加爾各答）",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "戈達瓦里級的改良型，換上印度國產雷達與烏蘭反艦飛彈，2000–2005 年服役三艘。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 3850,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3600,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 126.4,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 14.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.5,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 4500,
+   "text": "4,500（12 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 300,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "BHEL Bhopal 蒸汽渦輪 ×2；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 30000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  },
+  "vls_cells": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,850",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "擔任艦隊護衛，搭載兩架直升機反潛。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Brahmaputra-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Brahmaputra-class_frigate"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Brahmaputra",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Brahmaputra"
+  }
+ },
+ "aliases": [
+  "P-16A",
+  "Project 16A",
+  "Brahmaputra"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "BHEL Bhopal 蒸汽渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "BEL RAWS-03 對空對海搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "BEL RAWL-02 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Decca Bridgemaster 導航雷達",
+    "src": "A"
+   },
+   {
+    "name": "BEL Rashmi 導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "BEL Aparna 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "Elta EL/M-2221 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "BEL Shikari 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "BEL HUMSA 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "Thales Sintra 拖曳陣列聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "BEL Ajanta Mk.2C 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "BEL Ellora 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "BEL 雷達警告接收機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Super Barricade 誘餌發射器",
+    "src": "A"
+   },
+   {
+    "name": "Graseby G738 魚雷誘餌",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "kh-35",
+    "note": "16 座四聯裝",
+    "src": "A"
+   },
+   {
+    "id": "p-15-termit",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "barak-1",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "垂直發射系統",
+    "note": "×24",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "ILAS-3／B515 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "A244/S 輕型魚雷",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "sh-3",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "alouette-iii",
+    "src": "A"
+   }
+  ],
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brahmaputra-class frigate",
+    "法文維基百科：Classe Brahmaputra",
+    "日文維基百科：ブラマプトラ級フリゲート",
+    "俄文維基百科：Фрегаты типа «Брахмапутра»"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Brahmaputra",
+   "pennant": "F31",
+   "country": "IN",
+   "builder": "加登里奇造船（加爾各答）",
+   "laid_down": "1989",
+   "launched": "1994-01-26",
+   "commissioned": "2000-04-14",
+   "status": "reserve",
+   "src": "A"
+  },
+  {
+   "name": "Betwa",
+   "pennant": "F39",
+   "country": "IN",
+   "builder": "加登里奇造船（加爾各答）",
+   "laid_down": "1994-08-22",
+   "launched": "1998-02-26",
+   "commissioned": "2004-07-07",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Beas",
+   "pennant": "F37",
+   "country": "IN",
+   "builder": "加登里奇造船（加爾各答）",
+   "laid_down": "1998-02-26",
+   "launched": "2000-11-28",
+   "commissioned": "2005-07-11",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

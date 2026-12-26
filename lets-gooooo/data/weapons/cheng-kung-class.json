@@ -1,0 +1,414 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "cheng-kung-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "成功級巡防艦",
+  "en": "Cheng Kung-class frigate"
+ },
+ "year": 1993,
+ "maker": "台灣國際造船",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "navy"
+  ]
+ },
+ "summary": "台灣依派里級授權建造的飛彈巡防艦，1990 年代在高雄完成八艘，另接收兩艘美國退役艦。與原型最大的不同是能裝雄風二型與雄風三型反艦飛彈。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 4267,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3150,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 138.7,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 13.7,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 5.49,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 29,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 5000,
+   "text": "5,000（18 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 235,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "LM2500 燃氣渦輪 ×2",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 41000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 8,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "4,267",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "29",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "基隆級來台之前是艦隊區域防空主力，現在負責台海巡弋、反潛與反艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Cheng Kung-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Cheng_Kung-class_frigate"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Cheng Kung",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Cheng_Kung"
+  }
+ },
+ "aliases": [
+  "成功級",
+  "Cheng Kung",
+  "光華一號",
+  "PFG-1101"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "mk75",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 92 射控系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN/SQS-56 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "A"
+   },
+   {
+    "name": "SLQ-25 Nixie 拖曳魚雷誘餌",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 13 單臂發射架",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm1",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "mk46",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "bofors-40mm",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "hf-2",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "id": "hf3",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60／MH-60 海鷹直升機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cheng Kung-class frigate",
+    "法文維基百科：Classe Cheng Kung",
+    "日文維基百科：成功級フリゲート",
+    "中文維基百科：成功級巡防艦"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Cheng Kung",
+   "zh": "成功號",
+   "pennant": "1101",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1990-01-07",
+   "launched": "1991-10-05",
+   "commissioned": "1993-05-07",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Cheng Ho",
+   "zh": "鄭和號",
+   "pennant": "1103",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1991-12-21",
+   "launched": "1992-10-15",
+   "commissioned": "1994-03-28",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Chi Kuang",
+   "zh": "繼光號",
+   "pennant": "1105",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1991-10-04",
+   "launched": "1993-09-27",
+   "commissioned": "1995-03-04",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Yueh Fei",
+   "zh": "岳飛號",
+   "pennant": "1106",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1992-09-05",
+   "launched": "1994-08-26",
+   "commissioned": "1996-02-07",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tzu I",
+   "zh": "子儀號",
+   "pennant": "1107",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1994-08-07",
+   "launched": "1995-07-13",
+   "commissioned": "1997-01-09",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Pan Chao",
+   "zh": "班超號",
+   "pennant": "1108",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1995-07-25",
+   "launched": "1996-07-04",
+   "commissioned": "1997-12-16",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Chang Chien",
+   "zh": "張騫號",
+   "pennant": "1109",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "1995-12-04",
+   "launched": "1997-05-14",
+   "commissioned": "1998-12-01",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tian Dan",
+   "zh": "田單號",
+   "pennant": "1110",
+   "country": "TW",
+   "builder": "台灣國際造船",
+   "laid_down": "2001-02-21",
+   "launched": "2002-10-15",
+   "commissioned": "2004-03-11",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Ming-chuan",
+   "zh": "銘傳號",
+   "pennant": "1112",
+   "country": "TW",
+   "commissioned": "2018-11-08",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Feng Jia",
+   "zh": "逢甲號",
+   "pennant": "1115",
+   "country": "TW",
+   "commissioned": "2018-11-08",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

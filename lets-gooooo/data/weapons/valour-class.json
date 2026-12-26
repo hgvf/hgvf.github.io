@@ -1,0 +1,380 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "valour-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "勇氣級巡防艦（MEKO A-200SAN）",
+  "en": "Valour-class frigate"
+ },
+ "year": 2006,
+ "maker": "布洛姆福斯、霍瓦特",
+ "countries": [
+  "ZA"
+ ],
+ "branches": {
+  "ZA": [
+   "navy"
+  ]
+ },
+ "summary": "南非海軍的 MEKO A-200 匿蹤巡防艦，採用兩軸螺旋槳加水噴射推進，防空使用南非自製的長矛飛彈。",
+ "signature": [
+  {
+   "name": "兩軸螺旋槳加噴水推進",
+   "text": "CODAG-WARP 推進：平時用兩軸螺旋槳，衝刺時再由燃氣渦輪驅動艦艉中央的噴水推進器。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "vls_cells": {
+   "value": 32,
+   "text": "32（實裝 16 枚飛彈）",
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 3700,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 121,
+   "src": "de"
+  },
+  "beam_m": {
+   "value": 16.3,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 5.95,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 8000,
+   "text": "8,000（16 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 28,
+   "src": "A"
+  },
+  "crew": {
+   "value": 152,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "CODAG 柴燃並用：MTU 16V TB93 柴油機 ×2、LM2500 燃氣渦輪 ×1；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 26820,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,700",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "30",
+   "節",
+   "A"
+  ],
+  [
+   "垂直發射管",
+   "32",
+   "管",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在莫三比克海峽執行反海盜與漁業巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Valour-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Valour-class_frigate"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Valour-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Valour-Klasse"
+  }
+ },
+ "aliases": [
+  "Valour",
+  "Amatola",
+  "MEKO A-200"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MTU 16V TB93 柴油機",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "lm2500",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Thales MRR-3D NG 三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Reutech RTS 光電指揮儀",
+    "src": "A"
+   },
+   {
+    "name": "Reutech 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Thales UMS 4132 Kingklip 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "MDS 3060 水雷迴避聲納",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Saab Grintek Avitronics SME 干擾機",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Saab Grintek Avitronics MRL 誘餌發射器",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "長矛防空飛彈（Umkhonto）",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "垂直發射系統",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "35 mm 近迫砲",
+    "note": "×1、雙聯裝",
+    "src": "A"
+   },
+   {
+    "id": "oerlikon-20mm",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "324 mm 三聯裝魚雷發射管",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "輕型通用直升機",
+    "src": "A"
+   },
+   {
+    "name": "艦載無人機",
+    "src": "A"
+   },
+   {
+    "name": "大羚羊直升機（Oryx）",
+    "src": "A"
+   }
+  ],
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Valour-class frigate",
+    "德文維基百科：Valour-Klasse",
+    "法文維基百科：Classe Valour",
+    "義大利文維基百科：Classe Valour",
+    "日文維基百科：ヴァラー級フリゲート",
+    "中文維基百科：勇敢级巡防舰"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Amatola",
+   "zh": "阿瑪托拉號",
+   "pennant": "F145",
+   "country": "ZA",
+   "builder": "布洛姆福斯（漢堡）",
+   "laid_down": "2001-08-02",
+   "launched": "2002-06-06",
+   "commissioned": "2006-02-16",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Isandlwana",
+   "zh": "伊珊德瓦訥號",
+   "pennant": "F146",
+   "country": "ZA",
+   "builder": "霍瓦特（基爾）",
+   "laid_down": "2001-10-26",
+   "launched": "2002-12-05",
+   "commissioned": "2006-07-20",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Spioenkop",
+   "zh": "史彭卡號",
+   "pennant": "F147",
+   "country": "ZA",
+   "builder": "布洛姆福斯（漢堡）",
+   "laid_down": "2002-02-28",
+   "launched": "2003-08-02",
+   "commissioned": "2007-02-17",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Mendi",
+   "zh": "曼迪號",
+   "pennant": "F148",
+   "country": "ZA",
+   "builder": "霍瓦特（基爾）",
+   "laid_down": "2002-06-28",
+   "launched": "2003-10",
+   "commissioned": "2007-03-20",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

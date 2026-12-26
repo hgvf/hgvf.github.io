@@ -1,0 +1,410 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "istanbul-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "伊斯坦堡級巡防艦",
+  "en": "Istanbul-class frigate"
+ },
+ "year": 2024,
+ "maker": "伊斯坦堡海軍造船廠、STM",
+ "countries": [
+  "TR",
+  "ID"
+ ],
+ "branches": {
+  "TR": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ]
+ },
+ "summary": "土耳其 MILGEM 計畫的巡防艦，由阿達級放大，多數雷達、電戰、飛彈與垂直發射系統都是國產，首艦 2024 年 1 月服役。",
+ "specs": {
+  "vls_cells": {
+   "value": 16,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 3100,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 113.2,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 14.4,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.05,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 14,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 5700,
+   "text": "5,700（14 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 123,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "CODAG 柴燃並用：LM2500 燃氣渦輪 ×1、MTU 柴油機 ×2",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "de"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,100",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "14",
+   "節",
+   "A"
+  ],
+  [
+   "垂直發射管",
+   "16",
+   "管",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "取代老舊的亞武茲級，負責防空、反艦與反潛。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Istanbul-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Istanbul-class_frigate"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Istanbul-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Istanbul-Klasse"
+  }
+ },
+ "aliases": [
+  "TF-100",
+  "İstif",
+  "MILGEM II",
+  "Istanbul"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "MTU 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Aselsan AKREP-300N 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan SeaEye-AHTAPOT 光電指揮儀",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan PIRI-100 IRST 紅外線搜索追蹤系統",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan TAKS 火砲射控系統",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Aselsan ALPER-200N 低截獲率對海雷達",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Aselsan FERSAH 100-N 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "GENESIS／ADVENT 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Aselsan ARES-2N/NGE 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan ARES-2NC/E 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "ARES-NEWS 電子戰管理系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Aselsan HIZIR 魚雷誘餌",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan KARTACA-N 誘餌發射器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "35 mm 近迫砲",
+    "note": "×1、雙聯裝",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "阿特馬卡反艦飛彈",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "HİSAR-D 防空飛彈",
+    "note": "×16",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "324 mm 三聯裝魚雷發射管",
+    "src": "A"
+   },
+   {
+    "id": "mk46",
+    "note": "×2、雙聯裝",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60／MH-60 海鷹直升機",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   },
+   {
+    "name": "防空飛彈發射架",
+    "src": "A"
+   }
+  ],
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Istanbul-class frigate",
+    "德文維基百科：Istanbul-Klasse",
+    "法文維基百科：Classe İstif",
+    "日文維基百科：イスタンブール級フリゲート",
+    "俄文維基百科：Фрегаты типа «Стамбул»",
+    "中文維基百科：伊斯坦堡級巡防艦"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Istanbul",
+   "zh": "伊斯坦堡號",
+   "pennant": "F-515",
+   "country": "TR",
+   "builder": "伊斯坦堡海軍造船廠",
+   "launched": "2021-01-23",
+   "commissioned": "2024-01-19",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "İzmir",
+   "zh": "伊茲密爾號",
+   "pennant": "F-516",
+   "country": "TR",
+   "builder": "安納托利亞造船廠",
+   "launched": "2025-01-10",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "İzmit",
+   "zh": "伊茲密特號",
+   "pennant": "F-517",
+   "country": "TR",
+   "builder": "塞德夫造船廠",
+   "launched": "2025-01-11",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "İçel",
+   "zh": "伊切爾號",
+   "pennant": "F-518",
+   "country": "TR",
+   "builder": "塞菲內造船廠",
+   "launched": "2025-09-01",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "Akdeniz",
+   "zh": "地中海號",
+   "pennant": "F-519",
+   "country": "TR",
+   "builder": "安納托利亞造船廠",
+   "launched": "2026-02-02",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "Karadeniz",
+   "zh": "黑海號",
+   "pennant": "F-520",
+   "country": "TR",
+   "builder": "塞德夫造船廠",
+   "launched": "2026-07-27",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "Ege",
+   "zh": "愛琴海號",
+   "pennant": "F-521",
+   "country": "TR",
+   "builder": "塞菲內造船廠",
+   "launched": "2026-12-10",
+   "status": "trials",
+   "src": "A"
+  },
+  {
+   "name": "Marmara",
+   "zh": "馬爾馬拉海號",
+   "pennant": "F-522",
+   "country": "TR",
+   "builder": "安納托利亞造船廠",
+   "status": "planned",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

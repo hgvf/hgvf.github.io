@@ -1,0 +1,361 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "harry-dewolf-class",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "corvette",
+ "icon": "ship",
+ "name": {
+  "zh": "哈利·德沃夫級極地巡邏艦",
+  "en": "Harry DeWolf-class offshore patrol vessel"
+ },
+ "year": 2020,
+ "maker": "聖約翰造船（歐文，哈利法克斯）",
+ "countries": [
+  "CA"
+ ],
+ "branches": {
+  "CA": [
+   "navy"
+  ]
+ },
+ "summary": "加拿大的極地與近海巡邏艦，可以破一公尺厚的冰，海軍六艘、海岸防衛隊兩艘。",
+ "signature": [
+  {
+   "name": "破冰巡邏艦",
+   "text": "極地 5 級艦體，能以 3 節在一公尺厚的冰裡持續前進。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "length_ship_m": {
+   "value": 103.6,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 19,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 5.7,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 17,
+   "src": "de"
+  },
+  "range_nm": {
+   "value": 6800,
+   "text": "6,800（14 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 120,
+   "src": "A"
+  },
+  "crew": {
+   "value": 65,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Diesel-electric 電動機；2 軸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 7,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "17",
+   "節",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "夏季巡弋北極航道宣示主權，其他時間執行緝毒與漁業巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+   "url": "https://en.wikipedia.org/wiki/Harry_DeWolf-class_offshore_patrol_vessel"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Harry-DeWolf-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Harry-DeWolf-Klasse"
+  }
+ },
+ "aliases": [
+  "Harry DeWolf",
+  "AOPS",
+  "AOPV 430"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "Diesel-electric 電動機",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "CMS 330 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Terma SCANTER 搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Integrated Bridge 導航雷達",
+    "src": "A"
+   },
+   {
+    "name": "Kelvin Hughes SharpEye 導航雷達",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "Mk 38 25 mm 機砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "艦載無人機",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "gun": {
+   "none": "條目列出的武裝裡沒有大口徑艦砲",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Harry DeWolf-class offshore patrol vessel",
+    "德文維基百科：Harry-DeWolf-Klasse",
+    "法文維基百科：Classe Harry DeWolf"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Harry DeWolf",
+   "pennant": "AOPV430",
+   "country": "CA",
+   "laid_down": "2015-09-01",
+   "launched": "2018-09-15",
+   "commissioned": "2020-07-31",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Margaret Brooke",
+   "pennant": "AOPV431",
+   "country": "CA",
+   "laid_down": "2016-08",
+   "launched": "2019-11-10",
+   "commissioned": "2021-07-15",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Max Bernays",
+   "pennant": "AOPV432",
+   "country": "CA",
+   "laid_down": "2017-12-19",
+   "launched": "2021-10-23",
+   "commissioned": "2022-09-02",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "William Hall",
+   "pennant": "AOPV433",
+   "country": "CA",
+   "laid_down": "2019-05-03",
+   "launched": "2022-11-27",
+   "commissioned": "2023-08-31",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Frédérick Rolette",
+   "pennant": "AOPV434",
+   "country": "CA",
+   "laid_down": "2021-05",
+   "launched": "2023-12-09",
+   "commissioned": "2024-08-29",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Robert Hampton Gray",
+   "pennant": "AOPV435",
+   "country": "CA",
+   "laid_down": "2022-08",
+   "launched": "2024-12-09",
+   "commissioned": "2025-08-21",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Donjek",
+   "country": "CA",
+   "laid_down": "2023-08-08",
+   "launched": "2026-04-28",
+   "commissioned": "2026-11-27",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Sermilik",
+   "country": "CA",
+   "laid_down": "2024-06-28",
+   "status": "building",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

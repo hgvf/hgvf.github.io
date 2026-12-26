@@ -1,0 +1,272 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kilic-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "fast-attack",
+ "icon": "ship",
+ "name": {
+  "zh": "劍級飛彈快艇",
+  "en": "Kılıç-class fast attack craft"
+ },
+ "year": 1998,
+ "maker": "樂順造船、伊斯坦堡海軍造船廠",
+ "countries": [
+  "TR"
+ ],
+ "branches": {
+  "TR": [
+   "navy"
+  ]
+ },
+ "summary": "樂順設計的土耳其飛彈快艇，分兩批共九艘，首艇在德國建造，其餘在伊斯坦堡完成。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 552,
+   "src": "tr"
+  },
+  "length_ship_m": {
+   "value": 62.4,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 8.6,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 2.82,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 40,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 1050,
+   "text": "1,050（30 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 45,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "MTU 柴油機 ×4；4 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 15120,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 9,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "552",
+   "噸",
+   "tr"
+  ],
+  [
+   "航速",
+   "40",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在愛琴海與東地中海以魚叉飛彈執行反艦任務。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kılıç-class fast attack craft",
+   "url": "https://en.wikipedia.org/wiki/Kılıç-class_fast_attack_craft"
+  },
+  "tr": {
+   "type": "Wikipedia",
+   "title": "土耳其文維基百科：Kılıç sınıfı hücumbot",
+   "url": "https://tr.wikipedia.org/wiki/Kılıç_sınıfı_hücumbot"
+  }
+ },
+ "aliases": [
+  "Kılıç",
+  "P-330"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MTU 柴油機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "MW-08 三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Thales STING-EO 射控雷達與光電",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Scout 低截獲率雷達",
+    "src": "A"
+   },
+   {
+    "name": "Kelvin Hughes 1007 導航雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Cutlass 1C 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "bofors-40mm",
+    "note": "×1、雙聯裝",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kılıç-class fast attack craft",
+    "土耳其文維基百科：Kılıç sınıfı hücumbot"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Kılıç",
+   "zh": "劍號",
+   "pennant": "P-330",
+   "country": "TR",
+   "builder": "樂順造船",
+   "status": "active",
+   "note": "首艇，在德國建造",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "ships_note": "查過的條目只列出首艇，其餘八艇沒有逐艘資料。",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

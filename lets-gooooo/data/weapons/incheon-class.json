@@ -1,0 +1,365 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "incheon-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "仁川級巡防艦（FFX-I）",
+  "en": "Incheon-class frigate"
+ },
+ "year": 2013,
+ "maker": "現代重工、STX 造船",
+ "countries": [
+  "KR"
+ ],
+ "branches": {
+  "KR": [
+   "navy"
+  ]
+ },
+ "summary": "南韓 FFX 計畫第一批，用來汰換蔚山級與浦項級，2013–2016 年服役六艘，裝 127 mm 主砲與海星反艦飛彈。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 3300,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 2500,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 114,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 14,
+   "src": "de"
+  },
+  "draft_m": {
+   "value": 4,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 4500,
+   "src": "A"
+  },
+  "crew": {
+   "value": 140,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "CODOG 柴燃交替：MTU 12V TB83 柴油機 ×2、LM2500 燃氣渦輪 ×2",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Incheon-class frigate",
+    "德文維基百科：Incheon-Klasse",
+    "法文維基百科：Classe Incheon",
+    "日文維基百科：仁川級フリゲート",
+    "韓文維基百科：인천급 호위함",
+    "俄文維基百科：Фрегаты типа «Инчхон»",
+    "中文維基百科：仁川級巡防艦"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Incheon-class frigate",
+    "德文維基百科：Incheon-Klasse",
+    "法文維基百科：Classe Incheon",
+    "日文維基百科：仁川級フリゲート",
+    "韓文維基百科：인천급 호위함",
+    "俄文維基百科：Фрегаты типа «Инчхон»",
+    "中文維基百科：仁川級巡防艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Incheon-class frigate",
+    "德文維基百科：Incheon-Klasse",
+    "法文維基百科：Classe Incheon",
+    "日文維基百科：仁川級フリゲート",
+    "韓文維基百科：인천급 호위함",
+    "俄文維基百科：Фрегаты типа «Инчхон»",
+    "中文維基百科：仁川級巡防艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Incheon-class frigate",
+    "德文維基百科：Incheon-Klasse",
+    "法文維基百科：Classe Incheon",
+    "日文維基百科：仁川級フリゲート",
+    "韓文維基百科：인천급 호위함",
+    "俄文維基百科：Фрегаты типа «Инчхон»",
+    "中文維基百科：仁川級巡防艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Incheon-class frigate",
+    "德文維基百科：Incheon-Klasse",
+    "法文維基百科：Classe Incheon",
+    "日文維基百科：仁川級フリゲート",
+    "韓文維基百科：인천급 호위함",
+    "俄文維基百科：Фрегаты типа «Инчхон»",
+    "中文維基百科：仁川級巡防艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,300",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "30",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "配屬各艦隊，負責近海巡邏與對北防衛。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Incheon-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Incheon-class_frigate"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Incheon-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Incheon-Klasse"
+  }
+ },
+ "aliases": [
+  "인천급",
+  "Incheon",
+  "FFX Batch I",
+  "FFG-I"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MTU 12V TB83 柴油機",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "id": "lm2500",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SPS-550K 三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-540K 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "SAQ-540K 光電追蹤系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "SQS-240K 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Naval Shield 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "LIG Nex1 SLQ-200K Sonata 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "SLQ-261K 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "DAGAIE 誘餌發射器",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "青鯊輕型魚雷（K745）",
+    "note": "×2、三聯裝",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "haeseong",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "src": "A"
+   },
+   {
+    "name": "野貓直升機",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Incheon-class frigate",
+    "德文維基百科：Incheon-Klasse",
+    "法文維基百科：Classe Incheon",
+    "日文維基百科：仁川級フリゲート",
+    "韓文維基百科：인천급 호위함",
+    "俄文維基百科：Фрегаты типа «Инчхон»",
+    "中文維基百科：仁川級巡防艦"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Incheon",
+   "pennant": "FFG-811",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2011-04-29",
+   "commissioned": "2013-01-17",
+   "status": "active",
+   "src": "A",
+   "zh": "仁川號"
+  },
+  {
+   "name": "Gyeonggi",
+   "pennant": "FFG-812",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2013-07-18",
+   "commissioned": "2014-11-04",
+   "status": "active",
+   "src": "A",
+   "zh": "京畿號"
+  },
+  {
+   "name": "Jeonbuk",
+   "pennant": "FFG-813",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2013-11-13",
+   "commissioned": "2015-01-05",
+   "status": "active",
+   "src": "A",
+   "zh": "全北號"
+  },
+  {
+   "name": "Gangwon",
+   "pennant": "FFG-815",
+   "country": "KR",
+   "builder": "STX 造船（鎮海）",
+   "launched": "2014-08-12",
+   "commissioned": "2015-11",
+   "status": "active",
+   "src": "A",
+   "zh": "江原號"
+  },
+  {
+   "name": "Chungbuk",
+   "pennant": "FFG-816",
+   "country": "KR",
+   "builder": "STX 造船（鎮海）",
+   "launched": "2014-10-23",
+   "commissioned": "2016-01-26",
+   "status": "active",
+   "src": "A",
+   "zh": "忠北號"
+  },
+  {
+   "name": "Gwangju",
+   "pennant": "FFG-817",
+   "country": "KR",
+   "builder": "STX 造船（鎮海）",
+   "launched": "2015-08-11",
+   "commissioned": "2016-11-09",
+   "status": "active",
+   "src": "A",
+   "zh": "光州號"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

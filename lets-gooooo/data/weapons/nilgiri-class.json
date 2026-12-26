@@ -1,0 +1,385 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nilgiri-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "尼爾吉里級巡防艦（17A 型）",
+  "en": "Nilgiri-class frigate"
+ },
+ "year": 2025,
+ "maker": "馬扎岡船塢、加登里奇造船",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "印度什瓦利克級的後續艦，外形更匿蹤，改用 MF-STAR 雷達與巴拉克 8 型防空飛彈，2025 年起陸續服役，計畫七艘。",
+ "specs": {
+  "vls_cells": {
+   "value": 40,
+   "text": "32 管防空＋8 管布拉莫斯",
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 6670,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 149,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 17.8,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 5.22,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 32,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 2500,
+   "text": "2,500（28 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 226,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "CODOG 柴燃交替：LM2500 燃氣渦輪 ×2、MAN 12V28/33D STC 柴油機 ×2",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 40500,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 7,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "6,670",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "32",
+   "節",
+   "A"
+  ],
+  [
+   "垂直發射管",
+   "40",
+   "管",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "擔任印度東、西艦隊的多用途護衛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Nilgiri-class frigate (2019)",
+   "url": "https://en.wikipedia.org/wiki/Nilgiri-class_frigate_(2019)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Nilgiri (2019)",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Nilgiri_(2019)"
+  }
+ },
+ "aliases": [
+  "P-17A",
+  "Project 17A",
+  "Nilgiri",
+  "尼爾吉里號"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2、LM2500+",
+    "src": "A"
+   },
+   {
+    "name": "MAN 12V28/33D STC 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "EL/M-2248 MF-STAR 相位陣列雷達",
+    "src": "A"
+   },
+   {
+    "name": "Indra TASL Lanza-N 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "BEL HUMSA-NG 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "印度海軍自製戰鬥管理系統（CMS）",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "DRDO Shakti 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Kavach 干擾彈",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "Maareech 魚雷誘餌",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "垂直發射系統",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "巴拉克 8 型防空飛彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "brahmos",
+    "src": "A"
+   },
+   {
+    "name": "岸轟火箭發射器",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "324 mm 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "RBU-6000 反潛火箭發射器",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ak630",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "sh-3",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "dhruv",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nilgiri-class frigate (2019)",
+    "法文維基百科：Classe Nilgiri (2019)",
+    "俄文維基百科：Фрегаты типа «Нилгири»",
+    "中文維基百科：尼爾吉里級巡防艦 (2019年)"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Nilgiri",
+   "pennant": "F33",
+   "country": "IN",
+   "laid_down": "2017-12-28",
+   "launched": "2019-09-28",
+   "commissioned": "2025-01-15",
+   "status": "active",
+   "src": "A",
+   "zh": "尼爾吉里號"
+  },
+  {
+   "name": "Udaygiri",
+   "pennant": "F35",
+   "country": "IN",
+   "laid_down": "2019-05-07",
+   "launched": "2022-05-17",
+   "commissioned": "2025-08-26",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Taragiri",
+   "pennant": "F41",
+   "country": "IN",
+   "laid_down": "2020-09-10",
+   "launched": "2022-09-11",
+   "commissioned": "2026-04-03",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Mahendragiri",
+   "pennant": "F38",
+   "country": "IN",
+   "laid_down": "2022-06-28",
+   "launched": "2023-09-01",
+   "commissioned": "2026-07-11",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Himgiri",
+   "pennant": "F34",
+   "country": "IN",
+   "laid_down": "2018-11-10",
+   "launched": "2020-12-14",
+   "commissioned": "2025-08-26",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Dunagiri",
+   "pennant": "F36",
+   "country": "IN",
+   "laid_down": "2020-01-24",
+   "launched": "2022-07-15",
+   "commissioned": "2026-06-21",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Vindhyagiri",
+   "pennant": "F42",
+   "country": "IN",
+   "laid_down": "2021-03-05",
+   "launched": "2023-08-17",
+   "status": "trials",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

@@ -1,0 +1,345 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "cassard-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "卡薩爾級防空巡防艦（F70 AA 型）",
+  "en": "Cassard-class frigate"
+ },
+ "year": 1988,
+ "maker": "洛里昂造船廠",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "把喬治·萊格級船體改成防空用的巡防艦，1988 與 1991 年服役兩艘，標準飛彈發射架取自退役的舊艦。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 4500,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 139,
+   "src": "de"
+  },
+  "beam_m": {
+   "value": 14,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 6.5,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 29.5,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 8000,
+   "text": "8,000（17 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 250,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "SEMT Pielstick 18PA6-V280 BTC 柴油機 ×4；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 42000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 2,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cassard-class frigate",
+    "德文維基百科：Cassard-Klasse",
+    "法文維基百科：Classe Cassard",
+    "義大利文維基百科：Classe Cassard",
+    "日文維基百科：カサール級駆逐艦",
+    "俄文維基百科：Эскадренные миноносцы типа «Кассар»"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cassard-class frigate",
+    "德文維基百科：Cassard-Klasse",
+    "法文維基百科：Classe Cassard",
+    "義大利文維基百科：Classe Cassard",
+    "日文維基百科：カサール級駆逐艦",
+    "俄文維基百科：Эскадренные миноносцы типа «Кассар»"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cassard-class frigate",
+    "德文維基百科：Cassard-Klasse",
+    "法文維基百科：Classe Cassard",
+    "義大利文維基百科：Classe Cassard",
+    "日文維基百科：カサール級駆逐艦",
+    "俄文維基百科：Эскадренные миноносцы типа «Кассар»"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cassard-class frigate",
+    "德文維基百科：Cassard-Klasse",
+    "法文維基百科：Classe Cassard",
+    "義大利文維基百科：Classe Cassard",
+    "日文維基百科：カサール級駆逐艦",
+    "俄文維基百科：Эскадренные миноносцы типа «Кассар»"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cassard-class frigate",
+    "德文維基百科：Cassard-Klasse",
+    "法文維基百科：Classe Cassard",
+    "義大利文維基百科：Classe Cassard",
+    "日文維基百科：カサール級駆逐艦",
+    "俄文維基百科：Эскадренные миноносцы типа «Кассар»"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "4,500",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "29.5",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "地平線級服役前，是法國航艦編隊的防空主力。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Cassard-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Cassard-class_frigate"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Cassard-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Cassard-Klasse"
+  }
+ },
+ "aliases": [
+  "F70 AA",
+  "Cassard",
+  "讓·巴爾號",
+  "D614"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "SEMT Pielstick 18PA6-V280 BTC 柴油機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Thomson-CSF ARBR 17B 搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "Thomson-CSF DRBJ 11B 對空搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "SMART-S 三維雷達",
+    "src": "A"
+   },
+   {
+    "name": "Thomson-CSF DRBV 26C 對空搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "DIBV 1A Vampir 紅外線搜索系統",
+    "src": "A"
+   },
+   {
+    "name": "Thomson-CSF DRBC 33A 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "AN/SPG-51C 射控雷達",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "DRBN 34A 導航雷達",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Thomson Sintra DUBA 25A 聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "SENIT 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Thomson-CSF ARBB-33 干擾機",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 13 單臂發射架",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "sm1",
+    "src": "A"
+   },
+   {
+    "name": "西北風短程防空飛彈",
+    "note": "2 座六聯裝",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "324 mm 三聯裝魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "fr100",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "20F2 20 mm 機砲",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "AS365／AS565 海豚與黑豹直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Cassard-class frigate",
+    "德文維基百科：Cassard-Klasse",
+    "法文維基百科：Classe Cassard",
+    "義大利文維基百科：Classe Cassard",
+    "日文維基百科：カサール級駆逐艦",
+    "俄文維基百科：Эскадренные миноносцы типа «Кассар»"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Cassard",
+   "pennant": "D614",
+   "country": "FR",
+   "laid_down": "1982-09-03",
+   "launched": "1985-02-06",
+   "commissioned": "1988-07-28",
+   "decommissioned": "2019-03-15",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Jean Bart",
+   "pennant": "D615",
+   "country": "FR",
+   "laid_down": "1986-03-12",
+   "launched": "1988-03-19",
+   "commissioned": "1991-09-21",
+   "decommissioned": "2021-08-31",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Courbet",
+   "pennant": "D616",
+   "country": "FR",
+   "status": "unknown",
+   "src": "A",
+   "zh": "庫爾貝號"
+  },
+  {
+   "name": "~",
+   "pennant": "D617",
+   "country": "FR",
+   "status": "unknown",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

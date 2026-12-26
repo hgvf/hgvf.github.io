@@ -1,0 +1,383 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "barbaros-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "巴巴羅斯級巡防艦（MEKO 200TN II）",
+  "en": "Barbaros-class frigate"
+ },
+ "year": 1997,
+ "maker": "布洛姆福斯、霍瓦特、格爾居克海軍造船廠",
+ "countries": [
+  "TR"
+ ],
+ "branches": {
+  "TR": [
+   "navy"
+  ]
+ },
+ "summary": "土耳其的 MEKO 200 改良型，兩艘在德國、兩艘在土耳其建造，中期改裝換上國產雷達與戰鬥系統。",
+ "specs": {
+  "vls_cells": {
+   "value": 16,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 3350,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3100,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 116.7,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 14.8,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.25,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 32,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 4100,
+   "text": "4,100（18 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 180,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "CODOG 柴燃交替：LM2500 燃氣渦輪 ×2、MTU 20V 柴油機 ×2；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 60000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barbaros-class frigate",
+    "法文維基百科：Classe Barbaros",
+    "義大利文維基百科：Classe Barbaros",
+    "日文維基百科：トルコのMEKO型フリゲート",
+    "俄文維基百科：Фрегаты типа «Барбарос»",
+    "中文維基百科：巴巴洛斯級巡防艦"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barbaros-class frigate",
+    "法文維基百科：Classe Barbaros",
+    "義大利文維基百科：Classe Barbaros",
+    "日文維基百科：トルコのMEKO型フリゲート",
+    "俄文維基百科：Фрегаты типа «Барбарос»",
+    "中文維基百科：巴巴洛斯級巡防艦"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barbaros-class frigate",
+    "法文維基百科：Classe Barbaros",
+    "義大利文維基百科：Classe Barbaros",
+    "日文維基百科：トルコのMEKO型フリゲート",
+    "俄文維基百科：Фрегаты типа «Барбарос»",
+    "中文維基百科：巴巴洛斯級巡防艦"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barbaros-class frigate",
+    "法文維基百科：Classe Barbaros",
+    "義大利文維基百科：Classe Barbaros",
+    "日文維基百科：トルコのMEKO型フリゲート",
+    "俄文維基百科：Фрегаты типа «Барбарос»",
+    "中文維基百科：巴巴洛斯級巡防艦"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,350",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "32",
+   "節",
+   "A"
+  ],
+  [
+   "垂直發射管",
+   "16",
+   "管",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "土耳其艦隊防空與反水面作戰的主力，也擔任旗艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Barbaros-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Barbaros-class_frigate"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Barbaros",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Barbaros"
+  }
+ },
+ "aliases": [
+  "Barbaros",
+  "MEKO 200 TN-II",
+  "F244"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "id": "lm2500",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "MTU 20V 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SMART-S 三維雷達",
+    "src": "A"
+   },
+   {
+    "name": "MAR-D 多功能相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Decca 2040 BT 對海與導航雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "STIR 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan AKREP 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan AKR-D 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan KIRLANGIÇ 光電指揮儀",
+    "src": "A"
+   },
+   {
+    "name": "PIRI-KATS 紅外線搜索追蹤系統",
+    "src": "A"
+   },
+   {
+    "name": "土耳其國產火砲射控系統",
+    "src": "A"
+   },
+   {
+    "name": "MARTI 200-N 光電偵察系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "AN/SQS-56 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "Armelsan ARAS-2023 蛙人偵測聲納",
+    "src": "A"
+   },
+   {
+    "name": "Aselsan FERSAH 艦體聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "GENESIS／ADVENT 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ASELSAN HIZIR 魚雷干擾與欺敵系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk41",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "mk141",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "essm",
+    "src": "A"
+   },
+   {
+    "id": "rim7",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "src": "A"
+   },
+   {
+    "name": "阿特馬卡反艦飛彈",
+    "note": "2 座 8 聯裝",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "oerlikon-20mm",
+    "note": "×3",
+    "src": "A"
+   },
+   {
+    "name": "STOP 25 mm 遙控砲",
+    "note": "×3",
+    "src": "A"
+   },
+   {
+    "name": "35 mm 近迫砲",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "id": "mk32",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60／MH-60 海鷹直升機",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "AB-212 直升機",
+    "src": "A"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "Barbaros",
+   "pennant": "F244",
+   "country": "TR",
+   "builder": "布洛姆福斯（漢堡）",
+   "launched": "1993-09-29",
+   "commissioned": "1997-05-23",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Oruçreis",
+   "pennant": "F245",
+   "country": "TR",
+   "builder": "格爾居克海軍造船廠",
+   "launched": "1994-07-28",
+   "commissioned": "1997-05-23",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Salihreis",
+   "pennant": "F246",
+   "country": "TR",
+   "builder": "布洛姆福斯（漢堡）",
+   "launched": "1997-09-26",
+   "commissioned": "1998-07-22",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Kemalreis",
+   "pennant": "F247",
+   "country": "TR",
+   "builder": "格爾居克海軍造船廠",
+   "launched": "1998-07-22",
+   "commissioned": "2000-06-08",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

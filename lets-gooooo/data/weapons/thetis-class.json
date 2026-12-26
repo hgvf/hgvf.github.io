@@ -1,0 +1,321 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "thetis-class",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "忒提斯級巡邏巡防艦",
+  "en": "Thetis-class patrol vessel"
+ },
+ "year": 1991,
+ "maker": "斯文堡造船廠",
+ "countries": [
+  "DK"
+ ],
+ "branches": {
+  "DK": [
+   "navy"
+  ]
+ },
+ "summary": "丹麥用來巡弋格陵蘭與法羅群島的破冰巡防艦，雙層船殼可以破 80 公分的冰，1991–1992 年服役四艘。",
+ "signature": [
+  {
+   "name": "抗冰艦體",
+   "text": "艦體依冰區等級加強，能在格陵蘭外海的冰中航行，是少見的破冰型巡防艦。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "displacement_std_t": {
+   "value": 3500,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 112.3,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 14.4,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 21.8,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 8700,
+   "text": "8,700（15 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 60,
+   "src": "A"
+  },
+  "crew": {
+   "value": 47,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "MAN B&W 12v28/32A-D 柴油機 ×3、Brunvoll 電動機 ×1；1 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 640,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "21.8",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "執行主權維護、搜救與漁業巡邏，近年加裝拖曳聲納試驗反潛。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Thetis-class patrol vessel",
+   "url": "https://en.wikipedia.org/wiki/Thetis-class_patrol_vessel"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Thetis (Danemark)",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Thetis_(Danemark)"
+  }
+ },
+ "aliases": [
+  "Thetis",
+  "F357",
+  "Stanflex 3000"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MAN B&W 12v28/32A-D 柴油機",
+    "note": "×3",
+    "src": "A"
+   },
+   {
+    "name": "Brunvoll 電動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Terma Scanter Mil 導航雷達",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "Furuno FR-1505 DA 對海搜索雷達",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Terma SCANTER 對空對海搜索雷達",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "9LV 戰鬥系統",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "SaabTech CTS-36 艦體聲納",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "FLIR AN/AAQ-22 SAFIRE 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "StanFlex 模組化武器位",
+    "note": "×3",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60／MH-60 海鷹直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Thetis-class patrol vessel",
+    "法文維基百科：Classe Thetis (Danemark)",
+    "德文維基百科：Thetis-Klasse (1991)",
+    "日文維基百科：セティス級フリゲート"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Thetis",
+   "pennant": "F357",
+   "country": "DK",
+   "builder": "斯文堡造船廠",
+   "laid_down": "1988-10-10",
+   "launched": "1989-07-14",
+   "commissioned": "1991-07-01",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Triton",
+   "pennant": "F358",
+   "country": "DK",
+   "builder": "斯文堡造船廠",
+   "laid_down": "1989-06-27",
+   "launched": "1990-03-16",
+   "commissioned": "1991-12-02",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Vædderen",
+   "pennant": "F359",
+   "country": "DK",
+   "builder": "斯文堡造船廠",
+   "laid_down": "1990-03-19",
+   "launched": "1990-12-21",
+   "commissioned": "1992-06-09",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Hvidbjørnen",
+   "pennant": "F360",
+   "country": "DK",
+   "builder": "斯文堡造船廠",
+   "laid_down": "1991-01-02",
+   "launched": "1991-10-11",
+   "commissioned": "1992-11-30",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

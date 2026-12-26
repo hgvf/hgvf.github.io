@@ -1,0 +1,416 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "daegu-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "大邱級巡防艦（FFX-II）",
+  "en": "Daegu-class frigate"
+ },
+ "year": 2018,
+ "maker": "大宇造船、現代重工",
+ "countries": [
+  "KR"
+ ],
+ "branches": {
+  "KR": [
+   "navy"
+  ]
+ },
+ "summary": "南韓 FFX 計畫第二批，改用混合動力，可以只用電動機低噪音巡航找潛艦，並加上 16 管垂直發射系統，共八艘。",
+ "specs": {
+  "vls_cells": {
+   "value": 16,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 3600,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3100,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 122,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 14,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 30,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 4500,
+   "src": "A"
+  },
+  "crew": {
+   "value": 140,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Rolls-Royce MT30 燃氣渦輪 ×1、MTU 12V M53B 柴油發電機 ×4、Leonardo DRS 電動機 ×2",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 8,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daegu-class frigate",
+    "法文維基百科：Classe Daegu",
+    "義大利文維基百科：Classe Daegu",
+    "日文維基百科：大邱級フリゲート",
+    "韓文維基百科：대구급 호위함",
+    "俄文維基百科：Фрегаты типа «Тэгу»",
+    "中文維基百科：大邱级巡防舰"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daegu-class frigate",
+    "法文維基百科：Classe Daegu",
+    "義大利文維基百科：Classe Daegu",
+    "日文維基百科：大邱級フリゲート",
+    "韓文維基百科：대구급 호위함",
+    "俄文維基百科：Фрегаты типа «Тэгу»",
+    "中文維基百科：大邱级巡防舰"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daegu-class frigate",
+    "法文維基百科：Classe Daegu",
+    "義大利文維基百科：Classe Daegu",
+    "日文維基百科：大邱級フリゲート",
+    "韓文維基百科：대구급 호위함",
+    "俄文維基百科：Фрегаты типа «Тэгу»",
+    "中文維基百科：大邱级巡防舰"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daegu-class frigate",
+    "法文維基百科：Classe Daegu",
+    "義大利文維基百科：Classe Daegu",
+    "日文維基百科：大邱級フリゲート",
+    "韓文維基百科：대구급 호위함",
+    "俄文維基百科：Фрегаты типа «Тэгу»",
+    "中文維基百科：大邱级巡防舰"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daegu-class frigate",
+    "法文維基百科：Classe Daegu",
+    "義大利文維基百科：Classe Daegu",
+    "日文維基百科：大邱級フリゲート",
+    "韓文維基百科：대구급 호위함",
+    "俄文維基百科：Фрегаты типа «Тэгу»",
+    "中文維基百科：大邱级巡防舰"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,600",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "30",
+   "節",
+   "A"
+  ],
+  [
+   "垂直發射管",
+   "16",
+   "管",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "取代蔚山級與浦項級，執行近海防衛與反潛。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Daegu-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Daegu-class_frigate"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Daegu",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Daegu"
+  }
+ },
+ "aliases": [
+  "대구급",
+  "Daegu",
+  "FFX Batch II",
+  "FFG-II"
+ ],
+ "equip": {
+  "strike": [
+   {
+    "id": "haeseong",
+    "src": "A"
+   },
+   {
+    "name": "海龍對地巡弋飛彈（海星 II）",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "電動機",
+    "src": "A"
+   },
+   {
+    "name": "Rolls-Royce MT30 燃氣渦輪",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "MTU 12V M53B 柴油機",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "Leonardo DRS 電動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SPS-550K 三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SPG-540K 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "SAQ-540K 光電追蹤系統",
+    "src": "A"
+   },
+   {
+    "name": "Hanwha SAQ-600K 紅外線搜索追蹤系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "SQS-240K 艦體聲納",
+    "src": "A"
+   },
+   {
+    "name": "SQR-250K 拖曳陣列聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Naval Shield 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "LIG Nex1 SLQ-200K Sonata 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "SLQ-261K 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "MASS 誘餌系統",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk45",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "青鯊輕型魚雷（K745）",
+    "note": "×6、三聯裝",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "K-SAAM 海弓防空飛彈",
+    "note": "16 管 K-VLS",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "lynx",
+    "src": "A"
+   },
+   {
+    "name": "野貓直升機",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   },
+   {
+    "name": "防空飛彈發射架",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daegu-class frigate",
+    "法文維基百科：Classe Daegu",
+    "義大利文維基百科：Classe Daegu",
+    "日文維基百科：大邱級フリゲート",
+    "韓文維基百科：대구급 호위함",
+    "俄文維基百科：Фрегаты типа «Тэгу»",
+    "中文維基百科：大邱级巡防舰"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Daegu",
+   "pennant": "FFG-818",
+   "country": "KR",
+   "builder": "大宇造船（玉浦）",
+   "launched": "2016-06-02",
+   "commissioned": "2018-03-06",
+   "status": "active",
+   "src": "A",
+   "zh": "大邱號"
+  },
+  {
+   "name": "Gyeongnam",
+   "pennant": "FFG-819",
+   "country": "KR",
+   "builder": "大宇造船（玉浦）",
+   "launched": "2019-06-21",
+   "commissioned": "2021-01-04",
+   "status": "active",
+   "src": "A",
+   "zh": "慶南號"
+  },
+  {
+   "name": "Seoul",
+   "pennant": "FFG-821",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2019-11-11",
+   "commissioned": "2021-07",
+   "status": "active",
+   "src": "A",
+   "zh": "首爾號"
+  },
+  {
+   "name": "Donghae",
+   "pennant": "FFG-822",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2020-04-29",
+   "commissioned": "2021-11-10",
+   "status": "active",
+   "src": "A",
+   "zh": "東海號"
+  },
+  {
+   "name": "Daejeon",
+   "pennant": "FFG-823",
+   "country": "KR",
+   "builder": "大宇造船（玉浦）",
+   "launched": "2021-05-03",
+   "commissioned": "2023-02-27",
+   "status": "active",
+   "src": "A",
+   "zh": "大田號"
+  },
+  {
+   "name": "Pohang",
+   "pennant": "FFG-825",
+   "country": "KR",
+   "builder": "大宇造船（玉浦）",
+   "launched": "2021-09-08",
+   "commissioned": "2023-02-28",
+   "status": "active",
+   "src": "A",
+   "zh": "浦項號"
+  },
+  {
+   "name": "Cheonan",
+   "pennant": "FFG-826",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2021-11-09",
+   "commissioned": "2023-05-19",
+   "status": "active",
+   "src": "A",
+   "zh": "天安號"
+  },
+  {
+   "name": "Chuncheon",
+   "pennant": "FFG-827",
+   "country": "KR",
+   "builder": "現代重工",
+   "launched": "2022-03-22",
+   "commissioned": "2023-10-24",
+   "status": "active",
+   "src": "A",
+   "zh": "春川號"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

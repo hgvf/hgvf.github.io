@@ -1,0 +1,646 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hai-ou-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "fast-attack",
+ "icon": "ship",
+ "name": {
+  "zh": "海鷗級飛彈快艇",
+  "en": "Dvora-class fast patrol boat"
+ },
+ "year": 1979,
+ "maker": "中國造船公司（今台灣國際造船）、中山科學研究院",
+ "countries": [
+  "TW",
+  "GM",
+  "PY"
+ ],
+ "branches": {
+  "TW": [
+   "navy"
+  ],
+  "GM": [
+   "navy"
+  ],
+  "PY": [
+   "navy"
+  ]
+ },
+ "summary": "台灣以以色列毒蜂級為基礎開發的 47 噸飛彈快艇，1979–1981 年造了 48 艘，裝兩枚雄風一型反艦飛彈，2012 年全部退役。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 47,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 22.8,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 5.48,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 2,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 36,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 750,
+   "text": "750（30 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 8,
+   "text": "8（軍官 2、士官 6）",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 7815,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 48,
+   "text": "48（另有原型艇 2 艘）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "3 部 MTU 331 TC92 柴油機，三軸",
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "47",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "36",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "組成海蛟大隊，分散停靠漁港，以小艇群攻擊登陸艦隊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：海鷗級飛彈快艇",
+   "url": "https://zh.wikipedia.org/wiki/海鷗級飛彈快艇"
+  }
+ },
+ "aliases": [
+  "海鷗艇",
+  "Hai Ou",
+  "FABG",
+  "海蛟大隊"
+ ],
+ "equip": {
+  "strike": [
+   {
+    "name": "雄風一型反艦飛彈",
+    "note": "2 枚",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "T-75 20 mm 機砲",
+    "note": "1994 年後部分加裝",
+    "src": "A"
+   },
+   {
+    "name": "12.7 mm 機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "AV-2 干擾絲火箭",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "海鷗二型射控系統",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "只有機砲與機槍",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有列出防空飛彈",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "中文維基百科：海鷗級飛彈快艇",
+    "Wikipedia：Dvora-class fast patrol boat"
+   ]
+  }
+ },
+ "combat_note": "沒有交戰紀錄。FABG-46 艇 1998 年 7 月 11 日在澎湖外海演練時觸礁半沉。",
+ "ships": [
+  {
+   "name": "FABG-1",
+   "country": "TW",
+   "commissioned": "1979",
+   "decommissioned": "1994",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-2",
+   "country": "TW",
+   "commissioned": "1979",
+   "decommissioned": "1994",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-3",
+   "country": "TW",
+   "commissioned": "1979",
+   "decommissioned": "2010-11-29",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-5",
+   "country": "TW",
+   "decommissioned": "2003-10-01",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-6",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-7",
+   "country": "TW",
+   "commissioned": "1979",
+   "decommissioned": "2007",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-8",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-9",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-10",
+   "country": "TW",
+   "commissioned": "1979",
+   "decommissioned": "2012-06-28",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-11",
+   "country": "TW",
+   "commissioned": "1979",
+   "decommissioned": "2007",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-12",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-14",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-15",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-16",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-17",
+   "country": "TW",
+   "commissioned": "1979",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-18",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-19",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-20",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-21",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-23",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-24",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-25",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-26",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-27",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-28",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-29",
+   "country": "TW",
+   "decommissioned": "2007",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-30",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-32",
+   "country": "TW",
+   "decommissioned": "2007",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "FABG-33",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-34",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-35",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-36",
+   "country": "TW",
+   "status": "unknown",
+   "src": "A"
+  },
+  {
+   "name": "FABG-37",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-38",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-39",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-41",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-42",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-43",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-44",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-45",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-46",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-47",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-48",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-49",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-50",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-51",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-52",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-53",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-54",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-55",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-56",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-57",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-58",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "FABG-59",
+   "country": "TW",
+   "commissioned": "1981",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

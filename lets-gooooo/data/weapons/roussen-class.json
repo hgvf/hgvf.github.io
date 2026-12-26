@@ -1,0 +1,330 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "roussen-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "fast-attack",
+ "icon": "ship",
+ "name": {
+  "zh": "魯森級飛彈快艇（超級維塔）",
+  "en": "Roussen-class fast attack craft"
+ },
+ "year": 2005,
+ "maker": "埃萊夫西斯造船廠（希臘）",
+ "countries": [
+  "GR"
+ ],
+ "branches": {
+  "GR": [
+   "navy"
+  ]
+ },
+ "summary": "英國沃斯珀設計、希臘建造的飛彈快艇，2005–2022 年服役七艘，裝八枚飛魚飛彈。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 668,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 62,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 9.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 2.6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 35,
+   "src": "A"
+  },
+  "crew": {
+   "value": 45,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "MTU 16V595 TE90 柴油機 ×4",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 23500,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 7,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "668",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "35",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在愛琴海島嶼間伏擊水面艦艇。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Roussen-class fast attack craft",
+   "url": "https://en.wikipedia.org/wiki/Roussen-class_fast_attack_craft"
+  }
+ },
+ "aliases": [
+  "Roussen",
+  "Super Vita",
+  "P67"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "mk75",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "MTU 16V595 TE90 柴油機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Thales MW08 三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Thales Mirador 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Thales Scout Mk II 低截獲率雷達",
+    "src": "A"
+   },
+   {
+    "name": "DR 3000 電子支援系統",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "Sperry Marine Bridgemaster-E 導航雷達",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "TACTICOS 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "exocet",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roussen-class fast attack craft",
+    "法文維基百科：Classe Roussen"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Roussen",
+   "pennant": "P67",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2002-11-12",
+   "commissioned": "2005-12-20",
+   "status": "active",
+   "src": "A",
+   "zh": "魯森號"
+  },
+  {
+   "name": "Daniolos",
+   "pennant": "P68",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2003-07-08",
+   "commissioned": "2006-02-22",
+   "status": "active",
+   "src": "A",
+   "zh": "達尼奧洛斯號"
+  },
+  {
+   "name": "Krystallidis",
+   "pennant": "P69",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2004-04-06",
+   "commissioned": "2006-05-08",
+   "status": "active",
+   "src": "A",
+   "zh": "克里斯塔利迪斯號"
+  },
+  {
+   "name": "Grigoropoulos",
+   "pennant": "P70",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2005-12-20",
+   "commissioned": "2010-10-01",
+   "status": "active",
+   "src": "A",
+   "zh": "格里戈羅普洛斯號"
+  },
+  {
+   "name": "Ritsos",
+   "pennant": "P71",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2006-10-06",
+   "commissioned": "2015-01-10",
+   "status": "active",
+   "src": "A",
+   "zh": "里措斯號"
+  },
+  {
+   "name": "Karathanasis",
+   "pennant": "P78",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2018-06-01",
+   "commissioned": "2020-07-28",
+   "status": "active",
+   "src": "A",
+   "zh": "卡拉塔納西斯號"
+  },
+  {
+   "name": "Vlachakos",
+   "pennant": "P79",
+   "country": "GR",
+   "builder": "埃萊夫西斯造船廠（希臘）",
+   "launched": "2020-08-05",
+   "commissioned": "2022-09-29",
+   "status": "active",
+   "src": "A",
+   "zh": "弗拉哈科斯號"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

@@ -1,0 +1,985 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "krivak-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "frigate",
+ "icon": "ship",
+ "name": {
+  "zh": "克里瓦克級巡防艦（1135 型）",
+  "en": "Krivak-class frigate"
+ },
+ "year": 1970,
+ "maker": "揚塔爾船廠、日丹諾夫船廠、海灣造船廠",
+ "countries": [
+  "SU",
+  "RU",
+  "UA"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯 1970 年代的主力反潛護衛艦，艦艏四聯裝大型發射箱裝反潛飛彈。後續發展出印度塔爾瓦級與俄羅斯格里戈羅維奇級。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 3575,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3300,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 123.5,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 14.1,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 32,
+   "src": "de"
+  },
+  "range_nm": {
+   "value": 4995,
+   "text": "4,995（14 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 200,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "COGAG 全燃氣渦輪：M-8k 燃氣渦輪 ×2、M-62 燃氣渦輪 ×2；2 軸",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 52,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "3,575",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "32",
+   "節",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "搭配卡拉級與克列斯塔 II 級，以 SS-N-14 反潛飛彈攻擊潛艦。",
+   "src": "A"
+  },
+  {
+   "text": "1135.1 型是邊防軍用的巡邏型，拿掉反潛飛彈、加上直升機庫。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Krivak-class frigate",
+   "url": "https://en.wikipedia.org/wiki/Krivak-class_frigate"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 1135",
+   "url": "https://de.wikipedia.org/wiki/Projekt_1135"
+  }
+ },
+ "aliases": [
+  "1135 型",
+  "Burevestnik",
+  "警戒號級",
+  "Krivak"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "M-8k 燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "M-62 燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "MR-755 Fregat-M（Half Plate）搜索雷達",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-345 Bronza（Ox Yoke）艦艏聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Purga 反潛作戰系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "PK-16 干擾彈發射器",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "SS-N-14 反潛／反艦飛彈",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "RBU-6000 反潛火箭發射器",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "533 mm 魚雷發射管",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "id": "osa-m",
+    "note": "2 座",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "AK-726 雙聯 76 mm 艦砲",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "ka-27",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "防空飛彈發射架",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "ciws": {
+   "none": "條目列出的武裝裡沒有近迫武器或小口徑砲",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krivak-class frigate",
+    "德文維基百科：Projekt 1135",
+    "法文維基百科：Classe Krivak",
+    "義大利文維基百科：Classe Krivak",
+    "日文維基百科：クリヴァク型フリゲート",
+    "韓文維基百科：크리박급 호위함",
+    "俄文維基百科：Сторожевые корабли проекта 1135",
+    "中文維基百科：风暴海燕级护卫舰"
+   ]
+  }
+ },
+ "combat_note": "沒有實戰射擊紀錄。1988 年 2 月「忘我號」（Bezzavetnyy）在黑海故意擦撞美國約克鎮號巡洋艦。",
+ "ships": [
+  {
+   "name": "Bditelnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1968-07-21",
+   "launched": "1970-03-28",
+   "commissioned": "1970-12-31",
+   "decommissioned": "1996",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Bodryy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1969-01-15",
+   "launched": "1971-04-28",
+   "commissioned": "1971-12-31",
+   "decommissioned": "1997",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Dostoynyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1969-08-11",
+   "launched": "1971-05-08",
+   "commissioned": "1971-12-31",
+   "decommissioned": "1993",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Svirepyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1970-06-15",
+   "launched": "1971-01-27",
+   "commissioned": "1972-12-29",
+   "decommissioned": "1993",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Silnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1971-03-15",
+   "launched": "1972-08-29",
+   "commissioned": "1973-06-30",
+   "decommissioned": "1994",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Doblestnyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1970-11-30",
+   "launched": "1973-02-22",
+   "commissioned": "1973-12-28",
+   "decommissioned": "1992",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Storozhevoy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1972-07-20",
+   "launched": "1973-03-21",
+   "commissioned": "1973-12-30",
+   "decommissioned": "2002",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Razumnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1972-06-26",
+   "launched": "1973-07-20",
+   "commissioned": "1974-09-30",
+   "decommissioned": "1998",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Razyashchiy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1972-09-28",
+   "launched": "1974-07-22",
+   "commissioned": "1974-12-30",
+   "decommissioned": "1992",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Druzhnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1973-10-12",
+   "launched": "1975-01-22",
+   "commissioned": "1975-09-30",
+   "decommissioned": "2002",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Deyatelnyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1972-06-21",
+   "launched": "1975-04-05",
+   "commissioned": "1975-12-25",
+   "decommissioned": "1995",
+   "status": "decommissioned",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Retivy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1974-06-12",
+   "launched": "1976-08-14",
+   "commissioned": "1976-12-28",
+   "decommissioned": "1995",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Bezzavetnyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1976-05-28",
+   "launched": "1977-05-07",
+   "commissioned": "1977-12-30",
+   "decommissioned": "2000",
+   "status": "decommissioned",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Zadornyy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1977-11-10",
+   "launched": "1979-03-25",
+   "commissioned": "1979-08-31",
+   "decommissioned": "2005",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Bezukoriznennyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1978-07-12",
+   "launched": "1979-06-03",
+   "commissioned": "1979-12-29",
+   "decommissioned": "2000",
+   "status": "decommissioned",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Ladnyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1979-05-25",
+   "launched": "1980-05-07",
+   "commissioned": "1980-12-29",
+   "status": "active",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Poryvistyy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1980-05-21",
+   "launched": "1981-05-16",
+   "commissioned": "1981-12-29",
+   "decommissioned": "1994",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Rezvyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1973-12-12",
+   "launched": "1975-05-30",
+   "commissioned": "1975-12-30",
+   "decommissioned": "2001",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Rezkiy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1974-07-28",
+   "launched": "1976-02-17",
+   "commissioned": "1976-09-30",
+   "decommissioned": "1995",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Razitelnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1975-02-11",
+   "launched": "1976-07-01",
+   "commissioned": "1976-12-31",
+   "decommissioned": "2004",
+   "status": "decommissioned",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Grozyashchiy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1975-05-04",
+   "launched": "1977-02-07",
+   "commissioned": "1977-09-30",
+   "decommissioned": "1995",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Neukrotimyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1976-01-22",
+   "launched": "1977-09-07",
+   "commissioned": "1977-12-30",
+   "decommissioned": "2009",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Gromkiy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1976-06-23",
+   "launched": "1978-04-11",
+   "commissioned": "1978-09-30",
+   "decommissioned": "1998",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Bessmennyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1977-01-11",
+   "launched": "1978-08-09",
+   "commissioned": "1978-12-26",
+   "decommissioned": "1998",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Gordelivy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1977-07-26",
+   "launched": "1979-05-03",
+   "commissioned": "1979-09-20",
+   "decommissioned": "1994",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Ryavnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1978-03-01",
+   "launched": "1979-09-01",
+   "commissioned": "1979-12-31",
+   "decommissioned": "1997",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Revnostnyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1978-03-01",
+   "launched": "1979-09-01",
+   "commissioned": "1979-12-31",
+   "decommissioned": "2003",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Pytlivyy",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "1979-06-27",
+   "launched": "1981-04-16",
+   "commissioned": "1981-11-30",
+   "status": "active",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Menzhinskiy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1981-08-14",
+   "launched": "1982-12-31",
+   "commissioned": "1983-12-29",
+   "decommissioned": "1998",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Dzerzhinskiy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1983-01-20",
+   "launched": "1984-03-02",
+   "commissioned": "1984-12-29",
+   "decommissioned": "2023",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Oryol",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1983-09-26",
+   "launched": "1985-11-02",
+   "commissioned": "1986-09-30",
+   "status": "reserve",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Pskov",
+   "zh": "普斯科夫號",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1985-12-26",
+   "launched": "1987-02-18",
+   "commissioned": "1987-12-29",
+   "decommissioned": "2002",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Anadyr",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1987-04-02",
+   "launched": "1988-03-02",
+   "commissioned": "1988-12-30",
+   "decommissioned": "2002",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Kedrov",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1988-04-04",
+   "launched": "1989-04-30",
+   "commissioned": "1989-12-28",
+   "decommissioned": "2002",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Vorovskiy",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1989-05-15",
+   "launched": "1990-07-28",
+   "commissioned": "1990-12-29",
+   "decommissioned": "2017",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Hetman Sahaidachny",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1990-10-05",
+   "launched": "1992-03-29",
+   "commissioned": "1993-04-02",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Hetman Vyshnevetskyi",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "laid_down": "1992-12-27",
+   "status": "scrapped",
+   "note": "1995 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Head no. 210",
+   "country": "SU",
+   "builder": "海灣造船廠（刻赤）",
+   "status": "scrapped",
+   "note": "1995 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Lyogky",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1974-04-22",
+   "launched": "1977-04-01",
+   "commissioned": "1977-09-29",
+   "decommissioned": "2003",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Letuchiy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1977-03-09",
+   "launched": "1978-03-19",
+   "commissioned": "1978-08-10",
+   "decommissioned": "2005",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Pylkiy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1977-05-06",
+   "launched": "1978-08-20",
+   "commissioned": "1978-12-28",
+   "decommissioned": "2012",
+   "status": "decommissioned",
+   "homeport": "波羅的海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Zharkiy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1974-04-16",
+   "launched": "1975-11-03",
+   "commissioned": "1976-06-29",
+   "decommissioned": "2002",
+   "status": "decommissioned",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Talwar",
+   "pennant": "F40",
+   "country": "SU",
+   "builder": "波羅的海造船廠",
+   "laid_down": "1999-03-10",
+   "launched": "2000-05-12",
+   "commissioned": "2003-06-18",
+   "status": "active",
+   "homeport": "孟買",
+   "src": "A",
+   "zh": "塔爾瓦號"
+  },
+  {
+   "name": "Trishul",
+   "pennant": "F43",
+   "country": "SU",
+   "builder": "波羅的海造船廠",
+   "laid_down": "1999-09-24",
+   "launched": "2000-10-24",
+   "commissioned": "2003-06-25",
+   "status": "active",
+   "homeport": "孟買",
+   "src": "A",
+   "zh": "三叉戟號"
+  },
+  {
+   "name": "Tabar",
+   "country": "SU",
+   "builder": "波羅的海造船廠",
+   "laid_down": "2000-05-26",
+   "launched": "2001-05-25",
+   "commissioned": "2004-04-19",
+   "status": "active",
+   "homeport": "孟買",
+   "src": "A",
+   "zh": "塔巴爾號"
+  },
+  {
+   "name": "Teg",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2007-07-28",
+   "launched": "2009-10-27",
+   "commissioned": "2012-04-27",
+   "status": "active",
+   "homeport": "孟買",
+   "src": "A",
+   "zh": "特格號"
+  },
+  {
+   "name": "Tarkash",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2007-10-27",
+   "launched": "2010-06-23",
+   "commissioned": "2012-11-09",
+   "status": "active",
+   "homeport": "孟買",
+   "src": "A",
+   "zh": "塔爾卡什號"
+  },
+  {
+   "name": "Trikand",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2008-06-12",
+   "launched": "2011-05-25",
+   "commissioned": "2013-06-29",
+   "status": "active",
+   "homeport": "孟買",
+   "src": "A",
+   "zh": "特里坎德號"
+  },
+  {
+   "name": "Admiral Grigorovich",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2010-12-18",
+   "launched": "2014-03-14",
+   "commissioned": "2016-03-11",
+   "status": "active",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Admiral Essen",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2011-07-08",
+   "launched": "2014-11-07",
+   "commissioned": "2016-06-07",
+   "status": "active",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Admiral Makarov",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2012-02-29",
+   "launched": "2015-09-02",
+   "commissioned": "2017-12-27",
+   "status": "active",
+   "homeport": "黑海艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Tushil",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2013-07-13",
+   "launched": "2016-03-05",
+   "commissioned": "2024-12-09",
+   "status": "transferred",
+   "homeport": "孟買",
+   "to": "IN",
+   "src": "A",
+   "zh": "圖希爾號"
+  },
+  {
+   "name": "Tamal",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "laid_down": "2013-11-15",
+   "launched": "2017-11-16",
+   "commissioned": "2025-07-01",
+   "status": "transferred",
+   "homeport": "孟買",
+   "to": "IN",
+   "src": "A",
+   "zh": "塔馬爾號"
+  },
+  {
+   "name": "Admiral Kornilov",
+   "country": "SU",
+   "builder": "揚塔爾船廠（加里寧格勒）",
+   "launched": "2017-11-16",
+   "status": "transferred",
+   "to": "IN",
+   "note": "2016 年移交",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

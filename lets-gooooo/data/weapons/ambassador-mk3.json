@@ -1,0 +1,297 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ambassador-mk3",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "fast-attack",
+ "icon": "ship",
+ "name": {
+  "zh": "大使 Mk III 級飛彈快艇（埃扎特級）",
+  "en": "Ambassador MK III missile boat"
+ },
+ "year": 2013,
+ "maker": "VT 哈爾特海事（密西西比）",
+ "countries": [
+  "EG"
+ ],
+ "branches": {
+  "EG": [
+   "navy"
+  ]
+ },
+ "summary": "美國替埃及建造的飛彈快艇，2013–2014 年服役四艘，600 噸的船身裝八枚魚叉飛彈、公羊飛彈與方陣。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 600,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 63,
+   "src": "fr"
+  },
+  "beam_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 2,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 41,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 2000,
+   "text": "2,000（15 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 8,
+   "src": "A"
+  },
+  "crew": {
+   "value": 36,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "MTU 柴油機 ×4；4 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 30000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  },
+  "aviation": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "600",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "41",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "防衛蘇伊士運河兩端與紅海、地中海沿岸。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Ambassador MK III missile boat",
+   "url": "https://en.wikipedia.org/wiki/Ambassador_MK_III_missile_boat"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Ambassador Mk III",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Ambassador_Mk_III"
+  }
+ },
+ "aliases": [
+  "Ambassador Mk III",
+  "Ezzat",
+  "埃扎特級"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MTU 柴油機",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Thales MRR-3D NG 三維雷達",
+    "src": "A"
+   },
+   {
+    "name": "Thales Scout 對海搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Thales STING-EO Mk2 射控雷達與光電",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "TACTICOS 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "箔條與紅外線誘餌發射器",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "電子偵收與干擾系統",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "harpoon",
+    "note": "8 座四聯裝",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "RIM-116 公羊飛彈",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "id": "ciws",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   }
+  ],
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ambassador MK III missile boat",
+    "法文維基百科：Classe Ambassador Mk III"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "S. Ezzat",
+   "pennant": "682",
+   "country": "EG",
+   "commissioned": "2013-11-19",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "F. Zekry",
+   "pennant": "684",
+   "country": "EG",
+   "commissioned": "2013",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "M. Fahmy",
+   "pennant": "686",
+   "country": "EG",
+   "commissioned": "2015",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "A. Gad",
+   "pennant": "688",
+   "country": "EG",
+   "commissioned": "2015",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}
