@@ -1,0 +1,200 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk45-astor",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 45 核魚雷（ASTOR）",
+  "en": "Mark 45 torpedo"
+ },
+ "year": 1958,
+ "maker": "西屋電氣",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "美國潛艦的線導核魚雷，用來對付又深又快的蘇聯潛艦。因為核彈頭必須有人控制，引爆命令只能從潛艦透過導線下達，魚雷自己沒有引信也不會找目標。",
+ "signature": [
+  {
+   "name": "線導核魚雷",
+   "text": "核彈頭不准自己引爆，必須靠導線由潛艦下令，所以線一直要接到爆炸那一刻。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 13.7,
+   "text": "10–13.7",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 40,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 45 torpedo",
+    "德文維基百科：Mark-45-ASTOR",
+    "法文維基百科：Mark 45 ASTOR",
+    "日文維基百科：Mk45 (魚雷)",
+    "俄文維基百科：Mark 45 (торпеда)",
+    "瑞典文維基百科：Mark 45 ASTOR",
+    "中文維基百科：Mk 45型魚雷"
+   ]
+  },
+  "weight_kg": {
+   "value": 1057,
+   "text": "1,004–1,159，依型別",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.72,
+   "src": "de"
+  },
+  "diameter_cm": {
+   "value": 48.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "W34 核彈頭，以當量計"
+  },
+  "warhead_type": {
+   "value": "W34 核彈頭，11 千噸（Mod 0）或 9 千噸",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "陀螺儀與線導",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 45 torpedo",
+    "德文維基百科：Mark-45-ASTOR",
+    "法文維基百科：Mark 45 ASTOR",
+    "日文維基百科：Mk45 (魚雷)",
+    "俄文維基百科：Mark 45 (торпеда)",
+    "瑞典文維基百科：Mark 45 ASTOR",
+    "中文維基百科：Mk 45型魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13.7",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "40",
+   "節",
+   "A"
+  ],
+  [
+   "當量",
+   "11",
+   "千噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 45 Mod 0",
+   "year": 1958,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "共生產 600 枚，1976 年起由 Mk 48 取代。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mark 45 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_45_torpedo"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mark-45-ASTOR",
+   "url": "https://de.wikipedia.org/wiki/Mark-45-ASTOR"
+  }
+ },
+ "aliases": [
+  "mark 45 torpedo",
+  "astor",
+  "mk 45 torpedo",
+  "阿斯特核魚雷"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "Mod 0 沒有尋標器",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "電動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W34 核彈頭",
+    "note": "11 千噸",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "潛艦經導線下令引爆",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "彈體較細，需要導軌",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "線導，由潛艦下令引爆",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有 Mk 45 Mod 1／Mod 2（當量降為 9 千噸）；條目沒有寫明年份。",
+ "combat_note": "從未用於實戰。"
+}

@@ -1,0 +1,251 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk54",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 54 輕型魚雷",
+  "en": "Mark 54 lightweight torpedo"
+ },
+ "year": 2004,
+ "maker": "雷神",
+ "countries": [
+  "US",
+  "AU",
+  "BR",
+  "CA",
+  "GB",
+  "NL",
+  "IN",
+  "MX",
+  "NO",
+  "DE"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "NL": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "MX": [
+   "navy",
+   "air"
+  ],
+  "NO": [
+   "air"
+  ],
+  "DE": [
+   "navy"
+  ]
+ },
+ "summary": "把 Mk 50 的尋標段接到 Mk 46 的彈頭與引擎上，再換新的數位處理器，專門對付沿海淺水的安靜柴電潛艦。P-8A 可替它裝上滑翔翼組，從高空投放。",
+ "specs": {
+  "range": {
+   "value": 9.1,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 40,
+   "text": "40 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 450,
+   "text": "450 以上（估計）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 276,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.72,
+   "src": "de"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 43.9,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "PBXN-103 高爆藥，威力約 108 公斤 TNT",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "主動／被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "奧托 II 型燃料往復式外燃機",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "Mk 32 魚雷管、反潛機與直升機、垂直發射阿斯洛克",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "83.9 萬美元（2014 會計年度）",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 54 lightweight torpedo",
+    "德文維基百科：Mark-54-Torpedo",
+    "西班牙文維基百科：Torpedo ligero Mark 54 MAKO",
+    "法文維基百科：Torpille Mark 54",
+    "日文維基百科：Mk54 (魚雷)",
+    "俄文維基百科：Mark 54 (торпеда)",
+    "瑞典文維基百科：Mark 54 (torped)",
+    "中文維基百科：Mk 54型魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "9.1",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "40+",
+   "節",
+   "A"
+  ],
+  [
+   "單價",
+   "83.9 萬",
+   "美元",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 54 Mod 0",
+   "year": 2004,
+   "src": "A"
+  },
+  {
+   "name": "Mk 54 Mod 1",
+   "year": 2021,
+   "note": "升級聲納與運算硬體",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "水面艦從魚雷管射出，直升機低空投放，P-8A 則用滑翔翼組在高空投放。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mark 54 lightweight torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_54_lightweight_torpedo"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mark-54-Torpedo",
+   "url": "https://de.wikipedia.org/wiki/Mark-54-Torpedo"
+  }
+ },
+ "aliases": [
+  "mark 54",
+  "mk.54",
+  "mako",
+  "鯖鯊魚雷",
+  "mk54 魚雷",
+  "lht"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "Mk 50 系列聲納尋標段",
+    "note": "加新的數位處理器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "往復式外燃機",
+    "note": "奧托 II 型燃料，沿用 Mk 46",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "43.9 kg PBXN-103 彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 54 lightweight torpedo",
+    "德文維基百科：Mark-54-Torpedo",
+    "西班牙文維基百科：Torpedo ligero Mark 54 MAKO",
+    "法文維基百科：Torpille Mark 54",
+    "日文維基百科：Mk54 (魚雷)",
+    "俄文維基百科：Mark 54 (торпеда)",
+    "瑞典文維基百科：Mark 54 (torped)",
+    "中文維基百科：Mk 54型魚雷"
+   ]
+  },
+  "launcher": [
+   {
+    "id": "mk32",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 54 lightweight torpedo",
+    "德文維基百科：Mark-54-Torpedo",
+    "西班牙文維基百科：Torpedo ligero Mark 54 MAKO",
+    "法文維基百科：Torpille Mark 54",
+    "日文維基百科：Mk54 (魚雷)",
+    "俄文維基百科：Mark 54 (торпеда)",
+    "瑞典文維基百科：Mark 54 (torped)",
+    "中文維基百科：Mk 54型魚雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向，適合淺水",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "combat_note": "沒有實戰紀錄；2014 年美軍測試報告認為早期型未達作戰要求，後來推出 Mod 1。"
+}

@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "giat-30",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "GIAT 30 mm 航空機砲（30M791）",
+  "en": "GIAT 30"
+ },
+ "year": 1988,
+ "maker": "奈克斯特（原 GIAT）",
+ "countries": [
+  "FR",
+  "DE",
+  "ES",
+  "AU",
+  "EG",
+  "IN",
+  "QA",
+  "GR",
+  "HR"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy",
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "EG": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "HR": [
+   "navy"
+  ]
+ },
+ "summary": "飆風戰機的機砲。七個彈膛由電動馬達轉動，不等氣體驅動，扣扳機瞬間就有全速；每分鐘 2,500 發，是單管機砲中最快的之一。直升機版 M781 裝在虎式攻擊直升機。",
+ "signature": [
+  {
+   "name": "馬達帶動的轉膛砲",
+   "text": "七個彈膛由電動馬達推動，不必等第一發的氣體，扣下扳機就全速。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GIAT 30",
+    "日文維基百科：30 M 791",
+    "德文維基百科：GIAT 30",
+    "法文維基百科：Nexter 30",
+    "義大利文維基百科：DEFA 791",
+    "中文維基百科：GIAT 30機炮"
+   ]
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GIAT 30",
+    "日文維基百科：30 M 791",
+    "德文維基百科：GIAT 30",
+    "法文維基百科：Nexter 30",
+    "義大利文維基百科：DEFA 791",
+    "中文維基百科：GIAT 30機炮"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 2500,
+   "text": "300、600、1,500、2,500 可選",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1025,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GIAT 30",
+    "日文維基百科：30 M 791",
+    "德文維基百科：GIAT 30",
+    "法文維基百科：Nexter 30",
+    "義大利文維基百科：DEFA 791",
+    "中文維基百科：GIAT 30機炮"
+   ]
+  },
+  "elevation_deg": {
+   "na": "戰機型固定裝在機身"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GIAT 30",
+    "日文維基百科：30 M 791",
+    "德文維基百科：GIAT 30",
+    "法文維基百科：Nexter 30",
+    "義大利文維基百科：DEFA 791",
+    "中文維基百科：GIAT 30機炮"
+   ]
+  },
+  "weight_t": {
+   "value": 0.12,
+   "src": "A"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "戰機射控系統",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "2,500",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,025",
+   "m/s",
+   "A"
+  ],
+  [
+   "全重",
+   "120",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "30M791",
+   "year": 1988,
+   "note": "戰機用",
+   "src": "ja"
+  }
+ ],
+ "usage": [
+  {
+   "text": "取代老式的 DEFA 550 系列。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：GIAT 30",
+   "url": "https://en.wikipedia.org/wiki/GIAT_30"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：30 M 791",
+   "url": "https://ja.wikipedia.org/wiki/30_M_791"
+  }
+ },
+ "aliases": [
+  "giat 30",
+  "30m791",
+  "30m781",
+  "nexter 30",
+  "30 m 791"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×150 mmB（M791）",
+    "src": "A"
+   },
+   {
+    "name": "30×113 mmB（M781）",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "戰機與直升機射控系統",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "機身內固定（M791）",
+    "src": "A"
+   },
+   {
+    "name": "機鼻砲塔（M781）",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有 30M781（直升機用，65 公斤、每分鐘 750 發）；條目沒有寫明年份。",
+ "combat_note": "搭載機的戰史見飆風與虎式頁面。"
+}

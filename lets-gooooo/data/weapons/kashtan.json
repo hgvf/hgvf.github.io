@@ -1,0 +1,192 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kashtan",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "短劍近迫武器系統（3K87／卡什坦）",
+  "en": "Kortik CIWS"
+ },
+ "year": 1989,
+ "maker": "圖拉機械廠／KBP 設計局",
+ "countries": [
+  "RU",
+  "CN",
+  "IN"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "俄國把兩門六管 30 mm 機砲和飛彈裝在同一座砲塔上：遠一點用飛彈、漏網的再用機砲，每分鐘最多打一萬發。庫茲涅佐夫號航艦與基洛夫級都有。",
+ "signature": [
+  {
+   "name": "機砲和飛彈裝在同一座砲塔",
+   "text": "遠的用飛彈打，漏網的用兩門六管機砲收尾。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "de"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "機砲 0.5–4",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 9000,
+   "text": "改良型 10,000",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 860,
+   "text": "860；改良型脫殼穿甲彈 1,100",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 1000,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 15500,
+   "text": "改良型 12,500",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雷達與光電自動追蹤",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kortik CIWS",
+    "德文維基百科：3K87 Kortik",
+    "西班牙文維基百科：Kashtan CIWS",
+    "法文維基百科：3K87 Kortik",
+    "義大利文維基百科：Kortik (CIWS)",
+    "日文維基百科：コールチク",
+    "俄文維基百科：Кортик (зенитный ракетно-артиллерийский комплекс)",
+    "土耳其文維基百科：Kashtan CIWS",
+    "中文維基百科：匕首近迫武器系統"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆破片、破片曳光、脫殼穿甲",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "9,000",
+   "發/分",
+   "A"
+  ],
+  [
+   "機砲射程",
+   "4",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "15.5",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "短劍",
+   "year": 1989,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "一座指揮模組可帶多座戰鬥模組，庫茲涅佐夫號裝了八座。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kortik CIWS",
+   "url": "https://en.wikipedia.org/wiki/Kortik_CIWS"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：3K87 Kortik",
+   "url": "https://de.wikipedia.org/wiki/3K87_Kortik"
+  }
+ },
+ "aliases": [
+  "kashtan",
+  "kortik",
+  "3k87",
+  "cads-n-1",
+  "кортик",
+  "каштан",
+  "卡什坦"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "兩門 AO-18 六管 30 mm 轉管砲",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "指揮模組搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "戰鬥模組追蹤雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光電追蹤儀",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "30×165 mm 砲彈",
+    "src": "A"
+   },
+   {
+    "name": "9M311 飛彈",
+    "note": "與陸軍通古斯卡系統相同",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "sovremenny-class",
+    "note": "中國後期艦",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有卡什坦-M（較輕、射速更快）；條目沒有寫明年份。",
+ "combat_note": "沒有實戰紀錄。"
+}

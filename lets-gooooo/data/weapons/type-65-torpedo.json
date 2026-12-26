@@ -1,0 +1,241 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-65-torpedo",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "65 型超重型魚雷（65-73／65-76）",
+  "en": "Type 65 torpedo"
+ },
+ "year": 1973,
+ "maker": "蘇聯 NII-400 研究所",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯專為對付美國航艦打造的巨型魚雷，直徑 650 mm、長 9 公尺，一枚就裝近半噸炸藥。俄國官員認為 2000 年庫斯克號潛艦沉沒，就是一枚 65-76A 爆炸造成。",
+ "signature": [
+  {
+   "name": "650 mm 超大口徑",
+   "text": "比一般 533 mm 魚雷粗一圈，專門打航艦；靠朝上的感測器左右掃，沿船尾航跡追上去。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 100,
+   "text": "50（50 節）；100（30 節）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 50,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 65 torpedo",
+    "俄文維基百科：65-73",
+    "德文維基百科：Typ-65-Torpedo",
+    "西班牙文維基百科：Torpedo Tipo 65",
+    "法文維基百科：Torpille Type 65",
+    "義大利文維基百科：Tipo 65",
+    "瑞典文維基百科：Torped 65-73",
+    "中文維基百科：65型魚雷"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 65 torpedo",
+    "俄文維基百科：65-73",
+    "德文維基百科：Typ-65-Torpedo",
+    "西班牙文維基百科：Torpedo Tipo 65",
+    "法文維基百科：Torpille Type 65",
+    "義大利文維基百科：Tipo 65",
+    "瑞典文維基百科：Torped 65-73",
+    "中文維基百科：65型魚雷"
+   ]
+  },
+  "length_m": {
+   "value": 9.14,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 65,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 450,
+   "text": "450 或 557",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆；65-73 為核彈頭",
+   "src": "ru"
+  },
+  "guidance": {
+   "value": "主動／被動聲納與線導",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "高濃度過氧化氫與煤油，可能為燃氣渦輪",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦 650 mm 魚雷管",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 65 torpedo",
+    "俄文維基百科：65-73",
+    "德文維基百科：Typ-65-Torpedo",
+    "西班牙文維基百科：Torpedo Tipo 65",
+    "法文維基百科：Torpille Type 65",
+    "義大利文維基百科：Tipo 65",
+    "瑞典文維基百科：Torped 65-73",
+    "中文維基百科：65型魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "A"
+  ],
+  [
+   "直徑",
+   "650",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "65-73",
+   "year": 1973,
+   "note": "無導引、核彈頭",
+   "src": "ru"
+  },
+  {
+   "name": "65-76",
+   "year": 1976,
+   "note": "高爆彈頭加歸向",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從航艦護衛圈外發射，專打大型水面艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2000-08-12",
+   "conflict": "庫斯克號沉沒事故（非作戰）",
+   "who": "俄國核潛艦庫斯克號",
+   "result": "俄國官方調查認定是一枚 65-76A 魚雷爆炸，導致潛艦沉沒",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 65 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Type_65_torpedo"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：65-73",
+   "url": "https://ru.wikipedia.org/wiki/65-73"
+  }
+ },
+ "aliases": [
+  "65-76",
+  "65-76a",
+  "kit",
+  "type 65",
+  "65-73",
+  "鯨魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "過氧化氫與煤油引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "450 或 557 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "650 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "oscar-class",
+    "note": "庫斯克號屬此級",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 65 torpedo",
+    "俄文維基百科：65-73",
+    "德文維基百科：Typ-65-Torpedo",
+    "西班牙文維基百科：Torpedo Tipo 65",
+    "法文維基百科：Torpille Type 65",
+    "義大利文維基百科：Tipo 65",
+    "瑞典文維基百科：Torped 65-73",
+    "中文維基百科：65型魚雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納",
+   "note": "",
+   "src": "A"
+  }
+ ]
+}

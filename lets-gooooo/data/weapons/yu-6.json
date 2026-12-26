@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yu-6",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "魚六重型魚雷",
+  "en": "Yu-6 torpedo"
+ },
+ "year": 2005,
+ "maker": "西安精密機械研究所",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "中國第一種從設計之初就能同時打潛艦與水面艦的重型魚雷，地位相當於美國 Mk 48；一般認為參考了漁民撈獲的 Mk 48 樣品。",
+ "specs": {
+  "range": {
+   "value": 45,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 65,
+   "text": "攻擊時最高 65",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-6 torpedo",
+    "中文維基百科：鱼-6鱼雷",
+    "法文維基百科：Torpille Yu-6"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-6 torpedo",
+    "中文維基百科：鱼-6鱼雷",
+    "法文維基百科：Torpille Yu-6"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-6 torpedo",
+    "中文維基百科：鱼-6鱼雷",
+    "法文維基百科：Torpille Yu-6"
+   ]
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-6 torpedo",
+    "中文維基百科：鱼-6鱼雷",
+    "法文維基百科：Torpille Yu-6"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導，主動／被動聲納與尾流歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "奧托 II 型燃料斜盤活塞引擎，噴射推進器",
+   "src": "zh"
+  },
+  "launch_platforms": {
+   "value": "潛艦 533 mm 魚雷管",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-6 torpedo",
+    "中文維基百科：鱼-6鱼雷",
+    "法文維基百科：Torpille Yu-6"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "45",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "65",
+   "節",
+   "A"
+  ],
+  [
+   "直徑",
+   "533",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "中國新式潛艦的主力魚雷。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Yu-6 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Yu-6_torpedo"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：鱼-6鱼雷",
+   "url": "https://zh.wikipedia.org/wiki/鱼-6鱼雷"
+  }
+ },
+ "aliases": [
+  "yu 6",
+  "yu-6",
+  "鱼-6",
+  "魚-6"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納與尾流尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "斜盤活塞引擎",
+    "note": "奧托 II 型燃料",
+    "src": "zh"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納或尾流歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "公開資料很少，沒有查到分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

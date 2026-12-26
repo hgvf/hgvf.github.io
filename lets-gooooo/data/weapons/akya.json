@@ -1,0 +1,188 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "akya",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "阿克亞重型魚雷（Akya）",
+  "en": "Roketsan Akya"
+ },
+ "year": 2024,
+ "maker": "羅克桑（Roketsan）",
+ "countries": [
+  "TR"
+ ],
+ "branches": {
+  "TR": [
+   "navy"
+  ]
+ },
+ "summary": "土耳其第一種自製重型魚雷，2009 年起由海軍研究中心、TÜBİTAK 與羅克桑分工研發。2023 年 12 月第一次帶實彈頭試射，把靶艦擊沉。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "50 以上",
+   "src": "tr"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "45 以上",
+   "src": "tr"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roketsan Akya",
+    "土耳其文維基百科：Akya (torpido)"
+   ]
+  },
+  "weight_kg": {
+   "value": 1200,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "tr"
+  },
+  "warhead_kg": {
+   "value": 365,
+   "text": "350–380",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "不敏感彈頭，在水下爆炸",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光纖線導，主動與被動聲納、尾流歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "無刷直流馬達、對轉螺旋槳",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "tr"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roketsan Akya",
+    "土耳其文維基百科：Akya (torpido)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50+",
+   "km",
+   "tr"
+  ],
+  [
+   "航速",
+   "45+",
+   "節",
+   "tr"
+  ],
+  [
+   "直徑",
+   "533",
+   "mm",
+   "tr"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "用來取代向外國買的潛艦魚雷；2021 年起由潛艦試射。",
+   "src": "tr"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Roketsan Akya",
+   "url": "https://en.wikipedia.org/wiki/Roketsan_Akya"
+  },
+  "tr": {
+   "type": "Wikipedia",
+   "title": "土耳其文維基百科：Akya (torpido)",
+   "url": "https://tr.wikipedia.org/wiki/Akya_(torpido)"
+  }
+ },
+ "aliases": [
+  "akya",
+  "roketsan akya",
+  "阿克雅魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動與被動聲納尋標器",
+    "note": "TÜBİTAK 研製",
+    "src": "tr"
+   }
+  ],
+  "motor": [
+   {
+    "name": "無刷直流電動機",
+    "note": "高能電化學電池供電",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "羅克桑研製的彈頭",
+    "src": "tr"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 潛艦魚雷管",
+    "src": "tr"
+   }
+  ],
+  "platform": [
+   {
+    "id": "type-209",
+    "note": "2021 年由居爾號潛艦試射",
+    "src": "tr"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Roketsan Akya",
+    "土耳其文維基百科：Akya (torpido)"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "自帶聲納尋標（TÜBİTAK 研製）",
+   "note": "",
+   "src": "tr"
+  }
+ ],
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄；2023 年 12 月 27 日試射擊沉靶艦。"
+}

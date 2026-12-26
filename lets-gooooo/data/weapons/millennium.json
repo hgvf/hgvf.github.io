@@ -1,0 +1,164 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "millennium",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "千禧砲（GDM-008）",
+  "en": "Rheinmetall Oerlikon Millennium Gun"
+ },
+ "year": 2003,
+ "maker": "萊茵金屬防空（原厄利孔）",
+ "countries": [
+  "DK",
+  "ID",
+  "VE"
+ ],
+ "branches": {
+  "DK": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "VE": [
+   "navy"
+  ]
+ },
+ "summary": "用「聰明彈藥」取代高射速的近迫砲：每發砲彈出膛瞬間量好速度、設定引信，飛到飛彈前方炸開，放出 152 顆鎢珠形成彈幕。只要一根砲管，砲塔上連雷達都沒有。",
+ "signature": [
+  {
+   "name": "每發放出 152 顆鎢珠",
+   "text": "砲彈出膛時才設定引信，飛到目標前方炸開成一片彈幕，用不著極高射速。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 35,
+   "src": "fr"
+  },
+  "range_gun": {
+   "value": 5,
+   "text": "3.5–5",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1000,
+   "text": "連發 1,000；快速單發 200",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1175,
+   "text": "AHEAD 1,050；高爆 1,175；脫殼穿甲 1,440",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 252,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3300,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "由艦上雷達或光電儀外部指揮",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Rheinmetall Oerlikon Millennium Gun",
+    "法文維基百科：Oerlikon Millennium",
+    "義大利文維基百科：Rheinmetall Oerlikon Millennium",
+    "日文維基百科：エリコン ミレニアム",
+    "俄文維基百科：35-мм артиллерийская установка Oerlikon Millennium",
+    "中文維基百科：萊茵金屬歐瑞康千禧年機炮"
+   ]
+  },
+  "ammo_type": {
+   "value": "AHEAD 程式化空爆彈（152 顆鎢珠）、高爆、脫殼穿甲",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,000",
+   "發/分",
+   "A"
+  ],
+  [
+   "射程",
+   "5",
+   "km",
+   "A"
+  ],
+  [
+   "彈艙",
+   "252",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "丹麥、印尼、委內瑞拉海軍使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Rheinmetall Oerlikon Millennium Gun",
+   "url": "https://en.wikipedia.org/wiki/Rheinmetall_Oerlikon_Millennium_Gun"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Oerlikon Millennium",
+   "url": "https://fr.wikipedia.org/wiki/Oerlikon_Millennium"
+  }
+ },
+ "aliases": [
+  "millennium gun",
+  "gdm-008",
+  "oerlikon millennium",
+  "35 mm millennium",
+  "千禧年砲"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "35 mm 單管四膛轉膛砲",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "none": "砲塔上沒有雷達，由艦上射控系統指揮",
+   "src": "A"
+  },
+  "sensor": [
+   {
+    "name": "選配電視攝影機",
+    "note": "緊急時人工瞄準",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "AHEAD 程式化空爆彈",
+    "note": "每發 152 顆 3.3 g 鎢珠",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "陸用近親是 35/1000 防空砲與空中遊俠。",
+ "combat_note": "沒有實戰紀錄。"
+}

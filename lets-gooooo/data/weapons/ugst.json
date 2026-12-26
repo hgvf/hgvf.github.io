@@ -1,0 +1,200 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ugst",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "UGST「物理學家」重型魚雷",
+  "en": "UGST Fizik"
+ },
+ "year": 2002,
+ "maker": "達格狄塞爾工廠（卡斯皮斯克）",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "俄國用來取代 USET-80 的通用重型魚雷，採模組化設計，燒單一燃料，由軸向活塞引擎推動；北風之神級等新潛艦使用。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "src": "ru"
+  },
+  "speed_kn": {
+   "value": 50,
+   "src": "ru"
+  },
+  "depth_m": {
+   "value": 500,
+   "src": "ru"
+  },
+  "weight_kg": {
+   "value": 2200,
+   "src": "ru"
+  },
+  "length_m": {
+   "value": 7.2,
+   "src": "ru"
+  },
+  "diameter_cm": {
+   "value": 53.4,
+   "src": "ru"
+  },
+  "warhead_kg": {
+   "value": 300,
+   "src": "ru"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "ru"
+  },
+  "guidance": {
+   "value": "線導（最遠 25 公里）或聲納歸向",
+   "src": "ru"
+  },
+  "propulsion": {
+   "value": "軸向活塞引擎",
+   "src": "ru"
+  },
+  "launch_platforms": {
+   "value": "潛艦、水面艦",
+   "src": "ru"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yasen-class submarine",
+    "Wikipedia：UGST",
+    "俄文維基百科：Универсальная глубоководная самонаводящаяся торпеда"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yasen-class submarine",
+    "Wikipedia：UGST",
+    "俄文維基百科：Универсальная глубоководная самонаводящаяся торпеда"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "ru"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "ru"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "ru"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "潛艦與水面艦都能發射，打潛艦也打水面艦。",
+   "src": "ru"
+  },
+  {
+   "text": "發射時幾乎無聲，不容易暴露開火潛艦的位置。",
+   "src": "B"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "Y": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Yasen-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Yasen-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UGST",
+   "url": "https://en.wikipedia.org/wiki/UGST"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Универсальная глубоководная самонаводящаяся торпеда",
+   "url": "https://ru.wikipedia.org/wiki/Универсальная_глубоководная_самонаводящаяся_торпеда"
+  }
+ },
+ "aliases": [
+  "ugst",
+  "fizik",
+  "физик",
+  "угст",
+  "物理學家魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "ru"
+   }
+  ],
+  "motor": [
+   {
+    "name": "軸向活塞引擎",
+    "src": "ru"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "300 kg 高爆彈頭",
+    "src": "ru"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yasen-class submarine",
+    "Wikipedia：UGST",
+    "俄文維基百科：Универсальная глубоководная самонаводящаяся торпеда"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "ru"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導射控系統",
+    "src": "ru"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導，最遠 25 公里",
+   "note": "",
+   "src": "ru"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "ru"
+  }
+ ],
+ "variants_note": "沒有查到分型年份。",
+ "combat_note": "沒有實戰紀錄。"
+}

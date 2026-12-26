@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "smart-asw",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "SMART 超音速反潛飛彈",
+  "en": "SMART"
+ },
+ "year": null,
+ "maker": "印度國防研究與發展組織（DRDO）",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "印度研發中的超長程反潛飛彈，用超音速飛彈把輕型魚雷送到 643 公里外，射程是一般反潛飛彈的十倍以上，等於在岸上就能攻擊遠海的潛艦。",
+ "signature": [
+  {
+   "name": "射程超過 600 公里的反潛飛彈",
+   "text": "用超音速飛彈載魚雷，打得比一般反潛火箭遠幾十倍。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 643,
+   "src": "fr"
+  },
+  "speed_kn": {
+   "na": "空中飛行，2.5 馬赫"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  },
+  "warhead_kg": {
+   "value": 50,
+   "text": "魚雷彈頭",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "輕型魚雷，帶 50 公斤高爆彈頭",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性導引，中途以資料鏈更新",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩級固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "8×8 發射車、水面艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "643",
+   "km",
+   "fr"
+  ],
+  [
+   "速度",
+   "2.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "50",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "仍在測試：2020、2021、2023、2024 年都有試射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SMART (missile)",
+   "url": "https://en.wikipedia.org/wiki/SMART_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：SMART (missile)",
+   "url": "https://fr.wikipedia.org/wiki/SMART_(missile)"
+  }
+ },
+ "aliases": [
+  "smart",
+  "supersonic missile assisted release of torpedo",
+  "智慧反潛飛彈"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "由放出的魚雷負責歸向",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "兩級固體火箭引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "shyena",
+    "note": "先進輕型魚雷",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "8×8 塔特拉發射車上的發射筒",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "雙向資料鏈",
+    "note": "接收飛機或軍艦的潛艦位置",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART (missile)",
+    "法文維基百科：SMART (missile)",
+    "韓文維基百科：SMART (미사일)"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2020 年首次試射，仍在測試",
+  "src": "A"
+ },
+ "guidance": [
+  {
+   "phase": "飛行",
+   "method": "慣性導引加資料鏈更新",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "魚雷入水後自行歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

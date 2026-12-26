@@ -1,0 +1,184 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ak-100",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-large",
+ "icon": "gun",
+ "name": {
+  "zh": "AK-100 單管 100 mm 艦砲",
+  "en": "AK-100"
+ },
+ "year": null,
+ "maker": "兵工廠設計局",
+ "countries": [
+  "RU",
+  "UA",
+  "IN"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯驅逐艦與巡防艦的 100 mm 全自動艦砲，砲塔裡不用人，每分鐘打 60 發。後繼的輕量版 A-190 只有 15 噸，射速反而更快。",
+ "specs": {
+  "caliber_mm": {
+   "value": 100,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 70,
+   "src": "ja"
+  },
+  "range_gun": {
+   "value": 21.5,
+   "text": "21.5；日文條目作 21",
+   "src": "fr"
+  },
+  "rate_of_fire": {
+   "value": 60,
+   "text": "50–60",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 880,
+   "src": "ja"
+  },
+  "shell_kg": {
+   "value": 15.6,
+   "src": "ja"
+  },
+  "elevation_deg": {
+   "value": "−10 至 +85",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 175,
+   "src": "ja"
+  },
+  "weight_t": {
+   "value": 34.94,
+   "src": "ja"
+  },
+  "crew": {
+   "value": 0,
+   "text": "砲塔內無人",
+   "src": "ja"
+  },
+  "fire_control": {
+   "value": "雷達射控，緊急時可在砲側瞄準",
+   "src": "ja"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "21.5",
+   "km",
+   "fr"
+  ],
+  [
+   "射速",
+   "60",
+   "發/分",
+   "A"
+  ],
+  [
+   "口徑",
+   "100",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "A-190",
+   "year": 1997,
+   "note": "輕量版，15 噸、每分鐘 80 發",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "裝在 1135、1154、1155 型等軍艦，A-190 供新一代小型艦使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AK-100 (naval gun)",
+   "url": "https://en.wikipedia.org/wiki/AK-100_(naval_gun)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AK-100 (両用砲)",
+   "url": "https://ja.wikipedia.org/wiki/AK-100_(両用砲)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AK-100 (canon naval)",
+   "url": "https://fr.wikipedia.org/wiki/AK-100_(canon_naval)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АК-100",
+   "url": "https://ru.wikipedia.org/wiki/АК-100"
+  }
+ },
+ "aliases": [
+  "ak-100",
+  "zif-91",
+  "ак-100",
+  "a-190",
+  "100 mm ak-100"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "100 mm 高爆與防空砲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "射控雷達",
+    "note": "緊急時砲側瞄準",
+    "src": "ja"
+   }
+  ],
+  "mount": [
+   {
+    "name": "單管無人砲塔",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "krivak-class",
+    "src": "ru"
+   },
+   {
+    "id": "kirov-class",
+    "note": "烏沙科夫海軍上將號",
+    "src": "ru"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "1970 年代服役（原型 1967 年）",
+  "src": "A"
+ },
+ "combat_note": "查過的資料沒有單獨列出戰果。"
+}

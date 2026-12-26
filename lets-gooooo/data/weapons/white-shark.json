@@ -1,0 +1,207 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "white-shark",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "白鯊重型魚雷（K731）",
+  "en": "K731 White Shark"
+ },
+ "year": 2004,
+ "maker": "LIG Nex1／韓國國防科學研究所",
+ "countries": [
+  "KR"
+ ],
+ "branches": {
+  "KR": [
+   "navy"
+  ]
+ },
+ "summary": "南韓第一種自製重型魚雷，價格不到德國 SUT 的一半。2003 年兩次試射失敗、延後一年，修正程式後才服役；它以自己尋找目標為主，不靠導線。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 35,
+   "text": "35 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K731 White Shark",
+    "韓文維基百科：백상어 어뢰",
+    "法文維基百科：Torpille K731 White Shark",
+    "日文維基百科：白鮫 (魚雷)",
+    "中文維基百科：白鯊魚雷"
+   ]
+  },
+  "weight_kg": {
+   "value": 1100,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 48.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 370,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦 533 mm 魚雷管",
+   "src": "ko"
+  },
+  "unit_cost": {
+   "value": "約 9.5 億韓元（79 萬美元）",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K731 White Shark",
+    "韓文維基百科：백상어 어뢰",
+    "法文維基百科：Torpille K731 White Shark",
+    "日文維基百科：白鮫 (魚雷)",
+    "中文維基百科：白鯊魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "30",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "35+",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "370",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "南韓潛艦自製魚雷的起點，取代向德國買的 SUT。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：K731 White Shark",
+   "url": "https://en.wikipedia.org/wiki/K731_White_Shark"
+  },
+  "ko": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：백상어 어뢰",
+   "url": "https://ko.wikipedia.org/wiki/백상어_어뢰"
+  }
+ },
+ "aliases": [
+  "k731",
+  "white shark",
+  "백상어",
+  "白鯊魚雷",
+  "baek sang eo"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K731 White Shark",
+    "韓文維基百科：백상어 어뢰",
+    "法文維基百科：Torpille K731 White Shark",
+    "日文維基百科：白鮫 (魚雷)",
+    "中文維基百科：白鯊魚雷"
+   ]
+  },
+  "warhead": [
+   {
+    "name": "370 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K731 White Shark",
+    "韓文維基百科：백상어 어뢰",
+    "法文維基百科：Torpille K731 White Shark",
+    "日文維基百科：白鮫 (魚雷)",
+    "中文維基百科：白鯊魚雷"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "ko"
+   }
+  ],
+  "platform": [
+   {
+    "id": "type-209",
+    "note": "張保皋級",
+    "src": "ko"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K731 White Shark",
+    "韓文維基百科：백상어 어뢰",
+    "法文維基百科：Torpille K731 White Shark",
+    "日文維基百科：白鮫 (魚雷)",
+    "中文維基百科：白鯊魚雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型；後繼是線導的虎鯊魚雷。",
+ "combat_note": "沒有實戰紀錄。"
+}

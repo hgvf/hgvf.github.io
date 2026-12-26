@@ -1,0 +1,205 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "f17",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "F17 重型魚雷",
+  "en": "F17 torpedo"
+ },
+ "year": 1971,
+ "maker": "法國造艦局（DTCN）",
+ "countries": [
+  "FR",
+  "ES",
+  "SA",
+  "PK"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "SA": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
+ "summary": "法國 1970 年代的線導反艦魚雷，可在線導與自主被動歸向之間即時切換。法國已改用 F21，巴基斯坦的阿戈斯塔級潛艦仍在使用。",
+ "specs": {
+  "range": {
+   "value": 29,
+   "text": "29（24 節）；20（35 節）",
+   "src": "zh"
+  },
+  "speed_kn": {
+   "value": 40,
+   "text": "35–40",
+   "src": "zh"
+  },
+  "depth_m": {
+   "value": 600,
+   "text": "Mod 1 為 500；Mod 2 以後 600",
+   "src": "zh"
+  },
+  "weight_kg": {
+   "value": 1410,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.9,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "zh"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "HBX-3 高爆藥",
+   "src": "zh"
+  },
+  "guidance": {
+   "value": "線導，終端被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "銀鋅電池電動，對轉雙槳",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦、水面艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F17 torpedo",
+    "中文維基百科：F17魚雷",
+    "德文維基百科：DTCN F17",
+    "法文維基百科：Torpille DTCN F17",
+    "義大利文維基百科：F17 (siluro)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "29",
+   "km",
+   "zh"
+  ],
+  [
+   "航速",
+   "40",
+   "節",
+   "zh"
+  ],
+  [
+   "彈頭",
+   "250",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "F17 Mod 1",
+   "year": 1971,
+   "src": "zh"
+  }
+ ],
+ "usage": [
+  {
+   "text": "由潛艦與水面艦發射，專打水面艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：F17 torpedo",
+   "url": "https://en.wikipedia.org/wiki/F17_torpedo"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：F17魚雷",
+   "url": "https://zh.wikipedia.org/wiki/F17魚雷"
+  }
+ },
+ "aliases": [
+  "f17",
+  "f-17",
+  "f17p",
+  "dtcn f17"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "永磁電動機",
+    "note": "帶動對轉雙槳",
+    "src": "zh"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "250 kg HBX-3 彈頭",
+    "src": "zh"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與磁性引信",
+    "src": "zh"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "zh"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導控制台",
+    "note": "可即時切換線導與自主模式",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "被動聲納（後期型加主動）",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有 F17 Mod 2（長 5.38 公尺，下潛 600 公尺）、F17P（外銷型，長 5.62 公尺）；條目沒有寫明年份。",
+ "combat_note": "沒有查到實戰發射紀錄。"
+}

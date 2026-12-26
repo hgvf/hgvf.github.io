@@ -1,0 +1,204 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk14",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 14 魚雷",
+  "en": "Mark 14 torpedo"
+ },
+ "year": 1931,
+ "maker": "美國海軍新港魚雷站",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "二戰美國潛艦的標準魚雷，也是史上最有名的瑕疵武器：跑得太深、磁性引信提早爆、撞針撞歪不爆，拖了將近兩年才全部修好；修好後成了擊沉日本商船的主力。",
+ "specs": {
+  "range": {
+   "value": 8.2,
+   "text": "4.1（46 節）；8.2（31 節）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 46,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 14 torpedo",
+    "日文維基百科：Mk14 (魚雷)",
+    "法文維基百科：Torpille Mark 14",
+    "中文維基百科：Mk 14型鱼雷"
+   ]
+  },
+  "weight_kg": {
+   "value": 1490,
+   "src": "ja"
+  },
+  "length_m": {
+   "value": 6.25,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 292,
+   "src": "ja"
+  },
+  "warhead_type": {
+   "value": "Torpex（後期型）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "酒精燃料濕式加熱蒸汽渦輪",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 14 torpedo",
+    "日文維基百科：Mk14 (魚雷)",
+    "法文維基百科：Torpille Mark 14",
+    "中文維基百科：Mk 14型鱼雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "8.2",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "46",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "292",
+   "公斤",
+   "ja"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 14 Mod 0",
+   "year": 1931,
+   "note": "TNT 彈頭",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "1941 到 1943 年間故障百出，艦長的抱怨起初被兵器局當成瞄準失誤。",
+   "src": "A"
+  },
+  {
+   "text": "修好後是太平洋潛艦戰的主力，一直用到 1980 年。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1943-04-09",
+   "conflict": "太平洋潛艦戰",
+   "who": "美國潛艦鮪魚號",
+   "result": "以絕佳位置攻擊三艘日本航艦，魚雷過早引爆而落空",
+   "src": "A"
+  },
+  {
+   "date": "1943-06-10",
+   "conflict": "太平洋潛艦戰",
+   "who": "美國潛艦扳機號",
+   "result": "對日本航艦飛鷹發射六枚",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mark 14 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_14_torpedo"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Mk14 (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/Mk14_(魚雷)"
+  }
+ },
+ "aliases": [
+  "mark 14",
+  "mk.14",
+  "mk xiv",
+  "mk14 魚雷"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "無導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "濕式加熱蒸汽渦輪",
+    "note": "酒精燃料",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "292 kg Torpex 彈頭",
+    "src": "ja"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "Mk 6 磁性與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 14 torpedo",
+    "日文維基百科：Mk14 (魚雷)",
+    "法文維基百科：Torpille Mark 14",
+    "中文維基百科：Mk 14型鱼雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無導引，陀螺儀直線航行",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有 Mk 14 Mod 3（Torpex 彈頭）；條目沒有寫明年份。"
+}

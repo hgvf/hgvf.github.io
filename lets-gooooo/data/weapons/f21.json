@@ -1,0 +1,201 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "f21",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "F21 阿提米斯重型魚雷",
+  "en": "F21"
+ },
+ "year": 2018,
+ "maker": "海軍集團",
+ "countries": [
+  "FR",
+  "BR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ]
+ },
+ "summary": "法國取代 F17 的新一代重型魚雷，電動推進、可線導，近岸淺水與外海深水都能用，水面艦與潛艦都能打。巴西的鮋魚級潛艦也採用。",
+ "specs": {
+  "range": {
+   "value": 57,
+   "text": "57（英文條目）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 50,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 600,
+   "text": "10 到 600",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1550,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 200,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導，終端聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "凱旋級、梭魚級（蘇弗朗級）、紅寶石級潛艦，巴西里亞舒埃洛級",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：F21 (torpedo)",
+    "法文維基百科：Torpille F21",
+    "義大利文維基百科：F21 (siluro)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "57",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "600",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "法國海軍合約約 100 枚，所有潛艦逐步換裝。",
+   "src": "A"
+  },
+  {
+   "text": "2017 年在瓦爾外海完成資格測試。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：F21 (torpedo)",
+   "url": "https://en.wikipedia.org/wiki/F21_(torpedo)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Torpille F21",
+   "url": "https://fr.wikipedia.org/wiki/Torpille_F21"
+  }
+ },
+ "aliases": [
+  "f21",
+  "f-21",
+  "artemis",
+  "阿提米斯魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "200 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "triomphant-class",
+    "src": "A"
+   },
+   {
+    "id": "scorpene-class",
+    "note": "巴西里亞舒埃洛級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

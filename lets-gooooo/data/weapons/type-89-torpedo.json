@@ -1,0 +1,192 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-89-torpedo",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "89 式長魚雷",
+  "en": "Type 89 torpedo"
+ },
+ "year": 1989,
+ "maker": "三菱重工業",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "日本潛艦的主力重型魚雷，地位相當於美國 Mk 48：線導、可下潛 900 公尺，潛艦與水面艦都能打。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "50（40 節）；39（55 節）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 55,
+   "text": "公開值 55，可能達 70",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 900,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1760,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.25,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 267,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆，近炸引信",
+   "src": "ko"
+  },
+  "guidance": {
+   "value": "線導，主動／被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "奧托 II 型燃料斜盤活塞引擎",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "日本潛艦 533 mm 魚雷管",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 89 torpedo",
+    "韓文維基百科：89식 어뢰",
+    "德文維基百科：Typ-89-Torpedo",
+    "法文維基百科：Torpille Type 89",
+    "義大利文維基百科：Type 89 (siluro)",
+    "日文維基百科：89式魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "55+",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "900",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "89 式魚雷",
+   "year": 1989,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "與魚叉飛彈搭配，取代老式無導引的 72 式魚雷。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 89 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Type_89_torpedo"
+  },
+  "ko": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：89식 어뢰",
+   "url": "https://ko.wikipedia.org/wiki/89식_어뢰"
+  }
+ },
+ "aliases": [
+  "89式魚雷",
+  "89式長魚雷",
+  "g-rx2",
+  "type 89 torpedo"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "斜盤活塞引擎",
+    "note": "奧托 II 型燃料",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "267 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "ko"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "潛艦線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有 89 式魚雷(B)（防衛省 2014 年度文件列出的改良型）；條目沒有寫明年份。",
+ "combat_note": "沒有實戰紀錄。"
+}

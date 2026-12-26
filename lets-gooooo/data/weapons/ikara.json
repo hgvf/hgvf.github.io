@@ -1,0 +1,248 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ikara",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "伊卡拉反潛飛彈",
+  "en": "Ikara"
+ },
+ "year": null,
+ "maker": "澳洲政府飛機工廠",
+ "countries": [
+  "AU",
+  "GB",
+  "NZ",
+  "BR",
+  "CL"
+ ],
+ "branches": {
+  "AU": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "NZ": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ]
+ },
+ "summary": "澳洲發明、賣回給英國的反潛飛彈，名字是原住民語的「投擲棒」。像一架小無人機馱著魚雷飛，途中軍艦還能用無線電一直修正，把魚雷丟在潛艦頭上。",
+ "signature": [
+  {
+   "name": "無線電遙控的小飛機",
+   "text": "本體是一架火箭推動的小型無人機，載著魚雷飛，途中可由軍艦用無線電修正，把魚雷丟在目標正上方。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 18.5,
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "空中飛行，巡航時速 658 公里"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ikara (missile)",
+    "德文維基百科：Ikara",
+    "法文維基百科：Ikara (missile)",
+    "義大利文維基百科：Ikara",
+    "韓文維基百科：이카라 (미사일)",
+    "俄文維基百科：Ikara",
+    "瑞典文維基百科：Ikara"
+   ]
+  },
+  "weight_kg": {
+   "value": 513,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.429,
+   "src": "de"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ikara (missile)",
+    "德文維基百科：Ikara",
+    "法文維基百科：Ikara (missile)",
+    "義大利文維基百科：Ikara",
+    "韓文維基百科：이카라 (미사일)",
+    "俄文維基百科：Ikara",
+    "瑞典文維基百科：Ikara"
+   ]
+  },
+  "warhead_kg": {
+   "na": "酬載是魚雷或核深水炸彈"
+  },
+  "warhead_type": {
+   "value": "Mk 44 或 Mk 46 魚雷，或核深水炸彈",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無線電指令導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩級固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "水面艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ikara (missile)",
+    "德文維基百科：Ikara",
+    "法文維基百科：Ikara (missile)",
+    "義大利文維基百科：Ikara",
+    "韓文維基百科：이카라 (미사일)",
+    "俄文維基百科：Ikara",
+    "瑞典文維基百科：Ikara"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ikara (missile)",
+    "德文維基百科：Ikara",
+    "法文維基百科：Ikara (missile)",
+    "義大利文維基百科：Ikara",
+    "韓文維基百科：이카라 (미사일)",
+    "俄文維基百科：Ikara",
+    "瑞典文維基百科：Ikara"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "18.5",
+   "km",
+   "A"
+  ],
+  [
+   "巡航速度",
+   "658",
+   "km/h",
+   "A"
+  ],
+  [
+   "全重",
+   "513",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "澳洲、英國、紐西蘭、巴西、智利軍艦使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Ikara (missile)",
+   "url": "https://en.wikipedia.org/wiki/Ikara_(missile)"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Ikara",
+   "url": "https://de.wikipedia.org/wiki/Ikara"
+  }
+ },
+ "aliases": [
+  "ikara",
+  "伊卡拉",
+  "throwing stick"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "由放出的魚雷負責歸向",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "穆拉瓦兩級固體火箭引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "mk44",
+    "src": "A"
+   },
+   {
+    "id": "mk46",
+    "src": "A"
+   },
+   {
+    "name": "核深水炸彈",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ikara (missile)",
+    "德文維基百科：Ikara",
+    "法文維基百科：Ikara (missile)",
+    "義大利文維基百科：Ikara",
+    "韓文維基百科：이카라 (미사일)",
+    "俄文維基百科：Ikara",
+    "瑞典文維基百科：Ikara"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "可轉動的艦載發射架",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦上聲納與無線電指令",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "1960 年代初服役，1990 年代退役",
+  "src": "A"
+ },
+ "guidance": [
+  {
+   "phase": "飛行",
+   "method": "無線電指令，途中持續修正",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "魚雷入水後自行歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "依可掛魚雷分成不同改型。",
+ "combat_note": "沒有實戰紀錄。"
+}

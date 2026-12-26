@@ -1,0 +1,227 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk50",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "Mk 50 輕型魚雷",
+  "en": "Mark 50 torpedo"
+ },
+ "year": 1991,
+ "maker": "漢威／艾連特技術系統",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "冷戰末期為了追上蘇聯又深又快的阿爾法級核潛艦而設計。把六氟化硫噴在固態鋰上產生高熱蒸汽，廢料比原料還小，不必對抗深水壓力排氣；但太貴，最後由混合型的 Mk 54 接手。",
+ "signature": [
+  {
+   "name": "鋰加六氟化硫的封閉引擎",
+   "text": "把六氟化硫噴在鋰塊上產生高熱燒出蒸汽，沒有廢氣要排，潛得再深推力也不打折。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 15,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 40,
+   "text": "40 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 580,
+   "text": "580 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 340,
+   "src": "ru"
+  },
+  "length_m": {
+   "value": 2.84,
+   "src": "ru"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 45,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "錐形裝藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "主動／被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "鋰／六氟化硫化學能閉式蒸汽循環，噴射推進器",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "Mk 32 魚雷管、P-3C 巡邏機、垂直發射阿斯洛克",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 50 torpedo",
+    "俄文維基百科：Mark 50 (торпеда)",
+    "德文維基百科：Mark-50-Torpedo",
+    "西班牙文維基百科：Torpedo Mark 50",
+    "法文維基百科：Torpille Mark 50",
+    "義大利文維基百科：Mk 50 Barracuda",
+    "日文維基百科：Mk50 (魚雷)",
+    "瑞典文維基百科：Mark 50 ALWT",
+    "中文維基百科：Mk 50型魚雷"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 50 torpedo",
+    "俄文維基百科：Mark 50 (торпеда)",
+    "德文維基百科：Mark-50-Torpedo",
+    "西班牙文維基百科：Torpedo Mark 50",
+    "法文維基百科：Torpille Mark 50",
+    "義大利文維基百科：Mk 50 Barracuda",
+    "日文維基百科：Mk50 (魚雷)",
+    "瑞典文維基百科：Mark 50 ALWT",
+    "中文維基百科：Mk 50型魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "15",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "40+",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "580+",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "用來追擊又深又快的核潛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mark 50 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Mark_50_torpedo"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Mark 50 (торпеда)",
+   "url": "https://ru.wikipedia.org/wiki/Mark_50_(торпеда)"
+  }
+ },
+ "aliases": [
+  "mark 50",
+  "mk.50",
+  "barracuda",
+  "梭魚魚雷",
+  "mk50 魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "化學能閉式蒸汽循環引擎",
+    "note": "鋰與六氟化硫，帶動噴射推進器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "45 kg 錐形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 50 torpedo",
+    "俄文維基百科：Mark 50 (торпеда)",
+    "德文維基百科：Mark-50-Torpedo",
+    "西班牙文維基百科：Torpedo Mark 50",
+    "法文維基百科：Torpille Mark 50",
+    "義大利文維基百科：Mk 50 Barracuda",
+    "日文維基百科：Mk50 (魚雷)",
+    "瑞典文維基百科：Mark 50 ALWT",
+    "中文維基百科：Mk 50型魚雷"
+   ]
+  },
+  "launcher": [
+   {
+    "id": "mk32",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "P-3 獵戶座巡邏機",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 50 torpedo",
+    "俄文維基百科：Mark 50 (торпеда)",
+    "德文維基百科：Mark-50-Torpedo",
+    "西班牙文維基百科：Torpedo Mark 50",
+    "法文維基百科：Torpille Mark 50",
+    "義大利文維基百科：Mk 50 Barracuda",
+    "日文維基百科：Mk50 (魚雷)",
+    "瑞典文維基百科：Mark 50 ALWT",
+    "中文維基百科：Mk 50型魚雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "查到的資料只列一種型別；導引段後來用在 Mk 54。",
+ "combat_note": "沒有實戰紀錄。"
+}

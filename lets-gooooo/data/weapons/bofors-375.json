@@ -1,0 +1,243 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bofors-375",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "波佛斯 375 mm 反潛火箭",
+  "en": "Bofors 375 mm anti-submarine rocket"
+ },
+ "year": 1956,
+ "maker": "波佛斯",
+ "countries": [
+  "SE",
+  "DE",
+  "FR",
+  "JP",
+  "NL",
+  "CO",
+  "TR",
+  "BR",
+  "BG"
+ ],
+ "branches": {
+  "SE": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "FR": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "NL": [
+   "navy"
+  ],
+  "CO": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ]
+ },
+ "summary": "瑞典的反潛火箭發射器，刺蝟砲之後射程一下拉到 3.6 公里，成了歐洲與日本戰後驅逐艦的標準裝備，有雙管、四管、六管三種。",
+ "specs": {
+  "range": {
+   "value": 3.6,
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "火箭空中飛行，入水後每秒下沉約 9.2 公尺"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 375 mm anti-submarine rocket",
+    "日文維基百科：M/50 375mm対潜ロケット発射機",
+    "德文維基百科：Bofors 375-mm-U-Boot-Abwehrraketenwerfer",
+    "法文維基百科：Lance-roquettes Bofors de 375 mm",
+    "瑞典文維基百科：37,5 cm aurakpjäs M/50",
+    "中文維基百科：波佛斯37.5cm反潛火箭發射器M/50"
+   ]
+  },
+  "weight_kg": {
+   "value": 230,
+   "text": "單發",
+   "src": "ja"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 375 mm anti-submarine rocket",
+    "日文維基百科：M/50 375mm対潜ロケット発射機",
+    "德文維基百科：Bofors 375-mm-U-Boot-Abwehrraketenwerfer",
+    "法文維基百科：Lance-roquettes Bofors de 375 mm",
+    "瑞典文維基百科：37,5 cm aurakpjäs M/50",
+    "中文維基百科：波佛斯37.5cm反潛火箭發射器M/50"
+   ]
+  },
+  "diameter_cm": {
+   "value": 37.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 80,
+   "src": "ja"
+  },
+  "warhead_type": {
+   "value": "高爆，聲學近炸引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "驅逐艦、巡防艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 375 mm anti-submarine rocket",
+    "日文維基百科：M/50 375mm対潜ロケット発射機",
+    "德文維基百科：Bofors 375-mm-U-Boot-Abwehrraketenwerfer",
+    "法文維基百科：Lance-roquettes Bofors de 375 mm",
+    "瑞典文維基百科：37,5 cm aurakpjäs M/50",
+    "中文維基百科：波佛斯37.5cm反潛火箭發射器M/50"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3.6",
+   "km",
+   "A"
+  ],
+  [
+   "口徑",
+   "375",
+   "mm",
+   "A"
+  ],
+  [
+   "彈頭",
+   "80",
+   "公斤",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "瑞典哈蘭級、荷蘭弗里斯蘭級、法國 T 47 級等戰後驅逐艦使用。",
+   "src": "A"
+  },
+  {
+   "text": "土耳其的布拉克級與巴西的尼泰羅伊級仍在使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Bofors 375 mm anti-submarine rocket",
+   "url": "https://en.wikipedia.org/wiki/Bofors_375_mm_anti-submarine_rocket"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：M/50 375mm対潜ロケット発射機",
+   "url": "https://ja.wikipedia.org/wiki/M/50_375mm対潜ロケット発射機"
+  }
+ },
+ "aliases": [
+  "bofors 375",
+  "m/50",
+  "m/54",
+  "erika",
+  "nelli",
+  "波佛斯反潛火箭"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "無導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "80 kg 高爆彈頭",
+    "src": "ja"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "聲學近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "雙管、四管或六管發射器",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 375 mm anti-submarine rocket",
+    "日文維基百科：M/50 375mm対潜ロケット発射機",
+    "德文維基百科：Bofors 375-mm-U-Boot-Abwehrraketenwerfer",
+    "法文維基百科：Lance-roquettes Bofors de 375 mm",
+    "瑞典文維基百科：37,5 cm aurakpjäs M/50",
+    "中文維基百科：波佛斯37.5cm反潛火箭發射器M/50"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Bofors 375 mm anti-submarine rocket",
+    "日文維基百科：M/50 375mm対潜ロケット発射機",
+    "德文維基百科：Bofors 375-mm-U-Boot-Abwehrraketenwerfer",
+    "法文維基百科：Lance-roquettes Bofors de 375 mm",
+    "瑞典文維基百科：37,5 cm aurakpjäs M/50",
+    "中文維基百科：波佛斯37.5cm反潛火箭發射器M/50"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無導引，齊射成散布圖形",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "發射器有雙管（SR375）、四管與法國的六管型。",
+ "combat_note": "沒有實戰擊沉紀錄。"
+}

@@ -1,0 +1,159 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ak-725",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-medium",
+ "icon": "gun",
+ "name": {
+  "zh": "AK-725 雙聯裝 57 mm 艦砲",
+  "en": "AK-725"
+ },
+ "year": 1964,
+ "maker": "兵工廠設計局",
+ "countries": [
+  "RU",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第二代自動艦砲，改用彈鏈供彈，兩管合計每分鐘 400 發。問題是引信只有觸發式，對付反艦飛彈力不從心。",
+ "specs": {
+  "caliber_mm": {
+   "value": 57,
+   "src": "ru"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：АК-725",
+    "德文維基百科：AK-725"
+   ]
+  },
+  "range_gun": {
+   "value": 8.4,
+   "text": "8.4；內文另作 13",
+   "src": "ru"
+  },
+  "rate_of_fire": {
+   "value": 400,
+   "text": "每管 200",
+   "src": "ru"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1020,
+   "src": "ru"
+  },
+  "shell_kg": {
+   "value": 2.8,
+   "src": "ru"
+  },
+  "elevation_deg": {
+   "value": "−10 至 +85",
+   "src": "de"
+  },
+  "ready_rounds": {
+   "value": 1000,
+   "text": "每座 1,000",
+   "src": "ru"
+  },
+  "weight_t": {
+   "value": 14.5,
+   "src": "ru"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：АК-725",
+    "德文維基百科：AK-725"
+   ]
+  },
+  "fire_control": {
+   "value": "MR-103「雪豹」射控雷達，備用光學瞄準",
+   "src": "de"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "8.4",
+   "km",
+   "ru"
+  ],
+  [
+   "射速",
+   "400",
+   "發/分",
+   "ru"
+  ],
+  [
+   "口徑",
+   "57",
+   "mm",
+   "ru"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "1960 到 1970 年代廣泛裝在各型蘇聯軍艦上，也大量外銷。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АК-725",
+   "url": "https://ru.wikipedia.org/wiki/АК-725"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AK-725",
+   "url": "https://de.wikipedia.org/wiki/AK-725"
+  }
+ },
+ "aliases": [
+  "ak-725",
+  "zif-72",
+  "ак-725",
+  "57 mm ak-725"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "57 mm 破片曳光彈",
+    "note": "觸發引信",
+    "src": "ru"
+   }
+  ],
+  "fc": [
+   {
+    "name": "MR-103「雪豹」射控雷達",
+    "src": "ru"
+   },
+   {
+    "name": "環形瞄準具",
+    "note": "備用",
+    "src": "ru"
+   }
+  ],
+  "mount": [
+   {
+    "name": "雙聯裝全自動砲塔",
+    "src": "ru"
+   }
+  ]
+ },
+ "variants_note": "沒有分型。",
+ "combat_note": "查過的資料沒有實戰戰果紀錄。"
+}

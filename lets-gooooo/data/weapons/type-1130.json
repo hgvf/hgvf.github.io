@@ -1,0 +1,174 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-1130",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "1130 型近迫武器系統（H/PJ-11）",
+  "en": "Type 1130 CIWS"
+ },
+ "year": 2009,
+ "maker": "第 713 研究所",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "730 型的後繼，砲管從七根加到十一根，每分鐘 9,000 到 11,000 發，是射速最高的艦載近防砲。研發時原本是十管，所以早期叫 1030；航艦與 055 型驅逐艦都裝。",
+ "signature": [
+  {
+   "name": "十一根砲管",
+   "text": "比一般近防砲的六、七根砲管還多，每分鐘 9,000 到 11,000 發。",
+   "src": "B"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "zh"
+  },
+  "range_gun": {
+   "value": 5,
+   "text": "最大 5；對海 4，對掠海飛彈 3",
+   "src": "zh"
+  },
+  "rate_of_fire": {
+   "value": 11000,
+   "text": "9,000–11,000",
+   "src": "zh"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1150,
+   "text": "1,000–1,150",
+   "src": "zh"
+  },
+  "ready_rounds": {
+   "value": 2560,
+   "text": "兩個彈箱各 1,280",
+   "src": "B"
+  },
+  "weight_kg": {
+   "value": 7400,
+   "src": "zh"
+  },
+  "guidance": {
+   "value": "雷達、光學與紅外線自動追蹤",
+   "src": "zh"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 730 CIWS",
+    "中文維基百科：H/PJ-11型11管30毫米舰炮"
+   ]
+  },
+  "ammo_type": {
+   "value": "尾翼穩定脫殼穿甲彈",
+   "src": "zh"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "11,000",
+   "發/分",
+   "zh"
+  ],
+  [
+   "射程",
+   "5",
+   "km",
+   "zh"
+  ],
+  [
+   "砲管",
+   "11",
+   "根",
+   "zh"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "2009 年起生產，用來攔截超音速掠海飛彈。",
+   "src": "zh"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "B": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 730 CIWS",
+   "url": "https://en.wikipedia.org/wiki/Type_730_CIWS"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：H/PJ-11型11管30毫米舰炮",
+   "url": "https://zh.wikipedia.org/wiki/H/PJ-11型11管30毫米舰炮"
+  }
+ },
+ "aliases": [
+  "type 1130",
+  "h/pj-11",
+  "1130 近防炮",
+  "1030",
+  "pj11",
+  "萬發砲"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "十一管 30 mm 轉管砲",
+    "src": "zh"
+   }
+  ],
+  "radar": [
+   {
+    "name": "砲塔上的追蹤雷達",
+    "src": "zh"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光學與紅外線追蹤儀",
+    "src": "zh"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "30×165 mm 尾翼穩定脫殼穿甲彈",
+    "src": "zh"
+   }
+  ],
+  "platform": [
+   {
+    "id": "liaoning",
+    "src": "zh"
+   },
+   {
+    "id": "type-075",
+    "src": "zh"
+   },
+   {
+    "id": "type-054a",
+    "note": "第三批起",
+    "src": "zh"
+   },
+   {
+    "id": "type-052d",
+    "note": "第二批起",
+    "src": "zh"
+   }
+  ]
+ },
+ "variants_note": "研發初期為十管的 1030 型。",
+ "combat_note": "沒有實戰紀錄。"
+}

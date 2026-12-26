@@ -1,0 +1,205 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk33-3in",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-medium",
+ "icon": "gun",
+ "name": {
+  "zh": "3 吋 50 倍徑速射砲（Mk 22／Mk 33）",
+  "en": "3-inch/50-caliber gun"
+ },
+ "year": 1944,
+ "maker": "美國海軍兵工廠",
+ "countries": [
+  "US",
+  "JP",
+  "TW",
+  "ES",
+  "IT"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ]
+ },
+ "summary": "二戰末期 40 mm 砲擋不住神風特攻機，美軍於是把老式三吋砲加上自動裝填機與近炸引信，一發命中就能打碎飛機。戰後的雙聯裝型裝遍美國與盟邦軍艦。",
+ "specs": {
+  "caliber_mm": {
+   "value": 76.2,
+   "src": "fr"
+  },
+  "barrel_calibers": {
+   "value": 50,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 13.35,
+   "text": "仰角 43 度；射高 9,266 公尺",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 50,
+   "text": "45–50",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 823,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 5.9,
+   "src": "A"
+  },
+  "elevation_deg": {
+   "value": "−10 至 +85",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：3-inch/50-caliber gun",
+    "法文維基百科：Canon de 3 pouces/50 calibres",
+    "日文維基百科：Mk 22 3インチ砲",
+    "中文維基百科：3吋50倍徑火炮"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：3-inch/50-caliber gun",
+    "法文維基百科：Canon de 3 pouces/50 calibres",
+    "日文維基百科：Mk 22 3インチ砲",
+    "中文維基百科：3吋50倍徑火炮"
+   ]
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：3-inch/50-caliber gun",
+    "法文維基百科：Canon de 3 pouces/50 calibres",
+    "日文維基百科：Mk 22 3インチ砲",
+    "中文維基百科：3吋50倍徑火炮"
+   ]
+  },
+  "fire_control": {
+   "value": "射控雷達，或光學瞄準鏡",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13.35",
+   "km",
+   "A"
+  ],
+  [
+   "射速",
+   "50",
+   "發/分",
+   "A"
+  ],
+  [
+   "口徑",
+   "76.2",
+   "mm",
+   "fr"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 2",
+   "year": 1898,
+   "src": "A"
+  },
+  {
+   "name": "Mk 10",
+   "year": 1915,
+   "src": "A"
+  },
+  {
+   "name": "Mk 22",
+   "year": 1944,
+   "note": "加自動裝填機",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "用來取代 20 與 40 mm 防空砲；面對超音速噴射機與飛彈則效果有限。",
+   "src": "A"
+  },
+  {
+   "text": "美國海軍與海岸防衛隊一直用到 1990 年。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：3-inch/50-caliber gun",
+   "url": "https://en.wikipedia.org/wiki/3-inch/50-caliber_gun"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Canon de 3 pouces/50 calibres",
+   "url": "https://fr.wikipedia.org/wiki/Canon_de_3_pouces/50_calibres"
+  }
+ },
+ "aliases": [
+  "3\"/50",
+  "mk 33",
+  "mk 22",
+  "3-inch/50",
+  "三吋五十倍徑"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "76.2 mm 防空、高爆、穿甲與照明彈",
+    "note": "可用近炸引信",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "環形與光學瞄準具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "單管或雙聯裝自動裝填砲座",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "essex-class",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "條目沒有單獨列出戰果。"
+}

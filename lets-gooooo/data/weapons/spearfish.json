@@ -1,0 +1,207 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "spearfish",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "旗魚重型魚雷",
+  "en": "Spearfish torpedo"
+ },
+ "year": 1992,
+ "maker": "貝宜系統（BAE 系統）",
+ "countries": [
+  "GB"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "英國核潛艦唯一的重型魚雷，以燃氣渦輪帶動噴射推進器，條目所列最高速度 80 節，是公開資料中最快的重型魚雷之一。Mod 1 改用光纖線導與更安全的燃料。",
+ "signature": [
+  {
+   "name": "燃氣渦輪推進",
+   "text": "用燃氣渦輪帶動噴射推進器，速度可到 80 節，目的是追上蘇聯最快的阿爾法級潛艦。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 54,
+   "text": "低速 54",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 80,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spearfish torpedo",
+    "日文維基百科：スピアフィッシュ (魚雷)",
+    "德文維基百科：Spearfish (Torpedo)",
+    "法文維基百科：Torpille Spearfish",
+    "義大利文維基百科：Spearfish",
+    "韓文維基百科：스피어피쉬 어뢰",
+    "瑞典文維基百科：Spearfish (torped)"
+   ]
+  },
+  "weight_kg": {
+   "value": 1850,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 300,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "含鋁塑性炸藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導，終端主動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "奧托 II 型燃料與 HAP 氧化劑的燃氣渦輪，噴射推進器",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "英國核動力潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 160 萬英鎊（2001 年）",
+   "src": "ja"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "54",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "80",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "旗魚 Mod 0",
+   "year": 1992,
+   "src": "A"
+  },
+  {
+   "name": "旗魚 Mod 1",
+   "year": 2020,
+   "note": "光纖線導、鈍感彈頭、單一燃料；2020 至 2024 年間換裝",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "2004 年起完全取代虎魚魚雷。",
+   "src": "A"
+  },
+  {
+   "text": "2021 年塔倫特號潛艦試射三枚 Mod 1。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Spearfish torpedo",
+   "url": "https://en.wikipedia.org/wiki/Spearfish_torpedo"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：スピアフィッシュ (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/スピアフィッシュ_(魚雷)"
+  }
+ },
+ "aliases": [
+  "spearfish",
+  "旗魚魚雷",
+  "矛魚"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "21TP04 燃氣渦輪",
+    "note": "帶動噴射推進器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "300 kg 含鋁塑性炸藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導（Mod 1 為光纖）",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動或被動聲納",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "combat_note": "沒有實戰紀錄。"
+}

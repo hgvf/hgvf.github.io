@@ -1,0 +1,251 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bk-27",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "BK-27 27 mm 航空機砲",
+  "en": "Mauser BK-27"
+ },
+ "year": 1977,
+ "maker": "毛瑟（今萊茵金屬）",
+ "countries": [
+  "DE",
+  "GB",
+  "IT",
+  "ES",
+  "SE",
+  "AT",
+  "BR",
+  "SA",
+  "BN",
+  "DZ",
+  "CA",
+  "CZ",
+  "HU",
+  "OM",
+  "QA",
+  "ZA",
+  "TH",
+  "AE",
+  "AU",
+  "PT"
+ ],
+ "branches": {
+  "DE": [
+   "air",
+   "navy"
+  ],
+  "GB": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "SE": [
+   "air"
+  ],
+  "AT": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "BN": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "CZ": [
+   "air"
+  ],
+  "HU": [
+   "air"
+  ],
+  "OM": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ],
+  "AE": [
+   "navy"
+  ],
+  "AU": [
+   "air"
+  ],
+  "PT": [
+   "air"
+  ]
+ },
+ "summary": "德國為龍捲風戰機開發的單管轉膛砲，五個彈膛輪流轉到砲管後面擊發。颱風、獅鷲、阿爾發噴射機都用它，艦載遙控版 MLG 27 則裝遍德國海軍。",
+ "signature": [
+  {
+   "name": "無彈鏈供彈轉膛砲",
+   "text": "颱風戰機用的改良型拿掉了彈鏈，供彈更順、更省空間。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 27,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mauser BK-27",
+    "法文維基百科：Mauser BK-27",
+    "德文維基百科：Mauser BK-27",
+    "義大利文維基百科：Mauser BK-27",
+    "日文維基百科：マウザー BK-27",
+    "瑞典文維基百科：27 mm Mauser BK",
+    "中文維基百科：BK-27機炮"
+   ]
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "對地 4；對空 2.5",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1700,
+   "text": "1,000–1,700 可選",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1100,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 0.26,
+   "src": "A"
+  },
+  "elevation_deg": {
+   "na": "固定裝在機身，隨飛機瞄準"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mauser BK-27",
+    "法文維基百科：Mauser BK-27",
+    "德文維基百科：Mauser BK-27",
+    "義大利文維基百科：Mauser BK-27",
+    "日文維基百科：マウザー BK-27",
+    "瑞典文維基百科：27 mm Mauser BK",
+    "中文維基百科：BK-27機炮"
+   ]
+  },
+  "weight_t": {
+   "value": 0.1,
+   "src": "fr"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "戰機雷達與抬頭顯示器",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,700",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,100",
+   "m/s",
+   "A"
+  ],
+  [
+   "全重",
+   "100",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "BK-27",
+   "year": 1977,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "颱風戰機用的是專門改造的無彈鏈供彈型。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mauser BK-27",
+   "url": "https://en.wikipedia.org/wiki/Mauser_BK-27"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Mauser BK-27",
+   "url": "https://fr.wikipedia.org/wiki/Mauser_BK-27"
+  }
+ },
+ "aliases": [
+  "bk 27",
+  "bk27",
+  "mauser bk-27",
+  "mlg 27",
+  "毛瑟機砲"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "27×145 mm 砲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "戰機射控系統",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "機身內固定",
+    "src": "A"
+   },
+   {
+    "name": "MLG 27 艦載遙控砲塔",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有 MLG 27（艦載遙控型，德國海軍訂購 99 座）；條目沒有寫明年份。",
+ "combat_note": "條目提到英國颱風戰機在敘利亞掃射伊斯蘭國目標時曾卡彈；沒有列出其他戰果。"
+}

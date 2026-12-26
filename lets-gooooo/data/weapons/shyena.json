@@ -1,0 +1,191 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "shyena",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "獵隼輕型魚雷（TAL Shyena）",
+  "en": "Torpedo Advanced Light Shyena"
+ },
+ "year": 2012,
+ "maker": "巴拉特動力",
+ "countries": [
+  "IN",
+  "MM"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ],
+  "MM": [
+   "navy"
+  ]
+ },
+ "summary": "印度第一種自製的先進輕型反潛魚雷，從 1990 年代一路做到 2012 年才服役。除了艦艇與直升機投放，也是 SMART 超音速反潛飛彈的彈頭；2017 年賣給緬甸。",
+ "specs": {
+  "range": {
+   "value": 19,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "45 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 450,
+   "text": "450 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 220,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.75,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 50,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "主動／被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "軍艦、直升機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "緬甸合約 3,790 萬美元（2017 年，整批）",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torpedo Advanced Light Shyena",
+    "法文維基百科：Torpille légère avancée Shyena"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "19",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "45+",
+   "節",
+   "A"
+  ],
+  [
+   "全重",
+   "220",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "由軍艦與直升機投放，也裝在 SMART 反潛飛彈上送到遠處。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Torpedo Advanced Light Shyena",
+   "url": "https://en.wikipedia.org/wiki/Torpedo_Advanced_Light_Shyena"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Torpille légère avancée Shyena",
+   "url": "https://fr.wikipedia.org/wiki/Torpille_légère_avancée_Shyena"
+  }
+ },
+ "aliases": [
+  "shyena",
+  "tal",
+  "torpedo advanced light",
+  "希耶納魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "50 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torpedo Advanced Light Shyena",
+    "法文維基百科：Torpille légère avancée Shyena"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "艦載輕型魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "kamorta-class",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torpedo Advanced Light Shyena",
+    "法文維基百科：Torpille légère avancée Shyena"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "後繼的新型輕型魚雷（ALWT）2023 年由海王直升機試投。",
+ "combat_note": "沒有實戰紀錄。"
+}

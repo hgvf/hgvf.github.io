@@ -1,0 +1,212 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rbu-1200",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "RBU-1200「颶風」反潛火箭",
+  "en": "RBU-1200"
+ },
+ "year": 1955,
+ "maker": "蘇聯",
+ "countries": [
+  "RU",
+  "CN",
+  "BD",
+  "BG",
+  "AL",
+  "IN",
+  "VN"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "AL": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "VN": [
+   "army",
+   "navy"
+  ]
+ },
+ "summary": "給獵潛艇等小船用的輕型反潛火箭，五根管子固定朝前、只能調仰角，瞄準靠轉動整艘船，裝填也全靠人力。中國的 037 型獵潛艇也用它。",
+ "specs": {
+  "range": {
+   "value": 1.2,
+   "text": "0.4–1.2",
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "火箭空中飛行，入水後以每秒約 6.85 公尺下沉"
+  },
+  "depth_m": {
+   "value": 330,
+   "text": "10–330",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 70,
+   "text": "單發 70；空發射器 620",
+   "src": "ja"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBU-1200",
+    "日文維基百科：RBU-1200",
+    "德文維基百科：RBU-1200",
+    "法文維基百科：RBU-1200",
+    "俄文維基百科：РБУ-1200"
+   ]
+  },
+  "diameter_cm": {
+   "value": 25,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": 32,
+   "src": "ja"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "獵潛艇、巡邏艦與驅逐艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBU-1200",
+    "日文維基百科：RBU-1200",
+    "德文維基百科：RBU-1200",
+    "法文維基百科：RBU-1200",
+    "俄文維基百科：РБУ-1200"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1.2",
+   "km",
+   "A"
+  ],
+  [
+   "管數",
+   "5",
+   "管",
+   "A"
+  ],
+  [
+   "彈頭",
+   "32",
+   "公斤",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "裝在喀琅施塔得級、037 型等小型獵潛艇上。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RBU-1200",
+   "url": "https://en.wikipedia.org/wiki/RBU-1200"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：RBU-1200",
+   "url": "https://ja.wikipedia.org/wiki/RBU-1200"
+  }
+ },
+ "aliases": [
+  "rbu-1200",
+  "рбу-1200",
+  "rgb-12",
+  "uragan"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "無導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "32 kg 深水炸彈",
+    "src": "ja"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "KDV 觸發與定深引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "五聯裝固定方位發射器",
+    "note": "人力裝填",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBU-1200",
+    "日文維基百科：RBU-1200",
+    "德文維基百科：RBU-1200",
+    "法文維基百科：RBU-1200",
+    "俄文維基百科：РБУ-1200"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無導引，靠轉動船身瞄準",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "彈藥為 RGB-12。",
+ "combat_note": "查過的資料沒有擊沉潛艦的紀錄。"
+}

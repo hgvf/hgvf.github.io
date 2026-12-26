@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hong-sang-eo",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "紅鯊反潛飛彈",
+  "en": "K745A1 Red Shark"
+ },
+ "year": 2012,
+ "maker": "LIG Nex1",
+ "countries": [
+  "KR"
+ ],
+ "branches": {
+  "KR": [
+   "navy"
+  ]
+ },
+ "summary": "南韓版的垂直發射反潛火箭，把青鯊輕型魚雷送到 19 公里以外。2012 年服役後第一次試射就失敗，隔年又失敗一次，直到 2014 年三發全中才過關。",
+ "specs": {
+  "range": {
+   "value": 19,
+   "text": "19 以上",
+   "src": "ko"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "放出的魚雷航速",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K745A1 Red Shark",
+    "韓文維基百科：홍상어 (미사일)",
+    "德文維基百科：K745A1 Red Shark",
+    "法文維基百科：Hong Sang Eo",
+    "日文維基百科：K-ASROC",
+    "俄文維基百科：Хонсанъо",
+    "中文維基百科：紅鯊反潛火箭"
+   ]
+  },
+  "weight_kg": {
+   "value": 820,
+   "src": "ko"
+  },
+  "length_m": {
+   "value": 5.7,
+   "src": "ko"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "ko"
+  },
+  "warhead_kg": {
+   "na": "酬載是青鯊魚雷"
+  },
+  "warhead_type": {
+   "value": "青鯊輕型魚雷",
+   "src": "ko"
+  },
+  "propulsion": {
+   "value": "推力向量固體火箭",
+   "src": "ko"
+  },
+  "launch_platforms": {
+   "value": "軍艦垂直發射系統",
+   "src": "ko"
+  },
+  "unit_cost": {
+   "value": "約 20 億韓元",
+   "src": "ko"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K745A1 Red Shark",
+    "韓文維基百科：홍상어 (미사일)",
+    "德文維基百科：K745A1 Red Shark",
+    "法文維基百科：Hong Sang Eo",
+    "日文維基百科：K-ASROC",
+    "俄文維基百科：Хонсанъо",
+    "中文維基百科：紅鯊反潛火箭"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "19+",
+   "km",
+   "ko"
+  ],
+  [
+   "全重",
+   "820",
+   "公斤",
+   "ko"
+  ],
+  [
+   "全長",
+   "5.7",
+   "公尺",
+   "ko"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "裝在軍艦上，用來打魚雷管搆不到的潛艦。",
+   "src": "ko"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：K745A1 Red Shark",
+   "url": "https://en.wikipedia.org/wiki/K745A1_Red_Shark"
+  },
+  "ko": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：홍상어 (미사일)",
+   "url": "https://ko.wikipedia.org/wiki/홍상어_(미사일)"
+  }
+ },
+ "aliases": [
+  "k-asroc",
+  "red shark",
+  "홍상어",
+  "紅鯊魚",
+  "hongsangeo"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "由放出的魚雷負責歸向",
+   "src": "ko"
+  },
+  "motor": [
+   {
+    "name": "推力向量固體火箭引擎",
+    "src": "ko"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "blue-shark",
+    "src": "ko"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K745A1 Red Shark",
+    "韓文維基百科：홍상어 (미사일)",
+    "德文維基百科：K745A1 Red Shark",
+    "法文維基百科：Hong Sang Eo",
+    "日文維基百科：K-ASROC",
+    "俄文維基百科：Хонсанъо",
+    "中文維基百科：紅鯊反潛火箭"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "艦載垂直發射系統",
+    "src": "ko"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K745A1 Red Shark",
+    "韓文維基百科：홍상어 (미사일)",
+    "德文維基百科：K745A1 Red Shark",
+    "法文維基百科：Hong Sang Eo",
+    "日文維基百科：K-ASROC",
+    "俄文維基百科：Хонсанъо",
+    "中文維基百科：紅鯊反潛火箭"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "青鯊魚雷入水後自行歸向",
+   "note": "",
+   "src": "ko"
+  }
+ ],
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

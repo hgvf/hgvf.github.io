@@ -1,0 +1,177 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gau-8",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "GAU-8/A 復仇者七管機砲",
+  "en": "GAU-8 Avenger"
+ },
+ "year": 1977,
+ "maker": "奇異公司／通用動力",
+ "countries": [
+  "US",
+  "NL",
+  "KR",
+  "GB"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "NL": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "A-10 攻擊機就是繞著這門砲設計的：整套系統長近六公尺，占空重 17%，拆下保養時還得在機尾塞支架，不然飛機會往後坐倒。荷蘭守門員近迫武器也用它。",
+ "signature": [
+  {
+   "name": "飛機繞著砲設計",
+   "text": "整套砲加彈鼓占 A-10 空重的 17%，拆下來保養時得在機尾墊支架，不然飛機會翹起來。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GAU-8 Avenger",
+    "德文維基百科：GAU-8/A Avenger",
+    "法文維基百科：GAU-8 Avenger",
+    "義大利文維基百科：GAU-8 Avenger",
+    "日文維基百科：GAU-8 (機関砲)",
+    "韓文維基百科：GAU-8 어벤저",
+    "俄文維基百科：GAU-8 Avenger",
+    "瑞典文維基百科：GAU-8 Avenger",
+    "土耳其文維基百科：General Electric GAU-8/A Avenger",
+    "中文維基百科：GAU-8复仇者机炮"
+   ]
+  },
+  "range_gun": {
+   "value": 3.7,
+   "text": "有效 1.2，最大 3.7 以上",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 3900,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1013,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 0.395,
+   "text": "穿甲燃燒彈",
+   "src": "A"
+  },
+  "elevation_deg": {
+   "na": "固定裝在機身，隨飛機瞄準"
+  },
+  "ready_rounds": {
+   "value": 1174,
+   "text": "通常裝 1,150",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.281,
+   "text": "砲本體",
+   "src": "de"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "抬頭顯示器",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "3,900",
+   "發/分",
+   "A"
+  ],
+  [
+   "彈艙",
+   "1,174",
+   "發",
+   "A"
+  ],
+  [
+   "初速",
+   "1,013",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "專門用來從空中打戰車，穿甲燃燒彈與高爆彈以五比一混裝。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：GAU-8 Avenger",
+   "url": "https://en.wikipedia.org/wiki/GAU-8_Avenger"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：GAU-8/A Avenger",
+   "url": "https://de.wikipedia.org/wiki/GAU-8/A_Avenger"
+  }
+ },
+ "aliases": [
+  "gau-8",
+  "gau-8/a",
+  "avenger",
+  "復仇者機砲"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×173 mm PGU-14/B 穿甲燃燒彈",
+    "note": "貧鈾彈芯",
+    "src": "A"
+   },
+   {
+    "name": "PGU-13/B 高爆燃燒彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "抬頭顯示器",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "機身內固定，液壓驅動、無彈鏈供彈",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "衍生型有五管的 GAU-12/U 與四管的 GAU-13/A。",
+ "combat_note": "搭載機的戰史見 A-10 與守門員頁面。"
+}
