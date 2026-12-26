@@ -1,0 +1,322 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "wing-loong-ii",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "ucav",
+ "icon": "jet",
+ "name": {
+  "zh": "翼龍二型（攻擊二型）",
+  "en": "CAIG Wing Loong II"
+ },
+ "year": 2017,
+ "maker": "成都飛機工業集團（中航工業）",
+ "countries": [
+  "CN",
+  "AE",
+  "DZ",
+  "EG",
+  "LY",
+  "MA",
+  "NG",
+  "PK",
+  "SA",
+  "SO"
+ ],
+ "branches": {
+  "CN": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "NG": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "SO": [
+   "air"
+  ]
+ },
+ "summary": "翼龍一型的放大改良型，換成渦輪螺旋槳發動機，飛得更高更快、武器掛得更多。在利比亞內戰中是東部陣營空中打擊的主力，也損失了好幾架。",
+ "specs": {
+  "endurance_h": {
+   "value": 32,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 370,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 9900,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 4200,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 480,
+   "note": "武器掛載",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 20.5,
+   "src": "zh"
+  },
+  "warhead_kg": {
+   "na": "可重複使用的無人機；彈藥另外掛載，見右側搭載欄"
+  },
+  "launch_method": {
+   "value": "跑道滑跑起降",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "地面站遙控，衛星資料鏈可做超視距操作",
+   "src": "A"
+  },
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAIG Wing Loong II",
+    "中文維基百科：翼龙-2"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAIG Wing Loong II",
+    "中文維基百科：翼龙-2"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAIG Wing Loong II",
+    "中文維基百科：翼龙-2"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滯空",
+   "32",
+   "小時",
+   "A"
+  ],
+  [
+   "升限",
+   "9,900",
+   "公尺",
+   "A"
+  ],
+  [
+   "掛載",
+   "480",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "翼龍二型",
+   "year": 2017,
+   "src": "A"
+  },
+  {
+   "name": "翼龍 2H",
+   "year": 2021,
+   "note": "災害應變型，可當空中基地台",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "以六個掛點帶導引炸彈與飛彈，做長時間的偵察與打擊。",
+   "src": "A"
+  },
+  {
+   "text": "2021 年河南水災時飛到災區上空當臨時基地台，讓一般手機恢復通話。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2020-01",
+   "conflict": "利比亞內戰",
+   "who": "阿拉伯聯合大公國",
+   "result": "據英國廣播公司調查，用藍箭七型飛彈打中的黎波里一所軍校，26 名沒有武裝的學員死亡",
+   "src": "A"
+  },
+  {
+   "date": "2019–2020",
+   "conflict": "利比亞內戰",
+   "who": "利比亞國民軍",
+   "result": "到 2020 年 6 月為止，據報共有 6 架被擊落或損失",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：CAIG Wing Loong II",
+   "url": "https://en.wikipedia.org/wiki/CAIG_Wing_Loong_II"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：翼龙-2",
+   "url": "https://zh.wikipedia.org/wiki/翼龙-2"
+  }
+ },
+ "aliases": [
+  "wing loong ii",
+  "wing loong 2",
+  "gj-2",
+  "翼龙2",
+  "翼龍 II",
+  "翼龍-2"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "光電吊艙",
+    "note": "白光與紅外線攝影機",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "對地搜索雷達",
+    "src": "A"
+   }
+  ],
+  "seeker": {
+   "none": "沒有，由操作員以光電轉塔瞄準",
+   "src": "A"
+  },
+  "payload": [
+   {
+    "name": "FT-7／9／10 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "GB4／GB7 導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "藍箭七型反戰車飛彈",
+    "src": "A"
+   },
+   {
+    "name": "BRM1 導引火箭",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "渦輪螺旋槳發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "衛星資料鏈",
+    "note": "超過 1,000 km",
+    "src": "A"
+   },
+   {
+    "name": "視距資料鏈",
+    "note": "約 150 km",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAIG Wing Loong II",
+    "中文維基百科：翼龙-2"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "People's Liberation Army Air Force",
+   "zh": "中國人民解放軍空軍",
+   "country": "CN",
+   "branch": "空軍",
+   "status": "active",
+   "note": "2018 年起服役，稱攻擊-2",
+   "src": "A"
+  },
+  {
+   "name": "Libyan Air Force",
+   "zh": "利比亞空軍（哈夫塔陣營）",
+   "country": "LY",
+   "branch": "空軍",
+   "status": "active",
+   "note": "由阿聯提供",
+   "src": "A"
+  },
+  {
+   "name": "Royal Moroccan Air Force",
+   "zh": "摩洛哥皇家空軍",
+   "country": "MA",
+   "branch": "空軍",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Royal Saudi Air Force",
+   "zh": "沙烏地皇家空軍",
+   "country": "SA",
+   "branch": "空軍",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Pakistan Air Force",
+   "zh": "巴基斯坦空軍",
+   "country": "PK",
+   "branch": "空軍",
+   "status": "active",
+   "note": "2018 年宣布與成都飛機合作生產 48 架",
+   "src": "A"
+  },
+  {
+   "name": "Algerian Air Force",
+   "zh": "阿爾及利亞空軍",
+   "country": "DZ",
+   "branch": "空軍",
+   "status": "active",
+   "note": "訂購 24 架",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

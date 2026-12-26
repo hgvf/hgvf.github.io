@@ -1,0 +1,310 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-70",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "ucav",
+ "icon": "jet",
+ "name": {
+  "zh": "S-70 獵人-B 匿蹤攻擊無人機",
+  "en": "Sukhoi S-70 Okhotnik-B"
+ },
+ "year": null,
+ "maker": "蘇霍伊",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "俄國研發中的重型匿蹤攻擊無人機，外形是二十公尺寬的飛翼，預定跟 Su-57 編隊作戰。2024 年 10 月一架在烏克蘭上空失控，被同行的 Su-57 擊落。",
+ "signature": [
+  {
+   "name": "扁平噴口",
+   "text": "第二架原型機把圓形噴口換成扁平噴口，也拿掉後燃器，用來壓低紅外線與雷達訊號。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 6000,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 1000,
+   "src": "de"
+  },
+  "mtow_kg": {
+   "value": 25000,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 2000,
+   "note": "兩個機內彈艙",
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 19.8,
+   "text": "65 呎",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "可重複使用的無人機；彈藥另外掛載，見右側搭載欄"
+  },
+  "launch_method": {
+   "value": "跑道滑跑起降",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "可自主飛行，與 Su-57 編隊、替它延伸雷達與目標指示",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "AL-41F 衍生型渦扇發動機 ×1",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "length_m": {
+   "value": 14,
+   "src": "fr"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "起飛重量",
+   "25",
+   "公噸",
+   "A"
+  ],
+  [
+   "航程",
+   "6,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈艙",
+   "2,000",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "第一架原型機",
+   "year": 2019,
+   "note": "8 月 3 日首飛",
+   "src": "A"
+  },
+  {
+   "name": "第二架原型機",
+   "year": 2021,
+   "note": "扁平噴口，沒有後燃器",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "帶導引武器深入防空區，或在有人戰機前方當偵察與射擊平台。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-10",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "一架在烏克蘭上空失控，由俄軍自己的 Su-57 擊落",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sukhoi S-70 Okhotnik-B",
+   "url": "https://en.wikipedia.org/wiki/Sukhoi_S-70_Okhotnik-B"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Suchoi S-70",
+   "url": "https://de.wikipedia.org/wiki/Suchoi_S-70"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Soukhoï S-70 Okhotnik-B",
+   "url": "https://fr.wikipedia.org/wiki/Soukhoï_S-70_Okhotnik-B"
+  }
+ },
+ "aliases": [
+  "s-70",
+  "okhotnik",
+  "hunter-b",
+  "охотник",
+  "獵人"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有，投放導引武器",
+   "src": "A"
+  },
+  "payload": [
+   {
+    "name": "UMPB D-30SN 滑翔炸彈",
+    "src": "A"
+   },
+   {
+    "name": "無導引炸彈",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "AL-41F 衍生型渦輪扇發動機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  },
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sukhoi S-70 Okhotnik-B",
+    "德文維基百科：Suchoi S-70",
+    "法文維基百科：Soukhoï S-70 Okhotnik-B",
+    "義大利文維基百科：Sukhoi S-70 Okhotnik",
+    "日文維基百科：S-70 (無人航空機)",
+    "韓文維基百科：수호이 S-70 아호트니크-B",
+    "俄文維基百科：С-70 «Охотник»"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2019 年 8 月 3 日首飛，仍在研發",
+  "src": "A"
+ },
+ "units": [],
+ "units_note": "原型機仍由蘇愷試飛，還沒有配發部隊；首飛在阿赫圖賓斯克的契卡洛夫國家試飛中心進行。"
+}

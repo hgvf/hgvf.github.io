@@ -1,0 +1,257 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "fab-500",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "unguided",
+ "icon": "missile",
+ "name": {
+  "zh": "FAB-500 高爆炸彈系列",
+  "en": "FAB-500"
+ },
+ "year": null,
+ "maker": "玄武岩公司（巴扎爾特）",
+ "countries": [
+  "SU",
+  "RU",
+  "CN",
+  "IN",
+  "VN",
+  "ID",
+  "MY",
+  "VE",
+  "ML"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "ML": [
+   "air"
+  ]
+ },
+ "summary": "蘇聯與俄國最基本的 500 公斤級高爆炸彈，沒有導引。2023 年起裝上便宜的滑翔翼套件後，變成俄軍在烏克蘭每天投放的主力武器。",
+ "specs": {
+  "range": {
+   "na": "不導引的自由落下炸彈；裝滑翔套件見 UMPK 頁"
+  },
+  "weight_kg": {
+   "value": 500,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.47,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 201,
+   "note": "裝藥量",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FAB-500",
+    "俄文維基百科：ФАБ-500",
+    "德文維基百科：FAB-500",
+    "法文維基百科：FAB-500"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FAB-500",
+    "俄文維基百科：ФАБ-500",
+    "德文維基百科：FAB-500",
+    "法文維基百科：FAB-500"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FAB-500",
+    "俄文維基百科：ФАБ-500",
+    "德文維基百科：FAB-500",
+    "法文維基百科：FAB-500"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "500",
+   "公斤",
+   "A"
+  ],
+  [
+   "裝藥",
+   "201",
+   "公斤",
+   "A"
+  ],
+  [
+   "長度",
+   "2.47",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "FAB-500sv",
+   "year": 1931,
+   "src": "A"
+  },
+  {
+   "name": "FAB-500M-54",
+   "year": 1954,
+   "note": "給轟炸機彈艙用",
+   "src": "A"
+  },
+  {
+   "name": "FAB-500M-62",
+   "year": 1962,
+   "note": "低阻力，給戰鬥轟炸機外掛",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "轟炸機與攻擊機對地轟炸的標準炸彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1979–1989",
+   "conflict": "蘇聯入侵阿富汗",
+   "who": "蘇聯",
+   "result": "大量用於轟炸",
+   "src": "ru"
+  },
+  {
+   "date": "2023-03",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "Su-35 投下裝了滑翔翼的 M-62，射程據估可達 70 公里",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：FAB-500",
+   "url": "https://en.wikipedia.org/wiki/FAB-500"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：ФАБ-500",
+   "url": "https://ru.wikipedia.org/wiki/ФАБ-500"
+  }
+ },
+ "aliases": [
+  "fab-500",
+  "fab-500m-62",
+  "fab-250",
+  "fab-1500",
+  "фаб-500",
+  "法布500"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "warhead": [
+   {
+    "name": "201 kg 高爆炸藥",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FAB-500",
+    "俄文維基百科：ФАБ-500",
+    "德文維基百科：FAB-500",
+    "法文維基百科：FAB-500"
+   ]
+  },
+  "platform": [
+   {
+    "id": "su-24",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "id": "su-34",
+    "src": "A"
+   },
+   {
+    "id": "su-35",
+    "src": "A"
+   },
+   {
+    "id": "mig-23",
+    "src": "A"
+   },
+   {
+    "id": "su-15",
+    "src": "A"
+   },
+   {
+    "id": "tu-22",
+    "src": "A"
+   },
+   {
+    "id": "su-7",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機轟炸瞄準具",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "1931 年起生產；現用主力為 1954 年 M-54 與 1962 年 M-62",
+  "src": "A"
+ }
+}

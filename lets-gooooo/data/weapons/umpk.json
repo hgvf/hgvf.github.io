@@ -1,0 +1,240 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "umpk",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "glide",
+ "icon": "missile",
+ "name": {
+  "zh": "UMPK 滑翔導引套件",
+  "en": "umpk"
+ },
+ "year": 2023,
+ "maker": "玄武岩公司（巴扎爾特）",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "俄國的滑翔翼套件，掛上去就能讓老炸彈飛四五十公里並靠衛星修正。成本低、數量大，2024 年夏天俄軍每個月投下約 3,500 枚。",
+ "signature": [
+  {
+   "name": "焊接的彈出式機翼",
+   "text": "用焊接鋼件做成的套件，投下後由火藥觸發的彈簧把機翼彈開，讓老炸彈也能滑翔。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 70,
+   "text": "40–70；裝噴射發動機型 100–200",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  },
+  "warhead_kg": {
+   "value": 500,
+   "text": "250–3,000，依掛載的炸彈",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆、集束或溫壓炸彈",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性與衛星導航（抗干擾天線）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "70",
+   "km",
+   "A"
+  ],
+  [
+   "每月投放",
+   "3,500",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "UMPK",
+   "year": 2023,
+   "note": "1 月公開第一批照片",
+   "src": "A"
+  },
+  {
+   "name": "UMPK-P",
+   "year": 2025,
+   "src": "A"
+  },
+  {
+   "name": "加裝 SW800Pro 噴射發動機型",
+   "year": 2025,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "讓戰機在前線後方 35 到 50 公里投彈，多數烏軍防空系統打不到。",
+   "src": "A"
+  },
+  {
+   "text": "主要用來摧毀守軍躲藏的建築物，替地面部隊開路。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-01",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "俄方頻道首次公開 Su-34 掛載 FAB-500 套件的照片",
+   "src": "A"
+  },
+  {
+   "date": "2024-06",
+   "conflict": "俄烏戰爭（哈爾科夫）",
+   "who": "俄羅斯",
+   "result": "改裝三公噸 FAB-3000 的滑翔炸彈首次使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：УМПК",
+   "url": "https://ru.wikipedia.org/wiki/УМПК"
+  },
+  "en": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UMPK (bomb kit)",
+   "url": "https://en.wikipedia.org/wiki/UMPK_(bomb_kit)"
+  }
+ },
+ "aliases": [
+  "umpk",
+  "умпк",
+  "upmk",
+  "滑翔炸彈套件",
+  "unified gliding and correction module"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性量測單元",
+    "src": "A"
+   },
+   {
+    "name": "彗星 M 抗干擾衛星天線",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "fab-500",
+    "src": "A"
+   },
+   {
+    "name": "FAB-250 炸彈",
+    "src": "A"
+   },
+   {
+    "name": "FAB-1500 炸彈",
+    "src": "A"
+   },
+   {
+    "name": "FAB-3000 炸彈",
+    "src": "A"
+   },
+   {
+    "name": "RBK-500 集束炸彈",
+    "src": "A"
+   },
+   {
+    "name": "ODAB-500 溫壓炸彈",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：УМПК",
+    "Wikipedia：UMPK (bomb kit)"
+   ]
+  },
+  "platform": [
+   {
+    "id": "su-24",
+    "note": "2 枚",
+    "src": "A"
+   },
+   {
+    "id": "su-34",
+    "note": "最多 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "su-35",
+    "note": "最多 4 枚",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "投放前輸入目標座標",
+    "src": "A"
+   }
+  ]
+ }
+}

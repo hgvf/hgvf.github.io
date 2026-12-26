@@ -1,0 +1,190 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kab-1500",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "missile",
+ "name": {
+  "zh": "KAB-1500 導引炸彈系列",
+  "en": "KAB-1500L"
+ },
+ "year": 1987,
+ "maker": "戰術飛彈集團（Region 設計局）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "俄國 1.5 公噸級的重型導引炸彈，對應美國的鋪路三型，用來炸橋梁、彈藥庫與鐵路樞紐，也有燃料空氣彈頭型。",
+ "specs": {
+  "weight_kg": {
+   "value": 1560,
+   "text": "約 1,500；LG-F 型 1,560",
+   "src": "ja"
+  },
+  "length_m": {
+   "value": 4.28,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 58,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KAB-1500L",
+    "日文維基百科：KAB-1500L"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆、貫穿或燃料空氣彈頭",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "觸發引信，三種延遲",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雷射導引；KR 型為電視導引",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 7,
+   "text": "4–7",
+   "src": "A"
+  },
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KAB-1500L",
+    "日文維基百科：KAB-1500L"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KAB-1500L",
+    "日文維基百科：KAB-1500L"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "1,500",
+   "公斤",
+   "A"
+  ],
+  [
+   "誤差",
+   "4–7",
+   "公尺",
+   "A"
+  ],
+  [
+   "投放高度",
+   "8–10",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "KAB-1500L",
+   "year": 1987,
+   "src": "ja"
+  },
+  {
+   "name": "開始量產",
+   "year": 1995,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "炸橋梁、鐵路樞紐、彈藥庫與船艦。",
+   "src": "A"
+  },
+  {
+   "text": "俄軍在車臣、敘利亞與烏克蘭的戰事都用過。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：KAB-1500L",
+   "url": "https://en.wikipedia.org/wiki/KAB-1500L"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：KAB-1500L",
+   "url": "https://ja.wikipedia.org/wiki/KAB-1500L"
+  }
+ },
+ "aliases": [
+  "kab-1500",
+  "kab-1500l",
+  "kab-1500kr",
+  "каб-1500"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷射尋標器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆、貫穿或燃料空氣彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "note": "三種延遲模式",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "su-24",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "id": "su-34",
+    "src": "A"
+   },
+   {
+    "id": "su-35",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "機上雷射標定裝置",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

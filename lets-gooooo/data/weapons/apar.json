@@ -1,0 +1,178 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "apar",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "multifunction",
+ "icon": "radar",
+ "name": {
+  "zh": "APAR 主動相位陣列多功能雷達",
+  "en": "Active Phased Array Radar"
+ },
+ "year": 2003,
+ "maker": "泰雷茲荷蘭公司",
+ "countries": [
+  "NL",
+  "DE",
+  "DK"
+ ],
+ "branches": {
+  "NL": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "DK": [
+   "navy"
+  ]
+ },
+ "summary": "四面固定天線同時搜索、跟蹤，還能同時導引 32 枚半主動雷達飛彈。2003 年的實彈測試，是全尺寸艦載主動陣列雷達第一次用間斷連續波技術導引飛彈。",
+ "signature": [
+  {
+   "name": "分時導引 32 枚飛彈",
+   "text": "用間斷連續波照射技術，一套雷達能同時導引 32 枚半主動飛彈，其中 16 枚在終端階段。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "X 波段",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 150,
+   "src": "A"
+  },
+  "skim_range_km": {
+   "value": 32,
+   "note": "海面目標",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "四面固定陣列，每面 120 度",
+   "src": "A"
+  },
+  "tracks": {
+   "value": "對空 200 個以上、對海 150 個以上",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "主動電子掃描陣列，每面 3,424 個收發模組",
+   "src": "A"
+  },
+  "role": {
+   "value": "射控、跟蹤、導引飛彈",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 20,
+   "src": "ja"
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Active Phased Array Radar",
+    "日文維基百科：APAR (レーダー)",
+    "德文維基百科：APAR",
+    "法文維基百科：APAR",
+    "韓文維基百科：APAR",
+    "中文維基百科：APAR主動相位陣列雷達"
+   ]
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Active Phased Array Radar",
+    "日文維基百科：APAR (レーダー)",
+    "德文維基百科：APAR",
+    "法文維基百科：APAR",
+    "韓文維基百科：APAR",
+    "中文維基百科：APAR主動相位陣列雷達"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "跟蹤",
+   "200",
+   "個",
+   "A"
+  ],
+  [
+   "同時導引",
+   "32",
+   "枚",
+   "A"
+  ],
+  [
+   "陣面",
+   "4",
+   "面",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "與 SMART-L 搭配：SMART-L 看遠，APAR 負責近中距離跟蹤與導引飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Active Phased Array Radar",
+   "url": "https://en.wikipedia.org/wiki/Active_Phased_Array_Radar"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：APAR (レーダー)",
+   "url": "https://ja.wikipedia.org/wiki/APAR_(レーダー)"
+  }
+ },
+ "aliases": [
+  "apar",
+  "active phased array radar",
+  "主動相位陣列雷達"
+ ],
+ "equip": {
+  "partner": [
+   {
+    "id": "smart-l",
+    "note": "負責遠程搜索",
+    "src": "A"
+   }
+  ],
+  "missile": [
+   {
+    "id": "essm",
+    "src": "A"
+   },
+   {
+    "name": "SM-2 防空飛彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "de-zeven-class",
+    "src": "A"
+   },
+   {
+    "id": "sachsen-class",
+    "src": "A"
+   },
+   {
+    "id": "iver-huitfeldt-class",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "現役為 Block 1；新的 Block 2 預定裝在德國下薩克森級與荷比新一代巡防艦上。",
+ "combat_note": "沒有查到實戰紀錄；2003 年 11 月在亞速群島外海首次實彈導引海麻雀改良型與 SM-2。"
+}

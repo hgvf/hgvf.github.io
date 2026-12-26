@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "paveway-iv",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "missile",
+ "name": {
+  "zh": "鋪路四型導引炸彈（Paveway IV）",
+  "en": "Paveway IV"
+ },
+ "year": 2008,
+ "maker": "雷神英國",
+ "countries": [
+  "GB",
+  "SA"
+ ],
+ "branches": {
+  "GB": [
+   "air",
+   "navy"
+  ],
+  "SA": [
+   "air"
+  ]
+ },
+ "summary": "英國用的 500 磅級雙模導引炸彈，衛星與雷射都能導引，還能選在空中、觸地或鑽進去才爆。從阿富汗、利比亞到敘利亞都有使用。",
+ "specs": {
+  "weight_kg": {
+   "value": 230,
+   "src": "fr"
+  },
+  "warhead_kg": {
+   "value": 230,
+   "note": "以 Mk 82 炸彈改良",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "強化貫穿的通用炸彈",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性、衛星導引，可加半主動雷射",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "可選空炸高度與延遲",
+   "src": "A"
+  },
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paveway IV",
+    "法文維基百科：Paveway IV",
+    "日文維基百科：ペイブウェイIV",
+    "韓文維基百科：페이브웨이 IV"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paveway IV",
+    "法文維基百科：Paveway IV",
+    "日文維基百科：ペイブウェイIV",
+    "韓文維基百科：페이브웨이 IV"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paveway IV",
+    "法文維基百科：Paveway IV",
+    "日文維基百科：ペイブウェイIV",
+    "韓文維基百科：페이브웨이 IV"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paveway IV",
+    "法文維基百科：Paveway IV",
+    "日文維基百科：ペイブウェイIV",
+    "韓文維基百科：페이브웨이 IV"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paveway IV",
+    "法文維基百科：Paveway IV",
+    "日文維基百科：ペイブウェイIV",
+    "韓文維基百科：페이브웨이 IV"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "230",
+   "公斤",
+   "fr"
+  ],
+  [
+   "導引",
+   "3",
+   "種",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "近距支援與精準打擊，用較小的彈頭減少附帶傷害。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2011",
+   "conflict": "利比亞內戰（艾拉米行動）",
+   "who": "英國",
+   "result": "用於攻擊利比亞政府軍",
+   "src": "A"
+  },
+  {
+   "date": "2015-12",
+   "conflict": "打擊伊斯蘭國（陰影行動）",
+   "who": "英國",
+   "result": "颱風戰機首次在實戰中投放",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Paveway IV",
+   "url": "https://en.wikipedia.org/wiki/Paveway_IV"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Paveway IV",
+   "url": "https://fr.wikipedia.org/wiki/Paveway_IV"
+  }
+ },
+ "aliases": [
+  "paveway iv",
+  "paveway 4",
+  "鋪路四型"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷射尋標器",
+    "src": "A"
+   },
+   {
+    "name": "抗干擾衛星定位接收機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "mk-82",
+    "note": "改良貫穿性能",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "可選空炸高度的引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "tornado",
+    "src": "A"
+   },
+   {
+    "id": "eurofighter-typhoon",
+    "src": "A"
+   },
+   {
+    "id": "f-35",
+    "src": "A"
+   },
+   {
+    "name": "獵鷹 II（Harrier II）攻擊機",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另外研發了外形相同的小型貫穿彈頭；條目沒有寫年份。"
+}

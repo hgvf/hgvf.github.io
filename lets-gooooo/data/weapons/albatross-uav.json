@@ -1,0 +1,254 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "albatross-uav",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "recon",
+ "icon": "jet",
+ "name": {
+  "zh": "銳鳶無人機（中翔二號）",
+  "en": "NCSIST Albatross"
+ },
+ "year": 2007,
+ "maker": "國家中山科學研究院",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "navy"
+  ]
+ },
+ "summary": "中科院研發的中型偵察無人機，先由陸軍採購，2017 年移交海軍艦隊指揮部，負責近海偵察與目標監視。",
+ "specs": {
+  "range": {
+   "value": 180,
+   "text": "180；II 型 250",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": 12,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 4000,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 317,
+   "note": "資料列為全重",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 8.6,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 32,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "偵察無人機，不帶戰鬥部"
+  },
+  "launch_method": {
+   "value": "跑道滑跑起降，起降由專屬操控站負責",
+   "src": "zh"
+  },
+  "max_speed_kmh": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "payload_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "autonomy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滯空",
+   "12",
+   "小時",
+   "A"
+  ],
+  [
+   "航程",
+   "180",
+   "km",
+   "A"
+  ],
+  [
+   "翼展",
+   "8.6",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "銳鳶一型",
+   "year": 2007,
+   "note": "國慶閱兵公開",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "白天夜間監看海面，標定目標、替火砲修正彈著，災害時可當通信中繼。",
+   "src": "A"
+  },
+  {
+   "text": "海軍 2019 年公布，移交後已發現目標艦艇 730 艘次，包括中國電子偵察艦北極星號。",
+   "src": "zh"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：NCSIST Albatross",
+   "url": "https://en.wikipedia.org/wiki/NCSIST_Albatross"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：銳鳶無人機",
+   "url": "https://zh.wikipedia.org/wiki/銳鳶無人機"
+  }
+ },
+ "aliases": [
+  "albatross",
+  "chung shyang ii",
+  "銳鳶",
+  "中翔二號"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "可見光、熱像與雷射複合光電酬載",
+    "src": "zh"
+   }
+  ],
+  "payload": [
+   {
+    "name": "光電偵察酬載",
+    "src": "A"
+   },
+   {
+    "name": "UHF 通信中繼",
+    "src": "zh"
+   }
+  ],
+  "engine": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "comms": [
+   {
+    "name": "起降操控站與任務導控站",
+    "src": "zh"
+   }
+  ],
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Albatross",
+    "中文維基百科：銳鳶無人機"
+   ]
+  }
+ },
+ "combat_note": "沒有參加實戰；服役後曾多次因機械故障墜毀。",
+ "units": [
+  {
+   "name": "Maritime Tactical Reconnaissance Group",
+   "zh": "海軍海上戰術偵蒐大隊",
+   "country": "TW",
+   "branch": "海軍",
+   "status": "active",
+   "qty": 26,
+   "note": "超過 26 架，2017 年由陸軍移交",
+   "src": "zh"
+  },
+  {
+   "name": "Republic of China Army",
+   "zh": "中華民國陸軍",
+   "country": "TW",
+   "branch": "陸軍",
+   "status": "retired",
+   "qty": 32,
+   "note": "2014 年 32 架，之後移交海軍",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

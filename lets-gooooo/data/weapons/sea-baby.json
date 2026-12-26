@@ -1,0 +1,272 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-baby",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "海寶貝無人艇（Sea Baby）",
+  "en": "Sea Baby"
+ },
+ "year": 2023,
+ "maker": "烏克蘭國家安全局",
+ "countries": [
+  "UA"
+ ],
+ "branches": {
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "烏克蘭國家安全局研發的無人艇，名字取自當時局長馬柳克的姓。2023 年 7 月炸傷克里米亞大橋後成名，之後衍生出火箭、佈雷與潛航型。",
+ "specs": {
+  "range": {
+   "value": 1000,
+   "text": "1,000 以上；法文條目列最多 1,500",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": 90,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 850,
+   "text": "850；早期型 108",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "na": "在水面航行，不會飛"
+  },
+  "wingspan_m": {
+   "na": "無人艇，沒有機翼；艇寬 2 公尺"
+  },
+  "guidance": {
+   "value": "遠端操作員看影像遙控",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "從岸邊下水",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "850 萬荷林夫納；第一型約 25 萬美元",
+   "src": "fr"
+  },
+  "mtow_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "payload_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "autonomy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "850",
+   "公斤",
+   "A"
+  ],
+  [
+   "航速",
+   "90",
+   "km/h",
+   "A"
+  ],
+  [
+   "航程",
+   "1,000",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Sea Baby",
+   "year": 2023,
+   "note": "年底換成 850 kg 彈頭",
+   "src": "A"
+  },
+  {
+   "name": "溫壓彈發射器型",
+   "year": 2024,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從岸邊出發，撞擊停在港內或航行中的軍艦，也能佈雷。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023-07-17",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭國家安全局",
+   "result": "兩艘撞擊克里米亞大橋，損壞橋台與橋面",
+   "src": "A"
+  },
+  {
+   "date": "2023-09",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭國家安全局",
+   "result": "宣稱擊中護衛艦薩姆號",
+   "src": "A"
+  },
+  {
+   "date": "2025-11-28",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "在黑海攻擊俄國的影子船隊油輪",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sea Baby",
+   "url": "https://en.wikipedia.org/wiki/Sea_Baby"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Sea Baby",
+   "url": "https://fr.wikipedia.org/wiki/Sea_Baby"
+  }
+ },
+ "aliases": [
+  "sea baby",
+  "морський малюк",
+  "海寶貝",
+  "sbu usv"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "攝影機",
+    "src": "A"
+   }
+  ],
+  "seeker": [
+   {
+    "name": "操作員看影像遙控",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "850 kg 炸藥",
+    "src": "A"
+   },
+   {
+    "name": "RPV-16 溫壓彈發射器",
+    "note": "×6",
+    "src": "A"
+   },
+   {
+    "name": "水雷",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "多重備援通信系統",
+    "note": "不只靠星鏈",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  },
+  "engine": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Baby",
+    "法文維基百科：Sea Baby",
+    "德文維基百科：Sea Baby",
+    "俄文維基百科：Sea Baby"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Security Service of Ukraine",
+   "zh": "烏克蘭國家安全局（SBU）",
+   "country": "UA",
+   "branch": "情報部門",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

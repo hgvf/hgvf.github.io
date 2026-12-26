@@ -1,0 +1,181 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "el-m-2080",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "ground",
+ "icon": "radar",
+ "name": {
+  "zh": "EL/M-2080「綠松」飛彈預警雷達",
+  "en": "EL/M-2080 Green Pine"
+ },
+ "year": 1995,
+ "maker": "以色列航太工業埃爾塔系統",
+ "countries": [
+  "IL",
+  "IN",
+  "AZ",
+  "KR"
+ ],
+ "branches": {
+  "IL": [
+   "ad"
+  ],
+  "IN": [
+   "ad"
+  ],
+  "AZ": [
+   "ad"
+  ],
+  "KR": [
+   "ad"
+  ]
+ },
+ "summary": "以色列替箭式飛彈防禦系統做的大型相位陣列雷達，能同時搜索、跟蹤並導引攔截彈。印度與南韓都買去當飛彈防禦的眼睛。",
+ "specs": {
+  "band": {
+   "value": "L 波段（500–2,000 MHz）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 500,
+   "text": "500；改良型 800–900",
+   "src": "ko"
+  },
+  "array_width_m": {
+   "value": 9,
+   "note": "9 × 3 公尺",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "固態主動相位陣列",
+   "src": "A"
+  },
+  "role": {
+   "value": "彈道飛彈預警、跟蹤與導引攔截彈",
+   "src": "A"
+  },
+  "tracks": {
+   "value": "30 個以上",
+   "src": "A"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2080 Green Pine",
+    "韓文維基百科：그린파인 레이더",
+    "德文維基百科：Green-Pine-Radar"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2080 Green Pine",
+    "韓文維基百科：그린파인 레이더",
+    "德文維基百科：Green-Pine-Radar"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2080 Green Pine",
+    "韓文維基百科：그린파인 레이더",
+    "德文維基百科：Green-Pine-Radar"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2080 Green Pine",
+    "韓文維基百科：그린파인 레이더",
+    "德文維基百科：Green-Pine-Radar"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "500",
+   "km",
+   "ko"
+  ],
+  [
+   "同時跟蹤",
+   "30",
+   "個",
+   "A"
+  ],
+  [
+   "天線寬",
+   "9",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "與箭式飛彈組合，發現來襲的彈道飛彈並把攔截彈導引到目標旁 4 公尺內。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2000",
+   "conflict": "敘利亞飛毛腿試射監視",
+   "who": "以色列",
+   "result": "從發射一路跟蹤到約 700 公里外的落點",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：EL/M-2080 Green Pine",
+   "url": "https://en.wikipedia.org/wiki/EL/M-2080_Green_Pine"
+  },
+  "ko": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：그린파인 레이더",
+   "url": "https://ko.wikipedia.org/wiki/그린파인_레이더"
+  }
+ },
+ "aliases": [
+  "green pine",
+  "el/m-2080",
+  "elm-2080",
+  "oren yarok",
+  "綠松雷達",
+  "绿松"
+ ],
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2080 Green Pine",
+    "韓文維基百科：그린파인 레이더",
+    "德文維基百科：Green-Pine-Radar"
+   ]
+  },
+  "missile": [
+   {
+    "id": "arrow-3",
+    "src": "A"
+   },
+   {
+    "name": "箭式（Arrow）攔截彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "可搬運的拖車組",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "改良型叫 Block-B（EL/M-2080S 大松），2012 年宣布可作戰；南韓買的就是這一型，每套約 8,300 萬美元。"
+}

@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "smart-l",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "search",
+ "icon": "radar",
+ "name": {
+  "zh": "SMART-L 遠程對空搜索雷達",
+  "en": "SMART-L"
+ },
+ "year": 2002,
+ "maker": "泰雷茲荷蘭公司",
+ "countries": [
+  "NL",
+  "DE",
+  "DK",
+  "KR"
+ ],
+ "branches": {
+  "NL": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "DK": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ]
+ },
+ "summary": "荷蘭與德國防空巡防艦船艉那片黑色大天線。原本負責四百公里內的對空搜索，升級後能在兩千公里外看見彈道飛彈。",
+ "specs": {
+  "band": {
+   "value": "L 波段",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 400,
+   "text": "400（巡邏機）；升級後彈道飛彈 2,000",
+   "src": "A"
+  },
+  "skim_range_km": {
+   "value": 65,
+   "note": "匿蹤飛彈",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "360 度，每分鐘轉 12 圈；仰角 0–70 度",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "三座標旋轉相位陣列，數位波束成形，24 列天線",
+   "src": "A"
+  },
+  "role": {
+   "value": "遠程對空搜索與彈道飛彈預警",
+   "src": "A"
+  },
+  "array_width_m": {
+   "value": 8.4,
+   "note": "8.4 × 4 公尺",
+   "src": "zh"
+  },
+  "weight_t": {
+   "value": 6.2,
+   "text": "6.2（天線）",
+   "src": "ja"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART-L",
+    "中文維基百科：SMART-L雷達",
+    "日文維基百科：SMART-L",
+    "德文維基百科：SMART-L",
+    "法文維基百科：SMART-L",
+    "韓文維基百科：SMART-L",
+    "俄文維基百科：SMART-L"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SMART-L",
+    "中文維基百科：SMART-L雷達",
+    "日文維基百科：SMART-L",
+    "德文維基百科：SMART-L",
+    "法文維基百科：SMART-L",
+    "韓文維基百科：SMART-L",
+    "俄文維基百科：SMART-L"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "400",
+   "km",
+   "A"
+  ],
+  [
+   "彈道飛彈",
+   "2,000",
+   "km",
+   "A"
+  ],
+  [
+   "天線寬",
+   "8.4",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "SMART-L",
+   "year": 2002,
+   "src": "A"
+  },
+  {
+   "name": "增程模式（ELR）",
+   "year": 2018,
+   "note": "荷蘭四艘巡防艦升級完成",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "給艦隊做遠程對空搜索，把目標交給 APAR 跟蹤射控。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SMART-L",
+   "url": "https://en.wikipedia.org/wiki/SMART-L"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：SMART-L雷達",
+   "url": "https://zh.wikipedia.org/wiki/SMART-L雷達"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：SMART-L",
+   "url": "https://ja.wikipedia.org/wiki/SMART-L"
+  }
+ },
+ "aliases": [
+  "smart-l",
+  "smart l",
+  "史馬特-l"
+ ],
+ "equip": {
+  "partner": [
+   {
+    "id": "apar",
+    "note": "負責近中距離與射控",
+    "src": "A"
+   }
+  ],
+  "missile": [
+   {
+    "name": "SM-2 防空飛彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "de-zeven-class",
+    "src": "A"
+   },
+   {
+    "id": "sachsen-class",
+    "src": "A"
+   },
+   {
+    "id": "iver-huitfeldt-class",
+    "src": "A"
+   },
+   {
+    "id": "dokdo-class",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有查到實戰紀錄；2017 年從荷蘭陸上測試塔跟蹤到蘇格蘭外海發射的彈道飛彈，距離超過 1,500 公里。"
+}

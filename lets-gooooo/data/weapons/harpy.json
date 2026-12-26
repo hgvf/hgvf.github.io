@@ -1,0 +1,246 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "harpy",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "哈比反輻射無人機",
+  "en": "IAI Harpy"
+ },
+ "year": null,
+ "maker": "以色列航太工業",
+ "countries": [
+  "IL",
+  "AZ",
+  "CN",
+  "IN",
+  "KR",
+  "MA"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "AZ": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ]
+ },
+ "summary": "遊蕩彈藥這個類別的始祖：發射後自己在空中等，偵測到雷達波就撞過去。1994 年賣給中國後，美國擔心威脅台灣，2004 年因升級案跟以色列鬧到關係惡化。",
+ "specs": {
+  "range": {
+   "value": 200,
+   "text": "200；俄文條目列 400",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 185,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 135,
+   "note": "資料列為全重",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.7,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.1,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 32,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動雷達歸向，發射後全自主",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "從車載箱型發射器射出，以固體火箭助推",
+   "src": "ru"
+  },
+  "autonomy": {
+   "value": "發射後不用人管，自己找雷達波攻擊",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "1994 年賣給中國的合約約 5,500 萬美元",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "UEL AR731 發動機 ×1",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Harpy",
+    "俄文維基百科：IAI Harpy",
+    "法文維基百科：IAI Harpy",
+    "日文維基百科：ハーピー (航空機)",
+    "韓文維基百科：IAI 하피",
+    "中文維基百科：哈比无人机"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Harpy",
+    "俄文維基百科：IAI Harpy",
+    "法文維基百科：IAI Harpy",
+    "日文維基百科：ハーピー (航空機)",
+    "韓文維基百科：IAI 하피",
+    "中文維基百科：哈比无人机"
+   ]
+  },
+  "payload_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Harpy",
+    "俄文維基百科：IAI Harpy",
+    "法文維基百科：IAI Harpy",
+    "日文維基百科：ハーピー (航空機)",
+    "韓文維基百科：IAI 하피",
+    "中文維基百科：哈比无人机"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Harpy",
+    "俄文維基百科：IAI Harpy",
+    "法文維基百科：IAI Harpy",
+    "日文維基百科：ハーピー (航空機)",
+    "韓文維基百科：IAI 하피",
+    "中文維基百科：哈比无人机"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Harpy",
+    "俄文維基百科：IAI Harpy",
+    "法文維基百科：IAI Harpy",
+    "日文維基百科：ハーピー (航空機)",
+    "韓文維基百科：IAI 하피",
+    "中文維基百科：哈比无人机"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "彈頭",
+   "32",
+   "公斤",
+   "A"
+  ],
+  [
+   "航程",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "135",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在攻擊機之前先飛進防空區，逼對方雷達關機或直接摧毀它。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：IAI Harpy",
+   "url": "https://en.wikipedia.org/wiki/IAI_Harpy"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：IAI Harpy",
+   "url": "https://ru.wikipedia.org/wiki/IAI_Harpy"
+  }
+ },
+ "aliases": [
+  "harpy",
+  "哈比",
+  "哈比無人機",
+  "iai harpy"
+ ],
+ "equip": {
+  "sensor": {
+   "none": "基本型沒有光電裝置，只靠雷達波尋標器",
+   "src": "A"
+  },
+  "seeker": [
+   {
+    "name": "被動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "32 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "車載箱型發射器",
+    "note": "固體助推火箭",
+    "src": "ru"
+   }
+  ],
+  "engine": [
+   {
+    "name": "UEL AR731 汪克爾轉子發動機",
+    "note": "×1，28 kW",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Harpy",
+    "俄文維基百科：IAI Harpy",
+    "法文維基百科：IAI Harpy",
+    "日文維基百科：ハーピー (航空機)",
+    "韓文維基百科：IAI 하피",
+    "中文維基百科：哈比无人机"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "1989 年首次試飛；1994 年賣給中國",
+  "src": "A"
+ },
+ "variants_note": "後續有迷你哈比（加上日夜光電尋標器）與哈比 NG，條目沒有寫年份。",
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "units": [],
+ "units_note": "公開條目只列出使用國，沒有列出部隊番號。"
+}

@@ -1,0 +1,174 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "empar",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "multifunction",
+ "icon": "radar",
+ "name": {
+  "zh": "EMPAR 艦載多功能相位陣列雷達",
+  "en": "EMPAR"
+ },
+ "year": 2006,
+ "maker": "李奧納多（原 SELEX）",
+ "countries": [
+  "IT",
+  "FR"
+ ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "義大利的旋轉式多功能相位陣列雷達，一秒轉一圈，負責地平線級驅逐艦與加富爾號航艦的防空，能把修正指令上傳給紫菀飛彈。",
+ "signature": [
+  {
+   "name": "單面旋轉相位陣列",
+   "text": "只有一面陣列，靠每分鐘 60 轉掃過整片天空。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "C 波段",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 480,
+   "text": "300 哩（飛機）",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "360 度，每分鐘轉 60 圈",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "被動電子掃描陣列，單面旋轉",
+   "src": "ja"
+  },
+  "role": {
+   "value": "對空搜索、低空與海面搜索、飛彈導引",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 2.5,
+   "text": "2.5（天線）",
+   "src": "ja"
+  },
+  "peak_power": {
+   "value": "120 kW",
+   "src": "ja"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EMPAR",
+    "日文維基百科：EMPAR",
+    "法文維基百科：European Multifunction Phased Array Radar",
+    "義大利文維基百科：EMPAR",
+    "韓文維基百科：EMPAR",
+    "俄文維基百科：EMPAR"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EMPAR",
+    "日文維基百科：EMPAR",
+    "法文維基百科：European Multifunction Phased Array Radar",
+    "義大利文維基百科：EMPAR",
+    "韓文維基百科：EMPAR",
+    "俄文維基百科：EMPAR"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EMPAR",
+    "日文維基百科：EMPAR",
+    "法文維基百科：European Multifunction Phased Array Radar",
+    "義大利文維基百科：EMPAR",
+    "韓文維基百科：EMPAR",
+    "俄文維基百科：EMPAR"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "480",
+   "km",
+   "A"
+  ],
+  [
+   "轉速",
+   "60",
+   "圈／分",
+   "A"
+  ],
+  [
+   "天線重",
+   "2.5",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "一座雷達同時做對空搜索、低空搜索與海面搜索，並替飛彈上傳修正資料。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：EMPAR",
+   "url": "https://en.wikipedia.org/wiki/EMPAR"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：EMPAR",
+   "url": "https://ja.wikipedia.org/wiki/EMPAR"
+  }
+ },
+ "aliases": [
+  "empar",
+  "mm/spy-790",
+  "european multifunction phased array radar"
+ ],
+ "equip": {
+  "partner": [
+   {
+    "name": "S1850M 長程對空雷達",
+    "note": "地平線級上的搭檔",
+    "src": "A"
+   }
+  ],
+  "missile": [
+   {
+    "name": "紫菀（Aster）防空飛彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "horizon-class",
+    "src": "A"
+   },
+   {
+    "id": "cavour",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "後續的 MFRA 改成主動電子掃描陣列，裝在義大利的貝爾加米尼級巡防艦（10 艘）。",
+ "combat_note": "條目沒有寫出實戰紀錄。"
+}

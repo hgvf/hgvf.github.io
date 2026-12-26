@@ -1,0 +1,219 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sdb",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "glide",
+ "icon": "missile",
+ "name": {
+  "zh": "GBU-39 小直徑炸彈（SDB）",
+  "en": "GBU-39 Small Diameter Bomb"
+ },
+ "year": 2006,
+ "maker": "波音",
+ "countries": [
+  "US",
+  "IL",
+  "IT",
+  "NL",
+  "AU",
+  "SA",
+  "UA"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
+ "summary": "把威力集中在 130 公斤的小炸彈裡，一個掛架就能帶四枚，戰機一次能打更多目標。折疊彈翼讓它滑翔一百多公里，烏克蘭還從地面用火箭發射。",
+ "signature": [
+  {
+   "name": "一個掛架裝四枚",
+   "text": "體型小，四枚一組掛在 BRU-61/A 掛架上，只占一枚 2,000 磅炸彈的位置；投放後彈出鑽石形背翼滑翔。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 111,
+   "text": "60 浬以上；地面發射型 150",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 130,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.8,
+   "src": "de"
+  },
+  "diameter_cm": {
+   "value": 19,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 93,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "貫穿破片，鋼製彈鼻",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "衛星加慣性；雷射型可打移動目標",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 1,
+   "src": "A"
+  },
+  "fuze": {
+   "value": "可選空炸或延遲",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "4 萬美元（2021 年度）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "111",
+   "km",
+   "A"
+  ],
+  [
+   "誤差",
+   "1",
+   "公尺",
+   "A"
+  ],
+  [
+   "每掛架",
+   "4",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "讓一架戰機一次攻擊多個目標，並減少對周圍的破壞。",
+   "src": "A"
+  },
+  {
+   "text": "地面發射型（GLSDB）已提供給烏克蘭使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-10",
+   "conflict": "反恐戰爭",
+   "who": "美國",
+   "result": "由 F-15E 首次在實戰中投放",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：GBU-39 Small Diameter Bomb",
+   "url": "https://en.wikipedia.org/wiki/GBU-39_Small_Diameter_Bomb"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Small Diameter Bomb",
+   "url": "https://de.wikipedia.org/wiki/Small_Diameter_Bomb"
+  }
+ },
+ "aliases": [
+  "gbu-39",
+  "sdb",
+  "small diameter bomb",
+  "glsdb",
+  "小直徑炸彈",
+  "小直径炸弹"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星定位與慣性導引",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "206 磅貫穿破片彈頭",
+    "note": "裝藥 36 磅",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "座艙可選的電子引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-15e",
+    "src": "A"
+   },
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "f-22",
+    "src": "A"
+   },
+   {
+    "id": "f-35",
+    "src": "A"
+   },
+   {
+    "id": "gripen",
+    "src": "A"
+   },
+   {
+    "id": "mq-9",
+    "src": "A"
+   },
+   {
+    "id": "himars",
+    "note": "地面發射型（GLSDB）",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "BRU-61/A 四聯掛架",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "GBU-39A/B 為減少破片的低附帶傷害型，另有加雷射導引的型式；GBU-53/B 是換了三模尋標器的二型。"
+}

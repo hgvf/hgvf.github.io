@@ -1,0 +1,184 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "saaw",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "glide",
+ "icon": "missile",
+ "name": {
+  "zh": "SAAW 反機場滑翔炸彈",
+  "en": "Smart Anti-Airfield Weapon"
+ },
+ "year": 2020,
+ "maker": "印度斯坦航空、巴拉特動力",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "air",
+   "navy"
+  ]
+ },
+ "summary": "印度研發的 125 公斤級反跑道滑翔炸彈，能從 100 公里外滑翔進機場，炸跑道、機堡與掩體。2025 年印巴衝突中首次投入實戰。",
+ "specs": {
+  "range": {
+   "value": 100,
+   "text": "90–100",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 125,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.85,
+   "src": "B"
+  },
+  "warhead_kg": {
+   "value": 80,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆貫穿",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性加多星系衛星；末端光電或紅外線影像",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 3,
+   "text": "3 以下（影像型）；7 以下（衛星型）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Smart Anti-Airfield Weapon",
+    "Bharat Dynamics：Smart Anti-Airfield Weapon (SAAW)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Smart Anti-Airfield Weapon",
+    "Bharat Dynamics：Smart Anti-Airfield Weapon (SAAW)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Smart Anti-Airfield Weapon",
+    "Bharat Dynamics：Smart Anti-Airfield Weapon (SAAW)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "重量",
+   "125",
+   "公斤",
+   "A"
+  ],
+  [
+   "誤差",
+   "3",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "用小炸彈一次多枚破壞跑道、機堡與掩體，飛機不必飛進機場防空圈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025",
+   "conflict": "印度與巴基斯坦衝突（辛杜爾行動）",
+   "who": "印度",
+   "result": "首次在實戰中使用，攻擊巴基斯坦機場",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Smart Anti-Airfield Weapon",
+   "url": "https://en.wikipedia.org/wiki/Smart_Anti-Airfield_Weapon"
+  },
+  "B": {
+   "type": "官方",
+   "title": "Bharat Dynamics：Smart Anti-Airfield Weapon (SAAW)",
+   "url": "https://bdl-india.in/saaw"
+  }
+ },
+ "aliases": [
+  "saaw",
+  "smart anti-airfield weapon",
+  "智慧反機場武器"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線影像尋標器",
+    "note": "末端導引型",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "80 kg 貫穿彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Smart Anti-Airfield Weapon",
+    "Bharat Dynamics：Smart Anti-Airfield Weapon (SAAW)"
+   ]
+  },
+  "platform": [
+   {
+    "id": "jaguar",
+    "src": "A"
+   },
+   {
+    "id": "mirage-2000",
+    "src": "A"
+   },
+   {
+    "id": "mig-29",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "id": "tejas",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "分成衛星導引型與加上紅外線影像末端導引的型式，條目沒有各型年份。"
+}

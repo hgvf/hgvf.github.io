@@ -1,0 +1,156 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "krasukha",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "ew",
+ "role": "jammer",
+ "icon": "ew",
+ "name": {
+  "zh": "克拉蘇哈電子戰系統",
+  "en": "Krasukha"
+ },
+ "year": 2014,
+ "maker": "無線電電子技術集團（KRET）",
+ "countries": [
+  "RU",
+  "DZ",
+  "ET",
+  "IR",
+  "LY",
+  "RS",
+  "VN"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "ET": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ]
+ },
+ "summary": "俄國裝在重型卡車上的大功率干擾系統，用來壓制預警機、偵察機、無人機甚至低軌道衛星的雷達。2022 年烏軍在基輔附近繳獲一部。",
+ "specs": {
+  "band": {
+   "value": "克拉蘇哈-2：S 波段；克拉蘇哈-4：X 與 Ku 波段",
+   "src": "A"
+  },
+  "mode": {
+   "value": "對雷達做寬頻干擾，也能送出假目標",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "250–300 公里",
+   "src": "A"
+  },
+  "role": {
+   "value": "壓制預警機、偵察機與雷達導引武器",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krasukha",
+    "德文維基百科：Krassucha",
+    "法文維基百科：Krasukha",
+    "日文維基百科：クラスハ",
+    "俄文維基百科：Красуха (комплекс РЭБ)"
+   ]
+  },
+  "ready_rounds": {
+   "na": "電子干擾系統，沒有彈藥"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "干擾距離",
+   "300",
+   "km",
+   "A"
+  ],
+  [
+   "車型",
+   "2",
+   "種",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "保護伊斯坎德爾飛彈營等高價值目標，讓對方的空中雷達看不清楚。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2015",
+   "conflict": "敘利亞內戰",
+   "who": "俄羅斯",
+   "result": "據報部署保護俄軍基地，干擾美國無人機的衛星定位",
+   "src": "A"
+  },
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "在基輔附近繳獲一部克拉蘇哈-4",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Krasukha",
+   "url": "https://en.wikipedia.org/wiki/Krasukha"
+  }
+ },
+ "aliases": [
+  "krasukha",
+  "krasukha-4",
+  "красуха",
+  "1rl257",
+  "顛茄"
+ ],
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Krasukha",
+    "德文維基百科：Krassucha",
+    "法文維基百科：Krasukha",
+    "日文維基百科：クラスハ",
+    "俄文維基百科：Красуха (комплекс РЭБ)"
+   ]
+  },
+  "munition": {
+   "none": "沒有彈藥，只發射干擾電波",
+   "src": "A"
+  },
+  "platform": [
+   {
+    "name": "BAZ-6910-022 四軸卡車",
+    "note": "克拉蘇哈-4",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "克拉蘇哈-2 專打預警機（250 公里），克拉蘇哈-4 對付偵察機雷達與低軌道衛星（300 公里）。"
+}

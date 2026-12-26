@@ -1,0 +1,243 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "spice",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "missile",
+ "name": {
+  "zh": "SPICE「香料」導引炸彈",
+  "en": "Spice"
+ },
+ "year": 2003,
+ "maker": "拉斐爾先進防禦系統",
+ "countries": [
+  "IL",
+  "IN",
+  "GR",
+  "SG",
+  "KR",
+  "BR",
+  "CO"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "CO": [
+   "air"
+  ]
+ },
+ "summary": "以色列的影像比對導引套件：事先把目標照片存進炸彈，投下後自己比對影像命中，不怕衛星訊號被干擾。印度 2019 年空襲巴拉科特用的就是它。",
+ "signature": [
+  {
+   "name": "影像比對導引",
+   "text": "彈上可存 100 個目標的影像，飛近時拿看到的畫面比對，沒有衛星訊號也打得準。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 60,
+   "text": "60（2000 型）；100（1000 與 250 型）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 907,
+   "text": "113、453、907 三種",
+   "src": "de"
+  },
+  "accuracy_cep_m": {
+   "value": 3,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光電影像比對、衛星與慣性導引",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "通用或貫穿彈頭",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 907,
+   "text": "113、453、907 三種",
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spice (bomb)",
+    "德文維基百科：Spice (Bombe)",
+    "韓文維基百科：스파이스 폭탄",
+    "俄文維基百科：Spice (бомба)"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spice (bomb)",
+    "德文維基百科：Spice (Bombe)",
+    "韓文維基百科：스파이스 폭탄",
+    "俄文維基百科：Spice (бомба)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spice (bomb)",
+    "德文維基百科：Spice (Bombe)",
+    "韓文維基百科：스파이스 폭탄",
+    "俄文維基百科：Spice (бомба)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spice (bomb)",
+    "德文維基百科：Spice (Bombe)",
+    "韓文維基百科：스파이스 폭탄",
+    "俄文維基百科：Spice (бомба)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "誤差",
+   "3",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "打預先規劃的重要固定目標，衛星訊號被干擾時仍可靠影像比對命中。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2019-02",
+   "conflict": "巴拉科特空襲",
+   "who": "印度",
+   "result": "幻象 2000 以 SPICE 2000 攻擊巴基斯坦境內的武裝組織訓練營",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Spice (bomb)",
+   "url": "https://en.wikipedia.org/wiki/Spice_(bomb)"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Spice (Bombe)",
+   "url": "https://de.wikipedia.org/wiki/Spice_(Bombe)"
+  }
+ },
+ "aliases": [
+  "spice",
+  "spice 2000",
+  "spice-1000",
+  "spice 250",
+  "香料導引炸彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "電視與紅外線雙模尋標器",
+    "note": "可存 100 個目標影像",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "mk-84",
+    "note": "2000 型",
+    "src": "A"
+   },
+   {
+    "name": "Mk 83 炸彈",
+    "note": "1000 型",
+    "src": "A"
+   },
+   {
+    "name": "BLU-109 貫穿彈頭",
+    "note": "2000 型",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spice (bomb)",
+    "德文維基百科：Spice (Bombe)",
+    "韓文維基百科：스파이스 폭탄",
+    "俄文維基百科：Spice (бомба)"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-15",
+    "src": "A"
+   },
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "mirage-2000",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "id": "tornado",
+    "src": "A"
+   },
+   {
+    "id": "f-35",
+    "src": "A"
+   },
+   {
+    "id": "gripen",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "武器操作員座艙影像顯示",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "有 2000、1000 與 250 三種大小；250 ER 型加了渦輪噴射發動機，射程 150 公里。"
+}

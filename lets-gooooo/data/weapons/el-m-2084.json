@@ -1,0 +1,194 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "el-m-2084",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "multifunction",
+ "icon": "radar",
+ "name": {
+  "zh": "EL/M-2084 多任務雷達",
+  "en": "EL/M-2084"
+ },
+ "year": 2010,
+ "maker": "以色列航太工業埃爾塔系統",
+ "countries": [
+  "IL",
+  "CA",
+  "CZ",
+  "SG",
+  "SK",
+  "HU"
+ ],
+ "branches": {
+  "IL": [
+   "ad",
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "SG": [
+   "air"
+  ],
+  "SK": [
+   "ad"
+  ],
+  "HU": [
+   "ad"
+  ]
+ },
+ "summary": "鐵穹與大衛投石索的眼睛。同一部雷達既能抓飛機、也能反算火箭與砲彈是從哪裡打來的，到 2025 年已經交付 250 部。",
+ "specs": {
+  "band": {
+   "value": "S 波段",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "主動電子掃描陣列，三座標",
+   "src": "A"
+  },
+  "role": {
+   "value": "防空射控、對空監視、火砲定位",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 474,
+   "src": "ru"
+  },
+  "tracks": {
+   "value": "1,100 個",
+   "src": "ru"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2084",
+    "俄文維基百科：EL/M-2084"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2084",
+    "俄文維基百科：EL/M-2084"
+   ]
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2084",
+    "俄文維基百科：EL/M-2084"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2084",
+    "俄文維基百科：EL/M-2084"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：EL/M-2084",
+    "俄文維基百科：EL/M-2084"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "交付",
+   "250",
+   "部",
+   "A"
+  ],
+  [
+   "偵測距離",
+   "474",
+   "km",
+   "ru"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "替鐵穹偵測火箭、算出落點與發射點，並導引攔截彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2008",
+   "conflict": "加薩戰爭（鑄鉛行動）",
+   "who": "以色列",
+   "result": "原型機當預警雷達，偵測火箭與砲彈",
+   "src": "A"
+  },
+  {
+   "date": "2011-04-07",
+   "conflict": "鐵穹首次攔截",
+   "who": "以色列",
+   "result": "第一次以這部雷達射控，攔下從加薩射向亞實基倫的火箭",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：EL/M-2084",
+   "url": "https://en.wikipedia.org/wiki/EL/M-2084"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：EL/M-2084",
+   "url": "https://ru.wikipedia.org/wiki/EL/M-2084"
+  }
+ },
+ "aliases": [
+  "el/m-2084",
+  "elm-2084",
+  "mmr",
+  "鐵穹雷達"
+ ],
+ "equip": {
+  "partner": [
+   {
+    "name": "鐵穹戰管中心",
+    "src": "A"
+   }
+  ],
+  "missile": [
+   {
+    "id": "iron-dome",
+    "src": "A"
+   },
+   {
+    "id": "davids-sling",
+    "src": "A"
+   },
+   {
+    "id": "spyder",
+    "note": "MR 中程型",
+    "src": "A"
+   },
+   {
+    "name": "Barak MX",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "卡車或拖車",
+    "note": "雷達、控制室、冷卻車與發電機",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "分成標準型 MMR、縮小的 M-MMR，以及陸基旋轉型 MF-STAR LB。"
+}

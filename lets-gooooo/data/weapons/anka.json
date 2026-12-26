@@ -1,0 +1,291 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "anka",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "ucav",
+ "icon": "jet",
+ "name": {
+  "zh": "安卡無人機",
+  "en": "TAI Anka"
+ },
+ "year": null,
+ "maker": "土耳其航太工業（TUSAŞ）",
+ "countries": [
+  "TR",
+  "ID",
+  "MY"
+ ],
+ "branches": {
+  "TR": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ]
+ },
+ "summary": "土耳其航太工業研發的中空長航時無人機，與 TB2 並列土耳其最常用的兩款。加上衛星通信的 Anka-S 讓它能在 2,500 公里外操作。",
+ "specs": {
+  "endurance_h": {
+   "value": 30,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 217,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 9144,
+   "text": "30,000 呎",
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 1700,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 350,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.6,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 17.5,
+   "src": "de"
+  },
+  "built_count": {
+   "value": 102,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "可重複使用的無人機；彈藥另外掛載，見右側搭載欄"
+  },
+  "launch_method": {
+   "value": "跑道自動起降",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "可自主飛行，包含自動起飛與降落",
+   "src": "A"
+  },
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：TAI Anka",
+    "德文維基百科：TAI Anka",
+    "法文維基百科：TAI Anka",
+    "義大利文維基百科：TAI Anka",
+    "日文維基百科：TAI アンカ",
+    "韓文維基百科：TAI 안카",
+    "俄文維基百科：TAI Anka",
+    "中文維基百科：土耳其安卡无人机"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：TAI Anka",
+    "德文維基百科：TAI Anka",
+    "法文維基百科：TAI Anka",
+    "義大利文維基百科：TAI Anka",
+    "日文維基百科：TAI アンカ",
+    "韓文維基百科：TAI 안카",
+    "俄文維基百科：TAI Anka",
+    "中文維基百科：土耳其安卡无人机"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：TAI Anka",
+    "德文維基百科：TAI Anka",
+    "法文維基百科：TAI Anka",
+    "義大利文維基百科：TAI Anka",
+    "日文維基百科：TAI アンカ",
+    "韓文維基百科：TAI 안카",
+    "俄文維基百科：TAI Anka",
+    "中文維基百科：土耳其安卡无人机"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滯空",
+   "30",
+   "小時",
+   "A"
+  ],
+  [
+   "酬載",
+   "350",
+   "公斤",
+   "A"
+  ],
+  [
+   "升限",
+   "9,144",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Anka-A",
+   "year": 2010,
+   "note": "純偵察型",
+   "src": "A"
+  },
+  {
+   "name": "Anka-B",
+   "year": 2014,
+   "note": "改良型首飛",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "偵察、訊號情報與電子戰，或用兩個掛點帶四枚小型導引武器。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：TAI Anka",
+   "url": "https://en.wikipedia.org/wiki/TAI_Anka"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：TAI Anka",
+   "url": "https://de.wikipedia.org/wiki/TAI_Anka"
+  }
+ },
+ "aliases": [
+  "anka",
+  "tai anka",
+  "anka-s",
+  "anka-3",
+  "安卡"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有，由操作員以光電轉塔瞄準",
+   "src": "A"
+  },
+  "radar": [
+   {
+    "name": "合成孔徑雷達",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "MAM-L／MAM-C 微型導引彈",
+    "src": "A"
+   },
+   {
+    "name": "BOZOK 雷射導引炸彈",
+    "src": "A"
+   },
+   {
+    "name": "Cirit 70 mm 導引火箭",
+    "src": "A"
+   },
+   {
+    "name": "L-UMTAS 反戰車飛彈",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "TEI-PD170 柴油發動機",
+    "note": "×1，170 馬力",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "衛星資料鏈",
+    "note": "超過 2,500 km",
+    "src": "A"
+   },
+   {
+    "name": "視距資料鏈",
+    "note": "超過 250 km",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：TAI Anka",
+    "德文維基百科：TAI Anka",
+    "法文維基百科：TAI Anka",
+    "義大利文維基百科：TAI Anka",
+    "日文維基百科：TAI アンカ",
+    "韓文維基百科：TAI 안카",
+    "俄文維基百科：TAI Anka",
+    "中文維基百科：土耳其安卡无人机"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：TAI Anka",
+    "德文維基百科：TAI Anka",
+    "法文維基百科：TAI Anka",
+    "義大利文維基百科：TAI Anka",
+    "日文維基百科：TAI アンカ",
+    "韓文維基百科：TAI 안카",
+    "俄文維基百科：TAI Anka",
+    "中文維基百科：土耳其安卡无人机"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2010 年 7 月公開、12 月 30 日首飛",
+  "src": "A"
+ },
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "units": [
+  {
+   "name": "Indonesian Air Force",
+   "zh": "印尼空軍",
+   "country": "ID",
+   "branch": "空軍",
+   "status": "active",
+   "note": "另有 6 架訂單",
+   "src": "A"
+  },
+  {
+   "name": "Royal Malaysian Air Force",
+   "zh": "馬來西亞皇家空軍",
+   "country": "MY",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 3,
+   "note": "Anka-S，納閩空軍基地，不帶武裝",
+   "src": "A"
+  },
+  {
+   "name": "Algerian People's National Army",
+   "zh": "阿爾及利亞國家人民軍",
+   "country": "DZ",
+   "branch": "跨軍種",
+   "status": "planned",
+   "qty": 10,
+   "note": "訂購中",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

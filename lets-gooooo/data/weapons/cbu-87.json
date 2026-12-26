@@ -1,0 +1,207 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "cbu-87",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "cluster",
+ "icon": "missile",
+ "name": {
+  "zh": "CBU-87 複合效應集束炸彈",
+  "en": "CBU-87 Combined Effects Munition"
+ },
+ "year": 1986,
+ "maker": "Aerojet General、漢威",
+ "countries": [
+  "US",
+  "EG",
+  "NL",
+  "SA",
+  "TR"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ]
+ },
+ "summary": "美國空軍冷戰後期的主力集束炸彈，一枚撒出 202 個小炸彈，同時打裝甲、人員並引火。裝上風偏修正尾套後變成 CBU-103。",
+ "signature": [
+  {
+   "name": "一個彈筒裝 202 枚小炸彈",
+   "text": "小炸彈同時有錐形裝藥、破片外殼和燃燒環，一種彈就能對付裝甲、人員和軟目標。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "na": "自由落下的炸彈，不滑翔"
+  },
+  "weight_kg": {
+   "value": 430,
+   "src": "fr"
+  },
+  "length_m": {
+   "value": 2.33,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 39.6,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "202 枚 BLU-97/B 子炸彈（反裝甲、破片、燃燒）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-87 Combined Effects Munition",
+    "法文維基百科：CBU-87 Combined Effects Munition",
+    "義大利文維基百科：CBU-87",
+    "韓文維基百科：CBU-87"
+   ]
+  },
+  "fuze": {
+   "value": "12 種延遲，可選近發感測器",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-87 Combined Effects Munition",
+    "法文維基百科：CBU-87 Combined Effects Munition",
+    "義大利文維基百科：CBU-87",
+    "韓文維基百科：CBU-87"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-87 Combined Effects Munition",
+    "法文維基百科：CBU-87 Combined Effects Munition",
+    "義大利文維基百科：CBU-87",
+    "韓文維基百科：CBU-87"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "子炸彈",
+   "202",
+   "枚",
+   "A"
+  ],
+  [
+   "重量",
+   "430",
+   "公斤",
+   "fr"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在一大片區域上方散開，對付車隊、砲兵陣地與人員。",
+   "src": "A"
+  },
+  {
+   "text": "1991 年波灣戰爭與 2003 年伊拉克戰爭都有使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1999-05-07",
+   "conflict": "科索沃戰爭（聯盟力量行動）",
+   "who": "美國",
+   "result": "在尼什投下時落到市區，造成大量平民死傷；整場戰役美軍投下約 1,100 枚集束炸彈，多數是這一型",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：CBU-87 Combined Effects Munition",
+   "url": "https://en.wikipedia.org/wiki/CBU-87_Combined_Effects_Munition"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：CBU-87 Combined Effects Munition",
+   "url": "https://fr.wikipedia.org/wiki/CBU-87_Combined_Effects_Munition"
+  }
+ },
+ "aliases": [
+  "cbu-87",
+  "cbu-103",
+  "combined effects munition",
+  "cem",
+  "集束炸彈"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "warhead": [
+   {
+    "name": "202 枚 BLU-97/B 子炸彈",
+    "note": "成形裝藥、鋼殼破片與鋯環",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FZU-39/B 近發感測器",
+    "note": "選配，10 種高度",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-15e",
+    "src": "A"
+   },
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "a-10",
+    "src": "A"
+   },
+   {
+    "name": "B-1B 轟炸機",
+    "src": "A"
+   },
+   {
+    "id": "b-52",
+    "src": "A"
+   },
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "裝上風偏修正尾套後稱 CBU-103；增程型稱 CBU-113/B。"
+}
