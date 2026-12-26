@@ -57,12 +57,13 @@ python3.13 -m venv .venv && .venv/bin/pip install bpy==5.3.1 pillow numpy
 | `gear.py` | 飛彈、艦砲、雷達、發射架，以及戰例才會出現的物件（代號以 `_` 開頭） |
 | `strike.py` | 攻擊機、加油機、轟炸機與它們的武器，以及第五批戰例的火砲、車輛與場景 |
 | `strategic.py` | 洲際與潛射彈道飛彈。一行一款：`icbm('<id>', 長度, [(長度比例, 直徑, 顏色), …], nose=…)`，每個括號是一節 |
+| `munitions.py` | 空對空、反艦、對地飛彈。一行一款，依外形選一個函式：`sw` 前翼格鬥彈、`wt` 尾控長條翼、`sea` 掠海反艦、`cru` 平直翼巡弋、`plane` 飛機外形、`put` 自訂 |
 | `build.py` | 產生 `weapons/`、`spin/`、`shapes/`、`platforms/`、`models/` |
 | `scenes.py` | 產生戰例封面、命中特寫、爆炸、拆解圖，並印出標籤可以對齊的座標 |
 
 ### 新增武器時補一張圖
 
-1. 潛艦與彈道飛彈在 `subs.py`、`strategic.py` 加一行就好。其他依類別在上表對應的檔案加一個函式，用 `@model('<武器 id>', 長度公尺, …)` 標記。單位是公尺，機頭／艦艏朝 +X，尺寸照資料庫的長寬高。同型不同名的艦可以共用：`@model('type42 hms-sheffield hms-coventry', …)`。
+1. 潛艦、彈道飛彈與其他飛彈在 `subs.py`、`strategic.py`、`munitions.py` 加一行就好。其他依類別在上表對應的檔案加一個函式，用 `@model('<武器 id>', 長度公尺, …)` 標記。單位是公尺，機頭／艦艏朝 +X，尺寸照資料庫的長寬高。同型不同名的艦可以共用：`@model('type42 hms-sheffield hms-coventry', …)`。
 2. 會在戰例出現的，加 `plat='<外型代號>'`，會一起產生單位卡圖與 3D 模型。
    - 3D 模型會自動產生，包含完整船體與底面。飛機的起落架艙門位置寫在 `build.py` 的 `DOORS`，船艦的螺旋槳、舵數量與艦艏聲納寫在 `ships.py` 的 `SCREWS`、`DOME`。網頁端的像素化、描邊與光線在 `weapons/spin.js`。
 3. 跑 `build.py --only <武器 id>`，**打開圖檢查**，再跑 `lets.mjs build`。 有武器缺主圖、比較圖或 3D 時，它會提醒「還沒有畫圖」。一個模型寫兩個 id 時，3D 只會輸出第一個，外型相同也要分開寫。

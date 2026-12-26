@@ -1,0 +1,207 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aim-54",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIM-54 鳳凰",
+  "en": "AIM-54 Phoenix"
+ },
+ "year": 1974,
+ "maker": "休斯飛機、雷神",
+ "countries": [
+  "US",
+  "IR"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "IR": [
+   "air"
+  ]
+ },
+ "summary": "F-14 雄貓專用的長程空對空飛彈，一架最多帶六枚、同時打六個目標。先靠 F-14 雷達指引爬到高空，再俯衝下來開自己的雷達。美軍幾乎沒用上，真正的戰果來自兩伊戰爭的伊朗空軍。",
+ "specs": {
+  "range": {
+   "value": 184,
+   "text": "135（A／B 型）–184（C 型）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 5,
+   "text": "4.3（A／B 型）–5（C 型）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 3.7,
+   "text": "約 2 浬",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "477,131 美元（1974 會計年度）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "F-14 雷達持續送出中段修正",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 442.7,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.658,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 38.1,
+   "src": "fr"
+  },
+  "wingspan_m": {
+   "value": 0.6096,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 60.33,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "184",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "442.7",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIM-54A",
+   "year": 1974,
+   "note": "首款量產型",
+   "src": "A"
+  },
+  {
+   "name": "AIM-54C",
+   "year": 1986,
+   "note": "數位電子、射程與速度提高",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射後爬升到 24,000–30,000 公尺的高空巡航，再俯衝攻擊，用高度換射程。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1981-01-07",
+   "conflict": "兩伊戰爭",
+   "who": "伊朗空軍 F-14",
+   "result": "一枚擊落 3 架 MiG-23BN、另傷 1 架；整場戰爭伊朗用它取得 62 架戰果，另有研究統計為 78 架",
+   "src": "A"
+  },
+  {
+   "date": "1999",
+   "conflict": "伊拉克禁飛區",
+   "who": "美國海軍 F-14",
+   "result": "1 月 5 日兩枚發動機都失效，9 月 9 日一枚未命中；美軍從沒用它打下敵機",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AIM-54 Phoenix",
+   "url": "https://en.wikipedia.org/wiki/AIM-54_Phoenix"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AIM-54 Phoenix",
+   "url": "https://fr.wikipedia.org/wiki/AIM-54_Phoenix"
+  }
+ },
+ "aliases": [
+  "phoenix",
+  "鳳凰飛彈",
+  "aim-54a",
+  "aim-54c"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動＋主動雷達尋標",
+    "note": "中段靠 AWG-9 照射，末段自己開機",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "連續桿式高爆彈頭",
+    "note": "約 60 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-54 Phoenix",
+    "法文維基百科：AIM-54 Phoenix",
+    "德文維基百科：AIM-54 Phoenix",
+    "日文維基百科：AIM-54 フェニックス",
+    "韓文維基百科：AIM-54 피닉스",
+    "俄文維基百科：AIM-54 Phoenix",
+    "中文維基百科：AIM-54鳳凰飛彈"
+   ]
+  },
+  "fc": [
+   {
+    "name": "AN/AWG-9 雷達",
+    "note": "F-14A／B",
+    "src": "A"
+   },
+   {
+    "name": "AN/APG-71 雷達",
+    "note": "F-14D",
+    "src": "A"
+   }
+  ]
+ }
+}

@@ -1,0 +1,221 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "asmp",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "ASMP／ASMP-A",
+  "en": "ASMP / ASMP-A"
+ },
+ "year": 1986,
+ "maker": "法國航太（今 MBDA）",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy"
+  ]
+ },
+ "summary": "法國空軍與海軍航空兵的核子飛彈，3 馬赫的液體衝壓發動機推動，是法國「最後警告」用的核武。現在由飆風攜帶。",
+ "specs": {
+  "range": {
+   "value": 500,
+   "text": "300（ASMP）；500（ASMP-A）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 860,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.38,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "500",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "860",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "ASMP",
+   "year": 1986,
+   "note": "射程約 300 km",
+   "src": "A"
+  },
+  {
+   "name": "ASMP-A",
+   "year": 2009,
+   "note": "射程約 500 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "可高空或貼地突防；在戰略核打擊之前先作一次警告性攻擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Air-sol moyenne portée",
+   "url": "https://en.wikipedia.org/wiki/Air-sol_moyenne_portée"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Air-sol moyenne portée",
+   "url": "https://fr.wikipedia.org/wiki/Air-sol_moyenne_portée"
+  }
+ },
+ "aliases": [
+  "asmpa",
+  "asmp-a",
+  "air-sol moyenne portée",
+  "asmpa-r"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋地形參考",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料衝壓發動機",
+    "note": "整合固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "TN 81 核彈頭",
+    "note": "10–30 萬噸；ASMP-A 改用 TNA",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "幻象 IV",
+    "note": "已退役",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Air-sol moyenne portée",
+    "法文維基百科：Air-sol moyenne portée",
+    "德文維基百科：ASMP-Lenkwaffe",
+    "日文維基百科：ASMP (ミサイル)",
+    "韓文維基百科：ASMP",
+    "中文維基百科：ASMP飛彈"
+   ]
+  }
+ },
+ "combat_note": "沒有實戰使用；2024 年 5 月杜蘭達爾演習試射更新型 ASMPA-R。"
+}

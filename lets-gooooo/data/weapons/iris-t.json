@@ -1,0 +1,289 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "iris-t",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "IRIS-T",
+  "en": "IRIS-T"
+ },
+ "year": 2005,
+ "maker": "迪爾防務",
+ "countries": [
+  "DE",
+  "AT",
+  "BR",
+  "GR",
+  "IT",
+  "SA",
+  "ZA",
+  "ES",
+  "SE",
+  "TH",
+  "UA",
+  "CZ",
+  "HU",
+  "KR",
+  "RO",
+  "NO"
+ ],
+ "branches": {
+  "DE": [
+   "air"
+  ],
+  "AT": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "SE": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "CZ": [
+   "air"
+  ],
+  "HU": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "RO": [
+   "air"
+  ],
+  "NO": [
+   "air"
+  ]
+ },
+ "summary": "德國主導、六國合作的短程紅外線空對空飛彈，尾部有燃氣舵，可以急轉打側後方目標，也能攔截來襲飛彈。地面發射的 IRIS-T SLM 防空系統就是由它衍生。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 40 萬歐元（空射型）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 87.4,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.94,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.447,
+   "src": "A"
+  },
+  "range": {
+   "value": 25,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 11.4,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A"
+  },
+  "datalink": {
+   "na": "紅外線尋標，發射後自己追熱源"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IRIS-T",
+    "法文維基百科：IRIS-T",
+    "德文維基百科：IRIS-T",
+    "日文維基百科：IRIS-T",
+    "韓文維基百科：IRIS-T",
+    "俄文維基百科：IRIS-T",
+    "中文維基百科：IRIS-T短程空對空導彈"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IRIS-T",
+    "法文維基百科：IRIS-T",
+    "德文維基百科：IRIS-T",
+    "日文維基百科：IRIS-T",
+    "韓文維基百科：IRIS-T",
+    "俄文維基百科：IRIS-T",
+    "中文維基百科：IRIS-T短程空對空導彈"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IRIS-T",
+    "法文維基百科：IRIS-T",
+    "德文維基百科：IRIS-T",
+    "日文維基百科：IRIS-T",
+    "韓文維基百科：IRIS-T",
+    "俄文維基百科：IRIS-T",
+    "中文維基百科：IRIS-T短程空對空導彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "25",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "87.4",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "IRIS-T",
+   "year": 2005,
+   "note": "空射型",
+   "src": "A"
+  },
+  {
+   "name": "IRIS-T SLM",
+   "year": 2022,
+   "note": "地面發射中程防空型，射程 40 km",
+   "src": "A"
+  },
+  {
+   "name": "IRIS-T SLS",
+   "year": 2022,
+   "note": "地面發射短程型，射程 12 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "配合頭盔瞄準具打近距離纏鬥，也可以當自衛武器攔截迎面而來的飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：IRIS-T",
+   "url": "https://en.wikipedia.org/wiki/IRIS-T"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：IRIS-T",
+   "url": "https://fr.wikipedia.org/wiki/IRIS-T"
+  }
+ },
+ "aliases": [
+  "aim-2000",
+  "iris t"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "影像紅外線尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "note": "四片燃氣舵向量推力",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "雙層高爆破片彈頭",
+    "note": "11.4 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "主動雷達近炸與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IRIS-T",
+    "法文維基百科：IRIS-T",
+    "德文維基百科：IRIS-T",
+    "日文維基百科：IRIS-T",
+    "韓文維基百科：IRIS-T",
+    "俄文維基百科：IRIS-T",
+    "中文維基百科：IRIS-T短程空對空導彈"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-4c",
+    "src": "A"
+   },
+   {
+    "name": "JAS 39 獅鷲",
+    "src": "A"
+   },
+   {
+    "name": "龍捲風戰機",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IRIS-T",
+    "法文維基百科：IRIS-T",
+    "德文維基百科：IRIS-T",
+    "日文維基百科：IRIS-T",
+    "韓文維基百科：IRIS-T",
+    "俄文維基百科：IRIS-T",
+    "中文維基百科：IRIS-T短程空對空導彈"
+   ]
+  }
+ },
+ "combat_note": "空射型沒有查到公開戰果；地面發射型 2022 年起在烏克蘭攔截俄軍飛彈與無人機。"
+}

@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "p-800",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "P-800 縞瑪瑙（SS-N-26）",
+  "en": "P-800 Oniks / Yakhont (SS-N-26 Strobile)"
+ },
+ "year": 2002,
+ "maker": "機械製造科研生產聯合體",
+ "countries": [
+  "RU",
+  "VN",
+  "SY",
+  "ID"
+ ],
+ "branches": {
+  "RU": [
+   "navy",
+   "coast"
+  ],
+  "VN": [
+   "coast"
+  ],
+  "SY": [
+   "coast"
+  ],
+  "ID": [
+   "navy"
+  ]
+ },
+ "summary": "俄羅斯現役超音速反艦飛彈，衝壓發動機全程超音速，可裝艦艇、潛艦與「堡壘」岸防車。印度的布拉莫斯就是和它合作衍生的。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 125 萬美元",
+   "src": "A"
+  },
+  "range": {
+   "value": 600,
+   "text": "600（俄軍型）；800（M 型）；120–300（外銷寶石型）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.9,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 300,
+   "text": "300（俄軍）；200（外銷）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.9,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 70,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.7,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-800 Oniks",
+    "法文維基百科：P-800 Oniks",
+    "德文維基百科：SS-N-26 Strobile",
+    "日文維基百科：P-800 (ミサイル)",
+    "韓文維基百科：P-800 오닉스",
+    "俄文維基百科：Оникс (противокорабельная ракета)",
+    "中文維基百科：P-800宝石导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-800 Oniks",
+    "法文維基百科：P-800 Oniks",
+    "德文維基百科：SS-N-26 Strobile",
+    "日文維基百科：P-800 (ミサイル)",
+    "韓文維基百科：P-800 오닉스",
+    "俄文維基百科：Оникс (противокорабельная ракета)",
+    "中文維基百科：P-800宝石导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-800 Oniks",
+    "法文維基百科：P-800 Oniks",
+    "德文維基百科：SS-N-26 Strobile",
+    "日文維基百科：P-800 (ミサイル)",
+    "韓文維基百科：P-800 오닉스",
+    "俄文維基百科：Оникс (противокорабельная ракета)",
+    "中文維基百科：P-800宝石导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "600",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2.9",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "可以先高空巡航省油、末段再貼海，或全程低空縮短對手反應時間。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2013-07-05",
+   "conflict": "敘利亞拉塔基亞",
+   "who": "以色列空襲",
+   "result": "倉庫裡的寶石飛彈遭以軍轟炸，部分飛彈據信已先移走",
+   "src": "A"
+  },
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "俄軍黑海艦隊與岸防部隊",
+   "result": "多次用來打烏克蘭南部陸上目標",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：P-800 Oniks",
+   "url": "https://en.wikipedia.org/wiki/P-800_Oniks"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：P-800 Oniks",
+   "url": "https://fr.wikipedia.org/wiki/P-800_Oniks"
+  }
+ },
+ "aliases": [
+  "ss-n-26",
+  "strobile",
+  "yakhont",
+  "寶石",
+  "oniks",
+  "bastion-p",
+  "3m55",
+  "k-300p"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋主動／被動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "衝壓發動機",
+    "note": "固體燃料助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "K-300P 堡壘岸防發射車",
+    "src": "A"
+   },
+   {
+    "name": "3S-14 垂直發射系統",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-800 Oniks",
+    "法文維基百科：P-800 Oniks",
+    "德文維基百科：SS-N-26 Strobile",
+    "日文維基百科：P-800 (ミサイル)",
+    "韓文維基百科：P-800 오닉스",
+    "俄文維基百科：Оникс (противокорабельная ракета)",
+    "中文維基百科：P-800宝石导弹"
+   ]
+  }
+ },
+ "variants_note": "俄軍型 Oniks、增程型 Oniks-M、外銷型 Yakhont；岸防系統稱 K-300P 堡壘-P。"
+}

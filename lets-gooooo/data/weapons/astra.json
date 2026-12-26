@@ -1,0 +1,202 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "astra",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "阿斯特拉",
+  "en": "Astra"
+ },
+ "year": 2019,
+ "maker": "巴拉特動力",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "air",
+   "navy"
+  ]
+ },
+ "summary": "印度第一種自製超視距空對空飛彈，用來減少對俄製 R-77 的依賴。Mk 1 裝在 Su-30MKI 與光輝戰機；Mk 2 改雙脈衝發動機，Mk 3 用固體衝壓發動機。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 7,000–8,000 萬盧比（Mk 1）",
+   "src": "A"
+  },
+  "range": {
+   "value": 110,
+   "text": "110（Mk 1）；240（Mk 2）；350（Mk 3，試驗中）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4.5,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段資料鏈修正",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 154,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.84,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 17.8,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": 15,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Astra (missile)",
+    "日文維基百科：アストラ (ミサイル)",
+    "韓文維基百科：아스트라 (미사일)",
+    "俄文維基百科：Astra (ракета)",
+    "中文維基百科：阿斯特拉 (導彈)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "110",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "154",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "中距離由載機資料鏈修正，末段自己開雷達。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025",
+   "conflict": "印巴衝突",
+   "who": "印度空軍",
+   "result": "Mk 1 首次投入實戰，未公布具體戰果",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Astra (missile)",
+   "url": "https://en.wikipedia.org/wiki/Astra_(missile)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：アストラ (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/アストラ_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "astra mk1",
+  "astra mk2",
+  "astra mk3",
+  "gandiva"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "note": "中段光纖陀螺慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "note": "Mk 1",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "預製破片高爆彈頭",
+    "note": "15 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "無線電近炸引信",
+    "note": "Mk 1",
+    "src": "A"
+   },
+   {
+    "name": "光學近炸引信",
+    "note": "Mk 2",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "光輝戰機",
+    "src": "A"
+   },
+   {
+    "name": "MiG-29K",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Astra (missile)",
+    "日文維基百科：アストラ (ミサイル)",
+    "韓文維基百科：아스트라 (미사일)",
+    "俄文維基百科：Astra (ракета)",
+    "中文維基百科：阿斯特拉 (導彈)"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Astra (missile)",
+    "日文維基百科：アストラ (ミサイル)",
+    "韓文維基百科：아스트라 (미사일)",
+    "俄文維基百科：Astra (ракета)",
+    "中文維基百科：阿斯特拉 (導彈)"
+   ]
+  }
+ },
+ "variants_note": "Mk 1 已服役；Mk 2 小量生產；Mk 3 試驗中；VL-SRSAM 為艦載垂直發射衍生型。"
+}

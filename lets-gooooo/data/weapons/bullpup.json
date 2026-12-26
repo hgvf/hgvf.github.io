@@ -1,0 +1,256 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bullpup",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-12 小鬥犬",
+  "en": "AGM-12 Bullpup"
+ },
+ "year": 1959,
+ "maker": "馬丁",
+ "countries": [
+  "US",
+  "AU",
+  "DK",
+  "GR",
+  "IL",
+  "NO",
+  "TW",
+  "TR",
+  "GB"
+ ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "DK": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "NO": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "第一種大量生產的精準空對地飛彈：飛行員盯著彈尾曳光、用小搖桿把飛彈開到目標上。要一路直飛盯著看，在越戰高砲火力下很危險。",
+ "specs": {
+  "range": {
+   "value": 19,
+   "text": "約 19（C 型）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 810,
+   "text": "810（C 型）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 440,
+   "text": "113（B 型）；440（C 型）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 45.7,
+   "text": "45.7（C 型）；30.5（B 型）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "無線電指令",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.145,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-12 Bullpup",
+    "法文維基百科：AGM-12 Bullpup",
+    "德文維基百科：AGM-12 Bullpup",
+    "日文維基百科：AGM-12 (ミサイル)",
+    "俄文維基百科：Булпап",
+    "中文維基百科：AGM-12飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-12 Bullpup",
+    "法文維基百科：AGM-12 Bullpup",
+    "德文維基百科：AGM-12 Bullpup",
+    "日文維基百科：AGM-12 (ミサイル)",
+    "俄文維基百科：Булпап",
+    "中文維基百科：AGM-12飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-12 Bullpup",
+    "法文維基百科：AGM-12 Bullpup",
+    "德文維基百科：AGM-12 Bullpup",
+    "日文維基百科：AGM-12 (ミサイル)",
+    "俄文維基百科：Булпап",
+    "中文維基百科：AGM-12飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-12 Bullpup",
+    "法文維基百科：AGM-12 Bullpup",
+    "德文維基百科：AGM-12 Bullpup",
+    "日文維基百科：AGM-12 (ミサイル)",
+    "俄文維基百科：Булпап",
+    "中文維基百科：AGM-12飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "19",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "440",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "810",
+   "公斤",
+   "fr"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "打橋梁、碉堡等固定目標，命中前載機不能轉彎。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1965",
+   "conflict": "越南戰爭（清化大橋）",
+   "who": "美國空軍 F-105",
+   "result": "多次命中橋身卻炸不垮，暴露彈頭太小的問題",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-12 Bullpup",
+   "url": "https://en.wikipedia.org/wiki/AGM-12_Bullpup"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AGM-12 Bullpup",
+   "url": "https://fr.wikipedia.org/wiki/AGM-12_Bullpup"
+  }
+ },
+ "aliases": [
+  "bullpup",
+  "asm-n-7",
+  "gam-83",
+  "agm-12b",
+  "agm-12c"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "人工目視、無線電遙控",
+    "note": "彈尾有曳光管",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆或半穿甲彈頭",
+    "src": "A"
+   },
+   {
+    "name": "W45 核彈頭",
+    "note": "D 型",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "a-6e",
+    "src": "A"
+   },
+   {
+    "id": "f-4c",
+    "src": "A"
+   },
+   {
+    "name": "F-105 雷公",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-12 Bullpup",
+    "法文維基百科：AGM-12 Bullpup",
+    "德文維基百科：AGM-12 Bullpup",
+    "日文維基百科：AGM-12 (ミサイル)",
+    "俄文維基百科：Булпап",
+    "中文維基百科：AGM-12飛彈"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-12 Bullpup",
+    "法文維基百科：AGM-12 Bullpup",
+    "德文維基百科：AGM-12 Bullpup",
+    "日文維基百科：AGM-12 (ミサイル)",
+    "俄文維基百科：Булпап",
+    "中文維基百科：AGM-12飛彈"
+   ]
+  }
+ },
+ "variants_note": "B 型 250 磅彈頭、C 型 1,000 磅級、D 型核彈頭、E 型子彈藥；總產量 22,100 枚。"
+}

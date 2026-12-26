@@ -1,0 +1,255 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-37",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "R-37M（AA-13 斧頭）",
+  "en": "R-37M (AA-13 Axehead)"
+ },
+ "year": 2019,
+ "maker": "信號旗設計局（戰術飛彈公司）",
+ "countries": [
+  "RU",
+  "DZ"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ]
+ },
+ "summary": "目前射程最遠的現役空對空飛彈之一，由 R-33 發展而來，換成主動雷達尋標頭，速度超過 6 馬赫。俄烏戰爭中由 MiG-31BM 從俄國領空發射，逼得烏克蘭飛機不敢爬高。",
+ "specs": {
+  "range": {
+   "value": 400,
+   "text": "300–400（R-37M）；200（外銷 RVV-BD）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 510,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.06,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "fr"
+  },
+  "wingspan_m": {
+   "value": 0.72,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 60,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "400",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "6",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "510",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "K-37",
+   "year": 1994,
+   "note": "試射時在 300 公里外命中靶機",
+   "src": "A"
+  },
+  {
+   "name": "R-37M",
+   "year": 2019,
+   "note": "現役量產型",
+   "src": "A"
+  },
+  {
+   "name": "RVV-BD",
+   "year": 2019,
+   "note": "外銷型，射程 200 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從安全距離打預警機與攻擊機；烏克蘭飛行員說它的真正作用是逼對手放棄任務、低飛躲避，實際擊落不多。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯 MiG-31",
+   "result": "據報以長程射擊擊落數架烏克蘭飛機",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-37 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-37_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Vympel R-37",
+   "url": "https://fr.wikipedia.org/wiki/Vympel_R-37"
+  }
+ },
+ "aliases": [
+  "aa-13",
+  "axehead",
+  "rvv-bd",
+  "k-37",
+  "izdeliye 610",
+  "r-37m"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性中段＋主動雷達尋標頭",
+    "note": "由 9B-1388 改良",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "60 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  },
+  "platform": [
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "name": "Su-35S",
+    "src": "A"
+   },
+   {
+    "name": "Su-57",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-37 (missile)",
+    "法文維基百科：Vympel R-37",
+    "德文維基百科：Wympel R-37",
+    "日文維基百科：R-37 (ミサイル)",
+    "韓文維基百科：빔펠 R-37",
+    "俄文維基百科：Р-37"
+   ]
+  }
+ }
+}

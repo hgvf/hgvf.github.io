@@ -1,0 +1,206 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "martlet",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "light",
+ "icon": "missile",
+ "name": {
+  "zh": "岩燕（LMM 輕型多用途飛彈）",
+  "en": "Martlet (LMM)"
+ },
+ "year": 2021,
+ "maker": "泰雷茲英國",
+ "countries": [
+  "GB",
+  "UA",
+  "ID",
+  "PT",
+  "SA"
+ ],
+ "branches": {
+  "GB": [
+   "navy",
+   "army",
+   "marines"
+  ],
+  "UA": [
+   "army",
+   "ad"
+  ],
+  "ID": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "SA": [
+   "navy"
+  ]
+ },
+ "summary": "只有 13 公斤的小飛彈，沿用星光防空飛彈的技術，直升機、無人機、肩射與車載都能用，拿來打快艇、無人機最划算。烏克蘭用它打下過 Ka-52。",
+ "specs": {
+  "weight_kg": {
+   "value": 13,
+   "src": "A"
+  },
+  "range": {
+   "value": 6,
+   "text": "6 以上",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.5,
+   "text": "1.5 以上",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.3,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 7.6,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.26,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 3,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lightweight Multirole Missile",
+    "法文維基百科：Martlet",
+    "德文維基百科：Thales LMM",
+    "日文維基百科：マートレット (ミサイル)",
+    "韓文維基百科：경량 다목적 미사일"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lightweight Multirole Missile",
+    "法文維基百科：Martlet",
+    "德文維基百科：Thales LMM",
+    "日文維基百科：マートレット (ミサイル)",
+    "韓文維基百科：경량 다목적 미사일"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lightweight Multirole Missile",
+    "法文維基百科：Martlet",
+    "德文維基百科：Thales LMM",
+    "日文維基百科：マートレット (ミサイル)",
+    "韓文維基百科：경량 다목적 미사일"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "6",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "1.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "3",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "射手用雷射照著目標，飛彈沿波束飛過去；對小艇與低空無人機很有效。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-08",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭第 95 空中突擊旅",
+   "result": "報導稱擊落一架俄軍 Ka-52 攻擊直升機",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Lightweight Multirole Missile",
+   "url": "https://en.wikipedia.org/wiki/Lightweight_Multirole_Missile"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Martlet",
+   "url": "https://fr.wikipedia.org/wiki/Martlet"
+  }
+ },
+ "aliases": [
+  "lmm",
+  "lightweight multirole missile",
+  "岩燕"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷射波束導引＋半主動雷射",
+    "note": "另有紅外線等選項",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片與錐形裝藥",
+    "note": "3 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射或三腳架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "AW159 野貓直升機",
+    "note": "最多 20 枚",
+    "src": "A"
+   },
+   {
+    "name": "S-100 無人直升機",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "有雷射波束、紅外線與衛星定位等導引選項；自由落體型為 FFLMM。"
+}

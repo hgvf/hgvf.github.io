@@ -1,0 +1,255 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "asraam",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "ASRAAM 先進短程空對空飛彈",
+  "en": "ASRAAM (AIM-132)"
+ },
+ "year": 1998,
+ "maker": "MBDA",
+ "countries": [
+  "GB",
+  "IN",
+  "AU",
+  "UA"
+ ],
+ "branches": {
+  "GB": [
+   "air",
+   "navy"
+  ],
+  "IN": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "UA": [
+   "ad"
+  ]
+ },
+ "summary": "英國用來取代響尾蛇的短程空對空飛彈。別人把重點放在轉得快，它反過來用更粗的發動機換射程與速度，力求先發先中；CAMM 海受體防空飛彈就是從它發展出來的。",
+ "specs": {
+  "unit_cost": {
+   "value": "超過 20 萬英鎊",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "text": "3 以上",
+   "src": "A"
+  },
+  "range": {
+   "value": 25,
+   "text": "25 以上（空射）；15（地面發射）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 88,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.9,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 16.6,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.45,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 10,
+   "src": "A"
+  },
+  "datalink": {
+   "na": "紅外線尋標，發射後自己追熱源"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ASRAAM",
+    "法文維基百科：AIM-132 ASRAAM",
+    "德文維基百科：AIM-132 ASRAAM",
+    "日文維基百科：ASRAAM (ミサイル)",
+    "韓文維基百科：AIM-132 아스람",
+    "俄文維基百科：AIM-132 ASRAAM",
+    "中文維基百科：ASRAAM飛彈"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ASRAAM",
+    "法文維基百科：AIM-132 ASRAAM",
+    "德文維基百科：AIM-132 ASRAAM",
+    "日文維基百科：ASRAAM (ミサイル)",
+    "韓文維基百科：AIM-132 아스람",
+    "俄文維基百科：AIM-132 ASRAAM",
+    "中文維基百科：ASRAAM飛彈"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ASRAAM",
+    "法文維基百科：AIM-132 ASRAAM",
+    "德文維基百科：AIM-132 ASRAAM",
+    "日文維基百科：ASRAAM (ミサイル)",
+    "韓文維基百科：AIM-132 아스람",
+    "俄文維基百科：AIM-132 ASRAAM",
+    "中文維基百科：ASRAAM飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "25",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "88",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "ASRAAM Block 1",
+   "year": 1998,
+   "src": "A"
+  },
+  {
+   "name": "ASRAAM Block 6",
+   "year": 2022,
+   "note": "新尋標頭與英國自製零件，2022 年 4 月上颱風戰機",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "可以先發射再鎖定，由載機的雷達或頭盔瞄準具指出方向，打到側後方的目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2021-12-14",
+   "conflict": "敘利亞南部",
+   "who": "英國空軍颱風戰機",
+   "result": "擊落一架敵方無人機，英軍自福克蘭戰爭以來首次擊落敵機",
+   "src": "A"
+  },
+  {
+   "date": "2026-03",
+   "conflict": "2026 年伊朗戰爭",
+   "who": "英國空軍第 617 中隊 F-35B",
+   "result": "在約旦上空以兩枚擊落兩架伊朗無人機",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：ASRAAM",
+   "url": "https://en.wikipedia.org/wiki/ASRAAM"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AIM-132 ASRAAM",
+   "url": "https://fr.wikipedia.org/wiki/AIM-132_ASRAAM"
+  }
+ },
+ "aliases": [
+  "aim-132",
+  "asraam",
+  "raven"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "影像紅外線尋標頭",
+    "note": "128×128 陣列，可發射後鎖定；Block 6 改用英國自製高解析尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "雙燃燒固體燃料火箭",
+    "note": "直徑 16.6 公分，比響尾蛇的 12.7 公分粗",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "10 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近炸與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ASRAAM",
+    "法文維基百科：AIM-132 ASRAAM",
+    "德文維基百科：AIM-132 ASRAAM",
+    "日文維基百科：ASRAAM (ミサイル)",
+    "韓文維基百科：AIM-132 아스람",
+    "俄文維基百科：AIM-132 ASRAAM",
+    "中文維基百科：ASRAAM飛彈"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-35",
+    "src": "A"
+   },
+   {
+    "name": "美洲虎攻擊機",
+    "note": "印度空軍",
+    "src": "A"
+   },
+   {
+    "name": "渡鴉防空車",
+    "note": "烏克蘭，車載改裝",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ASRAAM",
+    "法文維基百科：AIM-132 ASRAAM",
+    "德文維基百科：AIM-132 ASRAAM",
+    "日文維基百科：ASRAAM (ミサイル)",
+    "韓文維基百科：AIM-132 아스람",
+    "俄文維基百科：AIM-132 ASRAAM",
+    "中文維基百科：ASRAAM飛彈"
+   ]
+  }
+ }
+}

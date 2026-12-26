@@ -1,0 +1,233 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "cj-10",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "長劍-10／東海-10",
+  "en": "CJ-10 (DH-10)"
+ },
+ "year": null,
+ "maker": "中國航天科工集團",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "rocket",
+   "air",
+   "navy"
+  ]
+ },
+ "summary": "中國的長程對陸巡弋飛彈，技術來自流出的 Kh-55，陸基三聯裝發射車為主。空射型長劍-20 讓轟-6K 能打到第二島鏈，艦射型裝在 052D 與 055。",
+ "specs": {
+  "range": {
+   "value": 1500,
+   "text": "1,500–2,000 以上",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.75,
+   "text": "次音速",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 2500,
+   "src": "zh"
+  },
+  "length_m": {
+   "value": 8.3,
+   "src": "zh"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "propulsion": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1,500",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "500",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "2,500",
+   "公斤",
+   "zh"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "與彈道飛彈搭配：彈道飛彈先癱瘓防空，巡弋飛彈再打固定設施。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：CJ-10 (missile)",
+   "url": "https://en.wikipedia.org/wiki/CJ-10_(missile)"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：长剑-10导弹",
+   "url": "https://zh.wikipedia.org/wiki/长剑-10导弹"
+  }
+ },
+ "aliases": [
+  "dh-10",
+  "cj-10a",
+  "kd-20",
+  "yj-100",
+  "长剑10",
+  "東海10",
+  "長劍-20"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星＋地形比對，末段數位影像比對",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆或核彈頭",
+    "note": "約 500 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三聯裝機動發射車",
+    "src": "A"
+   },
+   {
+    "name": "艦載垂直發射系統",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "轟-6 轟炸機",
+    "note": "KD-20 空射型",
+    "src": "A"
+   },
+   {
+    "name": "052D 型驅逐艦",
+    "src": "A"
+   }
+  ],
+  "motor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CJ-10 (missile)",
+    "中文維基百科：长剑-10导弹",
+    "德文維基百科：CJ-10 (Marschflugkörper)",
+    "法文維基百科：CJ-10",
+    "韓文維基百科：CJ-10"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2009 年國慶閱兵公開",
+  "src": "A"
+ },
+ "variants_note": "CJ-10 陸射、CJ-20（KD-20）空射、YJ-100 反艦型。",
+ "combat_note": "沒有實戰使用。"
+}

@@ -1,0 +1,210 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rampage",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "狂暴",
+  "en": "Rampage"
+ },
+ "year": null,
+ "maker": "艾比特、以色列航太工業",
+ "countries": [
+  "IL",
+  "IN",
+  "GR"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "IN": [
+   "air",
+   "navy"
+  ],
+  "GR": [
+   "air"
+  ]
+ },
+ "summary": "把 306 毫米地對地火箭改成空射：便宜、超音速、從 150 公里外打防空陣地與彈藥庫。印度在 2025 年辛杜爾行動中大量使用。",
+ "specs": {
+  "range": {
+   "value": 250,
+   "text": "150–250",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 30.6,
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 570,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 150,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.6,
+   "text": "350–550 m/s",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "雙向資料鏈",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Rampage (missile)",
+    "法文維基百科：Rampage (missile)",
+    "韓文維基百科：램페이지 (미사일)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Rampage (missile)",
+    "法文維基百科：Rampage (missile)",
+    "韓文維基百科：램페이지 (미사일)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "250",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "150",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "570",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "高空發射後走彈道，俯衝時超音速，近迫武器很難攔。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-05-10",
+   "conflict": "辛杜爾行動",
+   "who": "印度空軍美洲虎與 Su-30MKI",
+   "result": "與布拉莫斯、暴風影一起攻擊巴基斯坦空軍基地",
+   "src": "A"
+  },
+  {
+   "date": "2026",
+   "conflict": "2026 年伊朗戰爭",
+   "who": "以色列空軍",
+   "result": "用於攻擊伊朗境內目標",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Rampage (missile)",
+   "url": "https://en.wikipedia.org/wiki/Rampage_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Rampage (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Rampage_(missile)"
+  }
+ },
+ "aliases": [
+  "mars",
+  "rampage missile",
+  "狂暴飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星＋慣性",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "多重自鍛破片高爆彈頭",
+    "note": "約 150 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "無線電近炸引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "f-15",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "name": "美洲虎攻擊機",
+    "note": "印度",
+    "src": "A"
+   },
+   {
+    "name": "MiG-29K",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Rampage (missile)",
+    "法文維基百科：Rampage (missile)",
+    "韓文維基百科：램페이지 (미사일)"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2018 年公開",
+  "src": "A"
+ },
+ "variants_note": "由 EXTRA 地面火箭改成，只有單一空射型。"
+}

@@ -1,0 +1,221 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "brahmos",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "布拉莫斯",
+  "en": "BrahMos (PJ-10)"
+ },
+ "year": 2007,
+ "maker": "布拉莫斯航太",
+ "countries": [
+  "IN",
+  "PH"
+ ],
+ "branches": {
+  "IN": [
+   "army",
+   "navy",
+   "air"
+  ],
+  "PH": [
+   "marines"
+  ]
+ },
+ "summary": "印俄合作、由縞瑪瑙發展的 3 馬赫巡弋飛彈，陸海空三軍通用，既打船也打陸上目標。2025 年印巴衝突中印度大量使用；菲律賓是第一個外銷客戶。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 350 萬美元（增程型 485 萬）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.4,
+   "src": "de"
+  },
+  "diameter_cm": {
+   "value": 60,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3000,
+   "text": "3,000；空射型 2,500",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A"
+  },
+  "range": {
+   "value": 900,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 300,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "900",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "全程超音速，貼地飛行讓防空系統只剩幾十秒反應時間。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-05",
+   "conflict": "印巴衝突",
+   "who": "印度空軍 Su-30MKI 等",
+   "result": "攻擊努爾汗等巴基斯坦空軍基地；巴方官員稱只有 30 到 45 秒判斷是否為核彈頭",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：BrahMos",
+   "url": "https://en.wikipedia.org/wiki/BrahMos"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：BrahMos",
+   "url": "https://de.wikipedia.org/wiki/BrahMos"
+  }
+ },
+ "aliases": [
+  "pj-10",
+  "brahmos",
+  "brahmos-a",
+  "brahmos-er",
+  "布拉莫斯飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星定位＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料衝壓發動機",
+    "note": "固體燃料助推器",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "機動發射車",
+    "src": "A"
+   },
+   {
+    "name": "艦載垂直發射系統",
+    "src": "A"
+   }
+  ],
+  "warhead": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BrahMos",
+    "德文維基百科：BrahMos",
+    "法文維基百科：BrahMos",
+    "日文維基百科：ブラモス (ミサイル)",
+    "俄文維基百科：БраМос",
+    "中文維基百科：布拉莫斯导弹"
+   ]
+  }
+ },
+ "variants_note": "艦射、陸射、潛射與空射型共用基本設計；ER 為增程型，NG 為縮小型（發展中）。"
+}

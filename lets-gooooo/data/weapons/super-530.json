@@ -1,0 +1,269 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "super-530",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "超級 530",
+  "en": "Super 530"
+ },
+ "year": 1979,
+ "maker": "馬特拉",
+ "countries": [
+  "FR",
+  "EC",
+  "GR",
+  "IN",
+  "IQ",
+  "QA",
+  "AE",
+  "ES",
+  "EG",
+  "BR",
+  "JO",
+  "KW",
+  "LY"
+ ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "EC": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ]
+ },
+ "summary": "R.530 的全面改良：F 型給幻象 F1，D 型給幻象 2000。射程、速度都提高，D 型加了都卜勒處理，能往下看、往下打低空目標。後來由 MICA 取代。",
+ "specs": {
+  "range": {
+   "value": 40,
+   "text": "25（530F）；40（530D）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 5,
+   "text": "4.5（530F）；接近 5（530D）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 270,
+   "text": "245（530F）；270（530D）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.8,
+   "text": "3.80（530D）",
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 26.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.88,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 30,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Super 530",
+    "日文維基百科：シュペル530 (ミサイル)",
+    "德文維基百科：Super 530",
+    "韓文維基百科：슈퍼 530",
+    "俄文維基百科：Super R 530",
+    "中文維基百科：超級530飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Super 530",
+    "日文維基百科：シュペル530 (ミサイル)",
+    "德文維基百科：Super 530",
+    "韓文維基百科：슈퍼 530",
+    "俄文維基百科：Super R 530",
+    "中文維基百科：超級530飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Super 530",
+    "日文維基百科：シュペル530 (ミサイル)",
+    "德文維基百科：Super 530",
+    "韓文維基百科：슈퍼 530",
+    "俄文維基百科：Super R 530",
+    "中文維基百科：超級530飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "40",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "270",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "超級 530F",
+   "year": 1979,
+   "note": "配幻象 F1",
+   "src": "A"
+  },
+  {
+   "name": "超級 530D",
+   "year": 1988,
+   "note": "配幻象 2000，可打低空目標",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "載機雷達全程照射目標；可以從低處往上打高空高速目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1983-09-14",
+   "conflict": "伊拉克北部領空",
+   "who": "伊拉克空軍幻象 F1EQ",
+   "result": "以超級 530F 擊落一架侵入領空的土耳其 F-100F",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Super 530",
+   "url": "https://en.wikipedia.org/wiki/Super_530"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：シュペル530 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/シュペル530_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "super 530f",
+  "super 530d",
+  "超級530"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標頭",
+    "note": "530D 有都卜勒濾波，可重新編程",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "雙推力固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "30 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "無線電近炸引信",
+    "note": "530F",
+    "src": "A"
+   },
+   {
+    "name": "半主動雷達引信",
+    "note": "530D",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Super 530",
+    "日文維基百科：シュペル530 (ミサイル)",
+    "德文維基百科：Super 530",
+    "韓文維基百科：슈퍼 530",
+    "俄文維基百科：Super R 530",
+    "中文維基百科：超級530飛彈"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Super 530",
+    "日文維基百科：シュペル530 (ミサイル)",
+    "德文維基百科：Super 530",
+    "韓文維基百科：슈퍼 530",
+    "俄文維基百科：Super R 530",
+    "中文維基百科：超級530飛彈"
+   ]
+  }
+ }
+}

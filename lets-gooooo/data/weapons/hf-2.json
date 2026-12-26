@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hf-2",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "雄風二型",
+  "en": "Hsiung Feng II"
+ },
+ "year": null,
+ "maker": "中科院 NCSIST",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "navy",
+   "air"
+  ]
+ },
+ "summary": "臺灣海軍的主力次音速反艦飛彈，外形像魚叉但尋標頭是雷達加影像紅外線雙模，比較不怕干擾。艦射、岸射、空射都有，經國號也能掛。",
+ "specs": {
+  "range": {
+   "value": 250,
+   "text": "160（Block 1）；250（Block 2）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 685,
+   "text": "685（含助推器）",
+   "src": "zh"
+  },
+  "length_m": {
+   "value": 4.8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 180,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.85,
+   "text": "約 1,040 km/h",
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.2,
+   "src": "zh"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng II",
+    "中文維基百科：雄風二型反艦飛彈",
+    "法文維基百科：Hsiung Feng II",
+    "日文維基百科：雄風II型 (ミサイル)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng II",
+    "中文維基百科：雄風二型反艦飛彈",
+    "法文維基百科：Hsiung Feng II",
+    "日文維基百科：雄風II型 (ミサイル)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng II",
+    "中文維基百科：雄風二型反艦飛彈",
+    "法文維基百科：Hsiung Feng II",
+    "日文維基百科：雄風II型 (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng II",
+    "中文維基百科：雄風二型反艦飛彈",
+    "法文維基百科：Hsiung Feng II",
+    "日文維基百科：雄風II型 (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "250",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.85",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "180",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "與超音速的雄三同時抵達，一慢一快、一低一高，分散敵艦防空。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Hsiung Feng II",
+   "url": "https://en.wikipedia.org/wiki/Hsiung_Feng_II"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：雄風二型反艦飛彈",
+   "url": "https://zh.wikipedia.org/wiki/雄風二型反艦飛彈"
+  }
+ },
+ "aliases": [
+  "hf-2",
+  "雄風二",
+  "雄二"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達＋紅外線雙模尋標頭",
+    "note": "中段慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "一具固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲彈頭",
+    "note": "180 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "二或四聯裝箱式發射架",
+    "src": "A"
+   },
+   {
+    "name": "岸防發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "成功級巡防艦",
+    "src": "A"
+   },
+   {
+    "name": "康定級巡防艦",
+    "src": "A"
+   },
+   {
+    "name": "光華六號飛彈快艇",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hsiung Feng II",
+    "中文維基百科：雄風二型反艦飛彈",
+    "法文維基百科：Hsiung Feng II",
+    "日文維基百科：雄風II型 (ミサイル)"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "1990 年代初服役",
+  "src": "A"
+ },
+ "variants_note": "艦／岸射型外，另有取消助推器的空射型；對陸巡弋型雄二E 另有頁面。",
+ "combat_note": "沒有實戰使用。"
+}

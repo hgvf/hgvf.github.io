@@ -1,0 +1,195 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lrasm",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-158C LRASM",
+  "en": "AGM-158C LRASM"
+ },
+ "year": 2018,
+ "maker": "洛克希德馬丁",
+ "countries": [
+  "US",
+  "AU"
+ ],
+ "branches": {
+  "US": [
+   "navy",
+   "air"
+  ],
+  "AU": [
+   "air"
+  ]
+ },
+ "summary": "由 JASSM 改成的匿蹤反艦飛彈，會自己辨認艦隊裡哪艘最重要，衛星與資料鏈被干擾也能繼續。美國用它填補魚叉過時後的空窗。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 324 萬美元（2024 會計年度）",
+   "src": "A"
+  },
+  "range": {
+   "value": 926,
+   "text": "約 926（500 浬，估計）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 3,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "可由資料鏈更新，斷線時自主判斷",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1250,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.26,
+   "src": "fr"
+  },
+  "wingspan_m": {
+   "value": 2.7,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 453.6,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.9,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-158C LRASM",
+    "法文維基百科：AGM-158C LRASM",
+    "德文維基百科：AGM-158C LRASM",
+    "日文維基百科：LRASM",
+    "韓文維基百科：AGM-158C LRASM",
+    "俄文維基百科：AGM-158C LRASM",
+    "中文維基百科：AGM-158C远程反舰导弹"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-158C LRASM",
+    "法文維基百科：AGM-158C LRASM",
+    "德文維基百科：AGM-158C LRASM",
+    "日文維基百科：LRASM",
+    "韓文維基百科：AGM-158C LRASM",
+    "俄文維基百科：AGM-158C LRASM",
+    "中文維基百科：AGM-158C远程反舰导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "926",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.9",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "453.6",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從防空圈外發射，路上自己避開雷達威脅區，末段貼海攻擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-158C LRASM",
+   "url": "https://en.wikipedia.org/wiki/AGM-158C_LRASM"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AGM-158C LRASM",
+   "url": "https://fr.wikipedia.org/wiki/AGM-158C_LRASM"
+  }
+ },
+ "aliases": [
+  "lrasm",
+  "agm-158c",
+  "long range anti-ship missile"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星＋慣性＋影像紅外線",
+    "note": "另有被動射頻感測，人工智慧辨識目標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "F107-WR-105 渦輪扇發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-42/B 穿透高爆破片彈頭",
+    "note": "454 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "FMU-156/B",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "B-1B 槍騎兵",
+    "src": "A"
+   },
+   {
+    "name": "F/A-18E/F 超級大黃蜂",
+    "src": "A"
+   },
+   {
+    "id": "b-52",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-158C LRASM",
+    "法文維基百科：AGM-158C LRASM",
+    "德文維基百科：AGM-158C LRASM",
+    "日文維基百科：LRASM",
+    "韓文維基百科：AGM-158C LRASM",
+    "俄文維基百科：AGM-158C LRASM",
+    "中文維基百科：AGM-158C远程反舰导弹"
+   ]
+  }
+ },
+ "variants_note": "空射型已服役；由 JASSM-ER（AGM-158B）衍生。",
+ "combat_note": "截至查證時沒有對艦戰果的公開紀錄。"
+}

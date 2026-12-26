@@ -1,0 +1,197 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "raad-alcm",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "雷霆（Hatf-VIII）",
+  "en": "Ra'ad (Hatf-VIII)"
+ },
+ "year": 2012,
+ "maker": "空軍武器綜合體（AWC）",
+ "countries": [
+  "PK"
+ ],
+ "branches": {
+  "PK": [
+   "air"
+  ]
+ },
+ "summary": "巴基斯坦的空射巡弋飛彈，掛在幻象 III 上，可帶核彈頭，讓飛機不用進入印度防空圈就能攻擊。二型射程增到 550–600 公里。",
+ "specs": {
+  "range": {
+   "value": 550,
+   "text": "350–550",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.85,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 50,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 450,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.8,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 3,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1100,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ra'ad (air-launched cruise missile)",
+    "法文維基百科：Hatf 8",
+    "德文維基百科：Ra’ad (Marschflugkörper)",
+    "日文維基百科：ラード (ミサイル)",
+    "韓文維基百科：라드 (순항유도탄)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ra'ad (air-launched cruise missile)",
+    "法文維基百科：Hatf 8",
+    "德文維基百科：Ra’ad (Marschflugkörper)",
+    "日文維基百科：ラード (ミサイル)",
+    "韓文維基百科：라드 (순항유도탄)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ra'ad (air-launched cruise missile)",
+    "法文維基百科：Hatf 8",
+    "德文維基百科：Ra’ad (Marschflugkörper)",
+    "日文維基百科：ラード (ミサイル)",
+    "韓文維基百科：라드 (순항유도탄)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ra'ad (air-launched cruise missile)",
+    "法文維基百科：Hatf 8",
+    "德文維基百科：Ra’ad (Marschflugkörper)",
+    "日文維基百科：ラード (ミサイル)",
+    "韓文維基百科：라드 (순항유도탄)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "550",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "450",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "1,100",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "低空貼地飛行，配合地形遮蔽。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Ra'ad (air-launched cruise missile)",
+   "url": "https://en.wikipedia.org/wiki/Ra%27ad_(air-launched_cruise_missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Hatf 8",
+   "url": "https://fr.wikipedia.org/wiki/Hatf_8"
+  }
+ },
+ "aliases": [
+  "hatf-viii",
+  "raad",
+  "ra'ad ii",
+  "raad-ii",
+  "拉德"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星，末段影像",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆、集束或核彈頭",
+    "note": "約 450 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mirage-iii",
+    "src": "A"
+   },
+   {
+    "id": "f-16c",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ra'ad (air-launched cruise missile)",
+    "法文維基百科：Hatf 8",
+    "德文維基百科：Ra’ad (Marschflugkörper)",
+    "日文維基百科：ラード (ミサイル)",
+    "韓文維基百科：라드 (순항유도탄)"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ra'ad (air-launched cruise missile)",
+    "法文維基百科：Hatf 8",
+    "德文維基百科：Ra’ad (Marschflugkörper)",
+    "日文維基百科：ラード (ミサイル)",
+    "韓文維基百科：라드 (순항유도탄)"
+   ]
+  }
+ },
+ "variants_note": "一型射程約 350 km；二型（Ra'ad II）約 550 km 以上。",
+ "combat_note": "沒有實戰使用。"
+}

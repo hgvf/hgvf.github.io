@@ -1,0 +1,200 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aam-5",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "04 式空對空飛彈（AAM-5）",
+  "en": "AAM-5 (Type 04)"
+ },
+ "year": 2004,
+ "maker": "三菱重工",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "air"
+  ]
+ },
+ "summary": "日本現役最新的短程空對空飛彈，取代 AAM-3。影像紅外線尋標頭加向量推力，取消前翼、改用細長邊條，可以發射後才鎖定。",
+ "specs": {
+  "unit_cost": {
+   "value": "5,500–6,000 萬日圓",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 95,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.105,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 13,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.44,
+   "src": "A"
+  },
+  "range": {
+   "value": 35,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 9.4,
+   "src": "ja"
+  },
+  "datalink": {
+   "na": "紅外線尋標，發射後自己追熱源"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-5 (missile)",
+    "日文維基百科：04式空対空誘導弾",
+    "德文維基百科：Typ 04 AAM",
+    "韓文維基百科：04식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-5",
+    "中文維基百科：04式空對空飛彈"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-5 (missile)",
+    "日文維基百科：04式空対空誘導弾",
+    "德文維基百科：Typ 04 AAM",
+    "韓文維基百科：04식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-5",
+    "中文維基百科：04式空對空飛彈"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-5 (missile)",
+    "日文維基百科：04式空対空誘導弾",
+    "德文維基百科：Typ 04 AAM",
+    "韓文維基百科：04식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-5",
+    "中文維基百科：04式空對空飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "35",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "95",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "慣性導引讓它能先射出去再鎖定，打大角度側面的目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AAM-5 (missile)",
+   "url": "https://en.wikipedia.org/wiki/AAM-5_(missile)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：04式空対空誘導弾",
+   "url": "https://ja.wikipedia.org/wiki/04式空対空誘導弾"
+  }
+ },
+ "aliases": [
+  "type 04",
+  "04式",
+  "aam-5b",
+  "aam5"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "影像紅外線尋標頭",
+    "note": "AAM-5B 為雙波段",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近炸與觸發引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-15",
+    "note": "F-15J",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-5 (missile)",
+    "日文維基百科：04式空対空誘導弾",
+    "德文維基百科：Typ 04 AAM",
+    "韓文維基百科：04식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-5",
+    "中文維基百科：04式空對空飛彈"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-5 (missile)",
+    "日文維基百科：04式空対空誘導弾",
+    "德文維基百科：Typ 04 AAM",
+    "韓文維基百科：04식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-5",
+    "中文維基百科：04式空對空飛彈"
+   ]
+  }
+ },
+ "variants_note": "AAM-5 為首型，AAM-5B 換雙波段尋標頭。",
+ "combat_note": "沒有實戰使用。"
+}

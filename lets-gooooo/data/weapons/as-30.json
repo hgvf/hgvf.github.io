@@ -1,0 +1,247 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "as-30",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "AS-30／AS-30L",
+  "en": "AS-30 / AS-30L"
+ },
+ "year": 1960,
+ "maker": "諾德航空（後為法國航太）",
+ "countries": [
+  "FR",
+  "DE",
+  "GB",
+  "IQ",
+  "IN",
+  "PK",
+  "ZA",
+  "CH",
+  "EG",
+  "PE"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy"
+  ],
+  "DE": [
+   "air"
+  ],
+  "GB": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "CH": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "PE": [
+   "air"
+  ]
+ },
+ "summary": "法國的重型空對地飛彈，240 公斤半穿甲彈頭可打穿 2 公尺鋼筋混凝土才爆。早期靠飛行員搖桿操縱，AS-30L 改成雷射導引。",
+ "specs": {
+  "range": {
+   "value": 12,
+   "text": "3–12",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.32,
+   "text": "約 1,620 km/h",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.65,
+   "text": "3.84（AS-30）；3.65（AS-30L）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 520,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 34,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 240,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS-30",
+    "法文維基百科：AS-30L",
+    "德文維基百科：AS.30",
+    "日文維基百科：AS30 (ミサイル)"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS-30",
+    "法文維基百科：AS-30L",
+    "德文維基百科：AS.30",
+    "日文維基百科：AS30 (ミサイル)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS-30",
+    "法文維基百科：AS-30L",
+    "德文維基百科：AS.30",
+    "日文維基百科：AS30 (ミサイル)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS-30",
+    "法文維基百科：AS-30L",
+    "德文維基百科：AS.30",
+    "日文維基百科：AS30 (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "12",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "240",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "520",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AS-30",
+   "year": 1960,
+   "note": "無線電遙控",
+   "src": "A"
+  },
+  {
+   "name": "AS-30L",
+   "year": 1988,
+   "note": "雷射導引",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "配合 ATLIS 雷射莢艙標定，打橋梁、機堡與碉堡。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波灣戰爭",
+   "who": "法國空軍美洲虎",
+   "result": "以 AS-30L 攻擊伊拉克強化目標",
+   "src": "fr"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AS-30",
+   "url": "https://en.wikipedia.org/wiki/AS-30"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AS-30L",
+   "url": "https://fr.wikipedia.org/wiki/AS-30L"
+  }
+ },
+ "aliases": [
+  "as30",
+  "as-30l",
+  "as.30"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "無線電指令、人工目視",
+    "note": "AS-30",
+    "src": "A"
+   },
+   {
+    "name": "半主動雷射尋標頭",
+    "note": "AS-30L",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲高爆彈頭",
+    "note": "240 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲觸發引信",
+    "note": "穿入約 2 公尺鋼筋混凝土後起爆",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美洲虎攻擊機",
+    "src": "A"
+   },
+   {
+    "id": "rafale",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS-30",
+    "法文維基百科：AS-30L",
+    "德文維基百科：AS.30",
+    "日文維基百科：AS30 (ミサイル)"
+   ]
+  }
+ }
+}

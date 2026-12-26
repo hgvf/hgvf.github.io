@@ -1,0 +1,188 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-venom",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "light",
+ "icon": "missile",
+ "name": {
+  "zh": "海毒蛇（ANL）",
+  "en": "Sea Venom / ANL"
+ },
+ "year": 2025,
+ "maker": "MBDA",
+ "countries": [
+  "GB",
+  "FR"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "英法合作取代海賊鷗的直升機輕型反艦飛彈，山貓後繼的野貓直升機可掛四枚。操作員看得到飛彈傳回的影像，隨時能改目標或中止攻擊。",
+ "specs": {
+  "range": {
+   "value": 20,
+   "text": "20 以上",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "雙向資料鏈，傳回影像、可中途改目標",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 120,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.5,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 20,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 30,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.85,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Venom (missile)",
+    "法文維基百科：Anti-navire léger",
+    "德文維基百科：Sea Venom (Seezielflugkörper)",
+    "日文維基百科：シーヴェノム (ミサイル)",
+    "韓文維基百科：시 베놈 (미사일)"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Venom (missile)",
+    "法文維基百科：Anti-navire léger",
+    "德文維基百科：Sea Venom (Seezielflugkörper)",
+    "日文維基百科：シーヴェノム (ミサイル)",
+    "韓文維基百科：시 베놈 (미사일)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Venom (missile)",
+    "法文維基百科：Anti-navire léger",
+    "德文維基百科：Sea Venom (Seezielflugkörper)",
+    "日文維基百科：シーヴェノム (ミサイル)",
+    "韓文維基百科：시 베놈 (미사일)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "20",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.85",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "30",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "直升機躲在小艇防空射程外發射，打快艇與小型護衛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sea Venom (missile)",
+   "url": "https://en.wikipedia.org/wiki/Sea_Venom_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Anti-navire léger",
+   "url": "https://fr.wikipedia.org/wiki/Anti-navire_léger"
+  }
+ },
+ "aliases": [
+  "anl",
+  "anti-navire léger",
+  "fasgw(h)",
+  "海毒蛇"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋影像紅外線尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲高爆破片彈頭",
+    "note": "30 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發延遲引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "AW159 野貓直升機",
+    "note": "4 枚",
+    "src": "A"
+   },
+   {
+    "name": "黑豹直升機",
+    "note": "法國",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Venom (missile)",
+    "法文維基百科：Anti-navire léger",
+    "德文維基百科：Sea Venom (Seezielflugkörper)",
+    "日文維基百科：シーヴェノム (ミサイル)",
+    "韓文維基百科：시 베놈 (미사일)"
+   ]
+  }
+ },
+ "variants_note": "英國稱 Sea Venom，法國稱 ANL，同一種飛彈。",
+ "combat_note": "沒有實戰使用。"
+}

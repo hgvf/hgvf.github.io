@@ -1,0 +1,180 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "haeseong",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "海星（SSM-700K）",
+  "en": "SSM-700K Haeseong (C-Star)"
+ },
+ "year": 2006,
+ "maker": "LIG Nex1",
+ "countries": [
+  "KR",
+  "CO",
+  "PH"
+ ],
+ "branches": {
+  "KR": [
+   "navy"
+  ],
+  "CO": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ]
+ },
+ "summary": "南韓取代魚叉的國產反艦飛彈，2003 年試射成功、2006 年服役。從世宗大王級到仁川級都裝，也賣給哥倫比亞與菲律賓。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 20 億韓元",
+   "src": "A"
+  },
+  "range": {
+   "value": 180,
+   "text": "180 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 792,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.46,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 34,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.95,
+   "src": "fr"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SSM-700K C-Star",
+    "法文維基百科：SSM-700K C-Star",
+    "日文維基百科：海星-1",
+    "韓文維基百科：SSM-700K 해성"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SSM-700K C-Star",
+    "法文維基百科：SSM-700K C-Star",
+    "日文維基百科：海星-1",
+    "韓文維基百科：SSM-700K 해성"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SSM-700K C-Star",
+    "法文維基百科：SSM-700K C-Star",
+    "日文維基百科：海星-1",
+    "韓文維基百科：SSM-700K 해성"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "180",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.95",
+   "馬赫",
+   "fr"
+  ],
+  [
+   "彈頭",
+   "250",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "可繞過島嶼從側面攻擊，末段貼海並做蛇行閃避。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SSM-700K C-Star",
+   "url": "https://en.wikipedia.org/wiki/SSM-700K_C-Star"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：SSM-700K C-Star",
+   "url": "https://fr.wikipedia.org/wiki/SSM-700K_C-Star"
+  }
+ },
+ "aliases": [
+  "c-star",
+  "ssm-700k",
+  "海星一型",
+  "haesung"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星輔助慣性＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "SS-760K 渦輪噴射發動機",
+    "note": "固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "250 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四聯裝發射箱",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "仁川級巡防艦",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "海星一型反艦；另有由它衍生的對陸型海星二型。",
+ "combat_note": "沒有實戰使用。"
+}

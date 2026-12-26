@@ -1,0 +1,220 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-33",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "R-33（AA-9 阿摩司）",
+  "en": "R-33 (AA-9 Amos)"
+ },
+ "year": 1981,
+ "maker": "信號旗設計局",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "ad"
+  ],
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "MiG-31 的主要武器，設計來攔截 SR-71、B-1、B-52 與低飛的巡弋飛彈。MiG-31 的相位陣列雷達可以同時引導多枚打不同目標，角色相當於蘇聯版的鳳凰。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "120（1981 年型）；160（1999 年 R-33S）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 47.5,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段慣性飛行，載機可送修正",
+   "src": "ru"
+  },
+  "weight_kg": {
+   "value": 490,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.962,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.9144,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-33 (missile)",
+    "俄文維基百科：Р-33",
+    "德文維基百科：Wympel R-33",
+    "法文維基百科：Vympel R-33",
+    "日文維基百科：R-33 (ミサイル)",
+    "韓文維基百科：빔펠 R-33",
+    "中文維基百科：Vympel R-33"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-33 (missile)",
+    "俄文維基百科：Р-33",
+    "德文維基百科：Wympel R-33",
+    "法文維基百科：Vympel R-33",
+    "日文維基百科：R-33 (ミサイル)",
+    "韓文維基百科：빔펠 R-33",
+    "中文維基百科：Vympel R-33"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-33 (missile)",
+    "俄文維基百科：Р-33",
+    "德文維基百科：Wympel R-33",
+    "法文維基百科：Vympel R-33",
+    "日文維基百科：R-33 (ミサイル)",
+    "韓文維基百科：빔펠 R-33",
+    "中文維基百科：Vympel R-33"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "490",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-33",
+   "year": 1981,
+   "note": "首款",
+   "src": "A"
+  },
+  {
+   "name": "R-33S",
+   "year": 1999,
+   "note": "射程增至 160 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "MiG-31 編隊拉開橫排，彼此用資料鏈分配目標，在遠處同時開火。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-33 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-33_(missile)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-33",
+   "url": "https://ru.wikipedia.org/wiki/Р-33"
+  }
+ },
+ "aliases": [
+  "aa-9",
+  "amos",
+  "r-33s",
+  "k-33"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性中段＋半主動雷達尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "47.5 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-33 (missile)",
+    "俄文維基百科：Р-33",
+    "德文維基百科：Wympel R-33",
+    "法文維基百科：Vympel R-33",
+    "日文維基百科：R-33 (ミサイル)",
+    "韓文維基百科：빔펠 R-33",
+    "中文維基百科：Vympel R-33"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "機腹半埋式掛架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mig-31",
+    "note": "機腹 4 枚",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "屏障（Zaslon）相位陣列雷達",
+    "note": "可同時引導多枚",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有查到實戰戰果。"
+}

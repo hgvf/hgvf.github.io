@@ -1,0 +1,271 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "meteor",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "流星",
+  "en": "Meteor"
+ },
+ "year": 2016,
+ "maker": "MBDA",
+ "countries": [
+  "FR",
+  "DE",
+  "GB",
+  "IT",
+  "ES",
+  "SE",
+  "GR",
+  "QA",
+  "IN",
+  "BR",
+  "HU",
+  "SA",
+  "KR",
+  "HR",
+  "ID",
+  "EG"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy"
+  ],
+  "DE": [
+   "air"
+  ],
+  "GB": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "SE": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "HU": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "HR": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ]
+ },
+ "summary": "歐洲六國合作的長程空對空飛彈。用可調推力的固體衝壓發動機，飛到末段還有動力追目標，號稱「不可逃脫區」是同級火箭飛彈的好幾倍。",
+ "specs": {
+  "unit_cost": {
+   "value": "200 萬歐元（2019 年）",
+   "src": "A"
+  },
+  "range": {
+   "value": 200,
+   "text": "120–200 以上；不可逃脫區 60 以上",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.65,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "雙向資料鏈，發射後可更改目標",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 190,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 17.8,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 12,
+   "src": "fr"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meteor (missile)",
+    "法文維基百科：Meteor (missile)",
+    "德文維基百科：MBDA Meteor",
+    "日文維基百科：ミーティア (ミサイル)",
+    "韓文維基百科：미티어 (미사일)",
+    "俄文維基百科：MBDA Meteor",
+    "中文維基百科：流星导弹"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meteor (missile)",
+    "法文維基百科：Meteor (missile)",
+    "德文維基百科：MBDA Meteor",
+    "日文維基百科：ミーティア (ミサイル)",
+    "韓文維基百科：미티어 (미사일)",
+    "俄文維基百科：MBDA Meteor",
+    "中文維基百科：流星导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "190",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Meteor",
+   "year": 2016,
+   "note": "現役量產型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射後由載機或友機用資料鏈更新目標位置，接近時才開自己的雷達，全程保留推力追擊會閃避的目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Meteor (missile)",
+   "url": "https://en.wikipedia.org/wiki/Meteor_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Meteor (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Meteor_(missile)"
+  }
+ },
+ "aliases": [
+  "meteor bvraam",
+  "流星飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "note": "MBDA 與泰利斯合作，和 MICA、紫菀同一系列；中段慣性加資料鏈",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "可調推力固體燃料衝壓發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meteor (missile)",
+    "法文維基百科：Meteor (missile)",
+    "德文維基百科：MBDA Meteor",
+    "日文維基百科：ミーティア (ミサイル)",
+    "韓文維基百科：미티어 (미사일)",
+    "俄文維基百科：MBDA Meteor",
+    "中文維基百科：流星导弹"
+   ]
+  },
+  "platform": [
+   {
+    "name": "JAS 39 獅鷲",
+    "note": "2016 年最先服役",
+    "src": "A"
+   },
+   {
+    "name": "KF-21",
+    "src": "A"
+   },
+   {
+    "id": "f-35",
+    "note": "整合中",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meteor (missile)",
+    "法文維基百科：Meteor (missile)",
+    "德文維基百科：MBDA Meteor",
+    "日文維基百科：ミーティア (ミサイル)",
+    "韓文維基百科：미티어 (미사일)",
+    "俄文維基百科：MBDA Meteor",
+    "中文維基百科：流星导弹"
+   ]
+  }
+ },
+ "combat_note": "截至查證時沒有公開的實戰戰果。"
+}

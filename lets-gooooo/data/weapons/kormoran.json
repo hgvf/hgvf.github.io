@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kormoran",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "鸕鶿",
+  "en": "AS.34 Kormoran"
+ },
+ "year": 1973,
+ "maker": "梅塞施密特-伯爾科-布洛姆（MBB）",
+ "countries": [
+  "DE",
+  "IT"
+ ],
+ "branches": {
+  "DE": [
+   "navy",
+   "air"
+  ],
+  "IT": [
+   "air"
+  ]
+ },
+ "summary": "西德海軍航空兵的反艦飛彈，先後掛在 F-104G 與龍捲風上，專門守波羅的海。彈頭用多個自鍛破片，穿進船殼後往四面打。",
+ "specs": {
+  "range": {
+   "value": 35,
+   "text": "23（1 型）；35（2 型）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 630,
+   "text": "600（1 型）；630（2 型）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 220,
+   "text": "165（1 型）；220（2 型）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.4,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 34.4,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1,
+   "src": "fr"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS.34 Kormoran",
+    "法文維基百科：AS.34 Kormoran",
+    "德文維基百科：AS.34 Kormoran",
+    "日文維基百科：コルモラン (ミサイル)",
+    "俄文維基百科：AS.34 Kormoran"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS.34 Kormoran",
+    "法文維基百科：AS.34 Kormoran",
+    "德文維基百科：AS.34 Kormoran",
+    "日文維基百科：コルモラン (ミサイル)",
+    "俄文維基百科：AS.34 Kormoran"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS.34 Kormoran",
+    "法文維基百科：AS.34 Kormoran",
+    "德文維基百科：AS.34 Kormoran",
+    "日文維基百科：コルモラン (ミサイル)",
+    "俄文維基百科：AS.34 Kormoran"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS.34 Kormoran",
+    "法文維基百科：AS.34 Kormoran",
+    "德文維基百科：AS.34 Kormoran",
+    "日文維基百科：コルモラン (ミサイル)",
+    "俄文維基百科：AS.34 Kormoran"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "35",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "1",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "220",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "鸕鶿 1 型",
+   "year": 1973,
+   "note": "彈頭 165 kg、射程 23 km",
+   "src": "A"
+  },
+  {
+   "name": "鸕鶿 2 型",
+   "year": 1991,
+   "note": "彈頭 220 kg、射程 35 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "戰機低空進場、發射後立刻脫離，飛彈貼海飛向目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AS.34 Kormoran",
+   "url": "https://en.wikipedia.org/wiki/AS.34_Kormoran"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AS.34 Kormoran",
+   "url": "https://fr.wikipedia.org/wiki/AS.34_Kormoran"
+  }
+ },
+ "aliases": [
+  "as.34",
+  "as-34",
+  "kormoran 2",
+  "鸕鶿飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲彈頭",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-104",
+    "note": "F-104G",
+    "src": "A"
+   },
+   {
+    "name": "龍捲風 IDS",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS.34 Kormoran",
+    "法文維基百科：AS.34 Kormoran",
+    "德文維基百科：AS.34 Kormoran",
+    "日文維基百科：コルモラン (ミサイル)",
+    "俄文維基百科：AS.34 Kormoran"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS.34 Kormoran",
+    "法文維基百科：AS.34 Kormoran",
+    "德文維基百科：AS.34 Kormoran",
+    "日文維基百科：コルモラン (ミサイル)",
+    "俄文維基百科：AS.34 Kormoran"
+   ]
+  }
+ },
+ "combat_note": "沒有實戰使用。"
+}

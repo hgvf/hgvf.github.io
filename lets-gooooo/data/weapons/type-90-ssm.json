@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-90-ssm",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "90 式艦對艦誘導彈",
+  "en": "Type 90 ship-to-ship missile (SSM-1B)"
+ },
+ "year": 1990,
+ "maker": "三菱重工",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "海上自衛隊取代魚叉的國產反艦飛彈，可以和魚叉共用 Mk 141 發射架。從村雨級起新造護衛艦與隼級飛彈艇都裝。",
+ "specs": {
+  "range": {
+   "value": 200,
+   "text": "150–200",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 661,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.08,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 260,
+   "src": "fr"
+  },
+  "speed_mach": {
+   "value": 0.94,
+   "text": "約 1,150 km/h",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 90 ship-to-ship missile",
+    "法文維基百科：Type 90 (missile)",
+    "德文維基百科：Typ 90 SSM",
+    "日文維基百科：90式艦対艦誘導弾",
+    "韓文維基百科：90식 함대함 미사일",
+    "俄文維基百科：Тип 90 (противокорабельная ракета)",
+    "中文維基百科：90式反艦飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 90 ship-to-ship missile",
+    "法文維基百科：Type 90 (missile)",
+    "德文維基百科：Typ 90 SSM",
+    "日文維基百科：90式艦対艦誘導弾",
+    "韓文維基百科：90식 함대함 미사일",
+    "俄文維基百科：Тип 90 (противокорабельная ракета)",
+    "中文維基百科：90式反艦飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 90 ship-to-ship missile",
+    "法文維基百科：Type 90 (missile)",
+    "德文維基百科：Typ 90 SSM",
+    "日文維基百科：90式艦対艦誘導弾",
+    "韓文維基百科：90식 함대함 미사일",
+    "俄文維基百科：Тип 90 (противокорабельная ракета)",
+    "中文維基百科：90式反艦飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 90 ship-to-ship missile",
+    "法文維基百科：Type 90 (missile)",
+    "德文維基百科：Typ 90 SSM",
+    "日文維基百科：90式艦対艦誘導弾",
+    "韓文維基百科：90식 함대함 미사일",
+    "俄文維基百科：Тип 90 (противокорабельная ракета)",
+    "中文維基百科：90式反艦飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.94",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "260",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "四聯裝發射箱裝在艦舯，貼海攻擊水面艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 90 ship-to-ship missile",
+   "url": "https://en.wikipedia.org/wiki/Type_90_ship-to-ship_missile"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Type 90 (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Type_90_(missile)"
+  }
+ },
+ "aliases": [
+  "ssm-1b",
+  "90式",
+  "90 式艦艦飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋末段主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "TJM2 渦輪噴射發動機",
+    "note": "一具固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "260 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk141",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "村雨級護衛艦",
+    "src": "A"
+   },
+   {
+    "name": "高波級護衛艦",
+    "src": "A"
+   },
+   {
+    "name": "秋月級護衛艦",
+    "src": "A"
+   },
+   {
+    "name": "朝日級護衛艦",
+    "src": "A"
+   },
+   {
+    "name": "隼級飛彈艇",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 90 ship-to-ship missile",
+    "法文維基百科：Type 90 (missile)",
+    "德文維基百科：Typ 90 SSM",
+    "日文維基百科：90式艦対艦誘導弾",
+    "韓文維基百科：90식 함대함 미사일",
+    "俄文維基百科：Тип 90 (противокорабельная ракета)",
+    "中文維基百科：90式反艦飛彈"
+   ]
+  }
+ },
+ "variants_note": "量產超過 384 枚；後繼為 17 式（由 12 式衍生）。",
+ "combat_note": "沒有實戰使用。"
+}

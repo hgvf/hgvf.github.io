@@ -1,0 +1,246 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "jsow",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "glide",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-154 JSOW",
+  "en": "AGM-154 JSOW"
+ },
+ "year": 1998,
+ "maker": "雷神",
+ "countries": [
+  "US",
+  "AU",
+  "FI",
+  "GR",
+  "PL",
+  "TW",
+  "CA",
+  "QA",
+  "SA",
+  "SG",
+  "TR",
+  "IT",
+  "MA",
+  "UA",
+  "AE"
+ ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "AU": [
+   "air"
+  ],
+  "FI": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "CA": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ]
+ },
+ "summary": "沒有發動機的滑翔炸彈：高空投放後展開彈翼滑翔上百公里，讓戰機不必飛進防空飛彈射程。A 型撒子彈藥，C 型帶兩段式穿透彈頭。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 28 萬（A 型）至 72 萬美元（C 型）",
+   "src": "A"
+  },
+  "range": {
+   "value": 130,
+   "text": "22（低空投放）；130（高空投放）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 496.7,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.064,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 33.02,
+   "src": "fr"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-154 Joint Standoff Weapon",
+    "法文維基百科：AGM-154 Joint Standoff Weapon",
+    "德文維基百科：AGM-154 Joint Standoff Weapon",
+    "日文維基百科：AGM-154 JSOW",
+    "韓文維基百科：AGM-154 JSOW",
+    "俄文維基百科：AGM-154 Joint Standoff Weapon",
+    "中文維基百科：AGM-154联合战区外武器"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-154 Joint Standoff Weapon",
+    "法文維基百科：AGM-154 Joint Standoff Weapon",
+    "德文維基百科：AGM-154 Joint Standoff Weapon",
+    "日文維基百科：AGM-154 JSOW",
+    "韓文維基百科：AGM-154 JSOW",
+    "俄文維基百科：AGM-154 Joint Standoff Weapon",
+    "中文維基百科：AGM-154联合战区外武器"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-154 Joint Standoff Weapon",
+    "法文維基百科：AGM-154 Joint Standoff Weapon",
+    "德文維基百科：AGM-154 Joint Standoff Weapon",
+    "日文維基百科：AGM-154 JSOW",
+    "韓文維基百科：AGM-154 JSOW",
+    "俄文維基百科：AGM-154 Joint Standoff Weapon",
+    "中文維基百科：AGM-154联合战区外武器"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "130",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "496.7",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "高空拋出、自行滑翔到目標，載機立刻轉頭離開。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1998-12-17",
+   "conflict": "伊拉克南部",
+   "who": "美國海軍陸戰隊 F/A-18C",
+   "result": "首次實戰投放",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-154 Joint Standoff Weapon",
+   "url": "https://en.wikipedia.org/wiki/AGM-154_Joint_Standoff_Weapon"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AGM-154 Joint Standoff Weapon",
+   "url": "https://fr.wikipedia.org/wiki/AGM-154_Joint_Standoff_Weapon"
+  }
+ },
+ "aliases": [
+  "agm-154",
+  "joint standoff weapon",
+  "距外聯合攻擊武器"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星＋慣性",
+    "note": "C 型末段加影像紅外線",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "BLU-97/B 子彈藥",
+    "note": "A 型",
+    "src": "A"
+   },
+   {
+    "name": "BROACH 兩段式穿透彈頭",
+    "note": "C 型",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   },
+   {
+    "id": "b-52",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-154 Joint Standoff Weapon",
+    "法文維基百科：AGM-154 Joint Standoff Weapon",
+    "德文維基百科：AGM-154 Joint Standoff Weapon",
+    "日文維基百科：AGM-154 JSOW",
+    "韓文維基百科：AGM-154 JSOW",
+    "俄文維基百科：AGM-154 Joint Standoff Weapon",
+    "中文維基百科：AGM-154联合战区外武器"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-154 Joint Standoff Weapon",
+    "法文維基百科：AGM-154 Joint Standoff Weapon",
+    "德文維基百科：AGM-154 Joint Standoff Weapon",
+    "日文維基百科：AGM-154 JSOW",
+    "韓文維基百科：AGM-154 JSOW",
+    "俄文維基百科：AGM-154 Joint Standoff Weapon",
+    "中文維基百科：AGM-154联合战区外武器"
+   ]
+  }
+ },
+ "variants_note": "A 型子彈藥、B 型感測引信子彈（已取消）、C 型穿透彈頭；C-1 型可打移動船艦。"
+}

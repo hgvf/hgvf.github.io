@@ -1,0 +1,184 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "k-10s",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "K-10S（AS-2 醃魚）",
+  "en": "K-10S (AS-2 Kipper)"
+ },
+ "year": 1961,
+ "maker": "彩虹設計局",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯海軍航空兵早期的超音速反艦飛彈，大小像一架小戰鬥機，Tu-16K-10 機腹半埋一枚。多半配核彈頭，用來打航母。",
+ "specs": {
+  "range": {
+   "value": 325,
+   "text": "260–350",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.7,
+   "text": "1.7（高空）；1.2（低空）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1000,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 46,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 4533,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 9.75,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 100,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 4.18,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-10S",
+    "法文維基百科：K-10S",
+    "德文維基百科：K-10S",
+    "日文維基百科：K-10S (ミサイル)",
+    "俄文維基百科：К-10С"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-10S",
+    "法文維基百科：K-10S",
+    "德文維基百科：K-10S",
+    "日文維基百科：K-10S (ミサイル)",
+    "俄文維基百科：К-10С"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-10S",
+    "法文維基百科：K-10S",
+    "德文維基百科：K-10S",
+    "日文維基百科：K-10S (ミサイル)",
+    "俄文維基百科：К-10С"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "325",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "1.7",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "1,000",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "載機先用機鼻大型雷達找到艦隊，發射後飛彈降低高度進入末段。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：K-10S",
+   "url": "https://en.wikipedia.org/wiki/K-10S"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：K-10S",
+   "url": "https://fr.wikipedia.org/wiki/K-10S"
+  }
+ },
+ "aliases": [
+  "as-2",
+  "kipper",
+  "k-10"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋末段主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "RD-9FK",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆或核彈頭",
+    "note": "約 1 公噸",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "Tu-16",
+    "note": "Tu-16K-10 半埋 1 枚",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-10S",
+    "法文維基百科：K-10S",
+    "德文維基百科：K-10S",
+    "日文維基百科：K-10S (ミサイル)",
+    "俄文維基百科：К-10С"
+   ]
+  }
+ },
+ "variants_note": "後續有加大射程、低空突防與電子干擾等改型。",
+ "combat_note": "從未用於實戰。"
+}

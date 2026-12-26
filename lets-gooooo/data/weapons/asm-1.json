@@ -1,0 +1,213 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "asm-1",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "80 式空對艦誘導彈（ASM-1）",
+  "en": "Type 80 air-to-ship missile (ASM-1)"
+ },
+ "year": 1980,
+ "maker": "三菱重工",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "air",
+   "navy"
+  ]
+ },
+ "summary": "日本第一種國產反艦飛彈，專為 F-1 支援戰鬥機設計。後面的 88 式、90 式、93 式全是它的子孫；海自 P-3C 用的改型叫 91 式（ASM-1C）。",
+ "specs": {
+  "weight_kg": {
+   "value": 600,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "src": "ja"
+  },
+  "wingspan_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "range": {
+   "value": 50,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 150,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.9,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 80 air-to-ship missile",
+    "日文維基百科：80式空対艦誘導弾",
+    "德文維基百科：Typ 80 ASM",
+    "法文維基百科：Type 80 (missile)",
+    "韓文維基百科：80식 공대함 미사일",
+    "俄文維基百科：Тип 80 ASM-1",
+    "中文維基百科：80式空射反舰导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 80 air-to-ship missile",
+    "日文維基百科：80式空対艦誘導弾",
+    "德文維基百科：Typ 80 ASM",
+    "法文維基百科：Type 80 (missile)",
+    "韓文維基百科：80식 공대함 미사일",
+    "俄文維基百科：Тип 80 ASM-1",
+    "中文維基百科：80式空射反舰导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 80 air-to-ship missile",
+    "日文維基百科：80式空対艦誘導弾",
+    "德文維基百科：Typ 80 ASM",
+    "法文維基百科：Type 80 (missile)",
+    "韓文維基百科：80식 공대함 미사일",
+    "俄文維基百科：Тип 80 ASM-1",
+    "中文維基百科：80式空射反舰导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 80 air-to-ship missile",
+    "日文維基百科：80式空対艦誘導弾",
+    "德文維基百科：Typ 80 ASM",
+    "法文維基百科：Type 80 (missile)",
+    "韓文維基百科：80식 공대함 미사일",
+    "俄文維基百科：Тип 80 ASM-1",
+    "中文維基百科：80式空射反舰导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.9",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "150",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "低空發射後貼海面飛行，末段開雷達。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 80 air-to-ship missile",
+   "url": "https://en.wikipedia.org/wiki/Type_80_air-to-ship_missile"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：80式空対艦誘導弾",
+   "url": "https://ja.wikipedia.org/wiki/80式空対艦誘導弾"
+  }
+ },
+ "aliases": [
+  "type 80",
+  "80式",
+  "asm-1c",
+  "91式"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋末段主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "150 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F-1 支援戰鬥機",
+    "src": "A"
+   },
+   {
+    "name": "F-2",
+    "src": "A"
+   },
+   {
+    "id": "f-4c",
+    "note": "F-4EJ 改",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 80 air-to-ship missile",
+    "日文維基百科：80式空対艦誘導弾",
+    "德文維基百科：Typ 80 ASM",
+    "法文維基百科：Type 80 (missile)",
+    "韓文維基百科：80식 공대함 미사일",
+    "俄文維基百科：Тип 80 ASM-1",
+    "中文維基百科：80式空射反舰导弹"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 80 air-to-ship missile",
+    "日文維基百科：80式空対艦誘導弾",
+    "德文維基百科：Typ 80 ASM",
+    "法文維基百科：Type 80 (missile)",
+    "韓文維基百科：80식 공대함 미사일",
+    "俄文維基百科：Тип 80 ASM-1",
+    "中文維基百科：80式空射反舰导弹"
+   ]
+  }
+ },
+ "variants_note": "空自用 ASM-1，海自用 91 式（ASM-1C）。",
+ "combat_note": "沒有實戰使用。"
+}

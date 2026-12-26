@@ -1,0 +1,229 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rbs-15",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "RBS 15",
+  "en": "RBS 15"
+ },
+ "year": 1984,
+ "maker": "紳寶博福斯動力",
+ "countries": [
+  "SE",
+  "DE",
+  "FI",
+  "PL",
+  "HR",
+  "DZ",
+  "BG",
+  "TH",
+  "CO",
+  "UA"
+ ],
+ "branches": {
+  "SE": [
+   "navy",
+   "air"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "FI": [
+   "navy",
+   "coast"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "HR": [
+   "navy",
+   "coast"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "TH": [
+   "navy"
+  ],
+  "CO": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "瑞典的重型掠海反艦飛彈，艦艇、卡車、戰機都能發射。Mk 3 起射程超過 200 公里、可打陸上目標，德國、波蘭與芬蘭海軍都採用。",
+ "specs": {
+  "range": {
+   "value": 300,
+   "text": "70（Mk 1）；200 以上（Mk 3）；300 以上（Mk 4）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.9,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 820,
+   "text": "746（Mk 1）；820（Mk 3，含助推器）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.35,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 50,
+   "src": "fr"
+  },
+  "wingspan_m": {
+   "value": 1.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 200,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBS 15",
+    "法文維基百科：RBS-15",
+    "德文維基百科：RBS15",
+    "日文維基百科：RBS-15",
+    "俄文維基百科：RBS-15",
+    "中文維基百科：RBS-15导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBS 15",
+    "法文維基百科：RBS-15",
+    "德文維基百科：RBS15",
+    "日文維基百科：RBS-15",
+    "俄文維基百科：RBS-15",
+    "中文維基百科：RBS-15导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBS 15",
+    "法文維基百科：RBS-15",
+    "德文維基百科：RBS15",
+    "日文維基百科：RBS-15",
+    "俄文維基百科：RBS-15",
+    "中文維基百科：RBS-15导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "300",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.9",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "200",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "貼著海面飛、可設多個轉折點，從不同方向同時打到同一艘船。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RBS 15",
+   "url": "https://en.wikipedia.org/wiki/RBS_15"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：RBS-15",
+   "url": "https://fr.wikipedia.org/wiki/RBS-15"
+  }
+ },
+ "aliases": [
+  "rb 15",
+  "rbs15",
+  "rbs 15 mk3",
+  "gungnir"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋J 波段主動雷達尋標",
+    "note": "Mk 3 起加衛星定位",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "另有兩具固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "200 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "不倫瑞克級巡防艦",
+    "note": "德國",
+    "src": "A"
+   },
+   {
+    "name": "JAS 39 獅鷲",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBS 15",
+    "法文維基百科：RBS-15",
+    "德文維基百科：RBS15",
+    "日文維基百科：RBS-15",
+    "俄文維基百科：RBS-15",
+    "中文維基百科：RBS-15导弹"
+   ]
+  }
+ },
+ "variants_note": "Mk 1 射程 70 km；Mk 2 換導引系統，100 km；Mk 3 加衛星定位、200 km 以上；Mk 4「岡格尼爾」300 km 以上。",
+ "combat_note": "沒有查到實戰戰果。"
+}

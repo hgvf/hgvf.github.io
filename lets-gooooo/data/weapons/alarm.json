@@ -1,0 +1,202 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "alarm",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "ALARM 反輻射飛彈",
+  "en": "ALARM"
+ },
+ "year": 1990,
+ "maker": "英國航太動力（今 MBDA）",
+ "countries": [
+  "GB",
+  "SA"
+ ],
+ "branches": {
+  "GB": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ]
+ },
+ "summary": "英國的反雷達飛彈，最特別的是「傘降等待」：敵人關掉雷達，它就爬高、開傘慢慢飄下，等雷達一開機立刻丟傘俯衝。",
+ "specs": {
+  "range": {
+   "value": 93,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2,
+   "text": "約 2,455 km/h",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 268,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.24,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 23,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 18,
+   "src": "fr"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ALARM",
+    "法文維基百科：ALARM (missile)",
+    "德文維基百科：ALARM (Rakete)",
+    "日文維基百科：ALARM (ミサイル)",
+    "韓文維基百科：ALARM",
+    "俄文維基百科：ALARM",
+    "中文維基百科：ALARM反輻射飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ALARM",
+    "法文維基百科：ALARM (missile)",
+    "德文維基百科：ALARM (Rakete)",
+    "日文維基百科：ALARM (ミサイル)",
+    "韓文維基百科：ALARM",
+    "俄文維基百科：ALARM",
+    "中文維基百科：ALARM反輻射飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ALARM",
+    "法文維基百科：ALARM (missile)",
+    "德文維基百科：ALARM (Rakete)",
+    "日文維基百科：ALARM (ミサイル)",
+    "韓文維基百科：ALARM",
+    "俄文維基百科：ALARM",
+    "中文維基百科：ALARM反輻射飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ALARM",
+    "法文維基百科：ALARM (missile)",
+    "德文維基百科：ALARM (Rakete)",
+    "日文維基百科：ALARM (ミサイル)",
+    "韓文維基百科：ALARM",
+    "俄文維基百科：ALARM",
+    "中文維基百科：ALARM反輻射飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "93",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "18",
+   "公斤",
+   "fr"
+  ],
+  [
+   "全重",
+   "268",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "可以直接攻擊，也可以爬到高空開傘滯空，壓制敵人不敢開雷達。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波灣戰爭",
+   "who": "英國空軍龍捲風 GR1",
+   "result": "尚未正式驗收就投入實戰，壓制伊拉克防空雷達",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：ALARM",
+   "url": "https://en.wikipedia.org/wiki/ALARM"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：ALARM (missile)",
+   "url": "https://fr.wikipedia.org/wiki/ALARM_(missile)"
+  }
+ },
+ "aliases": [
+  "alarm",
+  "air launched anti-radiation missile"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "預設航線＋被動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近炸引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "龍捲風戰機",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ALARM",
+    "法文維基百科：ALARM (missile)",
+    "德文維基百科：ALARM (Rakete)",
+    "日文維基百科：ALARM (ミサイル)",
+    "韓文維基百科：ALARM",
+    "俄文維基百科：ALARM",
+    "中文維基百科：ALARM反輻射飛彈"
+   ]
+  }
+ },
+ "variants_note": "只有單一量產型，1986 至 1995 年生產。"
+}

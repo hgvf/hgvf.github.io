@@ -1,0 +1,262 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kh-58",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "Kh-58（AS-11 歪斜）",
+  "en": "Kh-58 (AS-11 Kilter)"
+ },
+ "year": 1982,
+ "maker": "彩虹設計局",
+ "countries": [
+  "SU",
+  "RU",
+  "IN",
+  "DZ",
+  "IR",
+  "BY",
+  "UA",
+  "IQ",
+  "KZ",
+  "UZ"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "BY": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "KZ": [
+   "air"
+  ],
+  "UZ": [
+   "air"
+  ]
+ },
+ "summary": "蘇聯主力反輻射飛彈，由 MiG-25BM 與 Su-24M 在高空高速發射，能打百公里外的防空雷達。折疊翼的 UShK 型可塞進 Su-57 彈艙。",
+ "specs": {
+  "range": {
+   "value": 250,
+   "text": "120（Kh-58）；250（Kh-58U）；46–200（外銷 E 型）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3.6,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.8,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 650,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 149,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "250",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "149",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "650",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "高空發射後俯衝，專門對付愛國者、霍克這類長程防空系統。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1987-11",
+   "conflict": "兩伊戰爭",
+   "who": "伊拉克 MiG-25BM",
+   "result": "首次實戰，攻擊伊朗鷹式防空陣地，至少癱瘓一部雷達",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kh-58",
+   "url": "https://en.wikipedia.org/wiki/Kh-58"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Kh-58",
+   "url": "https://fr.wikipedia.org/wiki/Kh-58"
+  }
+ },
+ "aliases": [
+  "as-11",
+  "kilter",
+  "kh-58u",
+  "kh-58ushk",
+  "x-58"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋被動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "149 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "MiG-25",
+    "note": "MiG-25BM",
+    "src": "A"
+   },
+   {
+    "name": "Su-25",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "name": "Su-57",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-58",
+    "法文維基百科：Kh-58",
+    "德文維基百科：Ch-58",
+    "日文維基百科：Kh-58 (ミサイル)",
+    "韓文維基百科：Kh-58",
+    "俄文維基百科：Х-58"
+   ]
+  }
+ },
+ "variants_note": "Kh-58 原型、Kh-58U 增程、Kh-58E 外銷、Kh-58UShK 折疊翼型。"
+}

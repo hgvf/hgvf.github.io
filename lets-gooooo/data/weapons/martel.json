@@ -1,0 +1,216 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "martel",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "瑪特爾",
+  "en": "Martel (AS.37 / AJ.168)"
+ },
+ "year": 1972,
+ "maker": "霍克西德利、馬特拉",
+ "countries": [
+  "GB",
+  "FR",
+  "IQ",
+  "EG",
+  "IN"
+ ],
+ "branches": {
+  "GB": [
+   "air",
+   "navy"
+  ],
+  "FR": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ]
+ },
+ "summary": "英法合作的空對地飛彈，同一彈體兩種用法：AS.37 追敵方雷達，AJ.168 由電視畫面遙控打船。海鷹反艦飛彈與法國的阿瑪特反輻射飛彈都是從它來的。",
+ "specs": {
+  "range": {
+   "value": 60,
+   "text": "最大 60（依發射條件）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.9,
+   "text": "0.9 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 550,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.18,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "fr"
+  },
+  "warhead_kg": {
+   "value": 150,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Martel (missile)",
+    "法文維基百科：AS.37 Martel",
+    "德文維基百科：AS.37 Martel",
+    "日文維基百科：マーテル (ミサイル)",
+    "俄文維基百科：Martel (ракета)"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Martel (missile)",
+    "法文維基百科：AS.37 Martel",
+    "德文維基百科：AS.37 Martel",
+    "日文維基百科：マーテル (ミサイル)",
+    "俄文維基百科：Martel (ракета)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Martel (missile)",
+    "法文維基百科：AS.37 Martel",
+    "德文維基百科：AS.37 Martel",
+    "日文維基百科：マーテル (ミサイル)",
+    "俄文維基百科：Martel (ракета)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Martel (missile)",
+    "法文維基百科：AS.37 Martel",
+    "德文維基百科：AS.37 Martel",
+    "日文維基百科：マーテル (ミサイル)",
+    "俄文維基百科：Martel (ракета)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "60",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "150",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "550",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "打雷達站用 AS.37，打船用 AJ.168，由後座人員看著畫面操縱。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Martel (missile)",
+   "url": "https://en.wikipedia.org/wiki/Martel_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AS.37 Martel",
+   "url": "https://fr.wikipedia.org/wiki/AS.37_Martel"
+  }
+ },
+ "aliases": [
+  "as.37",
+  "aj.168",
+  "as37",
+  "aj168",
+  "martel",
+  "armat"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動雷達尋標頭",
+    "note": "AS.37",
+    "src": "A"
+   },
+   {
+    "name": "電視尋標、人工遙控",
+    "note": "AJ.168",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "150 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "海盜式攻擊機",
+    "note": "英國",
+    "src": "A"
+   },
+   {
+    "id": "mirage-iii",
+    "note": "法國",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Martel (missile)",
+    "法文維基百科：AS.37 Martel",
+    "德文維基百科：AS.37 Martel",
+    "日文維基百科：マーテル (ミサイル)",
+    "俄文維基百科：Martel (ракета)"
+   ]
+  }
+ },
+ "variants_note": "AS.37 為反輻射型，AJ.168 為電視導引型，阿瑪特（Armat）為法國後繼反輻射型。",
+ "combat_note": "作為反雷達武器在查德與兩伊戰爭使用過（後繼的阿瑪特型）。"
+}

@@ -1,0 +1,219 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "flamingo",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "FP-5 火烈鳥",
+  "en": "FP-5 Flamingo"
+ },
+ "year": 2025,
+ "maker": "火點公司（Fire Point）",
+ "countries": [
+  "UA"
+ ],
+ "branches": {
+  "UA": [
+   "army"
+  ]
+ },
+ "summary": "烏克蘭戰時新創公司做的大型巡弋飛彈：重達 1,150 公斤的彈頭、號稱 3,000 公里射程，用教練機的渦輪扇發動機當動力，便宜好量產。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 60 萬美元",
+   "src": "A"
+  },
+  "range": {
+   "value": 3000,
+   "src": "fr"
+  },
+  "length_m": {
+   "value": 12,
+   "text": "12–14",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1150,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.78,
+   "text": "最高 950 km/h",
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": 5000,
+   "text": "最高 5,000",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 14,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 6000,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FP-5 Flamingo",
+    "法文維基百科：FP-5 Flamingo",
+    "德文維基百科：Flamingo (Marschflugkörper)",
+    "日文維基百科：フラミンゴ (ミサイル)",
+    "韓文維基百科：FP-5 플라밍고",
+    "俄文維基百科：Фламинго (ракета)",
+    "中文維基百科：火烈鸟巡航导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FP-5 Flamingo",
+    "法文維基百科：FP-5 Flamingo",
+    "德文維基百科：Flamingo (Marschflugkörper)",
+    "日文維基百科：フラミンゴ (ミサイル)",
+    "韓文維基百科：FP-5 플라밍고",
+    "俄文維基百科：Фламинго (ракета)",
+    "中文維基百科：火烈鸟巡航导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FP-5 Flamingo",
+    "法文維基百科：FP-5 Flamingo",
+    "德文維基百科：Flamingo (Marschflugkörper)",
+    "日文維基百科：フラミンゴ (ミサイル)",
+    "韓文維基百科：FP-5 플라밍고",
+    "俄文維基百科：Фламинго (ракета)",
+    "中文維基百科：火烈鸟巡航导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "1,150",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "6,000",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從拖車斜軌發射，低空飛入俄羅斯縱深，打兵工廠、橋梁與油庫。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-08-30",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭陸軍第 19 飛彈旅",
+   "result": "據報首次實戰，攻擊克里米亞的聯邦安全局據點",
+   "src": "A"
+  },
+  {
+   "date": "2025-10-10",
+   "conflict": "俄烏戰爭",
+   "who": "俄軍防空部隊",
+   "result": "宣稱首次擊落兩枚",
+   "src": "A"
+  },
+  {
+   "date": "2026-11",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "參與摧毀刻赤海峽大橋公路橋段的攻擊",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：FP-5 Flamingo",
+   "url": "https://en.wikipedia.org/wiki/FP-5_Flamingo"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：FP-5 Flamingo",
+   "url": "https://fr.wikipedia.org/wiki/FP-5_Flamingo"
+  }
+ },
+ "aliases": [
+  "fp-5",
+  "flamingo",
+  "火鶴飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星＋慣性備援",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "AI-25TL 渦輪扇發動機",
+    "note": "固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "約 1,150 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拖車式斜軌發射架",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FP-5 Flamingo",
+    "法文維基百科：FP-5 Flamingo",
+    "德文維基百科：Flamingo (Marschflugkörper)",
+    "日文維基百科：フラミンゴ (ミサイル)",
+    "韓文維基百科：FP-5 플라밍고",
+    "俄文維基百科：Фламинго (ракета)",
+    "中文維基百科：火烈鸟巡航导弹"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FP-5 Flamingo",
+    "法文維基百科：FP-5 Flamingo",
+    "德文維基百科：Flamingo (Marschflugkörper)",
+    "日文維基百科：フラミンゴ (ミサイル)",
+    "韓文維基百科：FP-5 플라밍고",
+    "俄文維基百科：Фламинго (ракета)",
+    "中文維基百科：火烈鸟巡航导弹"
+   ]
+  }
+ },
+ "variants_note": "只有單一型號。"
+}

@@ -1,0 +1,250 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kh-35",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "Kh-35 天王星（SS-N-25）",
+  "en": "Kh-35 Uran (SS-N-25 Switchblade)"
+ },
+ "year": 2003,
+ "maker": "星辰設計局（戰術飛彈公司）",
+ "countries": [
+  "RU",
+  "IN",
+  "VN",
+  "DZ",
+  "AZ",
+  "IR",
+  "MM",
+  "EG",
+  "KP",
+  "VE",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "navy",
+   "air",
+   "coast"
+  ],
+  "IN": [
+   "navy",
+   "air"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "AZ": [
+   "coast"
+  ],
+  "IR": [
+   "air"
+  ],
+  "MM": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
+ "summary": "俄羅斯版的「魚叉」：次音速、掠海、射後不理，西方暱稱 Harpoonski。飛彈艇四聯裝發射箱、飛機、直升機與「舞會」岸防車都能用，烏克蘭海王星也是從它改良的。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 50 萬美元（2010 年）",
+   "src": "A"
+  },
+  "range": {
+   "value": 130,
+   "text": "130；改良型 300",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 610,
+   "text": "520（空射）；610（艦射、直升機）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.4,
+   "text": "3.85（空射）；4.40（艦射）",
+   "src": "fr"
+  },
+  "speed_mach": {
+   "value": 0.85,
+   "text": "0.80–0.85",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 42,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.33,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 145,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-35",
+    "法文維基百科：Kh-35",
+    "德文維基百科：SS-N-25 Switchblade",
+    "日文維基百科：Kh-35 (ミサイル)",
+    "韓文維基百科：Kh-35",
+    "俄文維基百科：Х-35",
+    "中文維基百科：Kh-35导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-35",
+    "法文維基百科：Kh-35",
+    "德文維基百科：SS-N-25 Switchblade",
+    "日文維基百科：Kh-35 (ミサイル)",
+    "韓文維基百科：Kh-35",
+    "俄文維基百科：Х-35",
+    "中文維基百科：Kh-35导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-35",
+    "法文維基百科：Kh-35",
+    "德文維基百科：SS-N-25 Switchblade",
+    "日文維基百科：Kh-35 (ミサイル)",
+    "韓文維基百科：Kh-35",
+    "俄文維基百科：Х-35",
+    "中文維基百科：Kh-35导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "130",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.85",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "145",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "貼著海面三到五公尺進入末段，小船就能齊射打大船。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kh-35",
+   "url": "https://en.wikipedia.org/wiki/Kh-35"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Kh-35",
+   "url": "https://fr.wikipedia.org/wiki/Kh-35"
+  }
+ },
+ "aliases": [
+  "ss-n-25",
+  "switchblade",
+  "uran",
+  "3m24",
+  "bal",
+  "ssc-6",
+  "x-35",
+  "harpoonski",
+  "kh-35u"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋ARGS-35E 主動雷達尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "R95TP-300 渦輪扇發動機",
+    "note": "艦射型加固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "145 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四聯裝傾斜發射箱",
+    "src": "A"
+   },
+   {
+    "name": "舞會岸防發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "su-24",
+    "src": "A"
+   },
+   {
+    "name": "MiG-29K",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-35",
+    "法文維基百科：Kh-35",
+    "德文維基百科：SS-N-25 Switchblade",
+    "日文維基百科：Kh-35 (ミサイル)",
+    "韓文維基百科：Kh-35",
+    "俄文維基百科：Х-35",
+    "中文維基百科：Kh-35导弹"
+   ]
+  }
+ },
+ "variants_note": "3M24 艦射型；Kh-35 空射型；Kh-35U 增程型，射程約 300 km；舞會（Bal）為岸防系統。",
+ "combat_note": "俄烏戰爭中俄軍以岸防型攻擊陸上目標，對艦戰果沒有可靠紀錄。"
+}

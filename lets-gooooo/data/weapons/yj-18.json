@@ -1,0 +1,217 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yj-18",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "鷹擊-18",
+  "en": "YJ-18"
+ },
+ "year": 2015,
+ "maker": "中國航天科工集團",
+ "countries": [
+  "CN",
+  "PK"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
+ "summary": "中國主力艦艇與潛艦的反艦飛彈，被視為俄國 3M-54 的翻版：平時 0.8 馬赫省油巡航，最後 40 公里甩掉外殼衝到 3 馬赫。裝在 052D、055 與 093 潛艦。",
+ "specs": {
+  "range": {
+   "value": 540,
+   "text": "220–540（各方估計）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "text": "巡航 0.8；末段 2.5–3.0",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 300,
+   "text": "140–300",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段可由資料鏈更新",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1579,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.2,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-18",
+    "法文維基百科：YJ-18",
+    "日文維基百科：YJ-18 (ミサイル)",
+    "韓文維基百科：YJ-18",
+    "俄文維基百科：YJ-18",
+    "中文維基百科：鹰击18反舰导弹"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-18",
+    "法文維基百科：YJ-18",
+    "日文維基百科：YJ-18 (ミサイル)",
+    "韓文維基百科：YJ-18",
+    "俄文維基百科：YJ-18",
+    "中文維基百科：鹰击18反舰导弹"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-18",
+    "法文維基百科：YJ-18",
+    "日文維基百科：YJ-18 (ミサイル)",
+    "韓文維基百科：YJ-18",
+    "俄文維基百科：YJ-18",
+    "中文維基百科：鹰击18反舰导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-18",
+    "法文維基百科：YJ-18",
+    "日文維基百科：YJ-18 (ミサイル)",
+    "韓文維基百科：YJ-18",
+    "俄文維基百科：YJ-18",
+    "中文維基百科：鹰击18反舰导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-18",
+    "法文維基百科：YJ-18",
+    "日文維基百科：YJ-18 (ミサイル)",
+    "韓文維基百科：YJ-18",
+    "俄文維基百科：YJ-18",
+    "中文維基百科：鹰击18反舰导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "540",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "巡航時貼海面，進入目標防空圈前才加速，讓防空系統只剩十幾秒。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：YJ-18",
+   "url": "https://en.wikipedia.org/wiki/YJ-18"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：YJ-18",
+   "url": "https://fr.wikipedia.org/wiki/YJ-18"
+  }
+ },
+ "aliases": [
+  "yj-18a",
+  "ch-ss-nx-13",
+  "鹰击18"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "北斗輔助慣性＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪發動機巡航",
+    "note": "末段另有固體火箭衝刺級",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載垂直發射系統",
+    "src": "A"
+   },
+   {
+    "name": "潛艦魚雷管或垂直管",
+    "src": "A"
+   },
+   {
+    "name": "貨櫃發射箱",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "052D 型驅逐艦",
+    "src": "A"
+   },
+   {
+    "name": "055 型驅逐艦",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-18",
+    "法文維基百科：YJ-18",
+    "日文維基百科：YJ-18 (ミサイル)",
+    "韓文維基百科：YJ-18",
+    "俄文維基百科：YJ-18",
+    "中文維基百科：鹰击18反舰导弹"
+   ]
+  }
+ },
+ "variants_note": "反艦型外，另有全程次音速的對陸攻擊型。",
+ "combat_note": "沒有實戰使用。"
+}

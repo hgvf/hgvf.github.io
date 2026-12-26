@@ -1,0 +1,201 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "p-700",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "P-700 花崗岩（SS-N-19）",
+  "en": "P-700 Granit (SS-N-19 Shipwreck)"
+ },
+ "year": 1983,
+ "maker": "切洛梅設計局",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯打航母用的重型超音速飛彈，單枚 7 噸。奧斯卡級潛艦帶 24 枚、基洛夫級帶 20 枚，齊射時彼此分工找目標。庫斯克號沉沒時艦上就有 24 枚。",
+ "specs": {
+  "range": {
+   "value": 550,
+   "text": "約 550（300 浬）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "text": "1.6（低空）；2.5 以上（高空）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "齊射彈之間互傳目標資料",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 7000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 85,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 750,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.1,
+   "src": "zh"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-700 Granit",
+    "中文維基百科：P-700花岗石导弹",
+    "德文維基百科：SS-N-19 Shipwreck",
+    "法文維基百科：P-700 Granit",
+    "日文維基百科：P-700 (ミサイル)",
+    "韓文維基百科：P-700 그라닛",
+    "俄文維基百科：П-700 «Гранит»"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-700 Granit",
+    "中文維基百科：P-700花岗石导弹",
+    "德文維基百科：SS-N-19 Shipwreck",
+    "法文維基百科：P-700 Granit",
+    "日文維基百科：P-700 (ミサイル)",
+    "韓文維基百科：P-700 그라닛",
+    "俄文維基百科：П-700 «Гранит»"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-700 Granit",
+    "中文維基百科：P-700花岗石导弹",
+    "德文維基百科：SS-N-19 Shipwreck",
+    "法文維基百科：P-700 Granit",
+    "日文維基百科：P-700 (ミサイル)",
+    "韓文維基百科：P-700 그라닛",
+    "俄文維基百科：П-700 «Гранит»"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "550",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "750",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "一枚爬高搜索並分配目標，其餘低飛；目標資料原本由傳說衛星系統提供。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：P-700 Granit",
+   "url": "https://en.wikipedia.org/wiki/P-700_Granit"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：P-700花岗石导弹",
+   "url": "https://zh.wikipedia.org/wiki/P-700花岗石导弹"
+  }
+ },
+ "aliases": [
+  "ss-n-19",
+  "shipwreck",
+  "granit",
+  "3m45"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋主動雷達尋標",
+    "note": "可追干擾源",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "推測另有衝壓",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆或核彈頭",
+    "note": "約 750 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "潛艦與艦上傾斜發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "基洛夫級巡洋艦",
+    "src": "A"
+   },
+   {
+    "name": "庫茲涅佐夫號航艦",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-700 Granit",
+    "中文維基百科：P-700花岗石导弹",
+    "德文維基百科：SS-N-19 Shipwreck",
+    "法文維基百科：P-700 Granit",
+    "日文維基百科：P-700 (ミサイル)",
+    "韓文維基百科：P-700 그라닛",
+    "俄文維基百科：П-700 «Гранит»"
+   ]
+  }
+ },
+ "variants_note": "潛射與艦射共用；水面艦發射前要先在筒內灌水。",
+ "combat_note": "沒有對艦實戰紀錄；俄軍近年曾用於對陸攻擊演練。"
+}

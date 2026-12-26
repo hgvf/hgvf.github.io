@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "asm-2",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "93 式空對艦誘導彈（ASM-2）",
+  "en": "Type 93 air-to-ship missile (ASM-2)"
+ },
+ "year": 1995,
+ "maker": "三菱重工",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "air"
+  ]
+ },
+ "summary": "把 80 式換成渦輪發動機與影像紅外線尋標頭，射程拉到 170 公里，還能指定打船艦的哪個部位。F-2 可以一次掛四枚。",
+ "specs": {
+  "weight_kg": {
+   "value": 530,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "src": "A"
+  },
+  "range": {
+   "value": 170,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 100,
+   "src": "zh"
+  },
+  "speed_mach": {
+   "value": 0.93,
+   "src": "zh"
+  },
+  "datalink": {
+   "na": "發射後不用再傳資料"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "170",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.93",
+   "馬赫",
+   "zh"
+  ],
+  [
+   "彈頭",
+   "100",
+   "公斤",
+   "zh"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "不發射雷達波，對方不易察覺；依熱影像辨識艦艇特徵。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 93 air-to-ship missile",
+   "url": "https://en.wikipedia.org/wiki/Type_93_air-to-ship_missile"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：93式反艦飛彈",
+   "url": "https://zh.wikipedia.org/wiki/93式反艦飛彈"
+  }
+ },
+ "aliases": [
+  "type 93",
+  "93式",
+  "asm-2b"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋影像紅外線尋標頭",
+    "note": "ASM-2B 加衛星定位",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F-2",
+    "note": "最多 4 枚",
+    "src": "A"
+   },
+   {
+    "id": "f-4c",
+    "note": "F-4EJ 改",
+    "src": "A"
+   }
+  ],
+  "warhead": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 air-to-ship missile",
+    "中文維基百科：93式反艦飛彈",
+    "德文維基百科：Typ 93 ASM",
+    "日文維基百科：93式空対艦誘導弾",
+    "韓文維基百科：93식 공대함 미사일"
+   ]
+  }
+ },
+ "variants_note": "ASM-2 為原型，ASM-2B 加裝衛星定位、可打陸上目標。",
+ "combat_note": "沒有實戰使用。"
+}

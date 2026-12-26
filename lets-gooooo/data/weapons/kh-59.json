@@ -1,0 +1,271 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kh-59",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "Kh-59 牛虻（AS-13／AS-18）",
+  "en": "Kh-59 Ovod (AS-13 Kingbolt / AS-18 Kazoo)"
+ },
+ "year": 1980,
+ "maker": "彩虹設計局",
+ "countries": [
+  "SU",
+  "RU",
+  "CN",
+  "IN",
+  "DZ",
+  "VE",
+  "ID",
+  "MY",
+  "SY",
+  "VN"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ],
+  "SY": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ]
+ },
+ "summary": "戰術飛機用的中程巡弋飛彈，機組看電視畫面遙控末段。M 型在機腹掛一具渦輪發動機，射程破百公里；Kh-69 是可進彈艙的匿蹤型。",
+ "specs": {
+  "range": {
+   "value": 285,
+   "text": "115（ME 外銷）；200（M）；285–290（MK／MK2）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 930,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.7,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 38,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.88,
+   "text": "0.72–0.88",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 320,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "電視影像資料鏈（APK-9 莢艙）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-59",
+    "法文維基百科：Kh-59",
+    "德文維基百科：Ch-59",
+    "日文維基百科：Kh-59 (ミサイル)",
+    "韓文維基百科：Kh-59",
+    "俄文維基百科：Х-59",
+    "中文維基百科：Kh-59"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-59",
+    "法文維基百科：Kh-59",
+    "德文維基百科：Ch-59",
+    "日文維基百科：Kh-59 (ミサイル)",
+    "韓文維基百科：Kh-59",
+    "俄文維基百科：Х-59",
+    "中文維基百科：Kh-59"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-59",
+    "法文維基百科：Kh-59",
+    "德文維基百科：Ch-59",
+    "日文維基百科：Kh-59 (ミサイル)",
+    "韓文維基百科：Kh-59",
+    "俄文維基百科：Х-59",
+    "中文維基百科：Kh-59"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-59",
+    "法文維基百科：Kh-59",
+    "德文維基百科：Ch-59",
+    "日文維基百科：Kh-59 (ミサイル)",
+    "韓文維基百科：Kh-59",
+    "俄文維基百科：Х-59",
+    "中文維基百科：Kh-59"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "285",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "320",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "930",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "後座武器官看著飛彈傳回的畫面，在最後幾十秒挑選命中點。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kh-59",
+   "url": "https://en.wikipedia.org/wiki/Kh-59"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Kh-59",
+   "url": "https://fr.wikipedia.org/wiki/Kh-59"
+  }
+ },
+ "aliases": [
+  "as-13",
+  "kingbolt",
+  "as-18",
+  "kazoo",
+  "kh-59m",
+  "kh-59me",
+  "kh-59mk2",
+  "kh-69",
+  "x-59"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋電視影像遙控",
+    "note": "Kh-59／59M",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標",
+    "note": "Kh-59MK",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段固體火箭",
+    "note": "Kh-59",
+    "src": "A"
+   },
+   {
+    "name": "固體助推＋R95TP-300 渦輪發動機",
+    "note": "Kh-59M",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "集束或錐形裝藥破片彈頭",
+    "note": "約 320 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "su-24",
+    "src": "A"
+   },
+   {
+    "name": "Su-34",
+    "src": "A"
+   },
+   {
+    "name": "Su-35",
+    "src": "A"
+   },
+   {
+    "name": "Su-57",
+    "note": "Kh-59MK2／Kh-69",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-59",
+    "法文維基百科：Kh-59",
+    "德文維基百科：Ch-59",
+    "日文維基百科：Kh-59 (ミサイル)",
+    "韓文維基百科：Kh-59",
+    "俄文維基百科：Х-59",
+    "中文維基百科：Kh-59"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-59",
+    "法文維基百科：Kh-59",
+    "德文維基百科：Ch-59",
+    "日文維基百科：Kh-59 (ミサイル)",
+    "韓文維基百科：Kh-59",
+    "俄文維基百科：Х-59",
+    "中文維基百科：Kh-59"
+   ]
+  }
+ },
+ "variants_note": "Kh-59 火箭動力；59M／ME 渦輪動力；59MK 反艦；59MK2 與 Kh-69 為匿蹤對地型。",
+ "combat_note": "車臣與俄烏戰爭中用來打橋梁、機場與電廠；2024 年烏克蘭特里皮利亞電廠即遭 Kh-69 摧毀。"
+}

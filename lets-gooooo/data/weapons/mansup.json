@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mansup",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "MANSUP",
+  "en": "MANSUP"
+ },
+ "year": null,
+ "maker": "SIATT、EDGE 集團",
+ "countries": [
+  "BR",
+  "AE"
+ ],
+ "branches": {
+  "BR": [
+   "navy",
+   "marines"
+  ],
+  "AE": [
+   "navy"
+  ]
+ },
+ "summary": "巴西為取代飛魚 MM40 自製的反艦飛彈，性能目標比照飛魚 Block 2；與阿聯合作後又發展 200 公里的增程型，將裝在塔曼達雷級巡防艦。",
+ "specs": {
+  "range": {
+   "value": 70,
+   "text": "70；增程型 200",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.71,
+   "text": "約 870 km/h；增程型 950 km/h",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.7,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 33,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 150,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "70",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.71",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "150",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "直接沿用飛魚的發射箱與艦上介面。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MANSUP (missile family)",
+   "url": "https://en.wikipedia.org/wiki/MANSUP_(missile_family)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：MANSUP (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/MANSUP_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "man-sup",
+  "mansup-er",
+  "曼蘇普"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "note": "基本型",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "150 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "塔曼達雷級巡防艦",
+    "src": "A"
+   },
+   {
+    "name": "阿布達比級護衛艦",
+    "src": "A"
+   },
+   {
+    "name": "Astros II 發射車",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MANSUP (missile family)",
+    "日文維基百科：MANSUP (ミサイル)"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2018 年首次試射，仍在試驗與驗收階段",
+  "src": "A"
+ },
+ "variants_note": "MANSUP 基本型 70 km；MANSUP-ER 增程型 200 km。",
+ "combat_note": "沒有實戰使用。"
+}

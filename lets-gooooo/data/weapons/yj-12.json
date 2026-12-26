@@ -1,0 +1,220 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yj-12",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "鷹擊-12",
+  "en": "YJ-12"
+ },
+ "year": 2011,
+ "maker": "中國航天科工集團",
+ "countries": [
+  "CN",
+  "PK",
+  "DZ"
+ ],
+ "branches": {
+  "CN": [
+   "navy",
+   "air"
+  ],
+  "PK": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ]
+ },
+ "summary": "中國的超音速反艦飛彈，外形像加長的 Kh-31，四個進氣口。轟-6、驅逐艦與岸防車都能用，外銷型 CM-302 賣給巴基斯坦與阿爾及利亞。",
+ "specs": {
+  "range": {
+   "value": 480,
+   "text": "約 460–500（250–270 浬）；外銷 280",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "text": "2.5–4",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "text": "205–500（各方估計）；外銷型 250",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段由資料鏈更新目標",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7,
+   "src": "zh"
+  },
+  "diameter_cm": {
+   "value": 60,
+   "src": "zh"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-12",
+    "中文維基百科：鹰击12反舰导弹",
+    "法文維基百科：YJ-12",
+    "日文維基百科：YJ-12 (ミサイル)",
+    "韓文維基百科：YJ-12",
+    "俄文維基百科：YJ-12"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-12",
+    "中文維基百科：鹰击12反舰导弹",
+    "法文維基百科：YJ-12",
+    "日文維基百科：YJ-12 (ミサイル)",
+    "韓文維基百科：YJ-12",
+    "俄文維基百科：YJ-12"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-12",
+    "中文維基百科：鹰击12反舰导弹",
+    "法文維基百科：YJ-12",
+    "日文維基百科：YJ-12 (ミサイル)",
+    "韓文維基百科：YJ-12",
+    "俄文維基百科：YJ-12"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-12",
+    "中文維基百科：鹰击12反舰导弹",
+    "法文維基百科：YJ-12",
+    "日文維基百科：YJ-12 (ミサイル)",
+    "韓文維基百科：YJ-12",
+    "俄文維基百科：YJ-12"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-12",
+    "中文維基百科：鹰击12反舰导弹",
+    "法文維基百科：YJ-12",
+    "日文維基百科：YJ-12 (ミサイル)",
+    "韓文維基百科：YJ-12",
+    "俄文維基百科：YJ-12"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "480",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "250",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "高空高速接近、末段貼海並做閃避動作，壓縮近迫武器的反應時間。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：YJ-12",
+   "url": "https://en.wikipedia.org/wiki/YJ-12"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：鹰击12反舰导弹",
+   "url": "https://zh.wikipedia.org/wiki/鹰击12反舰导弹"
+  }
+ },
+ "aliases": [
+  "yj-12a",
+  "yj-12b",
+  "yj-12e",
+  "cm-302",
+  "鹰击12"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "北斗衛星＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "整合式固體火箭／衝壓發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載發射箱",
+    "src": "A"
+   },
+   {
+    "name": "岸防發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "轟-6 轟炸機",
+    "src": "A"
+   },
+   {
+    "name": "054A/P 型巡防艦",
+    "note": "巴基斯坦，CM-302",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-12",
+    "中文維基百科：鹰击12反舰导弹",
+    "法文維基百科：YJ-12",
+    "日文維基百科：YJ-12 (ミサイル)",
+    "韓文維基百科：YJ-12",
+    "俄文維基百科：YJ-12"
+   ]
+  }
+ },
+ "variants_note": "空射型、艦射型 12A、岸防型 12B，外銷型 CM-302／YJ-12E。",
+ "combat_note": "沒有實戰使用。"
+}

@@ -1,0 +1,229 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "slam-er",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-84H/K SLAM-ER",
+  "en": "AGM-84H/K SLAM-ER"
+ },
+ "year": 2000,
+ "maker": "波音",
+ "countries": [
+  "US",
+  "AU",
+  "KR",
+  "SA",
+  "TR",
+  "TW",
+  "QA",
+  "AE"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "AU": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ]
+ },
+ "summary": "把魚叉反艦飛彈改成打陸地：加長彈身、換紅外線尋標頭、裝上大彈翼。飛行員看得到飛彈傳回的影像，可在途中改打別的目標。臺灣向美國採購 135 枚。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 50–303 萬美元（2020 年，依批次）",
+   "src": "A"
+  },
+  "range": {
+   "value": 270,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.7,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "影像資料鏈，發射後可改目標",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 674.5,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.37,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 34.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 360,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-84H/K SLAM-ER",
+    "日文維基百科：AGM-84H/K SLAM-ER",
+    "韓文維基百科：AGM-84H/K SLAM-ER",
+    "中文維基百科：AGM-84H/K增程型防區外陸攻飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-84H/K SLAM-ER",
+    "日文維基百科：AGM-84H/K SLAM-ER",
+    "韓文維基百科：AGM-84H/K SLAM-ER",
+    "中文維基百科：AGM-84H/K增程型防區外陸攻飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-84H/K SLAM-ER",
+    "日文維基百科：AGM-84H/K SLAM-ER",
+    "韓文維基百科：AGM-84H/K SLAM-ER",
+    "中文維基百科：AGM-84H/K增程型防區外陸攻飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "270",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "360",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "674.5",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AGM-84H",
+   "year": 2000,
+   "note": "首款",
+   "src": "A"
+  },
+  {
+   "name": "AGM-84K",
+   "year": 2002,
+   "note": "改良型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "由發射機或另一架飛機用資料鏈莢艙看畫面操控末段。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2003",
+   "conflict": "伊拉克戰爭",
+   "who": "美國海軍",
+   "result": "共發射 3 枚",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-84H/K SLAM-ER",
+   "url": "https://en.wikipedia.org/wiki/AGM-84H/K_SLAM-ER"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AGM-84H/K SLAM-ER",
+   "url": "https://ja.wikipedia.org/wiki/AGM-84H/K_SLAM-ER"
+  }
+ },
+ "aliases": [
+  "agm-84h",
+  "agm-84k",
+  "agm-84e",
+  "slam",
+  "增程型距外陸攻飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星定位＋末段紅外線影像",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "J402-CA-400 渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-40/B 穿透破片彈頭",
+    "note": "360 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-16c",
+    "note": "臺灣",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-84H/K SLAM-ER",
+    "日文維基百科：AGM-84H/K SLAM-ER",
+    "韓文維基百科：AGM-84H/K SLAM-ER",
+    "中文維基百科：AGM-84H/K增程型防區外陸攻飛彈"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-84H/K SLAM-ER",
+    "日文維基百科：AGM-84H/K SLAM-ER",
+    "韓文維基百科：AGM-84H/K SLAM-ER",
+    "中文維基百科：AGM-84H/K增程型防區外陸攻飛彈"
+   ]
+  }
+ }
+}

@@ -1,0 +1,226 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kh-101",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "Kh-101／Kh-102（AS-23 科迪亞克）",
+  "en": "Kh-101 / Kh-102 (AS-23 Kodiak)"
+ },
+ "year": 2012,
+ "maker": "彩虹設計局",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "俄羅斯現役主力空射巡弋飛彈，外形壓平以降低雷達反射，射程 3,500 公里。Kh-102 是核彈頭型。俄軍對烏克蘭城市與電網的大規模空襲多半由它擔綱。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 200–240 萬美元（2025 年）",
+   "src": "A"
+  },
+  "range": {
+   "value": 3500,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.78,
+   "text": "0.60–0.78",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 400,
+   "text": "約 400–450；2024 年起出現約 800 的雙彈頭型",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.45,
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 2400,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3,500",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "400",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "2,400",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "繞遠路、多次轉向，並與無人機、彈道飛彈混編，消耗防空飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2015-11-17",
+   "conflict": "敘利亞內戰",
+   "who": "俄羅斯空軍 Tu-160",
+   "result": "首次實戰",
+   "src": "A"
+  },
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯空軍",
+   "result": "長期攻擊城市與能源設施；美方稱開戰初期故障率偏高",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kh-101",
+   "url": "https://en.wikipedia.org/wiki/Kh-101"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Kh-101",
+   "url": "https://fr.wikipedia.org/wiki/Kh-101"
+  }
+ },
+ "aliases": [
+  "as-23",
+  "kodiak",
+  "kh-102",
+  "x-101"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋地形圖／都卜勒修正＋衛星＋光學影像",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "TRDD-50A 渦輪扇發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片或集束彈頭",
+    "note": "Kh-101",
+    "src": "A"
+   },
+   {
+    "name": "熱核彈頭",
+    "note": "Kh-102",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "Tu-160",
+    "note": "彈艙 12 枚",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kh-101",
+    "法文維基百科：Kh-101",
+    "德文維基百科：Ch-101",
+    "日文維基百科：Kh-101 (ミサイル)",
+    "俄文維基百科：Х-101",
+    "中文維基百科：Kh-101"
+   ]
+  }
+ },
+ "variants_note": "Kh-101 傳統彈頭、Kh-102 核彈頭；近年型加裝誘餌施放器與第二顆彈頭。"
+}

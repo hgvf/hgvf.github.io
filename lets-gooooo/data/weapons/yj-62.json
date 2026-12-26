@@ -1,0 +1,222 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yj-62",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "鷹擊-62",
+  "en": "YJ-62 (C-602)"
+ },
+ "year": null,
+ "maker": "中國航天科工集團第三研究院",
+ "countries": [
+  "CN",
+  "PK"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "PK": [
+   "navy",
+   "coast"
+  ]
+ },
+ "summary": "052C 驅逐艦的主力反艦飛彈，體型大、射程長但速度慢，外形像縮小的戰斧。巴基斯坦買去當岸防飛彈，也能打陸上目標。",
+ "specs": {
+  "range": {
+   "value": 400,
+   "text": "400（YJ-62）；280（C-602）；290（CM-602G）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.8,
+   "text": "0.6–0.8",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1350,
+   "text": "1,350（含助推器）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7,
+   "text": "7.0（含助推器）；6.1",
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-62",
+    "法文維基百科：C-602",
+    "德文維基百科：YJ-62",
+    "日文維基百科：YJ-62 (ミサイル)",
+    "韓文維基百科：C-602",
+    "俄文維基百科：YJ-62",
+    "中文維基百科：鹰击62反舰导弹"
+   ]
+  },
+  "warhead_kg": {
+   "value": 300,
+   "text": "210（YJ-62）；300（C-602）；480（CM-602G）",
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.9,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-62",
+    "法文維基百科：C-602",
+    "德文維基百科：YJ-62",
+    "日文維基百科：YJ-62 (ミサイル)",
+    "韓文維基百科：C-602",
+    "俄文維基百科：YJ-62",
+    "中文維基百科：鹰击62反舰导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-62",
+    "法文維基百科：C-602",
+    "德文維基百科：YJ-62",
+    "日文維基百科：YJ-62 (ミサイル)",
+    "韓文維基百科：C-602",
+    "俄文維基百科：YJ-62",
+    "中文維基百科：鹰击62反舰导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-62",
+    "法文維基百科：C-602",
+    "德文維基百科：YJ-62",
+    "日文維基百科：YJ-62 (ミサイル)",
+    "韓文維基百科：C-602",
+    "俄文維基百科：YJ-62",
+    "中文維基百科：鹰击62反舰导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-62",
+    "法文維基百科：C-602",
+    "德文維基百科：YJ-62",
+    "日文維基百科：YJ-62 (ミサイル)",
+    "韓文維基百科：C-602",
+    "俄文維基百科：YJ-62",
+    "中文維基百科：鹰击62反舰导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "400",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.8",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "次音速低空長程飛行，靠多枚齊射突破防空。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：YJ-62",
+   "url": "https://en.wikipedia.org/wiki/YJ-62"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：C-602",
+   "url": "https://fr.wikipedia.org/wiki/C-602"
+  }
+ },
+ "aliases": [
+  "c-602",
+  "cm-602g",
+  "yj-62a",
+  "鹰击62"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性／衛星定位＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載圓筒發射箱",
+    "src": "A"
+   },
+   {
+    "name": "岸防發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "052C 型驅逐艦",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：YJ-62",
+    "法文維基百科：C-602",
+    "德文維基百科：YJ-62",
+    "日文維基百科：YJ-62 (ミサイル)",
+    "韓文維基百科：C-602",
+    "俄文維基百科：YJ-62",
+    "中文維基百科：鹰击62反舰导弹"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2005 年以前服役",
+  "src": "A"
+ },
+ "variants_note": "YJ-62 為自用型，C-602 為外銷反艦型，CM-602G 為外銷對陸型。",
+ "combat_note": "沒有實戰使用。"
+}

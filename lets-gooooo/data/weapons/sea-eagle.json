@@ -1,0 +1,214 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-eagle",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "海鷹",
+  "en": "Sea Eagle"
+ },
+ "year": 1985,
+ "maker": "英國航太動力",
+ "countries": [
+  "GB",
+  "IN",
+  "SA",
+  "CL"
+ ],
+ "branches": {
+  "GB": [
+   "air",
+   "navy"
+  ],
+  "IN": [
+   "navy",
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ]
+ },
+ "summary": "英國由瑪特爾發展來的反艦飛彈，換上渦輪發動機後射程加到 110 公里，射後不理。裝在海盜式、龍捲風與海獵鷹上，英國用到 2000 年；印度海王直升機也用。",
+ "specs": {
+  "range": {
+   "value": 110,
+   "text": "110 以上",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.85,
+   "text": "高次音速",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 580,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.14,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 230,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Eagle (missile)",
+    "法文維基百科：Sea Eagle",
+    "德文維基百科：Sea Eagle",
+    "日文維基百科：シーイーグル (ミサイル)",
+    "俄文維基百科：Sea Eagle"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Eagle (missile)",
+    "法文維基百科：Sea Eagle",
+    "德文維基百科：Sea Eagle",
+    "日文維基百科：シーイーグル (ミサイル)",
+    "俄文維基百科：Sea Eagle"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Eagle (missile)",
+    "法文維基百科：Sea Eagle",
+    "德文維基百科：Sea Eagle",
+    "日文維基百科：シーイーグル (ミサイル)",
+    "俄文維基百科：Sea Eagle"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Eagle (missile)",
+    "法文維基百科：Sea Eagle",
+    "德文維基百科：Sea Eagle",
+    "日文維基百科：シーイーグル (ミサイル)",
+    "俄文維基百科：Sea Eagle"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "110",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.85",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "230",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "發射前輸入目標位置，貼海飛行，接近時跳高開雷達確認目標再俯衝。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sea Eagle (missile)",
+   "url": "https://en.wikipedia.org/wiki/Sea_Eagle_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Sea Eagle",
+   "url": "https://fr.wikipedia.org/wiki/Sea_Eagle"
+  }
+ },
+ "aliases": [
+  "sea eagle",
+  "海鷹飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲高爆彈頭",
+    "note": "230 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "海盜式攻擊機",
+    "src": "A"
+   },
+   {
+    "name": "龍捲風 GR1B",
+    "src": "A"
+   },
+   {
+    "id": "sh-3",
+    "note": "印度海軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Eagle (missile)",
+    "法文維基百科：Sea Eagle",
+    "德文維基百科：Sea Eagle",
+    "日文維基百科：シーイーグル (ミサイル)",
+    "俄文維基百科：Sea Eagle"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Eagle (missile)",
+    "法文維基百科：Sea Eagle",
+    "德文維基百科：Sea Eagle",
+    "日文維基百科：シーイーグル (ミサイル)",
+    "俄文維基百科：Sea Eagle"
+   ]
+  }
+ },
+ "variants_note": "量產只有空射型；艦射型 Sea Eagle SL 做過試驗沒有採用。",
+ "combat_note": "沒有查到實戰戰果。"
+}

@@ -1,0 +1,230 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "brimstone",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "硫磺石",
+  "en": "Brimstone"
+ },
+ "year": 2005,
+ "maker": "MBDA",
+ "countries": [
+  "GB",
+  "SA",
+  "DE",
+  "UA",
+  "QA"
+ ],
+ "branches": {
+  "GB": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "UA": [
+   "army"
+  ],
+  "QA": [
+   "air"
+  ]
+ },
+ "summary": "英國由地獄火外形發展的反裝甲飛彈，毫米波雷達讓它自己分辨坦克與民車。雙模型再加雷射，打移動中的皮卡都很準，附帶傷害小。",
+ "specs": {
+  "unit_cost": {
+   "value": "10.5 萬英鎊（不含研發）",
+   "src": "A"
+  },
+  "range": {
+   "value": 60,
+   "text": "20（1 型，定翼機）；60（2 型，定翼機）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.3,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 50,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 18,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 6.3,
+   "src": "A"
+  },
+  "datalink": {
+   "na": "發射後不用再傳資料"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brimstone (missile)",
+    "法文維基百科：Brimstone (missile)",
+    "德文維基百科：Brimstone (Panzerabwehrlenkwaffe)",
+    "日文維基百科：ブリムストーン (ミサイル)",
+    "韓文維基百科：브림스톤 (미사일)",
+    "俄文維基百科：Brimstone"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brimstone (missile)",
+    "法文維基百科：Brimstone (missile)",
+    "德文維基百科：Brimstone (Panzerabwehrlenkwaffe)",
+    "日文維基百科：ブリムストーン (ミサイル)",
+    "韓文維基百科：브림스톤 (미사일)",
+    "俄文維基百科：Brimstone"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brimstone (missile)",
+    "法文維基百科：Brimstone (missile)",
+    "德文維基百科：Brimstone (Panzerabwehrlenkwaffe)",
+    "日文維基百科：ブリムストーン (ミサイル)",
+    "韓文維基百科：브림스톤 (미사일)",
+    "俄文維基百科：Brimstone"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "60",
+   "km",
+   "fr"
+  ],
+  [
+   "彈頭",
+   "6.3",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "50",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "一次齊射多枚，飛彈彼此錯開時間各找各的目標，適合打裝甲縱隊。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2011",
+   "conflict": "利比亞內戰（艾拉米行動）",
+   "who": "英國空軍龍捲風 GR4",
+   "result": "多次摧毀市區內的坦克與車輛",
+   "src": "A"
+  },
+  {
+   "date": "2022-05-17",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭地面發射車",
+   "result": "據稱擊毀兩輛俄軍車輛",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Brimstone (missile)",
+   "url": "https://en.wikipedia.org/wiki/Brimstone_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Brimstone (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Brimstone_(missile)"
+  }
+ },
+ "aliases": [
+  "brimstone 2",
+  "brimstone 3",
+  "dual mode brimstone",
+  "硫磺石飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "毫米波主動雷達",
+    "note": "單模型",
+    "src": "A"
+   },
+   {
+    "name": "毫米波雷達＋半主動雷射",
+    "note": "雙模型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "兩段式錐形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "龍捲風 GR4",
+    "src": "A"
+   },
+   {
+    "id": "mq-9",
+    "note": "保護者無人機，整合中",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brimstone (missile)",
+    "法文維基百科：Brimstone (missile)",
+    "德文維基百科：Brimstone (Panzerabwehrlenkwaffe)",
+    "日文維基百科：ブリムストーン (ミサイル)",
+    "韓文維基百科：브림스톤 (미사일)",
+    "俄文維基百科：Brimstone"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Brimstone (missile)",
+    "法文維基百科：Brimstone (missile)",
+    "德文維基百科：Brimstone (Panzerabwehrlenkwaffe)",
+    "日文維基百科：ブリムストーン (ミサイル)",
+    "韓文維基百科：브림스톤 (미사일)",
+    "俄文維基百科：Brimstone"
+   ]
+  }
+ },
+ "variants_note": "單模型、雙模型、Brimstone 2（增程）、Brimstone 3；另有對小艇用的海矛型。"
+}

@@ -1,0 +1,202 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "apache-missile",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "阿帕契反跑道飛彈",
+  "en": "APACHE"
+ },
+ "year": null,
+ "maker": "MBDA",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "air"
+  ]
+ },
+ "summary": "法國的反跑道巡弋飛彈：低空飛越機場，沿跑道撒下 10 枚 Kriss 穿透子彈把水泥掀開。暴風影／SCALP 就是用它的彈體改造的。",
+ "specs": {
+  "speed_mach": {
+   "value": 0.82,
+   "text": "約 1,000 km/h",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "text": "10 枚各約 50",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.1,
+   "src": "fr"
+  },
+  "range": {
+   "value": 140,
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "140",
+   "km",
+   "fr"
+  ],
+  [
+   "彈頭",
+   "500",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "戰機在防空圈外發射，讓敵人機場當天就飛不起來。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Apache (missile)",
+   "url": "https://en.wikipedia.org/wiki/Apache_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Apache (arme)",
+   "url": "https://fr.wikipedia.org/wiki/Apache_(arme)"
+  }
+ },
+ "aliases": [
+  "scalp",
+  "apache-ap",
+  "阿帕奇巡弋飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "衛星＋慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "10 枚 Kriss 反跑道子彈藥",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mirage-2000",
+    "src": "A"
+   },
+   {
+    "id": "rafale",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Apache (missile)",
+    "法文維基百科：Apache (arme)",
+    "德文維基百科：Apache (Lenkwaffe)",
+    "中文維基百科：阿帕契飛彈"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2000 年代初服役",
+  "src": "A"
+ },
+ "variants_note": "只有反跑道型量產；由它衍生出 SCALP-EG／暴風影。",
+ "combat_note": "沒有查到實戰使用。"
+}

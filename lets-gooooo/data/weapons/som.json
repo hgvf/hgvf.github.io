@@ -1,0 +1,233 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "som",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "SOM",
+  "en": "SOM"
+ },
+ "year": 2017,
+ "maker": "洛克桑、土耳其科研會國防研究院",
+ "countries": [
+  "TR",
+  "AZ"
+ ],
+ "branches": {
+  "TR": [
+   "air"
+  ],
+  "AZ": [
+   "air"
+  ]
+ },
+ "summary": "土耳其自製的匿蹤空射巡弋飛彈，掛在 F-16 上。原本要做能塞進 F-35 彈艙的 J 型，土耳其被踢出 F-35 計畫後改配自製戰機與無人機。",
+ "specs": {
+  "range": {
+   "value": 275,
+   "text": "250 以上（A、B1、B2）；275（J）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.657,
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 620,
+   "text": "620（A、B1）；660（B2）；500（J）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.94,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 230,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "275",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "230",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "620",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "低空飛行並用影像比對修正，可在途中改換目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SOM (missile)",
+   "url": "https://en.wikipedia.org/wiki/SOM_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：SOM (missile)",
+   "url": "https://fr.wikipedia.org/wiki/SOM_(missile)"
+  }
+ },
+ "aliases": [
+  "som-a",
+  "som-b1",
+  "som-b2",
+  "som-j",
+  "stand-off missile"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星＋地形與影像比對＋紅外線影像",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "KTJ-3200 渦輪噴射發動機",
+    "note": "早期型用 TRI-40",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "A、B1",
+    "src": "A"
+   },
+   {
+    "name": "兩段式穿透彈頭",
+    "note": "B2",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "f-4c",
+    "src": "A"
+   },
+   {
+    "name": "赤蘋果無人戰機",
+    "note": "SOM-J",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOM (missile)",
+    "法文維基百科：SOM (missile)",
+    "德文維基百科：SOM (Marschflugkörper)",
+    "日文維基百科：SOM (ミサイル)",
+    "韓文維基百科：SOM (미사일)",
+    "俄文維基百科：SOM (ракета)"
+   ]
+  }
+ },
+ "variants_note": "A 對地、B1 對地改良、B2 穿透、J 小型反艦／內掛型。",
+ "combat_note": "沒有實戰使用；2026 年 3 月 SOM-J 完成實彈命中測試。"
+}

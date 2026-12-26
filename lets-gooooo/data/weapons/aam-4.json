@@ -1,0 +1,193 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aam-4",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "99 式空對空飛彈（AAM-4）",
+  "en": "AAM-4 (Type 99)"
+ },
+ "year": 1999,
+ "maker": "三菱重工、三菱電機",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "air"
+  ]
+ },
+ "summary": "日本自製的主動雷達中程飛彈，取代麻雀。彈徑比 AMRAAM 粗，彈頭朝目標方向集中爆炸；改良的 AAM-4B 是世界最早採用主動陣列雷達尋標頭的空對空飛彈之一。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 45 萬美元",
+   "src": "A"
+  },
+  "range": {
+   "value": 120,
+   "text": "85（AAM-4）；120（AAM-4B）；170（AAM-4TDR）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段資料鏈修正",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 222,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.667,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 20.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.77,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 31.3,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4.5,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-4",
+    "日文維基百科：99式空対空誘導弾",
+    "德文維基百科：Typ 99 AAM",
+    "韓文維基百科：99식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-4",
+    "中文維基百科：99式空對空飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "222",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "中段靠載機資料鏈，末段自己開雷達，載機可同時對付多個目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AAM-4",
+   "url": "https://en.wikipedia.org/wiki/AAM-4"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：99式空対空誘導弾",
+   "url": "https://ja.wikipedia.org/wiki/99式空対空誘導弾"
+  }
+ },
+ "aliases": [
+  "type 99",
+  "99式",
+  "aam-4b",
+  "aam4",
+  "aam-4tdr"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "note": "中段慣性加資料鏈",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段推力固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "指向性高爆破片彈頭",
+    "note": "31 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "四象限雷達近炸引信",
+    "note": "另有觸發引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-15",
+    "note": "F-15J",
+    "src": "A"
+   },
+   {
+    "name": "F-2",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-4",
+    "日文維基百科：99式空対空誘導弾",
+    "德文維基百科：Typ 99 AAM",
+    "韓文維基百科：99식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-4",
+    "中文維基百科：99式空對空飛彈"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AAM-4",
+    "日文維基百科：99式空対空誘導弾",
+    "德文維基百科：Typ 99 AAM",
+    "韓文維基百科：99식 공대공유도탄",
+    "俄文維基百科：Mitsubishi AAM-4",
+    "中文維基百科：99式空對空飛彈"
+   ]
+  }
+ },
+ "variants_note": "AAM-4 為首型；AAM-4B 射程為 1.2 倍、自主搜索距離 1.4 倍；AAM-4TDR 為衝壓發動機研究型；XRIM-4 為艦射試驗型。",
+ "combat_note": "沒有實戰使用。"
+}

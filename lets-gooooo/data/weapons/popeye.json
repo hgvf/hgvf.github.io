@@ -1,0 +1,251 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "popeye",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "agm",
+ "icon": "missile",
+ "name": {
+  "zh": "大力水手（AGM-142）",
+  "en": "Popeye (AGM-142 Have Nap)"
+ },
+ "year": 1985,
+ "maker": "拉斐爾、洛克希德馬丁",
+ "countries": [
+  "IL",
+  "US",
+  "AU",
+  "IN",
+  "KR",
+  "TR"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "US": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ]
+ },
+ "summary": "以色列的重型空對地飛彈，操作員看著傳回的影像，把 340 公斤彈頭送進指定窗口。美國買給 B-52 用，編號 AGM-142。",
+ "specs": {
+  "datalink": {
+   "value": "影像資料鏈、人在迴路",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1360,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.82,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "range": {
+   "value": 78,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 340,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "78",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "340",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "1,360",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "由發射機或僚機的武器官看影像做末段修正。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Popeye (missile)",
+   "url": "https://en.wikipedia.org/wiki/Popeye_(missile)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ポップアイ (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/ポップアイ_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "agm-142",
+  "have nap",
+  "popeye turbo",
+  "crystal maze"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋電視或影像紅外線",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "340 公斤",
+    "src": "A"
+   },
+   {
+    "name": "I-800 穿透彈頭",
+    "note": "360 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-4c",
+    "note": "以色列",
+    "src": "A"
+   },
+   {
+    "id": "f-15",
+    "note": "以色列 F-15I",
+    "src": "A"
+   },
+   {
+    "id": "b-52",
+    "src": "A"
+   },
+   {
+    "id": "f-111",
+    "note": "澳洲",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Popeye (missile)",
+    "日文維基百科：ポップアイ (ミサイル)",
+    "德文維基百科：AGM-142",
+    "法文維基百科：Popeye (missile)",
+    "韓文維基百科：AGM-142 해브냅",
+    "俄文維基百科：AGM-142 Have Nap",
+    "中文維基百科：突眼导弹"
+   ]
+  }
+ },
+ "variants_note": "另有縮小的 Popeye Lite；外界推測有潛射巡弋型 Popeye Turbo。",
+ "combat_note": "據報曾用於空襲敘利亞境內目標，以色列通常不公開使用細節。"
+}

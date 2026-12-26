@@ -1,0 +1,241 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pl-5",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "霹靂-5",
+  "en": "PL-5"
+ },
+ "year": 1982,
+ "maker": "洛陽光電技術發展中心、漢中南峰機械廠",
+ "countries": [
+  "CN",
+  "BD",
+  "EG",
+  "IR",
+  "LK",
+  "MM",
+  "PK",
+  "SD",
+  "TZ",
+  "VE",
+  "ZW"
+ ],
+ "branches": {
+  "CN": [
+   "air",
+   "navy"
+  ],
+  "BD": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "LK": [
+   "air"
+  ],
+  "MM": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "SD": [
+   "air"
+  ],
+  "TZ": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "ZW": [
+   "air"
+  ]
+ },
+ "summary": "由霹靂-2（仿 K-13）一路改良的紅外線短程飛彈，是中國早期戰機的標準近戰武器，也隨殲-7、殲教機外銷到十多國。末期的 5E 已能迎頭攻擊。",
+ "specs": {
+  "range": {
+   "value": 16,
+   "text": "16（5B／5C）；16–18（5E）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "text": "1.3（5B／5C）；0.5（5E）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 83,
+   "text": "148（5B／5C）；83（5E）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.893,
+   "text": "2.893（5E）",
+   "src": "ja"
+  },
+  "off_boresight_deg": {
+   "value": 25,
+   "text": "發射前 ±25；發射後 ±40",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.657,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 6,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "datalink": {
+   "na": "紅外線尋標，發射後自己追熱源"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-5",
+    "日文維基百科：PL-5 (ミサイル)",
+    "德文維基百科：PL-5",
+    "法文維基百科：PL-5",
+    "俄文維基百科：PL-5",
+    "中文維基百科：霹雳-5"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-5",
+    "日文維基百科：PL-5 (ミサイル)",
+    "德文維基百科：PL-5",
+    "法文維基百科：PL-5",
+    "俄文維基百科：PL-5",
+    "中文維基百科：霹雳-5"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "16",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "83",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "霹靂-5B",
+   "year": 1982,
+   "note": "首款量產的紅外線型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "當作戰機的近距自衛武器，也能掛在武裝直升機上打直升機。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：PL-5",
+   "url": "https://en.wikipedia.org/wiki/PL-5"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：PL-5 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/PL-5_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "pl-5e",
+  "pl-5b",
+  "pl-5c",
+  "pl-5eii",
+  "霹雳5"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線尋標頭",
+    "note": "5EII 為多元雙波段",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "破片或膨脹桿彈頭",
+    "note": "約 6 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "主動紅外線／雷射近炸引信",
+    "note": "5EII",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-5",
+    "日文維基百科：PL-5 (ミサイル)",
+    "德文維基百科：PL-5",
+    "法文維基百科：PL-5",
+    "俄文維基百科：PL-5",
+    "中文維基百科：霹雳-5"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PL-5",
+    "日文維基百科：PL-5 (ミサイル)",
+    "德文維基百科：PL-5",
+    "法文維基百科：PL-5",
+    "俄文維基百科：PL-5",
+    "中文維基百科：霹雳-5"
+   ]
+  }
+ },
+ "combat_note": "沒有查到明確的實戰戰果。"
+}

@@ -1,0 +1,188 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mar-1",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "arm",
+ "icon": "missile",
+ "name": {
+  "zh": "MAR-1",
+  "en": "MAR-1"
+ },
+ "year": 2012,
+ "maker": "梅克特隆",
+ "countries": [
+  "BR",
+  "PK"
+ ],
+ "branches": {
+  "BR": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ]
+ },
+ "summary": "巴西的反輻射飛彈，賣給巴基斯坦裝在 JF-17 與幻象上，補上巴國買不到西方反雷達飛彈的缺口。可追 800 MHz 到 20 GHz 的雷達。",
+ "specs": {
+  "range": {
+   "value": 100,
+   "text": "60–100",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 350,
+   "text": "266–350",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.87,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 23,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAR-1",
+    "法文維基百科：MAR-1"
+   ]
+  },
+  "warhead_kg": {
+   "value": 90,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAR-1",
+    "法文維基百科：MAR-1"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAR-1",
+    "法文維基百科：MAR-1"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAR-1",
+    "法文維基百科：MAR-1"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAR-1",
+    "法文維基百科：MAR-1"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "fr"
+  ],
+  [
+   "彈頭",
+   "90",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "350",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "壓制防空雷達，替攻擊機群開路。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MAR-1",
+   "url": "https://en.wikipedia.org/wiki/MAR-1"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：MAR-1",
+   "url": "https://fr.wikipedia.org/wiki/MAR-1"
+  }
+ },
+ "aliases": [
+  "mar1"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動雷達尋標",
+    "note": "800 MHz–20 GHz，可追干擾源",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "約 90 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近炸與觸發引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mirage-iii",
+    "note": "巴基斯坦 ROSE 改",
+    "src": "A"
+   },
+   {
+    "id": "mirage-5",
+    "src": "A"
+   },
+   {
+    "name": "AMX 攻擊機",
+    "src": "A"
+   },
+   {
+    "name": "F-5M",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MAR-1",
+    "法文維基百科：MAR-1"
+   ]
+  }
+ },
+ "variants_note": "只有單一型號。",
+ "combat_note": "沒有查到公開戰果。"
+}

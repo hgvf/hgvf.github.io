@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-12-ssm",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "12 式地對艦誘導彈",
+  "en": "Type 12 surface-to-ship missile"
+ },
+ "year": 2015,
+ "maker": "三菱重工",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army",
+   "navy"
+  ]
+ },
+ "summary": "88 式的後繼，加上衛星定位與主動陣列尋標頭，部署在沖繩與九州各島。能力提升型射程一口氣拉到 1,000 公里，是日本「反擊能力」的主力之一。",
+ "specs": {
+  "range": {
+   "value": 1000,
+   "text": "200（原型）；400（改）；1,000（25 式能力提升型）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 700,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1,000",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "機動車組可在行駛後快速重新部署，彼此用資料網路分配目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 12 surface-to-ship missile",
+   "url": "https://en.wikipedia.org/wiki/Type_12_surface-to-ship_missile"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：12式地対艦誘導弾",
+   "url": "https://ja.wikipedia.org/wiki/12式地対艦誘導弾"
+  }
+ },
+ "aliases": [
+  "12式",
+  "ssm(b)",
+  "type 17",
+  "17式",
+  "12 式能力向上型"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星定位＋Ka 波段主動陣列雷達",
+    "note": "與 AAM-4B 同一尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "ja"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "六聯裝發射車",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 12 surface-to-ship missile",
+    "日文維基百科：12式地対艦誘導弾",
+    "德文維基百科：Typ 12 SSM",
+    "法文維基百科：Type 12 (missile)",
+    "韓文維基百科：12식 지대함 미사일",
+    "中文維基百科：12式陸基反艦飛彈"
+   ]
+  }
+ },
+ "variants_note": "原型、艦射型 17 式（海自）、12 式改與能力提升型（25 式）。",
+ "combat_note": "沒有實戰使用。"
+}

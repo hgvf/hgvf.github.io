@@ -1,0 +1,219 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "air-2-genie",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIR-2 精靈核火箭",
+  "en": "AIR-2 Genie"
+ },
+ "year": 1958,
+ "maker": "道格拉斯飛機",
+ "countries": [
+  "US",
+  "CA"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "CA": [
+   "air"
+  ]
+ },
+ "summary": "冷戰時期美國空軍的無導引空對空核火箭：不用打準，靠 1.5 千噸當量的 W25 核彈頭把整群蘇聯轟炸機一起炸掉。1957 年曾由 F-89J 實彈試射過一次。",
+ "specs": {
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  },
+  "weight_kg": {
+   "value": 372.9,
+   "src": "fr"
+  },
+  "length_m": {
+   "value": 2.743,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 44.45,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.9144,
+   "src": "A"
+  },
+  "range": {
+   "value": 9.656,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3.3,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "datalink": {
+   "na": "沒有導引，不需要資料鏈"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "9.656",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3.3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "372.9",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MB-1",
+   "year": 1958,
+   "note": "後來改編號 AIR-2A",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "攔截機由地面雷達引導到轟炸機群前方，發射後立刻急轉脫離，避開核爆。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "沒有實戰使用；1957 年 7 月 19 日核試時由 F-89J 在尤卡平原上空實彈引爆，是唯一一次發射核彈頭。",
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AIR-2 Genie",
+   "url": "https://en.wikipedia.org/wiki/AIR-2_Genie"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AIR-2 Genie",
+   "url": "https://fr.wikipedia.org/wiki/AIR-2_Genie"
+  }
+ },
+ "aliases": [
+  "genie",
+  "mb-1",
+  "精靈"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有導引，發射後直飛",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "賽奧科 SR49 固體燃料火箭",
+    "note": "推力 162 kN，燃燒約 2 秒",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W25 核彈頭",
+    "note": "1.5 千噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  },
+  "platform": [
+   {
+    "name": "F-89J 蠍式",
+    "src": "A"
+   },
+   {
+    "name": "CF-101 巫毒",
+    "note": "加拿大，美方保管彈頭、雙鑰制",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIR-2 Genie",
+    "法文維基百科：AIR-2 Genie",
+    "德文維基百科：AIR-2 Genie",
+    "日文維基百科：AIR-2 ジニー",
+    "俄文維基百科：Джинни"
+   ]
+  }
+ }
+}

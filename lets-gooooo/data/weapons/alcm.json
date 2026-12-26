@@ -1,0 +1,235 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "alcm",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-86 ALCM",
+  "en": "AGM-86 ALCM"
+ },
+ "year": 1982,
+ "maker": "波音",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "B-52 的核子巡弋飛彈，翼下加彈艙一架可帶 20 枚。C／D 型改裝傳統彈頭，1991 年波灣戰爭第一波攻擊就是它，如今只剩核子型在役。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 100 萬美元（B 型）",
+   "src": "A"
+  },
+  "range": {
+   "value": 2400,
+   "text": "2,400 以上（B 型）；約 1,100（C 型）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.3,
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 1458,
+   "text": "1,458（B 型）；1,750–1,950（C／D 型）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.73,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 62.23,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 908,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-86 ALCM",
+    "法文維基百科：AGM-86 ALCM",
+    "德文維基百科：AGM-86 ALCM",
+    "日文維基百科：ALCM (ミサイル)",
+    "韓文維基百科：AGM-86 ALCM",
+    "俄文維基百科：AGM-86",
+    "中文維基百科：AGM-86导弹"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-86 ALCM",
+    "法文維基百科：AGM-86 ALCM",
+    "德文維基百科：AGM-86 ALCM",
+    "日文維基百科：ALCM (ミサイル)",
+    "韓文維基百科：AGM-86 ALCM",
+    "俄文維基百科：AGM-86",
+    "中文維基百科：AGM-86导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-86 ALCM",
+    "法文維基百科：AGM-86 ALCM",
+    "德文維基百科：AGM-86 ALCM",
+    "日文維基百科：ALCM (ミサイル)",
+    "韓文維基百科：AGM-86 ALCM",
+    "俄文維基百科：AGM-86",
+    "中文維基百科：AGM-86导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-86 ALCM",
+    "法文維基百科：AGM-86 ALCM",
+    "德文維基百科：AGM-86 ALCM",
+    "日文維基百科：ALCM (ミサイル)",
+    "韓文維基百科：AGM-86 ALCM",
+    "俄文維基百科：AGM-86",
+    "中文維基百科：AGM-86导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "2,400",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "908",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "1,458",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AGM-86B",
+   "year": 1982,
+   "note": "核子型，1,715 枚",
+   "src": "A"
+  },
+  {
+   "name": "AGM-86C",
+   "year": 1991,
+   "note": "傳統彈頭，239 枚",
+   "src": "A"
+  },
+  {
+   "name": "AGM-86D",
+   "year": 2001,
+   "note": "穿透彈頭，50 枚",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "轟炸機在敵境外遠處發射，貼地飛行突破防空。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991-01",
+   "conflict": "沙漠風暴開戰首夜",
+   "who": "美國空軍 B-52G",
+   "result": "自美國本土直飛發射傳統彈頭型",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-86 ALCM",
+   "url": "https://en.wikipedia.org/wiki/AGM-86_ALCM"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AGM-86 ALCM",
+   "url": "https://fr.wikipedia.org/wiki/AGM-86_ALCM"
+  }
+ },
+ "aliases": [
+  "agm-86",
+  "agm-86b",
+  "calcm",
+  "空射巡弋飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋地形比對",
+    "note": "B 型",
+    "src": "A"
+   },
+   {
+    "name": "慣性＋衛星定位",
+    "note": "C／D 型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "F107-WR-101 渦輪扇發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W80-1 核彈頭",
+    "note": "B 型",
+    "src": "A"
+   },
+   {
+    "name": "高爆破片或穿透彈頭",
+    "note": "C／D 型",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-86 ALCM",
+    "法文維基百科：AGM-86 ALCM",
+    "德文維基百科：AGM-86 ALCM",
+    "日文維基百科：ALCM (ミサイル)",
+    "韓文維基百科：AGM-86 ALCM",
+    "俄文維基百科：AGM-86",
+    "中文維基百科：AGM-86导弹"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-86 ALCM",
+    "法文維基百科：AGM-86 ALCM",
+    "德文維基百科：AGM-86 ALCM",
+    "日文維基百科：ALCM (ミサイル)",
+    "韓文維基百科：AGM-86 ALCM",
+    "俄文維基百科：AGM-86",
+    "中文維基百科：AGM-86导弹"
+   ]
+  }
+ }
+}

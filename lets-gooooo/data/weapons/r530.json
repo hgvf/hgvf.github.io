@@ -1,0 +1,275 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r530",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "R.530",
+  "en": "R.530"
+ },
+ "year": 1962,
+ "maker": "馬特拉",
+ "countries": [
+  "FR",
+  "AU",
+  "IL",
+  "LB",
+  "LY",
+  "MA",
+  "PK",
+  "ZA",
+  "AR",
+  "BR",
+  "ES",
+  "JO",
+  "VE",
+  "QA"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy"
+  ],
+  "AU": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "LB": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ]
+ },
+ "summary": "幻象 III 早期的主要攔截武器，機腹中線掛一枚，紅外線與半主動雷達尋標頭可選。低空雜波一多就鎖不住目標，六日戰爭中幾乎沒派上用場。",
+ "specs": {
+  "min_range_km": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 192,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.28,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 26.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.1,
+   "src": "A"
+  },
+  "range": {
+   "value": 20,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 27.2,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.7,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R.530",
+    "法文維基百科：Matra R530",
+    "德文維基百科：R.530",
+    "日文維基百科：R.530 (ミサイル)",
+    "韓文維基百科：R.530",
+    "中文維基百科：R.530飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R.530",
+    "法文維基百科：Matra R530",
+    "德文維基百科：R.530",
+    "日文維基百科：R.530 (ミサイル)",
+    "韓文維基百科：R.530",
+    "中文維基百科：R.530飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R.530",
+    "法文維基百科：Matra R530",
+    "德文維基百科：R.530",
+    "日文維基百科：R.530 (ミサイル)",
+    "韓文維基百科：R.530",
+    "中文維基百科：R.530飛彈"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "六日戰爭",
+   "以色列用它沒有取得任何戰果",
+   "A"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "20",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "2.7",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "192",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "要靠幻象的 Cyrano 雷達先鎖定目標再發射，低空時雷達容易被地面雜波干擾。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1966-11-29",
+   "conflict": "以埃邊境空戰",
+   "who": "以色列空軍幻象 III",
+   "result": "不到一哩外擊落一架埃及 MiG-19，這型飛彈的首個戰果",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R.530",
+   "url": "https://en.wikipedia.org/wiki/R.530"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Matra R530",
+   "url": "https://fr.wikipedia.org/wiki/Matra_R530"
+  }
+ },
+ "aliases": [
+  "matra r.530",
+  "r530"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標頭",
+    "note": "配 Cyrano 雷達",
+    "src": "A"
+   },
+   {
+    "name": "紅外線尋標頭",
+    "note": "可互換",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Antoinette 兩段推力固體燃料火箭",
+    "note": "起飛 83.3 kN／2.7 秒，巡航 6.5 秒",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "27 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R.530",
+    "法文維基百科：Matra R530",
+    "德文維基百科：R.530",
+    "日文維基百科：R.530 (ミサイル)",
+    "韓文維基百科：R.530",
+    "中文維基百科：R.530飛彈"
+   ]
+  },
+  "platform": [
+   {
+    "name": "F-8 十字軍",
+    "note": "法國海軍，2 枚",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Cyrano 雷達",
+    "note": "幻象 III",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R.530",
+    "法文維基百科：Matra R530",
+    "德文維基百科：R.530",
+    "日文維基百科：R.530 (ミサイル)",
+    "韓文維基百科：R.530",
+    "中文維基百科：R.530飛彈"
+   ]
+  }
+ },
+ "variants_note": "後繼的超級 530 換了發動機與尋標頭，另成一型。"
+}

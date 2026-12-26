@@ -1,0 +1,223 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sky-sword-2",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "天劍二型",
+  "en": "Sky Sword II (TC-2)"
+ },
+ "year": 1999,
+ "maker": "中科院 NCSIST",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "air",
+   "navy",
+   "army"
+  ]
+ },
+ "summary": "臺灣自製的主動雷達中程飛彈，經國號的主力武器。同一種彈體發展出艦載的海劍二、車載的陸射劍二，以及被動雷達導引的反輻射型天劍二 A。",
+ "specs": {
+  "range": {
+   "value": 100,
+   "text": "100（TC-2C）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6,
+   "text": "6（TC-2C）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.694,
+   "text": "3.694；海劍二 4.6",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 184,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段資料鏈修正",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 19,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 22,
+   "src": "zh"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "6",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "184",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "中段慣性加資料鏈，接近目標才開自己的雷達，載機不必全程照射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sky Sword II",
+   "url": "https://en.wikipedia.org/wiki/Sky_Sword_II"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：天劍二型飛彈",
+   "url": "https://zh.wikipedia.org/wiki/天劍二型飛彈"
+  }
+ },
+ "aliases": [
+  "tc-2",
+  "tien chien ii",
+  "天劍二",
+  "tc-2n",
+  "tc-2c",
+  "海劍二",
+  "陸射劍二",
+  "天劍二型 c"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動脈衝都卜勒雷達尋標頭",
+    "note": "鎖定距離約 9.3 公里",
+    "src": "A"
+   },
+   {
+    "name": "被動雷達尋標頭",
+    "note": "反輻射型 TC-2A，約 92 公里",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "沱江級、康定級艦上發射箱",
+    "note": "海劍二",
+    "src": "A"
+   },
+   {
+    "name": "陸軍發射車",
+    "note": "陸射劍二",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sky Sword II",
+    "中文維基百科：天劍二型飛彈",
+    "德文維基百科：Tien Chien II",
+    "日文維基百科：TC-2 (ミサイル)"
+   ]
+  }
+ },
+ "variants_note": "TC-2 空射型、TC-2A 反輻射型、TC-2C 增程型、TC-2N 艦載型，另有陸射劍二。",
+ "combat_note": "沒有實戰使用。"
+}

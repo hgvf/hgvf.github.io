@@ -1,0 +1,223 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "skyflash",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "天閃",
+  "en": "Skyflash"
+ },
+ "year": 1978,
+ "maker": "英國航太動力",
+ "countries": [
+  "GB",
+  "IT",
+  "SA",
+  "SE"
+ ],
+ "branches": {
+  "GB": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "SE": [
+   "air"
+  ]
+ },
+ "summary": "英國拿美國 AIM-7 麻雀改良：換上馬可尼反向單脈衝尋標頭，抗干擾、低空能力比原版好很多。先後裝在幽靈式與龍捲風 F3 上，瑞典也用在雷式戰機。",
+ "specs": {
+  "unit_cost": {
+   "value": "每枚 15 萬英鎊",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 193,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.68,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 20.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.02,
+   "src": "A"
+  },
+  "range": {
+   "value": 45,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 39.5,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Skyflash",
+    "日文維基百科：スカイフラッシュ (ミサイル)",
+    "德文維基百科：Skyflash",
+    "法文維基百科：Skyflash",
+    "俄文維基百科：British Aerospace Skyflash",
+    "中文維基百科：天閃空對空飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Skyflash",
+    "日文維基百科：スカイフラッシュ (ミサイル)",
+    "德文維基百科：Skyflash",
+    "法文維基百科：Skyflash",
+    "俄文維基百科：British Aerospace Skyflash",
+    "中文維基百科：天閃空對空飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "45",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "193",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Skyflash",
+   "year": 1978,
+   "note": "量產型",
+   "src": "A"
+  },
+  {
+   "name": "主動天閃（Skyflash Mk 2）",
+   "year": 1985,
+   "note": "主動雷達尋標提案，沒有量產",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射後載機雷達要一直照著目標，直到命中為止。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Skyflash",
+   "url": "https://en.wikipedia.org/wiki/Skyflash"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：スカイフラッシュ (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/スカイフラッシュ_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "sky flash",
+  "rb 71"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "馬可尼反向單脈衝半主動雷達尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "洛克達因固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "39.5 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "索恩電子主動雷達近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Skyflash",
+    "日文維基百科：スカイフラッシュ (ミサイル)",
+    "德文維基百科：Skyflash",
+    "法文維基百科：Skyflash",
+    "俄文維基百科：British Aerospace Skyflash",
+    "中文維基百科：天閃空對空飛彈"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-4c",
+    "note": "英國空軍",
+    "src": "A"
+   },
+   {
+    "name": "龍捲風 F3",
+    "src": "A"
+   },
+   {
+    "name": "薩博 37 雷式",
+    "note": "瑞典",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Skyflash",
+    "日文維基百科：スカイフラッシュ (ミサイル)",
+    "德文維基百科：Skyflash",
+    "法文維基百科：Skyflash",
+    "俄文維基百科：British Aerospace Skyflash",
+    "中文維基百科：天閃空對空飛彈"
+   ]
+  }
+ },
+ "combat_note": "沒有查到實戰戰果。"
+}
