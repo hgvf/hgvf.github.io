@@ -1,0 +1,191 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "t91",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "T91 戰鬥步槍",
+  "en": "T91 assault rifle"
+ },
+ "year": 2003,
+ "maker": "國防部軍備局第 205 廠",
+ "countries": [
+  "TW",
+  "BA",
+  "GM",
+  "HT",
+  "IN",
+  "JO",
+  "KW",
+  "AE"
+ ],
+ "branches": {
+  "TW": [
+   "army"
+  ],
+  "BA": [
+   "army"
+  ],
+  "GM": [
+   "army"
+  ],
+  "HT": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "KW": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ]
+ },
+ "summary": "國軍的制式步槍，由第 205 廠設計生產，取代 T65K2。操作與 M16 相同，但用短行程活塞，伸縮槍托可調長短，比 T65 短 11 公分。",
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，短行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "30 發 STANAG 彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 850,
+   "text": "800–850",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 975,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 400,
+   "text": "400；裝瞄準鏡 600",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 406,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.88,
+   "note": "槍托縮回 0.8",
+   "src": "ja"
+  },
+  "weight_kg": {
+   "value": 3.17,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "覘孔照門與準星，滑軌可裝光學瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 300000,
+   "text": "300,000 以上",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "600 美元（2003 年）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "產量",
+   "30 萬以上",
+   "支",
+   "A"
+  ],
+  [
+   "重量",
+   "3.17",
+   "kg",
+   "A"
+  ],
+  [
+   "有效射程",
+   "400",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "國軍陸海空三軍與憲兵、海巡使用。",
+   "src": "A"
+  },
+  {
+   "text": "外銷約旦、科威特、阿聯等國。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：T91 assault rifle",
+   "url": "https://en.wikipedia.org/wiki/T91_assault_rifle"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：91式歩槍",
+   "url": "https://ja.wikipedia.org/wiki/91式歩槍"
+  }
+ },
+ "aliases": [
+  "t-91",
+  "聯勤t91",
+  "國造步槍",
+  "t91步槍",
+  "91式步槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "覘孔照門與準星",
+    "src": "A"
+   },
+   {
+    "name": "滑軌光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "標準型用 406 mm 槍管，近戰卡賓型用 349 mm 槍管；T112（XT112）是後續新步槍。",
+ "combat_note": "國軍沒有拿它打過仗；約旦與科威特等國有採購。"
+}

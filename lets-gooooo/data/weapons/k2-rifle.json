@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "k2-rifle",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "K2 突擊步槍",
+  "en": "Daewoo Precision Industries K2"
+ },
+ "year": 1985,
+ "maker": "大宇精密工業（今 SNT Motiv）",
+ "countries": [
+  "KR",
+  "KH",
+  "EC",
+  "FJ",
+  "ID",
+  "IQ",
+  "LB",
+  "MW",
+  "MX",
+  "NP",
+  "NG",
+  "KP",
+  "PG",
+  "PE",
+  "PH",
+  "SN",
+  "TH"
+ ],
+ "branches": {
+  "KR": [
+   "army"
+  ],
+  "KH": [
+   "army"
+  ],
+  "EC": [
+   "army"
+  ],
+  "FJ": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "MW": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "NP": [
+   "army"
+  ],
+  "NG": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ],
+  "PG": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "SN": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ]
+ },
+ "summary": "南韓國防科學研究所自製的 5.56 mm 步槍，換掉授權生產的 M16A1。長行程活塞取自 AK，機匣與操作取自 M16，槍托可側折。",
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，長行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "20 或 30 發 STANAG 彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 900,
+   "text": "700–900",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 920,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 600,
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 465,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.98,
+   "note": "槍托折起 0.73",
+   "src": "ja"
+  },
+  "weight_kg": {
+   "value": 3.4,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "照門與準星，K2C1 有滑軌",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Daewoo Precision Industries K2",
+    "日文維基百科：K2 (ライフル)",
+    "德文維基百科：Daewoo K2",
+    "法文維基百科：Daewoo K2",
+    "韓文維基百科：K2 소총",
+    "俄文維基百科：Daewoo K2",
+    "中文維基百科：K2突擊步槍"
+   ]
+  },
+  "unit_cost": {
+   "value": "727 美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "900",
+   "發/分",
+   "A"
+  ],
+  [
+   "重量",
+   "3.4",
+   "kg",
+   "A"
+  ],
+  [
+   "槍管",
+   "465",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "南韓三軍的制式步槍，也外銷奈及利亞、馬拉威、尼泊爾等國。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Daewoo Precision Industries K2",
+   "url": "https://en.wikipedia.org/wiki/Daewoo_Precision_Industries_K2"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：K2 (ライフル)",
+   "url": "https://ja.wikipedia.org/wiki/K2_(ライフル)"
+  }
+ },
+ "aliases": [
+  "大宇k2",
+  "daewoo k2",
+  "k2步槍",
+  "k2c1"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "照門與準星",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "K2C 是 310 mm 短槍管卡賓型，K2C1 加上滑軌與伸縮槍托，是現役部隊的更新型。",
+ "combat_note": "南韓部隊帶到波斯灣戰爭、索馬利亞維和、阿富汗與伊拉克；外銷的也出現在奈及利亞與敘利亞。"
+}

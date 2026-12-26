@@ -1,0 +1,219 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pf-98",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rocket",
+ "icon": "gun",
+ "name": {
+  "zh": "PF-98 式 120 mm 反戰車火箭筒",
+  "en": "PF-98"
+ },
+ "year": 1998,
+ "maker": "北方工業",
+ "countries": [
+  "CN",
+  "BD",
+  "CM",
+  "ID",
+  "ZW"
+ ],
+ "branches": {
+  "CN": [
+   "army"
+  ],
+  "BD": [
+   "army"
+  ],
+  "CM": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "ZW": [
+   "army"
+  ]
+ },
+ "summary": "中國取代 65 式與 78 式無後座力砲的 120 mm 火箭筒，外號「女王蜂」。營用型有火控電腦，會算彈道下墜再告訴射手怎麼瞄。",
+ "signature": [
+  {
+   "name": "營用型有火控電腦",
+   "text": "營用型配火控系統與雷射測距，算出距離與提前量，再告訴射手瞄哪裡。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "120 mm 反戰車與多用途火箭彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "可重複使用滑膛發射筒，火箭推進",
+   "src": "A"
+  },
+  "feed": {
+   "value": "單發，從後方裝填",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 6,
+   "text": "4–6",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 310,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 800,
+   "text": "800（反戰車彈）；1,800（多用途彈）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PF-98",
+    "義大利文維基百科：PF-98",
+    "俄文維基百科：Тип 98 (гранатомёт)",
+    "中文維基百科：98式反坦克火箭筒"
+   ]
+  },
+  "length_m": {
+   "value": 1.191,
+   "src": "it"
+  },
+  "weight_kg": {
+   "value": 10,
+   "text": "10（PF-98）；7（PF-98A）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "1–2",
+   "src": "A"
+  },
+  "sights": {
+   "value": "4 倍光學瞄具，營用型配雷射測距火控",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PF-98",
+    "義大利文維基百科：PF-98",
+    "俄文維基百科：Тип 98 (гранатомёт)",
+    "中文維基百科：98式反坦克火箭筒"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：PF-98",
+    "義大利文維基百科：PF-98",
+    "俄文維基百科：Тип 98 (гранатомёт)",
+    "中文維基百科：98式反坦克火箭筒"
+   ]
+  },
+  "penetration_mm": {
+   "value": 800,
+   "note": "披反應裝甲的鋼板",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "串聯成型裝藥；多用途高爆",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "120",
+   "mm",
+   "A"
+  ],
+  [
+   "反戰車射程",
+   "800",
+   "m",
+   "A"
+  ],
+  [
+   "重量",
+   "10",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "步兵營與步兵連的反裝甲與破碉火力。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：PF-98",
+   "url": "https://en.wikipedia.org/wiki/PF-98"
+  },
+  "it": {
+   "type": "Wikipedia",
+   "title": "義大利文維基百科：PF-98",
+   "url": "https://it.wikipedia.org/wiki/PF-98"
+  }
+ },
+ "aliases": [
+  "98式",
+  "九八式火箭筒",
+  "女王蜂",
+  "pf98",
+  "type 98",
+  "98式反坦克火箭"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "串聯反戰車火箭彈",
+    "src": "A"
+   },
+   {
+    "name": "多用途高爆火箭彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "4 倍光學瞄具",
+    "src": "A"
+   },
+   {
+    "name": "營用型火控系統",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "三腳架",
+    "note": "營用型",
+    "src": "A"
+   },
+   {
+    "name": "肩射",
+    "note": "連用型",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "營用型有三腳架與火控，連用型只用光學瞄具肩射；PF-98A 把發射筒減到 7 公斤。",
+ "combat_note": "公開資料沒有解放軍的實戰紀錄。"
+}

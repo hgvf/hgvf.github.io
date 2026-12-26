@@ -1,0 +1,164 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-89-rifle",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "89 式 5.56 mm 小銃",
+  "en": "Howa Type 89"
+ },
+ "year": 1989,
+ "maker": "豐和工業",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army"
+  ]
+ },
+ "summary": "日本自衛隊取代 64 式的 5.56 mm 步槍，由豐和工業生產。全自動之外還有三發點放，附兩腳架，只供國內使用。",
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，短行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "20 或 30 發 STANAG 彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 750,
+   "text": "650–850",
+   "src": "ja"
+  },
+  "muzzle_velocity_ms": {
+   "value": 920,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 500,
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 420,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.916,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3.5,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "照門與準星，可加裝光學瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 120000,
+   "text": "約 120,000",
+   "src": "ja"
+  },
+  "unit_cost": {
+   "value": "34.7 萬日圓（1998 年）；32.6 萬日圓（2005 年）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "產量",
+   "約 12 萬",
+   "支",
+   "A"
+  ],
+  [
+   "重量",
+   "3.5",
+   "kg",
+   "A"
+  ],
+  [
+   "有效射程",
+   "500",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "陸上自衛隊、海上自衛隊陸警隊與海上保安廳特殊部隊使用，正由 20 式替換。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2003",
+   "conflict": "伊拉克派遣",
+   "who": "日本",
+   "result": "為了派駐伊拉克，改裝左右手都能操作的選擇鈕等配件，發給可能遇到戰鬥的部隊",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Howa Type 89",
+   "url": "https://en.wikipedia.org/wiki/Howa_Type_89"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：89式5.56mm小銃",
+   "url": "https://ja.wikipedia.org/wiki/89式5.56mm小銃"
+  }
+ },
+ "aliases": [
+  "89式小銃",
+  "八九式小銃",
+  "howa type 89",
+  "89式步槍",
+  "89式5.56毫米步槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "照門與準星",
+    "src": "A"
+   },
+   {
+    "name": "滑軌光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "固定槍托是標準型；89-F 折疊槍托型給空降、裝甲與特殊部隊。"
+}
