@@ -1,0 +1,621 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kashin-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "destroyer",
+ "icon": "ship",
+ "name": {
+  "zh": "卡辛級驅逐艦（61 型）",
+  "en": "Kashin-class destroyer"
+ },
+ "year": 1962,
+ "maker": "61 公社船廠（尼古拉耶夫）、日丹諾夫船廠",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "世界第一種全燃氣渦輪動力的大型作戰艦，裝兩座防空飛彈發射架。印度的拉吉普特級就是它的改良型。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 4390,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 3400,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 144,
+   "src": "de"
+  },
+  "beam_m": {
+   "value": 15.8,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.6,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 38,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 3500,
+   "text": "3,500（18 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 266,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "COGAG 全燃氣渦輪：M8E M3 燃氣渦輪 ×4；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 96000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 25,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kashin-class destroyer",
+    "德文維基百科：Kaschin-Klasse",
+    "法文維基百科：Classe Kachine",
+    "義大利文維基百科：Classe Kashin",
+    "日文維基百科：カシン型駆逐艦",
+    "韓文維基百科：카신급 구축함",
+    "俄文維基百科：Большие противолодочные корабли проекта 61",
+    "中文維基百科：卡辛級驅逐艦 (1960年)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kashin-class destroyer",
+    "德文維基百科：Kaschin-Klasse",
+    "法文維基百科：Classe Kachine",
+    "義大利文維基百科：Classe Kashin",
+    "日文維基百科：カシン型駆逐艦",
+    "韓文維基百科：카신급 구축함",
+    "俄文維基百科：Большие противолодочные корабли проекта 61",
+    "中文維基百科：卡辛級驅逐艦 (1960年)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kashin-class destroyer",
+    "德文維基百科：Kaschin-Klasse",
+    "法文維基百科：Classe Kachine",
+    "義大利文維基百科：Classe Kashin",
+    "日文維基百科：カシン型駆逐艦",
+    "韓文維基百科：카신급 구축함",
+    "俄文維基百科：Большие противолодочные корабли проекта 61",
+    "中文維基百科：卡辛級驅逐艦 (1960年)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kashin-class destroyer",
+    "德文維基百科：Kaschin-Klasse",
+    "法文維基百科：Classe Kachine",
+    "義大利文維基百科：Classe Kashin",
+    "日文維基百科：カシン型駆逐艦",
+    "韓文維基百科：카신급 구축함",
+    "俄文維基百科：Большие противолодочные корабли проекта 61",
+    "中文維基百科：卡辛級驅逐艦 (1960年)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "4,390",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "38",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "為蘇聯艦隊提供防空，後期部分艦加裝白蟻反艦飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kashin-class destroyer",
+   "url": "https://en.wikipedia.org/wiki/Kashin-class_destroyer"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Kaschin-Klasse",
+   "url": "https://de.wikipedia.org/wiki/Kaschin-Klasse"
+  }
+ },
+ "aliases": [
+  "61 型",
+  "Komsomolets Ukrainy",
+  "大型反潛艦"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "M8E M3 燃氣渦輪",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "MR-300 Angara 對空對海搜索雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "ARP-50R 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "Krab-11 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "Krab-12 電子戰系統",
+    "src": "A"
+   },
+   {
+    "name": "MP-401 Start 電子戰系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "MGK-335 Platina 聲納",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Planshet-61 戰鬥資訊系統",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Pult-61M 射控系統",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "AK-726 雙聯 76 mm 艦砲",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "sam": [
+   {
+    "name": "M-1 伏爾加防空飛彈",
+    "note": "2 座",
+    "src": "A"
+   }
+  ],
+  "asw": [
+   {
+    "name": "533 mm 魚雷發射管",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "RBU-6000 反潛火箭發射器",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "RBU-1000 反潛火箭發射器",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "p-15-termit",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "Ka-25 反潛直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "反艦飛彈發射箱",
+    "src": "A"
+   },
+   {
+    "name": "防空飛彈發射架",
+    "src": "A"
+   }
+  ],
+  "ciws": {
+   "none": "條目列出的武裝裡沒有近迫武器或小口徑砲",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kashin-class destroyer",
+    "德文維基百科：Kaschin-Klasse",
+    "法文維基百科：Classe Kachine",
+    "義大利文維基百科：Classe Kashin",
+    "日文維基百科：カシン型駆逐艦",
+    "韓文維基百科：카신급 구축함",
+    "俄文維基百科：Большие противолодочные корабли проекта 61",
+    "中文維基百科：卡辛級驅逐艦 (1960年)"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kashin-class destroyer",
+    "德文維基百科：Kaschin-Klasse",
+    "法文維基百科：Classe Kachine",
+    "義大利文維基百科：Classe Kashin",
+    "日文維基百科：カシン型駆逐艦",
+    "韓文維基百科：카신급 구축함",
+    "俄文維基百科：Большие противолодочные корабли проекта 61",
+    "中文維基百科：卡辛級驅逐艦 (1960年)"
+   ]
+  }
+ },
+ "combat_note": "沒有實戰擊沉紀錄。勇敢號 1974 年 8 月 30 日因飛彈誤射起火沉沒，24 人喪生。",
+ "ships": [
+  {
+   "name": "Komsomolets Ukrainy",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1959-09-15",
+   "launched": "1960-12-31",
+   "commissioned": "1962-12-31",
+   "decommissioned": "1991",
+   "status": "scrapped",
+   "homeport": "黑海艦隊",
+   "note": "1995 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Soobrazitelny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1960-07-20",
+   "launched": "1961-11-04",
+   "commissioned": "1963-12-26",
+   "decommissioned": "1992",
+   "status": "scrapped",
+   "homeport": "北方艦隊",
+   "note": "1994 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Provorny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1961-02-10",
+   "launched": "1962-03-23",
+   "commissioned": "1964-10-25",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "homeport": "黑海艦隊",
+   "note": "1993 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Odaryonny",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1963-01-22",
+   "launched": "1964-09-11",
+   "commissioned": "1965-12-30",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "homeport": "北方艦隊",
+   "note": "1991 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Obraztsovy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1963-07-29",
+   "launched": "1964-02-32",
+   "commissioned": "1965-09-20",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "homeport": "波羅的海艦隊",
+   "note": "1995 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Otvazhny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1963-08-10",
+   "launched": "1964-11-17",
+   "commissioned": "1965-12-31",
+   "status": "lost",
+   "homeport": "黑海艦隊",
+   "note": "1974 年失事沉沒",
+   "src": "A"
+  },
+  {
+   "name": "Steregushchy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1964-07-26",
+   "launched": "1966-02-20",
+   "commissioned": "1966-12-21",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "homeport": "太平洋艦隊",
+   "note": "1994 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Krasny Kavkaz",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1964-11-25",
+   "launched": "1966-02-09",
+   "commissioned": "1967-09-25",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "homeport": "黑海艦隊",
+   "note": "2000 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Reshitelny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1965-06-25",
+   "launched": "1966-06-30",
+   "commissioned": "1967-12-30",
+   "decommissioned": "1989",
+   "status": "scrapped",
+   "homeport": "黑海艦隊",
+   "note": "1999 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Strogy",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1966-02-22",
+   "launched": "1967-04-29",
+   "commissioned": "1968-12-24",
+   "decommissioned": "1993",
+   "status": "decommissioned",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Smetlivy",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1966-07-15",
+   "launched": "1967-08-26",
+   "commissioned": "1969-09-25",
+   "decommissioned": "2020",
+   "status": "museum",
+   "homeport": "黑海艦隊",
+   "note": "2021 年改為博物館",
+   "src": "A"
+  },
+  {
+   "name": "Krasny Krym",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1968-02-23",
+   "launched": "1969-02-28",
+   "commissioned": "1970-10-15",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "homeport": "黑海艦隊",
+   "note": "1996 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Sposobny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1969-03-10",
+   "launched": "1970-04-11",
+   "commissioned": "1971-09-25",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "homeport": "太平洋艦隊",
+   "note": "1995 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Skory",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1970-04-20",
+   "launched": "1971-02-26",
+   "commissioned": "1972-09-23",
+   "decommissioned": "1997",
+   "status": "scrapped",
+   "homeport": "黑海艦隊",
+   "note": "1998 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Ognevoy",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1962-05-09",
+   "launched": "1963-05-31",
+   "commissioned": "1964-12-31",
+   "decommissioned": "1989",
+   "status": "scrapped",
+   "note": "1990 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Stroyny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1963-04-20",
+   "launched": "1965-07-28",
+   "commissioned": "1966-12-15",
+   "decommissioned": "1990",
+   "status": "scrapped",
+   "note": "1994 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Slavny",
+   "country": "SU",
+   "builder": "北方造船廠（聖彼得堡，舊名日丹諾夫）",
+   "laid_down": "1964-07-26",
+   "launched": "1965-04-24",
+   "commissioned": "1966-09-30",
+   "decommissioned": "1991",
+   "status": "scrapped",
+   "note": "1995 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Smyshlyony",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1965-08-15",
+   "launched": "1966-10-22",
+   "commissioned": "1968-09-27",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "1994 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Warszawa",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1966-11-15",
+   "launched": "1968-02-06",
+   "commissioned": "1969-12-27",
+   "decommissioned": "2003",
+   "status": "scrapped",
+   "note": "2005 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Sderzhanny",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1971-03-10",
+   "launched": "1972-02-29",
+   "commissioned": "1973-12-30",
+   "decommissioned": "2001",
+   "status": "scrapped",
+   "note": "2002 年拆解",
+   "src": "A"
+  },
+  {
+   "name": "Rajput",
+   "pennant": "D51",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1976-09-11",
+   "launched": "1977-09-17",
+   "commissioned": "1979-11-31",
+   "decommissioned": "2021-05-21",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Rana",
+   "pennant": "D52",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1976-11-29",
+   "launched": "1978-09-27",
+   "commissioned": "1981-09-30",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Ranjit",
+   "pennant": "D53",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1977-06-29",
+   "launched": "1979-06-16",
+   "commissioned": "1983-07-20",
+   "decommissioned": "2019",
+   "status": "decommissioned",
+   "src": "A"
+  },
+  {
+   "name": "Ranvir",
+   "pennant": "D54",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1981-10-24",
+   "launched": "1983-03-12",
+   "commissioned": "1985-12-30",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Ranvijay",
+   "pennant": "D55",
+   "country": "SU",
+   "builder": "61 公社船廠（尼古拉耶夫）",
+   "laid_down": "1982-03-19",
+   "launched": "1986-02-01",
+   "commissioned": "1987-10-15",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

@@ -37,7 +37,7 @@ try {
   const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml, slotsOf: id => D.E[id].eq.map(s => ({ ...s, items: s.items.map(([i, name, note, src]) => ({ id: i, name, note, src })) })) });
 
   function cards() {
-    const all = Object.values(map), hay = r => [r.name.zh, r.name.en, S.categories[r.category].zh, typeLabel(r, S), r.maker, ...(r.countries || []).map(country), ...(r.aliases || [])].join(' ').toLowerCase();
+    const all = Object.values(map), hay = r => [r.name.zh, r.name.en, S.categories[r.category].zh, typeLabel(r, S), r.maker, ...(r.countries || []).map(country), ...(r.aliases || []), ...(r.signature || []).map(s => s.name)].join(' ').toLowerCase();
     const base = all.filter(r => (!cc || r.countries?.includes(cc)) && (!mk || MK.of[mk].some(x => x.id === r.id)) && q.split(/\s+/).every(w => hay(r).includes(w)));
     const g = r => S.categories[r.category].group, order = Object.keys(GROUP);
     const cnt = {}; base.forEach(r => { cnt[g(r)] = (cnt[g(r)] || 0) + 1; });
@@ -47,7 +47,7 @@ try {
     $('roles').innerHTML = fam === 'all' || Object.keys(rc).length < 2 ? '' : Object.entries(rc).map(([l, n]) => `<button data-role="${esc(l)}" aria-pressed="${l === role}">${esc(l)}<small>${n}</small></button>`).join('');
     const list = inFam.filter(r => !role || typeLabel(r, S) === role).sort((a, b) => sort === 'yr' ? (a.year ?? 9999) - (b.year ?? 9999) : sort === 'low' ? pct(a.id) - pct(b.id) : order.indexOf(g(a)) - order.indexOf(g(b)) || (a.year ?? 9999) - (b.year ?? 9999));
     $('cn').textContent = `${list.length} 項`;
-    $('cards').innerHTML = list.map(r => `<button class="wc" data-e="${r.id}" aria-current="${r.id === cur}"><span class="wpic">${artTag(`weapons/${r.id}`, r.name.zh) || app.pic(r.id, 44, 40)}</span><b>${esc(r.name.zh)}</b><small>${esc(r.name.en)}</small><small>${esc(typeLabel(r, S))}${r.year || r.year_text ? ' · ' + esc(String(r.year ?? r.year_text.text)) : ''}</small><span class="full"><span class="meter"><i class="${pct(r.id) === 100 ? 'ok' : ''}" style="width:${pct(r.id)}%"></i></span>${r.status === 'demo' ? '展示用' : r.status === 'draft' ? '草稿' : '已查齊'}</span></button>`).join('') || '<p>沒有符合的項目，換個篩選試試。</p>';
+    $('cards').innerHTML = list.map(r => `<button class="wc" data-e="${r.id}" aria-current="${r.id === cur}"><span class="wpic">${artTag(`weapons/${r.id}`, r.name.zh) || app.pic(r.id, 44, 40)}</span><b>${esc(r.name.zh)}</b><small>${esc(r.name.en)}</small><small>${esc(typeLabel(r, S))}${r.year || r.year_text ? ' · ' + esc(String(r.year ?? r.year_text.text)) : ''}</small>${r.signature?.length ? `<span class="wsig">${r.signature.map(s => `<i>${esc(s.name)}</i>`).join('')}</span>` : ''}<span class="full"><span class="meter"><i class="${pct(r.id) === 100 ? 'ok' : ''}" style="width:${pct(r.id)}%"></i></span>${r.status === 'demo' ? '展示用' : r.status === 'draft' ? '草稿' : '已查齊'}</span></button>`).join('') || '<p>沒有符合的項目，換個篩選試試。</p>';
   }
   const ccs = [...new Set(Object.values(map).flatMap(r => r.countries || []))].sort((a, b) => country(a).localeCompare(country(b), 'zh-Hant'));
   $('cc').innerHTML = '<option value="">所有使用國</option>' + ccs.map(c => `<option value="${c}">${esc(country(c))}</option>`).join('');

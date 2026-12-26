@@ -988,11 +988,77 @@
      "zh": "輔助艦"
     },
     "mine": {
-     "zh": "水雷作戰艦",
+     "zh": "獵雷與掃雷艦",
      "equip_omit": [
       "cms",
       "aircraft",
       "strike"
+     ]
+    },
+    "minelayer": {
+     "zh": "佈雷艦",
+     "equip_omit": [
+      "cms"
+     ],
+     "omit": [
+      "combat_system"
+     ]
+    },
+    "replenishment": {
+     "zh": "補給艦",
+     "equip_omit": [
+      "cms",
+      "strike",
+      "asw",
+      "sonar"
+     ],
+     "omit": [
+      "combat_system",
+      "sonar_suite",
+      "vls_cells",
+      "integration"
+     ]
+    },
+    "rescue": {
+     "zh": "救難艦",
+     "equip_omit": [
+      "cms",
+      "strike",
+      "sam",
+      "asw",
+      "launcher"
+     ],
+     "omit": [
+      "combat_system",
+      "launchers",
+      "vls_cells",
+      "integration"
+     ]
+    },
+    "intelligence": {
+     "zh": "電子偵察艦",
+     "equip_omit": [
+      "cms",
+      "strike",
+      "asw",
+      "launcher"
+     ],
+     "omit": [
+      "combat_system",
+      "launchers",
+      "vls_cells",
+      "integration"
+     ]
+    },
+    "coastguard": {
+     "zh": "海巡艦",
+     "equip_omit": [
+      "cms"
+     ],
+     "omit": [
+      "combat_system",
+      "vls_cells",
+      "integration"
      ]
     }
    },

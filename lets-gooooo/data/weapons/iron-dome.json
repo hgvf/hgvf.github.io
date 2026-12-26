@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "iron-dome",
  "status": "verified",
- "revision": "2026-12-25T15:00:00Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -30,6 +30,13 @@
   ]
  },
  "summary": "打短程火箭與砲彈的系統，會先算落點，沒有威脅的就不攔。2011 年起實戰使用，伊朗媒體稱，2024 年 4 月先用大批無人機消耗它與大衛投石索。",
+ "signature": [
+  {
+   "name": "只打會落在人多處的火箭",
+   "text": "先算出火箭落點，落在空地的就不攔截，省下攔截彈。",
+   "src": "A"
+  }
+ ],
  "specs": {
   "compat_missiles": {
    "value": "塔米爾（Tamir）攔截彈，90 kg、3 m、2.2 馬赫",

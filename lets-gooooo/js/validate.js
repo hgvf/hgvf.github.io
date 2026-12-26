@@ -16,9 +16,9 @@ const noHtml = (rec, errors) => walk(rec, '', (v, p) => {
   if (typeof v === 'string' && /<\/?[a-z!]|javascript:/i.test(v)) errors.push(`${p}：不可放 HTML，只收純文字`);
 });
 
-/** Required spec fields as [{key,label,unit,type,hint}]: the category's own, plus what the role adds. */
+/** Required spec fields as [{key,label,unit,type,hint}]: the category's own, plus what the role adds, minus what it never has. */
 export function weaponFields(spec, category, single, role) {
-  const c = spec.categories[category] || {}, base = [...new Set([...(c.fields || []), ...(c.roles?.[role]?.add || [])])];
+  const c = spec.categories[category] || {}, skip = c.roles?.[role]?.omit || [], base = [...new Set([...(c.fields || []), ...(c.roles?.[role]?.add || [])])].filter(k => !skip.includes(k));
   // one named ship (single: true) needs its career instead of a build count
   return (single ? [...(c.single_add || []), ...base.filter(k => !(c.single_omit || []).includes(k))] : base)
     .map(key => ({ key, ...spec.fields[key] })).filter(f => !f.optional);
@@ -133,6 +133,8 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
 
   const rows = (key, fn) => { if (r[key] == null) return; if (!Array.isArray(r[key])) errors.push(`${key} 要是陣列`); else r[key].forEach((x, i) => fn(x, `${key}[${i}]`)); };
   rows('variants', (v, p) => { if (!str(v?.name) || !num(v?.year)) errors.push(`${p} 需要 name 與 year（數字）`); else checkSrc(v.src, p); });
+  rows('signature', (v, p) => { if (!str(v?.name) || !str(v?.text)) errors.push(`${p} 需要 name 與 text`); else checkSrc(v.src, p); });
+  if (r.signature?.length > 3) errors.push('signature 最多 3 項：只寫這件武器獨有、最關鍵的設計');
   rows('usage', (v, p) => { if (!str(v?.text)) errors.push(`${p} 需要 text`); else checkSrc(v.src, p); });
   rows('combat', (v, p) => { if (!str(v?.date) || !str(v?.conflict) || !str(v?.result)) errors.push(`${p} 需要 date、conflict、result`); else checkSrc(v.src, p); });
   rows('guidance', (v, p) => { if (!str(v?.phase) || !str(v?.method)) errors.push(`${p} 需要 phase 與 method`); else checkSrc(v.src, p); });

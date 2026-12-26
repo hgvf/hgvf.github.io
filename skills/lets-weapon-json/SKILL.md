@@ -54,6 +54,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
   "countries": ["US", "DE"],
   "summary": "2–3 句：是什麼、強在哪、有名在哪。",
   "specs": {"range": {"value": 9, "src": "s1"}},
+  "signature": [{"name": "獨有設計的名稱", "text": "一兩句說明它特別在哪", "src": "s1"}],
   "facts": [["項目", "說明", "s1"]],
   "kpi": [["射程", "9", "km", "s1"]],
   "variants": [{"name": "Block 1", "year": 1999, "note": "差異", "src": "s1"}],
@@ -72,6 +73,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 ```
 
 （上面的數值只示範格式，不要照抄。）
+
+`signature` 選填，最多 3 項：只寫這件武器自己獨有的關鍵設計（X 形尾舵、三體船身、雙反應爐…）。同類都有的不算；沒有就整欄拿掉。
 
 - `role`：用途分類，**必填**，從下方規格表該分類的 `role` 選一個，照實際用途選（加油機選 `tanker`，不要因為機體是運輸機就選 `transport`）。同類比較只跟同用途的比。
 - `generation`：戰鬥機必填，寫成 `{"value":3,"src":"s1","note":"…"}`；要有來源寫明第幾代，說法不一就寫在 `note`。噴射以前的戰鬥機用 `prop-fighter`，不填世代。
@@ -521,7 +524,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 - `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
 
-不用填的格子：`recon` 免 導引與尋標器；`loitering` 免 雷達。
+不用填的：`recon` 免 導引與尋標器；`loitering` 免 雷達。
 
 還要附 `units` 部隊編制。
 
@@ -580,7 +583,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 - `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
 
-不用填的格子：`towed` 免 動力、副武裝、資料鏈與通信；`mortar` 免 動力、副武裝、資料鏈與通信。
+不用填的：`towed` 免 動力、副武裝、資料鏈與通信；`mortar` 免 動力、副武裝、資料鏈與通信。
 
 `spg` 自走砲另外要填：
 
@@ -756,7 +759,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `ship` 水面艦（kind: `platform`）
 
-`role` 選一個：`cruiser` 巡洋艦、`destroyer` 驅逐艦、`frigate` 巡防艦、`corvette` 巡邏艦與護衛艇、`fast-attack` 飛彈快艇、`battleship` 戰艦、`amphibious` 兩棲艦、`auxiliary` 輔助艦、`mine` 水雷作戰艦
+`role` 選一個：`cruiser` 巡洋艦、`destroyer` 驅逐艦、`frigate` 巡防艦、`corvette` 巡邏艦與護衛艇、`fast-attack` 飛彈快艇、`battleship` 戰艦、`amphibious` 兩棲艦、`auxiliary` 輔助艦、`mine` 獵雷與掃雷艦、`minelayer` 佈雷艦、`replenishment` 補給艦、`rescue` 救難艦、`intelligence` 電子偵察艦、`coastguard` 海巡艦
 
 - `displacement_std_t` 標準排水量：數字，t
 - `displacement_full_t` 滿載排水量：數字，t
@@ -801,7 +804,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.aircraft` 艦載機：常態或最多搭載的機型與數量
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 
-不用填的格子：`corvette` 免 戰鬥系統；`fast-attack` 免 戰鬥系統、艦載機；`amphibious` 免 戰鬥系統、反潛武器與發射管；`mine` 免 戰鬥系統、艦載機、反艦與對地飛彈。
+不用填的：`corvette` 免 戰鬥系統；`fast-attack` 免 戰鬥系統、艦載機；`amphibious` 免 戰鬥系統、反潛武器與發射管；`mine` 免 戰鬥系統、艦載機、反艦與對地飛彈；`minelayer` 免 戰鬥系統、戰鬥系統；`replenishment` 免 戰鬥系統、反艦與對地飛彈、反潛武器與發射管、聲納、戰鬥系統、聲納、VLS、系統整合；`rescue` 免 戰鬥系統、反艦與對地飛彈、防空飛彈、反潛武器與發射管、發射系統、戰鬥系統、發射系統、VLS、系統整合；`intelligence` 免 戰鬥系統、反艦與對地飛彈、反潛武器與發射管、發射系統、戰鬥系統、發射系統、VLS、系統整合；`coastguard` 免 戰鬥系統、戰鬥系統、VLS、系統整合。
 
 艦級還要附 `ships` 逐艦名冊。
 
@@ -977,7 +980,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 - `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
 
-不用填的格子：`fighter` 免 任務裝備、反潛武器與發射管；`prop-fighter` 免 任務裝備、反潛武器與發射管、反艦與對地飛彈；`attack` 免 任務裝備、反潛武器與發射管；`bomber` 免 任務裝備、反潛武器與發射管；`tanker` 免 光電與瞄準裝置、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、主砲與機砲；`patrol` 免 空對空飛彈；`aew` 免 光電與瞄準裝置、主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`ew` 免 反潛武器與發射管、主砲與機砲、炸彈與火箭；`recon` 免 主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管；`transport` 免 任務裝備、主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`bizjet` 免 主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`trainer` 免 任務裝備、反潛武器與發射管、電子戰與預警。
+不用填的：`fighter` 免 任務裝備、反潛武器與發射管；`prop-fighter` 免 任務裝備、反潛武器與發射管、反艦與對地飛彈；`attack` 免 任務裝備、反潛武器與發射管；`bomber` 免 任務裝備、反潛武器與發射管；`tanker` 免 光電與瞄準裝置、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、主砲與機砲；`patrol` 免 空對空飛彈；`aew` 免 光電與瞄準裝置、主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`ew` 免 反潛武器與發射管、主砲與機砲、炸彈與火箭；`recon` 免 主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管；`transport` 免 任務裝備、主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`bizjet` 免 主砲與機砲、空對空飛彈、反艦與對地飛彈、炸彈與火箭、反潛武器與發射管、莢艙與副油箱；`trainer` 免 任務裝備、反潛武器與發射管、電子戰與預警。
 
 `fighter` 戰鬥機另外要填：
 
@@ -1096,7 +1099,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 - `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
 
-不用填的格子：`attack` 免 聲納、反潛武器與發射管；`utility` 免 聲納、反潛武器與發射管、雷達；`transport` 免 聲納、反潛武器與發射管、雷達、反艦與對地飛彈、炸彈與火箭。
+不用填的：`attack` 免 聲納、反潛武器與發射管；`utility` 免 聲納、反潛武器與發射管、雷達；`transport` 免 聲納、反潛武器與發射管、雷達、反艦與對地飛彈、炸彈與火箭。
 
 `maritime` 海上／反潛直升機另外要填：
 
@@ -1162,7 +1165,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
 - `equip.comms` 資料鏈與通信：資料鏈、無線電、控制站、戰場管理
 
-不用填的格子：`mbt` 免 雷達；`light-tank` 免 雷達；`ifv` 免 雷達；`apc` 免 雷達、使用彈藥、飛彈；`spaa` 免 飛彈、主動防護與煙幕。
+不用填的：`mbt` 免 雷達；`light-tank` 免 雷達；`ifv` 免 雷達；`apc` 免 雷達、使用彈藥、飛彈；`spaa` 免 飛彈、主動防護與煙幕。
 
 `mbt` 主力戰車另外要填：
 

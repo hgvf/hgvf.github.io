@@ -159,6 +159,7 @@ function render(){
  h+='<div class="enter">';
  h+='<div class="hero"><div class="tileic'+(e.cat==='radar'?' sweep':'')+'">'+(ART(cur)||ART(e.cls||cur)||ico(e.ic||'ship',34))+'</div><div><h3>'+esc(e.zh)+'</h3><div class="en">'+esc(e.en)+'</div>'+(e.cc&&e.cc.length?'<div class="hflags">'+e.cc.slice(0,8).map(c=>'<button class="hfl" data-org="'+c+'" title="看'+esc(CC[c]||c)+'的裝備">'+flag(c,15)+'</button>').join('')+(e.cc.length>8?'<details class="hmore"><summary>+'+(e.cc.length-8)+'</summary>'+e.cc.slice(8).map(c=>'<button class="hfl" data-org="'+c+'" title="看'+esc(CC[c]||c)+'的裝備">'+flag(c,15)+'</button>').join('')+'</details>':'')+'</div>':'')+'<div class="meta"><span class="pill c">'+esc(typeOf(cur))+'</span>'+(e.yt?'<span class="pill">'+esc(String(e.yt))+'</span>':'')+(e.mk?'<span class="pill">'+mkHtml(e.mk)+'</span>':'')+(e.note?'<span class="pill">'+esc(e.note)+'</span>':'')+'</div></div></div>';
  if(e.kpi&&e.kpi.length)h+='<div class="kpis">'+e.kpi.map(([l,v,u,sr])=>'<div class="kpi"><small>'+esc(l)+tag(sr)+'</small><b'+(/^[\d.,–~≈<>×+\-\s]+$/.test(v)?'':' class="txt"')+'>'+esc(v)+(u?'<em>'+esc(u)+'</em>':'')+'</b></div>').join('')+'</div>';
+ if(e.sig&&e.sig.length)h+='<div class="sec sig"><h4>獨有設計</h4>'+e.sig.map(([n,t,sr])=>'<div class="sg1"><b>'+esc(n)+'</b>'+tag(sr)+'<p>'+esc(t)+'</p></div>').join('')+'</div>';
  h+=specBox(cur);
  if(e.st&&e.st.length){const L0=levels(cur)[0];h+='<button class="vsb" data-vs="'+cur+'"><span>同類完整比較</span><small>'+esc(L0.l)+' · '+(L0.ks.length>1?L0.ks.length+' 項 · 參數與外型':'目前只有這一項，可放寬範圍')+'</small><i>↗</i></button>'}
  h+=profSec(cur);
@@ -176,7 +177,7 @@ function render(){
  if(e.t==='plat'&&e.n)h+='<div class="sec"><h4>現役 '+e.n+tag(e.ns)+'</h4><div class="sq">'+Array.from({length:e.n},()=>'<i class="s"></i>').join('')+'</div></div>';
  if(e.cc&&e.cc.length)h+='<div class="sec"><h4>使用國 '+e.cc.length+'</h4><div class="ccs">'+e.cc.map(c=>'<span class="ccf">'+flag(c,16)+'<span>'+esc(CC[c]||c)+'</span></span>').join('')+'</div></div>';
  const rows=[...(e.kpi||[]).map(k=>[k[0],k[1]+' '+k[2],k[3]]),...(e.st||[]).map(s=>[s[0],fmt(s[1])+' '+s[2],s[3]]),...(e.facts||[])];
- const used=[...new Set(rows.map(r=>r[2]).concat((e.vars||[]).map(v=>v[3]),(e.eq||[]).flatMap(s=>s.items.map(x=>x[3]).concat(s.src||[]))))].filter(k=>SRC[k]&&SRC[k][2]);
+ const used=[...new Set(rows.map(r=>r[2]).concat((e.sig||[]).map(v=>v[2]),(e.vars||[]).map(v=>v[3]),(e.eq||[]).flatMap(s=>s.items.map(x=>x[3]).concat(s.src||[]))))].filter(k=>SRC[k]&&SRC[k][2]);
  if(used.length)h+='<details><summary>出處 '+used.length+'</summary><ul style="padding-left:18px;font-size:13px;color:var(--mut)">'+used.map(k=>'<li><a href="'+SRC[k][2]+'" style="color:var(--mut)">'+esc(SRC[k][1])+'</a></li>').join('')+'</ul></details>';
  h+='</div>';
  P.innerHTML=h;fold(P);if(PROF[cur])profPlay(cur);

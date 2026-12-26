@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "lrasm",
  "status": "verified",
- "revision": "2026-12-26T12:00:00Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -27,6 +27,13 @@
   ]
  },
  "summary": "由 JASSM 改成的匿蹤反艦飛彈，會自己辨認艦隊裡哪艘最重要，衛星與資料鏈被干擾也能繼續。美國用它填補魚叉過時後的空窗。",
+ "signature": [
+  {
+   "name": "自主找目標",
+   "text": "不靠外部資料鏈也能用被動感測器分辨目標艦。",
+   "src": "A"
+  }
+ ],
  "specs": {
   "unit_cost": {
    "value": "約 324 萬美元（2024 會計年度）",

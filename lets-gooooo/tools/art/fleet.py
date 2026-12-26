@@ -1,0 +1,345 @@
+"""Surface ships of every navy, one line per class. Length and beam come from data/weapons/<id>.json, so drawings stay to scale with the spec table.
+
+A line is a list of items separated by ';'. Positions are fractions of the hull: 0 = stern, 1 = bow. Things stack: each item stands on whatever is already there.
+  b u0 u1 w h      deckhouse, w = fraction of the beam, h = metres        d ...    the same, always from the main deck
+  br u0 u1 w h     bridge with windows                                    hg ...   hangar with a door facing aft
+  tow u0 u1 w h    closed mast                                            f ...    funnel     2f ... pair of funnels
+  lat u h [w]      lattice mast     pole u h   pole mast                  fl u0 u1 helicopter deck
+  v u0 u1 w        vertical launcher   rv u0 u1 n [y]  round launcher lids   pa u0 u1 w z  four array faces, z metres above the deck
+  <gear>[@scale][:height] u [y] [yaw]   one piece from GEAR; a leading 2 puts one on each side"""
+import json, os
+from kit import *
+import kit
+import gear as g
+from land_air import S2
+from ships import Ship, MODELS as OLD, line, jetp, ski, CV
+import ships
+MODELS = {}; DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'data', 'weapons')
+kit.MAT.update({'chn': ('a3acb0', .08, .7, 0), 'jsdf': ('7d878b', .12, .7, 0), 'sov': ('7f8e96', .12, .7, 0), 'pale': ('9ba5a9', .1, .7, 0), 'ijn': ('6c7376', .14, .75, 0), 'blue': ('2b5a94', .06, .6, 0), 'cgred': ('b8342a', .08, .6, 0), 'green2': ('4d7a5a', .1, .8, 0), 'reddeck': ('8c4a3a', .15, .9, 0)})
+def dims(i): s = json.load(open(f'{DATA}/{i}.json'))['specs']; return s['length_ship_m']['value'], s['beam_m']['value']
+
+# ---------- gear that gear.py lacks ----------
+def tur(n, l=7, w=6, h=2.6, bl=7, r=.2, m='navy', sp=1.5):
+    ring_ = min(w, l) * .42; cyl((0, 0, 0), (0, 0, .5), ring_, 'navyd', n=24); rings(m, [[(-l * .5, -w * .36, .4), (-l * .3, -w / 2, .4), (l * .3, -w / 2, .4), (l * .5, -w * .38, .4), (l * .5, w * .38, .4), (l * .3, w / 2, .4), (-l * .3, w / 2, .4), (-l * .5, w * .36, .4)], [(-l * .48, -w * .34, h), (-l * .28, -w * .46, h), (l * .1, -w * .46, h * .98), (l * .28, -w * .34, h * .9), (l * .28, w * .34, h * .9), (l * .1, w * .46, h * .98), (-l * .28, w * .46, h), (-l * .48, w * .34, h)]])
+    [g.barrel(bl, r, 9, h * .62, l * .4, y=(k - (n - 1) / 2) * sp, sleeve=.3) for k in range(n)]
+def arm(n=2, l=5.2, r=.2, m='navy'):
+    cyl((0, 0, 0), (0, 0, .5), 1.7, 'navyd', n=22); cyl((0, 0, .5), (0, 0, 1.9), .75, m); box(0, 0, 2.1, 1.3, 2.0 if n > 1 else .9, 1.0, m)
+    with at(0, 0, 2.2, pitch=14): [(box(.4, y, 0, l * .75, .24, .3, 'navyd'), g.missile_small(l, r) if y == 0 else g.at_missile(.4, y, .42, l, r)) for y in ((-1.1, 1.1) if n > 1 else (0,))]
+def rbu(n=12):
+    g.ring(1.0, .4); box(-.1, 0, .9, .7, 1.4, .9, 'navyd')
+    with at(0, 0, 1.6, pitch=22): [cyl((-.9, math.cos(a) * .85, math.sin(a) * .6), (.9, math.cos(a) * .85, math.sin(a) * .6), .17, 'navyd', n=8) for a in [math.radians(-25 + 230 * i / (n - 1)) for i in range(n)]]
+def asroc():
+    g.ring(1.4, .5); box(-.2, 0, 1.1, 2.0, 3.0, 1.2, 'navyd')
+    with at(0, 0, 2.3, pitch=10): [(box(0, (j - 1.5) * .95, i * 1.05, 4.6, .86, .96, 'navy'), box(2.32, (j - 1.5) * .95, i * 1.05, .06, .6, .7, 'gun')) for i in (0, 1) for j in range(4)]
+def crot(m='navy'):
+    g.ring(1.0, .5); cyl((0, 0, .4), (0, 0, 1.6), .5, m); box(0, 0, 1.9, .9, 1.0, 1.0, m); cyl((.45, 0, 2.7), (.8, 0, 2.7), .5, 'cream')
+    with at(0, 0, 1.9, pitch=6): [cyl((-1.4, y, z), (1.4, y, z), .24, m, n=10) for y in (-1.25, -.75, .75, 1.25) for z in (-.28, .28)]
+def cans(n=4, l=6, r=.42, m='navyd', pitch=14, sq=False, rows=2, cap='gun'):
+    """Slanted launch canisters: n side by side in rows."""
+    c = max(1, n // rows); d = r * 2.25
+    box(0, 0, .35, l * .5, c * d, .6, 'navyd')
+    with at(0, 0, .8 + r, pitch=pitch):
+        for i in range(c):
+            for j in range(rows):
+                y, z = (i - (c - 1) / 2) * d, j * d
+                if sq: box(0, y, z, l, r * 2, r * 2, m); box(l / 2, y, z, .08, r * 1.6, r * 1.6, cap)
+                else: cyl((-l / 2, y, z), (l / 2, y, z), r, m, n=14); cyl((l / 2, y, z), (l / 2 + .15, y, z), r * .8, cap, n=14); [cyl((l * q, y, z), (l * q + .25, y, z), r * 1.1, 'navy', n=14) for q in (-.35, .1, .4)]
+def fregat():
+    cyl((0, 0, -.4), (0, 0, 1.0), .5, 'navyd')
+    with at(.5, 0, 2.3, pitch=20): g.grid_ant(4.4, 3.0, 8, curve=.4); box(-.25, 0, 0, .12, 4.2, 2.8, 'navyd')
+    with at(-.6, 0, 2.1, yaw=180, pitch=20): g.grid_ant(4.0, 2.2, 6, curve=.4); box(-.25, 0, 0, .12, 3.8, 2.0, 'navyd')
+def topsail():
+    cyl((0, 0, -.4), (0, 0, 1.4), .8, 'navyd')
+    with at(.6, 0, 4.6, pitch=14): g.grid_ant(7.0, 6.2, 12, curve=.9); box(-.3, 0, 0, .2, 6.4, 5.6, 'navyd')
+def smartl(): cyl((0, 0, -.6), (0, 0, 1.4), 1.0, 'navyd'); box(0, 0, 3.4, 1.7, 8.2, 3.9, 'gun'); box(.9, 0, 3.4, .12, 7.6, 3.3, 'black'); box(-.9, 0, 3.4, .5, 5.0, 2.4, 'navyd')
+def bar(w=6, h=1.6): cyl((0, 0, -.4), (0, 0, .9), .45, 'navyd'); box(.1, 0, 1.0 + h / 2, .5, w, h, 'navyd'); box(.4, 0, 1.0 + h / 2, .1, w * .92, h * .8, 'gun')
+def yagi(): cyl((0, 0, -.4), (0, 0, 1.2), .4, 'navyd'); [cyl((-.8, y, z), (2.6, y, z), .1, 'navyd', n=6) for y in (-3, -1, 1, 3) for z in (1.4, 3.2)]; [cyl((.2, -3.4, z), (.2, 3.4, z), .12, 'navyd', n=6) for z in (1.4, 3.2)]; [cyl((x, y, .7), (x, y, 3.9), .07, 'navyd', n=5) for y in (-3, -1, 1, 3) for x in (.6, 1.6, 2.5)]
+def ball(r=2.6, m='cream'): cyl((0, 0, -.6), (0, 0, r * .5), r * .62, 'navyd', n=22); sph(0, 0, r * 1.25, r, m, n=20)
+def apar():
+    rings('navy', [[(x * a, y * a, z) for x, y in ((-1, -1), (1, -1), (1, 1), (-1, 1))] for a, z in ((3.0, -.4), (2.4, 5.0))])
+    for y in (0, 90, 180, 270):
+        with at(yaw=y): box(2.75, 0, 2.6, .25, 3.0, 3.2, 'gun')
+def kdish(r=2.2, el=20):
+    cyl((0, 0, -.2), (0, 0, r * .8), r * .3, 'navyd'); box(-.1, 0, r * 1.05, r * .5, r * 1.1, r * .6, 'navyd')
+    with at(.2, 0, r * 1.35, pitch=el): dish(r, 'cream')
+def ras(h=13, w=5.4, m='navy'):
+    [cyl((0, k * w, 0), (0, k * w, h), .5, m, n=10) for k in S2]; box(0, 0, h - .6, 1.1, w * 2 + 1.4, 1.1, m); box(0, 0, h * .62, .7, w * 2, .7, m)
+    for k in S2: tube([(0, k * w, h * .82), (0, k * (w + 5), h * .98)], .3, m); cyl((0, k * (w + 1), 1.4), (0, k * (w + 1), 2.6), .6, 'navyd', n=12)
+def king(h=15, l=11, m='cream'): cyl((0, 0, 0), (0, 0, h), .62, m, .42, n=12); [tube([(0, 0, 2.2), (x, 0, h * .8)], .3, m) for x in (l, -l)]; [tube([(0, 0, h - .3), (x, 0, h * .8)], .1, 'navyd') for x in (l, -l)]
+def jib(h=5, l=12, m='yellow', el=24): cyl((0, 0, 0), (0, 0, h), .9, m, n=16); box(-.3, 0, h + .8, 2.8, 2.2, 1.8, m); q = math.radians(el); tube([(.6, 0, h + 1.2), (l * math.cos(q), 0, h + 1.2 + l * math.sin(q))], .42, m); tube([(0, 0, h + 3.2), (l * .7 * math.cos(q), 0, h + 1.6 + l * .7 * math.sin(q))], .12, 'gun')
+def aframe(h=7, w=4, m='yellow'): [tube([(1.2, k * w, 0), (-1.8, k * w * .9, h)], .42, m) for k in S2]; cyl((-1.8, -w * .9, h), (-1.8, w * .9, h), .42, m, n=10)
+def drum(w=3.4, r=1.0, m='copper'): cyl((0, -w / 2, r), (0, w / 2, r), r, m, n=20); [cyl((0, k * w / 2 - .1, r), (0, k * w / 2 + .1, r), r * 1.3, 'navyd', n=20) for k in S2]
+def mine(): sph(0, 0, .75, .6, 'black', n=12); box(0, 0, .15, 1.2, .9, .3, 'gun')
+def ags(): blk(-4.6, 4.2, 5.2, 0, 3.2, 'navyd', f=2.4, b=.8, s=1.1); box(1.6, 0, 1.9, 5.0, .7, .7, 'navyd')
+def lcm(): blk(-9, 8, 5.4, 0, 1.8, 'navyd', f=-1); box(-1, 0, 1.9, 12, 3.6, .1, 'gun'); blk(-8.4, -5.6, 3, 1.8, 3.8, 'navy')
+def rhib(): body([(-3.4, 1.0, .5, .6), (2, 1.0, .5, .6), (3.6, .2, .3, 1.0)], 'gun', 12); box(-.4, 0, 1.4, .8, .8, 1.0, 'navy')
+def helo(m='jetd'): body([(4, .2, .2, 1.7), (3, 1.0, 1.0, 1.7), (-1, 1.1, 1.1, 1.8), (-3, .4, .5, 2.2), (-8, .2, .3, 2.6)], m, 12); body([(3.7, .1, .1, 1.9), (3, .7, .7, 2.0), (1.6, .3, .5, 2.6)], 'glass', 10); fin((-7, -8.2, 0, 2.6, .3), (-7.8, -8.6, 0, 4.4, .2), m); cyl((0, 0, 2.8), (0, 0, 3.5), .3, 'gun'); [tube([(0, 0, 3.5), (7 * math.cos(a), 7 * math.sin(a), 3.4)], .14, 'gun', 5) for a in (.5, 2.07, 3.64, 5.2)]
+L_ = lambda f, *a, **k: (lambda: f(*a, **k))
+GEAR = {k: getattr(g, v) for k, v in dict(mk45='mk45', mk42='mk42', mk75='mk75', o127='oto127c', lw127='oto127lw', mk8='mk8', b57='bofors57', ak130='ak130', fr100='fr100', ak176='ak176', five='five_in', mk6='mk6', mg='oerlikon', oer35='oerlikon35', ak230='ak230', mil='millennium', phx='phalanx', gk='goalkeeper', ak630='ak630', b40='bofors40', three='three_in', ram='ram21', mk29='mk29', mk13='mk13', seacat='seacat', sw='seawolf6', limbo='limbo', tt='mk32_tubes', tt4='tt4', harp='harpoon_quad', nsm='nsm_quad', exo='exocet_box', c802='c802_box', gab='gabriel_box', styx='styx_box', stir='stir', spg='spg62', spg60='spg60', t910='t910', dir='director', ds='dome_small', nav='nav_radar', sps49='sps49', sps40='sps40', art='artisan', d3='dome3d', t967='t967', t993='t993', t992='t992', t965='t965', t909='t909', t901='t901', band='band_stand', d3f='dome3f', bdish='dish_big', crane='crane', slug='seaslug', dart='seadart_launcher').items()}
+GEAR.update(t1=L_(tur, 1, 5, 3.4, 2.5, 5.6, .15), t2=L_(tur, 2, 5.4, 4.6, 2.6, 5.6, .14, sp=1.5), t3=L_(tur, 3, 7, 6.4, 2.7, 7.4, .2, sp=1.6), t26=L_(tur, 2, 6.6, 5.4, 2.8, 7.2, .19, sp=1.9), t2o=L_(tur, 2, 4.6, 4.0, 2.4, 5.4, .13, sp=1.3), arm=arm, arm1=L_(arm, 1), rbu=rbu, asroc=asroc, crot=crot, fregat=fregat, topsail=topsail, smartl=smartl, bar=bar, bar2=L_(bar, 8, 2.4), yagi=yagi, ball=ball, apar=apar, kdish=kdish, ras=ras, king=king, jib=jib, aframe=aframe, drum=drum, mine=mine, ags=ags, lcm=lcm, rhib=rhib, helo=helo,
+    cans4=L_(cans, 4), cans2=L_(cans, 2), cans2w=L_(cans, 2, rows=1), cans3=L_(cans, 3, rows=1), cans1=L_(cans, 1, rows=1), box4=L_(cans, 4, sq=True, r=.5, l=5.2), box2=L_(cans, 2, sq=True, r=.5, l=5.2, rows=1), box1=L_(cans, 1, sq=True, r=.6, l=5.4, rows=1), big4=L_(cans, 4, 10, .95), big4f=L_(cans, 4, 11, 1.0, rows=1, pitch=8), big2=L_(cans, 2, 10.5, 1.0, rows=2), big3=L_(cans, 3, 8.8, .85, rows=1), big2h=L_(cans, 2, 9.6, .8), hy3=L_(cans, 3, 7.2, .9, rows=1, sq=True, pitch=9))
+AFT = {'crane', 'jib', 'ras', 'king', 'aframe', 'drum', 'mine', 'nav', 'ds', 'ball', 'band', 'sps49', 'sps40', 'smartl', 'fregat', 'topsail', 'bar', 'bar2', 'yagi', 'd3', 't967', 't992', 't993', 't965', 'apar', 'art', 'lcm', 'rhib', 'helo', 'kdish'}  # always face forward unless told otherwise
+
+class Fleet(Ship):
+    def __init__(s, L, B, hull, **k):
+        sh = []
+        for p in hull.split():
+            u, h = p.split(':'); u = float(u); h = [float(x) for x in h.split('|')]; sh += [(u, h[0])] + [(u + .006, x) for x in h[1:]]
+        s.top = []; super().__init__(L, B, sh, **k)
+    def roof(s, u, y=0): return max([s.z(u)] + [z for a, b, z, c, w in s.top if a <= u <= b and abs(y - c) <= w])
+    def item(s, t):
+        o, *a = t.split(); n = [float(x) for x in a if x[0] in '-.0123456789']; m = next((x for x in a if x[0] not in '-.0123456789'), None)
+        if o in ('b', 'd', 'br', 'hg', 'tow', 'f', '2f'):
+            u0, u1, w, h = n[:4]; c = (u0 + u1) / 2; base = s.roof(c) if o != 'd' else s.z(c); r = base - min(s.z(u0), s.z(u1)) if o[-1] != 'f' else base - s.z(c); y = n[4] if len(n) > 4 else 0; q = min(1, s.L / 90)
+            low = min(s.roof(u0 + (u1 - u0) * k / 6, y) for k in range(7)) if o != '2f' else base
+            if o != 'd' and low < base - .4: s.blk(u0, u1, w, low - min(s.z(u0), s.z(u1)), r + .3, m, i=0, y=y * s.B)
+            if o == 'br': s.bridge(u0, u1, w, r, r + h, f=1.4 * q, i=.6 * q, m=m)
+            elif o in ('f', '2f'):
+                for k in S2 if o == '2f' else (0,):
+                    with at(0, k * s.B * (y or .27), 0): s.funnel(u0, u1, w, r, r + h, m=m, b=1.4 * q)
+            elif o == 'tow': s.blk(u0, u1, w, r, r + h, m, f=min(2.4, (u1 - u0) * s.L * .26), b=min(1.8, (u1 - u0) * s.L * .2), i=min(1.8, w * s.B * .22))
+            else:
+                s.blk(u0, u1, w, r, r + h, m, f=.8 * q, b=.3 * q, i=.5 * q, y=y * s.B)
+                if o == 'hg': s.blk(u0 - .003, u0 + .002, min(.42, w * .6), r + .3, r + h * .8, 'gun')
+            s.top += [(u0, u1, base + h, k * (y or .27) if o == '2f' else 0 if o == 'f' else y, w / 2 + .01) for k in (S2 if o == '2f' else (1,))]
+        elif o == 'lat': base = s.roof(n[0]); d = base - s.z(n[0]); w = n[2] if len(n) > 2 else n[1] * .16; s.lat(n[0], d, d + n[1], w, w * .32, bays=max(3, int(n[1] / 3))); s.yard(n[0], base, n[1]); s.top.append((n[0] - .004, n[0] + .004, base + n[1], 0, .05))
+        elif o == 'pole': base = s.roof(n[0]); d = base - s.z(n[0]); s.pole(n[0], d, d + n[1], max(n[1] * .03, kit.MINR * 1.5), m or 'navyd'); s.yard(n[0], base, n[1]); s.top.append((n[0] - .004, n[0] + .004, base + n[1], 0, .05))
+        elif o == 'fl': s.flight(n[0], n[1], .8, s.roof((n[0] + n[1]) / 2) - s.z(n[0]) + .06)
+        elif o == 'v': d = s.roof((n[0] + n[1]) / 2) - s.z(n[0]); s.vls(n[0], n[1], n[2], d + .5)
+        elif o == 'rv':
+            for i in range(int(n[2])):
+                u = n[0] + (n[1] - n[0]) * i / max(1, n[2] - 1)
+                for k in S2 if len(n) > 3 else (0,):
+                    with at(s.x(u), k * s.B * (n[3] if len(n) > 3 else 0), s.roof(u)): cyl((0, 0, 0), (0, 0, .55), 1.25, 'navyd', n=20); cyl((0, 0, .55), (0, 0, .75), .4, 'gun', n=12)
+        elif o == 'pa':
+            z = s.z(n[0]) + n[3]; r = min(1.9, s.B * .1)
+            for x, yw in ((s.x(n[1]) - r * .9, 45), (s.x(n[0]) + r * .9, 135)):
+                for k in S2:
+                    with at(x, k * (n[2] * s.B / 2 - r * .45), z, yaw=k * yw, pitch=8): cyl((-4, 0, 0), (-.95, 0, 0), r, 'navyd', n=8); cyl((-.97, 0, 0), (-.85, 0, 0), r * .84, m or 'cream', n=8)
+        elif o == 'p': s.ports(n[0], n[1], n[2] if len(n) > 2 else -2.2, 4.5 if s.L > 70 else 3)
+        elif o == 'boats': s.boats(n[0], n[1], n[2] if len(n) > 2 else .42, max(3.6, min(8, s.L * .055)), m or 'orange')
+        elif o == 'rack': [cyl((s.x(.012 + i * 1.3 / s.L), k * s.B * .26, s.z(0) + .9), (s.x(.012 + i * 1.3 / s.L), k * s.B * .34, s.z(0) + .9), .4, 'gun', n=10) for i in range(5) for k in S2]
+        elif o == 'mines': [s.gear('mine', n[0] + (n[1] - n[0]) * i / 9, k * .32, 0, 1, None) for i in range(10) for k in S2]
+        elif o == 'rail': s.band(n[0], n[1], m or 'blue')
+        elif o == 'stripe': s.stripe(n[0], n[1], m or 'blue')
+        elif o == 'well': d = s.z(0); box(s.x(0) - .1, 0, d * .5, .3, s.B * n[0], d * .8, 'gun')
+        elif o == 'cargo': [s.blk(n[0] + (n[1] - n[0]) * i / n[2], n[0] + (n[1] - n[0]) * (i + .8) / n[2], n[3], 0, n[4], m or 'navyd', i=.3) for i in range(int(n[2]))]
+        else:
+            two = o[0] == '2' and o[1:].split('@')[0].split(':')[0] in GEAR; o = o[1:] if two else o; o, _, h = o.partition(':'); o, _, k = o.partition('@'); k = float(k or 1); u = n[0]; h = float(h) if h else None
+            if two:
+                for q in S2: s.gear(o, u, q * (n[1] if len(n) > 1 else .34), q * (n[2] if len(n) > 2 else 75), k, h)
+            else: s.gear(o, u, n[1] if len(n) > 1 else 0, n[2] if len(n) > 2 else (0 if u > .5 or o in AFT else 180), k, h)
+    def gear(s, o, u, y, yaw, k, h):
+        k *= 1.22 if s.L > 100 else 1.1
+        with at(s.x(u), y * s.B, s.roof(u, y) if h is None else s.z(u) + h, yaw=yaw, s=k): GEAR[o]()
+    def yard(s, u, z, h): w = min(4.6, h * .22); [cyl((s.x(u), -w * q, z + h * f), (s.x(u), w * q, z + h * f), max(h * .012, kit.MINR * .8), 'navyd', n=6) for f, q in ((.62, 1), (.82, .72))]
+    def side(s, u, t):
+        """Point on the hull side, t from 0 (waterline) to 1 (deck edge)."""
+        q = min(1, s.L / 110); z = .7 * q + (s.z(u) - .7 * q) * t; w = .25 + .75 * t; return s.x(u) - .05 * s.L * (1 - w) * u ** 8, s.half(u, 0) + (s.half(u, 1) - s.half(u, 0)) * (w if w < 1 else 1), z
+    def stripe(s, u, w, m, lean=.03):
+        """Coast-guard slash on both bows."""
+        for k in S2: P = [s.side(a, t) for t in (0, .5, 1) for a in (u + lean * t, u + w + lean * t)]; add(m, [(x, k * (y + .12), z) for x, y, z in P], [(0, 1, 3, 2), (2, 3, 5, 4)])
+    def band(s, u0, u1, m, a=.72, b=.86):
+        for k in S2: us = [u0 + (u1 - u0) * i / 12 for i in range(13)]; P = [s.side(u, t) for u in us for t in (a, b)]; add(m, [(x, k * (y + .1), z) for x, y, z in P], [(2 * i, 2 * i + 2, 2 * i + 3, 2 * i + 1) for i in range(12)])
+def build(L, B, hull, spec, cat=None, hb=None, extra=None, **k):
+    """cat = side hulls: (beam, offset from the middle, height, length as a fraction of the ship, where the deck starts to narrow). hb = beam of the middle hull; 0 leaves it out."""
+    if cat:
+        b, y, h, q, nose = cat; D = float(hull.split()[0].split(':')[1].split('|')[0]); X = lambda u: (u - .5) * L; w = y + b / 2
+        for c in S2:
+            with at((q - 1) * L / 2, c * y, 0): Ship(L * q, b, [(0, h), (.8, h), (1, h + .2)], k.get('m', 'navy'), fine=.5, transom=.9)
+        P = [(X(0), -w), (X(nose), -w), (X(.98 if not hb else nose + .12), -w * (.34 if not hb else .4)), (X(.98 if not hb else nose + .12), w * (.34 if not hb else .4)), (X(nose), w), (X(0), w)]; plan(P, h * .55, D - .05, k.get('m', 'navy')); plan(P, D - .05, D + .02, k.get('deck', 'deck'))
+    if cat and not hb: keep = ships.add; ships.add = lambda *a: None
+    s = Fleet(L, hb or B, hull, **k); s.B = B
+    if cat and not hb: ships.add = keep
+    [s.item(t.strip()) for t in spec.split(';') if t.strip()]; extra and extra(s); return s
+def ship(ids, hull, spec, az=-50, el=17, L=None, B=None, **k):
+    for i in ids.split():
+        if not os.path.exists(f'{DATA}/{i}.json'): continue
+        l, b = (L, B) if L and B else dims(i); b = B or b; l = L or l; k.setdefault('keel', min(1.4, l * .012))
+        MODELS[i] = dict(fn=(lambda l=l, b=b: build(l, b, hull, spec, **k)), ids=[i], size=l, side='side', az=az, el=el, roll=0, plat=[])
+def old(i, src):
+    if os.path.exists(f'{DATA}/{i}.json'): MODELS[i] = dict(OLD[src], ids=[i], plat=[])
+
+# ---------- destroyers and cruisers ----------
+FL = 'fl .01 .14; '
+C, J, V_ = dict(m='chn'), dict(m='jsdf'), dict(m='sov')
+ship('type-055', '0:6 .72:6.6 1:11.5', FL + 'hg .15 .30 .94 6.6; ram .275; b .29 .48 .92 6; v .335 .39 .4; f .405 .46 .4 5.5; b .47 .74 .96 7.4; tow .49 .56 .34 7; br .60 .73 .8 5; tow .61 .70 .5 9; pa .605 .712 .62 16.6 navyd; pole .655 6; v .775 .85 .5; gk .752; mk45@1.15 .895; boats .43 2', **C)
+ship('type-052d', '0:5.6 .72:6.2 1:10.4', FL + 'hg .15 .255 .86 6.2; ram .235; b .25 .50 .8 5; v .27 .315 .4; yagi .36; f .405 .465 .42 6.4; b .49 .735 .95 6.4; pole .52 12; br .60 .725 .78 4.4; tow .60 .69 .44 4; pa .60 .712 .74 9.8 navyd; pole .635 13; d3 .635; v .765 .825 .48; gk .74; mk45@1.12 .885; boats .44 2', **C)
+ship('type-052c', '0:5.6 .72:6.2 1:10.4', FL + 'hg .15 .255 .86 6.2; gk .235; b .25 .50 .8 5; rv .28 .28 1 .18; yagi .36; f .405 .465 .42 6.4; b .49 .735 .95 6.4; 2cans4 .545 .2 90; br .60 .725 .78 4.4; tow .60 .69 .44 4; pa .60 .712 .74 9.8; pole .635 13; d3 .635; rv .765 .825 3 .13; gk .74; fr100 .885; boats .44 2', **C)
+ship('sovremenny-class', '0:5.6 .13:5.8|7.2 .7:7.8 .84:9.4 1:12.6', 'p .15 .9; ak130 .075; arm .165; b .19 .31 .7 3.4; d3f@.8 .275 0 180; fl .335 .455; b .455 .52 .7 5; f .46 .525 .56 9; b .52 .73 .86 5.4; lat .555 13; fregat .555; tow .59 .625 .3 9; br .64 .725 .7 4.4; band .685; 2big4@.86 .625 .47 6; d3f@.55 .60; arm .785; ak130 .875; 2ak630 .74 .3 30; rbu .82 .22; rbu .82 -.22; boats .40 2.4', **V_)
+ship('udaloy-class', '0:5 .125:5.2|7.4 .74:8 .86:10 1:13', 'p .15 .9; fl .01 .12; hg .135 .205 .8 3.6; rv .225 .245 2; b .21 .72 .6 4.4; 2f .29 .34 .28 8 .17; lat .365 14; bar2 .365; b .42 .54 .5 3; 2f .455 .505 .28 7 .17; b .54 .725 .7 3; br .63 .72 .62 4.6; lat .575 13; fregat .575; d3f@.7 .665; 2big4@.76 .655 .45 5; 2tt .40 .42; fr100 .795; fr100 .875; rv .93 .955 2; 2ak630 .52 .36 80; boats .35 4 .42', **V_)
+ship('kirov-class', '0:8 .13:8|10 .6:10.6 .8:12.4 1:17', 'p .15 .9; fl .01 .12; ak130@1.15 .165; b .20 .73 .62 5; b .26 .42 .5 5; d3f .30 0 180; 2band .37 .12; lat .40 12; bar2 .40; f .455 .53 .5 14; topsail .49; b .54 .72 .56 5; tow .56 .65 .44 14; fregat .60; br .65 .725 .5 7; d3f .69; 2ak630 .62 .3 60; 2ak630 .34 .32 100; b .76 .80 .4 .8; rv .775 .86 5 .14; 2ak630 .745 .3 20; rbu .93; boats .44 4 .4', **V_)
+ship('kynda-class', '0:4.6 .74:5.2 .86:7 1:10', 'p .05 .9; t2o .075; t2o .165; b .20 .24 .4 1.6; dir .225; big4f .325 0 180; b .39 .70 .6 4; tow .415 .455 .4 13; f .47 .525 .44 7; bar2 .435; tow .55 .60 .4 14; bar2 .575; f .605 .645 .42 7; br .645 .705 .6 4.6; d3f@.6 .67; big4f .765; arm .875 0; rbu .935 .12; rbu .935 -.12; 2tt .50 .42; boats .36 3 .4', **V_)
+ship('kara-class', '0:5 .125:5.2|7.6 .74:8.2 .86:10 1:13', 'p .15 .9; fl .01 .12; hg .135 .18 .5 2; b .17 .73 .6 4; arm .195; d3f .255 0 180; lat .31 11; f .36 .45 .6 11; b .50 .60 .5 5; tow .515 .585 .4 11; topsail .55; b .60 .72 .6 3; br .64 .715 .62 5; bar2 .31; d3f .675; arm .775; 2big4@.76 .665 .45 5; 2t2o@.7 .47 .4 80; 2tt .42 .43; 2ak630 .40 .3 90; rbu .87 .15; rbu .87 -.15; boats .33 3 .42', **V_)
+ship('horizon-class', '0:6 .72:6.6 1:11', FL + 'hg .155 .30 .94 6.8; mk75@.9 .25 0 180; b .29 .50 .84 5.4; f .305 .355 .36 5; tow .375 .41 .36 6; smartl .392; 2exo .45 .2 90; f .47 .515 .4 6.4; b .50 .745 .96 6.8; br .62 .735 .8 4.8; tow .575 .665 .5 11; ball@1.1 .62; pole .56 9; v .775 .845 .5; 2mk75 .895 .2 12; boats .42 1.6')
+ship('visakhapatnam-class kolkata-class', '0:5.6 .72:6.4 .86:8.6 1:12', FL + 'hg .15 .27 .9 6; v .285 .315 .4; b .27 .50 .8 4.8; f .30 .355 .4 7; bar2@.95 .39; tow .375 .405 .3 5; f .475 .53 .4 7.4; b .51 .735 .94 6.2; br .61 .725 .8 4.6; tow .575 .665 .46 11; pa .575 .67 .5 19.5; pole .62 8; v .765 .815 .46; rbu .84 .14; rbu .84 -.14; mk75 .895; 2ak630 .43 .4 90; 2ak630 .70 .38 70; boats .24 1.4', m='pale')
+ship('murasame-class', '0:5.6 .76:6.2 1:10', 'fl .01 .165; hg .17 .295 .84 6.2; phx .275; b .29 .60 .72 4.8; f .325 .385 .46 7; v .43 .47 .42; 2harp .42 .16 90; f .505 .56 .46 7; b .56 .745 .9 5.6; br .63 .735 .8 4.4; lat .585 15; d3 .585; dir .69; phx .755; v .785 .815 .42; mk75 .885; boats .40 2 .42; spg .31 0 180', **J)
+ship('takanami-class', '0:5.6 .76:6.2 1:10', 'fl .01 .165; hg .17 .295 .84 6.2; phx .275; b .29 .60 .72 4.8; f .325 .385 .46 7; 2harp .44 .16 90; f .505 .56 .46 7; b .56 .745 .9 5.6; br .63 .735 .8 4.4; lat .585 15; d3 .585; dir .69; phx .755; v .775 .83 .44; o127 .89; boats .40 2 .42; spg .31 0 180', **J)
+ship('akizuki-class', '0:5.6 .76:6.4 1:10.2', 'fl .01 .165; hg .17 .30 .9 6.4; pa .17 .29 .9 5 navyd; phx .275; b .29 .60 .8 5; f .33 .39 .46 7; 2harp .445 .16 90; f .505 .555 .46 7; b .56 .75 .94 6.4; br .63 .74 .86 5.4; pa .60 .735 .9 9.6 navyd; tow .59 .635 .34 6; lat .612 11; phx .757; v .78 .835 .46; mk45 .89; boats .42 2 .42', **J)
+ship('asahi-class', '0:5.6 .76:6.4 1:10.2', 'fl .01 .165; hg .17 .30 .9 6.4; phx .275; b .29 .60 .8 5; f .33 .39 .46 7; 2harp .445 .16 90; f .505 .555 .46 7; b .56 .75 .94 6.4; br .63 .74 .86 5.4; tow .58 .65 .5 10; pa .58 .65 .56 18.5 navyd; pole .615 9; phx .757; v .78 .835 .46; mk45 .89; boats .42 2 .42', **J)
+ship('kdx1', '0:5 .74:5.8 1:9.4', 'fl .01 .165; hg .17 .325 .88 6; gk .30; stir@.8 .33 0 180; b .32 .56 .76 4.4; sps49 .365; f .40 .47 .46 6.4; 2harp .515 .16 90; b .55 .745 .9 5.4; br .62 .735 .8 4.4; tow .575 .63 .36 9; d3 .60; pole .59 7; stir@.8 .69; gk .755; v .785 .82 .4; o127 .885; boats .36 2 .42', m='pale')
+ship('choe-hyon-class', '0:5.4 .74:6 1:10', FL + 'b .15 .30 .84 4.6; v .20 .28 .5; b .29 .50 .8 5; ak630 .315 0 180; f .40 .455 .42 5.4; 2box4 .36 .16 90; b .49 .745 .95 6.4; br .60 .735 .82 4.6; tow .57 .665 .5 9; pa .57 .67 .54 17.5 navyd; pole .62 7; ds .70; ak630 .757; v .785 .855 .5; mk45@1.1 .895; boats .45 1.4', m='pale')
+ship('zumwalt', '0:7.5 1:8.6', 'fl .03 .22; b .27 .36 .7 5; b .34 .615 .84 9; tow .35 .60 .66 11; pa .36 .59 .62 13 navyd; ags .70; ags .805; pole .47 3', m='navyd', rake=-.07, flare=1.35, transom=.7)
+SPR = '0:5.4 .115:5.4|7.6 .74:8.2 .86:10 1:12.4'
+ship('kee-lung-class', SPR, 'p .2 .86; mk45 .068; arm .155; fl .215 .33; b .335 .56 .82 5.4; f .40 .46 .5 8.6; b .55 .735 .86 5.2; f .565 .615 .5 9; lat .525 19; sps49 .525; b .62 .72 .7 3; br .65 .728 .8 4; lat .635 13; d3 .635; phx .43 .28 90; phx .60 -.36 -90; spg .67; spg .36 0 180; 2harp .49 .16 90; arm .81; mk45 .875; boats .47 2')
+ship('forrest-sherman-class', '0:4 .55:4.6 .76:6 1:9', 'p .08 .92; mk42 .07; b .12 .70 .56 2.8; mk42 .175; f .345 .395 .4 8; lat .425 14; sps40 .425; f .49 .54 .4 8; b .57 .70 .66 2.8; lat .575 15; bar .575; br .61 .69 .56 4; dir .65; asroc .745; 2tt .46 .4; mk42 .85; rack; boats .44 3 .42 navyd')
+ship('gearing-class', '0:3.4 .5:4 .76:5.2 1:8', 'p .08 .92; t2 .065; b .12 .70 .5 2.8; hg .20 .29 .5 3; fl .125 .195; f .345 .39 .36 8; asroc@.85 .435; f .485 .53 .36 8; b .56 .70 .6 2.6; lat .565 15; sps40 .565; br .605 .685 .5 3.8; dir@.8 .645; 2tt .30 .42; b .72 .78 .4 1.4; t2 .85; lat .315 7; boats .40 3 .42 navyd')
+KASH = '0:4.6 .75:5.6 .87:7.6 1:10.6'
+ship('kashin-class', KASH, 'p .05 .92; t2o .07; arm .16; b .20 .71 .56 3.4; d3f@.7 .215 0 180; 2f .27 .32 .26 6 .19; lat .36 12; bar2 .36; tt4@.9 .41; 2f .455 .505 .26 6 .19; lat .55 14; d3 .55; br .60 .70 .56 5; d3f@.7 .665; arm .78; t2o .87; rbu .73 .3; rbu .73 -.3; boats .39 3 .42', **V_)
+ship('rajput-class', KASH, 'p .05 .92; fl .02 .13; hg .135 .18 .4 2.4; arm .205; b .23 .71 .56 3.4; d3f@.7 .245 0 180; 2f .285 .33 .26 6 .19; lat .37 12; bar2 .37; tt4@.9 .415; 2f .455 .505 .26 6 .19; lat .55 14; d3 .55; br .60 .70 .56 5; d3f@.7 .665; 2cans1@1.3 .72 .36 8; arm .78; t2o .87; boats .39 3 .42', m='pale')
+KOT = '0:3.6 .5:4.2 .76:5.6 1:8.6'
+ship('kotlin-class', KOT, 'p .06 .92; t2@1.05 .115; b .17 .70 .5 2.8; b .19 .24 .3 2; b40 .215; f .335 .39 .38 8; lat .41 10; tt4@1.05 .455; f .51 .56 .38 8; tow .575 .605 .3 9; pole .59 9; bar .59; br .625 .70 .54 5; dir .66; b40 .73; t2@1.05 .835; rbu .91; rack; boats .47 3 .42 navyd', **V_)
+ship('type-051-destroyer', KOT, 'p .06 .92; t2@1.05 .095; hy3 .17 0 180; b .21 .70 .5 2.8; d3f@.5 .235 0 180; lat .30 10; f .335 .39 .4 8; bar .30; hy3 .455; f .52 .57 .4 8; tow .585 .61 .3 9; pole .597 8; bar .597; br .625 .70 .56 5; band@.7 .665; b40 .735; t2@1.05 .845; rbu .915; rack; boats .42 3 .42 navyd', **C)
+ship('type-051b-destroyer', '0:5.4 .72:6 1:10', FL + 'hg .15 .27 .84 5.6; 2oer35@.9 .245 .24; b .27 .74 .7 4.6; lat .32 8; bar2 .32; f .39 .47 .46 7.4; 2cans4 .515 .15 90; b .56 .735 .9 4.4; br .63 .725 .78 4.4; tow .575 .63 .32 9; d3 .60; pole .59 7; ds .67; 2oer35@.9 .755 .3 20; crot .80; t2@.95 .88; boats .43 3', **C)
+ship('type-051c-destroyer', '0:5.4 .72:6 1:10', FL + 'b .145 .30 .84 4; rv .18 .23 2 .15; d3f .275 0 180; b .30 .74 .7 4.6; f .40 .47 .46 8; lat .345 8; 2cans4 .52 .15 90; b .56 .735 .9 4.6; br .63 .725 .78 4.4; lat .59 13; topsail@.75 .59; band .67; 2gk .755 .3 25; rv .80 .80 1 .13; fr100 .885; boats .43 3', **C)
+ship('type-052-destroyer', '0:5 .72:5.6 1:9.4', FL + 'hg .15 .26 .84 5.4; 2oer35@.9 .235 .24; b .26 .74 .72 4.4; lat .315 8; bar2 .315; f .385 .46 .46 7; 2cans4 .505 .15 90; b .55 .735 .9 4.4; br .625 .725 .78 4.4; lat .585 12; d3 .585; ds .67; 2oer35@.9 .755 .3 20; crot .795; t2@.95 .88; boats .42 3', **C)
+ship('type-052b-destroyer', '0:5.6 .72:6.2 1:10.4', FL + 'hg .16 .25 .8 5.8; arm .275; b .24 .30 .7 3; b .30 .74 .8 5; 2spg .325 .2 150; lat .355 8; bar2 .355; f .405 .47 .44 7; 2cans4 .515 .15 90; b .56 .735 .92 5; br .63 .725 .78 4.4; tow .575 .63 .34 9; fregat .60; band .67; 2gk .50 .36 90; b .755 .82 .5 1.4; arm .79; fr100 .885; boats .43 2.4', **C)
+JDD = '0:5 .16:5|7 .74:7.6 1:11.4'
+ship('hatakaze-class', JDD, 'p .18 .9; fl .01 .15; mk42 .20; b .23 .74 .72 3.6; phx@.95 .40 .3 90; phx@.95 .40 -.3 -90; f .44 .52 .5 9; lat .555 15; d3 .555; b .575 .74 .84 3.6; br .64 .735 .78 4.4; 2spg .665 .16 0; asroc .765; mk42 .83; mk13 .905; 2harp .33 .15 90; boats .35 3', **J)
+ship('hatsuyuki-class', '0:4.6 .72:5.4 1:9', 'p .2 .9; mk29 .055; fl .10 .235; hg .24 .37 .84 5.8; b .36 .74 .74 4.2; f .44 .52 .5 7; 2harp .40 .2 90; lat .57 14; bar .57; b .58 .74 .86 3.4; br .64 .735 .8 4.2; dir .68; 2phx .60 .32 90; asroc .775; mk75 .88; boats .47 3', **J)
+ship('asagiri-class', '0:4.8 .72:5.6 1:9.4', 'p .2 .9; mk29 .05; fl .09 .215; hg .22 .36 .9 7.4; b .35 .74 .74 4.2; f .39 .445 .46 7.4; lat .465 11; f .51 .565 .46 7.4; 2harp .485 .2 90; lat .60 13; d3 .60; b .61 .74 .86 3.4; br .65 .735 .8 4.2; dir .69; 2phx .57 .34 90; asroc .78; mk75 .88; boats .33 3', **J)
+ship('tachikaze-class', '0:4.6 .72:5.4 1:9.4', 'p .05 .92; mk13 .075; mk42 .175; b .22 .74 .72 3.6; spg .27 0 180; f .36 .425 .48 8; lat .39 9; sps40 .39; f .52 .58 .48 8; lat .55 10; d3 .55; b .59 .74 .84 3; br .64 .735 .78 4.4; spg .665; dir .69; asroc .79; mk42 .88; 2harp .47 .16 90; boats .45 3', **J)
+HAR = '0:5 .30:5|7.4 .74:8 1:12'
+ship('haruna-class', HAR, 'p .32 .92; fl .01 .27; hg .29 .44 .92 6.6; phx .41 .3 90; phx .41 -.3 -90; b .43 .73 .74 4; f .46 .535 .5 9; lat .50 7; d3 .50; b .56 .725 .84 4; br .62 .72 .78 4.6; lat .585 8; dir .665; mk29 .30 0 180; asroc .74; mk42@1.05 .80; mk42@1.05 .885; boats .45 3', **J)
+ship('shirane-class', HAR, 'p .32 .92; fl .01 .27; hg .29 .42 .92 6.6; mk29 .30 0 180; b .41 .73 .74 4; f .425 .47 .44 9; lat .45 6; f .52 .57 .44 9; phx .495 .32 90; phx .495 -.32 -90; lat .54 8; d3 .54; b .575 .725 .84 4; br .63 .72 .78 4.6; dir .675; asroc .74; mk42@1.05 .80; mk42@1.05 .885; boats .45 3', **J)
+ship('type45', '0:6.4 .74:7 1:11.4', FL + 'hg .16 .32 .92 8; tow .285 .315 .3 6; smartl .30; b .31 .52 .84 5.4; f .435 .495 .42 9; phx@.95 .46 .38 90; phx@.95 .46 -.38 -90; 2exo .755 .16 70; b .50 .75 .94 7; br .63 .74 .86 5; tow .575 .665 .5 17; ball@1.15 .62; tow .40 .425 .24 13; v .78 .845 .5; mk8@1.1 .90; boats .38 1.8', m='rn', deck='rndeck')
+ship('durand-de-la-penne-class', '0:5.4 .16:5.4|7 .74:7.8 1:11.4', 'p .2 .9; fl .01 .165; hg .17 .27 .84 4.6; mk13 .245; b .27 .74 .74 4; mk75@.9 .295 0 180; f .375 .43 .46 8; lat .345 10; d3 .345; f .505 .56 .46 8; b .57 .74 .88 4; br .64 .735 .8 4.4; lat .60 10; bar2 .60; spg .67; 2mk75@.9 .60 .4 80; mk29 .79; o127 .885; 2cans2 .465 .2 90; boats .44 3', m='pale')
+MEKO = '0:5.2 .74:6 1:9.6'
+ship('almirante-brown-class', MEKO, FL + 'hg .16 .29 .84 5.6; mk29 .245; b40 .20 0 180; b .28 .74 .76 4.4; 2f .40 .455 .24 5 .2; b .54 .74 .86 3.4; br .63 .73 .78 4.4; lat .57 12; bar .57; tow .345 .375 .3 5; bar2 .36; band@.8 .67; 2exo .49 .14 90; 2b40 .335 .3 100; b40 .765; o127 .87; boats .46 2')
+ship('iroquois-class', '0:5 .13:5|7 .74:7.6 1:11', 'p .15 .9; fl .13 .27; hg .275 .40 .92 7; phx .385; f .42 .485 .5 8; b .40 .74 .78 4.4; tow .50 .53 .34 9; bar2 .515; b .54 .74 .88 3.6; br .63 .735 .8 4.4; lat .575 12; d3 .575; stir@.9 .67; stir@.9 .33 0 180; v .775 .825 .44; mk75 .885; boats .49 2')
+ship('delhi-class', '0:5.6 .72:6.4 .86:8.6 1:12', FL + 'hg .16 .27 .9 5.8; arm .30; b .27 .33 .7 2; b .33 .74 .74 4.6; 2spg .345 .2 150; f .37 .43 .46 8; bar2@1.05 .465; lat .45 7; f .505 .56 .46 8; b .57 .735 .92 4.8; br .63 .725 .78 4.4; lat .59 12; fregat .59; band .68; arm .775; 2cans4@.95 .745 .3 14; rbu .83 .14; rbu .83 -.14; fr100 .895; 2ak630 .52 .4 90; boats .40 3', m='pale')
+ship('long-beach', '0:6.4 .6:7 .8:9 1:13.6', 'p .05 .92; arm .09; b .16 .66 .6 5; b .20 .27 .5 4; spg@1.3 .235 0 180; five .36 .3 90; five .36 -.3 -90; asroc .47; lat .335 16; sps40 .335; b .56 .70 .74 6; tow .59 .69 .66 15; pa .59 .69 .66 22; br .635 .69 .62 4; pole .64 8; spg@1.3 .715; b .705 .76 .5 4; spg@1.3 .74; arm .80; b .78 .82 .4 1; arm .875; boats .43 5 .36 navyd')
+ship('leahy-class', '0:5 .13:5|7.4 .7:8 .86:10 1:13', 'p .15 .9; arm .16; b .20 .73 .66 4.4; 2spg .235 .1 180; 2spg .28 .1 180; f .355 .425 .46 13; lat .39 9; sps49 .39; f .52 .585 .46 13; lat .55 10; d3 .55; b .60 .72 .76 3.6; br .65 .72 .7 4; 2spg .675 .14 0; asroc .775; arm .87; 2harp .46 .16 90; 2phx .46 .34 90; boats .47 3 .4 navyd')
+ship('virginia-class-cruiser', '0:5.4 .74:7.6 .86:9.6 1:12.6', 'p .05 .9; fl .01 .09; arm .165; mk45 .245; b .29 .74 .74 4.6; b .33 .44 .6 4; spg .32 0 180; spg .355 0 180; phx .30 .3 100; b .53 .73 .76 5; br .64 .725 .76 4.4; tow .39 .43 .34 6; lat .41 12; sps49 .41; tow .565 .615 .36 6; lat .59 12; d3 .59; spg .665; spg .695; mk45 .79; arm .875; 2harp .755 .2 40; boats .48 3 .42 navyd')
+ship('sverdlov-class', '0:6 .56:6.8 .8:9 1:13', 'p .08 .92; t3@1.1 .11; b .155 .74 .5 3; b .165 .21 .4 .8; t3@1.1 .195; 2t2@.9 .33 .36 100; f .435 .48 .4 12; 2t2@.9 .40 .36 90; f .575 .62 .4 12; 2t2@.9 .53 .36 80; lat .39 18; bar2 .39; tow .635 .665 .4 14; pole .65 11; bar2 .65; b .66 .73 .5 5; br .675 .725 .46 5; dir@1.3 .70; dir@1.3 .30 0 180; b .745 .80 .44 3; t3@1.1 .77; t3@1.1 .855; 2b40 .60 .34; boats .48 4 .4 navyd', deck='wood', **V_)
+ship('kresta-i-class', '0:5 .74:6.8 .87:9 1:12', 'p .05 .92; fl .01 .09; hg .10 .15 .5 3.6; arm .195; b .16 .71 .56 4; d3f .255 0 180; 2t2o@.7 .31 .34 100; b .35 .60 .5 4; f .43 .50 .48 8; tow .505 .56 .44 13; topsail@.9 .535; lat .40 12; bar2 .40; b .57 .70 .6 4; br .635 .705 .62 5; d3f .665; 2big2@.86 .655 .45 5; arm .80; rbu .89 .14; rbu .89 -.14; 2tt .36 .42; boats .39 5 .4', **V_)
+ship('kresta-ii-class', '0:5 .74:6.8 .87:9 1:12', 'p .05 .92; fl .01 .10; hg .11 .16 .5 3.6; arm .205; b .17 .71 .56 4; d3f .265 0 180; 2t2o@.7 .32 .34 100; b .35 .60 .5 4; f .43 .50 .48 8; tow .505 .56 .44 13; topsail .535; lat .40 12; bar2 .40; b .57 .70 .6 4; br .635 .705 .62 5; d3f .665; 2big4@.74 .655 .45 5; arm .80; rbu .89 .14; rbu .89 -.14; 2tt .36 .42; 2ak630 .47 .34 90; boats .39 5 .4', **V_)
+ship('vittorio-veneto', '0:7.4 .30:7.6 .6:8 .84:10.4 1:13.4', 'p .05 .9; fl .02 .26; b .31 .74 .74 4; 2mk75@.8 .33 .32 100; f .405 .465 .46 12; lat .37 14; bar2 .37; 2mk75@.8 .48 .4 90; f .54 .60 .46 12; lat .575 10; d3 .575; b .61 .735 .8 4; br .655 .73 .72 4.6; 2dir .68 .14 0; 2mk75@.8 .65 .42 60; arm .82; b .79 .85 .5 1; o127@.7 .75; 2cans2 .50 .2 90; boats .44 4', m='pale')
+ship('tiger-class', '0:6 .56:6.8 .8:8.6 1:11.8', 'p .08 .92; fl .02 .19; hg .20 .34 .8 8; b .33 .74 .6 3.4; f .435 .485 .42 11; f .575 .625 .42 11; lat .395 17; t965@.9 .395; lat .54 17; bar2 .54; b .63 .735 .62 5; br .665 .73 .54 4.4; t909@.6 .70; 2seacat .37 .36 100; mk6 .77; b .755 .79 .4 1; t26@1.05 .855; boats .47 4 .42 navyd', m='rn', deck='rndeck')
+ship('colbert', '0:6 .62:6.6 .84:9 1:12.4', 'p .06 .92; fl .01 .09; slug .165; b .20 .74 .56 3.6; t901 .265 0 180; f .455 .515 .44 13; lat .39 18; bar2 .39; 2t2o .37 .34 95; 2t2o .56 .36 85; tow .58 .62 .36 12; pole .60 12; topsail@.8 .60; b .62 .735 .6 6; br .665 .73 .54 5; dir@1.2 .70; 2exo .745 .2 30; fr100 .81; b .79 .82 .4 1.4; fr100 .875; boats .43 5 .4 navyd', m='pale')
+ship('belknap-class', '0:5 .13:5|7.4 .7:8 .86:10 1:13', 'p .15 .9; mk42 .055; fl .14 .245; hg .25 .33 .8 5; b .32 .73 .68 4.4; spg .345 .1 180; spg .345 -.1 180; f .38 .445 .46 11; lat .415 9; sps49 .415; f .525 .585 .46 11; lat .555 10; d3 .555; b .60 .72 .78 3.6; br .65 .72 .7 4; 2spg .675 .14 0; arm .87; 2harp .48 .16 90; 2phx .49 .34 90; boats .47 3 .4 navyd')
+old('charles-f-adams-class', '_adams')
+
+# ---------- frigates ----------
+H1 = '0:5.2 .73:5.8 1:9.8'
+def stl(gun, aft='', *, hg='.155 .30 .94 6.2', mid='.29 .53 .84 4.8', fw='.51 .745 .96 6', br='.605 .735 .8 4.6', fn='f .42 .475 .4 6.4', tw='.565 .665 .46 10', top='d3 .615', vl='.775 .835 .46', ssm='2nsm .50 .15 90', x=''):
+    """Slab-sided modern frigate; every part can be swapped."""
+    return f'fl .01 .145; hg {hg}; b {mid}; {fn}; b {fw}; br {br}; tow {tw}; {top}; {"v " + vl + ";" if vl else ""} {gun}; {aft}; {ssm}; {x}; boats .37 1.8'
+ship('type-054a', H1, stl('mk75@1.05 .885', '2gk@.9 .285 .34 110', fw='.52 .74 .94 5.4', tw='.57 .63 .34 8', top='fregat .60', ssm='2cans4 .515 .15 90', x='lat .36 8; bar .36; band@.9 .675; 2spg .665 .22 0; rbu .755 .22; rbu .755 -.22; spg .33 0 180'), **C)
+ship('type-054b', H1, stl('fr100 .885', 'ram .275', tw='.575 .655 .5 11', top='apar .615', ssm='2cans4 .515 .15 90', x='gk .752; tow .36 .39 .3 7; ds .375; v .235 .265 .4'), **C)
+ship('gorshkov-class', H1, stl('ak130 .895', '2ak630 .26 .36 110', tw='.565 .67 .5 12', top='pole .615 6', ssm='', x='pa .565 .67 .56 18 navyd; v .755 .79 .4; ds .70; tow .385 .41 .28 5'), **V_)
+ship('krivak-class', '0:4.6 .4:4.8 .75:6 1:9.8', 'p .05 .9; mk75@1.05 .16 0 180; mk75@1.05 .245 0 180; b .28 .73 .6 3.6; f .40 .465 .46 7; crot@.8 .33 0 180; d3f@.6 .355 0 180; lat .53 13; bar2 .53; b .57 .72 .66 3; br .625 .715 .66 4.4; lat .60 8; d3 .60; d3f@.6 .665; crot@.8 .755; big4f@.9 .84; rbu .775 .3; rbu .775 -.3; 2tt .48 .4; boats .43 3 .42', **V_)
+ship('fremm', H1, stl('mk75 .895', 'mk75@.9 .225 0 180', hg='.155 .31 .94 6.6', tw='.565 .66 .5 11', top='ball@1.05 .615', ssm='2exo .505 .16 90', x='tow .43 .455 .3 11; ds .70'), m='pale')
+ship('la-fayette-class', H1, stl('fr100 .87', 'crot .25', fw='.51 .74 .96 5.6', tw='.58 .64 .36 9', top='d3 .61', vl=None, ssm='2exo .505 .16 90', fn='tow .38 .46 .5 8', x='b .745 .80 .7 1.4; ds .69; 2mg .47 .4 90'), m='pale')
+ship('kang-ding-class', H1, stl('mk75 .87', 'phx .25', fw='.51 .74 .96 5.6', tw='.58 .64 .36 9', top='d3 .61', vl=None, ssm='2cans2 .505 .16 90', fn='tow .38 .46 .5 8', x='b .745 .79 .7 1.4; ram@.9 .77; ds .69; 2b40 .47 .38 90'))
+ship('sachsen-class', H1, stl('mk75 .89', '2ram .245 .3 160', tw='.60 .665 .42 13', top='apar .632', ssm='2harp .49 .16 90', fn='2f .425 .48 .24 5.4 .2', x='tow .345 .385 .32 6; smartl .365; ram .757'), m='pale')
+ship('brandenburg-class', H1, stl('mk75 .89', 'ram .27', fw='.53 .74 .94 5.4', tw='.575 .635 .38 9', top='d3 .605', ssm='2exo .51 .16 90', fn='2f .39 .445 .24 6 .2', x='tow .335 .36 .3 6; bar2 .348; stir@.9 .69; stir@.9 .30 0 180; ram .757'), m='pale')
+ship('baden-class', H1, stl('o127 .885', '2ram .26 .32 160', hg='.16 .31 .94 6.6', tw='.58 .66 .5 12', top='d3 .62', vl=None, ssm='2nsm .47 .15 90', fn='2f .37 .42 .24 6 .2', x='tow .44 .475 .4 9; ds .457; b .76 .80 .6 1.4; rhib .53 .42; ram@.8 .78'), m='pale')
+ship('de-zeven-class', H1, stl('o127 .89', 'gk .27', tw='.595 .665 .44 12', top='apar .63', ssm='2harp .49 .16 90', fn='2f .425 .48 .24 5.4 .2', x='tow .35 .39 .32 6; smartl .37; gk .755'), m='pale')
+ship('iver-huitfeldt-class', '0:6.4 .73:7 1:11.4', stl('mk75 .895', 'mil .265', hg='.155 .32 .94 6.6', tw='.60 .67 .46 12', top='apar .635', vl='.35 .41 .4', ssm='2nsm .43 .12 90', fn='f .455 .505 .4 7', x='tow .325 .35 .32 6; smartl .337; mk75 .81; b .775 .83 .6 1'))
+ship('type31', '0:6.4 .73:7 1:11.4', stl('b57@1.1 .895', 'b40 .265', hg='.155 .32 .94 6.6', tw='.60 .67 .46 11', top='art@1.2 .635', vl='.35 .41 .4', ssm='', fn='f .455 .505 .4 7', x='b40 .76'), B=19.8, m='rn', deck='rndeck')
+ship('mogami-class', H1, stl('mk45 .895', 'ram@1.1 .27', fw='.50 .75 .98 7', br='.62 .74 .84 4', tw='.56 .69 .5 9', top='tow .60 .645 .2 7', vl='.775 .82 .4', ssm='', fn='f .40 .46 .4 6', x='pa .56 .70 .56 17 navyd; rhib .34 .43'), **J)
+ship('daegu-class', H1, stl('mk45 .885', 'phx .275', tw='.57 .64 .4 9', top='d3 .61', ssm='2cans4 .505 .15 90', x='stir@.8 .69'), m='pale')
+ship('incheon-class', H1, stl('mk45 .87', 'phx .275', tw='.57 .64 .4 9', top='d3 .61', vl=None, ssm='2cans4 .505 .15 90', x='b .745 .80 .7 1.4; ram@1.1 .775; stir@.8 .69'), m='pale')
+PERRY = 'p .1 .85; fl .02 .16; hg .17 .34 .9 5.8; b .34 .74 .84 5.2; br .64 .735 .84 3.6; f .33 .385 .42 4; phx .24; mk75 .47; lat .60 16; pole .60 5; lat .415 9; sps49@1.05 .675; stir .53; ds .69; {x}; mk13 .835; boats .4 2.6'
+ship('cheng-kung-class', '0:6.2 .72:6.4 .86:8.2 1:10.6', PERRY.format(x='2cans2 .50 .16 90; cans2 .555 .16 90; 2b40 .44 .4 90'))
+ship('istanbul-class', H1, stl('mk75 .885', 'gk .265', fw='.53 .74 .94 5.4', tw='.575 .635 .38 9', top='smartl@.8 .605', ssm='2cans4 .505 .15 90', x='stir@.8 .69; tow .36 .385 .3 6; ds .373'), m='pale')
+ship('valour-class', H1, stl('mk75 .885', '2oer35 .27 .24 170', tw='.575 .65 .44 10', top='d3 .615', ssm='2exo .505 .16 90', fn='tow .37 .43 .5 6', x='tow .44 .465 .3 8'), m='pale')
+ship('babur-class', H1, stl('mk75 .885', 'gk .265', fw='.53 .74 .94 5.4', tw='.575 .635 .38 9', top='smartl@.8 .605', vl='.77 .80 .36', ssm='2cans4 .505 .15 90', x='ds .69'), m='pale')
+def knox(gun='mk42 .83', x='', k='.41 .50 .54 14'): return f'p .08 .92; fl .01 .13; {"mk29 .035;" if not x else "phx .035;"} hg .16 .27 .84 5.4; b .27 .72 .7 3.6; f {k}; tow .435 .475 .3 6; sps40 .455; pole .465 8; b .55 .715 .84 3.4; br .61 .71 .76 4.4; stir@.8 .665; asroc .76; {gun}; {x}; 2tt .33 .42; boats .53 2.4 .43 navyd'
+ship('knox-class', '0:4.6 .72:5.6 .86:7.6 1:10.4', knox())
+ship('chi-yang-class', '0:4.6 .72:5.6 .86:7.6 1:10.4', knox(x='2box4@.7 .30 .24 110; d3 .69; 2b40@.9 .36 .36 90'))
+ship('garcia-class', '0:4.2 .72:5.2 .86:7 1:9.6', 'p .08 .92; fl .01 .13; hg .15 .27 .8 5.4; b .27 .72 .66 3.4; five .33 .0 180; f .42 .49 .5 12; tow .445 .475 .3 5; sps40 .46; pole .47 7; b .55 .715 .8 3.2; br .61 .71 .72 4.4; dir .66; asroc .765; five@1.1 .84; 2tt .37 .42; boats .53 2.4 .43 navyd')
+LEA = '0:4.4 .12:4.4|5.4 .72:5.8|7.8 .85:8.4 1:10.2'
+ship('leander-class', LEA, 'p .2 .86; limbo .10; fl .17 .275; hg .28 .37 .72 5.4; seacat .325; b .37 .66 .66 3.4; f .43 .505 .5 8; lat .40 8; t965 .40; b .545 .70 .78 2.6; br .60 .69 .7 4; lat .555 12; t993 .555; t910 .65; mk6 .81; boats .47 2.6 .43 navyd', m='rn', deck='rndeck')
+ship('nilgiri-class', H1, stl('mk75 .895', '2ak630 .265 .36 120', tw='.565 .665 .5 12', top='pole .615 7', ssm='', x='pa .565 .665 .56 18 cream; tow .37 .395 .3 6; bar2@.9 .383; ds .70; rbu .845 .14; rbu .845 -.14'), m='pale')
+ship('brahmaputra-class', '0:5 .74:6 1:9.6', 'p .15 .9; fl .01 .16; hg .17 .33 .9 6.4; b .33 .74 .76 4; f .42 .49 .48 8; lat .39 10; bar2 .39; b .55 .735 .88 3.6; br .61 .725 .78 4.4; lat .575 13; d3 .575; d3f@.55 .68; 2ak630 .52 .4 90; 2cans4@.9 .77 .22 10; mk75 .885; 2tt .48 .42; boats .45 2.6', m='pale')
+ship('godavari-class', '0:5 .74:6 1:9.6', 'p .15 .9; fl .01 .16; hg .17 .33 .9 6.4; b .33 .74 .76 4; f .42 .49 .48 8; lat .39 10; bar2 .39; b .55 .735 .88 3.6; br .61 .725 .78 4.4; lat .575 13; d3 .575; d3f@.55 .68; arm@.8 .80; 2cans1@1.3 .77 .36 8; 2ak630 .52 .4 90; t2o .885; 2tt .48 .42; boats .45 2.6', m='pale')
+ship('type23', '0:5.4 .73:6.2 1:10.4', FL + 'hg .16 .28 .88 6; b .28 .54 .76 4.2; f .40 .475 .52 7.6; 2t910@.9 .30 .22 150; b .53 .745 .9 5; br .63 .735 .8 4.4; tow .575 .625 .36 10; art .60; pole .585 7; 2t910@.9 .69 .2 20; 2harp .757 .14 60; b .77 .835 .42 1; rv .78 .83 3 .07; mk8@1.1 .895; 2oer35@.8 .50 .42 90; boats .34 2', m='rn', deck='rndeck')
+ship('maestrale-class', '0:4.6 .73:5.4 1:9', 'p .15 .9; fl .01 .16; hg .17 .31 .84 5.4; b .31 .74 .72 3.8; f .42 .485 .5 7; b .55 .735 .86 3.4; br .62 .725 .78 4.2; lat .575 12; bar2 .575; ds .67; mk29 .775; o127 .875; 2b40 .49 .4 90; 4cans .1' .replace('; 4cans .1', '') + '; 2box2 .30 .24 110; 2box2 .345 .22 110; dir@.8 .33 0 180; boats .45 2.6', m='pale')
+ship('lupo-class', '0:4.4 .73:5.2 1:8.8', 'p .1 .9; fl .02 .20; hg .21 .32 .82 5; mk29 .275; b .32 .74 .7 3.6; f .40 .47 .5 7; b .54 .735 .84 3.2; br .61 .725 .76 4; lat .57 12; bar2 .57; ds .665; o127 .865; 2b40 .49 .4 90; 2box2 .35 .3 110; 2box2 .755 .28 40; 2tt .30 .43; boats .45 2.4', m='pale')
+ship('talwar-class', '0:5.6 .6:5.9 .82:7.6 1:10.6', 'p .2 .88; fl .01 .14; hg .15 .26 .84 5.6; b .25 .52 .74 3.8; f .36 .43 .46 6; tow .455 .50 .3 7; bar2 .478; b .50 .73 .9 5.2; br .60 .715 .76 4; tow .545 .605 .4 9; fregat .575; band .655; 2spg .53 .3 90; arm .80; v .745 .775 .44; fr100 .895; rbu .85; 2ak630 .235 .33 130; 2tt .30 .42; boats .40 3.4', m='pale')
+ship('shivalik-class', '0:5.8 .73:6.6 .84:8 1:11', 'fl .01 .14; hg .15 .27 .92 6; b .26 .53 .82 4.4; f .37 .44 .44 6.4; tow .46 .50 .32 7; bar2 .48; b .52 .735 .94 5.6; br .61 .725 .8 4.4; tow .555 .62 .42 9; fregat .588; band .665; arm .80; v .755 .785 .44; mk75 .89; rbu .85 .12; rbu .85 -.12; 2ak630 .245 .34 130; boats .42 2.4', m='pale')
+ship('halifax-class', '0:5.6 .73:6.4 1:10', FL + 'hg .16 .31 .92 6.6; phx .275; b .31 .54 .8 4.4; f .39 .475 .52 8; 2v .0 .0 .0'.replace('; 2v .0 .0 .0', '') + '; sps49 .335; tow .50 .53 .34 9; b .54 .74 .92 5; br .635 .73 .8 4.2; tow .565 .615 .4 10; smartl@.7 .59; stir .68; stir .325 0 180; 2harp .515 .2 90; 2cans4@.7 .45 .36 90; b57@1.15 .875; boats .36 2.4')
+ANZ = '0:5.2 .74:6 1:9.8'
+ship('anzac-class', ANZ, FL + 'hg .16 .29 .86 5.8; b .28 .74 .8 4.6; 2f .385 .44 .24 5 .2; b .54 .74 .9 3.2; br .63 .73 .8 4.2; tow .575 .635 .46 14; ball@.9 .605; tow .345 .37 .3 6; sps49@.8 .357; v .305 .33 .4; 2harp .765 .16 70; mk45 .87; boats .47 2.4')
+ship('hydra-class', ANZ, FL + 'hg .16 .29 .86 5.8; phx .27; b .28 .74 .8 4.6; 2f .385 .44 .24 5 .2; b .54 .74 .9 3.2; br .63 .73 .8 4.2; lat .59 11; d3 .59; tow .345 .37 .3 6; bar2 .357; stir .68; v .305 .33 .4; 2harp .50 .16 90; phx .757; mk45 .87; boats .46 2.4')
+ship('barbaros-class', ANZ, FL + 'hg .16 .29 .86 5.8; b .28 .74 .8 4.6; 2f .385 .44 .24 5 .2; b .54 .74 .9 3.2; br .63 .73 .8 4.2; lat .59 11; d3 .59; tow .345 .37 .3 6; bar2 .357; stir .68; mk29 .32 0 180; 2harp .50 .16 90; gk@.9 .757; gk@.9 .25; mk45 .87; boats .46 2.4', m='pale')
+ship('karel-doorman-class', ANZ, FL + 'hg .16 .30 .9 6; gk .275; b .30 .74 .8 4.4; f .40 .465 .46 7; b .53 .74 .92 3.6; br .63 .73 .8 4.2; tow .565 .615 .4 10; d3 .59; smartl .345; stir .69; stir .315 0 180; 2harp .505 .16 90; mk75 .87; boats .37 2.4', m='pale')
+KOR = '0:5 .73:6 1:9.6'
+ship('kortenaer-class', KOR, 'p .15 .9; fl .01 .155; hg .17 .30 .86 5.8; gk .27; b .30 .74 .74 4.2; f .38 .445 .5 8; b .53 .74 .88 3.4; br .62 .73 .78 4.4; lat .58 11; bar .58; tow .345 .365 .3 6; bar2 .355; stir .66; ball@.75 .70; mk29 .79; mk75 .87; 2harp .50 .16 90; boats .47 2.6', m='pale')
+ship('bremen-class', KOR, 'p .15 .9; fl .01 .155; hg .17 .30 .88 5.8; 2ram .275 .28 170; b .30 .74 .76 4.4; f .37 .445 .52 7; b .53 .74 .88 3.4; br .62 .73 .78 4.4; lat .58 11; d3 .58; stir .66; ball@.75 .70; mk29 .79; mk75 .87; 2harp .50 .16 90; boats .47 2.6', m='pale')
+ship('floreal-class', '0:5.6 .7:6.2 1:9.6', 'p .2 .88; fl .02 .20; hg .21 .35 .9 5.6; b .35 .74 .8 4.2; 2f .37 .43 .24 5 .2; b .54 .74 .9 3.6; br .60 .73 .8 4.4; lat .57 10; bar .57; ds .67; fr100 .85; 2mg .50 .38 90; boats .47 2.6', m='pale')
+ship('fdi', '0:6 .73:6.6 1:9.8', stl('mk75 .89', 'ram .265', hg='.16 .32 .94 6.4', tw='.575 .675 .52 13', top='pole .625 6', vl='.765 .82 .46', ssm='2exo .50 .15 90', fn='tow .40 .47 .44 6', x='pa .575 .675 .58 19 navyd'), rake=-.03, m='pale')
+ship('thaon-di-revel-class', '0:6 .73:6.6 1:10.6', stl('lw127 .89', 'mk75@.95 .27 0 180', hg='.155 .31 .94 6.8', tw='.565 .66 .5 11', top='pole .615 6', vl='.765 .805 .42', ssm='', fn='f .355 .405 .4 6; f .46 .51 .4 6', x='pa .565 .665 .56 18 navyd; jib .435'), rake=-.02, m='pale')
+ship('tromp-class', '0:4.8 .73:6 1:9.8', 'p .1 .9; fl .01 .15; hg .16 .28 .86 5.8; mk13 .30; b .31 .74 .74 4.2; 2f .39 .45 .24 7 .2; b .55 .74 .88 3.4; br .63 .73 .78 4.4; ball@2 .655; pole .59 14; 2spg .33 .2 170; mk29 .785; t2o@1.05 .87; 2harp .50 .16 90; boats .47 2.6', m='pale')
+ship('suffren-class-frigate', '0:5.4 .73:7 1:11', 'p .1 .92; slug@.9 .075; b .13 .20 .6 3; d3f .17 0 180; b .24 .73 .68 4.2; f .43 .50 .5 13; pole .48 7; bar .48; b .55 .73 .82 3.6; br .60 .72 .74 4.4; ball@2.4 .645; dir .705; fr100@1.05 .80; fr100@1.05 .885; 2exo .36 .2 90; 2mg .52 .4 90; boats .36 3.6', m='pale')
+ship('tourville-class', '0:5 .73:6.4 1:10.4', 'p .1 .9; fl .01 .15; hg .16 .28 .86 6; crot .245; b .28 .73 .72 4.2; f .42 .485 .5 11; lat .45 6; bar2 .45; b .54 .73 .86 3.8; br .62 .72 .76 4.4; lat .575 9; bar .575; ds .67; fr100@1.05 .79; fr100@1.05 .875; 2exo .505 .2 90; 2tt .33 .42; boats .37 3.4', m='pale')
+ship('georges-leygues-class', '0:5 .73:6.2 1:10', 'p .1 .9; fl .01 .15; hg .16 .29 .86 6; crot .265; b .29 .73 .72 4.2; f .40 .47 .5 8; b .54 .73 .88 3.8; br .62 .72 .78 4.4; lat .58 12; bar2 .58; ds .67; fr100@1.05 .86; 2exo .505 .2 90; 2mg .755 .3 60; boats .35 3.4', m='pale')
+ship('cassard-class', '0:5 .73:6.2 1:10', 'p .1 .9; fl .01 .13; hg .145 .25 .86 5.6; mk13 .285; b .31 .73 .72 4.2; 2ram .235 .28 170; spg .325 .1 180; spg .325 -.1 180; f .40 .455 .5 8; b .52 .73 .88 3.8; br .62 .72 .78 4.4; ball@1.8 .57; lat .47 13; bar2 .47; ds .68; fr100@1.05 .86; 2exo .505 .22 90; boats .37 3.4', m='pale')
+ship('abukuma-class', '0:4.4 .72:5.2 1:8.6', 'p .1 .9; phx .06; b .12 .20 .6 2.6; 2harp .165 .12 90; b .22 .74 .74 3.6; f .31 .37 .46 6.4; asroc .42; f .485 .54 .46 6.4; b .57 .74 .9 3; br .62 .73 .78 4.4; lat .575 11; bar .575; ds .67; mk75 .87; 2tt .30 .42; boats .45 2.6', **J)
+ship('type-053h3', '0:4.6 .72:5.4 1:8.8', 'p .1 .9; fl .01 .165; hg .18 .30 .84 5.4; 2oer35@.9 .27 .26 130; b .30 .74 .74 3.6; f .40 .47 .48 7; lat .355 8; bar .355; b .54 .74 .88 3.2; br .61 .73 .78 4.2; lat .58 10; bar2 .58; band@.7 .67; 2cans4@.9 .505 .16 90; 2oer35@.9 .755 .3 20; crot .80; t2@.85 .88; boats .42 2.4', **C)
+ship('type-053', '0:3.6 .5:4 .74:5 1:8', 'p .06 .92; t2@.85 .11 0 180; 2oer35@.8 .19 .26 130; b .22 .72 .62 3; f .39 .45 .44 7.4; lat .34 9; bar .34; big2h@.85 .30 0 180; big2h@.85 .505 0 0; b .56 .71 .74 2.8; br .61 .70 .68 4.2; lat .575 9; bar .575; dir@.8 .655; 2oer35@.8 .74 .28 20; t2@.85 .84; rbu .90 .12; rbu .90 -.12; rack; boats .44 3 .42', **C)
+ship('ulsan-class', '0:4.2 .72:5 1:8.4', 'p .1 .9; mk75 .10 0 180; b40 .19 0 180; b .16 .22 .5 2.4; b .24 .74 .72 3.6; b40@.95 .27 0 180; f .39 .46 .48 7; b .54 .74 .88 3; br .60 .73 .78 4.2; lat .565 11; bar .565; ds .66; b40 .775; mk75 .865; 2cans4@.85 .49 .18 90; 2tt .33 .42; boats .47 2.6', m='pale')
+ship('gepard-class', '0:4.8 .72:5.6 1:9', 'p .15 .9; fl .01 .15; b .17 .30 .84 3; ak630 .25 0 180; b .30 .74 .78 4; f .37 .44 .48 6; 2cans4@.9 .33 .24 100; 2cans4@.9 .505 .24 90; b .54 .74 .92 3.4; br .61 .73 .8 4.2; tow .56 .615 .36 9; band .585; bar .59; ds .68; band@.6 .455; mk75 .88; gk .785; b .76 .80 .5 1.4; boats .42 2.4', m='pale')
+ship('formidable-class', H1, stl('mk75 .88', '2mg .27 .34 130', tw='.56 .68 .5 10', top='ball@1.05 .62', ssm='2harp .47 .18 90; 2harp .495 .18 90', fn='tow .36 .42 .5 6', x='pole .39 9'), m='pale')
+ship('naresuan-class', '0:5 .72:5.8 1:9.2', 'p .2 .9; fl .01 .155; hg .17 .29 .84 5.4; b .29 .74 .78 4.2; f .41 .475 .48 7; lat .355 7; bar2 .355; 2harp .505 .16 90; b .54 .74 .9 3.4; br .61 .73 .8 4.2; tow .57 .625 .36 8; d3 .60; stir .68; 2oer35@.9 .27 .26 130; 2oer35@.9 .755 .3 30; v .785 .815 .36; mk45 .88; boats .43 2.4', m='pale')
+ship('jose-rizal-class', H1, stl('mk75 .875', 'gk@.9 .27', tw='.57 .635 .4 9', top='d3 .605', vl='.765 .79 .3', ssm='2cans2 .505 .15 90', x='ds .69'), m='pale')
+ship('martadinata-class', H1, stl('mk75 .88', 'mil .27', tw='.565 .64 .44 10', top='smartl@.7 .605', vl='.765 .795 .34', ssm='2exo .505 .16 90', fn='tow .38 .44 .5 6', x='ds .69; pole .43 6'), m='pale')
+ship('lekiu-class', H1, 'fl .01 .17; hg .18 .32 .88 5.6; b .32 .74 .8 4.2; f .40 .475 .5 6; b .53 .74 .92 3.6; br .61 .73 .8 4.2; tow .565 .62 .38 9; d3 .595; tow .35 .375 .3 5; bar2 .363; ds .68; 2exo .50 .18 90; v .765 .81 .4; b57@1.15 .875; 2oer35@.8 .47 .42 90; boats .43 2', m='pale')
+ship('maharaja-lela-class', H1, stl('b57@1.15 .88', '2oer35@.8 .27 .3 130', tw='.565 .66 .5 11', top='pole .61 6', vl='.765 .80 .38', ssm='2nsm .505 .15 90', fn='tow .39 .45 .5 6', x='smartl@.7 .64'), m='pale')
+ship('tamandare-class', H1, stl('mk75 .88', '2mg .27 .34 130', tw='.57 .645 .44 11', top='d3 .61', vl='.765 .795 .34', ssm='2cans2 .505 .15 90', fn='tow .38 .44 .5 6', x='ds .69; b40 .28'), m='pale')
+ship('niteroi-class', '0:4.8 .72:5.6 1:9.2', 'p .1 .9; fl .10 .22; mk75@.0 .5'.replace('; mk75@.0 .5', '') + '; b40 .245 0 180; hg .27 .37 .84 5.4; mk29 .32 0 180; b .37 .74 .72 3.8; f .43 .495 .5 7; b .55 .74 .88 3.2; br .61 .73 .78 4.4; lat .575 11; bar .575; ds .67; 2exo .505 .2 90; 2b40 .395 .36 90; mk8@1.1 .86; rbu .795; boats .47 2.6', m='pale')
+ship('zulfiquar-class', H1, 'p .2 .88; fl .01 .16; hg .17 .30 .86 5.6; b .29 .74 .8 4.4; 2gk@.85 .275 .34 110; f .39 .46 .46 7; tow .35 .375 .3 6; bar2 .363; 2cans4 .505 .15 90; b .54 .74 .92 3.6; br .62 .73 .8 4.2; tow .57 .63 .36 8; d3 .60; band@.8 .675; crot .775; mk75 .875; rbu .82 .2; rbu .82 -.2; boats .43 2.4', m='pale')
+ship('neustrashimy-class', '0:5.4 .12:5.4|7 .74:7.6 1:11', 'p .15 .9; fl .01 .11; hg .125 .24 .86 4.6; b .24 .73 .72 4; gk .27; f .34 .40 .5 7; 2cans4 .455 .2 90; f .50 .555 .5 6; tow .425 .455 .3 5; bar2 .44; b .57 .73 .88 4; br .63 .72 .78 4.2; lat .59 9; fregat .59; d3f@.6 .67; rbu .765; rv .80 .84 3 .1; fr100 .885; boats .40 3', **V_)
+ship('koni-class', '0:4.2 .72:5.2 1:8.6', 'p .1 .9; mk75 .12 0 180; oer35@.9 .20 0 180; b .17 .23 .4 1.6; b .24 .72 .72 3.2; arm@.7 .27 0 180; f .37 .445 .5 6; lat .50 9; bar2 .50; b .55 .715 .84 3; br .60 .705 .74 4.2; lat .575 8; d3 .575; dir@.8 .65; oer35@.9 .745; mk75 .83; rbu .775 .24; rbu .775 -.24; boats .46 2.6', **V_)
+ship('petya-class', '0:3 .72:4.4 1:7.4', 'p .1 .9; mk75 .20 0 180; b .28 .72 .64 2.8; f .37 .45 .5 5; tt4@.9 .32; b .54 .71 .76 2.6; br .58 .70 .68 3.8; lat .555 11; bar .555; dir@.7 .645; mk75 .81; rbu .75 .22; rbu .75 -.22; rbu .10 .2 180; rbu .10 -.2 180; rack; boats .46 2.6 .4', **V_)
+ship('riga-class', '0:3 .5:3.4 .72:4.4 1:7.4', 'p .08 .92; t1@.9 .13 0 180; oer35@.8 .20 0 180; b .17 .72 .58 2.6; f .42 .475 .4 7; tt4@.95 .36; b .56 .71 .7 2.4; br .60 .70 .62 4; lat .555 11; bar .555; dir@.8 .655; oer35@.8 .735; t1@.9 .79; t1@.9 .865; rack; boats .48 2.6 .4', **V_)
+ship('freedom-class', '0:5.6 .65:6 1:9.6', 'fl .02 .30; hg .31 .47 .92 6.4; b .46 .75 .94 5.4; ram@1.1 .43; f .47 .52 .5 6; br .63 .74 .84 4.6; tow .545 .645 .5 9; d3 .60; pole .575 7; b57@1.15 .87; 2nsm .79 .16 40; 2mg .42 .36 110; boats .57 1.6')
+ship('independence-class', '0:8.6 .55:8.8 .8:8.2 1:7', 'fl .03 .33; b .345 .60 .72 5.4; hg .345 .49 .7 1; b .49 .76 .4 6.4; br .62 .745 .38 4.4; tow .54 .62 .26 9; art@1.2 .58; pole .56 7; ram .44; b57@1.15 .865; nsm .81 .0 30', m='pale', cat=(4.2, 13.4, 6.6, .56, .60), hb=14, fine=.42)
+ship('thetis-class', '0:5.6 .7:6.4 1:10', 'p .1 .9; fl .02 .20; hg .21 .34 .84 6; b .34 .74 .78 4.4; f .37 .445 .5 7; b .53 .74 .9 3.6; br .60 .73 .8 4.4; lat .565 12; bar2 .565; ball@.8 .68; mk75 .85; 2mg .50 .4 90; boats .46 2.6', m='pale')
+
+# ---------- corvettes, missile boats, battleships ----------
+ship('type-056', '0:4 .2:4 .72:4.8 1:8', 'fl .01 .19; b .20 .72 .8 3.6; f .30 .37 .46 4; 2cans2 .42 .16 90; b .48 .72 .92 3.4; br .56 .71 .8 3.6; tow .52 .575 .36 7; bar .55; ram .22; ds .64; 2mg .50 .4 90; mk75 .84; boats .27 2.2', **C)
+ship('type-022', '0:2.6 1:3.6', 'b .10 .46 .8 1.8; 2big2h@.62 .24 .3 180; b .40 .74 .5 1.6; br .48 .70 .44 2; pole .47 6; ds@.6 .57; ak630@.9 .82', cat=(3.2, 4.4, 1.7, 1, .72), **C)
+ship('steregushchiy-class', '0:4.4 .72:5.2 1:9', 'fl .01 .17; hg .18 .30 .88 5.4; b .29 .72 .86 3.8; 2ak630 .26 .34 120; f .37 .43 .46 5; b .49 .72 .94 3.6; br .57 .71 .8 4; tow .52 .61 .5 9; ball@.8 .565; ds .67; 2cans4@.8 .455 .2 90; v .75 .775 .4; ak176@1.15 .855; gk@.8 .735; boats .33 2', **V_)
+ship('buyan-class', '0:3 .7:3.4 1:5.8', 'b .16 .70 .84 2.6; mk29@.8 .20 0 180; b .36 .69 .8 2.4; f .26 .33 .4 2; br .50 .68 .74 3; tow .45 .54 .46 5; ds .50; pole .47 4; ds@.8 .62; 2ak630@.9 .40 .3 110; fr100@.95 .83; boats .3 1.6', **V_)
+ship('karakurt-class', '0:3.4 .7:4 1:6.6', 'b .18 .72 .84 2.8; ak630 .23 0 180; v .30 .36 .5; b .40 .71 .86 2.6; br .52 .70 .78 3.2; tow .44 .56 .56 7; pa .45 .56 .6 9.6 navyd; ds@.9 .50; pole .47 4; ak176@1.1 .85; boats .26 1.6', **V_)
+ship('nanuchka-class', '0:3 .7:3.8 1:6.6', 'p .3 .9; mk75 .10 0 180; b .20 .72 .56 2.6; ak630 .23 0 180; f .28 .34 .3 2; b .42 .70 .54 2.4; br .54 .69 .54 3; lat .44 8; bar .44; band@.9 .60; 2big3@.72 .50 .37 4; arm@.6 .80; boats .30 2.8 .3', **V_)
+ship('grisha-class', '0:3 .72:4.2 1:6.8', 'p .1 .9; t2o@.75 .10 0 180; rbu@.9 .19 0 180; b .22 .71 .7 2.8; f .33 .42 .46 4.4; b .50 .70 .8 2.6; br .56 .69 .72 3.4; lat .52 9; bar .52; d3f@.45 .625; 2tt .46 .38; 2rbu@.9 .745 .24 0; arm@.7 .81; boats .29 2.6 .4', **V_)
+ship('braunschweig-class', '0:4.4 .2:4.4 .72:5.4 1:8.4', 'fl .01 .19; hg .20 .29 .84 3.4; b .28 .74 .86 3.8; ram .32 0 180; 2f .36 .41 .22 3 .24; 2box2 .455 .15 90; b .50 .74 .94 3.4; br .58 .73 .8 3.8; tow .53 .615 .44 10; d3 .57; ds .68; ram@.9 .765; b .75 .785 .5 1; mk75 .855; boats .35 2', m='pale')
+ship('tuo-chiang-class', '0:3.8 .7:4 1:5.4', 'fl .02 .14; b .16 .40 .8 2.2; 2cans4@.7 .24 .2 100; 2cans4@.7 .32 .2 100; b .38 .74 .84 2.8; br .52 .71 .68 2.8; tow .46 .58 .5 7; d3@.9 .53; pole .49 4; phx@.95 .42; mk75@.95 .81', cat=(4, 5, 2.4, 1, .66))
+ship('kuang-hua-vi', '0:2 .6:2.4 1:4', 'b .14 .40 .7 1.2; 2box2@.6 .22 .16 60; 2box2@.6 .34 .16 60; b .38 .72 .76 2; br .48 .69 .62 2.2; tow .42 .52 .4 4; pole .47 3; oer35@.7 .80')
+ship('visby-class', '0:4.2 .7:4.6 1:6.6', 'fl .05 .26; b .30 .74 .86 3.6; br .52 .71 .66 3; tow .46 .58 .5 7; ball@.6 .52; b57 .82', m='navyd', transom=.9)
+ship('ada-class', '0:4.8 .2:4.8 .72:5.6 1:8.8', 'fl .01 .17; hg .18 .30 .88 5; ram .27; b .29 .73 .84 3.8; f .39 .45 .44 5; 2cans4@.85 .48 .15 90; b .52 .73 .92 3.4; br .59 .72 .8 4; tow .55 .62 .42 9; smartl@.75 .585; stir@.8 .68; mk75 .85; boats .35 2', m='pale')
+ship('saar6-class', '0:4.6 .72:5.6 1:8.6', 'fl .01 .18; hg .19 .30 .86 4.6; b .29 .74 .88 4; v .32 .37 .4; f .39 .44 .4 3.6; 2box4@.8 .46 .14 90; b .50 .74 .95 4; br .60 .73 .8 4; tow .52 .625 .54 11; pa .52 .625 .6 17 navyd; pole .575 5; v .755 .79 .4; mk75 .865; 2mg .48 .42 90', B=13.5, m='navyd')
+BB = dict(deck='wood', fine=.36, transom=.5, az=-48, el=20)
+ship('yamato', '0:9 .25:9.6 .6:10 .8:11.4 1:16', 'p .06 .94 -3; t3@2.1 .175; b .25 .66 .56 4; t3@.95 .305 0 180; b .30 .42 .4 4; f .42 .475 .3 16; tow .345 .375 .2 12; pole .36 14; tow .505 .55 .26 26; dir@1.6 .527; bar@1.3 .54; 2t2@.75 .40 .36 95; 2t2@.75 .45 .38 90; 2t2@.75 .50 .36 85; 2t2@.75 .43 .24 90; t3@.95 .61; b .66 .72 .4 2; t3@2.1 .705; t3@2.1 .81; 2t2@.55 .355 .4 95; 2t2@.55 .56 .38 80; crane .02', m='ijn', **BB)
+ship('bismarck', '0:7.6 .25:8 .75:9 1:13.6', 'p .06 .94 -3; t26@2 .13; b .19 .24 .4 3; t26@2 .215; b .27 .70 .56 4; b .30 .38 .4 4; dir@1.5 .32 0 180; f .475 .53 .32 14; tow .40 .425 .16 12; pole .413 16; tow .565 .61 .3 20; dir@1.5 .587; 2t2 .39 .36 100; 2t2 .47 .38 90; 2t2 .57 .36 80; b .62 .69 .44 4; t26@2 .755; b .73 .78 .4 0.3; t26@2 .845; 2t2@.6 .43 .28 90; 2t2@.6 .54 .28 90; king@.7 .455; boats .50 6 .3 navyd', m='navy', **BB)
+ship('iowa-class', '0:7 .25:7.6 .62:9 .82:11.4 1:15.6', 'p .08 .92 -3; t3@2 .165; b .24 .64 .52 5; b .28 .36 .36 4; dir@1.4 .30 0 180; f .375 .415 .3 14; pole .36 24; f .485 .525 .3 14; tow .55 .59 .26 22; sps49 .57; dir@1.4 .60; b .58 .64 .4 5; 2t2@.95 .33 .38 100; 2t2@.95 .41 .4 90; 2t2@.95 .49 .4 90; 2t2@.95 .55 .4 85; 2t2@.95 .60 .38 75; 2phx .455 .3 90; 2box4@.9 .44 .2 90; b .64 .68 .36 3; t3@2 .69; t3@2 .79; fl .01 .09', m='navy', **BB)
+ship('niels-juel-class', '0:3.8 .72:4.6 1:7.4', 'p .1 .9; mk29@.85 .15 0 180; b .08 .20 .6 1.2; b .24 .74 .8 3; f .36 .43 .46 4.6; 2harp@.9 .30 .2 90; b .50 .74 .92 2.8; br .57 .73 .8 3.4; lat .535 10; bar .535; ds .64; mk75 .86; 2mg .47 .4 90; boats .42 2.4', m='pale')
+ship('espora-class', '0:4.6 .2:4.6 .72:5.4 1:8.4', 'p .2 .88; fl .01 .17; hg .18 .27 .8 4.6; b40 .235 0 180; b .26 .74 .78 3.8; 2f .36 .41 .24 3.4 .22; 2exo@.9 .32 .2 90; b .50 .74 .92 3; br .60 .73 .8 3.8; lat .56 10; bar .56; ds .66; b40 .765; mk75 .855; 2tt .44 .42; boats .46 2.4')
+ship('gowind', H1, stl('b57@1.1 .88', 'ram .265', hg='.17 .30 .9 5.4', mid='.29 .53 .84 4', fw='.51 .745 .94 5', br='.605 .735 .8 4', fn='tow .40 .45 .46 5', tw='.565 .66 .48 12', top='d3 .61', vl='.77 .805 .4', ssm='2exo@.9 .49 .15 90', x='ds .70'), L=102, B=16, m='pale')
+ship('parchim-class', '0:3 .72:4 1:6.4', 'p .1 .9; ak230 .13 0 180; b .18 .71 .7 2.6; f .38 .46 .42 3; b .52 .70 .82 2.6; br .57 .69 .72 3.2; lat .54 9; bar .54; dir@.7 .635; 2rbu@.9 .745 .22 0; ak176@.85 .82; 2tt .40 .38; rack; boats .30 1.8 .38', **V_)
+ship('pauk-class', '0:2.8 .5:3.2 .8:4.2 1:6.2', 'p .55 .9; box1@.8 .02; b .10 .70 .6 2.4; ak630 .20 0 180; b .42 .67 .52 2.2; br .54 .665 .56 2.8; lat .475 8; nav .475; dir@.7 .60; 2tt@.9 .34 .34; ak176@.95 .845; 2rbu@.8 .735 .22 0; boats .28 1.8 .36', **V_)
+ship('khareef-class', '0:4.8 .2:4.8 .72:5.8 1:9', stl('mk75 .875', '2mg .27 .34 130', hg='.17 .30 .9 5.2', mid='.29 .53 .84 4', fw='.51 .745 .94 4.8', br='.605 .735 .8 4', tw='.565 .635 .42 9', top='smartl@.7 .60', vl='.77 .80 .4', ssm='2exo@.9 .50 .15 90', x='ds .69'), m='pale')
+ship('kamorta-class', '0:4.8 .2:4.8 .72:5.6 1:9', stl('mk75 .885', '2ak630 .26 .34 120', hg='.17 .30 .9 5.4', mid='.29 .53 .84 4', fw='.51 .745 .94 4.8', br='.605 .735 .8 4', tw='.555 .63 .42 9', top='fregat .592', vl=None, ssm='', x='ds .69; rbu .80 .2; rbu .80 -.2; 2tt .46 .42'), m='pale')
+ship('khukri-class', '0:4 .2:4 .72:5 1:8', 'p .1 .9; fl .01 .16; b .17 .73 .76 3.4; 2ak630 .22 .3 120; f .34 .41 .48 5; b .50 .73 .9 3; br .57 .72 .78 3.6; lat .53 11; bar2@.9 .53; band@.75 .645; 2cans2@1.5 .77 .24 14; ak176 .86; boats .40 2.4', m='pale')
+ship('gumdoksuri-class', '0:3 .6:3.4 1:6', 'b .12 .40 .8 2; 2cans2@.8 .20 .16 90; b40 .32 0 180; b .38 .73 .9 2.8; br .50 .72 .78 3; tow .46 .57 .5 6; ds .52; pole .485 4; mk75@.95 .84', m='pale')
+ship('ching-chiang-class', '0:2.8 .6:3.2 .8:4.2 1:6', 'p .3 .9; b .18 .72 .7 2.6; 2cans2@.8 .24 .2 90; f .33 .39 .4 2.4; b .44 .71 .72 2.4; br .52 .70 .68 2.8; lat .47 8; nav .47; ds@.8 .58; mk75@.95 .83; oer35@.8 .13 0 180; boats .29 2.6 .36')
+ship('cyclone-class', '0:2.4 .6:2.8 1:4.8', 'b .22 .72 .74 2.2; br .50 .71 .66 2.8; lat .455 8; nav .455; b .28 .40 .5 1.4; mg@1.2 .82; mg@1.2 .20 0 180; 2mg .42 .34 100; rhib .08', transom=.92)
+ship('river-class-opv', '0:5 .24:5 .72:6 1:9', 'p .3 .88; fl .01 .20; b .32 .73 .84 3.6; f .39 .45 .4 5; 2jib@.6 .27 .26 160; b .50 .73 .9 3.2; br .57 .72 .82 3.6; lat .535 9; nav .535; ds .64; mil .84; rhib .29 .3; rhib .29 -.3', m='rn', deck='rndeck')
+ship('harry-dewolf-class', '0:6.6 .26:6.6|9 .74:9.6 1:12.6', 'p .3 .86; fl .01 .16; hg .17 .30 .88 6; b .30 .73 .9 4.6; f .38 .44 .4 6; b .46 .72 .9 4; br .56 .71 .92 4; tow .50 .565 .34 8; nav@1.3 .535; ds .62; jib@.8 .24 .3 150; mil .84; boats .35 1.6')
+ship('hayabusa-class', '0:2.6 .6:3 1:4.8', 'b .14 .38 .7 1.4; 2cans2@.8 .18 .16 150; b .38 .73 .78 2.4; br .50 .71 .7 2.6; lat .455 7; nav .455; f .30 .35 .4 1.4; mk75@.95 .83; 2mg@.9 .42 .3 90', **J)
+ship('hamina-class', '0:2.6 .6:3 1:4.8', 'b .16 .72 .84 2.2; br .48 .69 .72 2.4; tow .42 .56 .5 5; ds .49; b57@.95 .82; box4@.6 .22 0 180', m='nato')
+ship('skjold-class', '0:3.6 .7:3.8 1:4.6', 'b .16 .74 .7 2.4; br .48 .70 .56 2.4; tow .42 .55 .4 5; ds@.8 .49; mk75@.95 .83', m='jungle', cat=(3, 5.2, 2.2, 1, .7))
+ship('hauk-class', '0:1.8 .6:2.2 1:3.8', 'b .38 .68 .6 1.8; br .46 .66 .5 2; lat .43 5.5; nav@.8 .43; b40@.95 .82; mg .32 0 180; 2box1@.62 .22 .2 150; 2box1@.62 .10 .2 150; 2cans1@.8 .62 .42 6; dir@.5 .57', m='nato')
+ship('tiger-class-fac', '0:2.2 .6:2.6 1:4.6', 'b .36 .72 .6 2.2; br .50 .69 .52 2.4; lat .455 7; nav .455; ds@.7 .56; mk75@.95 .83; b40@.95 .09 0 180; exo@.7 .30 .12 50; exo@.7 .21 -.12 -50', m='pale')
+ship('gepard-class-fac', '0:2.4 .6:2.8 1:5', 'b .32 .72 .62 2.2; br .50 .69 .54 2.6; lat .455 8; nav .455; ds .57; mk75@.95 .83; ram@.8 .08; exo@.75 .27 .12 50; exo@.75 .19 -.12 -50', m='pale')
+ship('pegasus-class', '0:3.4 .6:3.8 1:5.6', 'b .28 .70 .66 2.4; br .48 .67 .6 2.6; pole .44 6; ds .53; f .30 .37 .36 1.6; mk75@.95 .80; 2harp@.75 .09 .22 160', transom=.9)
+ship('hai-ou-class', '0:1.2 .6:1.5 1:2.6', 'b .36 .68 .56 1.1; br .46 .65 .48 1.4; pole .43 3.4; nav@.45 .43; 2box1@.55 .20 .26 10; mg@.8 .78; mg@.8 .06 0 180')
+ship('saar4-class', '0:2.2 .6:2.6 1:4.8', 'b .52 .76 .6 2.2; br .60 .74 .52 2.4; lat .565 7; bar@.8 .565; ds@.7 .65; mk75@.95 .85; phx@.9 .06; harp@.75 .44 .1 60; harp@.75 .38 -.1 -60; gab@.9 .28 .14 30; gab@.9 .20 -.14 -30', m='navyd')
+ship('saar45-class', '0:2.2 .6:2.6 1:4.8', 'b .46 .76 .62 2.2; br .60 .74 .54 2.4; tow .52 .59 .42 6; d3@.7 .555; ds@.7 .65; phx@.9 .85; mk75@.95 .07 0 180; harp@.75 .40 .1 60; harp@.75 .35 -.1 -60; v .16 .24 .5; gab@.9 .29 .14 30', m='navyd')
+ship('ambassador-mk3', '0:3 .6:3.4 1:5.8', 'b .14 .40 .8 1.6; 2harp@.75 .24 .16 80; ram@.8 .33; b .40 .73 .86 2.6; br .52 .72 .74 2.8; tow .46 .57 .5 7; d3@.8 .52; ds@.8 .61; phx@.9 .10; mk75@.95 .84', m='pale')
+ship('roussen-class', '0:3 .6:3.4 1:5.8', 'b .14 .40 .78 1.6; 2exo@.75 .22 .16 100; ram@.8 .33; b .40 .73 .84 2.6; br .52 .72 .74 2.8; lat .47 7; d3@.8 .47; ds@.8 .60; mk75@.95 .84', m='pale')
+ship('kilic-class', '0:2.8 .6:3.2 1:5.6', 'b .34 .73 .74 2.4; br .52 .72 .66 2.6; tow .44 .54 .46 6; d3@.8 .49; stir@.6 .62; mk75@.95 .84; b40@.95 .08 0 180; harp@.75 .28 .14 70; harp@.75 .20 -.14 -70', m='pale')

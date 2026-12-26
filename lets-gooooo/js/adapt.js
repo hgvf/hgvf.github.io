@@ -24,6 +24,7 @@ export function adapt(map, spec, terms) {
     e.facts.push(...(r.facts || []).map(f => [f[0], f[1], sk(f[2])]));
     e.kpi = r.kpi?.length ? r.kpi.map(k => [k[0], k[1], k[2], sk(k[3])])
       : e.st.slice(0, 3).map(s => { const c = Object.entries(r.specs).find(([k]) => spec.fields[k]?.label === s[0])?.[1]; return [s[0], c?.text || s[1].toLocaleString('en-US'), s[2], s[3]]; });
+    e.sig = (r.signature || []).map(s => [s.name, s.text, sk(s.src)]);
     e.vars = (r.variants || []).map(v => [v.name, v.year, v.note || '', sk(v.src)]);
     const L = a => a.filter(o => map[o.id]).map(o => [o.id, o.note || '', sk(o.src)]);
     if (r.mounted_on) e.on = L(r.mounted_on); if (r.fired_by) e.by = L(r.fired_by); if (r.loadout) e.loads = L(r.loadout);

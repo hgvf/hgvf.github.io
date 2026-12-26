@@ -61,11 +61,21 @@ node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 
 ## 搭載元件與彈藥
 
-頁面右側的清單來自 `equip`。每個分類有哪些欄位、怎麼分組，寫在 `data/spec/weapon-spec.json` 的 `equip`、`equip_groups` 與各分類的 `equip`；某個用途本來就沒有的欄位列在 `equip_omit`。
+頁面右側的清單來自 `equip`。每個分類有哪些欄位、怎麼分組，寫在 `data/spec/weapon-spec.json` 的 `equip`、`equip_groups` 與各分類的 `equip`；某個用途本來就沒有的欄位列在 `equip_omit`；規格表裡不適用的（例如補給艦的飛彈管數）列在 `omit`。
 
 每一格不是「有哪些」就是「沒有」（附來源）或「查不到」（附查過哪裡），三種寫法與範例在 `skills/lets-weapon-json/SKILL.md` 的「搭載元件與彈藥」。兩件武器的關聯寫在其中一邊就好，另一邊的頁面會自動帶出來。
 
 規格表裡的引擎、雷達、武裝這類欄位在規格檔有 `from`，會直接顯示 `equip` 對應格的內容，不用寫兩次。
+
+## 獨有設計
+
+`signature` 只寫這件武器自己獨有、最關鍵的設計，例如 X 形尾舵、三體船身、雙反應爐。常見的做法不寫；沒有就不要加這一欄，不會算成缺漏。最多 3 項，每項要有出處。
+
+```json
+"signature": [{"name": "X 形尾舵", "text": "四片舵面呈 X 形，同時管深度與方向。", "src": "s1"}]
+```
+
+它會顯示在武器頁上方與目錄卡片，也能用名稱搜尋。
 
 ## 艦級要附逐艦名冊
 

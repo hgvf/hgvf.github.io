@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kit
 from PIL import Image, ImageDraw
 from land_air import MODELS
-for m in ('ships', 'gear', 'modern', 'strike', 'strategic', 'subs', 'munitions', 'world', 'armor'):
+for m in ('ships', 'gear', 'modern', 'strike', 'strategic', 'subs', 'munitions', 'world', 'armor', 'fleet'):
     try: MODELS.update(__import__(m).MODELS)
     except ModuleNotFoundError: pass
 ART = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'art')
@@ -28,7 +28,7 @@ SUBS = {'churchill', 'soryu-class', 'hai-kun-class', 'type-212a', 'daphne-class'
 def spin(name, m):
     """Model for the drag-to-rotate view: spin/<id>.bin with the whole hull, screws and gear doors. The Burke has one per flight."""
     import ships
-    ship = m['fn'].__module__ == 'ships'; ships.FULL = ship; kit.start(m['size'], .9); m['fn'](); ships.FULL = False
+    ship = m['fn'].__module__ in ('ships', 'fleet'); ships.FULL = ship; kit.start(m['size'], .9); m['fn'](); ships.FULL = False
     if ship and name[0] != '_' and name not in SUBS: ships.underside(name, m['size'])
     if name in DOORS: (p, q, w), (e, f, g, h) = DOORS[name]; kit.etch([(p, q, -w, 0), (p, q, 0, w), (e, f, g, h), (e, f, -h, -g)])
     kit.realise(plain=True); kit.pack(f"{a.out}/spin/{name.lstrip('_')}.bin", m['size'], m['az'], m['el'])
