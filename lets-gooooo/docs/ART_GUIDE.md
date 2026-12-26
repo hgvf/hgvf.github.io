@@ -58,6 +58,7 @@ python3.13 -m venv .venv && .venv/bin/pip install bpy==5.3.1 pillow numpy
 | `strike.py` | 攻擊機、加油機、轟炸機與它們的武器，以及第五批戰例的火砲、車輛與場景 |
 | `strategic.py` | 洲際與潛射彈道飛彈。一行一款：`icbm('<id>', 長度, [(長度比例, 直徑, 顏色), …], nose=…)`，每個括號是一節 |
 | `munitions.py` | 空對空、反艦、對地飛彈。一行一款，依外形選一個函式：`sw` 前翼格鬥彈、`wt` 尾控長條翼、`sea` 掠海反艦、`cru` 平直翼巡弋、`plane` 飛機外形、`put` 自訂 |
+| `world.py` | 各國飛機與直升機。一行一款：`jet` 噴射機、`flanker` Su-27 系列、`big` 運輸機與轟炸機、`helo` 直升機、`like` 沿用既有機型改尺寸與塗裝；沿機身的位置用全長比例表示 |
 | `build.py` | 產生 `weapons/`、`spin/`、`shapes/`、`platforms/`、`models/` |
 | `scenes.py` | 產生戰例封面、命中特寫、爆炸、拆解圖，並印出標籤可以對齊的座標 |
 
