@@ -359,3 +359,10 @@ g.model('mk48', 5.79, **MS)(lambda: g.torpedo(5.79, .533, 'green', 'black', ((.2
 g.model('type-53-torpedo', 7.2, **MS)(lambda: g.torpedo(7.2, .533, 'steel', 'red', ((.28, .010, 'gun'), (.05, .006, 'gun'), (-.22, .008, 'gun'))))
 
 MODELS.update({k: v for k, v in g.MODELS.items() if k not in MODELS})  # rec() files its models under gear
+@model('_runway', 110)
+def runway():
+    """Small island airfield: one strip across, a terminal with a stubby tower, a parked twin turboprop and bomb craters."""
+    box(0, 0, -.2, 116, 62, .4, 'olive'); box(0, -14, .04, 116, 15, .12, 'flight'); [box(x, -14, .14, 5, .7, .06, 'white') for x in range(-50, 56, 12)]; [box(x, -14, .14, 1.2, 12, .06, 'white') for x in (-54, 54)]; box(20, 8, .04, 46, 14, .1, 'conc')
+    blk(6, 34, 9, 0, 5, 'cream', y=20); blk(17, 23, 6, 5, 9, 'sand', y=20); blk(16.4, 23.6, 6.8, 9, 11.4, 'glass', f=-.4, b=-.4, s=-.4, y=20); box(20, 20, 11.7, 8, 7.6, .5, 'red'); [box(x, 15.45, 2.6, 2.2, .1, 1.4, 'glass') for x in range(9, 34, 4)]
+    with at(-22, 10, 2.0, yaw=-30): body([(7, .3, .3, 0), (5, 1.0, 1.1, .1), (-1, 1.0, 1.2, .2), (-7, .2, .4, .9)], 'olive', 14); wings((1.4, -.8, .8, .3, .3), (.8, -.6, 7.2, .7, .15), 'olive'); [cyl((3.0, s * 2.6, .3), (-.6, s * 2.6, .3), .5, 'gun', n=12) for s in S2]; fin((-5, -7, 0, .8, .2), (-6, -7.2, 0, 3.8, .1), 'olive')
+    for x, y, r in ((4, -14, 3.4), (-6, -3, 2.4), (16, -24, 2.6)): cyl((x, y, 0), (x, y, .9), r * 1.25, 'dirt', r * .85, n=20); cyl((x, y, .88), (x, y, .95), r * .8, 'black', n=20)

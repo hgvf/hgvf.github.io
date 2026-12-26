@@ -601,3 +601,26 @@ IN_ = dict(col='orange', two='blue', u=.80)
 cg('samarth-class', '0:5.4 .26:5.4 .72:6 1:9.4', OPV('mil .84', x='2mg .77 .3 60; boats .44 3 .46; dir@.7 .67', aft='fl .02 .21; hg .22 .33 .86 5.4'), **IN_, **JW)
 cg('vikram-class', '0:5.2 .26:5.2 .72:5.8 1:9.2', OPV('mil .84', x='2mg .77 .3 60; boats .44 3 .46; ball@.4 .46', aft='fl .02 .22; hg .23 .33 .84 5.2', fn='f .38 .44 .44 4.6', mast='lat .53 10; nav .53'), **IN_, **JW)
 cg('ivan-papanin-class', '0:7 .24:7|9.6 .74:10.2 1:13.4', 'p .3 .88 -2.8; fl .10 .24; box4@1.3 .05 .22 180; box4@1.3 .05 -.22 180; hg .25 .34 .9 6; b .32 .74 .94 4.6; f .41 .47 .42 5; b .50 .73 .95 4; br .59 .72 .95 4; tow .52 .575 .36 10; bar@.8 .55; dir@.8 .66; ak176 .85; 2mg .77 .3 50; crane@.9 .35; boats .45 4 .46', m='pale', **RU_, **JW)
+
+# ---------- ships of the Tonkin Gulf, Dong Hoi, Karachi, Sirte and Amami ----------
+old('sumner-class', '_sumner'); old('type-42-class', 'type42'); old('p-6-class', '_p6'); old('combattante-ii', 'kaman-class')
+ship('galveston-class', '0:5 .3:5|6.4 .7:7 .88:9 1:11', 'p .1 .92 -3; p .1 .92 -5; fl .01 .06; b .10 .24 .6 5; arm@1.3 .165; b .25 .80 .7 4.6; f .43 .47 .3 11; f .55 .59 .3 11; b .28 .40 .5 4; big4f@1.25 .305 0 180; big4f@1.25 .365 0 180; lat .50 20; sps40 .50; b .60 .73 .56 5; br .64 .72 .5 5.6; lat .625 19; bar .625; lat .40 16; d3 .40; dir@1.1 .70; t3@1.15 .80; mk6 .745 .0; boats .49 3 .44 navyd')
+ship('r-class-destroyer', '0:3.2 .5:3.4|5.4 .7:5.8 1:8', 'p .1 .92; t1@.85 .06 0 180; b .11 .20 .42 2.4; t1@.85 .165 0 180; rack; 2tt .30 0; 2tt .40 0; b .44 .52 .4 2.6; f .50 .555 .36 7; lat .46 8; b .57 .70 .6 2.6; lat .575 15; bar@.7 .575; br .61 .68 .46 3.6; dir@.8 .655; b .70 .78 .44 2.2; t1@.85 .75; t1@.85 .845; mg .46 .3; mg .46 -.3; boats .50 3 .44 navyd', m='rn')
+ship('type-062', '0:2 .6:2.4 1:3.8', 'p .15 .85 -1.2; b .40 .62 .54 2; br .48 .60 .46 2.2; pole .47 6; nav .47; ak230@1.1 .74; ak230@1.1 .28 0 180; mil@.55 .36 0 180; mil@.55 .65; rack')
+JS = {**JP, **JW, 'u': .79}
+cg('amami-class', '0:3.4 .3:3.4 .72:4.2 1:6.8', 'p .1 .9 -1.8; well .5; rhib .06; b .20 .72 .8 2.6; f .32 .40 .44 3; b .45 .71 .82 2.4; br .53 .70 .8 3; tow .47 .52 .4 7; nav .49; ds .62; mil@.9 .82; boats .30 2.4 .42', L=56, B=7.5, **JS)
+cg('mihashi-class', '0:2.8 .5:3 .8:3.6 1:5.2', 'b .20 .74 .78 2; f .26 .34 .42 1.8; br .44 .70 .72 2.8; pole .46 7; nav .46; ds@.7 .58; rhib@.9 .09; mil@.9 .82', L=43, B=7.5, **JS)
+cg('bizan-class', '0:2.8 .5:3 .8:3.6 1:5.2', 'b .18 .74 .8 2; f .24 .33 .42 1.8; br .43 .69 .74 2.9; tow .42 .47 .3 5; nav .45; ds@.7 .57; band@.3 .64; rhib@.9 .08; mil@1.0 .82; boats .30 2 .4', L=46, B=7.5, **JS)
+def spyship(L, B):
+    s = Fleet(L, B, '0:1.6 .55:1.5 .8:2.2 1:3.6', m='navy', deck='wood', keel=.8, transom=.95)
+    for t in 'b .10 .34 .7 1.9 cream; br .13 .30 .62 2.0 cream; pole .32 6 cream; nav .30; b .40 .44 .34 .7 cream; b .52 .57 .4 .8 cream; pole .74 5 cream; pole .06 3.4 cream'.split(';'): s.item(t.strip())
+    x = s.x(0); [box(x - .06, k * .95, .85, .1, 1.7, 1.5, 'navyd') for k in S2]; box(x - .1, 0, .85, .06, .1, 1.5, 'black'); [tube([(s.x(.32), 0, 7.2), (s.x(.74), 0, 6.6), (s.x(.98), 0, 3.9)], .05, 'gun')]
+    for i, u in enumerate((.62, .655, .69)): cyl((s.x(u), -.8, 2.0), (s.x(u), -.8, 2.9), .3, 'orange' if i % 2 else 'navyd', n=14)
+    [cyl((s.x(.36 + i * .028), k * B * .44, 2.1), (s.x(.36 + i * .028), k * B * .44, 2.35), .34, 'orange', .3, n=14) for i in range(6) for k in S2]; return s
+if os.path.exists(f'{DATA}/nk-spy-ship.json'): MODELS['nk-spy-ship'] = dict(fn=lambda: spyship(29.68, 4.66), ids=['nk-spy-ship'], size=29.68, side='side', az=-128, el=20, roll=0, plat=[])
+def tench():
+    with at(s=95 / 93.6): OLD['balao-class']['fn']()
+    with at(-10.5, 0, 2.2, yaw=180, s=1.1): GEAR['three']()
+    with at(9.6, 0, 6.2, s=.8): GEAR['mg']()
+    with at(-1.2, 0, 6.2, yaw=180, s=.8): GEAR['mg']()
+if os.path.exists(f'{DATA}/tench-class.json'): MODELS['tench-class'] = dict(OLD['balao-class'], fn=tench, ids=['tench-class'], size=95, plat=[])

@@ -264,6 +264,30 @@
    "year": 1963,
    "note": "美國空軍第一種型號",
    "src": "A"
+  },
+  {
+   "name": "F-4D",
+   "year": 1965,
+   "note": "首飛年；美國空軍改良對地能力的型號，伊朗、南韓也用",
+   "src": "WDE"
+  },
+  {
+   "name": "F-4E",
+   "year": 1965,
+   "note": "原型機首飛年；第一種在機鼻內裝 M61 機砲的型號，以色列、伊朗、土耳其、希臘都買",
+   "src": "WDE"
+  },
+  {
+   "name": "F-4J",
+   "year": 1966,
+   "note": "美國海軍改良型，522 架",
+   "src": "A"
+  },
+  {
+   "name": "F-4EJ",
+   "year": 1968,
+   "note": "日本購買與授權生產，共 140 架",
+   "src": "B"
   }
  ],
  "variants_note": "後續有 D 型（改良轟炸瞄準）、內建 M61 機砲的 E 型、反雷達的 G 型；規格表以 E 型數據為準。",
@@ -309,6 +333,13 @@
    "who": "伊朗空軍",
    "result": "空戰與對海攻擊",
    "src": "B"
+  },
+  {
+   "date": "1981-04-04",
+   "conflict": "兩伊戰爭 · H-3 空襲",
+   "who": "伊朗空軍 8 架 F-4E",
+   "result": "低空飛越敵境、空中加油四次，炸毀伊拉克最西端的 H-3 機場",
+   "src": "H3"
   }
  ],
  "units": [
@@ -368,7 +399,10 @@
   "phantom",
   "幽靈",
   "鬼怪",
-  "f-4"
+  "f-4",
+  "f-4d",
+  "f-4e",
+  "f-4j"
  ],
  "sources": {
   "A": {
@@ -425,6 +459,11 @@
    "type": "Wikipedia",
    "title": "德文維基百科：McDonnell F-4",
    "url": "https://de.wikipedia.org/wiki/McDonnell_F-4"
+  },
+  "H3": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：H-3 airstrike",
+   "url": "https://en.wikipedia.org/wiki/H-3_airstrike"
   }
  },
  "equip": {
@@ -528,7 +567,7 @@
     "src": "A"
    },
    {
-    "name": "Mk 20 石眼集束炸彈",
+    "id": "rockeye",
     "note": "×12",
     "src": "A"
    },

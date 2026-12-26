@@ -1,0 +1,753 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tench-class",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssk",
+ "icon": "ship",
+ "name": {
+  "zh": "坦奇級潛艦",
+  "en": "Tench-class submarine"
+ },
+ "year": 1944,
+ "maker": "朴茨茅斯海軍船廠、波士頓海軍船廠",
+ "countries": [
+  "US",
+  "TW",
+  "PK",
+  "TR",
+  "IT",
+  "GR",
+  "CA",
+  "VE",
+  "PE",
+  "BR"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "VE": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ]
+ },
+ "summary": "美國二戰最後一級艦隊潛艦，比巴拉歐級稍大、船體更結實，把一個壓載水艙改裝燃油，航程更長。二戰一艘也沒損失；巴基斯坦的加齊號 1971 年沉在孟加拉灣，台灣的海獅號服役至今。",
+ "signature": [
+  {
+   "name": "低速直驅電動機",
+   "text": "電動機直接帶動推進軸，不用減速齒輪，比前幾級安靜很多，也不怕深水炸彈震壞齒輪。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "displacement_surf_t": {
+   "value": 1595,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 2455,
+   "text": "2,455–2,468",
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 95,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 8.3,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 20.25,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 8.75,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 122,
+   "text": "122（400 呎，測試深度）",
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 11000,
+   "text": "11,000（水面 10 節）；改裝壓載艙後可達更遠",
+   "src": "A"
+  },
+  "submerged_range_nm": {
+   "value": 96,
+   "text": "約 96（2 節撐 48 小時）",
+   "src": "A"
+  },
+  "submerged_days": {
+   "value": 2,
+   "text": "2（潛航 2 節）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 75,
+   "src": "A"
+  },
+  "crew": {
+   "value": 81,
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "柴油發電機 ×4、低速直驅電動馬達 ×2；雙軸；水面 5,400 馬力、水下 2,740 馬力",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "柴油機帶動發電機，電動機推進；潛航靠蓄電池，戰後改裝的艇可用呼吸管在潛望鏡深度充電",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "電動機直接帶動推進軸，拿掉減速齒輪，安靜很多，也比較不怕深水炸彈震壞",
+   "src": "A"
+  },
+  "battery": {
+   "value": "薩戈型電池 126 顆 ×2 組；GUPPY 型改成 504 顆",
+   "src": "A"
+  },
+  "recharge": {
+   "value": "水面或呼吸管航行時由柴油機充電",
+   "src": "A"
+  },
+  "integration": {
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
+  },
+  "datalink": {
+   "na": "原始設計早於戰術資料鏈"
+  },
+  "built_count": {
+   "value": 29,
+   "src": "fr"
+  },
+  "tubes": {
+   "value": "533 mm 魚雷管 ×10（艦艏 6、艦艉 4）",
+   "src": "A"
+  },
+  "armament": {
+   "value": "魚雷最多 28 枚，或改帶水雷",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [],
+ "variants": [],
+ "usage": [
+  {
+   "text": "二戰末期在日本近海打擊航運；戰後多數改裝呼吸管與流線船體，再轉交盟國。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1971-12-04",
+   "conflict": "第三次印巴戰爭",
+   "who": "巴基斯坦海軍加齊號",
+   "result": "在印度維沙卡帕特南外海佈雷時沉沒，92 人全數罹難",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Tench-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Tench-class_submarine"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Classe Tench",
+   "url": "https://fr.wikipedia.org/wiki/Classe_Tench"
+  }
+ },
+ "aliases": [
+  "tench",
+  "corsair class",
+  "ghazi",
+  "加齊號",
+  "海獅",
+  "坦奇級",
+  "海獅級"
+ ],
+ "equip": {
+  "tube": [
+   {
+    "name": "533 mm 魚雷管",
+    "note": "艦艏 6、艦艉 4",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "533 mm 魚雷",
+    "note": "最多 28 枚",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "127 mm 25 倍徑甲板砲",
+    "note": "二戰時；GUPPY 改裝後拆除",
+    "src": "A"
+   }
+  ],
+  "strike": {
+   "none": "沒有飛彈",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "ew": [
+   {
+    "name": "電子支援系統",
+    "note": "GUPPY 與 Fleet Snorkel 改裝後加裝",
+    "src": "A"
+   }
+  ],
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tench-class submarine",
+    "法文維基百科：Classe Tench",
+    "西班牙文維基百科：Clase Tench",
+    "義大利文維基百科：Classe Tench",
+    "日文維基百科：テンチ級潜水艦",
+    "俄文維基百科：Подводные лодки типа «Тенч»",
+    "中文維基百科：丁鱥級潛艇"
+   ]
+  },
+  "engine": [
+   {
+    "name": "柴油發電機",
+    "note": "×4",
+    "src": "A"
+   },
+   {
+    "name": "直驅電動馬達",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "USS Tench",
+   "pennant": "SS-417",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "坦奇號",
+   "laid_down": "1944-04-01",
+   "launched": "1944-07-07",
+   "commissioned": "1944-10-06",
+   "decommissioned": "1970-05-08",
+   "status": "scrapped",
+   "note": "售予秘魯，拆零件用",
+   "src": "A"
+  },
+  {
+   "name": "USS Thornback",
+   "pennant": "SS-418",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "棘背號",
+   "laid_down": "1944-04-05",
+   "launched": "1944-07-07",
+   "commissioned": "1944-10-13",
+   "decommissioned": "1971-07-01",
+   "status": "museum",
+   "note": "移交土耳其",
+   "src": "A"
+  },
+  {
+   "name": "USS Tigrone",
+   "pennant": "SS-419",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "蒂格隆號",
+   "laid_down": "1944-05-08",
+   "launched": "1944-07-20",
+   "commissioned": "1944-10-25",
+   "decommissioned": "1975-06-27",
+   "status": "target",
+   "src": "A"
+  },
+  {
+   "name": "USS Tirante",
+   "pennant": "SS-420",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "蒂蘭特號",
+   "laid_down": "1944-04-28",
+   "launched": "1944-08-09",
+   "commissioned": "1944-11-06",
+   "decommissioned": "1973-10-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Trutta",
+   "pennant": "SS-421",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "特魯塔號",
+   "laid_down": "1944-05-22",
+   "launched": "1944-08-18",
+   "commissioned": "1944-11-16",
+   "decommissioned": "1972-07-01",
+   "status": "transferred",
+   "note": "移交土耳其",
+   "src": "A"
+  },
+  {
+   "name": "USS Toro",
+   "pennant": "SS-422",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "公牛號",
+   "laid_down": "1944-05-27",
+   "launched": "1944-08-23",
+   "commissioned": "1944-12-08",
+   "decommissioned": "1963-03-11",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Torsk",
+   "pennant": "SS-423",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "鱈魚號",
+   "laid_down": "1944-06-07",
+   "launched": "1944-09-06",
+   "commissioned": "1944-12-16",
+   "decommissioned": "1971-12-15",
+   "status": "museum",
+   "src": "A"
+  },
+  {
+   "name": "USS Quillback",
+   "pennant": "SS-424",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "羽背號",
+   "laid_down": "1944-06-27",
+   "launched": "1944-10-01",
+   "commissioned": "1944-12-29",
+   "decommissioned": "1973-03-23",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Corsair",
+   "pennant": "SS-435",
+   "country": "US",
+   "builder": "通用動力電船",
+   "zh": "海盜號",
+   "laid_down": "1945-03-01",
+   "launched": "1946-05-03",
+   "commissioned": "1946-11-08",
+   "decommissioned": "1963-02-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Argonaut",
+   "pennant": "SS-475",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "船蛸號",
+   "laid_down": "1944-06-28",
+   "launched": "1944-10-01",
+   "commissioned": "1945-01-15",
+   "decommissioned": "1968-12-02",
+   "status": "transferred",
+   "note": "移交加拿大",
+   "src": "A"
+  },
+  {
+   "name": "USS Runner",
+   "pennant": "SS-476",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "跑者號",
+   "laid_down": "1945-07-10",
+   "launched": "1944-10-17",
+   "commissioned": "1945-02-06",
+   "decommissioned": "1971-12-15",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Conger",
+   "pennant": "SS-477",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "康吉鰻號",
+   "laid_down": "1944-07-11",
+   "launched": "1944-10-17",
+   "commissioned": "1945-02-14",
+   "decommissioned": "1963-07-29",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Cutlass",
+   "pennant": "SS-478",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "彎刀號",
+   "laid_down": "1944-07-22",
+   "launched": "1944-11-05",
+   "commissioned": "1945-03-17",
+   "decommissioned": "1973-04-12",
+   "status": "transferred",
+   "note": "1973 年移交台灣，改名海獅號（SS-791），仍在役",
+   "src": "A"
+  },
+  {
+   "name": "USS Diablo",
+   "pennant": "SS-479",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "惡魔號",
+   "laid_down": "1944-08-11",
+   "launched": "1944-12-01",
+   "commissioned": "1945-03-31",
+   "decommissioned": "1964-06-01",
+   "status": "transferred",
+   "note": "1964 年租給巴基斯坦，改名加齊號，1971-12-04 沉沒",
+   "src": "A"
+  },
+  {
+   "name": "USS Medregal",
+   "pennant": "SS-480",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "梅德雷加爾號",
+   "laid_down": "1944-08-21",
+   "launched": "1944-12-15",
+   "commissioned": "1945-04-14",
+   "decommissioned": "1970-08-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Requin",
+   "pennant": "SS-481",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "大白鯊號",
+   "laid_down": "1944-08-24",
+   "launched": "1945-01-01",
+   "commissioned": "1945-04-28",
+   "decommissioned": "1971-12-20",
+   "status": "museum",
+   "src": "A"
+  },
+  {
+   "name": "USS Irex",
+   "pennant": "SS-482",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "艾雷克斯號",
+   "laid_down": "1944-10-02",
+   "launched": "1945-01-26",
+   "commissioned": "1945-05-14",
+   "decommissioned": "1969-11-17",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Sea Leopard",
+   "pennant": "SS-483",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "海豹號",
+   "laid_down": "1944-11-07",
+   "launched": "1945-03-02",
+   "commissioned": "1945-06-11",
+   "decommissioned": "1973-03-27",
+   "status": "transferred",
+   "note": "移交巴西",
+   "src": "A"
+  },
+  {
+   "name": "USS Odax",
+   "pennant": "SS-484",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "歐達克斯號",
+   "laid_down": "1944-12-04",
+   "launched": "1945-04-10",
+   "commissioned": "1945-07-11",
+   "decommissioned": "1972-07-08",
+   "status": "transferred",
+   "note": "移交巴西",
+   "src": "A"
+  },
+  {
+   "name": "USS Sirago",
+   "pennant": "SS-485",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "西拉哥號",
+   "laid_down": "1945-01-03",
+   "launched": "1945-05-11",
+   "commissioned": "1945-08-13",
+   "decommissioned": "1972-06-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Pomodon",
+   "pennant": "SS-486",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "波莫東號",
+   "laid_down": "1945-01-29",
+   "launched": "1945-06-12",
+   "commissioned": "1945-09-11",
+   "decommissioned": "1970-08-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Remora",
+   "pennant": "SS-487",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "鮣魚號",
+   "laid_down": "1945-03-05",
+   "launched": "1945-07-12",
+   "commissioned": "1946-01-03",
+   "decommissioned": "1973-10-29",
+   "status": "transferred",
+   "note": "移交希臘",
+   "src": "A"
+  },
+  {
+   "name": "USS Sarda",
+   "pennant": "SS-488",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "鰹魚號",
+   "laid_down": "1945-04-12",
+   "launched": "1945-08-24",
+   "commissioned": "1946-04-19",
+   "decommissioned": "1964-06-01",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Spinax",
+   "pennant": "SS-489",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "角鯊號",
+   "laid_down": "1945-05-14",
+   "launched": "1945-11-20",
+   "commissioned": "1946-09-20",
+   "decommissioned": "1969-10-11",
+   "status": "scrapped",
+   "src": "A"
+  },
+  {
+   "name": "USS Volador",
+   "pennant": "SS-490",
+   "country": "US",
+   "builder": "朴茨茅斯海軍船廠",
+   "zh": "飛魚號",
+   "laid_down": "1945-06-15",
+   "launched": "1948-05-21",
+   "commissioned": "1948-10-01",
+   "decommissioned": "1972-08-18",
+   "status": "transferred",
+   "note": "移交義大利",
+   "src": "A"
+  },
+  {
+   "name": "USS Amberjack",
+   "pennant": "SS-522",
+   "country": "US",
+   "builder": "波士頓海軍船廠",
+   "zh": "琥珀魚號",
+   "laid_down": "1944-02-08",
+   "launched": "1944-12-15",
+   "commissioned": "1946-03-04",
+   "decommissioned": "1973-10-17",
+   "status": "transferred",
+   "note": "移交巴西",
+   "src": "A"
+  },
+  {
+   "name": "USS Grampus",
+   "pennant": "SS-523",
+   "country": "US",
+   "builder": "波士頓海軍船廠",
+   "zh": "灰海豚號",
+   "laid_down": "1944-02-08",
+   "launched": "1944-12-15",
+   "commissioned": "1949-10-26",
+   "decommissioned": "1972-05-13",
+   "status": "transferred",
+   "note": "移交巴西",
+   "src": "A"
+  },
+  {
+   "name": "USS Pickerel",
+   "pennant": "SS-524",
+   "country": "US",
+   "builder": "波士頓海軍船廠",
+   "zh": "小狗魚號",
+   "laid_down": "1944-02-08",
+   "launched": "1944-12-15",
+   "commissioned": "1949-04-04",
+   "decommissioned": "1972-08-18",
+   "status": "transferred",
+   "note": "移交義大利",
+   "src": "A"
+  },
+  {
+   "name": "USS Grenadier",
+   "pennant": "SS-525",
+   "country": "US",
+   "builder": "波士頓海軍船廠",
+   "zh": "擲彈兵號",
+   "laid_down": "1944-02-08",
+   "launched": "1944-12-15",
+   "commissioned": "1951-02-10",
+   "decommissioned": "1973-05-15",
+   "status": "transferred",
+   "note": "移交委內瑞拉",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "16 艘改成各種 GUPPY 型，8 艘改成較簡單的 Fleet Snorkel 型（加齊號是其中之一）；逐艘列在名冊。"
+}

@@ -254,6 +254,173 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "maddox-1964",
+   "title": {
+    "zh": "東京灣事件 · 馬多克斯號遇襲",
+    "en": "Gulf of Tonkin incident, 2 August 1964"
+   },
+   "date": "1964-08-02",
+   "date_label": "1964-08-02",
+   "war": {
+    "id": "vietnam-war",
+    "zh": "越南戰爭",
+    "en": "Vietnam War"
+   },
+   "location": {
+    "lat": 19.72,
+    "lng": 106.55,
+    "name": "東京灣 · 離北越海岸約 28 浬"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "北越",
+     "countries": [
+      "VN"
+     ]
+    }
+   },
+   "domain": "海戰 · 驅逐艦對魚雷艇",
+   "summary": "美國驅逐艦馬多克斯號在東京灣執行電子偵察，三艘北越 P-4 魚雷艇從西南方追上來。馬多克斯號先開三發警告射擊，雙方隨即交火；魚雷都沒有命中，15 分鐘後航艦派出的四架 F-8 攻擊撤退中的魚雷艇。",
+   "result": "馬多克斯號只中一發 14.5 mm 機槍彈、無人傷亡；三艘 P-4 都受損，北越 4 人陣亡、6 人受傷",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "3",
+     "label": "P-4 魚雷艇",
+     "side": "b"
+    },
+    {
+     "icon": "tor",
+     "value": "2",
+     "label": "魚雷射出 · 未命中",
+     "side": "b"
+    },
+    {
+     "icon": "gun",
+     "value": "3",
+     "label": "警告射擊",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "4",
+     "label": "F-8 十字軍",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "機槍彈命中美艦",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "sumner-class",
+    "p-4-class",
+    "f-8"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
+   "id": "spring-high-1965",
+   "title": {
+    "zh": "Spring High 行動",
+    "en": "Operation Spring High"
+   },
+   "date": "1965-07-27",
+   "date_label": "1965-07-27",
+   "war": {
+    "id": "vietnam-war",
+    "zh": "越南戰爭",
+    "en": "Vietnam War"
+   },
+   "location": {
+    "lat": 21.07,
+    "lng": 105.36,
+    "name": "河內以西 · 黑水河畔"
+   },
+   "sides": {
+    "a": {
+     "zh": "北越防空部隊",
+     "countries": [
+      "VN"
+     ]
+    },
+    "b": {
+     "zh": "美國空軍",
+     "countries": [
+      "US"
+     ]
+    }
+   },
+   "domain": "空襲 · 攻擊防空飛彈陣地",
+   "summary": "SA-2 飛彈第一次在越南擊落美國飛機三天後，美國空軍派出 48 架 F-105 低空攻擊兩座發射陣地。北越事先從間諜得知計畫，陣地裡只剩塗白的竹製假飛彈，四周卻布下 120 門高射砲。美軍損失六架 F-105。",
+   "result": "六架 F-105 損失、五名飛行員死亡或被俘；兩座飛彈陣地是空的",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "48",
+     "label": "F-105 攻擊機",
+     "side": "b"
+    },
+    {
+     "icon": "cannon",
+     "value": "120",
+     "label": "高射砲",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "6",
+     "label": "損失的 F-105",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "5",
+     "label": "死亡或被俘的飛行員",
+     "side": "b"
+    },
+    {
+     "icon": "sam",
+     "value": "0",
+     "label": "陣地裡的真飛彈",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "s-60",
+    "f-105",
+    "ec-121",
+    "f-4c"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "dongshan-1965",
    "title": {
     "zh": "八六海戰",
@@ -336,6 +503,89 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "chongwu-1965",
+   "title": {
+    "zh": "崇武以東海戰（烏坵海戰）",
+    "en": "Battle of East Chongwu"
+   },
+   "date": "1965-11-13",
+   "date_label": "1965-11-13／14",
+   "war": {
+    "id": "taiwan-strait-conflicts",
+    "zh": "台海衝突",
+    "en": "Taiwan Strait conflicts"
+   },
+   "location": {
+    "lat": 24.78,
+    "lng": 119.5,
+    "name": "臺灣海峽 · 烏坵以南"
+   },
+   "sides": {
+    "a": {
+     "zh": "解放軍",
+     "countries": [
+      "CN"
+     ]
+    },
+    "b": {
+     "zh": "中華民國",
+     "countries": [
+      "TW"
+     ]
+    }
+   },
+   "domain": "海戰 · 夜間砲艇與魚雷艇伏擊",
+   "summary": "中華民國海軍的山海號與臨淮號從馬公航往烏坵接運傷患，解放軍出動 6 艘護衛艇與 6 艘魚雷快艇在夜間攔截。山海號脫離駛向烏坵，臨淮號被 145 號魚雷快艇的魚雷擊中艦尾，失去動力後沉沒。",
+   "result": "臨淮號沉沒，艦長以下 14 人被美國驅逐艦救起；解放軍兩艘護衛艇受創",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "6",
+     "label": "護衛艇",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "6",
+     "label": "魚雷快艇",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "2",
+     "label": "國軍巡邏艦",
+     "side": "b"
+    },
+    {
+     "icon": "tor",
+     "value": "1",
+     "label": "命中的魚雷",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "14",
+     "label": "臨淮號獲救人數",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "type-062",
+    "p-6-class",
+    "admirable-class",
+    "bofors-40mm"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "v3",
+    "hit"
+   ],
+   "level": "基本",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "bolo-1967",
@@ -506,6 +756,92 @@
    "revision": "2026-12-25T08:00:00Z"
   },
   {
+   "id": "liberty-1967",
+   "title": {
+    "zh": "自由號事件",
+    "en": "USS Liberty incident"
+   },
+   "date": "1967-06-08",
+   "date_label": "1967-06-08",
+   "war": {
+    "id": "six-day-war",
+    "zh": "六日戰爭",
+    "en": "Six-Day War"
+   },
+   "location": {
+    "lat": 31.4,
+    "lng": 33.4,
+    "name": "東地中海 · 西奈半島以北"
+   },
+   "sides": {
+    "a": {
+     "zh": "以色列",
+     "countries": [
+      "IL"
+     ]
+    },
+    "b": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    }
+   },
+   "domain": "海空聯合 · 誤擊友國情報艦",
+   "summary": "六日戰爭第四天，美國情報艦自由號在西奈外海以約 5 節偵聽。以色列魚雷艇把它的速度誤算成 30 節，先叫來兩架 Mirage III 與兩架 Super Mystère 攻擊，再由三艘魚雷艇射出五枚魚雷，其中一枚在右舷炸出 12 m 寬的破洞。",
+   "result": "自由號 34 人死亡、171 人受傷；以色列道歉並賠償，稱是誤認",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "4",
+     "label": "攻擊的戰機",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "3",
+     "label": "魚雷艇",
+     "side": "a"
+    },
+    {
+     "icon": "tor",
+     "value": "5",
+     "label": "魚雷射出 · 命中 1",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "34",
+     "label": "死亡",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "12 m",
+     "label": "右舷破洞寬度",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "defa-552",
+    "mirage-iii",
+    "super-mystere",
+    "m2-browning",
+    "liberty",
+    "super-frelon"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "eilat-1967",
    "title": {
     "zh": "艾拉特號擊沉戰",
@@ -587,6 +923,91 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "pueblo-1968",
+   "title": {
+    "zh": "普韋布洛號事件",
+    "en": "Capture of USS Pueblo"
+   },
+   "date": "1968-01-23",
+   "date_label": "1968-01-23",
+   "war": {
+    "id": "korean-conflict",
+    "zh": "朝鮮半島衝突",
+    "en": "Korean conflict"
+   },
+   "location": {
+    "lat": 39.36,
+    "lng": 128.06,
+    "name": "日本海 · 北韓元山外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "北韓",
+     "countries": [
+      "KP"
+     ]
+    },
+    "b": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    }
+   },
+   "domain": "海上攔截 · 情報艦被扣押",
+   "summary": "美國情報艦普韋布洛號在元山外海偵聽時，被北韓一艘獵潛艇攔下，隨後四艘魚雷艇與兩架 MiG-21 加入包圍。普韋布洛號閃避兩個多小時，最後在 57 mm 砲與機槍射擊下停船，14:55 遭登船扣押，是 1807 年以來第一艘在和平時期被奪的美國軍艦。",
+   "result": "艦上 83 人中 1 人死亡、82 人被關押 11 個月；軍艦至今仍在平壤展出",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "6",
+     "label": "獵潛艇與魚雷艇",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "2",
+     "label": "MiG-21",
+     "side": "a"
+    },
+    {
+     "icon": "gun",
+     "value": "57 mm",
+     "label": "獵潛艇艦砲",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "83",
+     "label": "普韋布洛號乘員",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "及時趕到的美軍飛機",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "so-1-class",
+    "p-4-class",
+    "mig-21",
+    "m2-browning",
+    "pueblo"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "lang-vei-1968",
@@ -768,6 +1189,88 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "ghazi-1971",
+   "title": {
+    "zh": "加齊號潛艦沉沒",
+    "en": "Sinking of PNS Ghazi"
+   },
+   "date": "1971-12-03",
+   "date_label": "1971-12-03／04",
+   "war": {
+    "id": "indo-pakistani-war-1971",
+    "zh": "第三次印巴戰爭",
+    "en": "Indo-Pakistani War of 1971"
+   },
+   "location": {
+    "lat": 17.66,
+    "lng": 83.4,
+    "name": "孟加拉灣 · 維沙卡帕特南港外"
+   },
+   "sides": {
+    "a": {
+     "zh": "印度",
+     "countries": [
+      "IN"
+     ]
+    },
+    "b": {
+     "zh": "巴基斯坦",
+     "countries": [
+      "PK"
+     ]
+    }
+   },
+   "domain": "反潛戰 · 港口外深水炸彈",
+   "summary": "巴基斯坦潛艦加齊號繞過印度半島，要獵殺航艦維克蘭特號並在維沙卡帕特南港外佈雷。印度以假電報讓它相信航艦在港內。12 月 3 日深夜，驅逐艦拉吉普特號出港時瞭望員看見水面浪花，衝過去投下兩枚深水炸彈；加齊號當晚沉沒，沉沒原因至今有爭議。",
+   "result": "加齊號沉沒，93 人全數喪生；維克蘭特號遠在安達曼群島",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "拉吉普特號",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "2",
+     "label": "深水炸彈",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "93",
+     "label": "全數喪生",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "0",
+     "label": "港內的航艦",
+     "side": "a"
+    },
+    {
+     "icon": "sat",
+     "value": "4,800 km",
+     "label": "加齊號的航程",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "mk11-depth-charge",
+    "r-class-destroyer",
+    "tench-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "v3",
+    "hit"
+   ],
+   "level": "基本",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "karachi-1971",
    "title": {
     "zh": "三叉戟行動 · 夜襲喀拉蚩",
@@ -851,6 +1354,91 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "longewala-1971",
+   "title": {
+    "zh": "隆格瓦拉戰役",
+    "en": "Battle of Longewala"
+   },
+   "date": "1971-12-04",
+   "date_label": "1971-12-04／05",
+   "war": {
+    "id": "indo-pakistani-war-1971",
+    "zh": "第三次印巴戰爭",
+    "en": "Indo-Pakistani War of 1971"
+   },
+   "location": {
+    "lat": 27.52,
+    "lng": 70.16,
+    "name": "印度拉賈斯坦邦 · 塔爾沙漠"
+   },
+   "sides": {
+    "a": {
+     "zh": "印度",
+     "countries": [
+      "IN"
+     ]
+    },
+    "b": {
+     "zh": "巴基斯坦",
+     "countries": [
+      "PK"
+     ]
+    }
+   },
+   "domain": "陸空戰 · 步兵據點與攻擊機對抗戰車",
+   "summary": "120 名印度步兵在沙丘據點以無後座力砲、反戰車武器與迫擊砲，撐過巴基斯坦 40 多輛戰車與兩千多名步兵的夜襲。天亮後獵人與風神攻擊機趕到，在開闊沙漠上逐一擊毀陷入軟沙的戰車。",
+   "result": "巴基斯坦損失 36 輛戰車、約 200 人死亡；印度守住據點",
+   "tiles": [
+    {
+     "icon": "gun",
+     "value": "120",
+     "label": "印度守軍",
+     "side": "a"
+    },
+    {
+     "icon": "tank",
+     "value": "40+",
+     "label": "巴基斯坦戰車",
+     "side": "b"
+    },
+    {
+     "icon": "tank",
+     "value": "36",
+     "label": "被毀或被俘的戰車",
+     "side": "hit"
+    },
+    {
+     "icon": "jet",
+     "value": "22",
+     "label": "飛機擊毀的戰車",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "200",
+     "label": "巴方死亡（約）",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "m40-recoilless",
+    "hunter",
+    "type-59",
+    "m4-sherman",
+    "hf-24"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "khukri-1971",
    "title": {
     "zh": "庫克里號擊沉戰",
@@ -932,6 +1520,91 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "dong-hoi-1972",
+   "title": {
+    "zh": "同會戰 · MiG-17 轟炸美艦",
+    "en": "Battle of Đồng Hới"
+   },
+   "date": "1972-04-19",
+   "date_label": "1972-04-19",
+   "war": {
+    "id": "vietnam-war",
+    "zh": "越南戰爭",
+    "en": "Vietnam War"
+   },
+   "location": {
+    "lat": 17.5,
+    "lng": 107,
+    "name": "東京灣南部 · 北越同會外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "北越空軍",
+     "countries": [
+      "VN"
+     ]
+    },
+    "b": {
+     "zh": "美國第七艦隊",
+     "countries": [
+      "US"
+     ]
+    }
+   },
+   "domain": "空對海 · 戰鬥機低空投彈",
+   "summary": "四艘美國軍艦砲擊北越海岸時，兩架 MiG-17 從克吉機場低空出海投彈。一枚 250 kg 炸彈炸毀希格比號的艦尾 5 吋砲塔，另一架攻擊奧克拉荷馬市號只造成輕傷，這是越戰中美國軍艦第一次遭北越戰機攻擊。",
+   "result": "希格比號艦尾砲塔全毀、4 人受傷；美方宣稱以 Terrier 擊落一架 MiG",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "2",
+     "label": "MiG-17",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "炸彈命中",
+     "side": "hit"
+    },
+    {
+     "icon": "ship",
+     "value": "4",
+     "label": "美國軍艦",
+     "side": "b"
+    },
+    {
+     "icon": "sam",
+     "value": "1",
+     "label": "美方宣稱擊落",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "4",
+     "label": "美方受傷",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "mig-17",
+    "galveston-class",
+    "gearing-class",
+    "belknap-class",
+    "p-6-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "valley-of-tears-1973",
@@ -1286,6 +1959,92 @@
    "revision": "2026-12-25T08:00:00Z"
   },
   {
+   "id": "h3-1981",
+   "title": {
+    "zh": "H-3 空襲",
+    "en": "H-3 airstrike"
+   },
+   "date": "1981-04-04",
+   "date_label": "1981-04-04",
+   "war": {
+    "id": "iran-iraq-war",
+    "zh": "兩伊戰爭",
+    "en": "Iran–Iraq War"
+   },
+   "location": {
+    "lat": 32.75,
+    "lng": 39.59,
+    "name": "伊拉克西部 · H-3 空軍基地群"
+   },
+   "sides": {
+    "a": {
+     "zh": "伊朗",
+     "countries": [
+      "IR"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "空襲 · 長程低空滲透與多次空中加油",
+   "summary": "伊朗八架 F-4 幽靈從哈馬丹起飛，貼著伊拉克與土耳其邊境低飛約 3,500 km，沿途由從敘利亞起飛的加油機在 100 m 高度加油四次，突襲伊拉克最西邊的 H-3 三座機場，然後全數返航。",
+   "result": "伊朗宣稱擊毀 48 架飛機、己方沒有損失；伊拉克說只傷了一架 MiG-21",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "8",
+     "label": "F-4 幽靈",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "4",
+     "label": "每架加油次數",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "100 m",
+     "label": "飛行與加油高度",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "48",
+     "label": "伊朗宣稱的戰果",
+     "side": "hit"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "伊拉克承認的損傷",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "mk-82",
+    "rockeye",
+    "f-4c",
+    "kc-707",
+    "f-14",
+    "f-5"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "opera-1981",
    "title": {
     "zh": "歌劇院行動 · 空襲奧西拉克反應爐",
@@ -1542,6 +2301,89 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "black-buck-1982",
+   "title": {
+    "zh": "黑公鹿一號行動",
+    "en": "Operation Black Buck One"
+   },
+   "date": "1982-04-30",
+   "date_label": "1982-04-30／05-01",
+   "war": {
+    "id": "falklands-war",
+    "zh": "福克蘭戰爭",
+    "en": "Falklands War"
+   },
+   "location": {
+    "lat": -51.69,
+    "lng": -57.78,
+    "name": "阿森松島 → 福克蘭群島史坦利港"
+   },
+   "sides": {
+    "a": {
+     "zh": "英國皇家空軍",
+     "countries": [
+      "GB"
+     ]
+    },
+    "b": {
+     "zh": "阿根廷",
+     "countries": [
+      "AR"
+     ]
+    }
+   },
+   "domain": "空襲 · 超長程轟炸與空中加油",
+   "summary": "為了讓一架火神轟炸機從阿森松島飛到福克蘭群島投彈再飛回來，英國空軍派出 11 架勝利者加油機接力加油。主機起飛後座艙漏氣，由備份機接手；途中又遇雷雨、加油探管斷裂。火神最後投下 21 枚 1,000 磅炸彈，一枚命中史坦利機場跑道。",
+   "result": "跑道中央被炸出一個彈坑，阿根廷約 3 人死亡；兩架火神都平安返航",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "11",
+     "label": "勝利者加油機",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "投彈的火神",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "21",
+     "label": "1,000 磅炸彈",
+     "side": "hit"
+    },
+    {
+     "icon": "boom",
+     "value": "1",
+     "label": "命中跑道的炸彈",
+     "side": "hit"
+    },
+    {
+     "icon": "jet",
+     "value": "15 小時",
+     "label": "整趟飛行",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "vulcan",
+    "oerlikon-gdf",
+    "victor"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "san-luis-1982",
@@ -2118,6 +2960,103 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "prairie-fire-1986",
+   "title": {
+    "zh": "錫德拉灣 · 草原烈火行動",
+    "en": "Action in the Gulf of Sidra (Operation Prairie Fire)"
+   },
+   "date": "1986-03-24",
+   "date_label": "1986-03-24／25",
+   "war": {
+    "id": "us-libya-1986",
+    "zh": "美國與利比亞衝突",
+    "en": "US–Libya confrontation"
+   },
+   "location": {
+    "lat": 32.3,
+    "lng": 17.9,
+    "name": "地中海 · 錫德拉灣"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國第六艦隊",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "利比亞",
+     "countries": [
+      "LY"
+     ]
+    }
+   },
+   "domain": "海空聯合 · 反輻射與反艦",
+   "summary": "美國三艘航艦越過利比亞劃下的「死亡線」。利比亞發射 SA-5 攻擊 F-14 都沒有命中，美軍隨後用魚叉飛彈與石眼集束彈擊沉、擊毀飛彈艇，並以 AGM-88 HARM 攻擊蘇爾特的 SA-5 雷達。HARM 在這場行動第一次用於實戰。",
+   "result": "利比亞兩艘以上飛彈艦艇沉沒、35 名水兵陣亡；美軍沒有損失",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "3",
+     "label": "航空母艦",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "7+",
+     "label": "利比亞發射的飛彈",
+     "side": "b"
+    },
+    {
+     "icon": "ship",
+     "value": "4",
+     "label": "被擊中的利艦",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "35",
+     "label": "利比亞水兵陣亡",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "0",
+     "label": "美軍損失",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "sm2",
+    "harpoon",
+    "aim-9l",
+    "rockeye",
+    "agm-88",
+    "ea-6b",
+    "s-200",
+    "otomat",
+    "p-15-termit",
+    "tico",
+    "kitty-hawk-class",
+    "f-14",
+    "mig-25",
+    "a-6e",
+    "a-7",
+    "combattante-ii",
+    "nanuchka-class"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "el-dorado-canyon-1986",
    "title": {
     "zh": "黃金峽谷行動",
@@ -2296,6 +3235,92 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "lomba-1987",
+   "title": {
+    "zh": "隆巴河會戰",
+    "en": "Battle of the Lomba River"
+   },
+   "date": "1987-10-03",
+   "date_label": "1987-10-03",
+   "war": {
+    "id": "angolan-civil-war",
+    "zh": "安哥拉內戰 · 南非邊境戰爭",
+    "en": "Angolan Civil War / South African Border War"
+   },
+   "location": {
+    "lat": -15.7,
+    "lng": 19.62,
+    "name": "安哥拉東南部 · 隆巴河"
+   },
+   "sides": {
+    "a": {
+     "zh": "南非國防軍與安盟",
+     "countries": [
+      "ZA"
+     ]
+    },
+    "b": {
+     "zh": "安哥拉人民解放軍",
+     "countries": [
+      "AO"
+     ]
+    }
+   },
+   "domain": "陸戰 · 機械化部隊攻擊渡河中的旅",
+   "summary": "安哥拉人民解放軍第 47 旅正要渡過隆巴河與友軍會合時，南非第 61 機械化營群以 Ratel 裝甲車隊從樹叢中衝出攻擊。兩軍在沼澤邊近距離交戰一整天，第 47 旅瓦解，南非還擄獲一套當時西方從未到手的 SA-8 防空系統。",
+   "result": "第 47 旅約 600 人陣亡、不再成建制；南非 1 人陣亡、損失一輛 Ratel",
+   "tiles": [
+    {
+     "icon": "skull",
+     "value": "600",
+     "label": "安哥拉方陣亡（約）",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "1",
+     "label": "南非陣亡",
+     "side": "a"
+    },
+    {
+     "icon": "tank",
+     "value": "12",
+     "label": "損失的戰車與車輛（約）",
+     "side": "b"
+    },
+    {
+     "icon": "tank",
+     "value": "1",
+     "label": "損失的 Ratel",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "1",
+     "label": "擄獲的 SA-8",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "ratel",
+    "g5",
+    "t-55",
+    "zu-23",
+    "mig-23",
+    "9k33-osa"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "praying-mantis-1988",
@@ -2566,6 +3591,92 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "silkworm-1991",
+   "title": {
+    "zh": "密蘇里號蠶式飛彈攔截",
+    "en": "Silkworm missile attack on USS Missouri"
+   },
+   "date": "1991-02-25",
+   "date_label": "1991-02-25",
+   "war": {
+    "id": "gulf-war",
+    "zh": "波斯灣戰爭",
+    "en": "Gulf War"
+   },
+   "location": {
+    "lat": 29.02,
+    "lng": 48.62,
+    "name": "波斯灣北部 · 科威特外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "多國部隊",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "伊拉克",
+     "countries": [
+      "IQ"
+     ]
+    }
+   },
+   "domain": "反艦飛彈攻防 · 艦對空飛彈攔截",
+   "summary": "伊拉克岸防部隊向正在砲擊科威特海岸的戰艦密蘇里號發射兩枚 HY-2 蠶式反艦飛彈，一枚發射後不久墜海。英國驅逐艦格洛斯特號在發現目標 89 秒內以兩枚海標槍飛彈擊落另一枚，是實戰中第一次有艦艇用飛彈擊落反艦飛彈。",
+   "result": "一枚蠶式墜海、一枚被攔截；密蘇里號只被友艦機砲誤擊，一人輕傷",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "2",
+     "label": "HY-2 蠶式",
+     "side": "b"
+    },
+    {
+     "icon": "sam",
+     "value": "2",
+     "label": "海標槍",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "89 秒",
+     "label": "從發現到擊落",
+     "side": "hit"
+    },
+    {
+     "icon": "cannon",
+     "value": "50",
+     "label": "16 吋反擊砲彈",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "1",
+     "label": "輕傷（友軍誤擊）",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "hy-2",
+    "sea-dart",
+    "iowa-class",
+    "perry",
+    "type-42-class",
+    "rq-2"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "73-easting-1991",
    "title": {
     "zh": "東距 73 之戰",
@@ -2650,6 +3761,88 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "cenepa-1995",
+   "title": {
+    "zh": "塞內帕空戰",
+    "en": "Air combat over the Cenepa"
+   },
+   "date": "1995-02-10",
+   "date_label": "1995-02-10",
+   "war": {
+    "id": "cenepa-war",
+    "zh": "塞內帕戰爭",
+    "en": "Cenepa War"
+   },
+   "location": {
+    "lat": -3.46,
+    "lng": -78.2,
+    "name": "厄瓜多與祕魯邊境 · 塞內帕河谷"
+   },
+   "sides": {
+    "a": {
+     "zh": "厄瓜多",
+     "countries": [
+      "EC"
+     ]
+    },
+    "b": {
+     "zh": "祕魯",
+     "countries": [
+      "PE"
+     ]
+    }
+   },
+   "domain": "空戰 · 超音速戰機攔截攻擊機",
+   "summary": "厄瓜多雷達發現五架祕魯飛機飛向塞內帕河谷，派出兩架幻象 F1JA 與兩架幼獅 C.2。厄瓜多宣稱幻象機擊落兩架 Su-22、幼獅擊落一架 A-37B，是南美洲國家之間罕見的超音速空戰；祕魯說兩架 Su-22 是被防空砲火擊落。",
+   "result": "祕魯損失兩架 Su-22 與一架 A-37B，兩名 Su-22 飛行員死亡",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "4",
+     "label": "厄瓜多攔截機",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "5",
+     "label": "雷達上的祕魯飛機",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "3",
+     "label": "被擊落",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "2",
+     "label": "Su-22 飛行員死亡",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "magic",
+    "shafrir-2",
+    "defa-552",
+    "mk-82",
+    "mirage-f1",
+    "kfir",
+    "su-17",
+    "a-37"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "f117-1999",
    "title": {
     "zh": "F-117 夜鷹擊落戰",
@@ -2731,6 +3924,94 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "amami-2001",
+   "title": {
+    "zh": "奄美大島海保與北韓工作船交火",
+    "en": "Battle of Amami-Ōshima"
+   },
+   "date": "2001-12-22",
+   "date_label": "2001-12-22",
+   "war": {
+    "id": "nk-spy-ships",
+    "zh": "北韓工作船事件",
+    "en": "North Korean spy ship incidents"
+   },
+   "location": {
+    "lat": 29.2,
+    "lng": 125.42,
+    "name": "東海 · 奄美大島西北方"
+   },
+   "sides": {
+    "a": {
+     "zh": "日本海上保安廳",
+     "countries": [
+      "JP"
+     ]
+    },
+    "b": {
+     "zh": "北韓工作船",
+     "countries": [
+      "KP"
+     ]
+    }
+   },
+   "domain": "海巡執法 · 追緝與艦砲對射",
+   "summary": "日本海上保安廳追緝一艘偽裝成漁船的不明船九個多小時，警告射擊與船體射擊都沒能讓它停下。深夜兩艘巡視船左右夾住強行靠舷時，對方突然以機槍與 RPG-7 開火；巡視船以 20 mm 機砲還擊後，工作船自爆沉沒。",
+   "result": "工作船自爆沉沒，約 15 人全數死亡；海保 3 人輕傷、3 艘巡視船中彈",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "4",
+     "label": "現場的巡視船",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "1",
+     "label": "工作船",
+     "side": "b"
+    },
+    {
+     "icon": "cannon",
+     "value": "100+",
+     "label": "「奄美」號艦橋中彈",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "3",
+     "label": "海保人員受傷",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "15",
+     "label": "工作船人員死亡（約）",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "type-64-rifle",
+    "zpu-2",
+    "rpg-7",
+    "ak-74",
+    "mihashi-class",
+    "bizan-class",
+    "amami-class",
+    "nk-spy-ship"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "yeonpyeong-2002",
@@ -2996,6 +4277,94 @@
    "revision": "2026-12-24T18:00:00Z"
   },
   {
+   "id": "abkhazia-2008",
+   "title": {
+    "zh": "阿布哈茲外海海戰",
+    "en": "Battle off the coast of Abkhazia"
+   },
+   "date": "2008-08-10",
+   "date_label": "2008-08-10",
+   "war": {
+    "id": "russo-georgian-war",
+    "zh": "俄喬戰爭",
+    "en": "Russo-Georgian War"
+   },
+   "location": {
+    "lat": 42.6,
+    "lng": 40.9,
+    "name": "黑海東部 · 阿布哈茲外海"
+   },
+   "sides": {
+    "a": {
+     "zh": "俄羅斯黑海艦隊",
+     "countries": [
+      "RU"
+     ]
+    },
+    "b": {
+     "zh": "喬治亞",
+     "countries": [
+      "GE"
+     ]
+    }
+   },
+   "domain": "海戰 · 飛彈艦對快艇",
+   "summary": "俄喬戰爭第三天，五艘喬治亞快艇高速接近俄國登陸艦編隊。俄艦先用一枚 Osa-M 警告射擊，再由幻景號在 25 km 外射出兩枚 P-120 孔雀石飛彈，幾分鐘後又用 Osa-M 打中第二艘。這是俄國海軍 1945 年以後第一次海戰，但戰果至今沒有證實。",
+   "result": "俄方宣稱擊沉一艘、擊傷一艘；喬治亞否認發生過海戰",
+   "tiles": [
+    {
+     "icon": "ship",
+     "value": "4",
+     "label": "俄國軍艦",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "5",
+     "label": "喬治亞快艇",
+     "side": "b"
+    },
+    {
+     "icon": "msl",
+     "value": "2",
+     "label": "P-120 孔雀石",
+     "side": "a"
+    },
+    {
+     "icon": "sam",
+     "value": "2",
+     "label": "Osa-M",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "2",
+     "label": "俄方宣稱的戰果",
+     "side": "hit"
+    }
+   ],
+   "weapons": [
+    "p-120",
+    "osa-m",
+    "penguin",
+    "nanuchka-class",
+    "grisha-class",
+    "ropucha-class",
+    "alligator-class",
+    "combattante-ii"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
    "id": "cheonan-2010",
    "title": {
     "zh": "天安艦沉沒事件",
@@ -3079,6 +4448,262 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-24T18:00:00Z"
+  },
+  {
+   "id": "yeonpyeong-2010",
+   "title": {
+    "zh": "延坪島砲擊戰",
+    "en": "Bombardment of Yeonpyeong"
+   },
+   "date": "2010-11-23",
+   "date_label": "2010-11-23",
+   "war": {
+    "id": "korean-conflict",
+    "zh": "朝鮮半島衝突",
+    "en": "Korean conflict"
+   },
+   "location": {
+    "lat": 37.667,
+    "lng": 125.697,
+    "name": "黃海 · 延坪島"
+   },
+   "sides": {
+    "a": {
+     "zh": "南韓",
+     "countries": [
+      "KR"
+     ]
+    },
+    "b": {
+     "zh": "北韓",
+     "countries": [
+      "KP"
+     ]
+    }
+   },
+   "domain": "砲戰 · 多管火箭與反砲兵射擊",
+   "summary": "南韓海軍陸戰隊在延坪島例行射擊訓練後，北韓從茂島與開頭陣地以岸砲和 122 mm 多管火箭轟擊島上軍營與民宅。島上六門 K9 自走砲中有三門在 13 分鐘後開始還擊，共發射 80 發，是 1970 年代以來兩韓第一場砲戰。",
+   "result": "南韓陸戰隊員 2 人、平民 2 人死亡；北韓傷亡說法不一",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "170",
+     "label": "北韓發射的砲彈（約）",
+     "side": "b"
+    },
+    {
+     "icon": "cannon",
+     "value": "80",
+     "label": "K9 還擊",
+     "side": "a"
+    },
+    {
+     "icon": "cannon",
+     "value": "3／6",
+     "label": "能還擊的 K9",
+     "side": "a"
+    },
+    {
+     "icon": "skull",
+     "value": "4",
+     "label": "南韓死亡（2 軍 2 民）",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "8",
+     "label": "緊急升空的戰機",
+     "side": "a"
+    }
+   ],
+   "weapons": [
+    "k9",
+    "bm-21",
+    "an-tpq-37",
+    "f-16c",
+    "f-15e",
+    "m-46",
+    "mig-23"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
+   "id": "su24-2015",
+   "title": {
+    "zh": "土耳其擊落俄國 Su-24",
+    "en": "2015 Russian Sukhoi Su-24 shootdown"
+   },
+   "date": "2015-11-24",
+   "date_label": "2015-11-24",
+   "war": {
+    "id": "syrian-civil-war",
+    "zh": "敘利亞內戰",
+    "en": "Syrian civil war"
+   },
+   "location": {
+    "lat": 35.85,
+    "lng": 36.04,
+    "name": "敘土邊境 · 哈塔伊省南端"
+   },
+   "sides": {
+    "a": {
+     "zh": "土耳其",
+     "countries": [
+      "TR"
+     ]
+    },
+    "b": {
+     "zh": "俄羅斯",
+     "countries": [
+      "RU"
+     ]
+    }
+   },
+   "domain": "空戰 · 中程飛彈攔截",
+   "summary": "兩架俄國 Su-24M 轟炸敘利亞拉塔基亞山區後返航，土耳其說它們在五分鐘內收到十次警告，並越境 17 秒。巡邏的土耳其 F-16 發射一枚 AIM-120 擊落其中一架，兩名組員彈射，飛行員在降落傘下被槍殺。這是 1953 年以來北約國家第一次擊落俄國或蘇聯軍機。",
+   "result": "Su-24M 墜毀，飛行員與一名搜救陸戰隊員死亡；領航員獲救",
+   "tiles": [
+    {
+     "icon": "jet",
+     "value": "2",
+     "label": "Su-24M",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "2",
+     "label": "F-16",
+     "side": "a"
+    },
+    {
+     "icon": "esm",
+     "value": "10",
+     "label": "無線電警告",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "17 秒",
+     "label": "土耳其說的越境時間",
+     "side": "hit"
+    },
+    {
+     "icon": "skull",
+     "value": "2",
+     "label": "俄方死亡",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "aim-120",
+    "su-24",
+    "f-16c",
+    "mi-17"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
+  },
+  {
+   "id": "shayrat-2017",
+   "title": {
+    "zh": "沙伊拉特飛彈攻擊",
+    "en": "2017 Shayrat missile strike"
+   },
+   "date": "2017-04-07",
+   "date_label": "2017-04-07",
+   "war": {
+    "id": "syrian-civil-war",
+    "zh": "敘利亞內戰",
+    "en": "Syrian civil war"
+   },
+   "location": {
+    "lat": 34.49,
+    "lng": 36.91,
+    "name": "敘利亞荷姆斯省 · 沙伊拉特空軍基地"
+   },
+   "sides": {
+    "a": {
+     "zh": "美國",
+     "countries": [
+      "US"
+     ]
+    },
+    "b": {
+     "zh": "敘利亞",
+     "countries": [
+      "SY"
+     ]
+    }
+   },
+   "domain": "飛彈戰 · 艦射巡弋飛彈打擊機場",
+   "summary": "罕謝洪化學攻擊三天後，美國驅逐艦波特號與羅斯號從東地中海發射 59 枚戰斧巡弋飛彈，打擊敘利亞沙伊拉特空軍基地的機堡、油庫、彈藥庫與防空陣地。跑道沒有列為目標，敘利亞戰機數小時後又從這裡起飛。",
+   "result": "衛星影像確認 44 處命中；敘利亞軍人 7–9 人死亡",
+   "tiles": [
+    {
+     "icon": "msl",
+     "value": "59",
+     "label": "戰斧巡弋飛彈",
+     "side": "a"
+    },
+    {
+     "icon": "ship",
+     "value": "2",
+     "label": "柏克級驅逐艦",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "44",
+     "label": "衛星確認的命中目標",
+     "side": "hit"
+    },
+    {
+     "icon": "boom",
+     "value": "23",
+     "label": "俄方說的命中數",
+     "side": "b"
+    },
+    {
+     "icon": "skull",
+     "value": "7–9",
+     "label": "敘利亞軍人死亡",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "tomahawk",
+    "2k12-kub",
+    "burke",
+    "kc-135",
+    "su-17"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "khasham-2018",
@@ -3269,6 +4894,89 @@
    "level": "完整",
    "status": "draft",
    "revision": "2026-12-25T08:00:00Z"
+  },
+  {
+   "id": "rq4-2019",
+   "title": {
+    "zh": "伊朗擊落 RQ-4 全球鷹",
+    "en": "2019 Iranian shoot-down of American drone"
+   },
+   "date": "2019-06-20",
+   "date_label": "2019-06-20",
+   "war": {
+    "id": "us-iran-2019",
+    "zh": "2019 年波斯灣危機",
+    "en": "2019 Persian Gulf crisis"
+   },
+   "location": {
+    "lat": 25.98,
+    "lng": 56.96,
+    "name": "荷莫茲海峽東口"
+   },
+   "sides": {
+    "a": {
+     "zh": "伊朗革命衛隊",
+     "countries": [
+      "IR"
+     ]
+    },
+    "b": {
+     "zh": "美國海軍",
+     "countries": [
+      "US"
+     ]
+    }
+   },
+   "domain": "防空 · 擊落高空無人偵察機",
+   "summary": "一架美國海軍 RQ-4A 全球鷹在荷莫茲海峽上空偵察時，被伊朗革命衛隊的第三霍爾達德防空系統擊落。兩國公布的座標相差約 9 浬：伊朗說它在領空內，美國說它在國際空域。附近還有一架 P-8 巡邏機，伊朗說刻意沒有打它。",
+   "result": "一架 RQ-4A 墜海，無人傷亡；美國一度下令報復，攻擊前取消",
+   "tiles": [
+    {
+     "icon": "sam",
+     "value": "1",
+     "label": "第三霍爾達德",
+     "side": "a"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "RQ-4A BAMS-D",
+     "side": "b"
+    },
+    {
+     "icon": "jet",
+     "value": "1",
+     "label": "沒有被攻擊的 P-8",
+     "side": "b"
+    },
+    {
+     "icon": "boom",
+     "value": "15.3 km",
+     "label": "伊朗說的離岸距離",
+     "side": "a"
+    },
+    {
+     "icon": "boom",
+     "value": "32 km",
+     "label": "美國說的離岸距離",
+     "side": "b"
+    }
+   ],
+   "weapons": [
+    "third-khordad",
+    "rq-4",
+    "p-8"
+   ],
+   "views": [
+    "map",
+    "tac",
+    "prof",
+    "v3",
+    "hit"
+   ],
+   "level": "完整",
+   "status": "draft",
+   "revision": "2026-12-26T12:00:00Z"
   },
   {
    "id": "abqaiq-2019",

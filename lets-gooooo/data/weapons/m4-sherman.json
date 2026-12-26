@@ -1,0 +1,550 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m4-sherman",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "mbt",
+ "icon": "tank",
+ "name": {
+  "zh": "M4 雪曼中戰車",
+  "en": "M4 Sherman"
+ },
+ "year": 1942,
+ "maker": "底特律兵工廠戰車廠、費雪、福特、美國機車等",
+ "countries": [
+  "US",
+  "GB",
+  "IN",
+  "PK",
+  "IL",
+  "FR",
+  "SU",
+  "CN",
+  "EG",
+  "JP",
+  "AR",
+  "AU",
+  "BE",
+  "BR",
+  "CA",
+  "CL",
+  "CU",
+  "DK",
+  "ET",
+  "GR",
+  "ID",
+  "IR",
+  "IT",
+  "MX",
+  "NL",
+  "PE",
+  "PH",
+  "PL",
+  "PT",
+  "SE",
+  "SY",
+  "TR"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "SU": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "JP": [
+   "army"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "BE": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ],
+  "DK": [
+   "navy"
+  ],
+  "ET": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "IR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "MX": [
+   "navy"
+  ],
+  "NL": [
+   "army"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "PT": [
+   "navy"
+  ],
+  "SE": [
+   "navy"
+  ],
+  "SY": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ]
+ },
+ "summary": "美國二戰產量最大的戰車，不算最厚也不算最猛，但好造、好修、可靠，跟著盟軍打遍歐洲、北非與太平洋。戰後又在印巴戰爭與中東戰場服役多年，以色列把它換上 105 mm 砲，叫 M-51。",
+ "specs": {
+  "caliber_mm_main": {
+   "value": 75,
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "75 mm M3 戰車砲；後期 76 mm M1，另有 105 mm 榴彈砲型",
+   "src": "A"
+  },
+  "gun_type": {
+   "value": "膛線砲",
+   "src": "A"
+  },
+  "main_round": {
+   "value": "75 mm 穿甲彈、高爆彈；76 mm 型可用高速穿甲彈",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 104,
+   "text": "90–104",
+   "src": "A"
+  },
+  "loader": {
+   "value": "人工裝填",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "汽油或柴油引擎，依型號而異（大陸 R975、通用 6046、福特 GAA）",
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 400,
+   "text": "350–400",
+   "src": "A"
+  },
+  "armor": {
+   "value": "滾軋鋼與鑄鋼，12.7–178 mm",
+   "src": "A"
+  },
+  "armor_ke_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "armor_ce_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "stabilizer": {
+   "value": "有，砲只穩定俯仰",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "光學瞄準鏡",
+   "src": "A"
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "bms": {
+   "value": "沒有",
+   "src": "A"
+  },
+  "era": {
+   "value": "沒有",
+   "src": "A"
+  },
+  "aps": {
+   "value": "沒有",
+   "src": "A"
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "fording_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "obstacle": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "secondary_guns": {
+   "value": ".50 口徑機槍 1 挺、.30 口徑機槍 2–4 挺",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "大陸、通用、福特、克萊斯勒",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 30.3,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.791,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.438,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.743,
+   "src": "de"
+  },
+  "crew": {
+   "value": 5,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 10.46,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 49234,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "road_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "30.3",
+   "公噸",
+   "A"
+  ],
+  [
+   "產量",
+   "49,234",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M4A1",
+   "year": 1942,
+   "note": "鑄造車體",
+   "src": "A"
+  },
+  {
+   "name": "M4A2",
+   "year": 1942,
+   "note": "柴油引擎",
+   "src": "A"
+  },
+  {
+   "name": "M4A3",
+   "year": 1942,
+   "note": "福特引擎，美軍最愛用",
+   "src": "A"
+  },
+  {
+   "name": "M4A3E8",
+   "year": 1944,
+   "note": "76 mm 砲、水平懸吊",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "跟著步兵推進，用機動與數量包抄較重的敵方戰車。",
+   "src": "A"
+  },
+  {
+   "text": "戰後以色列把它換上法製 75 mm 長砲（M-50）與 105 mm 砲（M-51）繼續用。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1942-10 至 1945",
+   "conflict": "第二次世界大戰",
+   "who": "盟軍",
+   "result": "從阿萊曼首戰，參與北非、歐洲與太平洋戰場",
+   "src": "A"
+  },
+  {
+   "date": "1965–1971",
+   "conflict": "印巴戰爭",
+   "who": "印度、巴基斯坦",
+   "result": "雙方都有使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M4 Sherman",
+   "url": "https://en.wikipedia.org/wiki/M4_Sherman"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M4 Sherman",
+   "url": "https://de.wikipedia.org/wiki/M4_Sherman"
+  }
+ },
+ "aliases": [
+  "m4",
+  "sherman",
+  "雪曼",
+  "謝爾曼",
+  "m4a1",
+  "super sherman",
+  "m-51"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "75 mm M3 戰車砲",
+    "src": "A"
+   },
+   {
+    "name": "76 mm M1 戰車砲",
+    "src": "A"
+   },
+   {
+    "name": "105 mm M4 榴彈砲",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "id": "m2-browning",
+    "note": "車頂",
+    "src": "A"
+   },
+   {
+    "name": ".30 口徑 M1919 機槍",
+    "note": "2 到 4 挺",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "75 mm 穿甲彈",
+    "src": "A"
+   },
+   {
+    "name": "75 mm 高爆彈",
+    "src": "A"
+   }
+  ],
+  "atgm": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "radar": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aps": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  },
+  "engine": [
+   {
+    "name": "大陸 R975 星形汽油引擎",
+    "note": "M4、M4A1",
+    "src": "A"
+   },
+   {
+    "name": "福特 GAA V8 汽油引擎",
+    "note": "M4A3",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 Sherman",
+    "德文維基百科：M4 Sherman",
+    "西班牙文維基百科：M4 Sherman",
+    "法文維基百科：M4 Sherman",
+    "義大利文維基百科：M4 Sherman",
+    "日文維基百科：M4中戦車",
+    "韓文維基百科：M4 셔먼",
+    "俄文維基百科：Шерман (танк)",
+    "中文維基百科：M4雪曼戰車"
+   ]
+  }
+ },
+ "units_note": "美國陸軍 16 個裝甲師與 70 個獨立戰車營都用過，盟國另有大量部隊，未逐一列出。"
+}
