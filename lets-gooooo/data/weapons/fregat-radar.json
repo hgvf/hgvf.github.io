@@ -1,0 +1,158 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "fregat-radar",
+ "status": "verified",
+ "revision": "2026-12-27T13:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "search",
+ "icon": "radar",
+ "name": {
+  "zh": "巡防艦三維雷達（頂板）",
+  "en": "Fregat (Top Steer / Top Plate)"
+ },
+ "year": null,
+ "maker": "禮炮設計局（Salyut）",
+ "countries": [
+  "RU",
+  "CN",
+  "IN"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "蘇俄軍艦最常見的三維雷達，兩片平板背靠背一起轉，每轉一圈看兩次。賣到中國與印度，中國的 382 型就是從它發展來的。",
+ "specs": {
+  "band": {
+   "value": "S 波段",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 300,
+   "text": "早期 145–150 km，後期 300 km",
+   "src": "ja"
+  },
+  "peak_power": {
+   "value": "30 kW",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "360 度，每分鐘 15 轉；高度 30 km",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "三維，機械旋轉，雙面天線",
+   "src": "A"
+  },
+  "role": {
+   "value": "對空與對海搜索",
+   "src": "A"
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "300",
+   "km",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "艦上主要的三維對空雷達，兩片平板天線背靠背一起轉，每轉一圈掃描兩次。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：フレガート (レーダー)",
+   "url": "https://ja.wikipedia.org/wiki/フレガート_(レーダー)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：フレガート (レーダー)",
+   "url": "https://ja.wikipedia.org/wiki/フレガート_(レーダー)"
+  }
+ },
+ "aliases": [
+  "fregat",
+  "fregat-m2",
+  "top plate",
+  "top steer",
+  "mr-750",
+  "mr-710",
+  "fregat-m2em",
+  "type 382",
+  "382 型",
+  "MR-760"
+ ],
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  },
+  "missile": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "日文維基百科：フレガート (レーダー)",
+    "俄文維基百科：Фрегат (радиолокационная станция)"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "條目沒有寫服役年",
+  "src": "A"
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

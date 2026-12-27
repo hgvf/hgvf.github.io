@@ -157,19 +157,6 @@
     "俄文維基百科：Фрегаты типа «Могами»",
     "中文維基百科：最上級護衛艦"
    ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mogami-class frigate",
-    "德文維基百科：Mogami-Klasse (2022)",
-    "法文維基百科：Classe Mogami (frégate)",
-    "義大利文維基百科：Classe Mogami (fregata)",
-    "日文維基百科：もがみ型護衛艦",
-    "韓文維基百科：모가미급 호위함",
-    "俄文維基百科：Фрегаты типа «Могами»",
-    "中文維基百科：最上級護衛艦"
-   ]
   }
  },
  "facts": [],
@@ -217,7 +204,7 @@
  "equip": {
   "engine": [
    {
-    "name": "Rolls-Royce MT30 燃氣渦輪",
+    "id": "mt30",
     "note": "×1",
     "src": "A"
    },
@@ -257,7 +244,7 @@
   ],
   "decoy": [
    {
-    "name": "NOLQ-3E 誘餌發射器",
+    "name": "干擾絲發射器",
     "src": "A"
    }
   ],
@@ -327,19 +314,13 @@
     "中文維基百科：最上級護衛艦"
    ]
   },
-  "ew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mogami-class frigate",
-    "德文維基百科：Mogami-Klasse (2022)",
-    "法文維基百科：Classe Mogami (frégate)",
-    "義大利文維基百科：Classe Mogami (fregata)",
-    "日文維基百科：もがみ型護衛艦",
-    "韓文維基百科：모가미급 호위함",
-    "俄文維基百科：Фрегаты типа «Могами»",
-    "中文維基百科：最上級護衛艦"
-   ]
-  }
+  "ew": [
+   {
+    "id": "nolq-3",
+    "note": "NOLQ-3E，天線與多功能雷達共用",
+    "src": "A"
+   }
+  ]
  },
  "ships": [
   {

@@ -392,22 +392,25 @@
  "equip": {
   "cms": [
    {
-    "name": "海軍戰術資料系統（NTDS）",
+    "id": "ntds",
+    "note": "海軍戰術資料系統（NTDS）",
     "src": "WJA"
    },
    {
-    "name": "艦艇自衛系統 SSDS Mk 2",
-    "note": "部分艦",
+    "id": "ssds",
+    "note": "艦艇自衛系統 SSDS Mk 2，部分艦",
     "src": "WJA"
    }
   ],
   "radar_air": [
    {
-    "name": "SPS-48E 三維雷達",
+    "id": "sps-48",
+    "note": "SPS-48E",
     "src": "WP"
    },
    {
-    "name": "SPS-49(V)5 對空搜索雷達",
+    "id": "sps-49",
+    "note": "SPS-49(V)5",
     "src": "WP"
    },
    {
@@ -417,7 +420,8 @@
   ],
   "radar_sfc": [
    {
-    "name": "SPQ-9B 對海與低空搜索雷達",
+    "id": "spq-9",
+    "note": "SPQ-9B",
     "src": "WP"
    }
   ],
@@ -440,11 +444,12 @@
   ],
   "decoy": [
    {
-    "name": "Mk 36 SRBOC 干擾彈",
+    "id": "srboc",
     "src": "WP"
    },
    {
-    "name": "SLQ-25A 拖曳魚雷誘餌",
+    "id": "nixie",
+    "note": "SLQ-25A",
     "src": "WP"
    }
   ],
@@ -526,7 +531,7 @@
   ],
   "engine": [
    {
-    "name": "A4W 反應爐",
+    "id": "a4w",
     "note": "×2",
     "src": "WP"
    },

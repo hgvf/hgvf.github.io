@@ -354,14 +354,15 @@
  "equip": {
   "cms": [
    {
-    "name": "SSDS Mk 2 Mod 6 艦艇自衛系統",
+    "id": "ssds",
+    "note": "SSDS Mk 2 Mod 6 艦艇自衛系統",
     "src": "SSDS"
    }
   ],
   "radar_air": [
    {
-    "name": "SPY-3 多功能雷達",
-    "note": "只有 CVN-78",
+    "id": "spy-3",
+    "note": "SPY-3 多功能，只有 CVN-78",
     "src": "FO"
    },
    {
@@ -377,8 +378,8 @@
   ],
   "radar_sfc": [
    {
-    "name": "SPQ-9B 低空搜索雷達",
-    "note": "CVN-79 起",
+    "id": "spq-9",
+    "note": "SPQ-9B，CVN-79 起",
     "src": "FO"
    }
   ],
@@ -405,7 +406,8 @@
   ],
   "decoy": [
    {
-    "name": "SLQ-25C Nixie 拖曳魚雷誘餌",
+    "id": "nixie",
+    "note": "SLQ-25C Nixie",
     "src": "FO"
    }
   ],
@@ -483,7 +485,7 @@
   ],
   "engine": [
    {
-    "name": "A1B 壓水反應爐",
+    "id": "a1b",
     "note": "×2，四軸",
     "src": "FO"
    }

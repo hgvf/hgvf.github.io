@@ -178,13 +178,13 @@
  "equip": {
   "engine": [
    {
-    "name": "川崎／Rolls-Royce Olympus TM3B 燃氣渦輪",
-    "note": "×2",
+    "id": "olympus-marine",
+    "note": "川崎／Rolls-Royce Olympus TM3B ×2",
     "src": "A"
    },
    {
-    "name": "川崎／Rolls-Royce Tyne RM1C 燃氣渦輪",
-    "note": "×2",
+    "id": "tyne",
+    "note": "川崎／Rolls-Royce Tyne RM1C ×2",
     "src": "A"
    }
   ],
@@ -202,29 +202,31 @@
   ],
   "radar_air": [
    {
-    "name": "OPS-14 對空搜索雷達",
+    "id": "ops-14",
     "src": "A"
    }
   ],
   "radar_sfc": [
    {
-    "name": "OPS-18 對海搜索雷達",
+    "id": "ops-18",
     "src": "A"
    }
   ],
   "sonar": [
    {
-    "name": "OQS-4 艦體聲納",
+    "id": "oqs-4",
     "src": "A"
    },
    {
-    "name": "OQR-1 TASS 拖曳陣列聲納",
+    "id": "oqr-1",
+    "note": "OQR-1 TASS",
     "src": "A"
    }
   ],
   "ew": [
    {
-    "name": "NOLR-6C 電子戰系統",
+    "id": "nolr-5",
+    "note": "NOLR-6C",
     "src": "A"
    },
    {
@@ -234,7 +236,7 @@
   ],
   "decoy": [
    {
-    "name": "Mk 36 SRBOC 干擾彈",
+    "id": "srboc",
     "src": "A"
    },
    {

@@ -757,7 +757,19 @@
      "zh": "拖曳陣列聲納"
     },
     "dipping": {
-     "zh": "吊放聲納"
+     "zh": "吊放與可變深度聲納"
+    },
+    "suite": {
+     "zh": "潛艦聲納系統"
+    },
+    "mine": {
+     "zh": "獵雷聲納"
+    },
+    "buoy": {
+     "zh": "聲納浮標"
+    },
+    "network": {
+     "zh": "海底監聽網"
     }
    },
    "fields": [
@@ -916,7 +928,13 @@
      "zh": "柴油機"
     },
     "nuclear": {
-     "zh": "核反應爐"
+     "zh": "核反應爐",
+     "add": [
+      "thermal_mw"
+     ],
+     "omit": [
+      "efficiency"
+     ]
     },
     "jet": {
      "zh": "噴射發動機",
@@ -925,10 +943,16 @@
       "afterburner",
       "bypass",
       "twr"
+     ],
+     "omit": [
+      "power_shp"
      ]
     },
     "turboprop": {
      "zh": "渦輪螺旋槳發動機"
+    },
+    "turboshaft": {
+     "zh": "渦輪軸發動機"
     }
    },
    "fields": [
@@ -2903,6 +2927,12 @@
   "bypass": {
    "label": "旁通比",
    "type": "text"
+  },
+  "thermal_mw": {
+   "label": "熱功率",
+   "unit": "MW",
+   "type": "number",
+   "dir": 1
   }
  },
  "common": {
@@ -3076,6 +3106,7 @@
     "how_it_works",
     "quieting",
     "power_shp",
+    "thermal_mw",
     "power_hp",
     "thrust",
     "engine_type",
