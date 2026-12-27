@@ -1,0 +1,248 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hk-gmg",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "grenade",
+ "icon": "gun",
+ "name": {
+  "zh": "GMG 榴彈機槍",
+  "en": "Heckler & Koch GMG"
+ },
+ "year": 1996,
+ "maker": "黑克勒-科赫",
+ "countries": [
+  "BE",
+  "CA",
+  "FI",
+  "DE",
+  "GR",
+  "IE",
+  "LV",
+  "LT",
+  "MY",
+  "NL",
+  "NZ",
+  "NO",
+  "PL",
+  "PT",
+  "SI",
+  "LK",
+  "GB",
+  "US"
+ ],
+ "branches": {
+  "BE": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "IE": [
+   "army"
+  ],
+  "LV": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "NZ": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "SI": [
+   "army"
+  ],
+  "LK": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "HK 為德國陸軍開發的 40 mm 榴彈機槍，名字就是「榴彈機槍」。打北約標準的 40×53 mm 高速榴彈，可以在三腳架上用，也裝在車輛的遙控槍塔上。",
+ "specs": {
+  "cartridge": {
+   "value": "40×53 mm 高速榴彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "提前擊發反衝",
+   "src": "A"
+  },
+  "feed": {
+   "value": "32 發彈鏈",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 340,
+   "text": "340 發/分",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 241,
+   "text": "241 m/s",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 1500,
+   "text": "1,500 m；最大 2,200 m",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 415,
+   "text": "415 mm",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.09,
+   "text": "1,090 mm",
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 28.8,
+   "text": "槍身 28.8 kg；三腳架 10.7 kg",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "sights": {
+   "value": "反射式瞄準器，附備用立框照門",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heckler & Koch GMG",
+    "法文維基百科：Heckler & Koch GMG",
+    "德文維基百科：HK GMW",
+    "日文維基百科：H&K GMW",
+    "俄文維基百科：HK GMG",
+    "中文維基百科：HK GMG自動榴彈發射器"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heckler & Koch GMG",
+    "法文維基百科：Heckler & Koch GMG",
+    "德文維基百科：HK GMW",
+    "日文維基百科：H&K GMW",
+    "俄文維基百科：HK GMG",
+    "中文維基百科：HK GMG自動榴彈發射器"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "28.8",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "340",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "1,500",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "德軍與十多國的步兵支援與車載武器，在阿富汗與烏克蘭戰場使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Heckler & Koch GMG",
+   "url": "https://en.wikipedia.org/wiki/Heckler_&_Koch_GMG"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Heckler & Koch GMG",
+   "url": "https://fr.wikipedia.org/wiki/Heckler_&_Koch_GMG"
+  }
+ },
+ "aliases": [
+  "gmg",
+  "gmw",
+  "gramawa",
+  "granatmaschinengewehr"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×53 mm 高速榴彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "反射式瞄準器",
+    "src": "A"
+   },
+   {
+    "name": "立框照門",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "三腳架",
+    "src": "A"
+   },
+   {
+    "name": "車載遙控槍塔",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "none": "步兵班組武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

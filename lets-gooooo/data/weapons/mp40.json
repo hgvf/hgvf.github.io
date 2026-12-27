@@ -1,0 +1,272 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mp40",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "smg",
+ "icon": "gun",
+ "name": {
+  "zh": "MP 40 衝鋒槍",
+  "en": "MP 40"
+ },
+ "year": 1940,
+ "maker": "Erma Werke、Haenel、Steyr 等",
+ "countries": [
+  "SY",
+  "RU",
+  "UA",
+  "DZ",
+  "AT",
+  "BG",
+  "TD",
+  "CL",
+  "CS",
+  "FI",
+  "FR",
+  "GR",
+  "GT",
+  "ID",
+  "IL",
+  "IR",
+  "JO",
+  "NL",
+  "NO",
+  "PL",
+  "RO",
+  "SU",
+  "VN",
+  "US",
+  "GB",
+  "YU",
+  "ZW",
+  "DE"
+ ],
+ "branches": {
+  "SY": [
+   "army"
+  ],
+  "RU": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "AT": [
+   "army"
+  ],
+  "BG": [
+   "army"
+  ],
+  "TD": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "CS": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "GT": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "SU": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "YU": [
+   "army"
+  ],
+  "ZW": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ]
+ },
+ "summary": "二戰德軍的衝鋒槍，大量使用沖壓鋼板與塑膠，方便量產，約造了 110 萬把。摺疊金屬槍托在當時很新穎。",
+ "specs": {
+  "cartridge": {
+   "value": "9×19 mm",
+   "src": "A"
+  },
+  "action": {
+   "value": "直接反衝，開膛待擊",
+   "src": "A"
+  },
+  "feed": {
+   "value": "32 發可拆彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 525,
+   "text": "500–550 發/分",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 400,
+   "text": "400 m/s",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 200,
+   "text": "100–200 m",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 251,
+   "text": "251 mm",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.833,
+   "text": "槍托伸出 833 mm；摺起 630 mm",
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 3.97,
+   "text": "3.97 kg",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 1100000,
+   "text": "約 110 萬把（估計）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "57 帝國馬克（1940 年）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "3.97",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "525",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "200",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MP 38",
+   "year": 1938,
+   "note": "前身",
+   "src": "A"
+  },
+  {
+   "name": "MP 40",
+   "year": 1940,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "二戰德軍班長、傘兵與車組的衝鋒槍；戰後在許多國家與內戰中繼續出現。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MP 40",
+   "url": "https://en.wikipedia.org/wiki/MP_40"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Maschinenpistole 40",
+   "url": "https://de.wikipedia.org/wiki/Maschinenpistole_40"
+  }
+ },
+ "aliases": [
+  "mp40",
+  "mp 40",
+  "maschinenpistole 40",
+  "schmeisser"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "9×19 mm 手槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "帶護罩準星與照門",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "衝鋒槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器",
+   "src": "A"
+  }
+ },
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

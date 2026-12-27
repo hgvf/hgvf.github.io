@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "atags",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "towed",
+ "icon": "tank",
+ "name": {
+  "zh": "ATAGS 先進牽引火砲系統",
+  "en": "Advanced Towed Artillery Gun System"
+ },
+ "year": 2019,
+ "maker": "Kalyani 戰略系統；塔塔先進系統",
+ "countries": [
+  "IN",
+  "AM"
+ ],
+ "branches": {
+  "IN": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ]
+ },
+ "summary": "印度國防研發組織與塔塔、Kalyani 合作的 155 mm／52 倍徑牽引榴彈砲，印度陸軍稱 Amogh，亞美尼亞也採用。全電動操砲，射程可超過四十公里。",
+ "specs": {
+  "caliber_mm": {
+   "value": 155,
+   "src": "ru"
+  },
+  "barrel_calibers": {
+   "value": 52,
+   "src": "A"
+  },
+  "base_range_km": {
+   "value": 48.074,
+   "text": "底部排氣高爆彈 48.074 km",
+   "src": "A"
+  },
+  "ext_range": {
+   "value": "衝壓增程彈 80 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 5,
+   "text": "急射 60 秒 5 發（改良後 30 秒 6 發）",
+   "src": "A"
+  },
+  "elevation_deg": {
+   "value": "−3° 到 +75°，伺服驅動",
+   "src": "A"
+  },
+  "loader": {
+   "value": "自動彈藥處理，含吊臂",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "自動砲身對準與定位",
+   "src": "A"
+  },
+  "mobility": {
+   "value": "卡車牽引，附輔助動力",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 12,
+   "text": "12 t（原為 18 t）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.06,
+   "text": "砲管 8,060 mm",
+   "src": "A"
+  },
+  "crew": {
+   "value": 7,
+   "text": "6–8 人",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 24,
+   "text": "24 門（不含原型）",
+   "src": "A"
+  },
+  "sights": {
+   "value": "熱像瞄準器與砲手顯示器",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Advanced Towed Artillery Gun System",
+    "俄文維基百科：ATAGS",
+    "烏克蘭文維基百科：ATAGS (гаубиця)"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Advanced Towed Artillery Gun System",
+    "俄文維基百科：ATAGS",
+    "烏克蘭文維基百科：ATAGS (гаубиця)"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Advanced Towed Artillery Gun System",
+    "俄文維基百科：ATAGS",
+    "烏克蘭文維基百科：ATAGS (гаубиця)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Advanced Towed Artillery Gun System",
+    "俄文維基百科：ATAGS",
+    "烏克蘭文維基百科：ATAGS (гаубиця)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "口徑",
+   "155",
+   "mm",
+   "ru"
+  ],
+  [
+   "射程",
+   "48.074",
+   "km",
+   "A"
+  ],
+  [
+   "射速",
+   "5",
+   "發/分",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "印度陸軍新一代牽引砲，也外銷亞美尼亞。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Advanced Towed Artillery Gun System",
+   "url": "https://en.wikipedia.org/wiki/Advanced_Towed_Artillery_Gun_System"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：ATAGS",
+   "url": "https://ru.wikipedia.org/wiki/ATAGS"
+  }
+ },
+ "aliases": [
+  "atags",
+  "amogh",
+  "tork"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "155 mm 底部排氣彈",
+    "src": "A"
+   },
+   {
+    "name": "155 mm 衝壓增程彈",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "熱像瞄準器",
+    "src": "A"
+   },
+   {
+    "name": "自動定位定向",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "開架式砲架",
+    "note": "附輔助動力",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "units_note": "條目只列出使用國家，沒有逐一列出各部隊與配備數量。"
+}

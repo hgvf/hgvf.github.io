@@ -1,0 +1,191 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m40-rifle",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "sniper",
+ "icon": "gun",
+ "name": {
+  "zh": "M40 狙擊步槍",
+  "en": "M40 rifle"
+ },
+ "year": 1966,
+ "maker": "Remington Arms（雷明頓）；美國陸戰隊匡提科基地軍械士組裝",
+ "countries": [
+  "MY",
+  "PH",
+  "US"
+ ],
+ "branches": {
+  "MY": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "美國陸戰隊的手動狙擊步槍，1966 年配發。每一把都由陸戰隊匡提科基地的軍械士用雷明頓 700 槍機親手組裝，先後發展出 A1、A3、A5 三種改良型。",
+ "specs": {
+  "cartridge": {
+   "value": "7.62×51 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "手動槍機（栓動式）",
+   "src": "A"
+  },
+  "feed": {
+   "value": "5 發內置彈倉（M40 到 M40A3）；10 發可拆彈匣（M40A5）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 777,
+   "text": "777 m/s（M118LR）",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 800,
+   "text": "800 m",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 635,
+   "text": "635 mm",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.117,
+   "text": "M40A1 1,117 mm；M40A3 1,124 mm",
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 6.57,
+   "text": "M40A1 6.57 kg；M40A3 7.5 kg",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "Schmidt & Bender PM II 3–12×50 狙擊日間瞄準鏡（SSDS）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M40 rifle",
+    "法文維基百科：Fusil de précision M40",
+    "德文維基百科：M40 (Gewehr)",
+    "韓文維基百科：M40 저격총",
+    "俄文維基百科：M40 (снайперская винтовка)",
+    "中文維基百科：M40狙擊步槍"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M40 rifle",
+    "法文維基百科：Fusil de précision M40",
+    "德文維基百科：M40 (Gewehr)",
+    "韓文維基百科：M40 저격총",
+    "俄文維基百科：M40 (снайперская винтовка)",
+    "中文維基百科：M40狙擊步槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M40 rifle",
+    "法文維基百科：Fusil de précision M40",
+    "德文維基百科：M40 (Gewehr)",
+    "韓文維基百科：M40 저격총",
+    "俄文維基百科：M40 (снайперская винтовка)",
+    "中文維基百科：M40狙擊步槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "6.57",
+   "公斤",
+   "A"
+  ],
+  [
+   "有效射程",
+   "800",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M40",
+   "year": 1966,
+   "src": "A"
+  },
+  {
+   "name": "M40A5",
+   "year": 2009,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "陸戰隊偵察狙擊手的主力步槍，從越戰一路用到伊拉克與阿富汗；舊槍送回軍械所時會順便升級成新型。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M40 rifle",
+   "url": "https://en.wikipedia.org/wiki/M40_rifle"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Fusil de précision M40",
+   "url": "https://fr.wikipedia.org/wiki/Fusil_de_précision_M40"
+  }
+ },
+ "aliases": [
+  "m40",
+  "m40a1",
+  "m40a3",
+  "m40a5"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "7.62×51 mm NATO 步槍彈",
+    "note": "M118LR",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "光學瞄準鏡",
+    "note": "SSDS",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "步槍，手持或用兩腳架射擊",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "M40A1 在 1970 年代完成換裝，M40A3 在 2000 年代",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}
