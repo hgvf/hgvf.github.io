@@ -125,6 +125,11 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
     if (f.type === 'number' ? !num(c.value) : !str(c.value)) errors.push(`specs.${k}（${f.label}）：value 要是${f.type === 'number' ? '數字，範圍寫進 text' : '文字'}`);
     checkSrc(c.src, `specs.${k}（${f.label}）`);
   }
+  // 互相矛盾的數字多半是抄錯型號或單位
+  for (const [a, b] of [['empty_kg', 'mtow_kg'], ['displacement_std_t', 'displacement_full_t'], ['displacement_surf_t', 'displacement_sub_t'], ['combat_radius_km', 'ferry_range_km'], ['warhead_kg', 'weight_kg']]) {
+    const x = specs[a]?.value, y = specs[b]?.value;
+    if (num(x) && num(y) && x > y) warnings.push(`${spec.fields[a].label}（${x}）比${spec.fields[b].label}（${y}）大，請查是不是抄到別的型號或單位`);
+  }
   for (const f of weaponFields(spec, r.category, r.single, r.role)) {
     const have = isObj(specs[f.key]) && ('value' in specs[f.key] || 'na' in specs[f.key]), by = isObj(r.equip) ? carried(f, rawSlots(r.equip)) : null;
     if (have && specs[f.key].value == null && by) errors.push(`specs.${f.key}（${f.label}）：搭載欄已有答案，會自動帶入；請刪掉這格的「查不到」或「不適用」`);
@@ -150,6 +155,7 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
   for (const k in equip) {
     const f = spec.equip[k], v = equip[k], at = `equip.${k}`;
     if (!f) { errors.push(`${at}：沒有這個搭載欄位`); continue; }
+    if (cat.equip && !cat.equip.includes(k)) warnings.push(`${at}（${f.label}）：「${cat.zh || r.category}」類沒有這一欄，請刪掉或移到正確的欄位`);
     const st = slotState(v), name = `${at}（${f.label}）`;
     if (!st) { errors.push(`${name}：要寫成項目陣列、{"none":"…"} 或 {"value":null,"searched":[…]}`); continue; }
     if (st === 'none') { checkSrc(v.src, name); continue; }
@@ -172,6 +178,13 @@ export function validateWeapon(r, spec, { known, linked } = {}) {
     for (const k of ['ordered', 'laid_down', 'launched', 'commissioned', 'decommissioned']) if (v?.[k] != null && !/^\d{4}(-\d{2}){0,2}$/.test(v[k])) errors.push(`${p}.${k} 要寫成 YYYY、YYYY-MM 或 YYYY-MM-DD`);
     if (v?.to != null && !/^[A-Z]{2}$/.test(v.to)) errors.push(`${p}.to 要是 ISO 兩碼國家`);
     checkSrc(v?.src, p); if (v?.fleet_src) checkSrc(v.fleet_src, `${p}.fleet`);
+    const nm = str(v?.name) ? v.name.trim() : '', yr = k => +String(v?.[k] || 0).slice(0, 4);
+    if (nm && (nm.replace(/[^\p{L}\p{N}]/gu, '').length < 2 || /[|{}<>=[\]]|''|\sclass$/.test(nm) || /^(TB[ADC]|unknown|unnamed)$/i.test(nm))) warnings.push(`${p}：艦名「${nm}」像是抄表格時抓錯，請對原文`);
+    if (v?.to && v.to === v.country) warnings.push(`${p}（${nm}）：移交對象和原屬國相同`);
+    if (v?.status === 'transferred' && !v.to) warnings.push(`${p}（${nm}）：狀態是移交他國，請填 to`);
+    if (v?.status === 'active' && (v.decommissioned || /^\d{4} 年(拆解|當靶船|戰沉|失事)/.test(v.note || ''))) warnings.push(`${p}（${nm}）：標成服役中，但有除役日或下場`);
+    if (yr('commissioned') && yr('launched') > yr('commissioned')) warnings.push(`${p}（${nm}）：下水比服役晚`);
+    if (v?.country && !r.single && !r.countries?.includes(v.country)) warnings.push(`${p}（${nm}）：國家 ${v.country} 不在 countries`);
   });
   if (cat.units) need(Array.isArray(r.units) && r.units.length > 0 || str(r.units_note), 'units', '部隊編制');
   if (r.units?.length && !/^\d{4}-\d{2}/.test(r.units_asof || '')) errors.push('units_asof 要填編制的查核日期，例如 "2026-12"');

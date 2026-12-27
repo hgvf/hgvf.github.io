@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-73-apc",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "73 式裝甲車",
+  "en": "Type 73 armored personnel carrier"
+ },
+ "year": 1973,
+ "maker": "三菱重工業、小松製作所",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army"
+  ]
+ },
+ "summary": "日本自製的鋁合金履帶運兵車，1973 年起生產 338 輛，至今仍在北海道第 7 師團服役。能浮渡，但下水前要花半小時裝附件。",
+ "specs": {
+  "crew": {
+   "value": 4,
+   "text": "4；另載步兵 8",
+   "src": "A"
+  },
+  "troops": {
+   "value": 8,
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "M2HB 12.7 mm 機槍",
+   "src": "A"
+  },
+  "secondary_guns": {
+   "value": "74 式車載 7.62 mm 機槍",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "三菱 4ZF V4 二行程氣冷柴油機",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "三菱重工業",
+   "src": "A"
+  },
+  "armor": {
+   "value": "銲接鋁合金",
+   "src": "A"
+  },
+  "fording_m": {
+   "na": "na 可浮渡（準備約 30 分鐘），水上時速 6 km"
+  },
+  "built_count": {
+   "value": 338,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 1 億日圓",
+   "src": "A"
+  },
+  "soft_kill": {
+   "value": "車尾左右各 3 具煙幕彈發射器",
+   "src": "A"
+  },
+  "bms": {
+   "na": "na 原始設計早於數位戰場管理系統"
+  },
+  "ready_rounds": {
+   "na": "na 車頂只裝機槍或榴彈機槍，沒有主砲彈艙"
+  },
+  "stabilizer": {
+   "na": "na 機槍手動操作，沒有穩定器"
+  },
+  "fire_control": {
+   "na": "na 機槍手動瞄準，沒有射控系統"
+  },
+  "era": {
+   "na": "na 輕裝甲車體，沒有反應裝甲"
+  },
+  "weight_t": {
+   "value": 13.3,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.8,
+   "src": "de"
+  },
+  "width_m": {
+   "value": 2.9,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.21,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 60,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 300,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 300,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 22.56,
+   "src": "A"
+  },
+  "obstacle": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 73 armored personnel carrier",
+    "德文維基百科：Mitsubishi Typ 73",
+    "西班牙文維基百科：Transporte Blindado de Personal Tipo 73",
+    "法文維基百科：Type 73 (blindé)",
+    "義大利文維基百科：Type 73 (trasporto)",
+    "日文維基百科：73式装甲車",
+    "俄文維基百科：Тип 73 (бронетранспортёр)",
+    "中文維基百科：73式裝甲運兵車"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "13.3",
+   "公噸",
+   "A"
+  ],
+  [
+   "極速",
+   "60",
+   "km/h",
+   "A"
+  ],
+  [
+   "產量",
+   "338",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "73 式裝甲車",
+   "year": 1973,
+   "note": "正式採用",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "隨戰車部隊行動，載普通科步兵；也用於火山與震災救援。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 73 armored personnel carrier",
+   "url": "https://en.wikipedia.org/wiki/Type_73_armored_personnel_carrier"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mitsubishi Typ 73",
+   "url": "https://de.wikipedia.org/wiki/Mitsubishi_Typ_73"
+  }
+ },
+ "aliases": [
+  "73式",
+  "73式装甲車",
+  "type 73 apc"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "m2-browning",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "74 式車載 7.62 mm 機槍",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線行車燈",
+    "src": "A"
+   },
+   {
+    "name": "被動夜視潛望鏡",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "三菱 4ZF 柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 73 armored personnel carrier",
+    "德文維基百科：Mitsubishi Typ 73",
+    "西班牙文維基百科：Transporte Blindado de Personal Tipo 73",
+    "法文維基百科：Type 73 (blindé)",
+    "義大利文維基百科：Type 73 (trasporto)",
+    "日文維基百科：73式装甲車",
+    "俄文維基百科：Тип 73 (бронетранспортёр)",
+    "中文維基百科：73式裝甲運兵車"
+   ]
+  },
+  "aps": [
+   {
+    "name": "煙幕彈發射器",
+    "note": "左右各 3 具",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰紀錄。",
+ "units_note": "陸上自衛隊第 7 師團為主。"
+}

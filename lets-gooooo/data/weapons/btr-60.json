@@ -1,0 +1,525 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "btr-60",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "BTR-60 八輪裝甲運兵車",
+  "en": "BTR-60"
+ },
+ "year": 1959,
+ "maker": "高爾基汽車廠（GAZ）；羅馬尼亞授權生產 TAB-71",
+ "countries": [
+  "SU",
+  "RU",
+  "UA",
+  "BG",
+  "RO",
+  "CU",
+  "VN",
+  "KP",
+  "DZ",
+  "AM",
+  "AZ",
+  "KH",
+  "CG",
+  "EG",
+  "ER",
+  "ET",
+  "IR",
+  "LY",
+  "ML",
+  "MX",
+  "MD",
+  "NA",
+  "SY",
+  "TM",
+  "UZ",
+  "YE",
+  "AF",
+  "AO",
+  "BY",
+  "CS",
+  "DD",
+  "FI",
+  "GE",
+  "HU",
+  "IN",
+  "IQ",
+  "PE",
+  "PL",
+  "SA",
+  "SD",
+  "BT",
+  "BW",
+  "TD",
+  "DJ",
+  "GN",
+  "GW",
+  "LA",
+  "MN",
+  "MZ",
+  "NI",
+  "UG",
+  "ZM",
+  "HR",
+  "EE",
+  "DE",
+  "IL",
+  "LB",
+  "LR",
+  "SO",
+  "YU",
+  "CN"
+ ],
+ "branches": {
+  "SU": [
+   "army",
+   "marines"
+  ],
+  "RU": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "BG": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "CU": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ],
+  "AZ": [
+   "army"
+  ],
+  "KH": [
+   "army"
+  ],
+  "CG": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "ER": [
+   "army"
+  ],
+  "ET": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "ML": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "MD": [
+   "army"
+  ],
+  "NA": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "TM": [
+   "army"
+  ],
+  "UZ": [
+   "army"
+  ],
+  "YE": [
+   "army"
+  ],
+  "AF": [
+   "army"
+  ],
+  "AO": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ],
+  "CS": [
+   "army"
+  ],
+  "DD": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "SA": [
+   "navy"
+  ],
+  "SD": [
+   "army"
+  ],
+  "BT": [
+   "army"
+  ],
+  "BW": [
+   "army"
+  ],
+  "TD": [
+   "army"
+  ],
+  "DJ": [
+   "army"
+  ],
+  "GN": [
+   "army"
+  ],
+  "GW": [
+   "army"
+  ],
+  "LA": [
+   "army"
+  ],
+  "MN": [
+   "army"
+  ],
+  "MZ": [
+   "army"
+  ],
+  "NI": [
+   "army"
+  ],
+  "UG": [
+   "army"
+  ],
+  "ZM": [
+   "army"
+  ],
+  "HR": [
+   "army",
+   "other"
+  ],
+  "EE": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "LR": [
+   "army"
+  ],
+  "SO": [
+   "army"
+  ],
+  "YU": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ]
+ },
+ "summary": "蘇聯第一代八輪裝甲運兵車，後來一整串 BTR-70、BTR-80 都從它長出來。兩具汽油發動機各推一半車輪，水中靠一具噴水推進器浮渡；早期型連車頂都沒有。",
+ "specs": {
+  "crew": {
+   "value": 3,
+   "text": "3；另載步兵 14",
+   "src": "A"
+  },
+  "troops": {
+   "value": 14,
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "KPVT 14.5 mm 機槍",
+   "src": "A"
+  },
+  "secondary_guns": {
+   "value": "PKT 7.62 mm 並列機槍",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "2× GAZ-49B 六缸汽油機；水中噴水推進",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "高爾基汽車廠（GAZ）",
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 180,
+   "text": "2× 90",
+   "src": "A"
+  },
+  "armor": {
+   "value": "銲接鋼板，車身 5–9 mm、砲塔 7 mm",
+   "src": "A"
+  },
+  "fording_m": {
+   "na": "na 可浮渡，噴水推進"
+  },
+  "built_count": {
+   "value": 25000,
+   "text": "約 25,000（GAZ，西方估計）",
+   "src": "A"
+  },
+  "obstacle": {
+   "value": "可浮渡；八輪全驅動",
+   "src": "A"
+  },
+  "bms": {
+   "na": "na 原始設計早於數位戰場管理系統"
+  },
+  "ready_rounds": {
+   "value": 500,
+   "text": "14.5 mm 彈 500 發",
+   "src": "A"
+  },
+  "era": {
+   "na": "na 輕裝甲車體，沒有反應裝甲"
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BTR-60",
+    "德文維基百科：BTR-60",
+    "西班牙文維基百科：BTR-60",
+    "法文維基百科：BTR-60",
+    "義大利文維基百科：BTR-60",
+    "日文維基百科：BTR-60",
+    "俄文維基百科：БТР-60",
+    "土耳其文維基百科：BTR-60",
+    "中文維基百科：BTR-60"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BTR-60",
+    "德文維基百科：BTR-60",
+    "西班牙文維基百科：BTR-60",
+    "法文維基百科：BTR-60",
+    "義大利文維基百科：BTR-60",
+    "日文維基百科：BTR-60",
+    "俄文維基百科：БТР-60",
+    "土耳其文維基百科：BTR-60",
+    "中文維基百科：BTR-60"
+   ]
+  },
+  "weight_t": {
+   "value": 10.3,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.56,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.825,
+   "src": "de"
+  },
+  "height_m": {
+   "value": 2.31,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 80,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 500,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 17.5,
+   "note": "180 hp ÷ 10.3 t 換算",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BTR-60",
+    "德文維基百科：BTR-60",
+    "西班牙文維基百科：BTR-60",
+    "法文維基百科：BTR-60",
+    "義大利文維基百科：BTR-60",
+    "日文維基百科：BTR-60",
+    "俄文維基百科：БТР-60",
+    "土耳其文維基百科：BTR-60",
+    "中文維基百科：BTR-60"
+   ]
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BTR-60",
+    "德文維基百科：BTR-60",
+    "西班牙文維基百科：BTR-60",
+    "法文維基百科：BTR-60",
+    "義大利文維基百科：BTR-60",
+    "日文維基百科：BTR-60",
+    "俄文維基百科：БТР-60",
+    "土耳其文維基百科：BTR-60",
+    "中文維基百科：BTR-60"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "10.3",
+   "公噸",
+   "A"
+  ],
+  [
+   "極速",
+   "80",
+   "km/h",
+   "A"
+  ],
+  [
+   "產量",
+   "25,000",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "BTR-60P",
+   "year": 1960,
+   "note": "開頂型，首批交付",
+   "src": "A"
+  },
+  {
+   "name": "BTR-60PB",
+   "year": 1966,
+   "note": "加裝 KPVT 機槍塔",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "跟著戰車走，載步兵渡河、追擊，也改成指揮車與防空車。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：BTR-60",
+   "url": "https://en.wikipedia.org/wiki/BTR-60"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：BTR-60",
+   "url": "https://de.wikipedia.org/wiki/BTR-60"
+  }
+ },
+ "aliases": [
+  "btr60",
+  "btr-60pb",
+  "btr-60pa",
+  "tab-71"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "kpv",
+    "note": "裝甲車砲塔型 KPVT，BTR-60PB，500 發",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "id": "pkm",
+    "note": "車載型 PKT，3,000 發",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OU-3 紅外線探照燈",
+    "src": "A"
+   },
+   {
+    "name": "駕駛與車長潛望鏡",
+    "note": "各 3 具",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "GAZ-49B 六缸汽油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：BTR-60",
+    "德文維基百科：BTR-60",
+    "西班牙文維基百科：BTR-60",
+    "法文維基百科：BTR-60",
+    "義大利文維基百科：BTR-60",
+    "日文維基百科：BTR-60",
+    "俄文維基百科：БТР-60",
+    "土耳其文維基百科：BTR-60",
+    "中文維基百科：BTR-60"
+   ]
+  },
+  "aps": {
+   "none": "沒有主動防禦系統，1950 年代設計",
+   "src": "A"
+  }
+ },
+ "combat_note": "查過的條目把參戰紀錄另列清單，沒有逐場記載。",
+ "units_note": "部隊未逐一列出。"
+}

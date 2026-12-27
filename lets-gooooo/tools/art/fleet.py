@@ -603,7 +603,7 @@ cg('vikram-class', '0:5.2 .26:5.2 .72:5.8 1:9.2', OPV('mil .84', x='2mg .77 .3 6
 cg('ivan-papanin-class', '0:7 .24:7|9.6 .74:10.2 1:13.4', 'p .3 .88 -2.8; fl .10 .24; box4@1.3 .05 .22 180; box4@1.3 .05 -.22 180; hg .25 .34 .9 6; b .32 .74 .94 4.6; f .41 .47 .42 5; b .50 .73 .95 4; br .59 .72 .95 4; tow .52 .575 .36 10; bar@.8 .55; dir@.8 .66; ak176 .85; 2mg .77 .3 50; crane@.9 .35; boats .45 4 .46', m='pale', **RU_, **JW)
 
 # ---------- ships of the Tonkin Gulf, Dong Hoi, Karachi, Sirte and Amami ----------
-old('sumner-class', '_sumner'); old('type-42-class', 'type42'); old('p-6-class', '_p6'); old('combattante-ii', 'kaman-class')
+old('sumner-class', '_sumner'); old('p-6-class', '_p6'); old('combattante-ii', 'kaman-class')
 ship('galveston-class', '0:5 .3:5|6.4 .7:7 .88:9 1:11', 'p .1 .92 -3; p .1 .92 -5; fl .01 .06; b .10 .24 .6 5; arm@1.3 .165; b .25 .80 .7 4.6; f .43 .47 .3 11; f .55 .59 .3 11; b .28 .40 .5 4; big4f@1.25 .305 0 180; big4f@1.25 .365 0 180; lat .50 20; sps40 .50; b .60 .73 .56 5; br .64 .72 .5 5.6; lat .625 19; bar .625; lat .40 16; d3 .40; dir@1.1 .70; t3@1.15 .80; mk6 .745 .0; boats .49 3 .44 navyd')
 ship('r-class-destroyer', '0:3.2 .5:3.4|5.4 .7:5.8 1:8', 'p .1 .92; t1@.85 .06 0 180; b .11 .20 .42 2.4; t1@.85 .165 0 180; rack; 2tt .30 0; 2tt .40 0; b .44 .52 .4 2.6; f .50 .555 .36 7; lat .46 8; b .57 .70 .6 2.6; lat .575 15; bar@.7 .575; br .61 .68 .46 3.6; dir@.8 .655; b .70 .78 .44 2.2; t1@.85 .75; t1@.85 .845; mg .46 .3; mg .46 -.3; boats .50 3 .44 navyd', m='rn')
 ship('type-062', '0:2 .6:2.4 1:3.8', 'p .15 .85 -1.2; b .40 .62 .54 2; br .48 .60 .46 2.2; pole .47 6; nav .47; ak230@1.1 .74; ak230@1.1 .28 0 180; mil@.55 .36 0 180; mil@.55 .65; rack')

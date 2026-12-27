@@ -1,0 +1,719 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mi-8",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "heli",
+ "role": "transport",
+ "icon": "heli",
+ "name": {
+  "zh": "Mi-8 河馬運輸直升機",
+  "en": "Mil Mi-8"
+ },
+ "year": 1967,
+ "maker": "米里設計局；喀山、烏蘭烏德廠",
+ "countries": [
+  "SU",
+  "RU",
+  "UA",
+  "CN",
+  "IN",
+  "EG",
+  "CU",
+  "VN",
+  "DD",
+  "DZ",
+  "AO",
+  "AR",
+  "AM",
+  "AZ",
+  "BY",
+  "BA",
+  "BG",
+  "BF",
+  "KH",
+  "CA",
+  "CO",
+  "CG",
+  "CZ",
+  "DJ",
+  "ER",
+  "ET",
+  "GE",
+  "GN",
+  "GW",
+  "HU",
+  "ID",
+  "IR",
+  "IQ",
+  "KZ",
+  "KG",
+  "LA",
+  "LY",
+  "LT",
+  "MX",
+  "ML",
+  "MD",
+  "MN",
+  "MZ",
+  "KP",
+  "PE",
+  "PL",
+  "RS",
+  "SD",
+  "TR",
+  "TM",
+  "TJ",
+  "UZ",
+  "VE",
+  "BD",
+  "BJ",
+  "HR",
+  "CS",
+  "FI",
+  "DE",
+  "LV",
+  "PK",
+  "PY",
+  "RO",
+  "SK",
+  "SO",
+  "SY",
+  "YU",
+  "AF",
+  "BT",
+  "MV",
+  "NP",
+  "US",
+  "AL",
+  "GY"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air",
+   "navy"
+  ],
+  "UA": [
+   "air",
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "IN": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "CU": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "DD": [
+   "air"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "AO": [
+   "army"
+  ],
+  "AR": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ],
+  "AZ": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ],
+  "BA": [
+   "army"
+  ],
+  "BG": [
+   "army"
+  ],
+  "BF": [
+   "army"
+  ],
+  "KH": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CO": [
+   "army"
+  ],
+  "CG": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "DJ": [
+   "army"
+  ],
+  "ER": [
+   "army"
+  ],
+  "ET": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "GN": [
+   "army"
+  ],
+  "GW": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "KZ": [
+   "army"
+  ],
+  "KG": [
+   "army"
+  ],
+  "LA": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "ML": [
+   "army"
+  ],
+  "MD": [
+   "army"
+  ],
+  "MN": [
+   "army"
+  ],
+  "MZ": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ],
+  "SD": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "TM": [
+   "army"
+  ],
+  "TJ": [
+   "army"
+  ],
+  "UZ": [
+   "army"
+  ],
+  "VE": [
+   "army"
+  ],
+  "BD": [
+   "army"
+  ],
+  "BJ": [
+   "army"
+  ],
+  "HR": [
+   "army"
+  ],
+  "CS": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "LV": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "PY": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "SK": [
+   "army"
+  ],
+  "SO": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "YU": [
+   "army"
+  ],
+  "AF": [
+   "air"
+  ],
+  "BT": [
+   "army"
+  ],
+  "MV": [
+   "other"
+  ],
+  "NP": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ],
+  "AL": [
+   "air"
+  ],
+  "GY": [
+   "army"
+  ]
+ },
+ "summary": "史上產量最多的直升機，連同後繼的 Mi-17 超過一萬七千架，用遍全世界。能載 24 名士兵，也能掛火箭與炸彈，還有指揮、干擾與救護型。",
+ "specs": {
+  "payload_kg": {
+   "value": 4000,
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "cabin": {
+   "value": "24 名乘客或 12 副擔架加 1 名醫護",
+   "src": "A"
+  },
+  "hardpoints": {
+   "value": "兩側掛架最多 6 處",
+   "src": "A"
+  },
+  "ew_suite": {
+   "value": "Mi-8 PPA 等改型載「Polye」干擾系統",
+   "src": "A"
+  },
+  "length_air_m": {
+   "value": 18.4,
+   "src": "de"
+  },
+  "height_m": {
+   "value": 5.5,
+   "src": "A"
+  },
+  "rotor_m": {
+   "value": 21.29,
+   "src": "A"
+  },
+  "empty_kg": {
+   "value": 7100,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 13000,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 250,
+   "src": "A"
+  },
+  "ferry_range_km": {
+   "value": 960,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 5000,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Klimov TV3-117MT 渦軸 ×2",
+   "src": "A"
+  },
+  "first_flight": {
+   "value": "1961-07-07",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 17000,
+   "src": "A"
+  },
+  "retired": {
+   "value": "仍在服役",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "radar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "engine_maker": {
+   "value": "克里莫夫設計局",
+   "src": "A"
+  },
+  "refuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "avionics": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "mission_sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "極速",
+   "250",
+   "km/h",
+   "A"
+  ],
+  [
+   "航程",
+   "960",
+   "km",
+   "A"
+  ],
+  [
+   "最大起飛重量",
+   "13,000",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mi-8",
+   "year": 1961,
+   "note": "首飛年",
+   "src": "A"
+  },
+  {
+   "name": "Mi-8T",
+   "year": 1967,
+   "note": "開始服役",
+   "src": "A"
+  },
+  {
+   "name": "Mi-8MT",
+   "year": 1975,
+   "note": "換 TV3-117 發動機（外銷名 Mi-17）",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "把整排步兵送上前線，或在兩側掛火箭自己掩護降落。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1986",
+   "conflict": "車諾比核災",
+   "who": "蘇聯空軍",
+   "result": "往爆炸的反應爐投下沙、硼與鉛",
+   "src": "A"
+  },
+  {
+   "date": "1991-10-04",
+   "conflict": "克羅埃西亞戰爭",
+   "who": "南斯拉夫空軍",
+   "result": "1 架在斯拉沃尼亞布羅德附近被輕兵器擊落",
+   "src": "A"
+  },
+  {
+   "date": "1999",
+   "conflict": "科索沃戰爭",
+   "who": "南斯拉夫空軍",
+   "result": "艙門機槍手至少擊落 1 架美軍獵人無人機",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mil Mi-8",
+   "url": "https://en.wikipedia.org/wiki/Mil_Mi-8"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mil Mi-8",
+   "url": "https://de.wikipedia.org/wiki/Mil_Mi-8"
+  }
+ },
+ "aliases": [
+  "mi8",
+  "hip",
+  "河馬",
+  "mi-8mt",
+  "mi-8t"
+ ],
+ "equip": {
+  "mg": [
+   {
+    "id": "pkm",
+    "note": "PK 型，1–2 挺，艙側或機頭",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "name": "57 mm S-5 火箭",
+    "src": "A"
+   },
+   {
+    "name": "炸彈",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "name": "9K120 Ataka 飛彈",
+    "note": "Mi-8AMTSh 型，×4",
+    "src": "de"
+   }
+  ],
+  "ew": [
+   {
+    "name": "Polye 通訊干擾系統",
+    "note": "電戰型",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  },
+  "engine": [
+   {
+    "name": "Klimov TV3-117MT 渦軸",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mil Mi-8",
+    "德文維基百科：Mil Mi-8",
+    "法文維基百科：Mil Mi-8",
+    "義大利文維基百科：Mil Mi-8",
+    "日文維基百科：Mi-8 (航空機)",
+    "韓文維基百科：밀 Mi-8",
+    "俄文維基百科：Ми-8",
+    "土耳其文維基百科：Mil Mi-8",
+    "中文維基百科：Mi-8直升機"
+   ]
+  }
+ },
+ "units_note": "部隊未逐一列出。"
+}
