@@ -1,0 +1,457 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-28T06:15:00+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude-opus-4-8"
+  },
+  "event_window": {
+    "start": "2026-12-22",
+    "end": "2026-12-26"
+  },
+  "event_count": 4,
+  "digest": {
+    "themes_distribution": {
+      "semiconductor": 4,
+      "AI infrastructure": 4,
+      "data center": 3,
+      "memory": 1,
+      "HBM": 1,
+      "advanced packaging": 1
+    },
+    "importance_distribution": {
+      "critical": 1,
+      "high": 2,
+      "relevant": 1
+    },
+    "top_tickers": ["NVDA", "AMD", "INTC", "TSM", "005930.KS", "000660.KS", "MU", "BABA"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261222-001",
+      "slug": "us-export-controls-modernization-act-ai-chips",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "ingested_at": "2026-12-28T06:15:00+08:00",
+
+      "event_type": "trade_policy",
+      "event_type_secondary": [],
+      "themes": ["semiconductor", "AI infrastructure", "data center"],
+      "regions": ["US", "CN"],
+      "importance_score": 93,
+      "importance_tier": "critical",
+      "evidence_level": "confirmed",
+
+      "title_zh": "美國國會無異議通過《2026 出口管制現代化法》，AI 晶片分級管制、Blackwell 一律不發輸中許可",
+      "title_original": "U.S. Congress Passes Export Controls Modernization Act of 2026, Tiering AI Chips for China",
+      "summary_zh": "美國眾議院於 12/22 以 331:0 無異議通過《2026 出口管制現代化法》(S.6088，含 Chip Security Act、AI Overwatch Act 等)，參議院前一日亦無異議通過，法案送交總統。法案以法律明文將先進 AI 晶片分為兩級：『restricted』(含 NVIDIA Blackwell，對中國企業一律不發出口許可) 與『covered』(含較舊的 H200／MI325X 級，須提前 15 天知會國會，且輸往中國與澳門的數量上限為供美使用量的 50%)，並將出口管制違規追訴期由 5 年延長至 10 年。川普 12/24 先表示會簽署，27 日改稱不簽但讓法案自動生效。",
+      "why_it_matters": "此法將 Blackwell 等頂規 AI 加速器對中出口由 BIS 行政個案裁量，升級為法律層級封鎖，NVIDIA 結構性失去中國高階 GPU 市場，H200 類『covered』晶片輸中亦被設 50% 數量天花板；這直接觸發中國雲端業者 AI 加速器供應鏈重組（轉向 Intel 等替代來源），並強化北京以稀土出口管制反制的誘因，牽動全球 AI 伺服器供需、代工與封裝訂單的地理分布。",
+
+      "tickers": ["NVDA", "AMD", "INTC"],
+      "companies": [
+        {
+          "name": "United States Congress",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "regulator"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        },
+        {
+          "name": "Advanced Micro Devices, Inc.",
+          "ticker": "AMD",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        },
+        {
+          "name": "Intel Corporation",
+          "ticker": "INTC",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["advanced-node logic wafer", "HBM", "CoWoS advanced packaging"],
+        "component": "high-end AI accelerator / GPU",
+        "supplier": ["NVIDIA Corporation", "Advanced Micro Devices, Inc."],
+        "customer": ["Chinese cloud service providers", "hyperscalers"],
+        "end_market": ["AI infrastructure", "data center"]
+      },
+
+      "products": ["Blackwell GPU", "H200 GPU", "AI accelerators"],
+      "materials": [],
+
+      "change": {
+        "type": "export_control_codification",
+        "before": "AI 晶片對中出口依 2026/1 BIS 規則個案裁量，H200 類走個案許可、Blackwell 實質受限但無法律明文",
+        "after": "法律明文分 restricted / covered 兩級；Blackwell 一律不發中國許可，covered 晶片輸中設 50% 數量上限並須提前 15 天知會國會，違規追訴期延長至 10 年"
+      },
+
+      "financial_data": {
+        "amount": null,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+
+      "search_keywords": [
+        "export controls modernization act", "ecma 2026", "s.6088",
+        "chip export controls", "出口管制", "晶片管制",
+        "ai chip", "ai 晶片", "blackwell", "h200",
+        "restricted", "covered", "entity list",
+        "nvidia", "nvda", "amd", "intel", "intc",
+        "china", "中國", "semiconductor", "半導體",
+        "trade policy", "bis", "congress", "國會",
+        "data center", "ai infrastructure"
+      ],
+
+      "sources": [
+        {
+          "publisher": "South China Morning Post",
+          "source_type": "wire",
+          "url": "https://scmp.com/news/china/diplomacy/article/3378908/us-congress-passes-sweeping-chip-export-controls-targeting-china-pending-trumps-signature",
+          "is_primary": true,
+          "accessed_at": "2026-12-28T06:05:00+08:00"
+        },
+        {
+          "publisher": "Greenberg Traurig LLP",
+          "source_type": "analyst",
+          "url": "https://www.gtlaw.com/en/insights/2026/12/us-congress-passes-sweeping-export-controls-modernization-act-of-2026-targeting-ai-chips-and-compute-but-impacting-all-exporters",
+          "is_primary": false,
+          "accessed_at": "2026-12-28T06:06:00+08:00"
+        },
+        {
+          "publisher": "UPI",
+          "source_type": "wire",
+          "url": "https://www.upi.com/Top_News/US/2026/12/24/trump-will-sign-export-control-bill/7491798143013",
+          "is_primary": false,
+          "accessed_at": "2026-12-28T06:07:00+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261222-002",
+      "slug": "intel-crescent-island-china-cloud-ai-chip-commitments",
+      "event_date": "2026-12-22",
+      "published_at": "2026-12-22",
+      "ingested_at": "2026-12-28T06:15:00+08:00",
+
+      "event_type": "supplier_change",
+      "event_type_secondary": ["supply_agreement"],
+      "themes": ["AI infrastructure", "data center", "semiconductor"],
+      "regions": ["CN", "US"],
+      "importance_score": 85,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+
+      "title_zh": "字節跳動、阿里、騰訊傳向 Intel 承諾採購逾 200 萬顆 Crescent Island AI 晶片，填補 NVIDIA 暫停供中缺口",
+      "title_original": "ByteDance, Alibaba, Tencent Commit to 2M+ Intel Crescent Island AI Chips as Nvidia Pauses China Shipments",
+      "summary_zh": "Reuters 於 12/22 引述消息人士報導，字節跳動、阿里巴巴、騰訊等中國買家已對 Intel 新款 Crescent Island AI 晶片承諾採購逾 200 萬顆，金額約 160–220 億美元（傳單價 8,000–11,000 美元）。此前這些業者曾向 NVIDIA 訂購逾 300 萬顆合規的 RTX Pro 5500，但 NVIDIA 本月暫停對中供貨。Intel 稱年供貨能力逾 50 萬顆、目標 100 萬顆，量產預計 2027Q2。惟報導稱部分訂單尚未正式下單，且美國新出口規則是否影響 Crescent Island 仍不明。",
+      "why_it_matters": "中國前三大雲端業者的 AI 加速器採購結構性由 NVIDIA 轉向 Intel，是 NVIDIA 暫停供中與美國晶片新法的直接後果；若落地，Intel 可取得一個過去幾乎由 NVIDIA 獨佔的客戶群與數十億美元 AI 加速器新營收，並重塑中國 AI 資料中心的供應來源及其代工／封裝需求，NVIDIA 則進一步喪失中國市場。惟 Crescent Island 效能是否觸及出口上限、以及訂單約束力，仍是落地關鍵變數。",
+
+      "tickers": ["INTC", "NVDA", "BABA", "0700.HK"],
+      "companies": [
+        {
+          "name": "Intel Corporation",
+          "ticker": "INTC",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "new_supplier"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "incumbent_supplier"
+        },
+        {
+          "name": "ByteDance Ltd.",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "customer"
+        },
+        {
+          "name": "Alibaba Group Holding Ltd.",
+          "ticker": "BABA",
+          "exchange": "NYSE",
+          "country": "CN",
+          "role": "customer"
+        },
+        {
+          "name": "Tencent Holdings Ltd.",
+          "ticker": "0700.HK",
+          "exchange": "HKEX",
+          "country": "CN",
+          "role": "customer"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["advanced-node logic wafer", "HBM"],
+        "component": "AI accelerator (Intel Crescent Island)",
+        "supplier": ["Intel Corporation"],
+        "customer": ["ByteDance Ltd.", "Alibaba Group Holding Ltd.", "Tencent Holdings Ltd."],
+        "end_market": ["AI infrastructure", "data center"]
+      },
+
+      "products": ["Crescent Island", "RTX Pro 5500", "AI accelerators"],
+      "materials": [],
+
+      "change": {
+        "type": "customer_resourcing",
+        "before": "中國雲端 AI 加速器高度依賴 NVIDIA（曾訂逾 300 萬顆合規的 RTX Pro 5500）",
+        "after": "NVIDIA 暫停供中後，字節、阿里、騰訊轉向 Intel 承諾採購逾 200 萬顆 Crescent Island，約 160–220 億美元"
+      },
+
+      "financial_data": {
+        "amount": null,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+
+      "search_keywords": [
+        "intel", "intc", "crescent island", "intel ai chip",
+        "nvidia", "nvda", "rtx pro 5500",
+        "bytedance", "字節跳動", "alibaba", "阿里巴巴", "baba",
+        "tencent", "騰訊", "0700.hk",
+        "ai accelerator", "ai 加速器", "china", "中國",
+        "supplier change", "供應商", "sourcing",
+        "data center", "ai infrastructure", "半導體", "semiconductor"
+      ],
+
+      "sources": [
+        {
+          "publisher": "Reuters (via stockanalysis.com)",
+          "source_type": "wire",
+          "url": "https://stockanalysis.com/news/intel-china-ai-chip-commitments-crescent-island/",
+          "is_primary": true,
+          "accessed_at": "2026-12-28T06:08:00+08:00"
+        },
+        {
+          "publisher": "The Implicator",
+          "source_type": "trade",
+          "url": "https://www.implicator.ai/sources-bytedance-alibaba-tencent-others-commit-buying-2m/",
+          "is_primary": false,
+          "accessed_at": "2026-12-28T06:09:00+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261223-001",
+      "slug": "samsung-sk-hynix-seven-year-memory-supply-deals",
+      "event_date": "2026-12-23",
+      "published_at": "2026-12-24",
+      "ingested_at": "2026-12-28T06:15:00+08:00",
+
+      "event_type": "supply_agreement",
+      "event_type_secondary": [],
+      "themes": ["memory", "HBM", "AI infrastructure", "semiconductor", "data center"],
+      "regions": ["KR"],
+      "importance_score": 83,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+
+      "title_zh": "三星、SK海力士傳將記憶體長約由 5 年延長至 7 年，供給鎖定至 2033 年",
+      "title_original": "Samsung, SK Hynix Reportedly Extend Memory Supply Deals to Seven Years",
+      "summary_zh": "據 DIGITIMES 等報導（12/23–24），三星電子與 SK海力士將部分 DRAM／HBM 長期供應合約的最長年限由 5 年延長至 7 年，部分客戶提前續約以鎖定供給至 2033 年。三星已與 10 家主要客戶簽約、另與 10 家洽談中，鎖定至 2030 年的訂單約佔其產能 70%；SK海力士已簽 14 家客戶，2027、2028 年供給逾半已被鎖定。Micron 先前已採 7 年期。Omdia 預估 2027 年 DRAM 均價每 Gb 2.36 美元、年增約 41%，支撐此一長約化趨勢。",
+      "why_it_matters": "AI 需求使記憶體由買方市場轉為賣方市場，供應商將大部分產能以超長約鎖定，意味雲端與 AI 伺服器客戶未來數年的記憶體供給與價格須提前綁定、議價權大幅移向三星與 SK海力士；未能簽下長約的中小型下游業者將更難取得 HBM／高階 DRAM，供給排擠與成本上升壓力延續至 2033 年，Micron 亦被迫跟進鎖量。",
+
+      "tickers": ["005930.KS", "000660.KS", "MU"],
+      "companies": [
+        {
+          "name": "Samsung Electronics Co., Ltd.",
+          "ticker": "005930.KS",
+          "exchange": "KRX",
+          "country": "KR",
+          "role": "supplier"
+        },
+        {
+          "name": "SK hynix Inc.",
+          "ticker": "000660.KS",
+          "exchange": "KRX",
+          "country": "KR",
+          "role": "supplier"
+        },
+        {
+          "name": "Micron Technology, Inc.",
+          "ticker": "MU",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "supplier"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["silicon wafer", "DRAM/NAND fab capacity"],
+        "component": "DRAM / HBM / NAND",
+        "supplier": ["Samsung Electronics Co., Ltd.", "SK hynix Inc.", "Micron Technology, Inc."],
+        "customer": ["hyperscalers", "AI server OEMs"],
+        "end_market": ["AI infrastructure", "data center"]
+      },
+
+      "products": ["DRAM", "HBM", "NAND"],
+      "materials": [],
+
+      "change": {
+        "type": "long_term_supply_agreement",
+        "before": "記憶體長約最長約 5 年，產能多為短約與現貨",
+        "after": "長約延長至 7 年；三星約 70% 產能鎖定至 2030、供給延伸至 2033，SK海力士 2027–28 逾半供給已簽約"
+      },
+
+      "financial_data": {
+        "amount": null,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": 70,
+        "contract_duration_years": 7,
+        "effective_date": null
+      },
+
+      "search_keywords": [
+        "samsung", "samsung electronics", "三星", "005930.ks", "005930",
+        "sk hynix", "sk海力士", "000660.ks", "000660",
+        "micron", "mu", "美光",
+        "dram", "hbm", "nand", "記憶體", "memory",
+        "long-term agreement", "supply agreement", "長約", "offtake",
+        "ai infrastructure", "data center", "半導體", "semiconductor",
+        "omdia", "dram price"
+      ],
+
+      "sources": [
+        {
+          "publisher": "DIGITIMES",
+          "source_type": "trade",
+          "url": "https://www.digitimes.com/news/a20261224VL211/samsung-sk-hynix-2028-demand-technology.html",
+          "is_primary": true,
+          "accessed_at": "2026-12-28T06:10:00+08:00"
+        },
+        {
+          "publisher": "VLSI.kr Daily Silicon",
+          "source_type": "trade",
+          "url": "https://www.vlsi.kr/en/daily-silicon-2026-12-26-en/",
+          "is_primary": false,
+          "accessed_at": "2026-12-28T06:11:00+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261225-001",
+      "slug": "tsmc-wafer-price-increase-2027",
+      "event_date": "2026-12-25",
+      "published_at": "2026-12-25",
+      "ingested_at": "2026-12-28T06:15:00+08:00",
+
+      "event_type": "raw_material_bom",
+      "event_type_secondary": [],
+      "themes": ["semiconductor", "AI infrastructure", "advanced packaging"],
+      "regions": ["TW"],
+      "importance_score": 76,
+      "importance_tier": "relevant",
+      "evidence_level": "reported",
+
+      "title_zh": "台積電傳晶圓代工價格 2027 元旦起調漲 5–10%，急單加收附加費",
+      "title_original": "TSMC Reportedly to Raise Wafer Prices 5-10% Effective Q1 2027",
+      "summary_zh": "據 Nikkei Asia、DIGITIMES 等報導，台積電規劃自 2027 年第一季（元旦起）調漲晶圓代工合約價格約 5–10%，先進與成熟製程皆涵蓋，超出原始承諾量的 HPC 急單另加收約 10–15% 附加費。產業估其 2nm／3nm／5nm 產能利用率達 97%，7nm 以下先進製程於 2026Q3 占晶圓營收 79%。台積電尚未正式證實此調幅。",
+      "why_it_matters": "台積電為全球先進晶片近乎獨佔的代工來源，此次 list-price 調漲將直接墊高 NVIDIA、AMD、Apple、博通等所有無廠客戶的 AI 與高效能晶片 BOM 成本 5–10%（急單更高）；在 CoWoS 與 HBM 仍吃緊、97% 高利用率下客戶缺乏轉單籌碼，成本終將沿供應鏈轉嫁至雲端業者與 AI 伺服器售價，進一步推升 AI 基礎建設的建置成本。",
+
+      "tickers": ["TSM", "2330.TW", "NVDA", "AMD"],
+      "companies": [
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+          "ticker": "2330.TW",
+          "exchange": "TWSE",
+          "country": "TW",
+          "role": "supplier"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        },
+        {
+          "name": "Advanced Micro Devices, Inc.",
+          "ticker": "AMD",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["silicon wafer"],
+        "component": "foundry wafer (2nm / 3nm / 5nm)",
+        "supplier": ["Taiwan Semiconductor Manufacturing Co., Ltd."],
+        "customer": ["NVIDIA Corporation", "Advanced Micro Devices, Inc.", "Apple Inc.", "Broadcom Inc."],
+        "end_market": ["AI infrastructure", "data center", "consumer electronics"]
+      },
+
+      "products": ["2nm foundry wafer", "3nm foundry wafer", "5nm foundry wafer"],
+      "materials": [],
+
+      "change": {
+        "type": "list_price_increase",
+        "before": "現行晶圓代工合約價格",
+        "after": "2027/1/1（Q1）起合約價調漲 5–10%，超出承諾量的 HPC 急單另加 10–15% 附加費"
+      },
+
+      "financial_data": {
+        "amount": null,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": 10,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2027-01-01"
+      },
+
+      "search_keywords": [
+        "tsmc", "tsm", "2330.tw", "2330", "台積電", "台積",
+        "wafer price", "price increase", "漲價", "晶圓代工", "foundry",
+        "2nm", "3nm", "5nm", "先進製程", "advanced node",
+        "nvidia", "nvda", "amd", "apple", "broadcom",
+        "bom cost", "list price",
+        "ai infrastructure", "data center", "半導體", "semiconductor",
+        "cowos", "advanced packaging"
+      ],
+
+      "sources": [
+        {
+          "publisher": "Nikkei Asia (via TechSpot)",
+          "source_type": "wire",
+          "url": "https://www.techspot.com/news/113195-tsmc-plans-up-10-price-increases-advanced-mature.html",
+          "is_primary": true,
+          "accessed_at": "2026-12-28T06:12:00+08:00"
+        },
+        {
+          "publisher": "Chip Dispatch (citing DIGITIMES)",
+          "source_type": "trade",
+          "url": "https://chipdispatch.com/articles/tsmc-plans-5-to-10-advanced-node-price-hike-from-q1",
+          "is_primary": false,
+          "accessed_at": "2026-12-28T06:13:00+08:00"
+        }
+      ]
+    }
+  ]
+}
