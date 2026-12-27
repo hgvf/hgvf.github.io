@@ -1,0 +1,193 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "type-87-chu-mat",
+ "role": "infantry",
+ "name": {
+  "zh": "87式反戰車誘導彈",
+  "en": "Type 87 Chu-MAT"
+ },
+ "year": 1989,
+ "maker": "日本川崎重工（彈體）、NEC（尋標）",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army"
+  ]
+ },
+ "summary": "日本陸上自衛隊的半主動雷射導引反戰車飛彈，發射器與雷射標定器可分置相距約 200 公尺，一人照射、一人發射，降低被反制風險。",
+ "specs": {
+  "range": {
+   "value": 2,
+   "src": "A",
+   "text": "有效 2,000 m"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 87 Chu-MAT",
+    "日本語版ウィキペディア：87式対戦車誘導弾"
+   ]
+  },
+  "speed_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 87 Chu-MAT",
+    "日本語版ウィキペディア：87式対戦車誘導弾"
+   ]
+  },
+  "weight_kg": {
+   "value": 12,
+   "src": "A",
+   "text": "飛彈 12；全系統 140（含雷射標定器、發射器與 6 枚彈）"
+  },
+  "length_m": {
+   "value": 1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 11,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 87 Chu-MAT",
+    "日本語版ウィキペディア：87式対戦車誘導弾"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲（空心裝藥）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 87 Chu-MAT",
+    "日本語版ウィキペディア：87式対戦車誘導弾"
+   ]
+  },
+  "guidance": {
+   "value": "半主動雷射導引（雷射標定器照射目標）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "三腳架（發射器與雷射標定器可相距 200 m）；Type 73 吉普車、輕裝甲機動車載運",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 87 Chu-MAT",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "2.0",
+   "km",
+   "A"
+  ],
+  [
+   "彈重",
+   "12",
+   "kg",
+   "A"
+  ],
+  [
+   "彈徑",
+   "110",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "87式反戰車誘導彈",
+   "year": 1989,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "後續由「新中 MAT」試驗計畫接替（年份未定）。",
+ "usage": [
+  {
+   "text": "一名組員以雷射標定器照射目標，另一名在他處發射飛彈，飛彈循反射雷射命中。",
+   "src": "A"
+  },
+  {
+   "text": "發射器與標定器分置，可讓發射位置不暴露於目標視線。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "日本陸上自衛隊配備，無實戰紀錄。",
+ "aliases": [
+  "type 87",
+  "chu-mat",
+  "87式",
+  "atm-3"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Type 87 Chu-MAT",
+   "url": "https://en.wikipedia.org/wiki/Type_87_Chu-MAT"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷射尋標器",
+    "note": "循反射雷射",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "空心裝藥高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三腳架發射器",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "分置式雷射標定器",
+    "note": "可與發射器相距約 200 m",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "Type 73 吉普車、輕裝甲機動車",
+    "src": "A"
+   }
+  ]
+ }
+}

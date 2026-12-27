@@ -1,0 +1,241 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "milan",
+ "role": "infantry",
+ "name": {
+  "zh": "米蘭反裝甲飛彈",
+  "en": "MILAN"
+ },
+ "year": 1972,
+ "maker": "歐洲飛彈公司（Euromissile，今 MBDA）",
+ "countries": [
+  "FR",
+  "DE",
+  "IN",
+  "IT",
+  "GB",
+  "EG"
+ ],
+ "branches": {
+  "FR": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ]
+ },
+ "summary": "法德合研、西方最普及的步兵導線反裝甲飛彈之一，從 1972 年起外銷數十國。1982 年福克蘭戰爭英軍用它敲掉阿根廷碉堡，波斯灣戰爭法軍也用它打伊拉克戰車。",
+ "specs": {
+  "range": {
+   "value": 2,
+   "src": "A",
+   "text": "2；MILAN ER 3"
+  },
+  "min_range_km": {
+   "value": 0.2,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 200,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 16.4,
+   "src": "A",
+   "note": "飛彈"
+  },
+  "length_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 11.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MILAN（infobox）",
+    "中文維基百科：米蘭反坦克飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲（單一或串聯）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MILAN",
+    "中文維基百科：米蘭反坦克飛彈"
+   ]
+  },
+  "guidance": {
+   "value": "導線導引 SACLOS",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MILAN",
+    "中文維基百科：米蘭反坦克飛彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "三腳架單兵發射；多種車輛車載",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MILAN",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "2–3",
+   "km",
+   "A"
+  ],
+  [
+   "彈重",
+   "16.4",
+   "kg",
+   "A"
+  ],
+  [
+   "彈徑",
+   "115",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MILAN 1",
+   "year": 1972,
+   "note": "單一空心裝藥，口徑 103 mm",
+   "src": "A"
+  },
+  {
+   "name": "MILAN 2",
+   "year": 1984,
+   "note": "口徑放大到 115 mm、加探桿",
+   "src": "A"
+  },
+  {
+   "name": "MILAN 2T",
+   "year": 1993,
+   "note": "串聯彈頭對付反應裝甲",
+   "src": "A"
+  },
+  {
+   "name": "MILAN 3",
+   "year": 1996,
+   "note": "串聯彈頭、電子信標對抗 Shtora 干擾",
+   "src": "A"
+  }
+ ],
+ "variants_note": "MILAN ER 射程延伸到 3,000 m 並提升穿甲。",
+ "usage": [
+  {
+   "text": "射手以三腳架發射器瞄準目標發射，經導線持續導引到命中。",
+   "src": "A"
+  },
+  {
+   "text": "可加裝 MIRA／MILIS 熱像瞄準器進行夜戰。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "who": "英國",
+   "result": "用於攻擊碉堡，如古斯綠地與朗登山之役",
+   "src": "A"
+  },
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "法國",
+   "result": "一具發射器宣稱擊毀七輛 T-55",
+   "src": "A"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "法國援助，用於反裝甲",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "milan 2",
+  "milan 3",
+  "米蘭"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：MILAN",
+   "url": "https://en.wikipedia.org/wiki/MILAN"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾紅外線／閃光追蹤",
+    "note": "發射器光學追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "note": "MILAN 2T／3 為串聯",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三腳架發射器",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "MIRA／MILIS 熱像瞄準器",
+    "note": "夜視選配",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "多種車輛車載",
+    "src": "A"
+   }
+  ]
+ }
+}

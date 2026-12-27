@@ -1,0 +1,212 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "type-91",
+ "name": {
+  "zh": "91式攜帶地對空誘導彈",
+  "en": "Type 91 (Kin-SAM / SAM-2)"
+ },
+ "year": 1994,
+ "maker": "日本東芝",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army",
+   "air"
+  ]
+ },
+ "summary": "日本自衛隊的肩射防空飛彈，用紅外線影像尋標，發射時先記錄目標影像以忽略熱焰彈。除了單兵使用，也裝在 OH-1 觀測直升機與 93 式近程防空車上。",
+ "specs": {
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 91 surface-to-air missile",
+    "日本語版ウィキペディア：91式携帯地対空誘導弾"
+   ]
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 91 surface-to-air missile",
+    "日本語版ウィキペディア：91式携帯地対空誘導弾"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 91 surface-to-air missile",
+    "日本語版ウィキペディア：91式携帯地対空誘導弾"
+   ]
+  },
+  "speed_mach": {
+   "value": 1.9,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 11.5,
+   "src": "A",
+   "note": "含發射器、電池與敵我識別"
+  },
+  "length_m": {
+   "value": 1.43,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 8,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 91 surface-to-air missile",
+    "日本語版ウィキペディア：91式携帯地対空誘導弾"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "紅外線影像尋標，發射時記錄目標影像以忽略熱焰彈",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒；OH-1 直升機與 93 式防空車",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 91 surface-to-air missile",
+    "日本語版ウィキペディア：91式携帯地対空誘導弾"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 91 surface-to-air missile",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "速度",
+   "Mach 1.9",
+   "",
+   "A"
+  ],
+  [
+   "系統重",
+   "11.5",
+   "kg",
+   "A"
+  ],
+  [
+   "彈徑",
+   "80",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "91式（Kin-SAM）",
+   "year": 1994,
+   "note": "基本型",
+   "src": "A"
+  },
+  {
+   "name": "91式改（Kai）",
+   "year": 2007,
+   "note": "無煙發動機、紅外線影像尋標、可夜戰",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射前記錄目標的紅外線影像輪廓，飛行中比對影像以辨別並忽略熱焰彈。",
+   "src": "A"
+  },
+  {
+   "text": "除步兵攜行外，也是 OH-1 觀測直升機的主要防空武器。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "日本陸上與航空自衛隊配備，無實戰紀錄。",
+ "aliases": [
+  "type 91",
+  "91式",
+  "kin-sam",
+  "sam-2"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Type 91 surface-to-air missile",
+   "url": "https://en.wikipedia.org/wiki/Type_91_surface-to-air_missile"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線影像尋標器",
+    "note": "記錄目標影像忽略熱焰彈",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "91式改為無煙型",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "OH-1 直升機、93 式近程防空車",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手目視鎖定",
+   "src": "A"
+  }
+ }
+}

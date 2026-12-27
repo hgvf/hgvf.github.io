@@ -1,0 +1,206 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "area",
+ "icon": "missile",
+ "id": "shtil-sam",
+ "name": {
+  "zh": "3S90 暴風雪艦載防空系統（SA-N-7）",
+  "en": "3S90 Shtil / M-22 Uragan (SA-N-7 Gadfly)"
+ },
+ "year": 1983,
+ "maker": "蘇聯 MNIIRE Altair（飛彈 9M38）",
+ "countries": [
+  "RU",
+  "IN",
+  "CN"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "陸基山毛櫸（Buk）防空系統的艦載版，用 9M38 飛彈以單臂迴旋發射架發射，半主動雷達歸向，是現代級驅逐艦的中程區域防空主力；外銷稱暴風雪（Shtil）。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 3.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 14000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 690,
+   "src": "A",
+   "note": "9M38 飛彈"
+  },
+  "length_m": {
+   "value": 5.55,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 70,
+   "src": "A",
+   "note": "雷達近發引信"
+  },
+  "warhead_type": {
+   "value": "高爆破片，雷達近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "半主動雷達歸向，比例導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "單臂迴旋發射架，甲板下 24 枚彈艙（Shtil-1 改垂直發射）",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "多部照明雷達（現代級配 6 部 Front Dome 照射雷達）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Buk missile system",
+    "中文維基百科：山毛櫸飛彈系統"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Buk missile system",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於現代級等艦作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "30",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "14,000",
+   "m",
+   "A"
+  ],
+  [
+   "彈頭",
+   "70",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "3S90 Uragan／M-22",
+   "year": 1983,
+   "note": "現代級首裝，9M38 飛彈",
+   "src": "A"
+  }
+ ],
+ "variants_note": "衍生 Ezh（SA-N-7B，9M317）與垂直發射的 Shtil-1（9M317ME）。",
+ "usage": [
+  {
+   "text": "單臂發射架從甲板下彈艙逐枚取彈、裝填約 12 秒，飛彈靠艦上照明雷達半主動歸向。",
+   "src": "A"
+  },
+  {
+   "text": "與陸基山毛櫸共用 9M38 飛彈，提供軍艦中程區域防空。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "現代級驅逐艦等的中程區域防空飛彈，無公開實戰擊落紀錄。",
+ "aliases": [
+  "sa-n-7",
+  "gadfly",
+  "暴風雪",
+  "shtil",
+  "uragan",
+  "3s90",
+  "9m38"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Buk missile system",
+   "url": "https://en.wikipedia.org/wiki/Buk_missile_system"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "單臂迴旋發射架",
+    "note": "甲板下 24 枚彈艙",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "現代級驅逐艦等",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "Front Dome 照射雷達",
+    "note": "現代級配 6 部",
+    "src": "A"
+   }
+  ]
+ }
+}

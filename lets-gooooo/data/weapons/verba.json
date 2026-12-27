@@ -1,0 +1,199 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "verba",
+ "name": {
+  "zh": "9K333 柳條肩射防空飛彈（SA-29）",
+  "en": "9K333 Verba (SA-29 Gizmo)"
+ },
+ "year": 2014,
+ "maker": "俄羅斯 KBM 科洛姆納機械設計局",
+ "countries": [
+  "RU",
+  "AM"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ]
+ },
+ "summary": "俄羅斯最新一代肩射防空飛彈，改用三波段（紫外線、近紅外線、中紅外線）光學尋標器，大幅提升對小型、低紅外特徵目標與無人機的辨識與抗反制能力。",
+ "specs": {
+  "range": {
+   "value": 6.5,
+   "src": "A",
+   "text": "0.5–6.5"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 4500,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.5,
+   "src": "A",
+   "note": "約 500 m/s"
+  },
+  "weight_kg": {
+   "value": 17.25,
+   "src": "A",
+   "note": "系統"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K333 Verba",
+    "中文維基百科：9K333柳條防空飛彈"
+   ]
+  },
+  "diameter_cm": {
+   "value": 7.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "三波段光學尋標（紫外線、近紅外線、中紅外線）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K333 Verba",
+    "中文維基百科：9K333柳條防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K333 Verba",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "6.5",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "4,500",
+   "m",
+   "A"
+  ],
+  [
+   "系統重",
+   "17.25",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "9K333 Verba（SA-29）",
+   "year": 2014,
+   "note": "三波段光學尋標",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "三波段尋標器能同時比對紫外線與兩個紅外線頻段，對熱焰彈與小型目標的辨識力強。",
+   "src": "A"
+  },
+  {
+   "text": "容器化的 9M336 飛彈也可整合到地面與艦載近程防空系統。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "2017 年俄軍在敘利亞東古塔周邊部署，用於攔截叛軍無人機；無確認的擊落戰果公布。",
+ "aliases": [
+  "sa-29",
+  "gizmo",
+  "柳條",
+  "verba",
+  "9k333"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K333 Verba",
+   "url": "https://en.wikipedia.org/wiki/9K333_Verba"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "三波段光學尋標器",
+    "note": "紫外線、近紅外線、中紅外線",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "容器化 9M336 可上地面／艦載系統",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手目視與音調鎖定",
+   "src": "A"
+  }
+ }
+}

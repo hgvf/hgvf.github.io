@@ -1,0 +1,200 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "kinzhal-sam",
+ "name": {
+  "zh": "3K95 匕首艦載防空系統（SA-N-9）",
+  "en": "3K95 Kinzhal (SA-N-9 Gauntlet)"
+ },
+ "year": 1989,
+ "maker": "蘇聯 Altair 設計局（飛彈 MKB Fakel）",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "陸基道爾（Tor）防空系統的艦載版，用 9M330 飛彈以甲板下轉輪式垂直冷射，無線電指令加推力向量，是庫茲涅佐夫級航艦、基洛夫級與無畏級的近程點防禦。",
+ "specs": {
+  "range": {
+   "value": 12,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 1.5,
+   "src": "A",
+   "text": "1.5–2"
+  },
+  "ceiling_m": {
+   "value": 6000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "src": "A",
+   "note": "約 850 m/s"
+  },
+  "weight_kg": {
+   "value": 167,
+   "src": "A",
+   "note": "9M330 飛彈"
+  },
+  "length_m": {
+   "value": 2.9,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 23.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 15,
+   "src": "A",
+   "note": "無線電近發引信"
+  },
+  "warhead_type": {
+   "value": "高爆破片，無線電近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無線電指令導引，含推力向量；垂直冷射",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "轉輪式垂直發射模組（甲板下），氣體彈射",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "3R95 多功能相位陣列雷達",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tor missile system",
+    "中文維基百科：道爾飛彈系統"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Tor missile system",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於各艦防空作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "12",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "6,000",
+   "m",
+   "A"
+  ],
+  [
+   "彈重",
+   "167",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "3K95 Kinzhal（SA-N-9）",
+   "year": 1989,
+   "note": "道爾的艦載版",
+   "src": "A"
+  }
+ ],
+ "variants_note": "外銷稱 Klinok；新型 Tor-M2KM 以模組化方式加裝到俄羅斯軍艦上。",
+ "usage": [
+  {
+   "text": "3R95 相位陣列雷達搜索與導控，飛彈由甲板下轉輪模組冷射出管後點火，以無線電指令與推力向量導向。",
+   "src": "A"
+  },
+  {
+   "text": "專打掠海反艦飛彈與精導武器，可同時接戰多個低空目標。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "1986 年在一艘 Grisha 級巡邏艦上的試射中攔截四枚 P-5 反艦飛彈；服役後無公開實戰紀錄。",
+ "aliases": [
+  "sa-n-9",
+  "gauntlet",
+  "匕首",
+  "kinzhal naval",
+  "3k95",
+  "9m330"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Tor missile system",
+   "url": "https://en.wikipedia.org/wiki/Tor_missile_system"
+  }
+ },
+ "equip": {
+  "seeker": {
+   "none": "彈上無尋標頭，由 3R95 雷達指令導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "推力向量控制",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "無線電近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "轉輪式垂直發射模組",
+    "note": "甲板下，氣體彈射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "庫茲涅佐夫級航艦、基洛夫級、無畏級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "3R95 多功能相位陣列雷達",
+    "src": "A"
+   }
+  ]
+ }
+}

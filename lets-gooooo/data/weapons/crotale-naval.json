@@ -1,0 +1,214 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "crotale-naval",
+ "name": {
+  "zh": "海響尾蛇防空飛彈",
+  "en": "Crotale Naval (R440 / VT-1)"
+ },
+ "year_text": {
+  "text": "1970 年代末服役；Crotale NG（VT-1）1990 年起",
+  "src": "A"
+ },
+ "maker": "法國泰雷茲（原湯姆森-CSF）",
+ "countries": [
+  "FR",
+  "GR",
+  "SA",
+  "PK",
+  "AE"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ]
+ },
+ "summary": "法國響尾蛇短程防空飛彈的艦載版，以指令瞄準線導引，配八聯裝發射塔，常見於拉法葉級等巡防艦作點防禦。中國逆向仿製為海紅旗-7。",
+ "specs": {
+  "range": {
+   "value": 11,
+   "src": "A",
+   "text": "11（VT-1）；Mk3 15"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "中文維基百科：響尾蛇飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 6000,
+   "src": "A",
+   "text": "6,000（VT-1）；Mk3 9,000"
+  },
+  "speed_mach": {
+   "value": 3.6,
+   "src": "A",
+   "note": "VT-1 約 1,250 m/s；R440 Mach 2.3"
+  },
+  "weight_kg": {
+   "value": 76,
+   "src": "A",
+   "note": "VT-1；R440 為 80"
+  },
+  "length_m": {
+   "value": 2.35,
+   "src": "A",
+   "note": "VT-1；R440 為 2.89"
+  },
+  "diameter_cm": {
+   "value": 16.5,
+   "src": "A",
+   "note": "VT-1；R440 為 15"
+  },
+  "warhead_kg": {
+   "value": 13,
+   "src": "A",
+   "note": "VT-1 爆破破片；R440 為 15"
+  },
+  "warhead_type": {
+   "value": "爆破破片（VT-1）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "指令瞄準線（CLOS），雷達與紅外線追蹤目標與飛彈",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "八聯裝發射塔（拉法葉級等），彈艙備彈約 18 枚",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "艦載追蹤雷達＋紅外線追蹤儀（CLOS）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "中文維基百科：響尾蛇飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Crotale (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於艦艇作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "11",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "6,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 3.6",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Crotale NG（VT-1）",
+   "year": 1990,
+   "note": "新一代，Mach 3.5、射程更遠",
+   "src": "A"
+  }
+ ],
+ "variants_note": "早期型用 R440 飛彈（Mach 2.3、彈頭 15 kg）；陸基型衍生出沙烏地 Shahine、南韓天馬（K-SAM Pegasus）等。",
+ "usage": [
+  {
+   "text": "艦載雷達與紅外線追蹤儀同時盯住目標與飛彈，發射塔經指令把飛彈導到瞄準線上。",
+   "src": "A"
+  },
+  {
+   "text": "八枚飛彈裝在發射塔的水密筒內，彈艙另備約 18 枚再裝填。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "海響尾蛇多配於法國與外銷巡防艦作點防禦；陸基型曾參與查德、南非邊境戰爭與烏克蘭，艦載型無公開實戰擊落紀錄。",
+ "aliases": [
+  "crotale naval",
+  "海響尾蛇",
+  "sea crotale",
+  "vt-1",
+  "crotale ng"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Crotale (missile)",
+   "url": "https://en.wikipedia.org/wiki/Crotale_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": {
+   "none": "彈上無尋標頭，由艦載雷達／紅外線儀追蹤、指令導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "爆破破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "紅外線／無線電近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "八聯裝發射塔",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "拉法葉級等巡防艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載追蹤雷達＋紅外線追蹤儀",
+    "note": "CLOS 指令導引",
+    "src": "A"
+   }
+  ]
+ }
+}

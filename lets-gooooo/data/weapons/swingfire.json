@@ -1,0 +1,193 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "swingfire",
+ "role": "vehicle",
+ "name": {
+  "zh": "旋火反裝甲飛彈",
+  "en": "Swingfire"
+ },
+ "year": 1969,
+ "maker": "英國飛歐工程／英國飛機公司（BAC）",
+ "countries": [
+  "GB",
+  "EG",
+  "KE",
+  "NG",
+  "QA",
+  "SA",
+  "SD"
+ ],
+ "branches": {
+  "GB": [
+   "army"
+  ]
+ },
+ "summary": "英國冷戰時期的車載導線反裝甲飛彈，特點是發射後能大角度轉向，發射車還能把發射器與瞄準手分開、由掩體後遙控發射。2005 年英軍除役，由標槍取代。",
+ "specs": {
+  "range": {
+   "value": 4,
+   "src": "A",
+   "text": "0.15–4"
+  },
+  "min_range_km": {
+   "value": 0.15,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 185,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 27,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.07,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 17,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 7,
+   "src": "A",
+   "note": "高爆反裝甲"
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 800,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "導線導引，初期 MCLOS、後期 SACLOS（SWIG）",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Swingfire",
+    "中文維基百科：旋火反坦克飛彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "車載：FV102 打擊者、FV438；可分離瞄準手遙控發射",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Swingfire",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "4",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "800",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "27",
+   "kg",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "可轉向發射",
+   "text": "發射後能大角度轉彎修正方向，發射器可與瞄準手分離，由掩體後遙控發射。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "旋火",
+   "year": 1969,
+   "note": "服役型，初期人工導引",
+   "src": "A"
+  }
+ ],
+ "variants_note": "SWIG（Swingfire With Improved Guidance）加紅外線追蹤改為半自動導引；空射型 Hawkswing 僅試驗。",
+ "usage": [
+  {
+   "text": "發射車可把發射箱與瞄準手拉開到掩體後，射手遙控發射並導引，自身不暴露。",
+   "src": "A"
+  },
+  {
+   "text": "飛彈靠推力向量轉向，發射後能大角度轉彎對準目標。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "波斯灣戰爭曾隨英軍配備，戰果細節未見詳載；2005 年除役。",
+ "aliases": [
+  "swingfire",
+  "旋火",
+  "swig"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Swingfire",
+   "url": "https://en.wikipedia.org/wiki/Swingfire"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾曳光追蹤",
+    "note": "瞄準手光學追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "推力向量轉向",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "車載發射箱",
+    "note": "可分離遙控",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "分離式瞄準／遙控器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "FV102 打擊者、FV438 車載",
+    "src": "A"
+   }
+  ]
+ }
+}

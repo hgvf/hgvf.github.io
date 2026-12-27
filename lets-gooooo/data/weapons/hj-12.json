@@ -1,0 +1,192 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "hj-12",
+ "role": "infantry",
+ "name": {
+  "zh": "紅箭-12 反裝甲飛彈",
+  "en": "HJ-12 (Hongjian-12)"
+ },
+ "year": 2020,
+ "maker": "中國北方工業（Norinco）",
+ "countries": [
+  "CN",
+  "DZ"
+ ],
+ "branches": {
+  "CN": [
+   "army"
+  ]
+ },
+ "summary": "中國的單兵射後不理反裝甲飛彈，性質類似美國標槍：雙模尋標發射前鎖定後飛彈自行追擊，可越頂攻擊戰車最薄弱的頂部。2014 年首度公開。",
+ "specs": {
+  "range": {
+   "value": 4,
+   "src": "A",
+   "text": "有效 4（日間）／2（夜間）"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-12",
+    "中文維基百科：紅箭-12反坦克飛彈"
+   ]
+  },
+  "speed_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-12",
+    "中文維基百科：紅箭-12反坦克飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 22,
+   "src": "A",
+   "text": "22（攜行）／17（飛彈）／5（瞄準器）"
+  },
+  "length_m": {
+   "value": 0.98,
+   "src": "A",
+   "note": "飛彈；發射筒 1.2"
+  },
+  "diameter_cm": {
+   "value": 13.5,
+   "src": "A",
+   "note": "發射筒 17"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-12",
+    "中文維基百科：紅箭-12反坦克飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "串聯空心裝藥高爆反裝甲",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 1100,
+   "src": "A",
+   "text": "估計破反應裝甲後可達約 1,100"
+  },
+  "guidance": {
+   "value": "紅外線影像＋電視雙模尋標，發射前鎖定、射後不理",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-12",
+    "中文維基百科：紅箭-12反坦克飛彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "單兵肩射",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-12",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "4",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "1,100",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "17",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "紅箭-12",
+   "year": 2020,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "HJ-12E 為外銷型，2016 年珠海航展亮相，換新控制翼與火箭發動機。",
+ "usage": [
+  {
+   "text": "射手用雙模尋標器鎖定目標後發射，飛彈射後不理，射手可立即移位或裝彈。",
+   "src": "A"
+  },
+  {
+   "text": "可選越頂攻擊戰車頂部，或直攻工事與掩體。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "已配備中國人民解放軍陸軍，暫無公開實戰紀錄。",
+ "aliases": [
+  "hj-12",
+  "hongjian-12",
+  "紅箭-12",
+  "red arrow 12"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HJ-12",
+   "url": "https://en.wikipedia.org/wiki/HJ-12"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線影像／電視雙模尋標器",
+    "note": "射後不理",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "串聯空心裝藥高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拋棄式發射筒",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "紅外線／電視瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   }
+  ]
+ }
+}

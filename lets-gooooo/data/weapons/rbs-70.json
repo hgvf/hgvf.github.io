@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "rbs-70",
+ "name": {
+  "zh": "RBS 70 防空飛彈",
+  "en": "RBS 70 (BOLIDE)"
+ },
+ "year": 1977,
+ "maker": "瑞典紳寶（原波佛斯）",
+ "countries": [
+  "SE",
+  "AU",
+  "CZ",
+  "LT",
+  "IR",
+  "UA"
+ ],
+ "branches": {
+  "SE": [
+   "army"
+  ]
+ },
+ "summary": "瑞典的雷射駕束防空飛彈，由瞄準手把雷射束壓在目標上導引，不追熱源因此對紅外干擾免疫。以三腳架發射，也能上車載與艦載座架，外銷約二十國。",
+ "specs": {
+  "range": {
+   "value": 9,
+   "src": "A",
+   "text": "0.25–9（BOLIDE）"
+  },
+  "min_range_km": {
+   "value": 0.25,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 5000,
+   "src": "A",
+   "note": "BOLIDE 可達 6,000"
+  },
+  "speed_mach": {
+   "value": 2,
+   "src": "A",
+   "text": "1.6（Mk 0／1）／2（Mk 2、BOLIDE）"
+  },
+  "weight_kg": {
+   "value": 87,
+   "src": "A",
+   "note": "含腳架、瞄準器與飛彈"
+  },
+  "length_m": {
+   "value": 1.32,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 10.6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.1,
+   "src": "A",
+   "note": "含 3,000 枚鎢珠與成形裝藥"
+  },
+  "warhead_type": {
+   "value": "破片（鎢珠）＋成形裝藥，可調近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雷射駕束導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "三腳架（含瞄準器）；ASRAD-R 車載、艦載",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBS 70",
+    "中文維基百科：RBS 70防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBS 70",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "座架防空，無整合式作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "9",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "5,000",
+   "m",
+   "A"
+  ],
+  [
+   "系統重",
+   "87",
+   "kg",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "雷射駕束、不怕熱焰彈",
+   "text": "由瞄準手把雷射束壓在目標上導引，飛彈不追熱源，對紅外干擾免疫。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "RBS 70",
+   "year": 1977,
+   "note": "基本型",
+   "src": "A"
+  },
+  {
+   "name": "RBS 70 BOLIDE",
+   "year": 2003,
+   "note": "Mach 2、射程 8 km、升限 6 km",
+   "src": "A"
+  },
+  {
+   "name": "RBS 70 NG",
+   "year": 2011,
+   "note": "新瞄準器含自動追蹤與夜視",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "瞄準手把雷射束壓在目標上，飛彈沿束飛行；因為不追熱源，對熱焰彈免疫。",
+   "src": "A"
+  },
+  {
+   "text": "可與 Giraffe 等雷達連線，由指揮所指派目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1980 起",
+   "conflict": "兩伊戰爭",
+   "who": "伊朗",
+   "result": "用於攔截伊拉克軍機",
+   "src": "A"
+  },
+  {
+   "date": "2023 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "據報擊落多架俄軍直升機、戰機與無人機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "rbs 70",
+  "rbs-70",
+  "bolide",
+  "rbs 70 ng"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：RBS 70",
+   "url": "https://en.wikipedia.org/wiki/RBS_70"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷射駕束接收器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "破片＋成形裝藥彈頭",
+    "note": "含 3,000 枚鎢珠",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "可調近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三腳架發射器",
+    "note": "含瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "ASRAD-R 車載、艦載",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由瞄準手壓束導引",
+   "src": "A"
+  }
+ }
+}

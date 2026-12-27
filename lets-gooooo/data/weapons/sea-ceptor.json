@@ -1,0 +1,232 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "sea-ceptor",
+ "name": {
+  "zh": "海瑟普點防禦飛彈（CAMM）",
+  "en": "Sea Ceptor (CAMM)"
+ },
+ "year": 2018,
+ "maker": "英國 MBDA",
+ "countries": [
+  "GB",
+  "NZ",
+  "CL",
+  "BR",
+  "PK",
+  "IT"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "NZ": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ]
+ },
+ "summary": "英國的共用模組化防空飛彈的海軍型，採軟垂直發射、末端主動雷達尋標，不需專用照明雷達就能 360° 接戰。2024 年紅海危機中由英艦首度實戰擊落青年運動無人機。",
+ "specs": {
+  "range": {
+   "value": 25,
+   "src": "A",
+   "text": ">25（CAMM）；CAMM-ER >45"
+  },
+  "min_range_km": {
+   "value": 1,
+   "src": "A",
+   "note": "小於 1 km"
+  },
+  "ceiling_m": {
+   "value": 10000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A",
+   "note": "約 1,029 m/s"
+  },
+  "weight_kg": {
+   "value": 99,
+   "src": "A",
+   "text": "飛彈 99；含發射筒 181"
+  },
+  "length_m": {
+   "value": 3.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 16.6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 10,
+   "src": "A",
+   "note": "破片"
+  },
+  "warhead_type": {
+   "value": "高爆破片，雷射近發與觸發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋中途更新，末端主動雷達尋標，雙向資料鏈",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭（軟垂直發射，氣體彈射）",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "蘑菇田發射筒（23 型 32 管）；Mk 41／ExLS 可四聯裝",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "由艦載搜索雷達（如 997 型 Artisan）指派，飛彈末端自主歸向，不需專用照明雷達",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAMM (missile family)",
+    "中文維基百科：通用模組化防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CAMM (missile family)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於各艦作戰管理系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   ">25",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "10,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 3",
+   "",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "軟垂直發射＋主動尋標",
+   "text": "用氣體把飛彈彈出艦面後才點火，末端自主動雷達歸向，不需照明雷達即可 360° 接戰。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "CAMM（Sea Ceptor）",
+   "year": 2018,
+   "note": "點／局部區域防空",
+   "src": "A"
+  }
+ ],
+ "variants_note": "CAMM-ER 射程 45 km 以上（與義大利合作）；CAMM-MR 達 100 km 以上（英波合作）。陸基型稱 Land Ceptor（Sky Sabre）。",
+ "usage": [
+  {
+   "text": "冷發射離艦後點火轉向，由艦載雷達經資料鏈導引，末端開主動雷達自行命中。",
+   "src": "A"
+  },
+  {
+   "text": "發射筒可四枚裝進一個 Mk 41 管位，大幅增加軍艦的防空彈量。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-03-09",
+   "conflict": "紅海危機",
+   "who": "英國",
+   "result": "HMS Richmond 以海瑟普擊落兩架青年運動無人機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "sea ceptor",
+  "camm",
+  "海瑟普",
+  "sea-ceptor"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：CAMM (missile family)",
+   "url": "https://en.wikipedia.org/wiki/CAMM_(missile_family)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "軟垂直發射",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近發與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "蘑菇田發射筒",
+    "note": "Mk 41／ExLS 可四聯裝",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "23 型、26 型巡防艦等",
+    "src": "A"
+   },
+   {
+    "name": "紐西蘭、智利、巴西等海軍",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載搜索雷達（如 997 型 Artisan）",
+    "note": "飛彈末端自主歸向",
+    "src": "A"
+   }
+  ]
+ }
+}

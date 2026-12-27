@@ -1,0 +1,222 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "area",
+ "icon": "missile",
+ "id": "aster-30",
+ "name": {
+  "zh": "紫菀 30 防空飛彈",
+  "en": "Aster 30"
+ },
+ "year": 2001,
+ "maker": "歐洲 Eurosam（MBDA＋Thales）",
+ "countries": [
+  "FR",
+  "IT",
+  "GB",
+  "SA"
+ ],
+ "branches": {
+  "FR": [
+   "navy",
+   "air"
+  ],
+  "IT": [
+   "navy",
+   "air"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "紫菀家族的長程彈，加一段助推器後射程超過 120 公里，是歐洲 PAAMS 艦載與 SAMP/T 陸基防空的主力。Block 1／1NT 具備攔截短、中程彈道飛彈的能力。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "src": "A",
+   "text": ">120（Block 0／1）；Block 1NT >150"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aster (missile family)",
+    "中文維基百科：紫菀飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 20000,
+   "src": "A",
+   "text": "20,000（Block 0／1）；Block 1NT 約 25,000"
+  },
+  "speed_mach": {
+   "value": 4.5,
+   "src": "A",
+   "note": "約 1,400 m/s"
+  },
+  "weight_kg": {
+   "value": 450,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.9,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 18,
+   "src": "A",
+   "note": "彈體上段；助推段較粗"
+  },
+  "warhead_kg": {
+   "value": 15,
+   "src": "A",
+   "note": "聚焦破片，致命半徑約 2 m"
+  },
+  "warhead_type": {
+   "value": "聚焦破片，計算延遲近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋中途資料鏈，末端主動雷達尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩段固體火箭（助推器＋含 PIF-PAF 的主彈）",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "Sylver A50／A70 垂直發射；Mk 41 可相容",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "EMPAR、S1850M（PAAMS）；英國 45 型用 SAMPSON；陸基 SAMP/T 用 Arabel",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aster (missile family)",
+    "中文維基百科：紫菀飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aster (missile family)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "PAAMS（Sea Viper）／陸基 SAMP/T",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   ">120",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "20,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 4.5",
+   "",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "PIF-PAF 直接力控制",
+   "text": "末端以側向推力器配合氣動翼面做高過載急轉，可攔截高機動目標與彈道飛彈。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Aster 30 Block 0",
+   "year": 2001,
+   "note": "中～長程防空",
+   "src": "A"
+  }
+ ],
+ "variants_note": "Block 1 具反彈道飛彈能力（對 600 km 級短程彈道飛彈）；Block 1NT（新技術）對 1,500 km 級中程彈道飛彈，2015 年起研發。",
+ "usage": [
+  {
+   "text": "艦載以 PAAMS 相位陣列雷達指派目標，陸基則由 SAMP/T 的 Arabel 雷達導控。",
+   "src": "A"
+  },
+  {
+   "text": "與 Aster 15 共用主彈，只換上較大的助推段以延伸射程。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "以試射與攔截演訓為主；未見確證的實戰擊落公布。",
+ "aliases": [
+  "aster 30",
+  "紫菀30",
+  "aster-30",
+  "samp/t"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Aster (missile family)",
+   "url": "https://en.wikipedia.org/wiki/Aster_(missile_family)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段固體火箭",
+    "note": "助推器＋含 PIF-PAF 的主彈",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "聚焦破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "計算延遲近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Sylver A50／A70 垂直發射系統",
+    "note": "Mk 41 可相容",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "地平線級、45 型驅逐艦、FREMM；陸基 SAMP/T",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "EMPAR／SAMPSON／Arabel 雷達",
+    "src": "A"
+   }
+  ]
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "metis-m",
+ "role": "infantry",
+ "name": {
+  "zh": "Metis-M 反裝甲飛彈（AT-13 彎角二型）",
+  "en": "9K115-2 Metis-M (AT-13 Saxhorn-2)"
+ },
+ "year": 1992,
+ "maker": "俄羅斯圖拉 KBP 儀器設計局",
+ "countries": [
+  "RU",
+  "DZ",
+  "KR",
+  "HR",
+  "EG",
+  "ID",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ]
+ },
+ "summary": "俄羅斯輕量的步兵串聯反裝甲飛彈，整套只需一組三人班攜行，可在散兵坑內發射。彈頭破反應裝甲後仍有近 1 公尺穿深。",
+ "specs": {
+  "range": {
+   "value": 1.5,
+   "src": "A",
+   "text": "1.5（Metis-M）；Metis-M1 2.0"
+  },
+  "min_range_km": {
+   "value": 0.08,
+   "src": "A",
+   "note": "Metis-M1；Metis-M 最小射程未載"
+  },
+  "speed_ms": {
+   "value": 200,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 13.8,
+   "src": "A",
+   "text": "13.8（含發射筒）；發射架 10.2，熱像瞄準器 6.5"
+  },
+  "length_m": {
+   "value": 0.98,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 13,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K115-1 Metis-M（infobox）",
+    "中文維基百科：Metis-M反坦克飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "串聯高爆反裝甲（另有溫壓型）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 800,
+   "src": "A",
+   "text": "800（Metis-M）；Metis-M1 900–980（破反應裝甲後）"
+  },
+  "guidance": {
+   "value": "導線導引 SACLOS",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A",
+   "text": "三人組，合計攜行五枚彈"
+  },
+  "launch_platforms": {
+   "value": "9P151 單兵發射架，可臥姿、立姿或在散兵坑發射",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K115-1 Metis-M",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "1.5–2",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "800–980",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "13.8",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Metis-M",
+   "year": 1992,
+   "note": "射程 1,500 m，穿甲 800 mm",
+   "src": "A"
+  },
+  {
+   "name": "Metis-M1",
+   "year": 2016,
+   "note": "射程 2,000 m，穿甲 900–980 mm，發射架更輕",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射架可拆成數件由班員分攜，架設後射手框住目標發射並持續照準。",
+   "src": "A"
+  },
+  {
+   "text": "可換裝 1PBN86 熱像瞄準器進行夜戰。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-07",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "真主黨",
+   "result": "用於攻擊以軍梅卡瓦戰車",
+   "src": "A"
+  },
+  {
+   "date": "2011 起",
+   "conflict": "敘利亞內戰",
+   "who": "各方",
+   "result": "反抗軍與武裝團體廣泛使用",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "at-13",
+  "saxhorn-2",
+  "彎角",
+  "metis",
+  "9k115",
+  "metis-m1"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K115-1 Metis-M",
+   "url": "https://en.wikipedia.org/wiki/9K115-1_Metis-M"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾紅外線曳光燈",
+    "note": "發射架光學追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "串聯高爆反裝甲彈頭",
+    "note": "另有溫壓型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "9P151 三腳架發射架",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "1PBN86 熱像瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（9P151）",
+    "src": "A"
+   }
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "mistral",
+ "name": {
+  "zh": "西北風肩射防空飛彈",
+  "en": "Mistral"
+ },
+ "year": 1990,
+ "maker": "法國 MBDA（原馬特拉）",
+ "countries": [
+  "FR",
+  "KR",
+  "SG",
+  "NO",
+  "ES",
+  "ID"
+ ],
+ "branches": {
+  "FR": [
+   "army",
+   "navy"
+  ]
+ },
+ "summary": "法國的紅外線肩射／座架防空飛彈，930 m/s 的高速與鎢珠彈頭在同級中威力突出。有多種陸基與艦載座架，也能掛在直升機上當空對空飛彈。",
+ "specs": {
+  "range": {
+   "value": 6,
+   "src": "A",
+   "text": "6；Mistral 3 達 8"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mistral (missile)",
+    "中文維基百科：西北風飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 6000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.71,
+   "src": "A",
+   "note": "930 m/s"
+  },
+  "weight_kg": {
+   "value": 19.7,
+   "src": "A",
+   "note": "飛彈"
+  },
+  "length_m": {
+   "value": 1.86,
+   "src": "A",
+   "note": "含初始推進器 1.88"
+  },
+  "diameter_cm": {
+   "value": 9,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2.95,
+   "src": "A",
+   "note": "含高密度鎢珠"
+  },
+  "warhead_type": {
+   "value": "高爆破片（鎢珠），雷射近發或觸發",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動紅外線尋標（Mistral 3 為紅外線影像）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭（含初始推進器）",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "三腳架（MPC）；ATLAS、ASPIC 車載；SADRAL、SIMBAD 艦載",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": 5,
+   "src": "A",
+   "note": "含陀螺啟動約 2 秒"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mistral (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵／座架防空，無整合式作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "6",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "6,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "930",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mistral 1",
+   "year": 1990,
+   "note": "基本型",
+   "src": "A"
+  },
+  {
+   "name": "Mistral 2",
+   "year": 1998,
+   "note": "改良尋標與射程",
+   "src": "A"
+  },
+  {
+   "name": "Mistral 3",
+   "year": 2013,
+   "note": "紅外線影像尋標，可打低特徵目標",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "射手以瞄準器鎖定目標熱源後發射，射後不理。",
+   "src": "A"
+  },
+  {
+   "text": "可裝在 SADRAL／SIMBAD 等艦載座架上，當小型艦艇的近迫點防禦。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1999-03-23",
+   "conflict": "第二次剛果戰爭",
+   "who": "盧安達部隊",
+   "result": "擊落一架辛巴威空軍 BAE 鷹式教練攻擊機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "mistral",
+  "西北風",
+  "mistral 3"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Mistral (missile)",
+   "url": "https://en.wikipedia.org/wiki/Mistral_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線尋標器",
+    "note": "Mistral 3 為紅外線影像",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "含初始推進器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "含高密度鎢珠",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷射近發／觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三腳架發射器（MPC）",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "ATLAS、ASPIC 車載；SADRAL、SIMBAD 艦載；直升機 ATAM",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手瞄準器鎖定",
+   "src": "A"
+  }
+ }
+}

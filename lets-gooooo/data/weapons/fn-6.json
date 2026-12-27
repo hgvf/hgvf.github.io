@@ -1,0 +1,225 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "fn-6",
+ "name": {
+  "zh": "飛弩-6 肩射防空飛彈",
+  "en": "FN-6 (FeiNu-6)"
+ },
+ "year": 2000,
+ "maker": "中國航天科技（上海航天技術研究院，SAST）",
+ "countries": [
+  "CN",
+  "PK",
+  "BD",
+  "PE",
+  "SD"
+ ],
+ "branches": {
+  "CN": [
+   "army"
+  ]
+ },
+ "summary": "中國第三代肩射防空飛彈，多元被動紅外線尋標。大量外銷，並流入敘利亞等戰場，擊落過多架軍機與直升機；解放軍自用版稱紅纓-6（HN-6）。",
+ "specs": {
+  "range": {
+   "value": 6,
+   "src": "A",
+   "text": "0.5–6"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 3800,
+   "src": "A",
+   "text": "15–3,800"
+  },
+  "speed_mach": {
+   "value": 1.8,
+   "src": "A",
+   "note": "約 600 m/s"
+  },
+  "weight_kg": {
+   "value": 16,
+   "src": "A",
+   "text": "全系統 16；飛彈 10.77"
+  },
+  "length_m": {
+   "value": 1.495,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 7.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN-6",
+    "中文維基百科：前衛／飛弩系列"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "多元被動紅外線尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒（亦有 FN-6A 車載）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN-6",
+    "中文維基百科：前衛／飛弩系列"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN-6",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "6",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "3,800",
+   "m",
+   "A"
+  ],
+  [
+   "系統重",
+   "16",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "FN-6",
+   "year": 2000,
+   "note": "基本型（CH-SA-10）",
+   "src": "A"
+  }
+ ],
+ "variants_note": "FN-16 改用紅外線／紫外線雙波段準影像尋標；解放軍版為 HN-6／HN-6B；另有 FN-6A、FB-6A 等車載系統。",
+ "usage": [
+  {
+   "text": "操作方式類似刺針：鎖定熱源後發射、射後不理。",
+   "src": "A"
+  },
+  {
+   "text": "可裝在悍馬式車輛上組成 FN-6A（8 枚）等近程防空系統。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2013-08-18",
+   "conflict": "敘利亞內戰",
+   "who": "敘利亞反抗軍",
+   "result": "拉塔基亞上空擊落一架政府軍 MiG-21，為首次擊落定翼機",
+   "src": "A"
+  },
+  {
+   "date": "2014-10-03",
+   "conflict": "伊拉克內戰",
+   "who": "伊斯蘭國",
+   "result": "拜吉附近據報擊落一架伊拉克陸軍 Mi-35",
+   "src": "A"
+  },
+  {
+   "date": "2024-01-16",
+   "conflict": "緬甸內戰",
+   "who": "克欽獨立軍",
+   "result": "擊落一架緬甸空軍 FTC-2000G，兩名飛行員罹難",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "fn-6",
+  "feinu",
+  "飛弩",
+  "hn-6",
+  "fn6"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：FN-6",
+   "url": "https://en.wikipedia.org/wiki/FN-6"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "多元被動紅外線尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "FN-6A、FB-6A 車載系統",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手目視與音調鎖定",
+   "src": "A"
+  }
+ }
+}

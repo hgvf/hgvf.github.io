@@ -1,0 +1,233 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "kornet",
+ "role": "infantry",
+ "name": {
+  "zh": "9M133 短號反裝甲飛彈（AT-14）",
+  "en": "9M133 Kornet (AT-14 Spriggan)"
+ },
+ "year": 1998,
+ "maker": "俄羅斯圖拉 KBP 儀器設計局",
+ "countries": [
+  "RU",
+  "SY",
+  "IN",
+  "IR",
+  "DZ",
+  "AM",
+  "TR",
+  "QA"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ]
+ },
+ "summary": "俄羅斯雷射駕束導引的重型反裝甲飛彈，串聯彈頭能貫穿加掛反應裝甲的主力戰車。2003 年伊拉克戰爭開打首週擊傷美軍 M1A1 與 M2，2006 年黎巴嫩戰爭真主黨用它重創以軍梅卡瓦。",
+ "specs": {
+  "range": {
+   "value": 5.5,
+   "src": "A",
+   "text": "5.5（基本型）；Kornet-EM 反裝甲 8、高爆 10"
+  },
+  "min_range_km": {
+   "value": 0.1,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9M133 Kornet（infobox）",
+    "中文維基百科：短號反坦克飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 27,
+   "src": "A",
+   "text": "27（飛彈）／29（含發射筒）／63.7（含三腳架與射控）"
+  },
+  "length_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 15.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 4.6,
+   "src": "A",
+   "note": "串聯高爆反裝甲"
+  },
+  "warhead_type": {
+   "value": "串聯高爆反裝甲（另有溫壓彈頭）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 1200,
+   "src": "A",
+   "text": "1,000–1,300（擊穿反應裝甲後，依型號）"
+  },
+  "guidance": {
+   "value": "雷射駕束導引（SACLOS）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "9P163-1 三腳架單兵發射；BMP-3 車載 9P163M-1、Kornet-T／D 車組",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9M133 Kornet",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "5.5–10",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "1,200+",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "27",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "9M133 Kornet",
+   "year": 1998,
+   "note": "基本型",
+   "src": "A"
+  },
+  {
+   "name": "Kornet-EM",
+   "year": 2012,
+   "note": "自動追蹤、雙目標駕束，反裝甲 8 km／高爆 10 km",
+   "src": "A"
+  },
+  {
+   "name": "9M134 Bulat",
+   "year": 2025,
+   "note": "82 mm 輕型化，重 6.5 kg",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "射手用瞄準器框住目標並發射，飛彈沿雷射束飛行，射手須持續照準到命中。",
+   "src": "A"
+  },
+  {
+   "text": "車載 Kornet-EM 加裝自動目標追蹤器，可同時以兩道駕束接戰兩個目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2003-03",
+   "conflict": "伊拉克戰爭",
+   "who": "伊拉克特種部隊",
+   "result": "開戰首週擊傷至少兩輛 M1A1 與一輛 M2 布雷德利",
+   "src": "A"
+  },
+  {
+   "date": "2006-07",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "真主黨",
+   "result": "擊毀多輛以軍梅卡瓦戰車",
+   "src": "A"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "俄軍大量使用於反裝甲作戰",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "at-14",
+  "spriggan",
+  "短號",
+  "kornet-e",
+  "9m133"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9M133 Kornet",
+   "url": "https://en.wikipedia.org/wiki/9M133_Kornet"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷射駕束接收器",
+    "note": "尾部接收發射器雷射，沿束飛行",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "串聯高爆反裝甲彈頭",
+    "note": "另有溫壓彈頭型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "9P163-1 三腳架發射器",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "1PN79-1 熱像瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "BMP-3、Kornet-D 等車載",
+    "src": "A"
+   }
+  ]
+ }
+}

@@ -1,0 +1,216 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "vl-mica",
+ "name": {
+  "zh": "垂直發射 MICA 防空飛彈（VL MICA-M）",
+  "en": "VL MICA (naval)"
+ },
+ "year": 2011,
+ "maker": "法國 MBDA",
+ "countries": [
+  "FR",
+  "EG",
+  "SG",
+  "AE",
+  "OM",
+  "QA",
+  "SA",
+  "ID",
+  "PH",
+  "MA"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "SG": [
+   "navy"
+  ]
+ },
+ "summary": "法國 MICA 空對空飛彈的艦載垂直發射版，用一款彈共用主動雷達（RF）與紅外線影像（IR）兩種尋標器，發射後鎖定。廣泛裝在多國巡防艦與輕型巡邏艦上作點／區域防空。",
+ "specs": {
+  "range": {
+   "value": 20,
+   "src": "A",
+   "text": "垂直發射約 20；空射型 60–80"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "中文維基百科：MICA飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 9000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 112,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 16,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 12,
+   "src": "A",
+   "note": "近發或觸發引信"
+  },
+  "warhead_type": {
+   "value": "高爆破片，近發或觸發",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋中途資料鏈，末端主動雷達（RF）或紅外線影像（IR）尋標，發射後鎖定",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭，推力向量控制",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "艦載垂直發射系統（VL MICA-M）",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "由艦載搜索雷達指派，飛彈末端自主尋標，不需專用照明雷達",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "中文維基百科：MICA飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於各艦作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "20",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "9,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 4",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "VL MICA（艦載）",
+   "year": 2011,
+   "note": "RF 主動雷達與 IR 影像兩型尋標",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有陸基 VL MICA 與空射 MICA；新一代 MICA NG 射程再提升並改用 AESA 尋標。",
+ "usage": [
+  {
+   "text": "由艦載搜索雷達指派目標即可垂直發射，飛彈經資料鏈導引、末端自主尋標，不需專用照明雷達。",
+   "src": "A"
+  },
+  {
+   "text": "RF 型對抗各式空中威脅，IR 影像型適合應付低可偵測或強干擾目標。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "多國巡防艦與輕型巡邏艦的點／區域防空飛彈，無公開實戰擊落紀錄。",
+ "aliases": [
+  "vl mica",
+  "vl mica-m",
+  "mica naval",
+  "vl-mica"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：MICA (missile)",
+   "url": "https://en.wikipedia.org/wiki/MICA_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達（RF）或紅外線影像（IR）尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "推力向量控制",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發與觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "艦載垂直發射系統",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "法國、埃及、新加坡等多國巡防艦與巡邏艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載搜索雷達",
+    "note": "飛彈末端自主尋標",
+    "src": "A"
+   }
+  ]
+ }
+}

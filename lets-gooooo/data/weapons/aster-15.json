@@ -1,0 +1,217 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "aster-15",
+ "name": {
+  "zh": "紫菀 15 防空飛彈",
+  "en": "Aster 15"
+ },
+ "year": 2001,
+ "maker": "歐洲 Eurosam（MBDA＋Thales）",
+ "countries": [
+  "FR",
+  "IT",
+  "GB",
+  "SA"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "歐洲 PAAMS／Sea Viper 防空系統的近程彈，與較大的紫菀 30 共用同一彈體上半部。末端用主動雷達尋標加 PIF-PAF 直接力控制，可急轉攔截高機動的反艦飛彈。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "src": "A",
+   "text": ">30"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aster (missile family)",
+    "中文維基百科：紫菀飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 13000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A",
+   "note": "約 1,000 m/s"
+  },
+  "weight_kg": {
+   "value": 310,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 18,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 15,
+   "src": "A",
+   "note": "聚焦破片，致命半徑約 2 m"
+  },
+  "warhead_type": {
+   "value": "聚焦破片，計算延遲近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋中途資料鏈，末端主動雷達尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩段固體火箭（含 PIF-PAF 直接力控制）",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "Sylver A43／A50 垂直發射",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "EMPAR、S1850M（PAAMS）；英國 45 型用 SAMPSON",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aster (missile family)",
+    "中文維基百科：紫菀飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aster (missile family)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "PAAMS（英國稱 Sea Viper）防空系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   ">30",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "13,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 3",
+   "",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "PIF-PAF 直接力控制",
+   "text": "彈體側向推力器配合氣動翼面，末端能做高過載急轉，攔截高機動的反艦飛彈。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Aster 15",
+   "year": 2001,
+   "note": "近～中程艦載防空",
+   "src": "A"
+  }
+ ],
+ "variants_note": "Aster 15 EC 射程延伸到 60 km 以上（研發中）。",
+ "usage": [
+  {
+   "text": "由艦載相位陣列雷達指派目標，飛彈慣性飛行並接收中途資料鏈修正，末端開啟主動雷達自行歸向。",
+   "src": "A"
+  },
+  {
+   "text": "與 Aster 30 共用彈體，只差助推段，可在同一 Sylver 發射系統內混裝。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "服役以來以試射與操作驗證為主；未見確證的實戰擊落公布。",
+ "aliases": [
+  "aster 15",
+  "紫菀15",
+  "aster-15"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Aster (missile family)",
+   "url": "https://en.wikipedia.org/wiki/Aster_(missile_family)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段固體火箭",
+    "note": "含 PIF-PAF 直接力控制",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "聚焦破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "計算延遲近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Sylver A43／A50 垂直發射系統",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "地平線級、45 型驅逐艦、FREMM 等",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "EMPAR／SAMPSON 相位陣列雷達",
+    "note": "PAAMS",
+    "src": "A"
+   }
+  ]
+ }
+}
