@@ -59,6 +59,20 @@ node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 
 網址可以直接指到單位：`weapons/index.html#org-JP-navy`。
 
+國旗畫在 `js/flags.js` 與 `js/flags-more.js`。用到兩個檔都沒有的國家時，畫面會退回兩碼代號，請補上那面旗（30×20 的簡圖）。
+
+## 測驗
+
+「測驗」頁的題目直接從武器資料產生，不用另外出題。線索分五步，由難到易：
+
+1. 局部圖、種類、武裝（沒有武裝的用導引與前兩個數字）
+2. 使用國
+3. 用途、服役年份、其他數字
+4. `signature`、`combat`、廠商，加上六選一
+5. 完整外觀、`summary`、名稱的字數與第一個字，選項剩三個
+
+線索裡會自動遮掉 `name` 與 `aliases` 的各種寫法。`summary` 或 `usage` 若用了別的稱呼，把它加進 `aliases` 才遮得到，搜尋也會更好找。沒有圖的、`class` 指向某一級的單艦，以及同類不到 8 筆的，不會出現在題目裡。
+
 ## 搭載元件與彈藥
 
 頁面右側的清單來自 `equip`。每個分類有哪些欄位、怎麼分組，寫在 `data/spec/weapon-spec.json` 的 `equip`、`equip_groups` 與各分類的 `equip`；某個用途本來就沒有的欄位列在 `equip_omit`；規格表裡不適用的（例如補給艦的飛彈管數）列在 `omit`。

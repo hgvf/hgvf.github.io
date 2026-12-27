@@ -1,7 +1,7 @@
 // catalog.js — every battle, reachable by map, country, period, war or weapon. Filters combine and live in the URL.
 import { loadBattleIndex, getJSON, esc, country, ROOT } from '../js/store.js';
 import { artReady, artTag } from '../js/art.js';
-import { flag } from '../js/flags.js';
+import { flag, flagLink } from '../js/flags.js';
 import { openAdd } from '../js/add.js';
 import { shapes, project, VIEW } from '../js/worldmap.js';
 
@@ -51,7 +51,7 @@ try {
   const count = {}; for (const b of B) for (const c of b.cc) count[modern(c)] = (count[modern(c)] || 0) + 1;
 
   // ---- preview card
-  const sidesOf = b => b.cc ? Object.values(b.sides).map(s => `<span>${s.countries.map(c => flag(c, 13)).join('')} ${esc(s.zh)}</span>`).join('<i>對</i>') : b.sides.map(s => `<span>${esc(s.name)}</span>`).join('<i>對</i>');
+  const sidesOf = b => b.cc ? Object.values(b.sides).map(s => `<span>${s.countries.map(c => flagLink(c, 13)).join('')} ${esc(s.zh)}</span>`).join('<i>對</i>') : b.sides.map(s => `<span>${esc(s.name)}</span>`).join('<i>對</i>');
   function cardHTML(b) {
     if (b.type === 'todo') return `<b>${esc(b.title.zh)}</b><small>${b.date} · ${esc(b.location.name)}</small><p>${esc(b.why)}</p><button class="btn pri" data-todo="${b.id}">請 agent 新增</button>`;
     const atlas = b.type === 'atlas';

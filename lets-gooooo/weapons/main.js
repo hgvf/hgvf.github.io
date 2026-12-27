@@ -1,5 +1,5 @@
 // main.js — loads the records, draws the catalog, and starts the detail app.
-import { loadWeapons, spec as loadSpec, getJSON, esc, country } from '../js/store.js';
+import { loadWeapons, loadBattleIndex, spec as loadSpec, getJSON, esc, country } from '../js/store.js';
 import { validateWeapon, linkedIds } from '../js/validate.js';
 import { adapt } from '../js/adapt.js';
 import { spin } from './spin.js';
@@ -21,7 +21,7 @@ try {
   const MK = { all: MKALL, of: makerCatalog(map, ix), split: ix.split };
   const backlog = wish.filter(b => !map[b.id]);
   const pct = id => Math.round(check[id].done / check[id].total * 100);
-  const at0 = orgHash(location.hash.slice(1)), fresh = !location.hash;   // read now: app.start() rewrites the hash
+  const at0 = orgHash(location.hash.slice(1)), fresh = !location.hash, quiz0 = location.hash === '#quiz';   // read now: app.start() rewrites the hash
   let cur = null, fam = 'all', role = '', mk = '', q = '', cc = '', sort = 'cat';
 
   function specBox(id) {
@@ -34,7 +34,7 @@ try {
   }
   const app = createApp(D, { NAMES: GROUP, EQG: S.equip_groups, ART: id => artTag(`weapons/${id}`, map[id].name.zh), SHAPE: id => shapeOf(id) || (map[id].class && shapeOf(map[id].class)), SPIN: spin, MODEL: (id, f) => artFile('spin/' + (id === 'burke' ? 'burke-' + f : id)) || (map[id].class && artFile('spin/' + map[id].class)), CUT: f => artFile('cutaway/burke-' + f), specBox, MK, onAdd: p => openAdd('weapons', { preset: p }), onShow: () => view('cut'), onOpen: id => { cur = id; sheet(id); document.title = `${map[id].name.zh} · 軍武裝備速查`; document.querySelectorAll('.wc').forEach(b => b.setAttribute('aria-current', String(b.dataset.e === id))); } });
 
-  const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, country, mkHtml: app.mkHtml, slotsOf: id => D.E[id].eq.map(s => ({ ...s, items: s.items.map(([i, name, note, src]) => ({ id: i, name, note, src })) })) });
+  const sheet = createSheet($('rec'), { map, spec: S, esc, tag: app.tag, flag: app.flag, flagBtn: app.flagBtn, country, mkHtml: app.mkHtml, slotsOf: id => D.E[id].eq.map(s => ({ ...s, items: s.items.map(([i, name, note, src]) => ({ id: i, name, note, src })) })) });
 
   function cards() {
     const all = Object.values(map), hay = r => [r.name.zh, r.name.en, S.categories[r.category].zh, typeLabel(r, S), r.maker, ...(r.countries || []).map(country), ...(r.aliases || []), ...(r.signature || []).map(s => s.name)].join(' ').toLowerCase();
@@ -56,18 +56,21 @@ try {
   $('roles').addEventListener('click', e => { const b = e.target.closest('[data-role]'); if (b) { role = b.dataset.role === role ? '' : b.dataset.role; cards(); } });
   const org = createOrg($('vOrg'), { map, spec: S, esc, flag: app.flag, country, cards: app.mkCards, makerIds: r => ix.ids(r.maker), makerName: app.mkName });
   app.setOrg(org);
-  const scr = { cat: 0, org: 0 }; let now = 'cut';
-  /** Switch between the weapon's main view, 目錄 and 國家與單位; the two lists keep their scroll position. True when this call left a list. */
+  const scr = { cat: 0, org: 0, quiz: 0 }; let now = 'cut', quiz = null;
+  /** The quiz and the battle list it draws from load the first time somebody opens it. */
+  const openQuiz = () => (quiz ??= Promise.all([import('./quiz.js'), loadBattleIndex({ fresh: false }).catch(() => ({}))]).then(([m, b]) => m.createQuiz($('vQuiz'), { map, spec: S, esc, flag: app.flag, flagBtn: app.flagBtn, country, slots: id => D.E[id].eq, art: id => artFile('weapons/' + id), battles: Object.values(b) }))).then(z => z.show());
+  /** Switch between the weapon's main view, 目錄, 國家與單位 and 測驗; the lists keep their scroll position. True when this call left a list. */
   const view = (v, top) => {
     const was = now; if (was !== 'cut' && was !== v) scr[was] = scrollY;
-    now = v; $('vCat').hidden = v !== 'cat'; $('vOrg').hidden = v !== 'org'; $('vCut').hidden = $('more').hidden = v !== 'cut'; $('flights').hidden = v !== 'cut' || cur !== 'burke'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
-    if (v === 'org') history.replaceState(null, '', '#' + org.hash()); else if (was === 'org' && cur) history.replaceState(null, '', '#' + cur);
+    now = v; $('vCat').hidden = v !== 'cat'; $('vOrg').hidden = v !== 'org'; $('vQuiz').hidden = v !== 'quiz'; $('panel').hidden = v === 'quiz'; document.querySelector('.main').classList.toggle('solo', v === 'quiz'); $('vCut').hidden = $('more').hidden = v !== 'cut'; $('flights').hidden = v !== 'cut' || cur !== 'burke'; $('views').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+    if (v === 'quiz') openQuiz();
+    if (v === 'org') history.replaceState(null, '', '#' + org.hash()); else if (v === 'quiz') history.replaceState(null, '', '#quiz'); else if ((was === 'org' || was === 'quiz') && cur) history.replaceState(null, '', '#' + cur);
     if (was !== v || top) scrollTo(0, v === 'cut' || top ? 0 : scr[v]);
     return was !== 'cut' && v === 'cut';
   };
   const goOrg = (c, k) => { org.show(c, k); view('org', true); };
-  document.addEventListener('click', e => { const b = e.target.closest('[data-org]'); if (b) { app.mkClose(true); goOrg(b.dataset.org, b.dataset.svc); } });
-  addEventListener('hashchange', () => { const h = orgHash(location.hash.slice(1)); if (h) goOrg(...h); });
+  document.addEventListener('click', e => { const b = e.target.closest('[data-org]'); if (b) { app.leave(); goOrg(b.dataset.org, b.dataset.svc); } });
+  addEventListener('hashchange', () => { const h = orgHash(location.hash.slice(1)); if (h) goOrg(...h); else if (location.hash === '#quiz') { app.leave(); view('quiz', true); } });
   $('views').addEventListener('click', e => { const b = e.target.closest('[data-view]'); if (b) view(b.dataset.view); });
   $('cats').addEventListener('click', e => { const b = e.target.closest('[data-fam]'); if (b) { fam = b.dataset.fam; role = ''; cards(); } });
   $('cq').addEventListener('input', e => { q = e.target.value.trim().toLowerCase(); fam = 'all'; cards(); });
@@ -81,7 +84,7 @@ try {
   let saved = {}; try { saved = JSON.parse(localStorage.getItem('lets-weapons') || '{}'); } catch { /* first visit */ }
   app.start(saved);
   org.show(...(at0 || saved.org || []));
-  if (at0) view('org'); else if (fresh && (saved.view === 'cat' || saved.view === 'org')) view(saved.view);
+  if (at0) view('org'); else if (quiz0) view('quiz'); else if (fresh && ['cat', 'org', 'quiz'].includes(saved.view)) view(saved.view);
   addEventListener('pagehide', () => { try { localStorage.setItem('lets-weapons', JSON.stringify({ ...app.snapshot(), view: now, org: org.state() })); } catch { /* storage off */ } });
   cards();
 } catch (e) {

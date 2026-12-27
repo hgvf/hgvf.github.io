@@ -16,7 +16,7 @@ export function orgIndex(map, spec) {
   return out;
 }
 
-const WIDE = [
+export const WIDE = [
   ['艦艇', ['carrier', 'ship', 'sub']], ['飛機與無人機', ['aircraft', 'heli', 'drone']], ['車輛、火砲與防空系統', ['vehicle', 'artillery', 'airdefense']],
   ['飛彈、炸彈與魚雷', ['ssm', 'lam', 'ballistic', 'sam', 'aam', 'atgm', 'bomb', 'asw', 'mine']], ['步兵武器', ['infantry']],
   ['艦砲、雷達與其他系統', ['gun', 'ciws', 'radar', 'sonar', 'ew', 'cms', 'launcher', 'tube', 'engine']]];
