@@ -1,0 +1,210 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m320",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "grenade",
+ "icon": "gun",
+ "name": {
+  "zh": "M320 榴彈發射器模組",
+  "en": "M320 Grenade Launcher Module"
+ },
+ "year": 2009,
+ "maker": "黑克勒-科赫；Capco",
+ "countries": [
+  "CA",
+  "DE",
+  "XK",
+  "HU",
+  "IL",
+  "MY",
+  "NL",
+  "NO",
+  "PH",
+  "TH",
+  "UA",
+  "GB",
+  "US"
+ ],
+ "branches": {
+  "CA": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "XK": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "從 HK AG36 發展（但不完全相同）的 40 mm 榴彈發射器，可以掛在步槍下，也能裝上槍托單獨使用，瞄具裝在側面。",
+ "specs": {
+  "cartridge": {
+   "value": "40×46 mm 榴彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "單發，雙動擊發",
+   "src": "A"
+  },
+  "feed": {
+   "value": "單發手動裝填",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 6,
+   "text": "5–7 發/分",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 76,
+   "text": "76 m/s",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 350,
+   "text": "150 m（點目標）；350 m（區域目標）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 280,
+   "text": "280 mm",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.35,
+   "text": "350 mm",
+   "src": "it"
+  },
+  "weight_kg": {
+   "value": 1.5,
+   "text": "1.5 kg",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "3,500 美元",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M320 Grenade Launcher Module",
+    "義大利文維基百科：M320",
+    "日文維基百科：M320 グレネードランチャー",
+    "韓文維基百科：M320 유탄발사기",
+    "俄文維基百科：M320",
+    "中文維基百科：M320榴彈發射器"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "1.5",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "6",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "350",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "美國陸軍等十多國的榴彈發射器，在阿富汗與烏克蘭戰場都有使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M320 Grenade Launcher Module",
+   "url": "https://en.wikipedia.org/wiki/M320_Grenade_Launcher_Module"
+  },
+  "it": {
+   "type": "Wikipedia",
+   "title": "義大利文維基百科：M320",
+   "url": "https://it.wikipedia.org/wiki/M320"
+  }
+ },
+ "aliases": [
+  "m320",
+  "m320a1",
+  "glm"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×46 mm 低速榴彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "摺疊立框瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "步槍護木下方，或加槍托單獨使用",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "m4-carbine",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

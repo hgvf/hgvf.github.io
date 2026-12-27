@@ -68,6 +68,7 @@ python3.13 -m venv .venv && .venv/bin/pip install bpy==5.3.1 pillow numpy
 | `engines.py` | 動力系統，一行一款：`j` 渦噴與低旁通渦扇、`f` 高旁通渦扇、`t` 渦槳、`s` 渦軸、`g` 艦用燃氣渦輪（畫在底座與排氣集管上，外罩近側拿掉）、`v` 柴油機、`q` 艦用反應爐 |
 | `sensors.py` | 雷達與聲納。機鼻雷達一行一款：`n('<id>', 天線半徑, 掃描方式, …)`，把雷達罩往前拉開露出天線；艦用旋轉天線用 `flat` 平板、`mesh` 拋物網、`bar` 條狀、`cheese` 乳酪形、`matt` 床架形；艦艏聲納用 `b`（`bow`，聲納罩近側切開露出陣列），拖曳聲納用 `w_`（`tow`，絞盤、拖體與陣列） |
 | `systems.py` | 電戰（干擾、偵察、誘餌）、作戰系統與資料鏈（`room` 作戰室主控台）、雷射武器、垂直發射模組、魚雷管、水雷與掃雷裝備 |
+| `ground.py` | 狙擊槍（`bolt`）、衝鋒槍（`smg`）、手槍（`pistol`）、榴彈發射器（`ugl` 槍掛、`rgl` 轉輪、`agl` 三腳架自動）、迫擊砲（`mortar`）與牽引砲（`tw` 開架式、`single` 單腳架） |
 | `build.py` | 產生 `weapons/`、`spin/`、`shapes/`、`platforms/`、`models/` |
 | `scenes.py` | 產生戰例封面、命中特寫、爆炸、拆解圖，並印出標籤可以對齊的座標 |
 

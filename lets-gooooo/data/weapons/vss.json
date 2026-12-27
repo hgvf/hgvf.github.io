@@ -1,0 +1,192 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "vss",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "sniper",
+ "icon": "gun",
+ "name": {
+  "zh": "VSS 微聲狙擊步槍",
+  "en": "VSS Vintorez"
+ },
+ "year": 1987,
+ "maker": "圖拉兵工廠",
+ "countries": [
+  "AM",
+  "BY",
+  "CU",
+  "GE",
+  "RU",
+  "SU"
+ ],
+ "branches": {
+  "AM": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ],
+  "CU": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "RU": [
+   "army"
+  ],
+  "SU": [
+   "army"
+  ]
+ },
+ "summary": "蘇聯為特種部隊做的整合消音狙擊步槍，打 9×39 mm 重頭亞音速彈，槍聲很小。同一套機構的突擊步槍版是 AS Val。",
+ "specs": {
+  "cartridge": {
+   "value": "9×39 mm",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式長行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "10 或 20 發可拆彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 800,
+   "text": "800–900 發/分（全自動）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 290,
+   "text": "280–310 m/s",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 400,
+   "text": "白天 400 m；夜間 300 m",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 200,
+   "text": "200 mm",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.894,
+   "text": "894 mm",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "機械瞄具、光學與夜視瞄準鏡",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS Val and VSS Vintorez",
+    "Wikipedia：SVD (rifle)",
+    "中文維基百科：SV-98狙擊步槍"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS Val and VSS Vintorez",
+    "Wikipedia：SVD (rifle)",
+    "中文維基百科：SV-98狙擊步槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AS Val and VSS Vintorez",
+    "Wikipedia：SVD (rifle)",
+    "中文維基百科：SV-98狙擊步槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "800",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "400",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "VSS",
+   "year": 1983,
+   "note": "設計年",
+   "src": "A"
+  },
+  {
+   "name": "AS Val",
+   "year": 1985,
+   "note": "突擊步槍版",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "蘇聯與俄國特種部隊需要安靜射擊時使用，在兩次車臣戰爭、喬治亞與烏克蘭戰爭中出現。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AS Val and VSS Vintorez",
+   "url": "https://en.wikipedia.org/wiki/AS_Val_and_VSS_Vintorez"
+  }
+ },
+ "aliases": [
+  "vss",
+  "vintorez",
+  "винторез",
+  "as val"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "9×39 mm 亞音速彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "PSO-1 系列瞄準鏡",
+    "src": "A"
+   },
+   {
+    "name": "夜視瞄準鏡",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器",
+   "src": "A"
+  }
+ },
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

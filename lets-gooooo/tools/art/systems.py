@@ -152,7 +152,7 @@ def tubemount(n, rows, r, l, el, m='navy', yaw_spread=0, base=.3, train=0, h=.5)
         for j in range(rows):
             for k in range(n):
                 y = (k - (n - 1) / 2) * r * 2.25; a = (k - (n - 1) / 2) * yaw_spread
-                with at(0, y, j * r * 2.25, yaw=a, pitch=-el + j * 0): cyl((-l * .2, 0, 0), (l * .8, 0, 0), r, m, n=14); cyl((l * .8, 0, 0), (l * .81, 0, 0), r * .8, 'black', n=12)
+                with at(0, y, j * r * 2.25, yaw=a, pitch=el + j * 0): cyl((-l * .2, 0, 0), (l * .8, 0, 0), r, m, n=14); cyl((l * .8, 0, 0), (l * .81, 0, 0), r * .8, 'black', n=12)
         box(0, 0, -.05, l * .4, n * r * 2.3, .12, 'gun')
 @model('srboc', 1.8, az=-40, el=14)
 def srboc():
@@ -173,18 +173,18 @@ def mass():
         for k in range(8):
             for j in range(4):
                 e = 15 + j * 18
-                with at(0, 0, 0, yaw=-60 + k * 17, pitch=-e): cyl((.1, 0, 0), (.6, 0, 0), .065, 'navyd', n=12); cyl((.6, 0, 0), (.61, 0, 0), .055, 'black', n=10)
+                with at(0, 0, 0, yaw=-60 + k * 17, pitch=e): cyl((.1, 0, 0), (.6, 0, 0), .065, 'navyd', n=12); cyl((.6, 0, 0), (.61, 0, 0), .055, 'black', n=10)
 @model('kavach', 2.4, az=-40, el=14)
 def kavach():
     cyl((0, 0, 0), (0, 0, .5), .5, 'navy', n=24); [box(0, s * .55, .9, .5, .14, .9, 'navy') for s in S2]
-    with at(0, 0, 1.05, pitch=-35):
+    with at(0, 0, 1.05, pitch=35):
         for j in range(3):
             for k in range(4): cyl((-.5, (k - 1.5) * .22, (j - 1) * .22), (.8, (k - 1.5) * .22, (j - 1) * .22), .1, 'navyd', n=12)
 @model('nulka', 3.4, az=-40, el=12)
 def nulka():
     """Mk 53 launcher on deck, with one round hovering clear of the ship."""
     box(0, 0, -.05, 3.0, 2.2, .1, 'deck')
-    with at(-.8, 0, 0, pitch=-30): [box(0, (k - 1.5) * .34, .5, .32, .3, 1.2, 'navy') for k in range(4)]
+    with at(-.8, 0, 0, pitch=30): [box(0, (k - 1.5) * .34, .5, .32, .3, 1.2, 'navy') for k in range(4)]
     with at(1.0, .2, 1.6, pitch=-8):
         cyl((0, 0, -.6), (0, 0, .6), .085, 'white', n=14); cyl((0, 0, .6), (0, 0, .8), .085, 'cream', .02, n=14); cyl((0, 0, -.7), (0, 0, -.6), .06, 'gun', n=12)
         for k in range(4):
@@ -194,7 +194,7 @@ def nulka():
 def dagaie():
     """Trainable mount loaded with decoy 'suitcases'."""
     cyl((0, 0, 0), (0, 0, .5), .45, 'pale' if 'pale' in kit.MAT else 'navy', n=24); box(0, 0, .65, .8, 1.0, .3, 'navyd')
-    with at(0, 0, .85, pitch=-30):
+    with at(0, 0, .85, pitch=30):
         for j in range(2):
             for k in range(5): box(.05, (k - 2) * .36, .25 + j * .4, .7, .3, .34, 'navy'); box(.41, (k - 2) * .36, .25 + j * .4, .02, .24, .26, 'cream')
 @model('pk-10', 1.6, az=-40, el=14)
@@ -204,14 +204,14 @@ def pk10():
 @model('pk-16', 1.8, az=-40, el=14)
 def pk16():
     box(0, 0, -.05, 1.6, 1.6, .1, 'deck'); blk(-.5, .3, 1.2, 0, .4, 'sov' if 'sov' in kit.MAT else 'navy')
-    with at(-.1, 0, .55, pitch=-40):
+    with at(-.1, 0, .55, pitch=40):
         for j in range(2):
             for k in range(8): cyl((-.4, (k - 3.5) * .11, j * .11), (.6, (k - 3.5) * .11, j * .11), .045, 'navyd', n=10)
         box(.1, 0, .05, .12, .95, .3, 'navyd')
 @model('pk-2', 3, az=-40, el=14)
 def pk2():
     cyl((0, 0, 0), (0, 0, .5), .55, 'sov' if 'sov' in kit.MAT else 'navy', n=24); box(0, 0, .8, .9, .8, .6, 'navyd')
-    with at(0, 0, 1.0, pitch=-35): [cyl((-.6, y, 0), (1.5, y, 0), .1, 'navy', n=16) for y in (-.25, .25)]; [cyl((1.5, y, 0), (1.52, y, 0), .085, 'black', n=14) for y in (-.25, .25)]; box(.2, 0, -.15, 1.2, .3, .1, 'gun')
+    with at(0, 0, 1.0, pitch=35): [cyl((-.6, y, 0), (1.5, y, 0), .1, 'navy', n=16) for y in (-.25, .25)]; [cyl((1.5, y, 0), (1.52, y, 0), .085, 'black', n=14) for y in (-.25, .25)]; box(.2, 0, -.15, 1.2, .3, .1, 'gun')
 @model('nixie', 3.4, az=-46, el=16)
 def nixie():
     box(0, 0, -.05, 2.4, 1.8, .1, 'deck'); cyl((-.6, -.5, .55), (-.6, .5, .55), .5, 'navy', n=26); cyl((-.6, -.4, .55), (-.6, .4, .55), .42, 'black', n=24); box(-.6, 0, .25, .9, 1.2, .5, 'navyd')
@@ -299,8 +299,8 @@ def murmansk():
 @model('leer-3', 10, az=-44, el=14)
 def leer3():
     x0, x1 = ewtruck('green', 9.2, (3.0, -1.5, -2.9), body_l=5.0); cyl((x1 - .6, .8, 3.5), (x1 - .6, .8, 5.8), .06, 'steel', n=8); lp(x1 - .8, .8, 5.9, .5, 'steel', n=5)
-    with at(x0 + 1.2, 0, 3.6, pitch=-12): box(1.2, 0, 0, 3.0, .3, .1, 'steel'); [box(x, 0, -.4, .08, .08, .8, 'steel') for x in (-.2, 2.4)]
-    with at(x0 + 2.6, 0, 4.1, pitch=-12): body([(.45, .07, .07), (.2, .1, .1), (-.5, .06, .06)], 'dgrey', 14); wings((.05, -.15, .05, .06, .02), (.02, -.15, 1.55, .06, .015), 'dgrey'); fin((-.48, -.62, 0, .05, .015), (-.56, -.66, 0, .32, .01), 'dgrey'); cyl((.48, 0, 0), (.5, 0, 0), .02, 'gun'); box(.5, 0, 0, .01, .4, .03, 'black')
+    with at(x0 + 1.2, 0, 3.6, pitch=12): box(1.2, 0, 0, 3.0, .3, .1, 'steel'); [box(x, 0, -.4, .08, .08, .8, 'steel') for x in (-.2, 2.4)]
+    with at(x0 + 2.6, 0, 4.1, pitch=12): body([(.45, .07, .07), (.2, .1, .1), (-.5, .06, .06)], 'dgrey', 14); wings((.05, -.15, .05, .06, .02), (.02, -.15, 1.55, .06, .015), 'dgrey'); fin((-.48, -.62, 0, .05, .015), (-.56, -.66, 0, .32, .01), 'dgrey'); cyl((.48, 0, 0), (.5, 0, 0), .02, 'gun'); box(.5, 0, 0, .01, .4, .03, 'black')
 @model('spr-2', 8, az=-44, el=14)
 def spr2():
     G = 'green'; wheels8(G); box(-.8, 0, 2.3, 3.6, 2.3, .7, G); [cyl((x, y, 2.6), (x, y, 4.6), .05, 'steel', n=8) for x, y in ((-2.4, -.8), (-2.4, .8), (.6, -.8))]; [lp(x - .25, y, 4.7, .4, 'steel', n=5) for x, y in ((-2.4, -.8), (-2.4, .8), (.6, -.8))]; [box(2.8, s * .5, 1.95, .4, .4, .05, 'glass') for s in S2]
@@ -385,7 +385,7 @@ def uksk(): cells(8, .78, 9.0, 'sov' if 'sov' in kit.MAT else 'navy', open_=(2,)
 def abl():
     """Armoured box launcher raised for firing, four Tomahawk tubes inside."""
     box(0, 0, -.1, 7.0, 3.0, .2, 'deck'); box(-2.6, 0, .5, .6, 2.6, 1.0, 'navy'); [box(-2.6, s * 1.1, 1.4, .4, .3, 1.0, 'navyd') for s in S2]
-    with at(-2.6, 0, 1.6, pitch=-35):
+    with at(-2.6, 0, 1.6, pitch=35):
         box(3.1, 0, 0, 6.4, 2.4, 1.4, 'navy'); box(6.35, 0, 0, .1, 2.3, 1.3, 'navyd')
         for y in (-.85, -.28, .28, .85): cyl((6.4, y, 0), (6.42, y, 0), .27, 'black', n=16)
     tube([(.4, 0, .1), (.6, 0, 1.6)], .14, 'steel')
@@ -401,19 +401,19 @@ def trailer2(G, l=3.6, w=2.0, z=.8): box(0, 0, z, l, w, .2, 'army'); [tyre(-.4, 
 @model('miclic', 5.6, az=-42, el=16)
 def miclic():
     G = 'nato'; trailer2(G); box(-.2, 0, 1.25, 3.2, 1.8, .7, G); box(-.2, 0, 1.62, 3.0, 1.6, .04, 'cream')
-    with at(.8, 0, 1.4, pitch=-47): cyl((0, 0, 0), (1.5, 0, 0), .07, 'steel'); box(.75, 0, -.08, 1.6, .12, .06, 'steel'); cyl((1.55, 0, 0), (2.4, 0, 0), .065, 'olive' if 'olive' in kit.MAT else 'army', n=12); cyl((2.4, 0, 0), (2.6, 0, 0), .065, 'gun', .02, n=12)
+    with at(.8, 0, 1.4, pitch=47): cyl((0, 0, 0), (1.5, 0, 0), .07, 'steel'); box(.75, 0, -.08, 1.6, .12, .06, 'steel'); cyl((1.55, 0, 0), (2.4, 0, 0), .065, 'olive' if 'olive' in kit.MAT else 'army', n=12); cyl((2.4, 0, 0), (2.6, 0, 0), .065, 'gun', .02, n=12)
 @model('giant-viper', 5.6, az=-42, el=16)
 def giantviper():
     G = 'green'; trailer2(G); box(-.2, 0, 1.3, 3.4, 1.9, .8, G); box(-.2, 0, 1.72, 3.5, 2.0, .06, G)
-    with at(1.0, .6, 1.75, pitch=-40): cyl((0, 0, 0), (.9, 0, 0), .09, 'steel', n=12); box(.4, 0, -.12, .9, .25, .1, 'steel')
+    with at(1.0, .6, 1.75, pitch=40): cyl((0, 0, 0), (.9, 0, 0), .09, 'steel', n=12); box(.4, 0, -.12, .9, .25, .1, 'steel')
 @model('python-mb', 5.6, az=-42, el=16)
 def pythonmb():
     G = 'green'; trailer2(G, 3.8, 2.1); box(-.2, 0, 1.3, 3.5, 2.0, .8, G); [box(-.2 + k * .8, 0, 1.72, .1, 2.05, .06, 'army') for k in range(-2, 3)]
-    with at(1.1, -.5, 1.75, pitch=-45): cyl((0, 0, 0), (1.3, 0, 0), .1, 'steel', n=12); cyl((1.3, 0, 0), (1.9, 0, 0), .09, 'army', n=12); cyl((1.9, 0, 0), (2.05, 0, 0), .09, 'gun', .03, n=12)
+    with at(1.1, -.5, 1.75, pitch=45): cyl((0, 0, 0), (1.3, 0, 0), .1, 'steel', n=12); cyl((1.3, 0, 0), (1.9, 0, 0), .09, 'army', n=12); cyl((1.9, 0, 0), (2.05, 0, 0), .09, 'gun', .03, n=12)
 @model('ur-77', 7.6, az=-44, el=14)
 def ur77():
     G = 'green'; tracked(G, 7.3, 2.85, 1.65); box(-1.6, 0, 1.75, 3.0, 2.3, .2, G)
-    with at(-.2, 0, 1.95, pitch=-25): box(-1.4, 0, .25, 3.0, 1.5, .5, G); box(-1.4, 0, .52, 3.0, 1.5, .04, 'army'); cyl((.2, 0, .55), (1.0, 0, .55), .12, 'steel'); cyl((1.0, 0, .55), (1.4, 0, .55), .12, 'army', .05, n=12)
+    with at(-.2, 0, 1.95, pitch=25): box(-1.4, 0, .25, 3.0, 1.5, .5, G); box(-1.4, 0, .52, 3.0, 1.5, .04, 'army'); cyl((.2, 0, .55), (1.0, 0, .55), .12, 'steel'); cyl((1.0, 0, .55), (1.4, 0, .55), .12, 'army', .05, n=12)
 @model('bangalore', 3.2, az=-40, el=24)
 def bangalore():
     """Tube sections joined end to end, with spares and a nose sleeve."""

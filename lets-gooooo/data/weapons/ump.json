@@ -1,0 +1,247 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ump",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "smg",
+ "icon": "gun",
+ "name": {
+  "zh": "UMP 衝鋒槍",
+  "en": "Heckler & Koch UMP"
+ },
+ "year": 2000,
+ "maker": "黑克勒-科赫",
+ "countries": [
+  "AU",
+  "BR",
+  "CA",
+  "FR",
+  "GE",
+  "JO",
+  "LV",
+  "MY",
+  "MX",
+  "PY",
+  "PL",
+  "PT",
+  "RO",
+  "RS",
+  "SK",
+  "ZA",
+  "ES",
+  "US"
+ ],
+ "branches": {
+  "AU": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "LV": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "PY": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ],
+  "SK": [
+   "army"
+  ],
+  "ZA": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "HK 做來當 MP5 較輕、較便宜接班者的衝鋒槍，名字就是「通用衝鋒槍」。換槍管、槍機與彈匣就能在 9 mm、.40 S&W 與 .45 ACP 之間轉換，大量使用塑膠零件。",
+ "specs": {
+  "cartridge": {
+   "value": "9×19 mm（UMP9）；.40 S&W（UMP40）；.45 ACP（UMP45）",
+   "src": "A"
+  },
+  "action": {
+   "value": "直接反衝，閉膛待擊",
+   "src": "A"
+  },
+  "feed": {
+   "value": "30 發可拆彈匣（UMP9）；25 發（UMP45）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 700,
+   "text": "600–750 發/分（UMP9、UMP40）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 380,
+   "text": "380 m/s（9 mm）",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 100,
+   "text": "100 m（9 mm）；65 m（.45 ACP）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 200,
+   "text": "200 mm",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.69,
+   "text": "槍托伸出 690 mm；收合 450 mm",
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 2.3,
+   "text": "不含彈匣 2.3 kg（UMP9、UMP40）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "機械瞄具與皮卡汀尼導軌",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heckler & Koch UMP",
+    "法文維基百科：HK UMP",
+    "德文維基百科：HK UMP",
+    "日文維基百科：H&K UMP",
+    "俄文維基百科：HK UMP",
+    "中文維基百科：HK UMP衝鋒槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Heckler & Koch UMP",
+    "法文維基百科：HK UMP",
+    "德文維基百科：HK UMP",
+    "日文維基百科：H&K UMP",
+    "俄文維基百科：HK UMP",
+    "中文維基百科：HK UMP衝鋒槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "2.3",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "700",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "100",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "多國警察與軍隊的衝鋒槍；目前只剩 9 mm 型還在生產。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Heckler & Koch UMP",
+   "url": "https://en.wikipedia.org/wiki/Heckler_&_Koch_UMP"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：HK UMP",
+   "url": "https://fr.wikipedia.org/wiki/HK_UMP"
+  }
+ },
+ "aliases": [
+  "ump",
+  "ump9",
+  "ump45",
+  "ump40",
+  "universale maschinenpistole"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "9×19 mm 手槍彈",
+    "src": "A"
+   },
+   {
+    "name": ".45 ACP 手槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "機械瞄具",
+    "src": "A"
+   },
+   {
+    "name": "皮卡汀尼導軌光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "衝鋒槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

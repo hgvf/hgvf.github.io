@@ -1,0 +1,230 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m24-sws",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "sniper",
+ "icon": "gun",
+ "name": {
+  "zh": "M24 狙擊武器系統",
+  "en": "M24 Sniper Weapon System"
+ },
+ "year": 1988,
+ "maker": "Remington Arms（雷明頓）",
+ "countries": [
+  "DZ",
+  "BR",
+  "CO",
+  "SV",
+  "GE",
+  "HU",
+  "IQ",
+  "IL",
+  "JP",
+  "XK",
+  "LB",
+  "MX",
+  "PH",
+  "US"
+ ],
+ "branches": {
+  "DZ": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "CO": [
+   "army"
+  ],
+  "SV": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "JP": [
+   "army"
+  ],
+  "XK": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "雷明頓 700 獵槍的軍用版，1988 年成為美國陸軍的標準狙擊步槍。之所以叫「武器系統」，是因為它連同可拆式瞄準鏡與配件一起配發；機匣用長槍機，日後可以改裝成更大的槍彈。",
+ "specs": {
+  "cartridge": {
+   "value": "7.62×51 mm NATO（M24、M24A2）；.338 Lapua Magnum（M24A3）",
+   "src": "A"
+  },
+  "action": {
+   "value": "手動槍機（栓動式）",
+   "src": "A"
+  },
+  "feed": {
+   "value": "5 發內置彈倉（M24）；5 或 10 發可拆彈匣（M24A2、M24A3）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 20,
+   "text": "20 發/分",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 786,
+   "text": "2,580 ft/s（M118LR 狙擊彈）",
+   "note": "由 ft/s 換算",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 800,
+   "text": "800 m（7.62 mm）；1,500 m（.338 Lapua Magnum）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 610,
+   "text": "610 mm（M24A1、M24A2）；685.8 mm（M24A3）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.092,
+   "text": "1,092 mm（M24A1、M24A2）",
+   "src": "ja"
+  },
+  "weight_kg": {
+   "value": 5.4,
+   "text": "空槍不含瞄準鏡 5.4 kg；含瞄準鏡與背帶 7.3 kg",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "光學瞄準鏡",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M24 Sniper Weapon System",
+    "日文維基百科：M24 SWS",
+    "德文維基百科：M24 (Gewehr)",
+    "法文維基百科：M24 (fusil)",
+    "俄文維基百科：M24 (снайперская винтовка)",
+    "中文維基百科：M24狙擊手武器系統"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M24 Sniper Weapon System",
+    "日文維基百科：M24 SWS",
+    "德文維基百科：M24 (Gewehr)",
+    "法文維基百科：M24 (fusil)",
+    "俄文維基百科：M24 (снайперская винтовка)",
+    "中文維基百科：M24狙擊手武器系統"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "5.4",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "20",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "800",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "美國陸軍狙擊手的制式步槍，連同瞄準鏡與配件成套配發，在波斯灣戰爭、阿富汗與伊拉克作戰中使用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M24 Sniper Weapon System",
+   "url": "https://en.wikipedia.org/wiki/M24_Sniper_Weapon_System"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：M24 SWS",
+   "url": "https://ja.wikipedia.org/wiki/M24_SWS"
+  }
+ },
+ "aliases": [
+  "m24",
+  "m24 sws",
+  "m24a2",
+  "m24a3",
+  "remington 700"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "7.62×51 mm NATO 步槍彈",
+    "note": "M118LR 狙擊彈",
+    "src": "A"
+   },
+   {
+    "name": ".338 Lapua Magnum",
+    "note": "M24A3",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "光學瞄準鏡",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "步槍，手持或用兩腳架射擊",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

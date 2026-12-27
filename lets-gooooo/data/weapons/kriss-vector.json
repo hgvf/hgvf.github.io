@@ -1,0 +1,201 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kriss-vector",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "smg",
+ "icon": "gun",
+ "name": {
+  "zh": "Vector 衝鋒槍",
+  "en": "KRISS Vector"
+ },
+ "year": 2010,
+ "maker": "KRISS USA",
+ "countries": [
+  "BD",
+  "PA",
+  "TH"
+ ],
+ "branches": {
+  "BD": [
+   "army"
+  ],
+  "PA": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ]
+ },
+ "summary": "美國 KRISS 公司的衝鋒槍，2006 年設計、2009 年開始少量生產。槍機向下斜滑的特殊延遲反衝機構，加上槍管與手的位置排成一直線，可以減輕後座與槍口上揚。",
+ "specs": {
+  "cartridge": {
+   "value": ".45 ACP、9×19 mm 等多種手槍彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "槍機偏軸移動的延遲反衝，閉膛待擊",
+   "src": "A"
+  },
+  "feed": {
+   "value": "可拆彈匣，可用加長的 Glock 彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1200,
+   "text": "1,200 發/分",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 50,
+   "text": "55 yd（50 m）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 140,
+   "text": "5.5 in",
+   "note": "由英寸換算",
+   "src": "fr"
+  },
+  "length_m": {
+   "value": 0.617,
+   "text": "24.3 in",
+   "note": "由英寸換算",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 2.7,
+   "text": "6 lb",
+   "note": "由磅換算",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "翻轉式機械瞄具與 MIL-STD-1913 導軌",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KRISS Vector",
+    "法文維基百科：KRISS Vector",
+    "德文維基百科：KRISS Vector",
+    "日文維基百科：クリス ヴェクター",
+    "俄文維基百科：KRISS Vector",
+    "中文維基百科：KRISS Vector衝鋒槍"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KRISS Vector",
+    "法文維基百科：KRISS Vector",
+    "德文維基百科：KRISS Vector",
+    "日文維基百科：クリス ヴェクター",
+    "俄文維基百科：KRISS Vector",
+    "中文維基百科：KRISS Vector衝鋒槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KRISS Vector",
+    "法文維基百科：KRISS Vector",
+    "德文維基百科：KRISS Vector",
+    "日文維基百科：クリス ヴェクター",
+    "俄文維基百科：KRISS Vector",
+    "中文維基百科：KRISS Vector衝鋒槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "2.7",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "1,200",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "50",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "少數國家的特種部隊與警察使用；也有民用半自動版。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：KRISS Vector",
+   "url": "https://en.wikipedia.org/wiki/KRISS_Vector"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：KRISS Vector",
+   "url": "https://fr.wikipedia.org/wiki/KRISS_Vector"
+  }
+ },
+ "aliases": [
+  "vector",
+  "kriss vector",
+  "kriss super v"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": ".45 ACP 手槍彈",
+    "src": "A"
+   },
+   {
+    "name": "9×19 mm 手槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "機械瞄具",
+    "src": "A"
+   },
+   {
+    "name": "光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "衝鋒槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器",
+   "src": "A"
+  }
+ },
+ "signature": [
+  {
+   "name": "斜向滑動的槍機",
+   "text": "槍機往下斜著滑動，把後座力的方向轉到下方，抑制連發時的槍口上揚。",
+   "src": "A"
+  }
+ ],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

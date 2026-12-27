@@ -1,0 +1,399 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m203",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "grenade",
+ "icon": "gun",
+ "name": {
+  "zh": "M203 榴彈發射器",
+  "en": "M203 grenade launcher"
+ },
+ "year": 1969,
+ "maker": "AAI 設計；柯特、Diemaco 等生產",
+ "countries": [
+  "AR",
+  "AU",
+  "AT",
+  "BD",
+  "BO",
+  "BR",
+  "BN",
+  "CM",
+  "CA",
+  "CL",
+  "CY",
+  "CZ",
+  "DK",
+  "DO",
+  "EC",
+  "EG",
+  "SV",
+  "EE",
+  "FR",
+  "GA",
+  "GR",
+  "GT",
+  "HN",
+  "IN",
+  "ID",
+  "IQ",
+  "IE",
+  "IL",
+  "IT",
+  "JP",
+  "JO",
+  "KW",
+  "LB",
+  "MY",
+  "MX",
+  "MM",
+  "NL",
+  "NZ",
+  "OM",
+  "PK",
+  "PA",
+  "PH",
+  "PL",
+  "QA",
+  "RO",
+  "SA",
+  "SG",
+  "KR",
+  "LK",
+  "SE",
+  "TH",
+  "TR",
+  "UA",
+  "AE",
+  "GB",
+  "US",
+  "VN"
+ ],
+ "branches": {
+  "AR": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "AT": [
+   "army"
+  ],
+  "BD": [
+   "army"
+  ],
+  "BO": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "BN": [
+   "army"
+  ],
+  "CM": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "CY": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ],
+  "DO": [
+   "army"
+  ],
+  "EC": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SV": [
+   "army"
+  ],
+  "EE": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "GA": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "GT": [
+   "army"
+  ],
+  "HN": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "IE": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "IT": [
+   "army"
+  ],
+  "JP": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "KW": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "MM": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "NZ": [
+   "army"
+  ],
+  "OM": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "PA": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "QA": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "SG": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "LK": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ]
+ },
+ "summary": "掛在 M16 或 M4 步槍護木下的單發 40 mm 榴彈發射器，用和 M79 相同的榴彈。步兵不必再為了打榴彈而改拿另一把武器。",
+ "specs": {
+  "cartridge": {
+   "value": "40×46 mm 榴彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "單發，槍管前滑裝填",
+   "src": "A"
+  },
+  "feed": {
+   "value": "單發手動裝填",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 6,
+   "text": "瞄準射擊 5–7 發/分；區域壓制 15–17 發/分",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 76,
+   "text": "250 ft/s（76 m/s）",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 350,
+   "text": "350 m（班組大小的區域目標）；150 m（點目標）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 305,
+   "text": "12 in（305 mm，M203、M203A2）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.38,
+   "text": "15 in（380 mm）",
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 1.36,
+   "text": "未裝彈 1.36 kg",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "1,082 美元",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "步槍上的象限或立框瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M203 grenade launcher",
+    "德文維基百科：M203 (Granatwerfer)",
+    "法文維基百科：M203 (lance-grenades)",
+    "日文維基百科：M203 グレネードランチャー",
+    "俄文維基百科：M203",
+    "中文維基百科：M203榴彈發射器"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "1.36",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "6",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "350",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "美軍與五十多國步兵班的掛載式榴彈發射器，從越戰後期一直用到今天。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M203 grenade launcher",
+   "url": "https://en.wikipedia.org/wiki/M203_grenade_launcher"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M203 (Granatwerfer)",
+   "url": "https://de.wikipedia.org/wiki/M203_(Granatwerfer)"
+  }
+ },
+ "aliases": [
+  "m203",
+  "m203a1",
+  "m203a2"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×46 mm 低速榴彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "象限瞄具",
+    "src": "A"
+   },
+   {
+    "name": "立框瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "步槍護木下方",
+    "note": "M16、M4、C7",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "m16",
+    "src": "A"
+   },
+   {
+    "id": "m4-carbine",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

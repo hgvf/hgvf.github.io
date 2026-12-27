@@ -1,0 +1,197 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk47",
+ "status": "verified",
+ "revision": "2026-12-27T16:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "grenade",
+ "icon": "gun",
+ "name": {
+  "zh": "Mk 47「打擊者」榴彈發射器",
+  "en": "Mk 47 Striker"
+ },
+ "year": 2006,
+ "maker": "通用動力",
+ "countries": [
+  "AU",
+  "IL",
+  "US"
+ ],
+ "branches": {
+  "AU": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "美國海軍克蘭中心設計的 40 mm 自動榴彈發射器，整合電腦火控，可以打能設定距離的 Mk 285 空爆智慧榴彈，越過掩體在目標上方爆炸。",
+ "specs": {
+  "cartridge": {
+   "value": "40×53 mm 高速榴彈",
+   "src": "A"
+  },
+  "action": {
+   "value": "槍管短後座",
+   "src": "A"
+  },
+  "feed": {
+   "value": "彈鏈",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 1700,
+   "text": "1,700 m",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 610,
+   "text": "24.02 in",
+   "note": "由英寸換算",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.94,
+   "text": "37 in",
+   "note": "由英寸換算",
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 18,
+   "text": "槍身 39.6 lb",
+   "note": "由磅換算",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "src": "A"
+  },
+  "sights": {
+   "value": "AN/PAS-13 重型熱像武器瞄準器與電腦火控",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mk 47 Striker",
+    "德文維基百科：Mk 47 Striker",
+    "法文維基百科：Mk 47 Striker",
+    "韓文維基百科：Mk 47 스트라이커",
+    "俄文維基百科：Mk 47 Striker",
+    "中文維基百科：Mk 47自動榴彈發射器"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mk 47 Striker",
+    "德文維基百科：Mk 47 Striker",
+    "法文維基百科：Mk 47 Striker",
+    "韓文維基百科：Mk 47 스트라이커",
+    "俄文維基百科：Mk 47 Striker",
+    "中文維基百科：Mk 47自動榴彈發射器"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mk 47 Striker",
+    "德文維基百科：Mk 47 Striker",
+    "法文維基百科：Mk 47 Striker",
+    "韓文維基百科：Mk 47 스트라이커",
+    "俄文維基百科：Mk 47 Striker",
+    "中文維基百科：Mk 47自動榴彈發射器"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mk 47 Striker",
+    "德文維基百科：Mk 47 Striker",
+    "法文維基百科：Mk 47 Striker",
+    "韓文維基百科：Mk 47 스트라이커",
+    "俄文維基百科：Mk 47 Striker",
+    "中文維基百科：Mk 47自動榴彈發射器"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "18",
+   "公斤",
+   "A"
+  ],
+  [
+   "有效射程",
+   "1,700",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "美軍特種作戰司令部等單位使用，也外銷澳洲與以色列。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mk 47 Striker",
+   "url": "https://en.wikipedia.org/wiki/Mk_47_Striker"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Mk 47 Striker",
+   "url": "https://de.wikipedia.org/wiki/Mk_47_Striker"
+  }
+ },
+ "aliases": [
+  "mk 47",
+  "striker 40",
+  "mk47"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×53 mm 高速榴彈",
+    "src": "A"
+   },
+   {
+    "name": "Mk 285 可程式空爆榴彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "AN/PAS-13 熱像瞄準器",
+    "note": "整合雷射測距與彈道計算",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "三腳架",
+    "src": "A"
+   },
+   {
+    "name": "車載槍架",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "none": "步兵班組武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}
