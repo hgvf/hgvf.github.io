@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "harpoon",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ssm",
  "role": "subsonic",
@@ -32,6 +32,64 @@
   "DK",
   "AE"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air"
+  ],
+  "JP": [
+   "navy"
+  ],
+  "KR": [
+   "navy",
+   "air"
+  ],
+  "TW": [
+   "navy",
+   "air"
+  ],
+  "IN": [
+   "navy",
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "AU": [
+   "navy",
+   "air"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "MX": [
+   "navy"
+  ],
+  "QA": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "DK": [
+   "navy"
+  ],
+  "AE": [
+   "navy"
+  ]
+ },
  "hotspot": "harp",
  "summary": "美國的主力反艦飛彈，艦、潛艦、飛機和岸基都能發射，超過 7,000 枚，外銷很廣。",
  "specs": {
@@ -82,11 +140,9 @@
    "src": "WH"
   },
   "flight_altitude_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Harpoon",
-    "中文維基百科：魚叉反艦飛彈"
-   ]
+   "value": 2,
+   "text": "2–5",
+   "src": "WDE"
   },
   "launch_platforms": {
    "value": "水面艦、潛艦、飛機、岸基",
@@ -409,6 +465,11 @@
    "type": "維基",
    "title": "Wikipedia：Operation Morvarid",
    "url": "https://en.wikipedia.org/wiki/Operation_Morvarid"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Harpoon (Seezielflugkörper)",
+   "url": "https://de.wikipedia.org/wiki/Harpoon_(Seezielflugkörper)"
   }
  },
  "equip": {

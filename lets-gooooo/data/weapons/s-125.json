@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-125",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "mrad",
@@ -25,6 +25,38 @@
   "CU",
   "AO"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "RS": [
+   "air"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "IQ": [
+   "ad"
+  ],
+  "SY": [
+   "ad"
+  ],
+  "VN": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "CU": [
+   "air"
+  ],
+  "AO": [
+   "air"
+  ]
+ },
  "summary": "1960 年代的蘇聯中低空防空飛彈，專門補 S-75 打不到的低空。1999 年南斯拉夫一個老舊 S-125 營打下 F-117，成了它最有名的一戰。",
  "specs": {
   "compat_missiles": {
@@ -79,7 +111,9 @@
    "searched": [
     "Wikipedia：S-125 Neva/Pechora",
     "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：S-125 (ミサイル)",
+    "Wikipedia（俄文）：С-125"
    ]
   },
   "c2": {
@@ -87,36 +121,26 @@
    "src": "A"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-125 Neva/Pechora",
-    "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": "印度的 S-125 已接入 IACCS 防空指管網",
+   "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-125 Neva/Pechora",
-    "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": "現代化改良型加裝敵我識別與資料鏈",
+   "src": "A"
   },
   "reaction_time_s": {
    "value": null,
    "searched": [
     "Wikipedia：S-125 Neva/Pechora",
     "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：S-125 (ミサイル)",
+    "Wikipedia（俄文）：С-125"
    ]
   },
   "emplace_min": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-125 Neva/Pechora",
-    "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
-   ]
+   "value": 25,
+   "src": "A"
   },
   "mobility": {
    "value": "半機動，重新部署要數小時以上；波蘭、古巴等國改裝成車載",
@@ -127,7 +151,9 @@
    "searched": [
     "Wikipedia：S-125 Neva/Pechora",
     "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：S-125 (ミサイル)",
+    "Wikipedia（俄文）：С-125"
    ]
   },
   "built_count": {
@@ -135,7 +161,9 @@
    "searched": [
     "Wikipedia：S-125 Neva/Pechora",
     "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：S-125 (ミサイル)",
+    "Wikipedia（俄文）：С-125"
    ]
   },
   "unit_cost": {
@@ -143,7 +171,9 @@
    "searched": [
     "Wikipedia：S-125 Neva/Pechora",
     "德文維基百科：S-125 Newa",
-    "Wikipedia：1999 F-117A shootdown"
+    "Wikipedia：1999 F-117A shootdown",
+    "Wikipedia（日文）：S-125 (ミサイル)",
+    "Wikipedia（俄文）：С-125"
    ]
   }
  },

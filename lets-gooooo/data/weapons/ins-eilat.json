@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "ins-eilat",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -17,6 +17,14 @@
   "IL",
   "GB"
  ],
+ "branches": {
+  "IL": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "二戰英國 Z 級驅逐艦，1955 年賣給以色列。1967 年 10 月 21 日在塞得港外被 4 枚冥河飛彈擊沉，是史上第一艘毀於反艦飛彈的軍艦。",
  "single": true,
  "specs": {
@@ -47,17 +55,18 @@
    "src": "B"
   },
   "range_nm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
+   "value": 4675,
+   "note": "20 節",
+   "src": "WRU"
   },
   "endurance_days": {
    "value": null,
    "searched": [
     "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
+    "希伯來文維基百科：אח\"י אילת (ק-40)",
+    "Wikipedia（俄文）：Эйлат (эсминец)",
+    "Wikipedia（中文）：埃拉特号驱逐舰",
+    "Wikipedia（日文）：ゼラス (駆逐艦)"
    ]
   },
   "crew": {
@@ -66,11 +75,8 @@
    "note": "1967 年最後一次出航的人數"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "帕森斯齒輪蒸汽渦輪 ×2，雙軸",
@@ -80,79 +86,45 @@
    "value": 40000,
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
-  },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
-  },
   "sonar_suite": {
    "value": null,
    "searched": [
     "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
+    "希伯來文維基百科：אח\"י אילת (ק-40)",
+    "Wikipedia（俄文）：Эйлат (эсминец)",
+    "Wikipedia（中文）：埃拉特号驱逐舰",
+    "Wikipedia（日文）：ゼラス (駆逐艦)"
    ]
   },
   "ew_suite": {
    "value": null,
    "searched": [
     "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
+    "希伯來文維基百科：אח\"י אילת (ק-40)",
+    "Wikipedia（俄文）：Эйлат (эсминец)",
+    "Wikipedia（中文）：埃拉特号驱逐舰",
+    "Wikipedia（日文）：ゼラス (駆逐艦)"
    ]
   },
   "armament": {
    "value": "4.5 吋砲 ×4、40 mm 波佛斯 ×4–6、20 mm 機砲 ×2、21 吋魚雷管 ×8",
    "src": "A"
   },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
-  },
   "unit_cost": {
    "value": null,
    "searched": [
     "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
+    "希伯來文維基百科：אח\"י אילת (ק-40)",
+    "Wikipedia（俄文）：Эйлат (эсминец)",
+    "Wikipedia（中文）：埃拉特号驱逐舰",
+    "Wikipedia（日文）：ゼラス (駆逐艦)"
    ]
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   },
   "namesake": {
    "value": "以色列南端港市艾拉特",
@@ -187,11 +159,8 @@
    "src": "A"
   },
   "fleet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：HMS Zealous (R39)",
-    "希伯來文維基百科：אח\"י אילת (ק-40)"
-   ]
+   "value": "英國時期屬第 10 緊急支隊",
+   "src": "A"
   },
   "fate": {
    "value": "1967-10-21 在塞得港東方外海遭埃及飛彈艇擊沉，47 人陣亡",
@@ -276,6 +245,11 @@
    "type": "維基",
    "title": "Wikipedia：W and Z-class destroyer",
    "url": "https://en.wikipedia.org/wiki/W_and_Z-class_destroyer"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Эйлат (эсминец)",
+   "url": "https://ru.wikipedia.org/wiki/Эйлат_(эсминец)"
   }
  },
  "equip": {

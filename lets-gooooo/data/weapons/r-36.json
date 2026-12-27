@@ -1,0 +1,245 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-36",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-36 洲際彈道飛彈（SS-9）",
+  "en": "R-36 (SS-9 Scarp)"
+ },
+ "year": 1966,
+ "maker": "南方設計局（南方機械製造廠）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ]
+ },
+ "summary": "蘇聯第一代重型洲際飛彈，可帶一顆 800 萬到 2,000 萬噸級彈頭；另有先繞上軌道、從意外方向進攻的軌道轟炸型。後來演變成代號「撒旦」的 R-36M。",
+ "specs": {
+  "range": {
+   "value": 15200,
+   "text": "10,200（重型彈頭）–15,200（輕型彈頭）",
+   "src": "R"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36 (missile)",
+    "俄文維基百科：Р-36",
+    "中文維基百科：R-36洲际弹道导弹",
+    "日文維基百科：R-36 (ミサイル)",
+    "德文維基百科：R-36",
+    "法文維基百科：R-36"
+   ]
+  },
+  "weight_kg": {
+   "value": 183900,
+   "text": "183,900（單顆重型彈頭）",
+   "src": "R"
+  },
+  "length_m": {
+   "value": 32.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 300,
+   "src": "R"
+  },
+  "warhead_kg": {
+   "value": 5825,
+   "text": "3,950–5,825",
+   "note": "投擲重量",
+   "src": "R"
+  },
+  "accuracy_cep_m": {
+   "value": 1300,
+   "src": "R"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36 (missile)",
+    "俄文維基百科：Р-36",
+    "中文維基百科：R-36洲际弹道导弹",
+    "日文維基百科：R-36 (ミサイル)",
+    "德文維基百科：R-36",
+    "法文維基百科：R-36"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36 (missile)",
+    "俄文維基百科：Р-36",
+    "中文維基百科：R-36洲际弹道导弹",
+    "日文維基百科：R-36 (ミサイル)",
+    "德文維基百科：R-36",
+    "法文維基百科：R-36"
+   ]
+  },
+  "basing": {
+   "value": "發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 5,
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1，8K67P 型為 3",
+   "src": "R"
+  },
+  "stages": {
+   "value": "2 節液體燃料（偏二甲肼／四氧化二氮）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "從容器彈出假目標，在彈頭旁製造假訊號",
+   "src": "R"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36 (missile)",
+    "俄文維基百科：Р-36",
+    "中文維基百科：R-36洲际弹道导弹",
+    "日文維基百科：R-36 (ミサイル)",
+    "德文維基百科：R-36",
+    "法文維基百科：R-36"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "15,200",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭當量",
+   "20",
+   "百萬噸",
+   "A"
+  ],
+  [
+   "發射準備",
+   "5",
+   "分鐘",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "8K67",
+   "year": 1966,
+   "note": "單彈頭",
+   "src": "A"
+  },
+  {
+   "name": "8K69（R-36orb）",
+   "year": 1968,
+   "note": "部分軌道轟炸系統",
+   "src": "A"
+  },
+  {
+   "name": "8K67P",
+   "year": 1970,
+   "note": "三顆彈頭",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "由指揮所遠端發射，準備到升空約 5 分鐘。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-36 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-36_(missile)"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-36",
+   "url": "https://ru.wikipedia.org/wiki/Р-36"
+  }
+ },
+ "aliases": [
+  "ss-9",
+  "scarp",
+  "8k67",
+  "8k69"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "自主式慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "RD-251",
+    "note": "第一節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "8–20 百萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-36 (missile)",
+    "俄文維基百科：Р-36",
+    "中文維基百科：R-36洲际弹道导弹",
+    "日文維基百科：R-36 (ミサイル)",
+    "德文維基百科：R-36",
+    "法文維基百科：R-36"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "單井分散的發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用；後來改裝成旋風號衛星火箭。",
+ "units": [
+  {
+   "name": "Uzhur-4 missile regiment",
+   "zh": "烏茹爾-4 飛彈團",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "克拉斯諾亞爾斯克邊疆區",
+   "status": "retired",
+   "note": "1966 年 11 月 5 日首批值班，1978 年退役",
+   "src": "R"
+  }
+ ],
+ "units_asof": "2026-12"
+}

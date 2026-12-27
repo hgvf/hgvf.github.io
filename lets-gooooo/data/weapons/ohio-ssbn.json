@@ -1,0 +1,444 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ohio-ssbn",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssbn",
+ "icon": "ship",
+ "name": {
+  "zh": "俄亥俄級彈道飛彈潛艦",
+  "en": "Ohio class (SSBN)"
+ },
+ "year": 1981,
+ "maker": "通用動力電船",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "美國海軍現役唯一的彈道飛彈潛艦，14 艘輪流出海，每艘最多帶 20 枚三叉戟二型。另外 4 艘改裝成巡弋飛彈潛艦，見「俄亥俄級巡弋飛彈潛艦」。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 16764,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 18750,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 170.7,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 12.8,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 12,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 20,
+   "text": "官方 20；據報 25",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 244,
+   "text": "240 以上（800 呎以上）",
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 70,
+   "text": "70–90",
+   "note": "單次嚇阻巡邏",
+   "src": "A"
+  },
+  "crew": {
+   "value": 155,
+   "text": "155（軍官 15、士兵 140）",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "1 座 S8G 壓水式反應爐，推動 2 具齒輪渦輪機",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "據報以 20 節以上航行仍與前一代潛艦低速時一樣安靜",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 18,
+   "text": "18（其中 14 艘維持彈道飛彈型）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 20 億美元（1990 年代末）",
+   "src": "A"
+  },
+  "launchers": {
+   "value": "垂直發射筒 24 管，依新 START 條約只用 20 管",
+   "src": "A"
+  },
+  "integration": {
+   "value": "AN/BQQ-10 改用開放架構，把多組聲納合成一套，並能與他艦共享高解析海底地圖",
+   "src": "ru"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Ohio-class submarine",
+    "俄文維基百科：Подводные лодки типа «Огайо»",
+    "中文維基百科：俄亥俄级核潜艇",
+    "日文維基百科：オハイオ級原子力潜水艦",
+    "德文維基百科：Ohio-Klasse",
+    "法文維基百科：Classe Ohio"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "三叉戟",
+   "20",
+   "枚",
+   "A"
+  ],
+  [
+   "潛航排水量",
+   "18,750",
+   "噸",
+   "A"
+  ],
+  [
+   "現役",
+   "14",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "每艘有藍、金兩組乘員輪流出海，船在海上的時間可以拉長。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Ohio-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Ohio-class_submarine"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки типа «Огайо»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_типа_«Огайо»"
+  }
+ },
+ "aliases": [
+  "ohio",
+  "ssbn-726",
+  "俄亥俄",
+  "三叉戟潛艦"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "S8G 壓水式反應爐 ×1、齒輪渦輪 ×2",
+    "note": "35,000 shp，單軸",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "BPS-15J",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "BQQ-6 艦艏被動陣列",
+    "note": "含 BQS-13 射控陣列",
+    "src": "A"
+   },
+   {
+    "name": "BQR-19 導航聲納",
+    "src": "A"
+   },
+   {
+    "name": "TB-16 或 BQR-23 拖曳陣列",
+    "src": "A"
+   },
+   {
+    "name": "BQR-25 共形陣列",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "id": "mk48",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "trident-d5",
+    "note": "最多 20 枚",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "AN/WLR-8(V)5 雷達預警",
+    "note": "0.5–18 GHz",
+    "src": "ru"
+   },
+   {
+    "name": "AN/WLR-10 聲納截收",
+    "src": "ru"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 2 聲納干擾發射器 ×8",
+    "src": "ru"
+   },
+   {
+    "name": "AN/WLY-1 魚雷預警與反制",
+    "src": "ru"
+   },
+   {
+    "name": "Mk 70 MOSS 潛艦模擬誘餌",
+    "note": "已收回岸上封存",
+    "src": "ru"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Mk 98 飛彈射控系統",
+    "src": "A"
+   },
+   {
+    "name": "Mk 118 魚雷射控系統",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  }
+ },
+ "variants_note": "前 4 艘在 2000 年代改成巡弋飛彈潛艦。",
+ "combat_note": "沒有實戰發射過核飛彈。",
+ "ships": [
+  {
+   "name": "USS Henry M. Jackson",
+   "zh": "亨利·傑克森號",
+   "pennant": "SSBN-730",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1981-11-19",
+   "launched": "1983-10-15",
+   "commissioned": "1984-10-06",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Alabama",
+   "zh": "阿拉巴馬號",
+   "pennant": "SSBN-731",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1981-08-27",
+   "launched": "1984-05-19",
+   "commissioned": "1985-05-25",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Alaska",
+   "zh": "阿拉斯加號",
+   "pennant": "SSBN-732",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1983-03-09",
+   "launched": "1985-01-12",
+   "commissioned": "1986-01-25",
+   "status": "active",
+   "homeport": "國王灣基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Nevada",
+   "zh": "內華達號",
+   "pennant": "SSBN-733",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1983-08-08",
+   "launched": "1985-09-14",
+   "commissioned": "1986-08-16",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Tennessee",
+   "zh": "田納西號",
+   "pennant": "SSBN-734",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1984-06-09",
+   "launched": "1986-12-13",
+   "commissioned": "1988-12-17",
+   "status": "active",
+   "homeport": "國王灣基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Pennsylvania",
+   "zh": "賓夕法尼亞號",
+   "pennant": "SSBN-735",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1984-01-10",
+   "launched": "1988-04-23",
+   "commissioned": "1989-09-09",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS West Virginia",
+   "zh": "西維吉尼亞號",
+   "pennant": "SSBN-736",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1987-12-18",
+   "launched": "1989-10-14",
+   "commissioned": "1990-10-20",
+   "status": "active",
+   "homeport": "國王灣基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Kentucky",
+   "zh": "肯塔基號",
+   "pennant": "SSBN-737",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1987-12-18",
+   "launched": "1990-08-11",
+   "commissioned": "1991-07-13",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Maryland",
+   "zh": "馬里蘭號",
+   "pennant": "SSBN-738",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1986-04-22",
+   "launched": "1991-08-10",
+   "commissioned": "1992-06-13",
+   "status": "active",
+   "homeport": "國王灣基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Nebraska",
+   "zh": "內布拉斯加號",
+   "pennant": "SSBN-739",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1987-07-06",
+   "launched": "1992-08-15",
+   "commissioned": "1993-07-10",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Rhode Island",
+   "zh": "羅德島號",
+   "pennant": "SSBN-740",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1988-09-15",
+   "launched": "1993-07-17",
+   "commissioned": "1994-07-09",
+   "status": "active",
+   "homeport": "國王灣基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Maine",
+   "zh": "緬因號",
+   "pennant": "SSBN-741",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1990-07-03",
+   "launched": "1994-07-16",
+   "commissioned": "1995-07-29",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Wyoming",
+   "zh": "懷俄明號",
+   "pennant": "SSBN-742",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1991-08-08",
+   "launched": "1995-07-15",
+   "commissioned": "1996-07-13",
+   "status": "active",
+   "homeport": "國王灣基地",
+   "src": "A"
+  },
+  {
+   "name": "USS Louisiana",
+   "zh": "路易斯安那號",
+   "pennant": "SSBN-743",
+   "country": "US",
+   "builder": "通用動力電船",
+   "laid_down": "1992-10-23",
+   "launched": "1996-07-27",
+   "commissioned": "1997-09-06",
+   "status": "active",
+   "homeport": "基沙普海軍基地",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

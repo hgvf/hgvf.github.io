@@ -1,0 +1,213 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "malafon",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "馬拉豐反潛飛彈",
+  "en": "Malafon"
+ },
+ "year": 1966,
+ "maker": "拉泰科埃爾",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "法國的反潛滑翔機：兩具助推火箭四秒內把它推到時速 830 公里後脫落，之後無動力滑翔，由母艦無線電操控，到了目標上空再把 533 mm 魚雷丟進海裡，繞圈搜索。",
+ "signature": [
+  {
+   "name": "滑翔機投放魚雷",
+   "text": "用火箭助推後改成無動力滑翔，保持約 100 公尺高，由軍艦遙控轉向，到位再放下魚雷。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 13,
+   "text": "有效 13",
+   "src": "de"
+  },
+  "speed_kn": {
+   "na": "空中滑翔，時速約 808 公里"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Malafon",
+    "德文維基百科：Malafon",
+    "法文維基百科：Malafon",
+    "義大利文維基百科：Malafon",
+    "日文維基百科：マラフォン (ミサイル)"
+   ]
+  },
+  "weight_kg": {
+   "value": 1330,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.85,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 65,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "酬載是 L4 魚雷"
+  },
+  "warhead_type": {
+   "value": "533 mm L4 聲納歸向魚雷",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無線電指令導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩具固體助推火箭，之後無動力滑翔",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "絮弗倫級、圖爾維爾級等法國軍艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Malafon",
+    "德文維基百科：Malafon",
+    "法文維基百科：Malafon",
+    "義大利文維基百科：Malafon",
+    "日文維基百科：マラフォン (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Malafon",
+    "德文維基百科：Malafon",
+    "法文維基百科：Malafon",
+    "義大利文維基百科：Malafon",
+    "日文維基百科：マラフォン (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13",
+   "km",
+   "de"
+  ],
+  [
+   "速度",
+   "808",
+   "km/h",
+   "A"
+  ],
+  [
+   "全重",
+   "1,330",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "配合拖曳聲納，在遠距離攻擊潛艦；1997 年退役。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Malafon",
+   "url": "https://en.wikipedia.org/wiki/Malafon"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Malafon",
+   "url": "https://de.wikipedia.org/wiki/Malafon"
+  }
+ },
+ "aliases": [
+  "malafon",
+  "馬拉方",
+  "latecoere malafon"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "由放出的魚雷負責歸向",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "兩具固體助推火箭",
+    "note": "四秒後脫落",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "L4 533 mm 魚雷",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Malafon",
+    "德文維基百科：Malafon",
+    "法文維基百科：Malafon",
+    "義大利文維基百科：Malafon",
+    "日文維基百科：マラフォン (ミサイル)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "可轉動的單軌發射架",
+    "note": "仰角固定 15 度",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "suffren-class-frigate",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦上聲納與無線電指令",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "飛行",
+   "method": "無線電指令",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "L4 魚雷入水後自行歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

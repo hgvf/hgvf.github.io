@@ -1,0 +1,229 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "noor",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "努爾",
+  "en": "Noor"
+ },
+ "year": null,
+ "maker": "伊朗航空工業組織",
+ "countries": [
+  "IR",
+  "SY"
+ ],
+ "branches": {
+  "IR": [
+   "navy",
+   "irgc"
+  ],
+  "SY": [
+   "navy"
+  ]
+ },
+ "summary": "伊朗仿製中國 C-802 的反艦飛彈，各型射程 30 到 220 公里，岸防車、快艇、護衛艦都能發射。2020 年演習時誤擊自家的科納拉克號，19 人死亡。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "30–220（依型號）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.4,
+   "text": "0.9（巡航）；1.4（末段）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 160,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120",
+   "km",
+   "de"
+  ],
+  [
+   "速度",
+   "1.4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "160",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "藏在岸邊的發射車隊配合快艇，封鎖荷莫茲海峽。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2020-05-10",
+   "conflict": "阿曼灣演習誤擊",
+   "who": "伊朗海軍賈馬蘭號",
+   "result": "誤中自家支援艦科納拉克號，19 人死亡",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Noor (missile)",
+   "url": "https://en.wikipedia.org/wiki/Noor_(missile)"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Noor (Seezielflugkörper)",
+   "url": "https://de.wikipedia.org/wiki/Noor_(Seezielflugkörper)"
+  }
+ },
+ "aliases": [
+  "noor missile",
+  "努爾飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "160 公斤",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "moudge-class",
+    "src": "A"
+   },
+   {
+    "id": "alvand-class",
+    "src": "A"
+   },
+   {
+    "id": "kaman-class",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Noor (missile)",
+    "德文維基百科：Noor (Seezielflugkörper)",
+    "法文維基百科：Noor (missile)",
+    "俄文維基百科：Нур (ПКР)"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2000 年代初量產",
+  "src": "A"
+ },
+ "variants_note": "增程型後來另命名為卡德爾與加迪爾。"
+}

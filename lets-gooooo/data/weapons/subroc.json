@@ -1,0 +1,193 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "subroc",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "UUM-44 SUBROC 反潛飛彈",
+  "en": "UUM-44 SUBROC"
+ },
+ "year": 1964,
+ "maker": "固特異航太",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "第一種從水下發射、飛到空中再回到水裡爆炸的武器。美國攻擊潛艦用它把核深水炸彈送到 55 公里外；負責採購的將領說它「比北極星飛彈還難」。",
+ "signature": [
+  {
+   "name": "從水下出發、從空中落下",
+   "text": "由魚雷管射出，出水後點燃火箭飛過去，再掉回水裡用核深彈引爆。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 55,
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "空中飛行"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UUM-44 SUBROC",
+    "德文維基百科：UUM-44 Subroc",
+    "法文維基百科：UUM-44 SUBROC",
+    "義大利文維基百科：UUM-44 Subroc",
+    "日文維基百科：サブロック (ミサイル)",
+    "韓文維基百科：서브록",
+    "俄文維基百科：UUM-44 SUBROC",
+    "瑞典文維基百科：UUM-44 SUBROC",
+    "中文維基百科：UUM-44導彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 1814,
+   "src": "de"
+  },
+  "length_m": {
+   "value": 6.7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "W55 核深水炸彈，以當量計"
+  },
+  "warhead_type": {
+   "value": "W55 核深水炸彈（當量說法不一，1–5 或 25 千噸）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦 533 mm 魚雷管",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UUM-44 SUBROC",
+    "德文維基百科：UUM-44 Subroc",
+    "法文維基百科：UUM-44 SUBROC",
+    "義大利文維基百科：UUM-44 Subroc",
+    "日文維基百科：サブロック (ミサイル)",
+    "韓文維基百科：서브록",
+    "俄文維基百科：UUM-44 SUBROC",
+    "瑞典文維基百科：UUM-44 SUBROC",
+    "中文維基百科：UUM-44導彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "55",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "1,814",
+   "公斤",
+   "de"
+  ],
+  [
+   "服役",
+   "1964–1989",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "1964 年在許可證號攻擊潛艦上形成初始戰力，由美國攻擊潛艦攜帶。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UUM-44 SUBROC",
+   "url": "https://en.wikipedia.org/wiki/UUM-44_SUBROC"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：UUM-44 Subroc",
+   "url": "https://de.wikipedia.org/wiki/UUM-44_Subroc"
+  }
+ },
+ "aliases": [
+  "subroc",
+  "uum-44",
+  "submarine rocket",
+  "薩布洛克"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "核彈頭不需要尋標器",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W55 核深水炸彈",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "深度引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "潛艦聲納與射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "慣性導引，彈道飛行",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型；1980 年核准的後繼計畫是 UUM-125 海矛。",
+ "combat_note": "從未用於實戰。"
+}

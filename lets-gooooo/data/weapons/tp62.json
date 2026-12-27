@@ -1,0 +1,197 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tp62",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "62 型重型魚雷（Torped 62）",
+  "en": "Torped 62"
+ },
+ "year": 2010,
+ "maker": "紳寶動力",
+ "countries": [
+  "SE"
+ ],
+ "branches": {
+  "SE": [
+   "navy"
+  ]
+ },
+ "summary": "瑞典潛艦的重型魚雷，燒煤油與高濃度過氧化氫，以七汽缸斜盤引擎帶動噴射推進器，尾跡極淡。延誤多年後 2010 年正式移交。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "50 以上",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "45 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 500,
+   "text": "500 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1400,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.99,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 200,
+   "text": "約 200",
+   "src": "ja"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光纖線導，終端聲納歸向",
+   "src": "ja"
+  },
+  "propulsion": {
+   "value": "煤油與高濃度過氧化氫，噴射推進器",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "哥特蘭級、南曼蘭級、A26 型潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torped 62",
+    "日文維基百科：Tp 62 (魚雷)",
+    "法文維基百科：Torped 62",
+    "瑞典文維基百科：Torped 62"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50+",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "45+",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "500+",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "取代 613 型，可能用到 2040 年代中期。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Torped 62",
+   "url": "https://en.wikipedia.org/wiki/Torped_62"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Tp 62 (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/Tp_62_(魚雷)"
+  }
+ },
+ "aliases": [
+  "torped 62",
+  "tp 62",
+  "tp62",
+  "torpedo 2000"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "ja"
+   }
+  ],
+  "motor": [
+   {
+    "name": "七汽缸斜盤引擎",
+    "note": "煤油與過氧化氫",
+    "src": "ja"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "約 200 kg 高爆彈頭",
+    "src": "ja"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與聲學近炸引信",
+    "src": "ja"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "gotland-class",
+    "src": "A"
+   },
+   {
+    "id": "vastergotland-class",
+    "note": "改裝後的南曼蘭級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "光纖線導射控系統",
+    "src": "ja"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "ja"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "ja"
+  }
+ ],
+ "variants_note": "外銷名稱為 Torpedo 2000。",
+ "combat_note": "沒有實戰紀錄。"
+}

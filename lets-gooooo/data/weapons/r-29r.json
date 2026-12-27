@@ -1,0 +1,233 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-29r",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-29R 潛射彈道飛彈（SS-N-18）",
+  "en": "R-29R (SS-N-18 Stingray)"
+ },
+ "year": 1977,
+ "maker": "馬克耶夫設計局（SKB-385）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第一種帶分導式多彈頭的潛射飛彈，可換裝 1、3 或 7 顆彈頭。裝在德爾塔 III 型上，一直用到俄羅斯時代。",
+ "specs": {
+  "range": {
+   "value": 8000,
+   "text": "6,500（多彈頭）–8,000（單彈頭）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  },
+  "weight_kg": {
+   "value": 35300,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 14.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 180,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 900,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  },
+  "basing": {
+   "value": "潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  },
+  "warhead_count": {
+   "value": 7,
+   "text": "1、3 或 7",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "可搭配假目標",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "8,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "7",
+   "顆",
+   "A"
+  ],
+  [
+   "CEP",
+   "900",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-29R",
+   "year": 1977,
+   "src": "A"
+  },
+  {
+   "name": "R-29RL",
+   "year": 1979,
+   "src": "A"
+  },
+  {
+   "name": "R-29RK",
+   "year": 1982,
+   "src": "A"
+  },
+  {
+   "name": "R-29RKU",
+   "year": 1987,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射與彈頭投放全由艦上數位電腦集中管理。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-29Р",
+   "url": "https://ru.wikipedia.org/wiki/Р-29Р"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-29 Vysota",
+   "url": "https://en.wikipedia.org/wiki/R-29_Vysota"
+  }
+ },
+ "aliases": [
+  "ss-n-18",
+  "stingray",
+  "rsm-50",
+  "3m40",
+  "volna"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "3D40",
+    "note": "第一節",
+    "src": "A"
+   },
+   {
+    "name": "3D41",
+    "note": "第二節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "45 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "三顆分導式彈頭",
+    "note": "每顆 20 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "七顆分導式彈頭",
+    "note": "每顆 10 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：Р-29Р",
+    "Wikipedia：R-29 Vysota"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用；退役彈改裝成「波浪」號次軌道火箭。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見德爾塔級名冊。"
+}

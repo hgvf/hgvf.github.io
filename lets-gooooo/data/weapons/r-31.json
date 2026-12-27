@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-31",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-31 潛射彈道飛彈（SS-N-17）",
+  "en": "R-31"
+ },
+ "year": 1980,
+ "maker": "兵工廠設計局",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯第一種固體燃料潛射彈道飛彈，只裝在揚基 II 型 K-140 一艘上。12 枚齊射約一分鐘就能打完，而且不必先灌水進發射筒，比較不會暴露位置，但最後沒有推廣。",
+ "specs": {
+  "range": {
+   "value": 3900,
+   "text": "3,900–4,200",
+   "note": "英文條目寫 4,500",
+   "src": "ru"
+  },
+  "weight_kg": {
+   "value": 26800,
+   "src": "ru"
+  },
+  "length_m": {
+   "value": 11.06,
+   "text": "11.06；含發射藥筒約 12",
+   "src": "ru"
+  },
+  "diameter_cm": {
+   "value": 154,
+   "src": "ru"
+  },
+  "warhead_kg": {
+   "value": 450,
+   "text": "投擲重量 450",
+   "src": "ru"
+  },
+  "accuracy_cep_m": {
+   "value": 1500,
+   "src": "ru"
+  },
+  "prep_time_min": {
+   "value": 3,
+   "src": "ru"
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，從乾發射筒以火藥冷發射；50 公尺深、5 節時可射",
+   "src": "de"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節固體燃料",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-31 (missile)",
+    "俄文維基百科：Р-31",
+    "德文維基百科：R-31 (Rakete)"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-31 (missile)",
+    "俄文維基百科：Р-31",
+    "德文維基百科：R-31 (Rakete)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-31 (missile)",
+    "俄文維基百科：Р-31",
+    "德文維基百科：R-31 (Rakete)"
+   ]
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-31 (missile)",
+    "俄文維基百科：Р-31",
+    "德文維基百科：R-31 (Rakete)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "4,200",
+   "km",
+   "A"
+  ],
+  [
+   "齊射",
+   "12",
+   "枚／分鐘",
+   "A"
+  ],
+  [
+   "裝備",
+   "1",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "共生產 36 枚；比液體燃料飛彈貴又難造，射程、酬載和精度也較差，所以沒有推廣。1990 年秋天 K-140 把最後 12 枚全部射掉銷毀。",
+   "src": "de"
+  },
+  {
+   "text": "1976 年 12 月 22 日在 K-140 首次試射成功，1980 年服役，1990 年退役。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-31 (missile)",
+   "url": "https://en.wikipedia.org/wiki/R-31_(missile)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-31",
+   "url": "https://ru.wikipedia.org/wiki/Р-31"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：R-31 (Rakete)",
+   "url": "https://de.wikipedia.org/wiki/R-31_(Rakete)"
+  }
+ },
+ "aliases": [
+  "ss-n-17",
+  "snipe",
+  "3m17",
+  "rsm-45",
+  "狙擊"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "de"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "note": "第一節 3D17，真空推力 578.6 kN",
+    "src": "de"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "程式控制引信",
+    "src": "de"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "熱核彈頭",
+    "note": "50 萬噸 ×1；另一說 100 萬噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "潛艦乾式發射筒",
+    "note": "K-140 有 12 管，火藥蓄壓器推出",
+    "src": "ru"
+   }
+  ]
+ },
+ "variants_note": "曾設計 3 或 8 顆分導彈頭的版本，沒有量產。 ^ru",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "只裝在揚基級的 K-140 一艘上。"
+}

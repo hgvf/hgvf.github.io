@@ -1,0 +1,234 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gokdogan",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "遊隼／灰背隼（GÖKTUĞ 計畫）",
+  "en": "Gökdoğan / Bozdoğan"
+ },
+ "year": 2024,
+ "maker": "土耳其科研會國防研究院（TÜBİTAK SAGE）",
+ "countries": [
+  "TR"
+ ],
+ "branches": {
+  "TR": [
+   "air"
+  ]
+ },
+ "summary": "土耳其首批自製空對空飛彈，2013 年開案、2024 年 7 月入庫：遊隼（Gökdoğan）是主動雷達中程型，灰背隼（Bozdoğan）是紅外線短程型，用來取代美製 AMRAAM 與響尾蛇。",
+ "specs": {
+  "range": {
+   "value": 25,
+   "text": "25 以上（灰背隼）；遊隼未公布",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "text": "4 以上（灰背隼）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "warhead_type": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "25",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "year": 2022,
+   "name": "灰背隼（Bozdoğan）",
+   "note": "短程、紅外線導引",
+   "src": "tr"
+  },
+  {
+   "year": 2023,
+   "name": "遊隼（Gökdoğan）",
+   "note": "超視距、主動雷達導引",
+   "src": "tr"
+  }
+ ],
+ "usage": [
+  {
+   "text": "沿用 F-16 現有的資料匯流排與掛架，換彈不必改飛機。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：GÖKTUĞ",
+   "url": "https://en.wikipedia.org/wiki/GÖKTUĞ"
+  },
+  "tr": {
+   "type": "Wikipedia",
+   "title": "土耳其文維基百科：Göktuğ (füze)",
+   "url": "https://tr.wikipedia.org/wiki/Göktuğ_(füze)"
+  }
+ },
+ "aliases": [
+  "göktuğ",
+  "gökdoğan",
+  "bozdoğan",
+  "gokdogan",
+  "bozdogan",
+  "merlin",
+  "peregrine"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "note": "遊隼",
+    "src": "A"
+   },
+   {
+    "name": "紅外線尋標頭",
+    "note": "灰背隼",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "note": "灰背隼有向量推力",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "LAU-129 掛架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-16c",
+    "src": "A"
+   }
+  ],
+  "warhead": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：GÖKTUĞ",
+    "土耳其文維基百科：Göktuğ (füze)"
+   ]
+  }
+ },
+ "variants_note": "遊隼（Gökdoğan）為中程雷達型，灰背隼（Bozdoğan）為短程紅外線型。",
+ "combat_note": "沒有實戰使用；2021 年 4 月 14 日灰背隼由 F-16 發射擊落靶機。"
+}

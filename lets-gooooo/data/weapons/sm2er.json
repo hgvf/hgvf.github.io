@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sm2er",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "area",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "標準二型的增程型，加 Mk 72 助推器並從 Mk 41 發射，是標準三型與六型的基礎。",
  "specs": {
   "range": {
@@ -35,7 +40,9 @@
    "value": null,
    "searched": [
     "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
+    "Designation-Systems：RIM-67",
+    "Wikipedia：RIM-67 Standard",
+    "Wikipedia（俄文）：SM-2"
    ]
   },
   "ceiling_m": {
@@ -55,51 +62,25 @@
    "value": null,
    "searched": [
     "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
+    "Designation-Systems：RIM-67",
+    "Wikipedia：RIM-67 Standard",
+    "Wikipedia（俄文）：SM-2"
    ]
   },
   "warhead_type": {
    "value": "Mk 125 爆破破片",
    "src": "D156"
   },
-  "guidance": {
-   "value": null,
-   "searched": [
-    "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
-   ]
-  },
   "propulsion": {
    "value": "Mk 72 固體助推器＋Mk 104 雙推力主發動機",
    "src": "D156"
   },
-  "launcher_type": {
-   "value": null,
-   "searched": [
-    "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
-   ]
-  },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
-   ]
-  },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Designation-Systems：RIM-156",
-    "Designation-Systems：RIM-67"
-   ]
+   "value": "每枚 40.9 萬美元",
+   "src": "S67"
   },
   "combat_system": {
    "value": "神盾；新威脅升級（NTU）的小獵犬艦",

@@ -1,0 +1,366 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "famous-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "名人級中程巡邏艦（熊級）",
+  "en": "USCGC Bear"
+ },
+ "year": 1983,
+ "maker": "塔科馬造船等",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "coast"
+  ]
+ },
+ "summary": "美國海岸防衛隊 1980 年代的中程巡邏艦，共 13 艘，裝有 76 mm 艦砲與直升機庫。",
+ "specs": {
+  "built_count": {
+   "value": 13,
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": 1800,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 82.3,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 11.6,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 4.42,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 20.5,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 8603,
+   "src": "A"
+  },
+  "crew": {
+   "value": 100,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Twin ALCO V-18 柴油機",
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "1,800",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "20.5",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "緝毒、攔截偷渡與漁業執法；熊號在 2023 年創下單次部署攔截最多快艇的紀錄。",
+   "src": "A"
+  },
+  {
+   "text": "1986 年搜尋挑戰者號太空梭的殘骸。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1999",
+   "conflict": "科索沃戰爭",
+   "who": "熊號（WMEC-901）",
+   "result": "隨羅斯福號航艦部署，獲頒科索沃戰役獎章。",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：USCGC Bear (WMEC-901)",
+   "url": "https://en.wikipedia.org/wiki/USCGC_Bear_(WMEC-901)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Reliance-class cutter",
+   "url": "https://en.wikipedia.org/wiki/Reliance-class_cutter"
+  }
+ },
+ "aliases": [
+  "WMEC-901",
+  "Bear",
+  "熊號",
+  "270 呎巡邏艦"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "mk75",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "ALCO V-18 柴油機",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Mk 92 射控系統",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "SPS-78 對海搜索雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "id": "slq32",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk 36 SRBOC 干擾彈",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "AS365／AS565 海豚與黑豹直升機",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：USCGC Bear (WMEC-901)",
+    "Wikipedia：Reliance-class cutter"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Bear",
+   "pennant": "WMEC-901",
+   "country": "US",
+   "commissioned": "1983-02-04",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tampa",
+   "pennant": "WMEC-902",
+   "country": "US",
+   "commissioned": "1984-03-16",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Harriet Lane",
+   "pennant": "WMEC-903",
+   "country": "US",
+   "commissioned": "1984-09-20",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Northland",
+   "pennant": "WMEC-904",
+   "country": "US",
+   "commissioned": "1984-12-17",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Spencer",
+   "pennant": "WMEC-905",
+   "country": "US",
+   "commissioned": "1986-06-28",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Seneca",
+   "pennant": "WMEC-906",
+   "country": "US",
+   "commissioned": "1987-05-04",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Escanaba",
+   "pennant": "WMEC-907",
+   "country": "US",
+   "commissioned": "1987-08-27",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tahoma",
+   "pennant": "WMEC-908",
+   "country": "US",
+   "commissioned": "1988-04-06",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Campbell",
+   "pennant": "WMEC-909",
+   "country": "US",
+   "commissioned": "1988-08-19",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Thetis",
+   "pennant": "WMEC-910",
+   "country": "US",
+   "commissioned": "1989-06-30",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Forward",
+   "pennant": "WMEC-911",
+   "country": "US",
+   "commissioned": "1990-08-04",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Legare",
+   "pennant": "WMEC-912",
+   "country": "US",
+   "commissioned": "1990-08-04",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Mohawk",
+   "pennant": "WMEC-913",
+   "country": "US",
+   "commissioned": "1991-03-20",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

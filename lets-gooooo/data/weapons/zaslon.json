@@ -1,0 +1,182 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "zaslon",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "airborne",
+ "icon": "radar",
+ "name": {
+  "zh": "屏障（Zaslon）機載相位陣列雷達",
+  "en": "Zaslon"
+ },
+ "year": null,
+ "maker": "季霍米羅夫儀器設計研究院（NIIP）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "世界第一款裝在戰鬥機上的相位陣列雷達，專為 MiG-31 攔截機打造。能同時追蹤十個目標、打其中四個，改良型增加到二十四個與六個。",
+ "signature": [
+  {
+   "name": "第一部裝上戰鬥機的相位陣列雷達",
+   "text": "在它之前，被動相位陣列只用在地面系統和 B-1 轟炸機上。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "X 波段，另有 L 波段敵我識別",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 200,
+   "text": "200（A 型）；M 型 400",
+   "src": "ja"
+  },
+  "array_width_m": {
+   "value": 1.1,
+   "note": "天線直徑；M 型 1.4",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "方位 ±70 度，仰角 +70／−60 度",
+   "src": "A"
+  },
+  "tracks": {
+   "value": "10 個，同時攻擊 4 個；改良型 24 個，攻擊 6 個",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "被動電子掃描陣列，1,700 個 X 波段陣元",
+   "src": "A"
+  },
+  "role": {
+   "value": "攔截機射控",
+   "src": "A"
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zaslon",
+    "日文維基百科：ザスロン (レーダー)",
+    "俄文維基百科：Заслон (радар)",
+    "中文維基百科：閃舞雷達"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zaslon",
+    "日文維基百科：ザスロン (レーダー)",
+    "俄文維基百科：Заслон (радар)",
+    "中文維基百科：閃舞雷達"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zaslon",
+    "日文維基百科：ザスロン (レーダー)",
+    "俄文維基百科：Заслон (радар)",
+    "中文維基百科：閃舞雷達"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "200",
+   "km",
+   "ja"
+  ],
+  [
+   "跟蹤",
+   "10",
+   "個",
+   "A"
+  ],
+  [
+   "天線",
+   "1.1",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "讓 MiG-31 在北極圈一次看住一大片空域，連低飛的巡弋飛彈都抓得到。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Zaslon",
+   "url": "https://en.wikipedia.org/wiki/Zaslon"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ザスロン (レーダー)",
+   "url": "https://ja.wikipedia.org/wiki/ザスロン_(レーダー)"
+  }
+ },
+ "aliases": [
+  "zaslon",
+  "sbi-16",
+  "n007",
+  "rp-31",
+  "flash dance",
+  "заслон",
+  "閃舞"
+ ],
+ "equip": {
+  "missile": [
+   {
+    "id": "r-33",
+    "src": "A"
+   },
+   {
+    "name": "R-40 空對空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "R-60 空對空飛彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mig-31",
+    "src": "A"
+   }
+  ],
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zaslon",
+    "日文維基百科：ザスロン (レーダー)",
+    "俄文維基百科：Заслон (радар)",
+    "中文維基百科：閃舞雷達"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "1975–1980 年研發；隨 MiG-31 於 1981 年服役",
+  "src": "A"
+ },
+ "variants_note": "分成 Zaslon-A 與天線加大到 1.4 公尺的 Zaslon-M。",
+ "combat_note": "條目沒有寫出這款雷達的單獨戰果。"
+}

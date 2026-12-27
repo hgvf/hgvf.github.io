@@ -1,0 +1,155 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "helios",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "laser",
+ "icon": "ciws",
+ "name": {
+  "zh": "HELIOS 雷射武器系統（Mk 5）",
+  "en": "HELIOS"
+ },
+ "year": 2022,
+ "maker": "洛克希德·馬丁",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "美國海軍第一種直接接進神盾戰鬥系統的高能雷射，功率 60 千瓦，可擴充到 120 千瓦。可以燒毀無人機與小艇，也能調低功率致盲敵方感測器，或當成高倍望遠鏡偵察。",
+ "signature": [
+  {
+   "name": "雷射武器",
+   "text": "用 60 千瓦雷射燒穿目標，也能把功率調低來致盲對方感測器；只要有電就能一直打。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "na": "雷射武器，沒有砲管口徑"
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HELIOS",
+    "中文維基百科：雷射光學炫目暨監視整合系統"
+   ]
+  },
+  "rate_of_fire": {
+   "na": "連續照射，不以發數計"
+  },
+  "muzzle_velocity_ms": {
+   "na": "光速"
+  },
+  "ready_rounds": {
+   "na": "只要有電就能一直發射"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HELIOS",
+    "中文維基百科：雷射光學炫目暨監視整合系統"
+   ]
+  },
+  "guidance": {
+   "value": "接入艦上神盾戰鬥系統射控",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HELIOS",
+    "中文維基百科：雷射光學炫目暨監視整合系統"
+   ]
+  },
+  "ammo_type": {
+   "value": "60 千瓦高能雷射（可擴充到 120 千瓦）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "功率",
+   "60",
+   "kW",
+   "A"
+  ],
+  [
+   "可擴充至",
+   "120",
+   "kW",
+   "A"
+  ],
+  [
+   "簽約",
+   "2018",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "2018 年簽約，首先裝在普雷貝爾號驅逐艦。",
+   "src": "A"
+  },
+  {
+   "text": "用來測試艦載雷射的作戰準則，為日後攔截反艦飛彈做準備。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：HELIOS",
+   "url": "https://en.wikipedia.org/wiki/HELIOS"
+  }
+ },
+ "aliases": [
+  "helios",
+  "mk 5 mod 0",
+  "high energy laser with integrated optical-dazzler and surveillance",
+  "艦載雷射"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "光纖高能雷射",
+    "note": "60 千瓦",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "艦上神盾系統雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "長程光學監視與致盲裝置",
+    "src": "A"
+   }
+  ],
+  "ammo": {
+   "none": "用電力，不需要彈藥",
+   "src": "A"
+  },
+  "platform": [
+   {
+    "id": "burke",
+    "note": "普雷貝爾號（DDG-88）",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有分型；美國另在測試 150 到 300 千瓦級雷射。",
+ "combat_note": "沒有實戰紀錄。"
+}

@@ -1,0 +1,255 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mg42",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "mg",
+ "icon": "gun",
+ "name": {
+  "zh": "MG 42 通用機槍",
+  "en": "MG 42"
+ },
+ "year": 1942,
+ "maker": "格羅斯福斯公司；毛瑟",
+ "countries": [
+  "DE",
+  "DZ",
+  "BD",
+  "BA",
+  "BG",
+  "CN",
+  "HR",
+  "TL",
+  "FI",
+  "FR",
+  "IL",
+  "NO",
+  "PT",
+  "ES",
+  "TN",
+  "GB"
+ ],
+ "branches": {
+  "DE": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "BD": [
+   "army"
+  ],
+  "BA": [
+   "army"
+  ],
+  "BG": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "HR": [
+   "army"
+  ],
+  "TL": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "TN": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ]
+ },
+ "summary": "二戰德軍的班用機槍，射速每分鐘約 1,200 發，槍聲像撕布，盟軍叫它「希特勒的電鋸」。大量用衝壓件，比前一代 MG 34 便宜又快造。",
+ "signature": [
+  {
+   "name": "滾柱閉鎖加槍口助退",
+   "text": "槍管後座時，滾柱往內收就開鎖，動作極短；槍口再用火藥氣體推一把，射速因此高達每分鐘 1,200 發。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "7.92×57 mm 毛瑟",
+   "src": "A"
+  },
+  "action": {
+   "value": "槍管後座式，滾柱閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "50 或 250 發彈鏈，50 發彈鼓",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1200,
+   "text": "1,200（900–1,500，依槍機）",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 740,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 1000,
+   "text": "600–800（兩腳架）；1,000（三腳架）",
+   "src": "ja"
+  },
+  "barrel_mm": {
+   "value": 530,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.22,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 11.6,
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MG 42",
+    "日文維基百科：グロスフスMG42機関銃",
+    "德文維基百科：Maschinengewehr 42",
+    "法文維基百科：Maschinengewehr 42",
+    "義大利文維基百科：MG 42",
+    "韓文維基百科：MG 42",
+    "俄文維基百科：MG 42",
+    "中文維基百科：MG42通用機槍"
+   ]
+  },
+  "sights": {
+   "value": "200–2,000 m 可調照門與準星",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 423600,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "250 帝國馬克（1944 年）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,200",
+   "發/分",
+   "A"
+  ],
+  [
+   "產量",
+   "42 萬",
+   "挺",
+   "A"
+  ],
+  [
+   "重量",
+   "11.6",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "德軍步兵班以機槍為核心，其他人替它搬彈藥與掩護。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1942-05",
+   "conflict": "北非戰役",
+   "who": "德國",
+   "result": "最先配給非洲軍，比 MG 34 更不怕沙塵，年中起各戰線都開始使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MG 42",
+   "url": "https://en.wikipedia.org/wiki/MG_42"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：グロスフスMG42機関銃",
+   "url": "https://ja.wikipedia.org/wiki/グロスフスMG42機関銃"
+  }
+ },
+ "aliases": [
+  "mg-42",
+  "maschinengewehr 42",
+  "希特勒的電鋸",
+  "mg42機槍",
+  "德國電鋸"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "7.92×57 mm 毛瑟步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "照門與準星",
+    "src": "A"
+   },
+   {
+    "name": "三腳架用光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "兩腳架",
+    "src": "A"
+   },
+   {
+    "name": "Lafette 42 三腳架",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MG 42",
+    "日文維基百科：グロスフスMG42機関銃",
+    "德文維基百科：Maschinengewehr 42",
+    "法文維基百科：Maschinengewehr 42",
+    "義大利文維基百科：MG 42",
+    "韓文維基百科：MG 42",
+    "俄文維基百科：MG 42",
+    "中文維基百科：MG42通用機槍"
+   ]
+  }
+ },
+ "variants_note": "MG 45 是簡化的後繼原型；戰後南斯拉夫仿製為 M53，西德改成 7.62 mm 的 MG1 與 MG3。"
+}

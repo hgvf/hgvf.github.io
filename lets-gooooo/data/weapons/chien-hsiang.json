@@ -1,0 +1,217 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "chien-hsiang",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "劍翔反輻射無人機",
+  "en": "NCSIST Chien Hsiang"
+ },
+ "year": null,
+ "maker": "國家中山科學研究院",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "ad"
+  ]
+ },
+ "summary": "台灣自製的反輻射遊蕩彈藥，發射後在目標區上空盤旋，偵測到雷達開機就俯衝撞上去。一輛拖車可以載十二架。",
+ "specs": {
+  "range": {
+   "value": 1000,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 185,
+   "note": "巡航；終端俯衝更快",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動雷達歸向，另有光電與慣性導引",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "從箱型發射器射出，十二聯裝拖車，也能裝在固定陣地或艦艇",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "空軍五年計畫共新台幣 800 億元",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "能分析雷達參數、自己判斷並攻擊",
+   "src": "zh"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  },
+  "mtow_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  },
+  "payload_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航程",
+   "1,000",
+   "km",
+   "A"
+  ],
+  [
+   "每車",
+   "12",
+   "架",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "劍翔",
+   "year": 2017,
+   "note": "台北航太展首次公開",
+   "src": "A"
+  },
+  {
+   "name": "加大彈頭的兩款衍生型",
+   "year": 2023,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "在開戰初期壓制沿海雷達與艦載雷達，讓對方不敢開機。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：NCSIST Chien Hsiang",
+   "url": "https://en.wikipedia.org/wiki/NCSIST_Chien_Hsiang"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：劍翔無人機",
+   "url": "https://zh.wikipedia.org/wiki/劍翔無人機"
+  }
+ },
+ "aliases": [
+  "chien hsiang",
+  "rising sword",
+  "劍翔",
+  "jian xiang"
+ ],
+ "equip": {
+  "sensor": {
+   "none": "基本型以雷達波尋標器找目標；另展示過機鼻加光電球的型式",
+   "src": "A"
+  },
+  "seeker": [
+   {
+    "name": "被動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "十二聯裝箱型發射拖車",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "液體燃料發動機",
+    "note": "後推螺旋槳",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NCSIST Chien Hsiang",
+    "中文維基百科：劍翔無人機"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2017 年公開；2022 年報導量產進度超前",
+  "src": "A"
+ },
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "units": [
+  {
+   "name": "Air Defense and Missile Command",
+   "zh": "空軍防空暨飛彈指揮部",
+   "country": "TW",
+   "branch": "空軍",
+   "status": "active",
+   "note": "預定生產 104 架",
+   "src": "zh"
+  }
+ ],
+ "units_asof": "2026-12"
+}

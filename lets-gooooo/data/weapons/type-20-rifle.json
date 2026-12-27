@@ -1,0 +1,171 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-20-rifle",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "20 式 5.56 mm 小銃",
+  "en": "Howa Type 20"
+ },
+ "year": 2020,
+ "maker": "豐和工業",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army"
+  ]
+ },
+ "summary": "陸上自衛隊的新制式步槍，取代 89 式。短槍管、伸縮槍托、全長滑軌，並特別加強泡過海水後的可靠度與排水，為離島作戰準備。",
+ "signature": [
+  {
+   "name": "耐海水設計",
+   "text": "為離島作戰設計，泡過海水、沾到沙塵後仍要能射擊。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，短行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "30 發 STANAG 彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 850,
+   "text": "650–850",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 850,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 500,
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 330,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.85,
+   "note": "槍托縮回 0.78",
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 3.5,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "折疊照門與準星，滑軌可裝光學瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Howa Type 20",
+    "德文維基百科：Howa Typ 20",
+    "法文維基百科：Howa Type 20",
+    "日文維基百科：20式5.56mm小銃",
+    "韓文維基百科：20식 소총",
+    "俄文維基百科：Type 20 (автомат)",
+    "中文維基百科：豐和20式突擊步槍"
+   ]
+  },
+  "unit_cost": {
+   "value": "2,600 美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "槍管",
+   "330",
+   "mm",
+   "A"
+  ],
+  [
+   "重量",
+   "3.5",
+   "kg",
+   "A"
+  ],
+  [
+   "單價",
+   "2,600",
+   "美元",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "2020 年度第一批採購 3,283 支，優先配給水陸機動團等離島部隊，計畫採購約 15 萬支。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Howa Type 20",
+   "url": "https://en.wikipedia.org/wiki/Howa_Type_20"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Howa Typ 20",
+   "url": "https://de.wikipedia.org/wiki/Howa_Typ_20"
+  }
+ },
+ "aliases": [
+  "20式小銃",
+  "二〇式小銃",
+  "howa type 20",
+  "20式步槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "折疊照門與準星",
+    "src": "A"
+   },
+   {
+    "name": "滑軌光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "公開資料只有一種型號，可加裝兩腳架握把與 GLX160 榴彈發射器。",
+ "combat_note": "沒有參戰紀錄。"
+}

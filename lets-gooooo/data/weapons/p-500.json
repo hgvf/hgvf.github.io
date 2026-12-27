@@ -1,0 +1,210 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "p-500",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "P-500 玄武岩／P-1000 火山（SS-N-12）",
+  "en": "P-500 Bazalt / P-1000 Vulkan (SS-N-12 Sandbox)"
+ },
+ "year": 1975,
+ "maker": "切洛梅設計局",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "光榮級巡洋艦兩舷那 16 根大圓筒裡裝的就是它。每枚近 5 噸、彈頭 1 噸，齊射時由一枚飛高帶路，把目標分給其他低飛的同伴。",
+ "specs": {
+  "range": {
+   "value": 550,
+   "text": "550（P-500）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "text": "3（P-1000，高空）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "齊射彈之間互傳目標資料",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 4800,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11.7,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 88,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1000,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-500 Bazalt",
+    "法文維基百科：P-500 Bazalt",
+    "德文維基百科：SS-N-12 Sandbox",
+    "日文維基百科：P-500 (ミサイル)",
+    "俄文維基百科：П-500",
+    "中文維基百科：P-500导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-500 Bazalt",
+    "法文維基百科：P-500 Bazalt",
+    "德文維基百科：SS-N-12 Sandbox",
+    "日文維基百科：P-500 (ミサイル)",
+    "俄文維基百科：П-500",
+    "中文維基百科：P-500导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-500 Bazalt",
+    "法文維基百科：P-500 Bazalt",
+    "德文維基百科：SS-N-12 Sandbox",
+    "日文維基百科：P-500 (ミサイル)",
+    "俄文維基百科：П-500",
+    "中文維基百科：P-500导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "550",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "1,000",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "P-500 玄武岩",
+   "year": 1975,
+   "note": "鋼製彈體",
+   "src": "A"
+  },
+  {
+   "name": "P-1000 火山",
+   "year": 1985,
+   "note": "射程更遠、用鈦合金減重",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "齊射後一枚領頭彈爬高搜索、分配目標；領頭的被打掉，下一枚會自動補上。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：P-500 Bazalt",
+   "url": "https://en.wikipedia.org/wiki/P-500_Bazalt"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：P-500 Bazalt",
+   "url": "https://fr.wikipedia.org/wiki/P-500_Bazalt"
+  }
+ },
+ "aliases": [
+  "ss-n-12",
+  "sandbox",
+  "bazalt",
+  "vulkan",
+  "p-1000",
+  "4k80"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性中段＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "另有固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆或核彈頭",
+    "note": "約 1 公噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "傾斜發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "基輔級航艦",
+    "src": "A"
+   },
+   {
+    "id": "juliett-class",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：P-500 Bazalt",
+    "法文維基百科：P-500 Bazalt",
+    "德文維基百科：SS-N-12 Sandbox",
+    "日文維基百科：P-500 (ミサイル)",
+    "俄文維基百科：П-500",
+    "中文維基百科：P-500导弹"
+   ]
+  }
+ },
+ "combat_note": "俄烏戰爭中主要用來對陸攻擊；莫斯科號沉沒時艦上仍裝有這型飛彈。"
+}

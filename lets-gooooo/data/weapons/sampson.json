@@ -1,0 +1,160 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sampson",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "multifunction",
+ "icon": "radar",
+ "name": {
+  "zh": "SAMPSON 雙面旋轉相位陣列雷達",
+  "en": "SAMPSON"
+ },
+ "year": null,
+ "maker": "英國航太系統",
+ "countries": [
+  "GB"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
+ "summary": "英國 45 型驅逐艦主桅頂上那顆球就是它。兩面陣列背對背旋轉，裝設高度大約是別國同級艦的兩倍，可以更早看到貼海飛行的飛彈。",
+ "signature": [
+  {
+   "name": "背對背的兩面旋轉陣面",
+   "text": "只用兩面陣列，靠每分鐘 30 轉補滿四周，任何方向平均不到半秒就會再掃到一次；重量輕，才能裝在很高的桅杆頂。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "S 波段",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 400,
+   "src": "A"
+  },
+  "coverage": {
+   "value": "雙面陣列旋轉，每分鐘 30 圈，涵蓋 360 度",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "主動電子掃描陣列，雙面",
+   "src": "A"
+  },
+  "role": {
+   "value": "搜索、跟蹤與導引紫菀飛彈",
+   "src": "A"
+  },
+  "tracks": {
+   "value": "數百個",
+   "src": "A"
+  },
+  "peak_power": {
+   "value": "25 kW",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 4.6,
+   "src": "ja"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SAMPSON",
+    "日文維基百科：SAMPSON",
+    "德文維基百科：SAMPSON",
+    "韓文維基百科：SAMPSON",
+    "俄文維基百科：Sampson",
+    "中文維基百科：SAMPSON"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SAMPSON",
+    "日文維基百科：SAMPSON",
+    "德文維基百科：SAMPSON",
+    "韓文維基百科：SAMPSON",
+    "俄文維基百科：Sampson",
+    "中文維基百科：SAMPSON"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "400",
+   "km",
+   "A"
+  ],
+  [
+   "功率",
+   "25",
+   "kW",
+   "A"
+  ],
+  [
+   "重量",
+   "4.6",
+   "公噸",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "海蛇防空系統的主雷達，負責搜索、排定威脅順序並算出飛彈發射時機。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SAMPSON",
+   "url": "https://en.wikipedia.org/wiki/SAMPSON"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：SAMPSON",
+   "url": "https://ja.wikipedia.org/wiki/SAMPSON"
+  }
+ },
+ "aliases": [
+  "sampson",
+  "type 1045",
+  "桑普森雷達"
+ ],
+ "equip": {
+  "partner": [
+   {
+    "name": "S1850M 長程對空雷達",
+    "src": "A"
+   }
+  ],
+  "missile": [
+   {
+    "name": "紫菀（Aster）防空飛彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "type45",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "隨 45 型驅逐艦服役（首艦 2009 年）",
+  "src": "A"
+ },
+ "variants_note": "源自 1982 年開始的 MESAR 計畫，只有一種量產型。",
+ "combat_note": "裝在 45 型驅逐艦上執行護航任務；2013 年曾在瓜加林環礁測試追蹤彈道飛彈。"
+}

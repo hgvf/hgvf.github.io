@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "osa-fpv",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -16,6 +16,11 @@
  "countries": [
   "UA"
  ],
+ "branches": {
+  "UA": [
+   "other"
+  ]
+ },
  "summary": "藏在卡車貨櫃小木屋的屋頂下、開到機場旁邊才起飛的小型四軸無人機。117 架打了五座俄羅斯空軍基地。",
  "specs": {
   "range": {
@@ -113,13 +118,6 @@
   "autonomy": {
    "value": "ArduPilot 開源飛控，訊號中斷時以航位推算與影像辨識繼續",
    "src": "A"
-  },
-  "compat_weapons": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Operation Spiderweb",
-    "Wikipedia：Olenya airbase"
-   ]
   }
  },
  "facts": [],
@@ -177,6 +175,11 @@
    "type": "維基",
    "title": "Wikipedia：Olenya airbase",
    "url": "https://en.wikipedia.org/wiki/Olenya_airbase"
+  },
+  "DE": {
+   "type": "專業媒體",
+   "title": "Defense Express：First Contact 的 AI 攻擊無人機（2024-01-06）",
+   "url": "https://en.defence-ua.com/weapon_and_tech/ukraines_first_contact_company_is_developing_ai_powered_aerial_attack_drones-9093.html"
   }
  },
  "equip": {
@@ -221,5 +224,10 @@
     "src": "A"
    }
   ]
- }
+ },
+ "year_text": {
+  "text": "不晚於 2024 年",
+  "src": "DE"
+ },
+ "units_note": "烏克蘭安全局（SBU）在 2025-06-01 蛛網行動使用；其他部隊未逐一列出。"
 }

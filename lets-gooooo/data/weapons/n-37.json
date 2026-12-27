@@ -1,0 +1,189 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "n-37",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "N-37 37 mm 航空機砲",
+  "en": "Nudelman N-37"
+ },
+ "year": 1946,
+ "maker": "OKB-16 設計局",
+ "countries": [
+  "RU",
+  "CN",
+  "KP",
+  "VN",
+  "PL",
+  "CZ"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "CZ": [
+   "air"
+  ]
+ },
+ "summary": "蘇聯早期噴射戰機拿來打美國轟炸機的大口徑機砲，一發彈重 735 公克，打中一發就很致命，但每分鐘只能打 400 發。米格-15、17、19 都裝過。",
+ "specs": {
+  "caliber_mm": {
+   "value": 37,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nudelman N-37",
+    "德文維基百科：Nudelman N-37",
+    "義大利文維基百科：Nudelman N-37",
+    "日文維基百科：N-37 (機関砲)",
+    "俄文維基百科：Н-37",
+    "瑞典文維基百科：Nudelman N-37",
+    "中文維基百科：N-37機炮"
+   ]
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nudelman N-37",
+    "德文維基百科：Nudelman N-37",
+    "義大利文維基百科：Nudelman N-37",
+    "日文維基百科：N-37 (機関砲)",
+    "俄文維基百科：Н-37",
+    "瑞典文維基百科：Nudelman N-37",
+    "中文維基百科：N-37機炮"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 400,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 690,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 0.735,
+   "text": "高爆燃燒彈",
+   "src": "A"
+  },
+  "elevation_deg": {
+   "na": "固定裝在機身，隨飛機瞄準"
+  },
+  "ready_rounds": {
+   "value": 40,
+   "text": "早期 40，後來 100",
+   "src": "de"
+  },
+  "weight_t": {
+   "value": 0.103,
+   "src": "A"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "戰機瞄準具",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "400",
+   "發/分",
+   "A"
+  ],
+  [
+   "彈重",
+   "735",
+   "公克",
+   "A"
+  ],
+  [
+   "口徑",
+   "37",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "N-37",
+   "year": 1946,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "比前身 NS-37 輕三成，代價是初速低 23%。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Nudelman N-37",
+   "url": "https://en.wikipedia.org/wiki/Nudelman_N-37"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Nudelman N-37",
+   "url": "https://de.wikipedia.org/wiki/Nudelman_N-37"
+  }
+ },
+ "aliases": [
+  "n-37",
+  "н-37",
+  "nudelman n-37",
+  "n-37d"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "37×155 mm 高爆燃燒曳光彈與穿甲曳光彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "戰機瞄準具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "機身內固定，短後座",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mig-19",
+    "note": "早期型",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有 N-37D；條目沒有寫明年份。",
+ "combat_note": "搭載機在韓戰與越戰的戰史見米格-15、米格-17 頁面。"
+}

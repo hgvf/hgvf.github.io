@@ -1,0 +1,605 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "f-5",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "aircraft",
+ "role": "fighter",
+ "icon": "jet",
+ "name": {
+  "zh": "F-5 自由鬥士／虎 II 戰鬥機",
+  "en": "Northrop F-5"
+ },
+ "year": 1964,
+ "maker": "諾斯洛普",
+ "countries": [
+  "US",
+  "TW",
+  "KR",
+  "IR",
+  "JO",
+  "SA",
+  "BR",
+  "CL",
+  "KE",
+  "MX",
+  "MA",
+  "ES",
+  "TH",
+  "TN",
+  "TR",
+  "YE",
+  "AT",
+  "CA",
+  "ET",
+  "GR",
+  "ID",
+  "MY",
+  "NL",
+  "PH",
+  "SG",
+  "VN",
+  "SD",
+  "VE"
+ ],
+ "branches": {
+  "US": [
+   "air",
+   "navy",
+   "marines"
+  ],
+  "TW": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ],
+  "KE": [
+   "air"
+  ],
+  "MX": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ],
+  "TN": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "YE": [
+   "navy",
+   "air"
+  ],
+  "AT": [
+   "air"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "ET": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ],
+  "PH": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "SD": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ]
+ },
+ "summary": "諾斯洛普自費開發的輕型雙發超音速戰機，便宜、好維護，賣給了三十多國。美軍自己主要拿它扮演假想敵，因為體型與性能很像 MiG-21。台灣的 F-5E／F 由航發中心組裝，叫「中正號」。",
+ "specs": {
+  "built_count": {
+   "value": 2603,
+   "text": "約 2,600（A～D 型 1,204 架，E／F 型 1,399 架）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "泰國升級型有自製 Link-T／TH",
+   "src": "A"
+  },
+  "takeoff_m": {
+   "value": 610,
+   "text": "610（掛 2 枚響尾蛇）",
+   "src": "A"
+  },
+  "landing_m": {
+   "value": 762,
+   "text": "762（用減速傘，含 15 公尺進場高度）",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 1733,
+   "text": "約 1,733（馬赫 1.63）",
+   "src": "A"
+  },
+  "combat_radius_km": {
+   "value": 222,
+   "text": "222（2 枚響尾蛇加 2,360 kg 炸彈，含 5 分鐘空戰）",
+   "src": "A"
+  },
+  "length_air_m": {
+   "value": 14.69,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 4.077,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 8.128,
+   "src": "de"
+  },
+  "empty_kg": {
+   "value": 4347,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 11193,
+   "src": "A"
+  },
+  "ferry_range_km": {
+   "value": 3723,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 15789,
+   "src": "A"
+  },
+  "climb_ms": {
+   "value": 175.3,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "twr": {
+   "value": 0.4,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "General Electric J85-GE-21 後燃渦噴 ×2",
+   "src": "A"
+  },
+  "thrust": {
+   "value": "每具 15.6 kN，後燃 22.2 kN",
+   "src": "A"
+  },
+  "afterburner": {
+   "value": "有：不開 15.6 kN，開後燃 22.2 kN",
+   "src": "A"
+  },
+  "hardpoints": {
+   "value": "7 處",
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 3175,
+   "src": "A"
+  },
+  "first_flight": {
+   "value": "1959-07-30",
+   "src": "A"
+  },
+  "seats": {
+   "value": "單座",
+   "src": "A"
+  },
+  "retired": {
+   "value": "仍在服役",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "engine_maker": {
+   "value": "奇異（GE）",
+   "src": "A"
+  },
+  "stol": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "refuel": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "intake": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "hobs": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "g_limit": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "stealth": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "極速",
+   "1,733",
+   "km/h",
+   "A"
+  ],
+  [
+   "作戰半徑",
+   "222",
+   "km",
+   "A"
+  ],
+  [
+   "航程",
+   "3,723",
+   "km",
+   "A"
+  ],
+  [
+   "產量",
+   "2,603",
+   "架",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "F-5A",
+   "year": 1959,
+   "note": "首飛年；自由鬥士",
+   "src": "A"
+  },
+  {
+   "name": "F-5E 虎 II",
+   "year": 1972,
+   "note": "首飛年；發動機更強、機翼加大",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "靠小體型與低速靈活打近距離空戰，並用便宜的價格把超音速機帶進小型空軍。",
+   "src": "A"
+  },
+  {
+   "text": "美國空軍與海軍用它扮演假想敵，陪其他戰機練空戰。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1977-07 至 1977-09",
+   "conflict": "歐加登戰爭",
+   "who": "衣索比亞空軍",
+   "result": "紀錄稱第 9 戰鬥中隊擊落 13 架 MiG-17 與 12 架 MiG-21；飛行員 Legesse Tefera 個人 6 或 7 架",
+   "src": "A"
+  },
+  {
+   "date": "1991-02-13",
+   "conflict": "波斯灣戰爭",
+   "who": "沙烏地皇家空軍",
+   "result": "1 架 F-5E 被地面火力擊落，飛行員陣亡",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Northrop F-5",
+   "url": "https://en.wikipedia.org/wiki/Northrop_F-5"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Northrop F-5",
+   "url": "https://de.wikipedia.org/wiki/Northrop_F-5"
+  }
+ },
+ "aliases": [
+  "f5",
+  "f-5a",
+  "f-5e",
+  "f-5f",
+  "tiger ii",
+  "freedom fighter",
+  "自由鬥士",
+  "虎式",
+  "中正號"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "m39",
+    "note": "M39A2；2 門，每門 280 發",
+    "src": "A"
+   }
+  ],
+  "aam": [
+   {
+    "id": "aim-9b",
+    "note": "翼尖兩枚",
+    "src": "A"
+   },
+   {
+    "id": "aim-120",
+    "note": "F-5S 與改良型 F-5E",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "agm-65",
+    "note": "部分升級型",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "EL/M-2032 雷達",
+    "note": "泰國升級型",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "Link-T／TH 資料鏈",
+    "note": "泰國升級型",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "General Electric J85-GE-21 後燃渦噴",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "bomb": [
+   {
+    "id": "gbu-10",
+    "note": "GBU-10，或 GBU-12",
+    "src": "de"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  },
+  "pod": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Northrop F-5",
+    "德文維基百科：Northrop F-5",
+    "西班牙文維基百科：Northrop F-5",
+    "法文維基百科：Northrop F-5 Freedom Fighter",
+    "義大利文維基百科：Northrop F-5",
+    "日文維基百科：F-5 (戦闘機)",
+    "韓文維基百科：노스롭 F-5",
+    "俄文維基百科：Northrop F-5",
+    "中文維基百科：F-5戰鬥機"
+   ]
+  }
+ },
+ "generation": {
+  "value": 3,
+  "src": "A",
+  "note": "F-5E；F-5A 屬第二代"
+ },
+ "units_note": "使用國超過三十個，部隊未逐一列出。"
+}

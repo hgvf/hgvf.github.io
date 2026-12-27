@@ -1,0 +1,240 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "durandal",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "penetrator",
+ "icon": "missile",
+ "name": {
+  "zh": "迪朗達爾反跑道炸彈",
+  "en": "Matra Durandal"
+ },
+ "year": 1977,
+ "maker": "馬特拉（現為 MBDA）",
+ "countries": [
+  "FR",
+  "US",
+  "AR",
+  "BR",
+  "CN",
+  "EC",
+  "EG",
+  "GR",
+  "JO",
+  "LY",
+  "OM",
+  "PK",
+  "TR",
+  "VE",
+  "KR"
+ ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "US": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "EC": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "OM": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ]
+ },
+ "summary": "專門破壞機場跑道的火箭助推炸彈：先靠降落傘減速立起來，再點火衝進混凝土裡爆炸，讓跑道下方鼓起，很難快速修好。",
+ "signature": [
+  {
+   "name": "降落傘減速、火箭鑽地",
+   "text": "低空投下後先開傘減速，彈頭朝下約 40 度時點燃火箭，把炸彈打進跑道下方再爆炸。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "na": "低空投放的炸彈，不滑翔"
+  },
+  "weight_kg": {
+   "value": 219,
+   "text": "200；德文條目列 219",
+   "src": "de"
+  },
+  "length_m": {
+   "value": 2.7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 22.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 100,
+   "note": "主裝藥，另有 15 公斤次裝藥",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "雙重裝藥，穿深 40 公分混凝土",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "次裝藥延遲 1 秒引爆",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 3 萬美元",
+   "src": "de"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Matra Durandal",
+    "德文維基百科：BLU-107 Durandal",
+    "法文維基百科：Matra Durandal",
+    "日文維基百科：デュランダル (爆弾)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "穿深",
+   "40",
+   "公分",
+   "A"
+  ],
+  [
+   "彈坑",
+   "5",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從低空 60 公尺以上投放，讓跑道同時有彈坑與隆起的混凝土板。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波灣戰爭（沙漠風暴行動）",
+   "who": "美國",
+   "result": "F-111E 從土耳其出發，夜間低空攻擊伊拉克機場跑道",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Matra Durandal",
+   "url": "https://en.wikipedia.org/wiki/Matra_Durandal"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：BLU-107 Durandal",
+   "url": "https://de.wikipedia.org/wiki/BLU-107_Durandal"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Matra Durandal",
+   "url": "https://fr.wikipedia.org/wiki/Matra_Durandal"
+  }
+ },
+ "aliases": [
+  "durandal",
+  "blu-107",
+  "matra durandal",
+  "杜蘭德爾"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "warhead": [
+   {
+    "name": "100 kg 主裝藥加 15 kg 次裝藥",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-111",
+    "note": "最多 12 枚",
+    "src": "A"
+   },
+   {
+    "id": "f-15e",
+    "src": "A"
+   },
+   {
+    "id": "mirage-2000",
+    "note": "8 枚",
+    "src": "fr"
+   },
+   {
+    "id": "jaguar",
+    "note": "6 枚",
+    "src": "fr"
+   },
+   {
+    "id": "kfir",
+    "src": "A"
+   },
+   {
+    "id": "q-5",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機轟炸瞄準具",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "美軍在 1980 年代採購的改良型叫 BLU-107/B，入地角更陡、可用更高速度投放。"
+}

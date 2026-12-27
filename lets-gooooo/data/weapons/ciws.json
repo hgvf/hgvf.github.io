@@ -17,6 +17,14 @@
   "US",
   "JP"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ]
+ },
  "hotspot": "ciws",
  "summary": "美國的雷達自動近迫武器，自行搜索、追蹤並開火，是艦上對付飛彈的最後防線。",
  "specs": {
@@ -235,7 +243,8 @@
  "equip": {
   "gun": [
    {
-    "name": "M61A1 火神 20 mm 六管轉管砲",
+    "id": "m61",
+    "note": "M61A1",
     "src": "WPX"
    }
   ],

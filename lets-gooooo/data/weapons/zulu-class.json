@@ -1,0 +1,614 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "zulu-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssk",
+ "icon": "ship",
+ "name": {
+  "zh": "祖魯級柴電潛艦（611 型）",
+  "en": "Zulu class (Project 611)"
+ },
+ "year": 1952,
+ "maker": "蘇聯北德文斯克與列寧格勒船廠",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯戰後第一種遠洋攻擊潛艦，深受德國 XXI 型影響，共 26 艘。其中 B-67 在 1955 年 9 月 16 日成為第一艘發射彈道飛彈的潛艦，6 艘改裝成世界最早的彈道飛彈潛艦。",
+ "specs": {
+  "displacement_surf_t": {
+   "value": 1905,
+   "src": "A"
+  },
+  "displacement_sub_t": {
+   "value": 2425,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 90,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 7.5,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 18,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 16,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 200,
+   "text": "200（極限）；170（作業）",
+   "src": "ru"
+  },
+  "endurance_days": {
+   "value": 75,
+   "src": "ru"
+  },
+  "range_nm": {
+   "value": 22000,
+   "text": "22,000（9.2 節）",
+   "src": "de"
+  },
+  "submerged_range_nm": {
+   "value": 15,
+   "text": "15（15.1 節全速）；拆砲後 16",
+   "src": "de"
+  },
+  "crew": {
+   "value": 70,
+   "src": "A"
+  },
+  "drive_type": {
+   "value": "柴電",
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "3 部柴油機與 3 部電動機，三軸推進",
+   "src": "A"
+  },
+  "recharge": {
+   "value": "服役不久後加裝通氣管，可在水下用柴油機充電",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 26,
+   "src": "A"
+  },
+  "submerged_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "quieting": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "battery": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "建造",
+   "26",
+   "艘",
+   "A"
+  ],
+  [
+   "魚雷",
+   "22",
+   "枚",
+   "A"
+  ],
+  [
+   "潛深",
+   "200",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "611",
+   "year": 1952,
+   "note": "攻擊型",
+   "src": "A"
+  },
+  {
+   "name": "V611",
+   "year": 1955,
+   "note": "B-67 試驗艦，兩管 R-11FM",
+   "src": "ru"
+  },
+  {
+   "name": "AV611",
+   "year": 1957,
+   "note": "量產的飛彈型，5 艘",
+   "src": "ru"
+  },
+  {
+   "name": "PV611",
+   "year": 1958,
+   "note": "B-67 改試水下發射",
+   "src": "ru"
+  }
+ ],
+ "usage": [
+  {
+   "text": "飛彈太長、艦身裝不下，得伸進加大的帆罩；發射前必須浮出水面並把飛彈升出帆罩。",
+   "src": "A"
+  },
+  {
+   "text": "船身設計後來發展成狐步級，再演變成高爾夫級彈道飛彈潛艦。",
+   "src": "A"
+  },
+  {
+   "text": "多艘改裝成試驗平台，測試後來揚基級、勝利級用的聲納與衛星通訊。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Zulu-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Zulu-class_submarine"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 611",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_611"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Projekt 611",
+   "url": "https://de.wikipedia.org/wiki/Projekt_611"
+  }
+ },
+ "aliases": [
+  "zulu",
+  "611",
+  "av611",
+  "祖魯"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "37D 柴油機 ×3",
+    "note": "各 2,000 匹馬力",
+    "src": "ru"
+   },
+   {
+    "name": "PG-102 電動機 ×1",
+    "note": "2,700 匹馬力",
+    "src": "ru"
+   },
+   {
+    "name": "PG-101 電動機 ×2",
+    "note": "各 1,350 匹馬力",
+    "src": "ru"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "主動雷達與雷達波偵測天線",
+    "src": "de"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "Tamir-5LS 聲納",
+    "src": "de"
+   },
+   {
+    "name": "NEL-4 測深儀",
+    "src": "de"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×10",
+    "note": "艦艏 6、艦艉 4",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "533 mm 魚雷",
+    "note": "22 枚，或 6 枚加 32 枚水雷",
+    "src": "ru"
+   },
+   {
+    "name": "AMD-1000 水雷",
+    "src": "ru"
+   }
+  ],
+  "strike": [
+   {
+    "id": "r-11fm",
+    "note": "改裝的 6 艘，每艘 1–2 枚",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "SM-24-ZIF 57 mm 雙聯裝砲",
+    "note": "1956 年前拆除",
+    "src": "ru"
+   },
+   {
+    "name": "2M-8 25 mm 雙聯裝防空砲",
+    "note": "1956 年前拆除",
+    "src": "ru"
+   }
+  ],
+  "cms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Zulu-class submarine",
+    "俄文維基百科：Подводные лодки проекта 611",
+    "德文維基百科：Projekt 611"
+   ]
+  }
+ },
+ "combat_note": "沒有查到擊沉紀錄。",
+ "ships": [
+  {
+   "name": "B-61",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1951-01-10",
+   "launched": "1951-07-26",
+   "commissioned": "1953-12-31",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-62",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1951-09-06",
+   "launched": "1952-04-29",
+   "commissioned": "1953-12-31",
+   "status": "decommissioned",
+   "note": "改成 AV611，後改 AV611Ts",
+   "src": "ru"
+  },
+  {
+   "name": "B-63",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1952-02-06",
+   "launched": "1952-07-17",
+   "commissioned": "1954-06-30",
+   "status": "decommissioned",
+   "note": "1978 年改名 B-863",
+   "src": "ru"
+  },
+  {
+   "name": "B-64",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1952-05-15",
+   "launched": "1952-11-29",
+   "commissioned": "1954-12-30",
+   "status": "decommissioned",
+   "note": "改裝成 P-10 巡弋飛彈試驗艦（P611）；1970 年改名 B-864",
+   "src": "ru"
+  },
+  {
+   "name": "B-65",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1952-07-24",
+   "launched": "1953-03-21",
+   "commissioned": "1954-12-06",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-66",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1952-12-15",
+   "launched": "1953-06-30",
+   "commissioned": "1954-12-29",
+   "status": "decommissioned",
+   "note": "1970 年改名 B-866",
+   "src": "ru"
+  },
+  {
+   "name": "B-67",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1953-03-26",
+   "launched": "1953-09-05",
+   "commissioned": "1956-06-30",
+   "status": "decommissioned",
+   "note": "世界第一艘發射彈道飛彈的潛艦（V611 試驗艦），後改 PV611、611RA",
+   "src": "ru"
+  },
+  {
+   "name": "B-68",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1953-06-06",
+   "launched": "1953-10-31",
+   "commissioned": "1955-11-27",
+   "status": "decommissioned",
+   "note": "改裝成 611RE，試驗聲納",
+   "src": "ru"
+  },
+  {
+   "name": "B-69",
+   "country": "SU",
+   "builder": "蘇多梅赫船廠（列寧格勒）",
+   "laid_down": "1953-09-14",
+   "launched": "1954-06-18",
+   "commissioned": "1955-12-31",
+   "status": "decommissioned",
+   "note": "改裝成 611P",
+   "src": "ru"
+  },
+  {
+   "name": "B-70",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1954-05-14",
+   "launched": "1955-09-18",
+   "commissioned": "1956-06-29",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-71",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1954-06-07",
+   "launched": "1956-05-19",
+   "commissioned": "1956-09-30",
+   "status": "decommissioned",
+   "note": "改裝成 611RU，試驗聲納",
+   "src": "ru"
+  },
+  {
+   "name": "B-72",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1953-11-16",
+   "launched": "1955-09-18",
+   "commissioned": "1956-06-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-73",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1954-08-16",
+   "launched": "1957-01-16",
+   "commissioned": "1957-11-30",
+   "status": "decommissioned",
+   "note": "改成 AV611、AV611K",
+   "src": "ru"
+  },
+  {
+   "name": "B-74",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1954-09-27",
+   "launched": "1956-06-05",
+   "commissioned": "1956-10-31",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-75",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1954-11-11",
+   "launched": "1956-07-08",
+   "commissioned": "1956-11-06",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-76",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1955-01-24",
+   "launched": "1956-08-25",
+   "commissioned": "1956-11-21",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-77",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1955-05-07",
+   "launched": "1956-09-20",
+   "commissioned": "1956-11-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-78",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1955-07-16",
+   "launched": "1957-06-13",
+   "commissioned": "1957-11-30",
+   "status": "decommissioned",
+   "note": "「摩爾曼斯克共青團員」；改成 AV611、AV611S、AV611D",
+   "src": "ru"
+  },
+  {
+   "name": "B-79",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1955-12-19",
+   "launched": "1957-07-16",
+   "commissioned": "1957-12-03",
+   "status": "decommissioned",
+   "note": "改成 AV611",
+   "src": "ru"
+  },
+  {
+   "name": "B-80",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1956-02-01",
+   "launched": "1957-01-16",
+   "commissioned": "1957-07-13",
+   "status": "scrapped",
+   "note": "曾在荷蘭當博物館船，2019 年拆解",
+   "src": "ru"
+  },
+  {
+   "name": "B-81",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1956-04-19",
+   "launched": "1957-01-16",
+   "commissioned": "1957-07-13",
+   "status": "decommissioned",
+   "note": "1970 年改名 B-881",
+   "src": "ru"
+  },
+  {
+   "name": "B-82",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1956-06-15",
+   "launched": "1957-05-12",
+   "commissioned": "1957-08-17",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-88",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1956-08-17",
+   "launched": "1957-07-04",
+   "commissioned": "1957-09-25",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-89",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1957-02-05",
+   "launched": "1957-09-21",
+   "commissioned": "1957-12-13",
+   "status": "decommissioned",
+   "note": "改成 AV611、AV611E",
+   "src": "ru"
+  },
+  {
+   "name": "B-90",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1956-10-25",
+   "launched": "1957-08-17",
+   "commissioned": "1957-10-30",
+   "status": "decommissioned",
+   "src": "ru"
+  },
+  {
+   "name": "B-91",
+   "country": "SU",
+   "builder": "北德文斯克造船廠（第 402 廠）",
+   "laid_down": "1957-01-25",
+   "launched": "1957-11-26",
+   "commissioned": "1958-07-15",
+   "status": "decommissioned",
+   "note": "改裝成 611P；1970 年改名 B-891",
+   "src": "ru"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

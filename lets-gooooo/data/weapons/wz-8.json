@@ -1,0 +1,241 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "wz-8",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "recon",
+ "icon": "jet",
+ "name": {
+  "zh": "無偵八型",
+  "en": "AVIC WZ-8"
+ },
+ "year": 2019,
+ "maker": "中國航空工業集團",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "air"
+  ]
+ },
+ "summary": "用火箭發動機推進的超高速偵察無人機，自己不能起飛，要由轟六M 掛到空中再投放。據流出的美國情報文件，部隊駐在安徽六安。",
+ "signature": [
+  {
+   "name": "空中投放的火箭動力",
+   "text": "自己不能起飛，由轟-6M 載機帶上高空放下，再點燃火箭加速到高空高速。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 8000,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 3704,
+   "text": "3 馬赫",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 50000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11.5,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 6.7,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "na": "偵察無人機，不帶戰鬥部"
+  },
+  "launch_method": {
+   "value": "由轟六M 掛載升空後投放，自己不能從地面起飛",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "YF50 火箭 ×2",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "mtow_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "payload_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "autonomy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "極速",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "升限",
+   "50,000",
+   "公尺",
+   "A"
+  ],
+  [
+   "航程",
+   "8,000",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在三萬公尺以上高速通過目標區拍照，讓一般防空飛彈很難攔到。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AVIC WZ-8",
+   "url": "https://en.wikipedia.org/wiki/AVIC_WZ-8"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：WZ-8 (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/WZ-8_(航空機)"
+  }
+ },
+ "aliases": [
+  "wz-8",
+  "无侦-8",
+  "無偵-8",
+  "dr-8"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "光電成像裝置",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "合成孔徑雷達",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "偵察裝備",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "轟六M 母機",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "YF50 液體火箭發動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AVIC WZ-8",
+    "日文維基百科：WZ-8 (航空機)",
+    "韓文維基百科：WZ-8",
+    "中文維基百科：无侦-8无人侦察机"
+   ]
+  }
+ },
+ "variants_note": "條目沒有列出改型。",
+ "combat_note": "沒有查到實戰紀錄。",
+ "units": [
+  {
+   "name": "10th Bomber Division",
+   "zh": "中國空軍轟炸機第 10 師",
+   "country": "CN",
+   "branch": "空軍",
+   "status": "active",
+   "note": "東部戰區空軍，六安與安慶機場",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "p-18",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "radar",
  "role": "ground",
@@ -21,6 +21,26 @@
   "HU",
   "VN"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "RS": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "HU": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ]
+ },
  "summary": "車載米波對空警戒雷達。波長約兩公尺，匿蹤外形對它的效果較差；1999 年 F-117 被擊落的那一夜，南斯拉夫飛彈營就有一部 P-18。",
  "specs": {
   "band": {
@@ -58,15 +78,14 @@
    "value": null,
    "searched": [
     "Wikipedia：P-18 radar",
-    "俄文維基百科：П-18"
+    "俄文維基百科：П-18",
+    "Wikipedia（法文）：Radar P-18"
    ]
   },
   "weight_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：P-18 radar",
-    "俄文維基百科：П-18"
-   ]
+   "value": 13,
+   "note": "每輛車",
+   "src": "WDE"
   },
   "radar_type": {
    "value": "二維機械掃描，16 組八木天線",
@@ -141,6 +160,11 @@
    "type": "維基",
    "title": "俄文維基百科：П-18",
    "url": "https://ru.wikipedia.org/wiki/П-18"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：P-18",
+   "url": "https://de.wikipedia.org/wiki/P-18"
   }
  },
  "equip": {

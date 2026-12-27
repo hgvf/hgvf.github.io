@@ -1,0 +1,365 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "heron",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "recon",
+ "icon": "jet",
+ "name": {
+  "zh": "蒼鷺無人機（IAI Heron）",
+  "en": "IAI Heron"
+ },
+ "year": 2005,
+ "maker": "以色列航太工業",
+ "countries": [
+  "IL",
+  "IN",
+  "AZ",
+  "BR",
+  "CA",
+  "DE",
+  "EC",
+  "GR",
+  "SG",
+  "TR",
+  "AU",
+  "FR"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "IN": [
+   "army",
+   "air",
+   "navy"
+  ],
+  "AZ": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "CA": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "EC": [
+   "navy"
+  ],
+  "GR": [
+   "air",
+   "coast"
+  ],
+  "SG": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "FR": [
+   "air"
+  ]
+ },
+ "summary": "以色列的中空長航時偵察無人機，曾連續飛行 52 小時。外銷到十多國，加拿大與澳洲都曾租用它在阿富汗執行偵察。",
+ "specs": {
+  "range": {
+   "value": 1000,
+   "text": "視距 250；衛星控制 1,000",
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": 52,
+   "note": "實際任務時間較短",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 207,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 10000,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 1150,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.5,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 16.6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "偵察無人機，出口型都不帶武器"
+  },
+  "launch_method": {
+   "value": "跑道滑跑起降，可全自動",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "每架約 440 萬到 4,660 萬美元，依合約內容",
+   "src": "ru"
+  },
+  "autonomy": {
+   "value": "可預設航線全自主飛行；失去聯絡會自己飛回降落",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Rotax 916 活塞 ×1",
+   "src": "A"
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Heron",
+    "俄文維基百科：IAI Heron",
+    "德文維基百科：IAI Heron",
+    "法文維基百科：IAI Heron",
+    "義大利文維基百科：IAI Heron",
+    "日文維基百科：ヘロン (航空機・イスラエル)",
+    "韓文維基百科：IAI 헤론"
+   ]
+  },
+  "engine_maker": {
+   "value": "羅塔斯（BRP-Rotax）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滯空",
+   "52",
+   "小時",
+   "A"
+  ],
+  [
+   "升限",
+   "10,000",
+   "公尺",
+   "A"
+  ],
+  [
+   "酬載",
+   "250",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "原型機首飛",
+   "year": 1994,
+   "src": "A"
+  },
+  {
+   "name": "以色列國防軍採購",
+   "year": 2005,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "長時間監視邊境與海面，把影像即時傳回地面站。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2008-12",
+   "conflict": "加薩戰爭（鑄鉛行動）",
+   "who": "以色列",
+   "result": "大量用於偵察與指示目標",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：IAI Heron",
+   "url": "https://en.wikipedia.org/wiki/IAI_Heron"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：IAI Heron",
+   "url": "https://ru.wikipedia.org/wiki/IAI_Heron"
+  }
+ },
+ "aliases": [
+  "heron",
+  "machatz-1",
+  "shoval",
+  "蒼鷺",
+  "harfang",
+  "eitan"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "熱像儀與白光攝影機",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "合成孔徑雷達",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "通信與電子情報裝備",
+    "src": "A"
+   },
+   {
+    "name": "偵察感測器",
+    "note": "合計 250 kg",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Rotax 916 活塞發動機",
+    "note": "×1，後推螺旋槳",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "視距資料鏈",
+    "note": "250 km",
+    "src": "A"
+   },
+   {
+    "name": "衛星或空中中繼",
+    "note": "1,000 km",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IAI Heron",
+    "俄文維基百科：IAI Heron",
+    "德文維基百科：IAI Heron",
+    "法文維基百科：IAI Heron",
+    "義大利文維基百科：IAI Heron",
+    "日文維基百科：ヘロン (航空機・イスラエル)",
+    "韓文維基百科：IAI 헤론"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Israeli Air Force",
+   "zh": "以色列空軍",
+   "country": "IL",
+   "branch": "空軍",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Indian Army",
+   "zh": "印度陸軍",
+   "country": "IN",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 30,
+   "note": "Mk1 超過 30 架，另有 Mk2 4 架",
+   "src": "A"
+  },
+  {
+   "name": "Indian Navy",
+   "zh": "印度海軍",
+   "country": "IN",
+   "branch": "海軍",
+   "status": "active",
+   "qty": 8,
+   "note": "Mk1 約 8 架",
+   "src": "A"
+  },
+  {
+   "name": "Indian Air Force",
+   "zh": "印度空軍",
+   "country": "IN",
+   "branch": "空軍",
+   "status": "active",
+   "note": "Mk1 數量不明，Mk2 4 架",
+   "src": "A"
+  },
+  {
+   "name": "German Air Force",
+   "zh": "德國空軍",
+   "country": "DE",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 3,
+   "note": "2010 年起租用",
+   "src": "A"
+  },
+  {
+   "name": "Azerbaijani Air Forces",
+   "zh": "亞塞拜然空軍",
+   "country": "AZ",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 5,
+   "src": "A"
+  },
+  {
+   "name": "Brazilian Air Force",
+   "zh": "巴西空軍",
+   "country": "BR",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 2,
+   "note": "原屬聯邦警察",
+   "src": "A"
+  },
+  {
+   "name": "Royal Canadian Air Force",
+   "zh": "加拿大皇家空軍",
+   "country": "CA",
+   "branch": "空軍",
+   "status": "retired",
+   "qty": 2,
+   "note": "2011 年仍有 2 架",
+   "src": "A"
+  },
+  {
+   "name": "Ecuadorian Navy",
+   "zh": "厄瓜多海軍",
+   "country": "EC",
+   "branch": "海軍",
+   "status": "active",
+   "qty": 2,
+   "src": "A"
+  },
+  {
+   "name": "Hellenic Air Force",
+   "zh": "希臘空軍",
+   "country": "GR",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 3,
+   "note": "2019 年 12 月起租用，2021 年 6 月服役",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

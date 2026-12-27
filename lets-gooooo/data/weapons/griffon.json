@@ -1,0 +1,254 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "griffon",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "獅鷲六輪多用途裝甲車",
+  "en": "VBMR Griffon"
+ },
+ "year": 2019,
+ "maker": "KNDS France、Arquus、Thales",
+ "countries": [
+  "FR",
+  "BE"
+ ],
+ "branches": {
+  "FR": [
+   "army"
+  ],
+  "BE": [
+   "army"
+  ]
+ },
+ "summary": "法國「蠍式」現代化計畫的主角，取代老舊的 VAB。每輛車都接上同一套戰場資訊網，偵測到雷射、槍聲或飛彈發射，全隊同時看得到。",
+ "specs": {
+  "crew": {
+   "value": 2,
+   "text": "2；另載步兵 8",
+   "src": "A"
+  },
+  "troops": {
+   "value": 8,
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "T1 Hornet 遙控武器站：12.7 mm、7.62 mm 機槍或 40 mm 榴彈機槍",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Renault Trucks 六缸渦輪柴油機",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "Renault Trucks（Arquus）",
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 400,
+   "src": "A"
+  },
+  "armor": {
+   "value": "STANAG 4569 四級，可加模組裝甲",
+   "src": "A"
+  },
+  "soft_kill": {
+   "value": "雷射告警、飛彈發射偵測、槍聲偵測、紅外線與防路邊炸彈干擾器；GALIX 煙幕彈 8 管",
+   "src": "A"
+  },
+  "fording_m": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "bms": {
+   "value": "SICS 蠍式戰鬥資訊系統",
+   "src": "A"
+  },
+  "stabilizer": {
+   "value": "T1 Hornet 遙控武器站具陀螺穩定",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "150 萬歐元（2017 年幣值，標準運兵型）",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "SICS 與槍聲偵測自動引導武器站",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "na": "na 只裝機槍或榴彈機槍遙控武器站，沒有主砲彈艙"
+  },
+  "built_count": {
+   "value": 723,
+   "text": "已交付 723；計畫 1,872",
+   "src": "A"
+  },
+  "obstacle": {
+   "value": "跨越 1 m 壕溝、攀越 50 cm 直階",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 25,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.6,
+   "src": "fr"
+  },
+  "width_m": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 3.7,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 90,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 800,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 16.0,
+   "note": "400 hp ÷ 25 t 換算",
+   "src": "A"
+  },
+  "era": {
+   "value": null,
+   "searched": [
+    "Wikipedia：VBMR Griffon",
+    "法文維基百科：VBMR Griffon"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "25",
+   "公噸",
+   "A"
+  ],
+  [
+   "極速",
+   "90",
+   "km/h",
+   "A"
+  ],
+  [
+   "產量",
+   "723",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Griffon VTT",
+   "year": 2019,
+   "note": "首批交付 92 輛",
+   "src": "A"
+  },
+  {
+   "name": "Griffon MEPAC",
+   "year": 2024,
+   "note": "120 mm 迫砲型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "載一個步兵班，並把感測器資料即時分享給同隊的豹式偵察車與指揮所。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2021",
+   "conflict": "薩赫爾新月形沙丘行動",
+   "who": "法國陸軍",
+   "result": "首次海外部署",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：VBMR Griffon",
+   "url": "https://en.wikipedia.org/wiki/VBMR_Griffon"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：VBMR Griffon",
+   "url": "https://fr.wikipedia.org/wiki/VBMR_Griffon"
+  }
+ },
+ "aliases": [
+  "vbmr griffon",
+  "獅鷲",
+  "蠍式計畫",
+  "scorpion"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "T1 Hornet 遙控武器站",
+    "note": "12.7 mm 機槍",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "T2 Hornet Lite 遙控武器站",
+    "note": "7.62 mm",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "Antares 全周影像與雷射告警系統",
+    "src": "A"
+   },
+   {
+    "name": "槍聲偵測系統",
+    "src": "A"
+   }
+  ],
+  "aps": [
+   {
+    "name": "GALIX 80 mm 煙幕彈",
+    "note": "8 管",
+    "src": "A"
+   },
+   {
+    "name": "紅外線干擾器",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Renault Trucks 六缸渦輪柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "SICS 蠍式戰鬥資訊系統",
+    "src": "A"
+   },
+   {
+    "name": "CONTACT 軟體無線電",
+    "src": "A"
+   }
+  ]
+ },
+ "units_note": "部隊未逐一列出。"
+}

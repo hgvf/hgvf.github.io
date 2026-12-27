@@ -1,0 +1,229 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "penguin",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "light",
+ "icon": "missile",
+ "name": {
+  "zh": "企鵝",
+  "en": "Penguin (AGM-119)"
+ },
+ "year": 1972,
+ "maker": "康斯堡",
+ "countries": [
+  "NO",
+  "US",
+  "AU",
+  "BR",
+  "ES",
+  "GR",
+  "KR",
+  "NZ",
+  "SE",
+  "TR",
+  "UA"
+ ],
+ "branches": {
+  "NO": [
+   "navy",
+   "air"
+  ],
+  "US": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "BR": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "NZ": [
+   "navy"
+  ],
+  "SE": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
+ "summary": "挪威為峽灣海岸戰設計的短程反艦飛彈，用被動紅外線尋標，不發雷達波，對方難以察覺。美國海軍的海鷹直升機長期用它，後繼者就是 NSM。",
+ "specs": {
+  "range": {
+   "value": 55,
+   "text": "34 以上（Mk 2）；55 以上（Mk 3）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 385,
+   "text": "385（Mk 2）；370（Mk 3）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.2,
+   "text": "3.0（Mk 2）；3.2（Mk 3）",
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": 130,
+   "text": "120（Mk 2）；130（Mk 3）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Penguin (missile)",
+    "日文維基百科：ペンギン (ミサイル)",
+    "德文維基百科：AGM-119 Penguin",
+    "法文維基百科：Penguin (missile)",
+    "俄文維基百科：Penguin (ракета)",
+    "中文維基百科：AGM-119企鵝反艦飛彈"
+   ]
+  },
+  "diameter_cm": {
+   "value": 28,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.4,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Penguin (missile)",
+    "日文維基百科：ペンギン (ミサイル)",
+    "德文維基百科：AGM-119 Penguin",
+    "法文維基百科：Penguin (missile)",
+    "俄文維基百科：Penguin (ракета)",
+    "中文維基百科：AGM-119企鵝反艦飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Penguin (missile)",
+    "日文維基百科：ペンギン (ミサイル)",
+    "德文維基百科：AGM-119 Penguin",
+    "法文維基百科：Penguin (missile)",
+    "俄文維基百科：Penguin (ракета)",
+    "中文維基百科：AGM-119企鵝反艦飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Penguin (missile)",
+    "日文維基百科：ペンギン (ミサイル)",
+    "德文維基百科：AGM-119 Penguin",
+    "法文維基百科：Penguin (missile)",
+    "俄文維基百科：Penguin (ракета)",
+    "中文維基百科：AGM-119企鵝反艦飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "55",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "130",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "可以繞過島嶼再轉向目標，從峽灣後方偷襲登陸艦隊。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Penguin (missile)",
+   "url": "https://en.wikipedia.org/wiki/Penguin_(missile)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ペンギン (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/ペンギン_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "agm-119",
+  "penguin mk2",
+  "penguin mk3",
+  "rb 12",
+  "企鵝飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋被動紅外線尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲彈頭",
+    "note": "延遲引信，穿入船內才爆",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "SH-60B 海鷹直升機",
+    "note": "Mk 2 Mod 7",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Penguin (missile)",
+    "日文維基百科：ペンギン (ミサイル)",
+    "德文維基百科：AGM-119 Penguin",
+    "法文維基百科：Penguin (missile)",
+    "俄文維基百科：Penguin (ракета)",
+    "中文維基百科：AGM-119企鵝反艦飛彈"
+   ]
+  }
+ },
+ "variants_note": "Mk 1／Mk 2 為艦射，Mk 2 Mod 7 由直升機發射，Mk 3 由 F-16 發射。",
+ "combat_note": "沒有查到對敵艦的實戰戰果。"
+}

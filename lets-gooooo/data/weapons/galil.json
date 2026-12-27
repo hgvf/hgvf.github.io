@@ -1,0 +1,382 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "galil",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "加利爾突擊步槍",
+  "en": "IWI Galil"
+ },
+ "year": 1972,
+ "maker": "以色列軍事工業公司（IMI）",
+ "countries": [
+  "IL",
+  "BO",
+  "BW",
+  "BR",
+  "CM",
+  "CF",
+  "TD",
+  "CL",
+  "CO",
+  "CG",
+  "CR",
+  "CD",
+  "DJ",
+  "SV",
+  "EE",
+  "SZ",
+  "GQ",
+  "FJ",
+  "GE",
+  "GT",
+  "HT",
+  "IN",
+  "ID",
+  "IT",
+  "KE",
+  "LS",
+  "MY",
+  "MX",
+  "ME",
+  "MM",
+  "NP",
+  "NI",
+  "PG",
+  "PY",
+  "PE",
+  "PH",
+  "RW",
+  "SL",
+  "SN",
+  "ZA",
+  "TZ",
+  "TH",
+  "TT",
+  "TO",
+  "UG",
+  "US",
+  "UA",
+  "VN"
+ ],
+ "branches": {
+  "IL": [
+   "army"
+  ],
+  "BO": [
+   "army"
+  ],
+  "BW": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "CM": [
+   "army"
+  ],
+  "CF": [
+   "army"
+  ],
+  "TD": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "CO": [
+   "army"
+  ],
+  "CG": [
+   "army"
+  ],
+  "CR": [
+   "army"
+  ],
+  "CD": [
+   "army"
+  ],
+  "DJ": [
+   "army"
+  ],
+  "SV": [
+   "army"
+  ],
+  "EE": [
+   "army"
+  ],
+  "SZ": [
+   "army"
+  ],
+  "GQ": [
+   "army"
+  ],
+  "FJ": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "GT": [
+   "army"
+  ],
+  "HT": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IT": [
+   "army"
+  ],
+  "KE": [
+   "army"
+  ],
+  "LS": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "ME": [
+   "army"
+  ],
+  "MM": [
+   "army"
+  ],
+  "NP": [
+   "army"
+  ],
+  "NI": [
+   "army"
+  ],
+  "PG": [
+   "army"
+  ],
+  "PY": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "RW": [
+   "army"
+  ],
+  "SL": [
+   "army"
+  ],
+  "SN": [
+   "army"
+  ],
+  "ZA": [
+   "army"
+  ],
+  "TZ": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "TT": [
+   "army"
+  ],
+  "TO": [
+   "army"
+  ],
+  "UG": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ]
+ },
+ "summary": "以色列以芬蘭 Rk 62、也就是 AK 系的機構改出來的 5.56 mm 步槍。槍架可以當剪鐵絲的鉗子，護木前端還能開瓶蓋，免得士兵拿彈匣口去開。",
+ "signature": [
+  {
+   "name": "內建剪鐵絲鉗與開瓶器",
+   "text": "兩腳架收起來可以當鐵絲鉗，護木前端能開瓶蓋，免得士兵用彈匣口去開，把彈匣弄壞。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO；7.62×51 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，長行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "35、50 發彈匣（5.56 mm）；25 發彈匣（7.62 mm）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 650,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 950,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 410,
+   "note": "Galil ARM",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 460,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.987,
+   "note": "Galil ARM",
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 3.95,
+   "note": "Galil AR",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "翻轉式照門與準星，附夜光",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IWI Galil",
+    "德文維基百科：IWI Galil",
+    "法文維基百科：IWI Galil",
+    "義大利文維基百科：IWI Galil",
+    "日文維基百科：IMI ガリル",
+    "韓文維基百科：갈릴 소총",
+    "俄文維基百科：Галиль (автомат)",
+    "中文維基百科：IMI加利爾突擊步槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：IWI Galil",
+    "德文維基百科：IWI Galil",
+    "法文維基百科：IWI Galil",
+    "義大利文維基百科：IWI Galil",
+    "日文維基百科：IMI ガリル",
+    "韓文維基百科：갈릴 소총",
+    "俄文維基百科：Галиль (автомат)",
+    "中文維基百科：IMI加利爾突擊步槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "650",
+   "發/分",
+   "A"
+  ],
+  [
+   "槍管",
+   "460",
+   "mm",
+   "A"
+  ],
+  [
+   "重量",
+   "3.95",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "以色列陸軍 1970 年代起使用。",
+   "src": "A"
+  },
+  {
+   "text": "哥倫比亞授權生產，是哥倫比亞軍隊的制式步槍。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "黎巴嫩戰爭",
+   "who": "以色列",
+   "result": "以軍步兵使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：IWI Galil",
+   "url": "https://en.wikipedia.org/wiki/IWI_Galil"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：IWI Galil",
+   "url": "https://de.wikipedia.org/wiki/IWI_Galil"
+  }
+ },
+ "aliases": [
+  "加利爾",
+  "imi galil",
+  "galil arm",
+  "加利爾步槍",
+  "galil sar"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 步槍彈",
+    "src": "A"
+   },
+   {
+    "name": "7.62×51 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "翻轉式照門與準星",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "ARM 有兩腳架與提把，AR 是標準型，SAR 是短槍管型，Galatz 是狙擊型；後繼的 Galil ACE 由 IWI 推出。"
+}

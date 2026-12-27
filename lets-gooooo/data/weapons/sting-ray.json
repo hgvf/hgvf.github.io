@@ -1,0 +1,232 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sting-ray",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "鬼鰻輕型魚雷",
+  "en": "Sting Ray"
+ },
+ "year": 1983,
+ "maker": "馬可尼水下系統（今 BAE 系統）",
+ "countries": [
+  "GB",
+  "NO",
+  "TH",
+  "RO"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ],
+  "TH": [
+   "navy"
+  ],
+  "RO": [
+   "navy"
+  ]
+ },
+ "summary": "英國自行研發的輕型反潛魚雷，為了不再依賴美國魚雷而生。以海水電池與噴射推進器前進，相對安靜；福克蘭戰爭時還沒正式服役，就已裝上軍艦與獵迷巡邏機出征。",
+ "specs": {
+  "range": {
+   "value": 11,
+   "text": "8–11",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 750,
+   "text": "約 20 到 750",
+   "src": "ja"
+  },
+  "weight_kg": {
+   "value": 267,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.6,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": 45,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "錐形裝藥（銅襯層），穿透潛艦耐壓殼",
+   "src": "ja"
+  },
+  "guidance": {
+   "value": "主動／被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "鎂／氯化銀海水電池，電動機帶動噴射推進器",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "巡防艦、驅逐艦、直升機、獵迷與 P-8 巡邏機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 140 萬英鎊（Mod 1，2001 年）",
+   "src": "ja"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sting Ray (torpedo)",
+    "日文維基百科：スティングレイ (魚雷)",
+    "德文維基百科：Stingray (Torpedo)",
+    "法文維基百科：Sting Ray (torpille)",
+    "義大利文維基百科：Stingray (siluro)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "11",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "45",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "750",
+   "公尺",
+   "ja"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Sting Ray Mod 0",
+   "year": 1983,
+   "src": "A"
+  },
+  {
+   "name": "Sting Ray Mod 1",
+   "year": 2001,
+   "note": "加上對付小型柴電潛艦的鈍感錐形裝藥彈頭，改善淺水表現；年份為單價出處年",
+   "src": "ja"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從空中投下後以降落傘減速，入水啟動電池，自己搜索並追上潛艦。",
+   "src": "A"
+  },
+  {
+   "text": "取代向美國採購的 Mk 44 與 Mk 46。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-04-19",
+   "conflict": "福克蘭戰爭",
+   "who": "英國皇家海軍熱心號與獵迷巡邏機",
+   "result": "正式服役前就秘密裝上，隨艦隊南下",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sting Ray (torpedo)",
+   "url": "https://en.wikipedia.org/wiki/Sting_Ray_(torpedo)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：スティングレイ (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/スティングレイ_(魚雷)"
+  }
+ },
+ "aliases": [
+  "sting ray",
+  "stingray",
+  "刺魟魚雷",
+  "鬼鰻 魚雷",
+  "sting ray mod 1"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動噴射推進器",
+    "note": "鎂／氯化銀海水電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "45 kg 錐形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sting Ray (torpedo)",
+    "日文維基百科：スティングレイ (魚雷)",
+    "德文維基百科：Stingray (Torpedo)",
+    "法文維基百科：Sting Ray (torpille)",
+    "義大利文維基百科：Stingray (siluro)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "艦載魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sting Ray (torpedo)",
+    "日文維基百科：スティングレイ (魚雷)",
+    "德文維基百科：Stingray (Torpedo)",
+    "法文維基百科：Sting Ray (torpille)",
+    "義大利文維基百科：Stingray (siluro)"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "搜索",
+   "method": "主動或被動聲納",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ]
+}

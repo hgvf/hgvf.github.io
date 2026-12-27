@@ -1,0 +1,253 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-93-torpedo",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "93 式氧氣魚雷（長矛）",
+  "en": "Type 93 torpedo"
+ },
+ "year": 1933,
+ "maker": "日本海軍吳工廠",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "二戰最強的水面艦魚雷：用純氧助燃，跑得比對手遠好幾倍，又幾乎不冒氣泡。日軍靠它在瓜達康納爾夜戰屢屢得手，但甲板上的氧氣魚雷一旦中彈，也常把自己的軍艦炸沉。",
+ "signature": [
+  {
+   "name": "純氧推進",
+   "text": "用壓縮氧氣代替空氣助燃，同樣的氣瓶能多裝近五倍氧化劑，所以跑得更遠；廢氣又容易溶在水裡，幾乎看不到航跡。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 40.4,
+   "text": "22（48–50 節）；40.4（34–36 節）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 52,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 torpedo",
+    "德文維基百科：Torpedo Typ 93",
+    "法文維基百科：Torpille Type 93",
+    "義大利文維基百科：Type 93 (siluro)",
+    "日文維基百科：酸素魚雷",
+    "韓文維基百科：산소어뢰",
+    "俄文維基百科：Тип 93 (торпеда)",
+    "中文維基百科：九三式魚雷"
+   ]
+  },
+  "weight_kg": {
+   "value": 2700,
+   "src": "de"
+  },
+  "length_m": {
+   "value": 9,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 61,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 490,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "97 式炸藥，比 TNT 強約 7%",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "煤油加純氧的濕式加熱活塞引擎",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "日本巡洋艦與驅逐艦 610 mm 魚雷管",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 torpedo",
+    "德文維基百科：Torpedo Typ 93",
+    "法文維基百科：Torpille Type 93",
+    "義大利文維基百科：Type 93 (siluro)",
+    "日文維基百科：酸素魚雷",
+    "韓文維基百科：산소어뢰",
+    "俄文維基百科：Тип 93 (торпеда)",
+    "中文維基百科：九三式魚雷"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 torpedo",
+    "德文維基百科：Torpedo Typ 93",
+    "法文維基百科：Torpille Type 93",
+    "義大利文維基百科：Type 93 (siluro)",
+    "日文維基百科：酸素魚雷",
+    "韓文維基百科：산소어뢰",
+    "俄文維基百科：Тип 93 (торпеда)",
+    "中文維基百科：九三式魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "40.4",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "52",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "490",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "夜間由驅逐艦與巡洋艦成群齊射，在對方以為安全的距離外出手。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1942-02-27",
+   "conflict": "爪哇海海戰",
+   "who": "日本重巡洋艦羽黑",
+   "result": "從約 2 萬公尺外命中並擊沉荷蘭驅逐艦科頓納爾號",
+   "src": "A"
+  },
+  {
+   "date": "1943-07-05",
+   "conflict": "庫拉灣海戰前夕",
+   "who": "日本驅逐艦新月號",
+   "result": "從 1.7 至 2 萬公尺外擊沉美國驅逐艦史壯號",
+   "src": "A"
+  },
+  {
+   "date": "1944-10-25",
+   "conflict": "薩馬島海戰",
+   "who": "日本重巡洋艦鈴谷",
+   "result": "近失彈引爆自艦魚雷，火勢擴散後沉沒",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 93 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Type_93_torpedo"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Torpedo Typ 93",
+   "url": "https://de.wikipedia.org/wiki/Torpedo_Typ_93"
+  }
+ },
+ "aliases": [
+  "酸素魚雷",
+  "九三式魚雷",
+  "long lance",
+  "長矛魚雷",
+  "type 93"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "無導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "煤油與純氧活塞引擎",
+    "note": "先用壓縮空氣點火，再慢慢換成純氧",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "490 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 torpedo",
+    "德文維基百科：Torpedo Typ 93",
+    "法文維基百科：Torpille Type 93",
+    "義大利文維基百科：Type 93 (siluro)",
+    "日文維基百科：酸素魚雷",
+    "韓文維基百科：산소어뢰",
+    "俄文維基百科：Тип 93 (торпеда)",
+    "中文維基百科：九三式魚雷"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "610 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 torpedo",
+    "德文維基百科：Torpedo Typ 93",
+    "法文維基百科：Torpille Type 93",
+    "義大利文維基百科：Type 93 (siluro)",
+    "日文維基百科：酸素魚雷",
+    "韓文維基百科：산소어뢰",
+    "俄文維基百科：Тип 93 (торпеда)",
+    "中文維基百科：九三式魚雷"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 93 torpedo",
+    "德文維基百科：Torpedo Typ 93",
+    "法文維基百科：Torpille Type 93",
+    "義大利文維基百科：Type 93 (siluro)",
+    "日文維基百科：酸素魚雷",
+    "韓文維基百科：산소어뢰",
+    "俄文維基百科：Тип 93 (торпеда)",
+    "中文維基百科：九三式魚雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無導引，陀螺儀直線航行",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "潛艦用的縮小型是 95 式魚雷。"
+}

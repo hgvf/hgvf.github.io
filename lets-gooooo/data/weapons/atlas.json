@@ -1,0 +1,297 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "atlas",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "擎天神洲際彈道飛彈",
+  "en": "SM-65 Atlas"
+ },
+ "year": 1959,
+ "maker": "Convair（General Dynamics）",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "美國第一種實際服役的洲際飛彈。彈體薄到要靠內部壓力撐住，液態氧又不能久放，發射前得臨時加注；1965 年退役後，同一套設計繼續當太空火箭。",
+ "specs": {
+  "range": {
+   "value": 14500,
+   "text": "Atlas D 最遠約 14,500（9,000 哩）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SM-65 Atlas",
+    "俄文維基百科：SM-65 Atlas",
+    "中文維基百科：SM-65擎天神飛彈",
+    "日文維基百科：アトラス (ミサイル)",
+    "法文維基百科：SM-65 Atlas"
+   ]
+  },
+  "weight_kg": {
+   "value": 117900,
+   "text": "117,900（Atlas D，含彈頭；E／F 型 121,600）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 25,
+   "text": "22.9–25（依重返載具）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 305,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SM-65 Atlas",
+    "俄文維基百科：SM-65 Atlas",
+    "中文維基百科：SM-65擎天神飛彈",
+    "日文維基百科：アトラス (ミサイル)",
+    "法文維基百科：SM-65 Atlas"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 1400,
+   "text": "約 1,400（4,600 呎）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SM-65 Atlas",
+    "俄文維基百科：SM-65 Atlas",
+    "中文維基百科：SM-65擎天神飛彈",
+    "日文維基百科：アトラス (ミサイル)",
+    "法文維基百科：SM-65 Atlas"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SM-65 Atlas",
+    "俄文維基百科：SM-65 Atlas",
+    "中文維基百科：SM-65擎天神飛彈",
+    "日文維基百科：アトラス (ミサイル)",
+    "法文維基百科：SM-65 Atlas"
+   ]
+  },
+  "basing": {
+   "value": "地面發射臺、半埋式掩體，後期為發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 10,
+   "text": "F 型約 10；D／E 型約 15",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "一節半液體燃料（RP-1／液態氧），升空後拋掉兩具助推發動機",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "Mk 4 重返載具會放出聚酯薄膜氣球，模仿彈頭的雷達訊號",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "14,500",
+   "km",
+   "A"
+  ],
+  [
+   "高峰部署",
+   "129",
+   "枚",
+   "A"
+  ],
+  [
+   "彈頭當量",
+   "3.75",
+   "百萬噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Atlas D",
+   "year": 1959,
+   "note": "首批作戰型",
+   "src": "A"
+  },
+  {
+   "name": "Atlas E",
+   "year": 1961,
+   "note": "全慣性導引、半埋式掩體",
+   "src": "A"
+  },
+  {
+   "name": "Atlas F",
+   "year": 1962,
+   "note": "發射井型，72 枚",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "平時不加注，接到命令後才注入液態氧，再升起或豎起發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SM-65 Atlas",
+   "url": "https://en.wikipedia.org/wiki/SM-65_Atlas"
+  }
+ },
+ "aliases": [
+  "sm-65",
+  "cgm-16",
+  "hgm-16",
+  "atlas"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "無線電指令－慣性導引",
+    "note": "Atlas D，搭配 Burroughs 地面電腦",
+    "src": "A"
+   },
+   {
+    "name": "全慣性導引",
+    "note": "Atlas E／F",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "液體燃料主發動機加兩具可拋助推發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W49 熱核彈頭",
+    "note": "1.44 百萬噸，Atlas D",
+    "src": "A"
+   },
+   {
+    "name": "W38 熱核彈頭",
+    "note": "3.75 百萬噸，Atlas E／F",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "空爆或觸地引爆",
+    "note": "Mk 4 重返載具",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "半埋式掩體",
+    "note": "D／E 型，平放儲存、發射前豎起",
+    "src": "A"
+   },
+   {
+    "name": "地下發射井",
+    "note": "F 型，用升降機升上地面",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國空軍戰略飛彈中隊",
+    "note": "高峰時共 129 枚",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "576th Strategic Missile Squadron",
+   "zh": "第 576 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "加州范登堡空軍基地",
+   "qty": 3,
+   "status": "retired",
+   "note": "首批戒備的 3 枚 Atlas D",
+   "src": "A"
+  },
+  {
+   "name": "389th Strategic Missile Wing",
+   "zh": "第 389 戰略飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "懷俄明州華倫空軍基地",
+   "qty": 24,
+   "status": "retired",
+   "note": "第 564、565、566 中隊，1960–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "549th Strategic Missile Squadron",
+   "zh": "第 549 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "內布拉斯加州奧弗特空軍基地",
+   "qty": 9,
+   "status": "retired",
+   "note": "1961–1964 年",
+   "src": "A"
+  },
+  {
+   "name": "567th Strategic Missile Squadron",
+   "zh": "第 567 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "華盛頓州費爾柴德空軍基地",
+   "qty": 9,
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  },
+  {
+   "name": "548th Strategic Missile Squadron",
+   "zh": "第 548 戰略飛彈中隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "堪薩斯州福布斯空軍基地",
+   "qty": 9,
+   "status": "retired",
+   "note": "1961–1965 年",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "主承包",
+   "Convair",
+   "A"
+  ]
+ ]
+}

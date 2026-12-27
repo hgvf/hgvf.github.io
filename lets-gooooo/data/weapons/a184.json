@@ -1,0 +1,199 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "a184",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "A184 重型魚雷",
+  "en": "A184 torpedo"
+ },
+ "year": 1974,
+ "maker": "懷海德（今李奧納多）",
+ "countries": [
+  "IT",
+  "PE",
+  "TW"
+ ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ]
+ },
+ "summary": "義大利 1970 年代的線導重型魚雷，潛艦與水面艦都能發射。台灣 1986 年起配備在兩艘老舊的海獅級潛艦上。",
+ "specs": {
+  "range": {
+   "value": 25,
+   "text": "25（低速）；17（高速）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 38,
+   "text": "24（低速）；38（高速）",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 400,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1265,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "HBX-3 高爆藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導，終端聲納歸向",
+   "src": "ja"
+  },
+  "propulsion": {
+   "value": "銀鋅電池，對轉雙槳電動機",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦、水面艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：A184 torpedo",
+    "日文維基百科：A184",
+    "德文維基百科：A 184 (Torpedo)",
+    "法文維基百科：Torpille A.184",
+    "義大利文維基百科：A184",
+    "中文維基百科：A184魚雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "25",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "38",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "250",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "A184",
+   "year": 1974,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "義大利潛艦與西北風級巡防艦使用，後繼是黑鯊魚雷。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：A184 torpedo",
+   "url": "https://en.wikipedia.org/wiki/A184_torpedo"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：A184",
+   "url": "https://ja.wikipedia.org/wiki/A184"
+  }
+ },
+ "aliases": [
+  "a184",
+  "a-184",
+  "a.184"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "對轉雙槳電動機",
+    "note": "銀鋅電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "250 kg HBX-3 彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納歸向（Mod 3 加尾流）",
+   "note": "",
+   "src": "ja"
+  }
+ ],
+ "variants_note": "另有 A184 Mod 3（加上尾流歸向）；條目沒有寫明年份。",
+ "combat_note": "沒有查到實戰發射紀錄。"
+}

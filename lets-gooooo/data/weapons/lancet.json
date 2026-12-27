@@ -1,0 +1,248 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lancet",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "柳葉刀遊蕩彈藥",
+  "en": "ZALA Lancet"
+ },
+ "year": 2020,
+ "maker": "ZALA 航空集團（卡拉什尼科夫）",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ]
+ },
+ "summary": "俄國在烏克蘭戰場上最具代表性的遊蕩彈藥，常用來攻擊榴彈砲、防空系統與戰車，烏軍因此替火砲加上防護籠。",
+ "specs": {
+  "range": {
+   "value": 40,
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": 0.67,
+   "text": "40 分鐘",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 110,
+   "text": "巡航 110；俯衝 300",
+   "src": "fr"
+  },
+  "mtow_kg": {
+   "value": 12,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 3,
+   "text": "3；後期型超過 5",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光電與電視導引，操作員可一直控制到命中",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "彈射架射出，也能從小艇發射；2026 年有單兵用拋棄式發射筒",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "外銷約 300 萬盧布（3.5 萬美元）",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "操作員可控制到終端；機上控制裝置用了 NVIDIA Jetson TX2 模組",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZALA Lancet",
+    "法文維基百科：ZALA Lancet",
+    "德文維基百科：ZALA Lancet",
+    "義大利文維基百科：ZALA Lancet",
+    "日文維基百科：ランセット (航空機)",
+    "韓文維基百科：란쳇",
+    "俄文維基百科：ZALA Ланцет",
+    "中文維基百科：柳叶刀无人机"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZALA Lancet",
+    "法文維基百科：ZALA Lancet",
+    "德文維基百科：ZALA Lancet",
+    "義大利文維基百科：ZALA Lancet",
+    "日文維基百科：ランセット (航空機)",
+    "韓文維基百科：란쳇",
+    "俄文維基百科：ZALA Ланцет",
+    "中文維基百科：柳叶刀无人机"
+   ]
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZALA Lancet",
+    "法文維基百科：ZALA Lancet",
+    "德文維基百科：ZALA Lancet",
+    "義大利文維基百科：ZALA Lancet",
+    "日文維基百科：ランセット (航空機)",
+    "韓文維基百科：란쳇",
+    "俄文維基百科：ZALA Ланцет",
+    "中文維基百科：柳叶刀无人机"
+   ]
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZALA Lancet",
+    "法文維基百科：ZALA Lancet",
+    "德文維基百科：ZALA Lancet",
+    "義大利文維基百科：ZALA Lancet",
+    "日文維基百科：ランセット (航空機)",
+    "韓文維基百科：란쳇",
+    "俄文維基百科：ZALA Ланцет",
+    "中文維基百科：柳叶刀无人机"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：ZALA Lancet",
+    "法文維基百科：ZALA Lancet",
+    "德文維基百科：ZALA Lancet",
+    "義大利文維基百科：ZALA Lancet",
+    "日文維基百科：ランセット (航空機)",
+    "韓文維基百科：란쳇",
+    "俄文維基百科：ZALA Ланцет",
+    "中文維基百科：柳叶刀无人机"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "40",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "3",
+   "公斤",
+   "A"
+  ],
+  [
+   "俯衝",
+   "300",
+   "km/h",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "由偵察無人機先找到目標，再派柳葉刀飛過去俯衝攻擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2020-11",
+   "conflict": "敘利亞內戰",
+   "who": "俄羅斯",
+   "result": "第一次實戰測試",
+   "src": "A"
+  },
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "年底起大量攻擊防空系統、自走砲與戰車，擊中過 S-300、M777、CAESAR 等",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：ZALA Lancet",
+   "url": "https://en.wikipedia.org/wiki/ZALA_Lancet"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：ZALA Lancet",
+   "url": "https://fr.wikipedia.org/wiki/ZALA_Lancet"
+  }
+ },
+ "aliases": [
+  "lancet",
+  "zala lancet",
+  "ланцет",
+  "柳叶刀"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "光電攝影機",
+    "src": "A"
+   }
+  ],
+  "seeker": [
+   {
+    "name": "光電與電視導引裝置",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "高爆、破片或成形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "彈射架",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "電動馬達",
+    "src": "A"
+   }
+  ],
+  "comms": [
+   {
+    "name": "868–870 與 902–928 MHz 無線電鏈路",
+    "note": "兩個頻道加備用頻率",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "分成較大的 Lancet-3（12 kg）與較小的 Lancet-1（5 kg）；條目沒有各型年份。",
+ "units": [
+  {
+   "name": "Russian Army",
+   "zh": "俄羅斯陸軍",
+   "country": "RU",
+   "branch": "陸軍",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

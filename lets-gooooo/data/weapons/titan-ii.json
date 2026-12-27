@@ -1,0 +1,253 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "titan-ii",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "泰坦二型洲際彈道飛彈",
+  "en": "LGM-25C Titan II"
+ },
+ "year": 1962,
+ "maker": "Martin Company",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "美國服役過最大的洲際飛彈，帶一顆 900 萬噸級彈頭。改用可長期儲存的燃料，能在井裡加好注、60 秒內發射，1987 年退役後改當太空火箭。",
+ "specs": {
+  "range": {
+   "value": 16100,
+   "text": "16,100（8,700 浬）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：LGM-25C Titan II",
+    "俄文維基百科：LGM-25C Titan II",
+    "中文維基百科：泰坦2號運載火箭",
+    "日文維基百科：タイタンII (ミサイル)",
+    "德文維基百科：Titan II",
+    "法文維基百科：LGM-25C Titan II"
+   ]
+  },
+  "weight_kg": {
+   "value": 155000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 31.394,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 305,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 3600,
+   "src": "ja"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：LGM-25C Titan II",
+    "俄文維基百科：LGM-25C Titan II",
+    "中文維基百科：泰坦2號運載火箭",
+    "日文維基百科：タイタンII (ミサイル)",
+    "德文維基百科：Titan II",
+    "法文維基百科：LGM-25C Titan II"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：LGM-25C Titan II",
+    "俄文維基百科：LGM-25C Titan II",
+    "中文維基百科：泰坦2號運載火箭",
+    "日文維基百科：タイタンII (ミサイル)",
+    "德文維基百科：Titan II",
+    "法文維基百科：LGM-25C Titan II"
+   ]
+  },
+  "unit_cost": {
+   "value": "316 萬美元（1969 年）",
+   "src": "A"
+  },
+  "basing": {
+   "value": "發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 1,
+   "text": "60 秒內",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料（混肼 50／四氧化二氮），可長期儲存",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：LGM-25C Titan II",
+    "俄文維基百科：LGM-25C Titan II",
+    "中文維基百科：泰坦2號運載火箭",
+    "日文維基百科：タイタンII (ミサイル)",
+    "德文維基百科：Titan II",
+    "法文維基百科：LGM-25C Titan II"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "16,100",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭當量",
+   "9",
+   "百萬噸",
+   "A"
+  ],
+  [
+   "發射準備",
+   "60",
+   "秒內",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Titan II GLV",
+   "year": 1964,
+   "note": "發射雙子星太空船",
+   "src": "A"
+  },
+  {
+   "name": "Titan 23G",
+   "year": 1988,
+   "note": "退役飛彈改裝的衛星火箭",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "燃料平時就裝在彈內，收到命令後直接從井底點火。",
+   "src": "A"
+  },
+  {
+   "text": "燃料有毒又一碰就燃，洩漏很危險。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：LGM-25C Titan II",
+   "url": "https://en.wikipedia.org/wiki/LGM-25C_Titan_II"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：タイタンII (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/タイタンII_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "titan 2",
+  "lgm-25c"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "AC Delco 慣性測量單元，搭配 IBM ASC-15 電腦",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一節 LR87",
+    "src": "A"
+   },
+   {
+    "name": "第二節 LR91",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W53 熱核彈頭",
+    "note": "900 萬噸，裝在 Mk 6 重返載具",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "空爆或觸地引爆",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "地下發射井",
+    "note": "井內直接點火",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國空軍第 308、381、390 戰略飛彈聯隊",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "308th Strategic Missile Wing",
+   "zh": "第 308 戰略飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "阿肯色州小岩城空軍基地",
+   "status": "retired",
+   "note": "1962–1987 年",
+   "src": "A"
+  },
+  {
+   "name": "381st Strategic Missile Wing",
+   "zh": "第 381 戰略飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "堪薩斯州麥康納空軍基地",
+   "status": "retired",
+   "note": "1962–1986 年",
+   "src": "A"
+  },
+  {
+   "name": "390th Strategic Missile Wing",
+   "zh": "第 390 戰略飛彈聯隊",
+   "country": "US",
+   "branch": "空軍",
+   "base": "亞利桑那州戴維斯蒙森空軍基地",
+   "status": "retired",
+   "note": "1962–1984 年",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

@@ -1,0 +1,257 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aim-9x",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "AIM-9X 響尾蛇",
+  "en": "AIM-9X Sidewinder"
+ },
+ "year": 2003,
+ "maker": "雷神",
+ "countries": [
+  "US",
+  "CA",
+  "PT",
+  "TR",
+  "KW"
+ ],
+ "branches": {
+  "US": [
+   "air",
+   "navy",
+   "marines"
+  ],
+  "CA": [
+   "air"
+  ],
+  "PT": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ]
+ },
+ "summary": "響尾蛇系列的現役型：沿用上一代的發動機、引信與彈頭，換成影像紅外線尋標頭，彈體阻力更小、加裝向量噴嘴，配合頭盔瞄準可以打大角度側面的目標。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 38.1 萬美元（Block II，2019 年）",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 1,
+   "text": "約 1 km",
+   "src": "A"
+  },
+  "range": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "德文維基百科：AIM-9 Sidewinder",
+    "法文維基百科：AIM-9 Sidewinder",
+    "日文維基百科：サイドワインダー (ミサイル)",
+    "俄文維基百科：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 85.28,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.743,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "de"
+  },
+  "wingspan_m": {
+   "value": 0.2794,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 9.435,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.5,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "德文維基百科：AIM-9 Sidewinder",
+    "法文維基百科：AIM-9 Sidewinder",
+    "日文維基百科：サイドワインダー (ミサイル)",
+    "俄文維基百科：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "德文維基百科：AIM-9 Sidewinder",
+    "法文維基百科：AIM-9 Sidewinder",
+    "日文維基百科：サイドワインダー (ミサイル)",
+    "俄文維基百科：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "德文維基百科：AIM-9 Sidewinder",
+    "法文維基百科：AIM-9 Sidewinder",
+    "日文維基百科：サイドワインダー (ミサイル)",
+    "俄文維基百科：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "速度",
+   "2.5",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "85.28",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AIM-9X Block I",
+   "year": 2003,
+   "note": "影像紅外線尋標頭首型",
+   "src": "A"
+  },
+  {
+   "name": "AIM-9X Block II",
+   "year": 2015,
+   "note": "新引信與資料鏈，可發射後鎖定",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "飛行員轉頭用頭盔瞄準具看向目標就能鎖定，不必先把機頭對過去。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2026-03-01",
+   "conflict": "2026 年伊朗戰爭（友軍誤擊）",
+   "who": "科威特空軍 F/A-18C",
+   "result": "以 AIM-9M 與 AIM-9X 誤擊落 3 架美軍 F-15E",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AIM-9 Sidewinder",
+   "url": "https://en.wikipedia.org/wiki/AIM-9_Sidewinder"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AIM-9 Sidewinder",
+   "url": "https://de.wikipedia.org/wiki/AIM-9_Sidewinder"
+  }
+ },
+ "aliases": [
+  "aim-9x",
+  "sidewinder",
+  "aim-9x block ii",
+  "響尾蛇"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "影像紅外線尋標頭",
+    "note": "128×128 焦平面陣列",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 36 固體燃料火箭",
+    "note": "尾部加裝燃氣舵向量推力",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "WDU-17/B 環形高爆破片",
+    "note": "9.4 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "紅外線近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "德文維基百科：AIM-9 Sidewinder",
+    "法文維基百科：AIM-9 Sidewinder",
+    "日文維基百科：サイドワインダー (ミサイル)",
+    "俄文維基百科：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   },
+   {
+    "id": "f-15",
+    "src": "A"
+   },
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "f-22",
+    "src": "A"
+   },
+   {
+    "id": "f-35",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AIM-9 Sidewinder",
+    "德文維基百科：AIM-9 Sidewinder",
+    "法文維基百科：AIM-9 Sidewinder",
+    "日文維基百科：サイドワインダー (ミサイル)",
+    "俄文維基百科：AIM-9 Sidewinder",
+    "中文維基百科：AIM-9響尾蛇飛彈"
+   ]
+  }
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "a-192m",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-large",
+ "icon": "gun",
+ "name": {
+  "zh": "A-192M「阿爾馬特」130 mm 艦砲",
+  "en": "A-192M Armat"
+ },
+ "year": 2021,
+ "maker": "聖彼得堡兵工廠機械廠",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "把蘇聯雙管 AK-130 拿掉一根砲管的產物：射速變慢，但重量從近百噸降到 25 噸，讓 2,000 噸級的小船也裝得下 130 mm 大砲。配備於戈爾什科夫級。",
+ "specs": {
+  "caliber_mm": {
+   "value": 130,
+   "src": "ru"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：А-192",
+    "德文維基百科：Projekt 22350"
+   ]
+  },
+  "range_gun": {
+   "value": 23,
+   "text": "對海 23；對空 18",
+   "src": "ru"
+  },
+  "rate_of_fire": {
+   "value": 30,
+   "src": "ru"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：А-192",
+    "德文維基百科：Projekt 22350"
+   ]
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：А-192",
+    "德文維基百科：Projekt 22350"
+   ]
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：А-192",
+    "德文維基百科：Projekt 22350"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：А-192",
+    "德文維基百科：Projekt 22350"
+   ]
+  },
+  "weight_t": {
+   "value": 25,
+   "text": "25；M 型 24",
+   "src": "ru"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：А-192",
+    "德文維基百科：Projekt 22350"
+   ]
+  },
+  "fire_control": {
+   "value": "雷達射控",
+   "src": "ru"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "23",
+   "km",
+   "ru"
+  ],
+  [
+   "射速",
+   "30",
+   "發/分",
+   "ru"
+  ],
+  [
+   "全重",
+   "25",
+   "噸",
+   "ru"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "A-192P",
+   "year": 1991,
+   "note": "蘇聯解體前試驗，未服役",
+   "src": "ru"
+  },
+  {
+   "name": "A-192M",
+   "year": 2021,
+   "note": "開始量產",
+   "src": "ru"
+  }
+ ],
+ "usage": [
+  {
+   "text": "為 22350 型巡防艦（戈爾什科夫級）設計，能打海上、陸上與空中目標。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：А-192",
+   "url": "https://ru.wikipedia.org/wiki/А-192"
+  }
+ },
+ "aliases": [
+  "a-192m",
+  "a-192",
+  "армат",
+  "armat",
+  "а-192м"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "130 mm 砲彈",
+    "note": "全彈重 52.8 kg",
+    "src": "ru"
+   }
+  ],
+  "fc": [
+   {
+    "name": "射控雷達",
+    "src": "ru"
+   }
+  ],
+  "mount": [
+   {
+    "name": "單管自動砲塔",
+    "src": "ru"
+   }
+  ]
+ },
+ "combat_note": "查過的資料沒有單獨列出戰果。"
+}

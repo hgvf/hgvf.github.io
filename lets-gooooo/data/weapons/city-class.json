@@ -1,0 +1,430 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "city-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "mine",
+ "icon": "ship",
+ "name": {
+  "zh": "城市級反水雷母艦",
+  "en": "City-class mine countermeasures vessel"
+ },
+ "year": 2025,
+ "maker": "海軍集團、皮里烏造船",
+ "countries": [
+  "BE",
+  "NL"
+ ],
+ "branches": {
+  "BE": [
+   "navy"
+  ],
+  "NL": [
+   "navy"
+  ]
+ },
+ "summary": "比利時與荷蘭的新一代反水雷艦，本身不進雷區，靠無人艇、水下無人載具與無人機搜尋並炸毀水雷。",
+ "signature": [
+  {
+   "name": "無人載具獵雷母艦",
+   "text": "獵雷工作全由艦上放出的無人艇、水下載具與無人機完成，母艦本身留在雷區外。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "displacement_full_t": {
+   "value": 2845,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 82.6,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 17,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 3.8,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 15.3,
+   "src": "de"
+  },
+  "crew": {
+   "value": 33,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "ABC 12VDZC 柴油發電機 ×1、ABC 6DZC 柴油發電機 ×2、MEP 電動機 ×2",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 42910,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "2,845",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "15.3",
+   "節",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "放出無人艇與水下載具搜尋水雷，再派 K-STER C 遙控潛水器炸毀。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：City-class mine countermeasures vessel",
+   "url": "https://en.wikipedia.org/wiki/City-class_mine_countermeasures_vessel"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：City-Klasse (2025)",
+   "url": "https://de.wikipedia.org/wiki/City-Klasse_(2025)"
+  }
+ },
+ "aliases": [
+  "Vlissingen",
+  "弗利辛恩級",
+  "Oostende",
+  "奧斯坦德號",
+  "rMCM"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "ABC 12VDZC 柴油發電機",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "ABC 6DZC 柴油發電機",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "MEP 電動機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Polaris 戰鬥系統",
+    "src": "A"
+   },
+   {
+    "name": "MDMS 多無人載具任務系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "FLS 60 艦艏聲納",
+    "src": "A"
+   },
+   {
+    "name": "T18-M 拖曳聲納",
+    "src": "A"
+   },
+   {
+    "name": "A18-M 水下無人載具聲納",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Terma Scanter 搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "NS50 三維雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Sea Eagle FCEO 光電指揮儀",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "bofors-40mm",
+    "note": "×1",
+    "src": "A"
+   },
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "水砲",
+    "note": "×2",
+    "src": "A"
+   },
+   {
+    "name": "長程音響裝置（LRAD）",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "艦載無人機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "gun": {
+   "none": "條目列出的武裝裡沒有大口徑艦砲",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：City-class mine countermeasures vessel",
+    "德文維基百科：City-Klasse (2025)",
+    "法文維基百科：Classe City (guerre des mines)"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Oostende",
+   "pennant": "M-940",
+   "country": "BE",
+   "builder": "皮里烏造船（孔卡諾）／海軍集團",
+   "laid_down": "2021-11-30",
+   "launched": "2023-03-29",
+   "commissioned": "2025-11-03",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Tournai",
+   "pennant": "M-941",
+   "country": "BE",
+   "builder": "皮里烏造船（孔卡諾）／海軍集團",
+   "laid_down": "2023-03-29",
+   "launched": "2024-07-02",
+   "status": "trials",
+   "src": "A",
+   "note": "2026-09-25 交付"
+  },
+  {
+   "name": "Brugge",
+   "pennant": "M-942",
+   "country": "BE",
+   "builder": "皮里烏造船（孔卡諾）／海軍集團",
+   "laid_down": "2024-01-31",
+   "launched": "2025-04-30",
+   "status": "trials",
+   "src": "A",
+   "note": "預計 2026-12 交付"
+  },
+  {
+   "name": "Liège",
+   "pennant": "M-943",
+   "country": "BE",
+   "builder": "皮里烏造船（孔卡諾）／海軍集團",
+   "laid_down": "2025-01-21",
+   "status": "building",
+   "src": "A",
+   "note": "預計 2027-12 交付"
+  },
+  {
+   "name": "Antwerpen",
+   "pennant": "M-944",
+   "country": "BE",
+   "builder": "皮里烏造船（孔卡諾）／海軍集團",
+   "laid_down": "2026-01-13",
+   "status": "building",
+   "src": "A",
+   "note": "預計 2028-12 交付"
+  },
+  {
+   "name": "Rochefort",
+   "pennant": "M-945",
+   "country": "BE",
+   "builder": "皮里烏造船（孔卡諾）／海軍集團",
+   "status": "planned",
+   "src": "A",
+   "note": "預計 2029-12 交付"
+  },
+  {
+   "name": "Vlissingen",
+   "pennant": "M-840",
+   "country": "NL",
+   "laid_down": "2022-06-14",
+   "launched": "2023-09-29",
+   "status": "trials",
+   "src": "A",
+   "builder": "凱爾希普（洛里昂）",
+   "note": "2026-02-27 交付"
+  },
+  {
+   "name": "Scheveningen",
+   "pennant": "M-841",
+   "country": "NL",
+   "builder": "ATG 久爾久造船廠（羅馬尼亞）",
+   "laid_down": "2023-07-19",
+   "launched": "2024-11-05",
+   "status": "building",
+   "src": "A",
+   "note": "船體已下水，在法國艤裝"
+  },
+  {
+   "name": "IJmuiden",
+   "pennant": "M-842",
+   "country": "NL",
+   "builder": "ATG 久爾久造船廠（羅馬尼亞）",
+   "laid_down": "2024-06-11",
+   "status": "building",
+   "src": "A",
+   "note": "預計 2027-06 交付"
+  },
+  {
+   "name": "Harlingen",
+   "pennant": "M-843",
+   "country": "NL",
+   "builder": "ATG 久爾久造船廠（羅馬尼亞）",
+   "status": "planned",
+   "src": "A",
+   "note": "預計 2028-06 交付"
+  },
+  {
+   "name": "Delfzijl",
+   "pennant": "M-844",
+   "country": "NL",
+   "builder": "ATG 久爾久造船廠（羅馬尼亞）",
+   "status": "planned",
+   "src": "A",
+   "note": "預計 2029-06 交付"
+  },
+  {
+   "name": "Schiedam",
+   "pennant": "M-845",
+   "country": "NL",
+   "builder": "ATG 久爾久造船廠（羅馬尼亞）",
+   "status": "planned",
+   "src": "A",
+   "note": "預計 2030-06 交付"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

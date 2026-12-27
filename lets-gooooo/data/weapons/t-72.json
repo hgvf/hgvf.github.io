@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "t-72",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -27,7 +27,52 @@
   "BY",
   "AZ"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ],
+  "AZ": [
+   "army"
+  ]
+ },
  "summary": "蘇聯量產最多的現代戰車之一，約造 25,000 輛，40 國使用。轉盤式自動裝彈省下一名裝填手，但彈藥圍在乘員腳下，被擊穿時容易殉爆。",
+ "signature": [
+  {
+   "name": "轉盤式自動裝填",
+   "text": "砲彈在砲塔下方排成一圈，由機械裝填，乘員減為三人。",
+   "src": "WP"
+  }
+ ],
  "specs": {
   "weight_t": {
    "value": 41,
@@ -87,7 +132,7 @@
   "ready_rounds": {
    "value": 22,
    "src": "WP",
-   "note": "自動裝彈機內；全車 39 發；搜尋或摘要取得，待核對原文"
+   "note": "自動裝彈機內；全車 39 發"
   },
   "fire_control": {
    "value": "TPD-K1 雷射測距瞄準鏡（1974 年起）；T-72B 為 1A40-1",
@@ -98,16 +143,11 @@
    "src": "WP"
   },
   "stabilizer": {
-   "value": "雙軸穩定：2E28M；T-72B 換 2E42-2",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "雙軸穩定 2E28M；T-72B 換 2E42-2",
+   "src": "WJA"
   },
   "bms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-72 main battle tank",
-    "網路搜尋：T-72 main battle tank 規格"
-   ]
+   "na": "原始設計早於數位戰場管理系統"
   },
   "armor": {
    "value": "鋼與複合材料夾層",
@@ -117,29 +157,18 @@
    "value": "Kontakt-1、Kontakt-5、Relikt（依型別）",
    "src": "WP"
   },
-  "aps": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-72 main battle tank",
-    "網路搜尋：T-72 main battle tank 規格"
-   ]
-  },
   "soft_kill": {
    "value": "902B 煙幕彈發射器",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WRU"
   },
   "fording_m": {
    "value": 5,
    "src": "WP",
-   "note": "裝呼吸管；搜尋或摘要取得，待核對原文"
+   "note": "裝呼吸管"
   },
   "obstacle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T-72 main battle tank",
-    "網路搜尋：T-72 main battle tank 規格"
-   ]
+   "value": "爬坡 30°、直牆 0.85 m、壕溝 2.6–2.8 m",
+   "src": "WRU"
   },
   "built_count": {
    "value": 25000,
@@ -170,13 +199,13 @@
    "value": 480,
    "src": "WP",
    "text": "480–510",
-   "note": "T-72 Ural 砲塔正面；伊拉克 T-72M1 砲塔 380；搜尋或摘要取得，待核對原文"
+   "note": "T-72 Ural 砲塔正面；伊拉克 T-72M1 砲塔 380"
   },
   "armor_ce_mm": {
    "value": 740,
    "src": "WP",
    "text": "740–800",
-   "note": "T-72 Ural 砲塔正面；伊拉克 T-72M1 砲塔 490；搜尋或摘要取得，待核對原文"
+   "note": "T-72 Ural 砲塔正面；伊拉克 T-72M1 砲塔 490"
   }
  },
  "facts": [],
@@ -307,6 +336,16 @@
    "type": "維基",
    "title": "Wikipedia：T-72 tanks in Iraqi service",
    "url": "https://en.wikipedia.org/wiki/T-72_tanks_in_Iraqi_service"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Т-72",
+   "url": "https://ru.wikipedia.org/wiki/Т-72"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：T-72",
+   "url": "https://ja.wikipedia.org/wiki/T-72"
   }
  },
  "aliases": [
@@ -338,7 +377,8 @@
   ],
   "mg": [
    {
-    "name": "PKT 7.62 mm 並列機槍",
+    "id": "pkm",
+    "note": "戰車並列型 PKT",
     "src": "WP"
    },
    {

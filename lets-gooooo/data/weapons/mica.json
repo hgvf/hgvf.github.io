@@ -1,0 +1,299 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mica",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "MICA 雲母",
+  "en": "MICA"
+ },
+ "year": 1996,
+ "maker": "MBDA",
+ "countries": [
+  "FR",
+  "GR",
+  "IN",
+  "MA",
+  "QA",
+  "TW",
+  "AE",
+  "EG",
+  "HR",
+  "UA",
+  "BW",
+  "OM",
+  "ID",
+  "PH"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy"
+  ],
+  "GR": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "HR": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "BW": [
+   "army"
+  ],
+  "OM": [
+   "army",
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ]
+ },
+ "summary": "法國用一種彈體同時頂替魔術與超級 530：換尋標頭就成了紅外線版或主動雷達版，近戰與中程都能打。也有垂直發射的陸射、艦射防空型。",
+ "specs": {
+  "range": {
+   "value": 80,
+   "text": "60–80（空射）；20（垂直發射）",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中段由載機資料鏈修正",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "法文維基百科：MICA",
+    "德文維基百科：MICA",
+    "日文維基百科：MICA (ミサイル)",
+    "韓文維基百科：미카 미사일",
+    "俄文維基百科：MICA",
+    "中文維基百科：雲母飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 112,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 16,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 12,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.48,
+   "src": "fr"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "法文維基百科：MICA",
+    "德文維基百科：MICA",
+    "日文維基百科：MICA (ミサイル)",
+    "韓文維基百科：미카 미사일",
+    "俄文維基百科：MICA",
+    "中文維基百科：雲母飛彈"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "法文維基百科：MICA",
+    "德文維基百科：MICA",
+    "日文維基百科：MICA (ミサイル)",
+    "韓文維基百科：미카 미사일",
+    "俄文維基百科：MICA",
+    "中文維基百科：雲母飛彈"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "法文維基百科：MICA",
+    "德文維基百科：MICA",
+    "日文維基百科：MICA (ミサイル)",
+    "韓文維基百科：미카 미사일",
+    "俄文維基百科：MICA",
+    "中文維基百科：雲母飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "80",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "112",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MICA EM",
+   "year": 1996,
+   "note": "主動雷達型",
+   "src": "A"
+  },
+  {
+   "name": "MICA IR",
+   "year": 2000,
+   "note": "影像紅外線型",
+   "src": "A"
+  },
+  {
+   "name": "VL MICA",
+   "year": 2005,
+   "note": "垂直發射防空型",
+   "src": "A"
+  },
+  {
+   "name": "MICA NG",
+   "year": 2026,
+   "note": "主動陣列尋標頭，射程增加四成",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "先射後鎖定：發射後由慣性與資料鏈帶到目標附近，尋標頭再接手，載機可以立刻轉開。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MICA (missile)",
+   "url": "https://en.wikipedia.org/wiki/MICA_(missile)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：MICA",
+   "url": "https://fr.wikipedia.org/wiki/MICA"
+  }
+ },
+ "aliases": [
+  "mica-em",
+  "mica-ir",
+  "mica rf",
+  "vl mica",
+  "雲母飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "note": "MICA RF／EM",
+    "src": "A"
+   },
+   {
+    "name": "影像紅外線尋標頭",
+    "note": "MICA IR",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "12 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸或直接命中",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "垂直發射箱",
+    "note": "VL MICA 陸射、艦射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mirage-f1",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "note": "印度",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MICA (missile)",
+    "法文維基百科：MICA",
+    "德文維基百科：MICA",
+    "日文維基百科：MICA (ミサイル)",
+    "韓文維基百科：미카 미사일",
+    "俄文維基百科：MICA",
+    "中文維基百科：雲母飛彈"
+   ]
+  }
+ },
+ "combat_note": "有擊落無人機的紀錄，公開資料沒有擊落戰機的戰果。"
+}

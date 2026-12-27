@@ -1,0 +1,253 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "famas",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "FAMAS 突擊步槍",
+  "en": "FAMAS"
+ },
+ "year": 1978,
+ "maker": "聖艾蒂安兵工廠（後併入 GIAT）",
+ "countries": [
+  "FR",
+  "AR",
+  "BR",
+  "KH",
+  "CM",
+  "CF",
+  "TD",
+  "DJ",
+  "GA",
+  "ID",
+  "IQ",
+  "CI",
+  "LB",
+  "PG",
+  "RU",
+  "SN",
+  "SR",
+  "SY",
+  "UA",
+  "AE",
+  "VU"
+ ],
+ "branches": {
+  "FR": [
+   "army"
+  ],
+  "AR": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "KH": [
+   "army"
+  ],
+  "CM": [
+   "army"
+  ],
+  "CF": [
+   "army"
+  ],
+  "TD": [
+   "army"
+  ],
+  "DJ": [
+   "army"
+  ],
+  "GA": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "CI": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "PG": [
+   "army"
+  ],
+  "RU": [
+   "army"
+  ],
+  "SN": [
+   "army"
+  ],
+  "SR": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ],
+  "VU": [
+   "army"
+  ]
+ },
+ "summary": "法國的無托步槍，提把蓋住整個機匣上方，外號「軍號」。用槓桿延遲反衝，射速高達每分鐘 900 到 1,100 發，2017 年起由 HK416F 取代。",
+ "signature": [
+  {
+   "name": "槓桿延遲反衝",
+   "text": "用一根槓桿拖慢槍機開鎖，不需要導氣管與活塞，射速達每分鐘 900 到 1,100 發。",
+   "src": "A"
+  },
+  {
+   "name": "無托布局",
+   "text": "彈匣與槍機放在握把後面，槍身短，槍管仍有 488 mm。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "槓桿延遲反衝，無托",
+   "src": "A"
+  },
+  "feed": {
+   "value": "25 發彈匣（F1）；30 發 STANAG 彈匣（G2）",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1100,
+   "text": "900–1,100",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 930,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 300,
+   "text": "300（F1）；450（G2）",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 488,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.757,
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 3.61,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "覘孔照門與準星，附夜光",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 400000,
+   "text": "F1 型 400,000；G2 型 10,000–15,000",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "1500 歐元（F1）；3,000 歐元（G2）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,100",
+   "發/分",
+   "A"
+  ],
+  [
+   "全長",
+   "0.757",
+   "m",
+   "de"
+  ],
+  [
+   "產量",
+   "40 萬",
+   "支",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "法國三軍的制式步槍，預計用到 2028 年左右完全退出。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "法國",
+   "result": "法軍地面部隊使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：FAMAS",
+   "url": "https://en.wikipedia.org/wiki/FAMAS"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：FAMAS",
+   "url": "https://de.wikipedia.org/wiki/FAMAS"
+  }
+ },
+ "aliases": [
+  "fa-mas",
+  "famas f1",
+  "famas g2",
+  "法瑪斯",
+  "famas突擊步槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "覘孔照門與準星",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "F1 是最初的量產型；G2 改用北約標準彈匣，由法國海軍採用；FELIN 型是步兵單兵系統用；Commando 是短槍管型。"
+}

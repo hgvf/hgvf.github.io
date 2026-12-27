@@ -1,0 +1,204 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "poseidon",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "海神潛射彈道飛彈",
+  "en": "UGM-73 Poseidon C3"
+ },
+ "year": 1971,
+ "maker": "Lockheed",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
+ "summary": "北極星的後繼者，最多可帶 14 顆小型彈頭，是最早的潛射分導式多彈頭飛彈。體積變大，但仍塞得進原本北極星的發射筒。",
+ "specs": {
+  "range": {
+   "value": 5900,
+   "text": "4,600（14 彈頭）–5,900（10 彈頭）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 10.5,
+   "text": "約 12,900 km/h（約 10.5 馬赫）",
+   "note": "末段；馬赫數為換算",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 29200,
+   "text": "29,200（64,400 磅）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10.4,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 188,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2000,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 560,
+   "text": "約 560（0.3 浬）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-73 Poseidon",
+    "俄文維基百科：Посейдон (ракета)",
+    "中文維基百科：UGM-73海神彈道飛彈",
+    "日文維基百科：ポセイドン (ミサイル)",
+    "德文維基百科：UGM-73 Poseidon",
+    "法文維基百科：UGM-73 Poseidon"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-73 Poseidon",
+    "俄文維基百科：Посейдон (ракета)",
+    "中文維基百科：UGM-73海神彈道飛彈",
+    "日文維基百科：ポセイドン (ミサイル)",
+    "德文維基百科：UGM-73 Poseidon",
+    "法文維基百科：UGM-73 Poseidon"
+   ]
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 15,
+   "src": "ru"
+  },
+  "warhead_count": {
+   "value": 14,
+   "text": "10 或 14",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "輕、重型假目標與主動干擾器",
+   "src": "ru"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-73 Poseidon",
+    "俄文維基百科：Посейдон (ракета)",
+    "中文維基百科：UGM-73海神彈道飛彈",
+    "日文維基百科：ポセイドン (ミサイル)",
+    "德文維基百科：UGM-73 Poseidon",
+    "法文維基百科：UGM-73 Poseidon"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "5,900",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "14",
+   "顆",
+   "A"
+  ],
+  [
+   "CEP",
+   "560",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "先用氣體推出水面，再點燃第一節發動機。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UGM-73 Poseidon",
+   "url": "https://en.wikipedia.org/wiki/UGM-73_Poseidon"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Посейдон (ракета)",
+   "url": "https://ru.wikipedia.org/wiki/Посейдон_(ракета)"
+  }
+ },
+ "aliases": [
+  "poseidon",
+  "ugm-73",
+  "c-3",
+  "海神"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "note": "單一可動噴嘴",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W68 熱核彈頭",
+    "note": "4 萬噸，Mk 3 重返載具 ×10–14",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UGM-73 Poseidon",
+    "俄文維基百科：Посейдон (ракета)",
+    "中文維基百科：UGM-73海神彈道飛彈",
+    "日文維基百科：ポセイドン (ミサイル)",
+    "德文維基百科：UGM-73 Poseidon",
+    "法文維基百科：UGM-73 Poseidon"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "只生產 C3 一種型號。",
+ "combat_note": "沒有實戰使用，1992 年退役。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見各級潛艦的逐艦名冊。"
+}

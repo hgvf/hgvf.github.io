@@ -1,0 +1,170 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-730",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "730 型近迫武器系統（H/PJ-12）",
+  "en": "Type 730 CIWS"
+ },
+ "year": 2003,
+ "maker": "第 713 研究所",
+ "countries": [
+  "CN",
+  "PK"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
+ "summary": "中國驅逐艦與 054A 巡防艦的七管 30 mm 近防砲，外型很像荷蘭守門員，雷達與光電儀都裝在砲塔上，自己就能完成搜索、追蹤到開火。陸用版叫 LD-2000。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 5,
+   "text": "對海 4–5；對空 3–4",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 5800,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1150,
+   "text": "1,000–1,150",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 1280,
+   "text": "兩個彈鼓各 640",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 6372,
+   "src": "ja"
+  },
+  "guidance": {
+   "value": "TR47C 雷達與 OFC-3 光電射控，全自動",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 730 CIWS",
+    "日文維基百科：730型CIWS",
+    "德文維基百科：Type 730 CIWS",
+    "法文維基百科：Type 730 CIWS",
+    "義大利文維基百科：Type 730",
+    "韓文維基百科：730형 CIWS",
+    "中文維基百科：H/PJ-12型7管30毫米舰炮"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆破片、破片曳光、尾翼穩定脫殼穿甲",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "5,800",
+   "發/分",
+   "A"
+  ],
+  [
+   "射程",
+   "5",
+   "km",
+   "A"
+  ],
+  [
+   "砲管",
+   "7",
+   "根",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "730 型",
+   "year": 2003,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "兩座電動機驅動，2003 年起裝在 052C 等新艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 730 CIWS",
+   "url": "https://en.wikipedia.org/wiki/Type_730_CIWS"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：730型CIWS",
+   "url": "https://ja.wikipedia.org/wiki/730型CIWS"
+  }
+ },
+ "aliases": [
+  "type 730",
+  "h/pj-12",
+  "730 近防炮",
+  "ld-2000",
+  "pj12"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "H/PJ-12 七管 30 mm 轉管砲",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "TR47C J 波段追蹤雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "OFC-3 光電射控儀",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "30×165 mm 高爆破片彈",
+    "src": "A"
+   },
+   {
+    "name": "尾翼穩定脫殼穿甲彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "type-051c-destroyer",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有 730B／730C 型（兩個 500 發彈箱）、LD-2000（車載陸用型）；條目沒有寫明年份。",
+ "combat_note": "沒有實戰紀錄。"
+}

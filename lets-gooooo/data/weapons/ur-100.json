@@ -1,0 +1,260 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ur-100",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "UR-100 洲際彈道飛彈（SS-11）",
+  "en": "UR-100 (SS-11 Sego)"
+ },
+ "year": 1967,
+ "maker": "OKB-52（切洛梅設計局）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ]
+ },
+ "summary": "蘇聯用來在數量上追平義勇兵飛彈的輕型洲際飛彈，1972 年已部署 990 座發射井。密封在儲運筒裡出廠，構造簡單、便宜，不到 3 分鐘就能發射。",
+ "specs": {
+  "range": {
+   "value": 10600,
+   "text": "10,600（輕型彈頭）；重型彈頭約 5,000",
+   "src": "R"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100",
+    "俄文維基百科：УР-100",
+    "中文維基百科：UR-100飛彈",
+    "德文維基百科：UR-100",
+    "法文維基百科：UR-100"
+   ]
+  },
+  "weight_kg": {
+   "value": 42300,
+   "text": "41,400–42,300",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 16.93,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 200,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1500,
+   "text": "760–1,500",
+   "note": "投擲重量",
+   "src": "R"
+  },
+  "accuracy_cep_m": {
+   "value": 1400,
+   "text": "1,000–1,400",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100",
+    "俄文維基百科：УР-100",
+    "中文維基百科：UR-100飛彈",
+    "德文維基百科：UR-100",
+    "法文維基百科：UR-100"
+   ]
+  },
+  "unit_cost": {
+   "value": "300 萬盧布",
+   "src": "R"
+  },
+  "basing": {
+   "value": "無人值守的強化發射井，一座指揮所控制多座",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 3,
+   "text": "不到 3 分鐘",
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1，後期型 3–6",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "UR-100K 起裝誘餌，是蘇聯第一型帶突防裝置的洲際飛彈",
+   "src": "de"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100",
+    "俄文維基百科：УР-100",
+    "中文維基百科：UR-100飛彈",
+    "德文維基百科：UR-100",
+    "法文維基百科：UR-100"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "10,600",
+   "km",
+   "A"
+  ],
+  [
+   "部署",
+   "990",
+   "座（1972）",
+   "A"
+  ],
+  [
+   "發射準備",
+   "不到 3",
+   "分鐘",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "UR-100（8K84）",
+   "year": 1966,
+   "src": "A"
+  },
+  {
+   "name": "UR-100M",
+   "year": 1972,
+   "src": "A"
+  },
+  {
+   "name": "UR-100K（SS-11 Mod 3）",
+   "year": 1973,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "一座中央指揮所遙控一整群無人發射井，靠數量抵銷精度不足。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：UR-100",
+   "url": "https://en.wikipedia.org/wiki/UR-100"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：УР-100",
+   "url": "https://ru.wikipedia.org/wiki/УР-100"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：UR-100",
+   "url": "https://de.wikipedia.org/wiki/UR-100"
+  }
+ },
+ "aliases": [
+  "ss-11",
+  "sego",
+  "8k84",
+  "ur-100k",
+  "ur-100m"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "RD-0216 與 RD-0217",
+    "note": "第一節，共四具",
+    "src": "A"
+   },
+   {
+    "name": "15D13 加 15D14 游動發動機",
+    "note": "第二節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "50–110 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：UR-100",
+    "俄文維基百科：УР-100",
+    "中文維基百科：UR-100飛彈",
+    "德文維基百科：UR-100",
+    "法文維基百科：UR-100"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "發射井內的密封儲運發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "36th Rocket Division",
+   "zh": "第 36 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "克拉斯諾亞爾斯克-66",
+   "status": "disbanded",
+   "note": "1967 年保養時爆炸，13 人死亡",
+   "src": "R"
+  },
+  {
+   "name": "52nd Rocket Division",
+   "zh": "第 52 飛彈師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "彼爾姆-76",
+   "status": "disbanded",
+   "src": "R"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "量產",
+   "赫魯尼契夫機械製造廠",
+   "A"
+  ]
+ ]
+}

@@ -65,6 +65,9 @@ function build() {
   const files = {}; for (const f of artFiles().sort()) files[f.replace(ART, '')] ??= f;
   // page layout needs the proportions of the side/top views: read them from the PNG header
   const shapes = {}; for (const [k, f] of Object.entries(files)) if (k.startsWith('shapes/') && f.endsWith('.png')) { const b = fs.readFileSync(P('art', f)); shapes[k.slice(7)] = [b.readUInt32BE(16), b.readUInt32BE(20)]; }
+  const by = Object.fromEntries(W.map(w => [w.id, w])), draws = (w, s) => files[`${s}/${w.id}`] || (s === 'spin' && w.class && by[w.class] && files[`spin/${w.class}`]);
+  const bare = W.filter(w => w.id !== 'burke').flatMap(w => ['weapons', 'shapes', 'spin'].filter(s => !draws(w, s)).map(s => `${w.id}（${{ weapons: '主圖', shapes: '比較圖', spin: '3D' }[s]}）`));
+  if (bare.length) console.log(`    提醒：還沒有畫圖：${bare.join('、')}`);
   write(G('art.json'), { files, shapes, icons: Object.fromEntries(W.map(w => [w.id, w.kind === 'platform' ? w.icon : '*'])) });
   const atlas = read(P('../war-atlas/data/index.json')), A = Array.isArray(atlas) ? atlas : atlas.battles;
   const pools = { battle: B.map(b => ({ id: b.id, md: b.date.slice(5) })), weapon: W.filter(w => w.kpi?.length).map(w => ({ id: w.id })), atlas: A.map(a => ({ id: a.id, md: /^\d{4}-\d\d-\d\d$/.test(a.date?.start || '') ? a.date.start.slice(5) : null })) };
@@ -73,8 +76,8 @@ function build() {
   console.log(`已更新 data/generated：武器 ${W.length}、戰例 ${B.length}、圖檔 ${Object.keys(files).length}`);
 }
 const roles = c => Object.entries(c.roles || {}).map(([k, v]) => `\`${k}\` ${v.zh}${v.gen ? `（另填 \`generation\`：${v.gen.join('、')}）` : ''}${v.add ? '（要多填，見下）' : ''}`).join('、');
-const line = x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}`;
-const omit = c => { const l = Object.entries(c.roles || {}).filter(([, v]) => v.equip_omit); return l.length ? `\n\n不用填的格子：${l.map(([r, v]) => `\`${r}\` 免 ${v.equip_omit.map(k => SPEC.equip[k].label).join('、')}`).join('；')}。` : ''; };
+const line = x => `- \`${x.key}\` ${x.label}：${x.type === 'number' ? `數字${x.unit ? `，${x.unit}` : ''}` : '文字'}${x.hint ? `。${x.hint}` : ''}${x.from ? `（可由 ${x.from.map(s => `\`equip.${s}\``).join('、')} 帶入）` : ''}`;
+const omit = c => Object.entries(c.roles || {}).filter(([, v]) => v.equip_omit || v.omit).map(([r, v]) => `\`${r}\` 免 ${[...(v.equip_omit || []).map(k => SPEC.equip[k].label), ...(v.omit || []).map(k => SPEC.fields[k].label)].join('、')}`).reduce((a, x) => `${a ? a.slice(0, -1) + '；' : '\n\n不用填的：'}${x}。`, '');
 const slotLine = f => `- \`equip.${f.key}\` ${f.label}：${f.hint}`;
 /** Keeps the spec tables inside the skill in step with weapon-spec.json. */
 function skillTables() {

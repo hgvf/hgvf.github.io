@@ -1,0 +1,221 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-27",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-27 潛射彈道飛彈（SS-N-6）",
+  "en": "R-27 Zyb (SS-N-6 Serb)"
+ },
+ "year": 1968,
+ "maker": "馬克耶夫設計局（SKB-385）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ]
+ },
+ "summary": "揚基級的主武器，蘇聯第一種大量生產的潛射飛彈，生產約 1,800 枚。出廠就灌好燃料並焊死，艦上不必加注；北韓舞水端飛彈據信由它衍生。",
+ "specs": {
+  "range": {
+   "value": 3000,
+   "text": "2,400–3,000",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 13,
+   "text": "約 13（4,400 m/s，主動段末）",
+   "src": "R"
+  },
+  "weight_kg": {
+   "value": 14200,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.89,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 150,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 650,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 1900,
+   "text": "1,900（R-27）；1,300–1,800（R-27U）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 620,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-27 Zyb",
+    "俄文維基百科：Р-27 (баллистическая ракета)"
+   ]
+  },
+  "basing": {
+   "value": "潛艦，水下 40–50 公尺發射",
+   "src": "R"
+  },
+  "prep_time_min": {
+   "value": 10,
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1；R-27U 可裝 3",
+   "src": "A"
+  },
+  "stages": {
+   "value": "1 節液體燃料（偏二甲肼／四氧化二氮）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-27 Zyb",
+    "俄文維基百科：Р-27 (баллистическая ракета)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-27 Zyb",
+    "俄文維基百科：Р-27 (баллистическая ракета)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3,000",
+   "km",
+   "A"
+  ],
+  [
+   "生產",
+   "1,800",
+   "枚",
+   "A"
+  ],
+  [
+   "齊射間隔",
+   "8",
+   "秒",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-27",
+   "year": 1968,
+   "src": "A"
+  },
+  {
+   "name": "R-27U",
+   "year": 1974,
+   "note": "射程 3,000 km 或三彈頭",
+   "src": "A"
+  },
+  {
+   "name": "R-27K",
+   "year": 1975,
+   "note": "反艦彈道飛彈，未大量服役",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "準備 10 分鐘後，兩組各 8 枚齊射，每枚間隔 8 秒。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-27 Zyb",
+   "url": "https://en.wikipedia.org/wiki/R-27_Zyb"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-27 (баллистическая ракета)",
+   "url": "https://ru.wikipedia.org/wiki/Р-27_(баллистическая_ракета)"
+  }
+ },
+ "aliases": [
+  "ss-n-6",
+  "serb",
+  "rsm-25",
+  "4k10",
+  "zyb"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "R"
+   }
+  ],
+  "motor": [
+   {
+    "name": "4D10 液體火箭發動機",
+    "note": "沉在燃料箱裡，縮短彈長",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "100 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "三顆熱核彈頭",
+    "note": "每顆 20 萬噸，R-27U",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-27 Zyb",
+    "俄文維基百科：Р-27 (баллистическая ракета)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管，發射前先灌水",
+    "src": "R"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見揚基級名冊。",
+ "suppliers": [
+  [
+   "量產",
+   "茲拉托烏斯特機械製造廠",
+   "A"
+  ],
+  [
+   "量產",
+   "克拉斯諾亞爾斯克機械製造廠",
+   "A"
+  ]
+ ]
+}

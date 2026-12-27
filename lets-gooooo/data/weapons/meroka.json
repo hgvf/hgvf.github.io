@@ -1,0 +1,183 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "meroka",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "梅羅卡近迫武器系統",
+  "en": "Meroka CIWS"
+ },
+ "year": 1986,
+ "maker": "巴桑（今納凡提亞）",
+ "countries": [
+  "ES"
+ ],
+ "branches": {
+  "ES": [
+   "navy"
+  ]
+ },
+ "summary": "西班牙的怪招：不用旋轉砲管，直接把十二門 20 mm 厄利孔砲排成兩排齊射，砲管還故意歪一點點，讓彈著散成一片。2000 年代停用，但拆除太貴，砲還留在船上。",
+ "signature": [
+  {
+   "name": "十二根砲管排成兩排",
+   "text": "不用旋轉砲管，把 12 門 20 mm 砲直接綁成一塊齊射。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 20,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 3,
+   "src": "ja"
+  },
+  "rate_of_fire": {
+   "value": 1440,
+   "src": "ja"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1215,
+   "src": "ja"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meroka CIWS",
+    "日文維基百科：メロカ",
+    "西班牙文維基百科：Meroka",
+    "法文維基百科：Meroka",
+    "義大利文維基百科：Meroka",
+    "俄文維基百科：Meroka"
+   ]
+  },
+  "weight_kg": {
+   "value": 4500,
+   "src": "ja"
+  },
+  "guidance": {
+   "value": "雷達自動射控",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meroka CIWS",
+    "日文維基百科：メロカ",
+    "西班牙文維基百科：Meroka",
+    "法文維基百科：Meroka",
+    "義大利文維基百科：Meroka",
+    "俄文維基百科：Meroka"
+   ]
+  },
+  "ammo_type": {
+   "value": "20 mm 砲彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "砲管",
+   "12",
+   "根",
+   "A"
+  ],
+  [
+   "射速",
+   "1,440",
+   "發/分",
+   "ja"
+  ],
+  [
+   "射程",
+   "3",
+   "km",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "1986 年首先裝在聖瑪利亞號巡防艦。",
+   "src": "es"
+  },
+  {
+   "text": "2023 年加納利號把它換成反無人機系統。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Meroka CIWS",
+   "url": "https://en.wikipedia.org/wiki/Meroka_CIWS"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：メロカ",
+   "url": "https://ja.wikipedia.org/wiki/メロカ"
+  },
+  "es": {
+   "type": "Wikipedia",
+   "title": "西班牙文維基百科：Meroka",
+   "url": "https://es.wikipedia.org/wiki/Meroka"
+  }
+ },
+ "aliases": [
+  "meroka",
+  "meroka ciws",
+  "梅洛卡"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "十二門厄利孔 20 mm 砲",
+    "note": "兩排各六門",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "射控雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Meroka CIWS",
+    "日文維基百科：メロカ",
+    "西班牙文維基百科：Meroka",
+    "法文維基百科：Meroka",
+    "義大利文維基百科：Meroka",
+    "俄文維基百科：Meroka"
+   ]
+  },
+  "ammo": [
+   {
+    "name": "20 mm 砲彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "聖瑪利亞級巡防艦",
+    "src": "A"
+   },
+   {
+    "name": "巴利亞利級巡防艦",
+    "src": "es"
+   }
+  ]
+ },
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

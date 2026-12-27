@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yu-7",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "魚七輕型魚雷",
+  "en": "Yu-7 torpedo"
+ },
+ "year": 1994,
+ "maker": "中國船舶重工（705 研究所）",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "中國的主力輕型反潛魚雷，以向義大利買來評估的 A244/S 為本，並參考 1978 年漁民從南海撈起的美製 Mk 46。原本用電動機，因性能不足改成燒奧托燃料的熱動力引擎。",
+ "specs": {
+  "range": {
+   "value": 14.1,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "45 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 400,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 235,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.7,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 45,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "錐形裝藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "主動／被動聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "奧托 II 型燃料的熱動力引擎",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "水面艦、直升機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-7 torpedo",
+    "日文維基百科：Yu-7 (魚雷)",
+    "德文維基百科：Yu-7-Torpedo",
+    "法文維基百科：Torpille Yu-7",
+    "中文維基百科：鱼-7鱼雷"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-7 torpedo",
+    "日文維基百科：Yu-7 (魚雷)",
+    "德文維基百科：Yu-7-Torpedo",
+    "法文維基百科：Torpille Yu-7",
+    "中文維基百科：鱼-7鱼雷"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "14.1",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "45+",
+   "節",
+   "A"
+  ],
+  [
+   "全重",
+   "235",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "魚七",
+   "year": 1994,
+   "src": "ja"
+  }
+ ],
+ "usage": [
+  {
+   "text": "水面艦與直升機的反潛主力。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Yu-7 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Yu-7_torpedo"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Yu-7 (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/Yu-7_(魚雷)"
+  }
+ },
+ "aliases": [
+  "yu 7",
+  "yu-7",
+  "鱼-7",
+  "魚-7",
+  "et52"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "CIACIO-S 系列聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "熱動力活塞引擎",
+    "note": "奧托 II 型燃料",
+    "src": "ja"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "45 kg 錐形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-7 torpedo",
+    "日文維基百科：Yu-7 (魚雷)",
+    "德文維基百科：Yu-7-Torpedo",
+    "法文維基百科：Torpille Yu-7",
+    "中文維基百科：鱼-7鱼雷"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "艦載三聯裝魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-7 torpedo",
+    "日文維基百科：Yu-7 (魚雷)",
+    "德文維基百科：Yu-7-Torpedo",
+    "法文維基百科：Torpille Yu-7",
+    "中文維基百科：鱼-7鱼雷"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "外銷型 ET52 改用電動機、單槳。",
+ "combat_note": "沒有實戰紀錄。"
+}

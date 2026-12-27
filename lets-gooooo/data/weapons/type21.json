@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type21",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -17,6 +17,14 @@
   "GB",
   "PK"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
  "summary": "1970 年代的英國通用巡防艦。福克蘭戰爭損失 2 艘，其餘 6 艘售予巴基斯坦。",
  "specs": {
   "displacement_full_t": {
@@ -63,7 +71,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Type 21 frigate",
-    "Wikipedia：HMS Arrow (F173)"
+    "Wikipedia：HMS Arrow (F173)",
+    "Wikipedia（俄文）：Фрегаты типа 21",
+    "Wikipedia（德文）：Amazon-Klasse (1971)",
+    "Wikipedia（法文）：Type 21 (frégate)",
+    "Wikipedia（中文）：21型巡防舰",
+    "Wikipedia（日文）：21型フリゲート"
    ]
   },
   "vls_cells": {
@@ -124,11 +137,8 @@
    "src": "T21"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 21 frigate",
-    "Wikipedia：Link 16"
-   ]
+   "value": "Link 10",
+   "src": "WJA"
   }
  },
  "facts": [],

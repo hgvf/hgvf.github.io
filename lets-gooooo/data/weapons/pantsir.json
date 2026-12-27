@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "pantsir",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "shorad",
@@ -22,6 +22,30 @@
   "LY",
   "RS"
  ],
+ "branches": {
+  "RU": [
+   "army",
+   "air"
+  ],
+  "SY": [
+   "ad"
+  ],
+  "AE": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "IR": [
+   "other"
+  ],
+  "LY": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ]
+ },
  "summary": "一輛卡車上裝 12 枚飛彈和兩門 30 mm 機砲，專門替 S-400 之類的大型系統擋低空目標。塞瓦斯托波爾之夜，俄方說防空擊落了 10 枚飛彈中的 7 枚。",
  "specs": {
   "compat_missiles": {
@@ -36,15 +60,17 @@
    "value": null,
    "searched": [
     "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
+    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈",
+    "Wikipedia（俄文）：Панцирь-С1",
+    "Wikipedia（德文）：96K6 Panzir",
+    "Wikipedia（中文）：铠甲-S1导弹",
+    "Wikipedia（日文）：パーンツィリ-S1"
    ]
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 15000,
+   "text": "15–15,000",
+   "src": "WRU"
   },
   "launcher_vehicle": {
    "value": "8×8 卡車（另有履帶與固定型）",
@@ -55,11 +81,8 @@
    "src": "A"
   },
   "battery_layout": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "可組成連：一輛負責指揮與搜索，把目標分給其他車",
+   "src": "WRU"
   },
   "radar": {
    "value": "1L36 或後期相位陣列搜索雷達",
@@ -70,50 +93,29 @@
    "src": "A"
   },
   "engage_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 4,
+   "src": "A"
   },
   "tracks": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
-  },
-  "c2": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "最多同時追蹤 40 個目標",
+   "src": "A"
   },
   "integration": {
    "value": "可由 S-400 等上級指揮系統提供目標",
    "src": "A"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": "數位資料鏈，最多連 6 輛車協同",
+   "src": "A"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 4,
+   "text": "4–6",
+   "src": "A"
   },
   "emplace_min": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Pantsir missile system",
-    "The War Zone：塞瓦斯托波爾潛艦與登陸艦中彈"
-   ]
+   "value": 5,
+   "src": "A"
   },
   "mobility": {
    "value": "自走",
@@ -274,6 +276,11 @@
    "type": "Wikipedia",
    "title": "德文維基百科：96K6 Panzir",
    "url": "https://de.wikipedia.org/wiki/96K6_Panzir"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Панцирь-С1",
+   "url": "https://ru.wikipedia.org/wiki/Панцирь-С1"
   }
  },
  "equip": {

@@ -1,0 +1,235 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "black-shark",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "黑鯊重型魚雷",
+  "en": "Black Shark torpedo"
+ },
+ "year": 2004,
+ "maker": "WASS（李奧納多）",
+ "countries": [
+  "IT",
+  "CL",
+  "EC",
+  "ID",
+  "MY",
+  "PT",
+  "SG"
+ ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "EC": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "MY": [
+   "navy"
+  ],
+  "PT": [
+   "navy"
+  ],
+  "SG": [
+   "navy"
+  ]
+ },
+ "summary": "義大利由 A184 發展的重型魚雷，用光纖線導與鋁氧化銀電池，銷往許多買鮋魚級與 209 型潛艦的國家。2018 年的改良型換上可充電鋰電池。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 50,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Black Shark torpedo",
+    "日文維基百科：ブラック・シャーク (魚雷)",
+    "法文維基百科：Torpille Black Shark",
+    "義大利文維基百科：Black Shark"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Black Shark torpedo",
+    "日文維基百科：ブラック・シャーク (魚雷)",
+    "法文維基百科：Torpille Black Shark",
+    "義大利文維基百科：Black Shark"
+   ]
+  },
+  "length_m": {
+   "value": 6.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 350,
+   "text": "350（英文條目）；日文條目作 250",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆，符合鈍感彈藥標準",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光纖線導，聲納與尾流歸向",
+   "src": "ja"
+  },
+  "propulsion": {
+   "value": "鋁氧化銀電池，對轉雙槳無刷電動機",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Black Shark torpedo",
+    "日文維基百科：ブラック・シャーク (魚雷)",
+    "法文維基百科：Torpille Black Shark",
+    "義大利文維基百科：Black Shark"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "350",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "黑鯊",
+   "year": 2004,
+   "src": "A"
+  },
+  {
+   "name": "黑鯊改進型",
+   "year": 2018,
+   "note": "可充電鋰聚合物電池",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "智利是第一個使用國，2003 年訂購 100 枚。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Black Shark torpedo",
+   "url": "https://en.wikipedia.org/wiki/Black_Shark_torpedo"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ブラック・シャーク (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/ブラック・シャーク_(魚雷)"
+  }
+ },
+ "aliases": [
+  "black shark",
+  "blackshark",
+  "黑鯊魚雷",
+  "ifm 2000"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "多頻聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "對轉雙槳無刷電動機",
+    "note": "鋁氧化銀電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "350 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近炸引信",
+    "src": "ja"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "type-209",
+    "note": "智利湯普森級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "光纖線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "光纖線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納與尾流歸向",
+   "note": "",
+   "src": "ja"
+  }
+ ],
+ "combat_note": "沒有實戰紀錄。"
+}

@@ -1,0 +1,287 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mashu-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "replenishment",
+ "icon": "ship",
+ "name": {
+  "zh": "摩周級補給艦",
+  "en": "Mashū-class replenishment ship"
+ },
+ "year": 2004,
+ "maker": "三井造船（舞鶴、玉野）",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "日本海上自衛隊最大的補給艦，滿載 25,000 噸，燃氣渦輪推進、航速 24 節，艦上設有手術室與病房。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 25000,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 13500,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 221,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 27,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 8,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 24,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 9500,
+   "text": "9,500（20 節）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 150,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "川崎／Rolls-Royce Spey SM1C 燃氣渦輪 ×2；2 軸",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 40000,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 2,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "25,000",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "24",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "為護衛艦隊在航行中補給燃油與物資，也執行救災與醫療支援。",
+   "src": "A"
+  },
+  {
+   "text": "2006 年的反恐支援任務期間，前往印度洋為各國艦艇加油。",
+   "src": "ja"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mashū-class replenishment ship",
+   "url": "https://en.wikipedia.org/wiki/Mashū-class_replenishment_ship"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ましゅう型補給艦",
+   "url": "https://ja.wikipedia.org/wiki/ましゅう型補給艦"
+  }
+ },
+ "aliases": [
+  "Mashu",
+  "摩周號",
+  "近江號",
+  "AOE-425"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "Kawasaki Rolls-Royce Spey SM1C 燃氣渦輪",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "OPS-28E 對海搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "OPS-20 導航雷達",
+    "src": "A"
+   }
+  ],
+  "ew": [
+   {
+    "name": "NOLR-8 電子支援系統",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "Mk.137 誘餌發射器",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "id": "ciws",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "gun": {
+   "none": "條目列出的武裝裡沒有大口徑艦砲",
+   "src": "A"
+  },
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mashū-class replenishment ship",
+    "日文維基百科：ましゅう型補給艦",
+    "德文維基百科：Mashū-Klasse",
+    "韓文維基百科：마슈급 보급함"
+   ]
+  }
+ },
+ "combat_note": "查過的條目只記載印度洋的加油支援，沒有參與戰鬥。",
+ "ships": [
+  {
+   "name": "Mashū",
+   "pennant": "AOE-425",
+   "country": "JP",
+   "laid_down": "2002-01-21",
+   "launched": "2003-02-05",
+   "commissioned": "2006-04-03",
+   "status": "active",
+   "homeport": "舞鶴",
+   "src": "A",
+   "zh": "摩周號"
+  },
+  {
+   "name": "Ōmi",
+   "pennant": "AOE-426",
+   "country": "JP",
+   "laid_down": "2003-02-07",
+   "launched": "2004-02-19",
+   "commissioned": "2006-04-03",
+   "status": "active",
+   "homeport": "橫須賀",
+   "src": "A",
+   "zh": "近江號"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

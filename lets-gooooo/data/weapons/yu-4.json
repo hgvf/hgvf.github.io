@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "yu-4",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "魚四重型魚雷",
+  "en": "Yu-4 torpedo"
+ },
+ "year": 1982,
+ "maker": "侯馬平陽機械廠",
+ "countries": [
+  "CN",
+  "BD",
+  "KP"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ]
+ },
+ "summary": "以蘇聯 SAET-50 為本發展的電動反艦魚雷，中蘇決裂後由中國自行完成。原本只能跑 6 公里，後來改良到 15 公里、40 節。",
+ "specs": {
+  "range": {
+   "value": 15,
+   "text": "原型 6；改良型 15",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 40,
+   "text": "原型 30；改良型 40",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-4 torpedo",
+    "法文維基百科：Torpille Yu-4"
+   ]
+  },
+  "weight_kg": {
+   "value": 1775,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.75,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 309,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "聲納歸向（甲型被動，乙型主動／被動）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "銀鋅電池電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-4 torpedo",
+    "法文維基百科：Torpille Yu-4"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-4 torpedo",
+    "法文維基百科：Torpille Yu-4"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "15",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "40",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "309",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "魚四甲",
+   "year": 1982,
+   "note": "被動聲納",
+   "src": "A"
+  },
+  {
+   "name": "魚四乙",
+   "year": 1987,
+   "note": "主動／被動聲納",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "由傳統潛艦發射，專打水面艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Yu-4 torpedo",
+   "url": "https://en.wikipedia.org/wiki/Yu-4_torpedo"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Torpille Yu-4",
+   "url": "https://fr.wikipedia.org/wiki/Torpille_Yu-4"
+  }
+ },
+ "aliases": [
+  "yu 4",
+  "yu-4",
+  "鱼-4",
+  "魚-4"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "note": "甲型被動，乙型主被動",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動機",
+    "note": "銀鋅電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "309 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-4 torpedo",
+    "法文維基百科：Torpille Yu-4"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Yu-4 torpedo",
+    "法文維基百科：Torpille Yu-4"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "combat_note": "沒有實戰紀錄。"
+}

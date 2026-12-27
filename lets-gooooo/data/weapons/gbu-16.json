@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "gbu-16",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "bomb",
  "role": "guided",
@@ -18,6 +18,18 @@
   "GB",
   "AU"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ],
+  "GB": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ]
+ },
  "summary": "一千磅的 Mk 83 炸彈加上雷射導引頭與尾翼，由戰機或地面人員用雷射照射目標。",
  "specs": {
   "range": {
@@ -46,33 +58,14 @@
    "value": "高爆通用（Mk 83 彈體）",
    "src": "A"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-16 Paveway II",
-    "Wikipedia：Paveway",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
-  },
   "guidance": {
    "value": "半主動雷射",
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-16 Paveway II",
-    "Wikipedia：Paveway",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
-  },
-  "launch_platforms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：GBU-16 Paveway II",
-    "Wikipedia：Paveway",
-    "Wikipedia：Battle of Debecka Pass"
-   ]
+   "value": 1.1,
+   "note": "3.6 呎；無導引炸彈約 94 m",
+   "src": "A"
   },
   "unit_cost": {
    "value": null,

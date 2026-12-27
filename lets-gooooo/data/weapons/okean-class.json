@@ -1,0 +1,286 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "okean-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "大洋級巡邏艦（22100 型）",
+  "en": "Okean-class patrol ship"
+ },
+ "year": 2016,
+ "maker": "澤列諾多利斯克造船廠",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "coast"
+  ]
+ },
+ "summary": "俄羅斯邊防軍海岸防衛隊的遠洋巡邏艦，船身有抗冰能力，可在海上連續活動 60 天。",
+ "specs": {
+  "displacement_full_t": {
+   "value": 3200,
+   "src": "B"
+  },
+  "length_ship_m": {
+   "value": 91.8,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 14.8,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 21,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 10428,
+   "src": "A"
+  },
+  "endurance_days": {
+   "value": 60,
+   "src": "A"
+  },
+  "crew": {
+   "value": 44,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "MTU 或 RUMO 柴油機",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_std_t": {
+   "value": 2700,
+   "src": "B"
+  },
+  "draft_m": {
+   "value": 3.4,
+   "src": "B"
+  },
+  "power_shp": {
+   "value": 14792,
+   "note": "四具柴油機合計",
+   "src": "B"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "2,700",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "21",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "保護俄羅斯專屬經濟區，也支援搜救、滅火與漁業執法。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Okean-class patrol ship",
+   "url": "https://en.wikipedia.org/wiki/Okean-class_patrol_ship"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Пограничные сторожевые корабли проекта 22100",
+   "url": "https://ru.wikipedia.org/wiki/Пограничные_сторожевые_корабли_проекта_22100"
+  }
+ },
+ "aliases": [
+  "22100 型",
+  "Okean",
+  "極地之星號",
+  "Polyarnaya Zvezda"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MTU 或 RUMO 柴油機",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "SP-520M 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "gun": [
+   {
+    "id": "ak-176",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "機槍",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "id": "ka-27",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "「礦物-M」雷達系統",
+    "src": "B"
+   }
+  ],
+  "sonar": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Okean-class patrol ship",
+    "俄文維基百科：Пограничные сторожевые корабли проекта 22100"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Poljarnaya Zvezda",
+   "country": "RU",
+   "builder": "澤列諾多利斯克造船廠",
+   "laid_down": "2012-05-30",
+   "launched": "2015-05-21",
+   "commissioned": "2016-12-17",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Petropavlovsk-Kamchatsky",
+   "zh": "堪察加彼得羅巴甫洛夫斯克號",
+   "country": "RU",
+   "builder": "澤列諾多利斯克造船廠",
+   "laid_down": "2015-06-15",
+   "launched": "2018-06-01",
+   "commissioned": "2019-12-01",
+   "status": "active",
+   "homeport": "太平洋艦隊",
+   "src": "A"
+  },
+  {
+   "name": "Anadyr",
+   "country": "RU",
+   "builder": "澤列諾多利斯克造船廠",
+   "laid_down": "2017-04-28",
+   "launched": "2019-06-14",
+   "commissioned": "2023-08-16",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

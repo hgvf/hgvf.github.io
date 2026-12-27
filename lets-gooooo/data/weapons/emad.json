@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "emad",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "mrbm",
@@ -16,6 +16,11 @@
  "countries": [
   "IR"
  ],
+ "branches": {
+  "IR": [
+   "irgc"
+  ]
+ },
  "summary": "伊朗中程液體燃料彈道飛彈，由流星 3 型改良，彈頭重返大氣層時還能修正方向。2024 年 4 月對以色列的齊射使用過。",
  "specs": {
   "range": {
@@ -27,21 +32,27 @@
    "value": null,
    "searched": [
     "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（法文）：Imad (missile)",
+    "Wikipedia（日文）：エマード (ミサイル)"
    ]
   },
   "weight_kg": {
    "value": null,
    "searched": [
     "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（法文）：Imad (missile)",
+    "Wikipedia（日文）：エマード (ミサイル)"
    ]
   },
   "length_m": {
    "value": null,
    "searched": [
     "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（法文）：Imad (missile)",
+    "Wikipedia（日文）：エマード (ミサイル)"
    ]
   },
   "diameter_cm": {
@@ -51,13 +62,6 @@
   "warhead_kg": {
    "value": 750,
    "src": "A"
-  },
-  "warhead_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
   },
   "guidance": {
    "value": "慣性導引＋可機動重返載具",
@@ -87,22 +91,14 @@
    "value": null,
    "searched": [
     "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
-  },
-  "launcher_vehicle": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
+    "Wikipedia：April 2024 Iranian strikes on Israel",
+    "Wikipedia（法文）：Imad (missile)",
+    "Wikipedia（日文）：エマード (ミサイル)"
    ]
   },
   "basing": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "公路機動發射車",
+   "src": "A"
   },
   "prep_time_min": {
    "value": null,
@@ -112,11 +108,9 @@
    ]
   },
   "warhead_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": 1,
+   "note": "可機動重返彈頭",
+   "src": "A"
   },
   "stages": {
    "value": null,
@@ -126,11 +120,8 @@
    ]
   },
   "decoys": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Emad (missile)",
-    "Wikipedia：April 2024 Iranian strikes on Israel"
-   ]
+   "value": "彈頭重返後可機動",
+   "src": "A"
   }
  },
  "facts": [],

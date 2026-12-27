@@ -1,0 +1,182 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rockeye",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "cluster",
+ "icon": "missile",
+ "name": {
+  "zh": "Mk 20 石眼 II 集束炸彈",
+  "en": "CBU-100 Cluster Bomb"
+ },
+ "year": 1968,
+ "maker": "霍尼韋爾等",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air",
+   "navy",
+   "marines"
+  ]
+ },
+ "summary": "裡面裝 247 枚小型反裝甲子彈的集束炸彈，彈殼在空中被炸藥切開後撒下。1968 年起用，專打車隊；1991 年波斯灣戰爭美軍投了近 28,000 枚。",
+ "signature": [
+  {
+   "name": "切開彈殼的線性炸藥",
+   "text": "彈殼裡的線性成型炸藥把外殼從頭到尾切成兩半，247 枚子彈就這樣灑出來。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "na": "自由落體炸彈，射程看投彈高度與速度"
+  },
+  "weight_kg": {
+   "value": 222,
+   "src": "fr"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-100 Cluster Bomb",
+    "法文維基百科：Bombe à fragmentation CBU-100",
+    "中文維基百科：MK20石眼式集束炸彈"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-100 Cluster Bomb",
+    "法文維基百科：Bombe à fragmentation CBU-100",
+    "中文維基百科：MK20石眼式集束炸彈"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-100 Cluster Bomb",
+    "法文維基百科：Bombe à fragmentation CBU-100",
+    "中文維基百科：MK20石眼式集束炸彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "247 枚 Mk 118 反裝甲子彈",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "時間引信（投彈前可選兩段延時）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "沒有導引",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-100 Cluster Bomb",
+    "法文維基百科：Bombe à fragmentation CBU-100",
+    "中文維基百科：MK20石眼式集束炸彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "美國與盟國攻擊機、戰鬥機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：CBU-100 Cluster Bomb",
+    "法文維基百科：Bombe à fragmentation CBU-100",
+    "中文維基百科：MK20石眼式集束炸彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "222",
+   "公斤",
+   "fr"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從低空或俯衝投下，彈體在設定時間切開，把子彈撒在車隊或陣地上。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "沙漠風暴期間",
+   "conflict": "波斯灣戰爭",
+   "who": "美國海軍陸戰隊",
+   "result": "全戰役 27,987 枚中投下 15,828 枚",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：CBU-100 Cluster Bomb",
+   "url": "https://en.wikipedia.org/wiki/CBU-100_Cluster_Bomb"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Bombe à fragmentation CBU-100",
+   "url": "https://fr.wikipedia.org/wiki/Bombe_à_fragmentation_CBU-100"
+  }
+ },
+ "aliases": [
+  "rockeye",
+  "mk 20",
+  "cbu-99",
+  "cbu-100",
+  "石眼",
+  "mk20"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "沒有導引",
+   "src": "A"
+  },
+  "warhead": [
+   {
+    "name": "Mk 118 反裝甲子彈",
+    "note": "247 枚，每枚約 0.6 公斤，可穿約 190 mm 裝甲",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "時間引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "a-7",
+    "src": "A"
+   },
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   },
+   {
+    "name": "AV-8B",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "不需要載機導引",
+   "src": "A"
+  }
+ },
+ "variants_note": "主要型號為 Mk 20 Rockeye II、CBU-99 與 CBU-100，差別在引信與防火塗層。"
+}

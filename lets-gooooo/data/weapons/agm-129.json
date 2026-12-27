@@ -1,0 +1,214 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-129",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-129 ACM",
+  "en": "AGM-129 ACM"
+ },
+ "year": 1990,
+ "maker": "通用動力、雷神",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ]
+ },
+ "summary": "匿蹤的核子巡弋飛彈：前掠翼、扁平尾噴口，彈頭外形壓低雷達反射。原訂取代 AGM-86，但造價高、維護難，反而先在 2012 年全數銷毀。",
+ "specs": {
+  "range": {
+   "value": 3700,
+   "text": "3,450–3,700",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.35,
+   "src": "fr"
+  },
+  "weight_kg": {
+   "value": 1680,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 60.96,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.66,
+   "text": "約 800 km/h",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3,700",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "1,680",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "B-52H 翼下掛 12 枚，從遠處發射後低空潛入。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-129 ACM",
+   "url": "https://en.wikipedia.org/wiki/AGM-129_ACM"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AGM-129 ACM",
+   "url": "https://fr.wikipedia.org/wiki/AGM-129_ACM"
+  }
+ },
+ "aliases": [
+  "acm",
+  "advanced cruise missile",
+  "agm-129a"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋雷射雷達＋地形比對",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "F112-WR-100 渦輪扇發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W80-1 核彈頭",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "b-52",
+    "note": "B-52H",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-129 ACM",
+    "法文維基百科：AGM-129 ACM",
+    "德文維基百科：AGM-129 ACM",
+    "日文維基百科：ACM (ミサイル)",
+    "韓文維基百科：AGM-129 ACM",
+    "俄文維基百科：AGM-129 ACM",
+    "中文維基百科：AGM-129先进巡航导弹"
+   ]
+  }
+ },
+ "variants_note": "只量產 A 型，共 460 枚。",
+ "combat_note": "沒有實戰使用；2007 年曾誤裝核彈頭飛越美國本土，引發軍紀風暴。"
+}

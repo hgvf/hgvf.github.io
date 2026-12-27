@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-010",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "mine",
@@ -25,15 +25,43 @@
   "ID",
   "BD"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "IQ": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "AL": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯戰後生產最多的遠洋掃雷艦，中國造了 60 艘以上。西沙海戰的 389 號被打到快沉，靠搶灘才保住；396 號與它聯手打垮日早號。",
  "specs": {
   "displacement_std_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "value": 500,
+   "src": "WRU"
   },
   "displacement_full_t": {
    "value": 580,
@@ -63,24 +91,16 @@
    "src": "A"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "value": 7,
+   "src": "WRU"
   },
   "crew": {
    "value": 65,
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "9D 柴油機 ×2，雙軸",
@@ -99,32 +119,23 @@
    "searched": [
     "Wikipedia：T43-class minesweeper",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（俄文）：Тральщики проекта 254",
+    "Wikipedia（德文）：Projekt 254",
+    "Wikipedia（法文）：Classe T-43",
+    "Wikipedia（中文）：6605型扫雷艇"
    ]
   },
   "sonar_suite": {
    "value": "艦殼聲納",
    "src": "A"
   },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
-  },
   "armament": {
    "value": "雙聯 37 mm 砲 ×2、雙聯 25 mm 砲 ×2（後期艦）、深水炸彈、水雷 16 枚",
    "src": "A"
   },
   "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "小型掃雷艦，沒有直升機甲板"
   },
   "built_count": {
    "value": 260,
@@ -136,40 +147,21 @@
    "searched": [
     "Wikipedia：T43-class minesweeper",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（俄文）：Тральщики проекта 254",
+    "Wikipedia（德文）：Projekt 254",
+    "Wikipedia（法文）：Classe T-43",
+    "Wikipedia（中文）：6605型扫雷艇"
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：T43-class minesweeper",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於 1960 年代才上艦的戰術資料鏈"
   }
  },
  "facts": [],
@@ -214,7 +206,7 @@
    "src": "B"
   }
  ],
- "ships_note": "參加西沙海戰的是 389（重創搶灘，18 名陣亡者多數在這艘）與 396；全級未逐艘列出。",
+ "ships_note": "全級 200 艘以上分散在十國，列西沙海戰參戰艦與各國艦隊，不是逐艦名冊。",
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "t43",
@@ -243,6 +235,11 @@
    "type": "Wikipedia",
    "title": "德文維基百科：Projekt 254",
    "url": "https://de.wikipedia.org/wiki/Projekt_254"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Тральщики проекта 254",
+   "url": "https://ru.wikipedia.org/wiki/Тральщики_проекта_254"
   }
  },
  "equip": {
@@ -341,5 +338,128 @@
     "src": "A"
    }
   ]
- }
+ },
+ "ships": [
+  {
+   "name": "Soviet Navy T43",
+   "zh": "蘇聯",
+   "pennant": "",
+   "country": "RU",
+   "builder": "蘇聯多家船廠",
+   "status": "decommissioned",
+   "note": "200 艘以上（含改裝他用者）；1989 年只剩 35 艘",
+   "src": "A"
+  },
+  {
+   "name": "Type 010 389",
+   "zh": "389 艦",
+   "pennant": "389",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "1974 年西沙海戰重創搶灘",
+   "src": "C"
+  },
+  {
+   "name": "Type 010 396",
+   "zh": "396 艦",
+   "pennant": "396",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "1974 年西沙海戰參戰",
+   "src": "C"
+  },
+  {
+   "name": "People's Liberation Army Navy Type 010 / 6610",
+   "zh": "中國其餘各艦",
+   "pennant": "",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "蘇聯移交約 4 艘、自建 60 艘以上；部分改作巡邏、測量、潛艦救難",
+   "src": "A"
+  },
+  {
+   "name": "Polish Navy",
+   "zh": "波蘭",
+   "pennant": "",
+   "country": "PL",
+   "builder": "波蘭",
+   "status": "decommissioned",
+   "note": "1957–1962 年自建 12 艘；2009 年前全部除役",
+   "src": "A"
+  },
+  {
+   "name": "Egyptian Navy",
+   "zh": "埃及",
+   "pennant": "",
+   "country": "EG",
+   "builder": "蘇聯",
+   "status": "active",
+   "note": "1970 年代 7 艘；2015 年仍有 3 艘服役",
+   "src": "A"
+  },
+  {
+   "name": "Indonesian Navy",
+   "zh": "印尼",
+   "pennant": "",
+   "country": "ID",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "1962 年 4 艘、1964 年 2 艘；1989 年前全部除役",
+   "src": "A"
+  },
+  {
+   "name": "Bulgarian Navy",
+   "zh": "保加利亞",
+   "pennant": "",
+   "country": "BG",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "1953 年 3 艘；2009 年前全部除役",
+   "src": "A"
+  },
+  {
+   "name": "Albanian Navy",
+   "zh": "阿爾巴尼亞",
+   "pennant": "",
+   "country": "AL",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "1960 年 3 艘；2011、2015 年前各除役 1 艘",
+   "src": "A"
+  },
+  {
+   "name": "Algerian Navy",
+   "zh": "阿爾及利亞",
+   "pennant": "",
+   "country": "DZ",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "1968 年 2 艘；2009 年前除役",
+   "src": "A"
+  },
+  {
+   "name": "Iraqi Navy",
+   "zh": "伊拉克",
+   "pennant": "",
+   "country": "IQ",
+   "builder": "蘇聯",
+   "status": "decommissioned",
+   "note": "1969 年 2 艘；2009 年前除役",
+   "src": "A"
+  },
+  {
+   "name": "Bangladesh Navy",
+   "zh": "孟加拉",
+   "pennant": "",
+   "country": "BD",
+   "builder": "中國",
+   "status": "unknown",
+   "note": "1996 年 1 艘，主要作巡邏艦",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

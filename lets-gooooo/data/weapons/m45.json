@@ -1,0 +1,210 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m45",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "M45 潛射彈道飛彈",
+  "en": "M45"
+ },
+ "year": 1996,
+ "maker": "Aérospatiale",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "法國凱旋級最早使用的飛彈，由 M4 改良而來，換上較小的 TN 75 彈頭並加強突防。共 48 枚服役，2016 年由 M51 全面取代。",
+ "specs": {
+  "range": {
+   "value": 6000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "weight_kg": {
+   "value": 35000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11.05,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 193,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 350,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "warhead_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "6,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "6",
+   "顆",
+   "A"
+  ],
+  [
+   "服役",
+   "48",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "從水下潛艦發射，彈頭分別攻擊不同目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M45 (missile)",
+   "url": "https://en.wikipedia.org/wiki/M45_(missile)"
+  }
+ },
+ "aliases": [
+  "m-45",
+  "msbs"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引，彈上電腦控制彈頭投放",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "TN 75 熱核彈頭",
+    "note": "11 萬噸 ×6",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M45 (ракета)",
+    "日文維基百科：M45 (ミサイル)",
+    "德文維基百科：M 45 (MSBS)",
+    "法文維基百科：Missile M45"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "由 M4 改良而來，沒有自己的改型。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見凱旋級名冊。"
+}

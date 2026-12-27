@@ -1,0 +1,193 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "agm-123",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "light",
+ "icon": "missile",
+ "name": {
+  "zh": "AGM-123 船長 II",
+  "en": "AGM-123 Skipper II"
+ },
+ "year": 1985,
+ "maker": "艾默生電氣",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "navy",
+   "marines"
+  ]
+ },
+ "summary": "美國海軍把雷射炸彈 GBU-16 裝上百舌鳥飛彈的火箭，變成便宜的動力炸彈，用來癱瘓大型艦艇。1988 年螳螂行動中打過伊朗的薩漢德號。",
+ "specs": {
+  "warhead_kg": {
+   "value": 450,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.9,
+   "text": "約 1,100 km/h",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 582,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 50,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.6,
+   "src": "A"
+  },
+  "range": {
+   "value": 25,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-123 Skipper II",
+    "Wikipedia：Operation Praying Mantis",
+    "德文維基百科：AGM-123 Skipper II",
+    "法文維基百科：AGM-123 Skipper II",
+    "日文維基百科：AGM-123 (ミサイル)",
+    "中文維基百科：AGM-123飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-123 Skipper II",
+    "Wikipedia：Operation Praying Mantis",
+    "德文維基百科：AGM-123 Skipper II",
+    "法文維基百科：AGM-123 Skipper II",
+    "日文維基百科：AGM-123 (ミサイル)",
+    "中文維基百科：AGM-123飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-123 Skipper II",
+    "Wikipedia：Operation Praying Mantis",
+    "德文維基百科：AGM-123 Skipper II",
+    "法文維基百科：AGM-123 Skipper II",
+    "日文維基百科：AGM-123 (ミサイル)",
+    "中文維基百科：AGM-123飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "25",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.9",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "450",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "需要飛機或地面人員持續用雷射照著目標，離目標約 25 公里外就能投放。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1988-04-18",
+   "conflict": "螳螂行動",
+   "who": "美國海軍 A-6E",
+   "result": "與魚叉、雷射炸彈一起擊沉伊朗巡防艦薩漢德號",
+   "src": "M"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AGM-123 Skipper II",
+   "url": "https://en.wikipedia.org/wiki/AGM-123_Skipper_II"
+  },
+  "M": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Operation Praying Mantis",
+   "url": "https://en.wikipedia.org/wiki/Operation_Praying_Mantis"
+  }
+ },
+ "aliases": [
+  "skipper",
+  "skipper ii"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "半主動雷射導引",
+    "note": "Paveway II 導引頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Mk 78 雙推力固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "Mk 83 炸彈",
+    "note": "450 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "a-7",
+    "src": "A"
+   },
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AGM-123 Skipper II",
+    "Wikipedia：Operation Praying Mantis",
+    "德文維基百科：AGM-123 Skipper II",
+    "法文維基百科：AGM-123 Skipper II",
+    "日文維基百科：AGM-123 (ミサイル)",
+    "中文維基百科：AGM-123飛彈"
+   ]
+  }
+ },
+ "variants_note": "只有單一量產型。"
+}

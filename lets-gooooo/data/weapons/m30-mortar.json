@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m30-mortar",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "mortar",
@@ -21,6 +21,26 @@
   "TR",
   "IR"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ]
+ },
  "summary": "美軍的重型線膛迫擊砲，俗稱四點二吋。朗維營地用兩門發射照明彈，讓守軍看清霧裡的戰車，直到陣地被炸藥包炸毀。",
  "specs": {
   "caliber_mm": {
@@ -54,7 +74,9 @@
    "value": null,
    "searched": [
     "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：M30 (миномёт)",
+    "Wikipedia（德文）：M30 (Mörser)"
    ]
   },
   "ammo_type": {
@@ -65,36 +87,29 @@
    "value": null,
    "searched": [
     "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：M30 (миномёт)",
+    "Wikipedia（德文）：M30 (Mörser)"
    ]
   },
   "loader": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "人工從砲口裝填",
+   "src": "A"
   },
   "ready_rounds": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "人工逐發裝填，砲上沒有備彈"
   },
   "emplace_min": {
    "value": null,
    "searched": [
     "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：M30 (миномёт)",
+    "Wikipedia（德文）：M30 (Mörser)"
    ]
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "人工瞄準操作"
   },
   "mobility": {
    "value": "拆解搬運或裝在 M106 履帶車上",
@@ -110,24 +125,26 @@
    "src": "A"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": 4,
+   "text": "至少 4",
+   "src": "WDE"
   },
   "built_count": {
    "value": null,
    "searched": [
     "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：M30 (миномёт)",
+    "Wikipedia（德文）：M30 (Mörser)"
    ]
   },
   "unit_cost": {
    "value": null,
    "searched": [
     "Wikipedia：M30 mortar",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：M30 (миномёт)",
+    "Wikipedia（德文）：M30 (Mörser)"
    ]
   }
  },
@@ -197,6 +214,11 @@
    "type": "史料",
    "title": "ARSOF History：Lang Vei",
    "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M30 (Mörser)",
+   "url": "https://de.wikipedia.org/wiki/M30_(Mörser)"
   }
  },
  "equip": {

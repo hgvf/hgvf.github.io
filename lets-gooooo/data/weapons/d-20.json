@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "d-20",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "towed",
@@ -22,6 +22,29 @@
   "SY",
   "UA"
  ],
+ "branches": {
+  "SU": [
+   "army"
+  ],
+  "RU": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "蘇聯冷戰時代的牽引式 152 mm 火砲，中國仿製成 66 式。朗維之戰的砲擊來自寮國境內的 152 mm 砲，來源沒寫型號，本站以 D-20 示意。",
  "specs": {
   "caliber_mm": {
@@ -58,36 +81,25 @@
    "src": "A"
   },
   "loader": {
-   "value": null,
-   "searched": [
-    "Wikipedia：152 mm gun-howitzer D-20",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "人工裝填",
+   "src": "WRU"
   },
   "ready_rounds": {
-   "value": null,
-   "searched": [
-    "Wikipedia：152 mm gun-howitzer D-20",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "牽引砲，彈藥由砲班另外搬運"
   },
   "emplace_min": {
    "value": null,
    "searched": [
     "Wikipedia：152 mm gun-howitzer D-20",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（日文）：D-20 152mm榴弾砲",
+    "Wikipedia（俄文）：152-мм пушка-гаубица Д-20",
+    "Wikipedia（法文）：Obusier de 152 mm M1955"
    ]
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：152 mm gun-howitzer D-20",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "人工瞄準操作"
   },
   "mobility": {
    "value": "牽引",
@@ -110,7 +122,10 @@
    "searched": [
     "Wikipedia：152 mm gun-howitzer D-20",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（日文）：D-20 152mm榴弾砲",
+    "Wikipedia（俄文）：152-мм пушка-гаубица Д-20",
+    "Wikipedia（法文）：Obusier de 152 mm M1955"
    ]
   },
   "unit_cost": {
@@ -118,7 +133,10 @@
    "searched": [
     "Wikipedia：152 mm gun-howitzer D-20",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（日文）：D-20 152mm榴弾砲",
+    "Wikipedia（俄文）：152-мм пушка-гаубица Д-20",
+    "Wikipedia（法文）：Obusier de 152 mm M1955"
    ]
   }
  },
@@ -237,6 +255,11 @@
    "type": "史料",
    "title": "ARSOF History：Lang Vei",
    "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：152-мм пушка-гаубица Д-20",
+   "url": "https://ru.wikipedia.org/wiki/152-мм_пушка-гаубица_Д-20"
   }
  },
  "equip": {

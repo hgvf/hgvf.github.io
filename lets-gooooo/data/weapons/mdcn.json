@@ -1,0 +1,199 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mdcn",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "MdCN 海軍巡弋飛彈",
+  "en": "MdCN"
+ },
+ "year": 2017,
+ "maker": "MBDA",
+ "countries": [
+  "FR",
+  "GR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ]
+ },
+ "summary": "法國版的戰斧：由 SCALP 空射飛彈改成艦射、潛射，讓巡防艦與梭魚級潛艦能打一千公里外的陸地目標。2018 年敘利亞空襲首度實戰。",
+ "specs": {
+  "unit_cost": {
+   "value": "約 248 萬歐元（2012 年）",
+   "src": "A"
+  },
+  "range": {
+   "value": 1400,
+   "text": "1,400（艦射）；1,000（潛射）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.65,
+   "text": "約 800 km/h",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1400,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 50,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MdCN",
+    "法文維基百科：Missile de croisière naval",
+    "德文維基百科：MdCN",
+    "韓文維基百科：MdCN"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MdCN",
+    "法文維基百科：Missile de croisière naval",
+    "德文維基百科：MdCN",
+    "韓文維基百科：MdCN"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MdCN",
+    "法文維基百科：Missile de croisière naval",
+    "德文維基百科：MdCN",
+    "韓文維基百科：MdCN"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MdCN",
+    "法文維基百科：Missile de croisière naval",
+    "德文維基百科：MdCN",
+    "韓文維基百科：MdCN"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1,400",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "250",
+   "公斤",
+   "A"
+  ],
+  [
+   "全重",
+   "1,400",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "貼地飛行、用衛星與地形比對，末段用紅外線影像認目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2018-04-14",
+   "conflict": "美英法空襲敘利亞",
+   "who": "法國海軍朗格多克號",
+   "result": "首次實戰，發射 3 枚",
+   "src": "fr"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MdCN",
+   "url": "https://en.wikipedia.org/wiki/MdCN"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Missile de croisière naval",
+   "url": "https://fr.wikipedia.org/wiki/Missile_de_croisière_naval"
+  }
+ },
+ "aliases": [
+  "scalp naval",
+  "missile de croisière naval"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋地形比對＋衛星＋末段紅外線影像",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "TR50 渦輪噴射發動機",
+    "note": "固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆多用途彈頭",
+    "note": "約 250 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "A70 垂直發射系統",
+    "src": "A"
+   },
+   {
+    "name": "潛艦 533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "FREMM 多用途巡防艦",
+    "note": "16 枚",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MdCN",
+    "法文維基百科：Missile de croisière naval",
+    "德文維基百科：MdCN",
+    "韓文維基百科：MdCN"
+   ]
+  }
+ },
+ "variants_note": "艦射型 2017 年、潛射型 2022 年服役。"
+}

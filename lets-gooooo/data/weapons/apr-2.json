@@ -1,0 +1,208 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "apr-2",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "APR-2「鷹」空投反潛火箭",
+  "en": "APR-2 Yastreb"
+ },
+ "year": 1976,
+ "maker": "蘇聯 GSKB-47 設計局",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯冷戰時期的空投反潛火箭，射程只有幾百公尺但衝得極快。入水後先盤旋下沉聽聲音，找不到就點火改用主動聲納繼續找，專打核潛艦。",
+ "signature": [
+  {
+   "name": "水下滑翔搜索",
+   "text": "入水後先以 17 度下滑角螺旋滑到 150 公尺深，被動聽音找目標，找不到才點火改用主動聲納。",
+   "src": "ru"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 0.6,
+   "text": "水下 0.6",
+   "src": "ru"
+  },
+  "speed_kn": {
+   "value": 60,
+   "src": "ru"
+  },
+  "depth_m": {
+   "value": 600,
+   "src": "ru"
+  },
+  "weight_kg": {
+   "value": 575,
+   "src": "ru"
+  },
+  "length_m": {
+   "value": 3.7,
+   "src": "ru"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "src": "ru"
+  },
+  "warhead_kg": {
+   "value": 80,
+   "text": "80–100，條目內兩處數字不同",
+   "src": "ru"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "ru"
+  },
+  "guidance": {
+   "value": "聲納歸向（相關相位法）",
+   "src": "ru"
+  },
+  "propulsion": {
+   "value": "兩級推力固體火箭引擎",
+   "src": "ru"
+  },
+  "launch_platforms": {
+   "value": "圖-142M、卡-27PL、伊留申-38、A-40",
+   "src": "ru"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：APR-3E torpedo",
+    "俄文維基百科：АПР-2"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：APR-3E torpedo",
+    "俄文維基百科：АПР-2"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "60",
+   "節",
+   "ru"
+  ],
+  [
+   "下潛",
+   "600",
+   "公尺",
+   "ru"
+  ],
+  [
+   "全重",
+   "575",
+   "公斤",
+   "ru"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "海水至少要 80 公尺深才能用。",
+   "src": "ru"
+  },
+  {
+   "text": "後繼的 APR-3 改用渦輪噴水推進，不再是固體火箭。",
+   "src": "B"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "B": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：APR-3E torpedo",
+   "url": "https://en.wikipedia.org/wiki/APR-3E_torpedo"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АПР-2",
+   "url": "https://ru.wikipedia.org/wiki/АПР-2"
+  }
+ },
+ "aliases": [
+  "apr-2",
+  "ястреб-м",
+  "апр-2",
+  "apr-2e",
+  "yastreb-m"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "ru"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭引擎",
+    "src": "ru"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "ru"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：APR-3E torpedo",
+    "俄文維基百科：АПР-2"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "飛機或直升機投下",
+    "src": "ru"
+   }
+  ],
+  "platform": [
+   {
+    "id": "tu-142",
+    "src": "ru"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：APR-3E torpedo",
+    "俄文維基百科：АПР-2"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "搜索",
+   "method": "入水後先聽，再改主動聲納",
+   "note": "",
+   "src": "ru"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "ru"
+  }
+ ],
+ "variants_note": "由更早的 APR-1「神鷹」改良，後繼是 APR-3。",
+ "combat_note": "沒有實戰紀錄。"
+}

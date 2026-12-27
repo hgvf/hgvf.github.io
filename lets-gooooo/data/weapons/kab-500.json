@@ -1,0 +1,190 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kab-500",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "missile",
+ "name": {
+  "zh": "KAB-500 導引炸彈系列",
+  "en": "KAB-500KR"
+ },
+ "year": null,
+ "maker": "戰術飛彈集團（Region 設計局）",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "air"
+  ],
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "蘇聯與俄國最常見的 500 公斤級導引炸彈。KR 型用電視影像比對地形找目標，投下後就不必管；S 型改用衛星導引。",
+ "specs": {
+  "range": {
+   "value": 17,
+   "text": "尋標器鎖定距離 15–17",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 520,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.05,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 380,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "硬化穿甲彈頭，可穿 1.5 公尺鋼筋混凝土",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KAB-500KR",
+    "俄文維基百科：ФАБ-500",
+    "日文維基百科：KAB-500Kr",
+    "法文維基百科：KAB-500Kr"
+   ]
+  },
+  "guidance": {
+   "value": "電視影像比對（KR）；衛星（S-E）",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 7,
+   "text": "4–7",
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KAB-500KR",
+    "俄文維基百科：ФАБ-500",
+    "日文維基百科：KAB-500Kr",
+    "法文維基百科：KAB-500Kr"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 4 萬美元",
+   "src": "F"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "520",
+   "公斤",
+   "A"
+  ],
+  [
+   "貫穿",
+   "1.5",
+   "公尺混凝土",
+   "A"
+  ],
+  [
+   "誤差",
+   "4–7",
+   "公尺",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "打橋梁、掩體與停在地面的飛機等固定目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：KAB-500KR",
+   "url": "https://en.wikipedia.org/wiki/KAB-500KR"
+  },
+  "F": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：ФАБ-500",
+   "url": "https://ru.wikipedia.org/wiki/ФАБ-500"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：KAB-500Kr",
+   "url": "https://ja.wikipedia.org/wiki/KAB-500Kr"
+  }
+ },
+ "aliases": [
+  "kab-500",
+  "kab-500kr",
+  "kab-500l",
+  "kab-500s",
+  "каб-500"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "電視影像尋標器",
+    "note": "比對目標周圍的地形",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "380 kg 硬化穿甲彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：KAB-500KR",
+    "俄文維基百科：ФАБ-500",
+    "日文維基百科：KAB-500Kr",
+    "法文維基百科：KAB-500Kr"
+   ]
+  },
+  "platform": [
+   {
+    "id": "su-24",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "id": "su-35",
+    "src": "A"
+   },
+   {
+    "id": "su-57",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "機上瞄準系統",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "1980 年代研發",
+  "src": "A"
+ },
+ "variants_note": "KR 型用電視影像比對，S-E 型用衛星導引；同技術也放大用在 1.5 公噸的 KAB-1500KR。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

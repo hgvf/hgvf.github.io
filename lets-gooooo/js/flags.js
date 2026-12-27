@@ -1,5 +1,6 @@
 // flags.js — simplified 30×20 SVG flags (Windows has no flag emoji). A country without one shows its ISO code.
-import { esc, country } from './store.js';
+import { esc, country, ROOT } from './store.js';
+import { more } from './flags-more.js';
 export const FLG=(()=>{
  const R=(x,y,w,h,c)=>'<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" fill="'+c+'"/>';
  const H=cs=>{const t=cs.reduce((a,c)=>a+(Array.isArray(c)?c[1]:1),0);let y=0;return cs.map(c=>{const [col,n]=Array.isArray(c)?c:[c,1],h=20*n/t,r=R(0,y,30,h+.05,col);y+=h;return r}).join('')};
@@ -69,5 +70,7 @@ export const FLG=(()=>{
   YU:H(['#003893','#fff','#DE0000'])+S(15,10,5.4,'#FCD115')+S(15,10,4.6,'#DE0000'),RS:H(['#C6363C','#0C4076','#fff'])+'<path d="M8.4,5h4.4v5q0,3-2.2,4.4q-2.2-1.4-2.2-4.4z" fill="#C6363C" stroke="#fff" stroke-width=".7"/>'+R(10.2,6.6,.8,5,'#fff')+R(8.9,8.3,3.4,.8,'#fff'),
   YE:H(['#CE1126','#fff','#000']),
   LK:R(0,0,30,20,'#FFBE29')+R(1.4,1.4,4,17.2,'#00534E')+R(5.4,1.4,4,17.2,'#EB7400')+R(11,1.4,17.6,17.2,'#8D153A')+'<path d="M14.6,14.4v-4l1.6-2.6l2-.6l1,1.4h3.6l1.6-2l.8,1.2l-1.2,2v4.6h-1.6v-3h-4v3z" fill="#FFBE29"/>'
- };D.IN2=D.IN;return D})();
+ };return Object.assign(D,more({R,H,V,N,S,UJ,Cres,D}))})();
 export const flag = (c, h = 14) => FLG[c] ? `<svg class="flag" width="${h * 1.5}" height="${h}" viewBox="0 0 30 20" role="img" aria-label="${esc(country(c))}">${FLG[c]}</svg>` : `<span class="cc">${esc(c)}</span>`;
+/** Outside the weapons page: a flag that opens 「國家與單位」 at that country. */
+export const flagLink = (c, h) => `<a class="fla" href="${ROOT}weapons/index.html#org-${c === 'VD' ? 'VN' : c}" title="看${esc(country(c))}的武器">${flag(c, h)}</a>`;

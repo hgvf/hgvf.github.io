@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "otomat",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "奧托馬特",
+  "en": "Otomat / Teseo"
+ },
+ "year": 1977,
+ "maker": "奧托梅萊拉、馬特拉（今 MBDA）",
+ "countries": [
+  "IT",
+  "BD",
+  "EG",
+  "IQ",
+  "KE",
+  "LY",
+  "MY",
+  "NG",
+  "PE",
+  "SA",
+  "VE"
+ ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ],
+  "EG": [
+   "navy",
+   "coast"
+  ],
+  "IQ": [
+   "navy"
+  ],
+  "KE": [
+   "navy"
+  ],
+  "LY": [
+   "navy"
+  ],
+  "MY": [
+   "navy"
+  ],
+  "NG": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "SA": [
+   "navy",
+   "coast"
+  ],
+  "VE": [
+   "navy"
+  ]
+ },
+ "summary": "義法合作的反艦飛彈，兩顆助推器掛在彈身兩側。義大利海軍稱 Teseo，可由直升機在中途接手修正航向打視距外目標；最新 Mk 2/E 射程超過 350 公里。",
+ "specs": {
+  "range": {
+   "value": 180,
+   "text": "180（Mk 2 Block IV）；350 以上（Mk 2/E）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "直升機或艦艇中段修正",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 780,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "fr"
+  },
+  "warhead_kg": {
+   "value": 210,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.91,
+   "text": "約 1,120 km/h",
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otomat",
+    "法文維基百科：Otomat et Milas",
+    "德文維基百科：Otomat",
+    "日文維基百科：オトマート (ミサイル)",
+    "俄文維基百科：Otomat"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otomat",
+    "法文維基百科：Otomat et Milas",
+    "德文維基百科：Otomat",
+    "日文維基百科：オトマート (ミサイル)",
+    "俄文維基百科：Otomat"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otomat",
+    "法文維基百科：Otomat et Milas",
+    "德文維基百科：Otomat",
+    "日文維基百科：オトマート (ミサイル)",
+    "俄文維基百科：Otomat"
+   ]
+  },
+  "launch_platforms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otomat",
+    "法文維基百科：Otomat et Milas",
+    "德文維基百科：Otomat",
+    "日文維基百科：オトマート (ミサイル)",
+    "俄文維基百科：Otomat"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "180",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "0.91",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "210",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "由艦上直升機飛到前方照看目標，再用資料鏈修正飛彈航線。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Otomat",
+   "url": "https://en.wikipedia.org/wiki/Otomat"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Otomat et Milas",
+   "url": "https://fr.wikipedia.org/wiki/Otomat_et_Milas"
+  }
+ },
+ "aliases": [
+  "teseo",
+  "otomat mk2",
+  "mk2/e",
+  "奧托馬特飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋衛星定位＋主動雷達尋標",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "兩側固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲彈頭",
+    "note": "210 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otomat",
+    "法文維基百科：Otomat et Milas",
+    "德文維基百科：Otomat",
+    "日文維基百科：オトマート (ミサイル)",
+    "俄文維基百科：Otomat"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Otomat",
+    "法文維基百科：Otomat et Milas",
+    "德文維基百科：Otomat",
+    "日文維基百科：オトマート (ミサイル)",
+    "俄文維基百科：Otomat"
+   ]
+  }
+ },
+ "variants_note": "Mk 1 無資料鏈；Mk 2 加直升機中段修正；Mk 2 Block IV 可打陸上目標；Mk 2/E 為最新增程型；MILAS 反潛飛彈由它衍生。",
+ "combat_note": "沒有已知的實戰使用。"
+}

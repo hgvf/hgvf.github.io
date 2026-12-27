@@ -1,0 +1,184 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-346",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "multifunction",
+ "icon": "radar",
+ "name": {
+  "zh": "346 型「海之星」艦載相位陣列雷達",
+  "en": "Type 346 radar"
+ },
+ "year": 2004,
+ "maker": "南京電子技術研究所（中國電科第 14 研究所）",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "中國海軍區域防空艦的核心雷達，四面固定陣列分別看四個方向。從 052C 型起一路放大到 055 型，首次裝備它的 052C 型是中國第一款有區域防空能力的軍艦。",
+ "specs": {
+  "band": {
+   "value": "S 波段（搜索）與 C 波段（射控）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 400,
+   "text": "400（A 型）；B 型據報增加六成",
+   "src": "fr"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 346 radar",
+    "法文維基百科：Radar Type 346",
+    "日文維基百科：346型レーダー",
+    "韓文維基百科：346식 레이더",
+    "中文維基百科：346型雷达"
+   ]
+  },
+  "coverage": {
+   "value": "四面固定陣列，涵蓋 360 度",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "主動電子掃描陣列",
+   "src": "A"
+  },
+  "role": {
+   "value": "對空搜索、跟蹤與導引海紅旗九型飛彈",
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 346 radar",
+    "法文維基百科：Radar Type 346",
+    "日文維基百科：346型レーダー",
+    "韓文維基百科：346식 레이더",
+    "中文維基百科：346型雷达"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 346 radar",
+    "法文維基百科：Radar Type 346",
+    "日文維基百科：346型レーダー",
+    "韓文維基百科：346식 레이더",
+    "中文維基百科：346型雷达"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 346 radar",
+    "法文維基百科：Radar Type 346",
+    "日文維基百科：346型レーダー",
+    "韓文維基百科：346식 레이더",
+    "中文維基百科：346型雷达"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 346 radar",
+    "法文維基百科：Radar Type 346",
+    "日文維基百科：346型レーダー",
+    "韓文維基百科：346식 레이더",
+    "中文維基百科：346型雷达"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "400",
+   "km",
+   "fr"
+  ],
+  [
+   "陣面",
+   "4",
+   "面",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "同時搜索、跟蹤空中目標並導引長程防空飛彈，替整個艦隊擋住空襲。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 346 radar",
+   "url": "https://en.wikipedia.org/wiki/Type_346_radar"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Radar Type 346",
+   "url": "https://fr.wikipedia.org/wiki/Radar_Type_346"
+  }
+ },
+ "aliases": [
+  "type 346",
+  "dragon eye",
+  "346a",
+  "346b",
+  "star of the sea",
+  "海之星",
+  "龙眼雷达"
+ ],
+ "equip": {
+  "platform": [
+   {
+    "id": "type-052c",
+    "note": "346 型",
+    "src": "A"
+   },
+   {
+    "id": "type-052d",
+    "note": "346A 型",
+    "src": "A"
+   },
+   {
+    "id": "type-055",
+    "note": "346B 型",
+    "src": "A"
+   },
+   {
+    "id": "liaoning",
+    "note": "航艦也使用",
+    "src": "A"
+   }
+  ],
+  "missile": [
+   {
+    "name": "海紅旗九型防空飛彈",
+    "src": "A"
+   }
+  ],
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 346 radar",
+    "法文維基百科：Radar Type 346",
+    "日文維基百科：346型レーダー",
+    "韓文維基百科：346식 레이더",
+    "中文維基百科：346型雷达"
+   ]
+  }
+ },
+ "variants_note": "346 型用弧面外罩，裝在 052C 型；346A 型改良液冷、用平面外罩，裝在 052D 型；346B 型陣面大四成，裝在 055 型。",
+ "combat_note": "沒有查到實戰紀錄。"
+}

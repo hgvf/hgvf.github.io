@@ -1,0 +1,210 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "apr-3",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "APR-3「鷲」空投反潛火箭",
+  "en": "APR-3 torpedo"
+ },
+ "year": 1991,
+ "maker": "戰術飛彈集團（區域科研生產企業）",
+ "countries": [
+  "RU",
+  "CN"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "俄國特有的空投反潛武器：入水後先不點火，靠重力盤旋下滑、安靜地聽潛艦聲音，聽到了才啟動固體燃料噴水引擎衝過去，讓潛艦幾乎沒有時間閃避。",
+ "signature": [
+  {
+   "name": "先螺旋滑翔再點火",
+   "text": "入水後不開引擎，靠重力繞著圈往下滑、一邊安靜地聽，找到目標才點火衝刺。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 3,
+   "text": "3 以上（水下）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 56,
+   "text": "56 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 540,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 525,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.685,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 74,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體燃料渦輪噴水引擎",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "卡-27、伊留申-38、圖-142、別里耶夫-200",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：APR-3 torpedo",
+    "俄文維基百科：АПР-3",
+    "法文維基百科：Torpille APR-3E"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "56+",
+   "節",
+   "A"
+  ],
+  [
+   "全重",
+   "525",
+   "公斤",
+   "A"
+  ],
+  [
+   "彈頭",
+   "74",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "APR-3",
+   "year": 1991,
+   "src": "ru"
+  }
+ ],
+ "usage": [
+  {
+   "text": "巡邏機或直升機找到潛艦大概位置後投下。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：APR-3 torpedo",
+   "url": "https://en.wikipedia.org/wiki/APR-3_torpedo"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АПР-3",
+   "url": "https://ru.wikipedia.org/wiki/АПР-3"
+  }
+ },
+ "aliases": [
+  "apr-3",
+  "apr-3e",
+  "oryol-m",
+  "орёл-м",
+  "апр-3"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料渦輪噴水引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "74 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "飛機投下，降落傘減速",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "ka-27",
+    "src": "A"
+   },
+   {
+    "id": "tu-142",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "機上搜潛系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "搜索",
+   "method": "不開引擎，盤旋下滑聽潛艦",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "外銷型稱為 APR-3E，中國是第一個買家。",
+ "combat_note": "沒有實戰紀錄。"
+}

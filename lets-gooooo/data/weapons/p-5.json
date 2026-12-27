@@ -1,0 +1,238 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "p-5",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "supersonic",
+ "icon": "missile",
+ "name": {
+  "zh": "P-5／P-6／P-35（SS-N-3 沙道克）",
+  "en": "P-5 Pyatyorka (SS-N-3 Shaddock)"
+ },
+ "year": 1963,
+ "maker": "切洛梅設計局",
+ "countries": [
+  "SU",
+  "RU",
+  "UA",
+  "SY",
+  "VN",
+  "BG",
+  "AO"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy",
+   "coast"
+  ],
+  "UA": [
+   "coast"
+  ],
+  "SY": [
+   "coast"
+  ],
+  "VN": [
+   "coast"
+  ],
+  "BG": [
+   "coast"
+  ],
+  "AO": [
+   "coast"
+  ]
+ },
+ "summary": "蘇聯第一代潛射、艦射巡弋飛彈。P-5 是打城市的核子型；P-6 與 P-35 改成打航母，由操作員看飛彈傳回的雷達畫面挑目標。潛艦得浮在水面發射。",
+ "specs": {
+  "range": {
+   "value": 450,
+   "text": "300 或 450（依型號）",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 870,
+   "text": "650 或 870",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 98,
+   "src": "A"
+  },
+  "datalink": {
+   "value": "傳回雷達畫面、由艦上選目標（P-6／P-35）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 5300,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.5,
+   "src": "ja"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS-N-3 Shaddock",
+    "日文維基百科：P-5 (ミサイル)",
+    "德文維基百科：P-5 (Marschflugkörper)",
+    "法文維基百科：P-5 Piatiorka",
+    "韓文維基百科：P-5 퍄툐르카",
+    "俄文維基百科：П-5"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS-N-3 Shaddock",
+    "日文維基百科：P-5 (ミサイル)",
+    "德文維基百科：P-5 (Marschflugkörper)",
+    "法文維基百科：P-5 Piatiorka",
+    "韓文維基百科：P-5 퍄툐르카",
+    "俄文維基百科：П-5"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS-N-3 Shaddock",
+    "日文維基百科：P-5 (ミサイル)",
+    "德文維基百科：P-5 (Marschflugkörper)",
+    "法文維基百科：P-5 Piatiorka",
+    "韓文維基百科：P-5 퍄툐르카",
+    "俄文維基百科：П-5"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS-N-3 Shaddock",
+    "日文維基百科：P-5 (ミサイル)",
+    "德文維基百科：P-5 (Marschflugkörper)",
+    "法文維基百科：P-5 Piatiorka",
+    "韓文維基百科：P-5 퍄툐르카",
+    "俄文維基百科：П-5"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "450",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "1.3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "彈頭",
+   "870",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "潛艦浮出水面、豎起發射筒，再等飛機把目標位置傳來，過程很容易被發現。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-01-18",
+   "conflict": "俄烏戰爭",
+   "who": "俄軍",
+   "result": "社群照片顯示一枚 P-35B 或 3M44 殘骸，疑被擊落或故障墜毀",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SS-N-3 Shaddock",
+   "url": "https://en.wikipedia.org/wiki/SS-N-3_Shaddock"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：P-5 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/P-5_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "ss-n-3",
+  "shaddock",
+  "sepal",
+  "p-6",
+  "p-35",
+  "p-5d",
+  "3m44",
+  "redut"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性＋無線電指令＋主動雷達",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "渦輪噴射發動機",
+    "note": "兩具固體助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "半穿甲高爆或核彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "甲板舉升式發射筒",
+    "src": "A"
+   },
+   {
+    "name": "堡壘岸防發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "肯達級巡洋艦",
+    "src": "A"
+   },
+   {
+    "name": "克里斯塔 I 級巡洋艦",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SS-N-3 Shaddock",
+    "日文維基百科：P-5 (ミサイル)",
+    "德文維基百科：P-5 (Marschflugkörper)",
+    "法文維基百科：P-5 Piatiorka",
+    "韓文維基百科：P-5 퍄툐르카",
+    "俄文維基百科：П-5"
+   ]
+  }
+ },
+ "variants_note": "P-5／P-5D 對陸核攻擊型；P-6 潛射反艦型；P-35 艦射與岸射反艦型；3M44 為 P-35 改良型。"
+}

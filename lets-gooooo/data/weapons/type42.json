@@ -17,6 +17,14 @@
   "GB",
   "AR"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ]
+ },
  "summary": "英國皇家海軍的防空驅逐艦，以 Sea Dart 飛彈保護艦隊。福克蘭戰爭中有 2 艘沉沒。",
  "specs": {
   "displacement_full_t": {
@@ -76,7 +84,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Type 42 destroyer",
-    "Wikipedia：HMS Sheffield (D80)"
+    "Wikipedia：HMS Sheffield (D80)",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа 42",
+    "Wikipedia（德文）：Sheffield-Klasse",
+    "Wikipedia（法文）：Type 42 (destroyer)"
    ]
   },
   "radar": {
@@ -184,6 +195,13 @@
    "src": "T42"
   }
  ],
+ "signature": [
+  {
+   "name": "世界第一次用飛彈擊落反艦飛彈",
+   "text": "第三批的格洛斯特號 1991 年用海標槍擊落攻擊密蘇里號的蠶式飛彈，是有紀錄以來第一次。",
+   "src": "GL"
+  }
+ ],
  "usage": [
   {
    "text": "艦隊區域防空，以 Sea Dart 攔截飛機與飛彈。",
@@ -206,8 +224,8 @@
    "date": "1991-02-25",
    "conflict": "波斯灣戰爭",
    "who": "HMS Gloucester",
-   "result": "擊落一枚飛向 USS Missouri 的伊拉克蠶式飛彈",
-   "src": "T42"
+   "result": "用兩枚海標槍擊落一枚飛向 USS Missouri 的伊拉克蠶式飛彈",
+   "src": "GL"
   }
  ],
  "suppliers": [
@@ -223,7 +241,14 @@
   ]
  ],
  "aliases": [
-  "type42-destroyer"
+  "type42-destroyer",
+  "type 42",
+  "sheffield class",
+  "manchester class",
+  "hms gloucester",
+  "雪菲爾級",
+  "格洛斯特號",
+  "曼徹斯特級"
  ],
  "sources": {
   "F42": {
@@ -260,6 +285,11 @@
    "type": "維基",
    "title": "Wikipedia：HMS Sheffield (D80)",
    "url": "https://en.wikipedia.org/wiki/HMS_Sheffield_(D80)"
+  },
+  "GL": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：HMS Gloucester (D96)",
+   "url": "https://en.wikipedia.org/wiki/HMS_Gloucester_(D96)"
   }
  },
  "ships": [
@@ -533,7 +563,7 @@
    "homeport": "貝爾格拉諾港",
    "status": "scrapped",
    "decommissioned": "2004",
-   "note": "2025 年拆解",
+   "note": "2013 年在港內沉沒，2025 年拆解",
    "country": "AR",
    "src": "T42"
   }
@@ -597,6 +627,10 @@
    {
     "name": "DLH 誘餌系統",
     "src": "F42"
+   },
+   {
+    "name": "海蚊干擾彈發射器",
+    "src": "T42"
    }
   ],
   "launcher": [

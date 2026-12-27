@@ -1,0 +1,190 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk38",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-small",
+ "icon": "gun",
+ "name": {
+  "zh": "Mk 38 25 mm 機砲系統",
+  "en": "Mark 38 machine gun system"
+ },
+ "year": 1986,
+ "maker": "美國海軍水面作戰中心／貝宜系統",
+ "countries": [
+  "US",
+  "PH",
+  "LK",
+  "AU",
+  "CA",
+  "GE",
+  "SG",
+  "ES",
+  "UA"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ],
+  "LK": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "GE": [
+   "navy"
+  ],
+  "SG": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "美國海軍對付小快艇與無人機的近距離砲。早期要人站在甲板上操作；2000 年科爾號驅逐艦遭自殺小艇攻擊後，改成可在艙內遙控、自動追蹤目標的 Mod 2。",
+ "specs": {
+  "caliber_mm": {
+   "value": 25,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 87,
+   "src": "ru"
+  },
+  "range_gun": {
+   "value": 6.8,
+   "text": "有效 2.5",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 180,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1100,
+   "text": "高爆彈 1,100；脫殼穿甲彈 1,345",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Mark 38 machine gun system",
+    "俄文維基百科：25-мм артиллерийская установка Mark 38",
+    "法文維基百科：Mitrailleuse de 25 mm Mark 38",
+    "日文維基百科：Mk 38 25 mm 機関砲"
+   ]
+  },
+  "elevation_deg": {
+   "value": "−15 至 +55",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 252,
+   "src": "ru"
+  },
+  "weight_t": {
+   "value": 1.042,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "text": "操作 1 人，維修 2 人",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "光電與紅外線瞄準、雷射測距、自動追蹤（Mod 2 起）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "6.8",
+   "km",
+   "A"
+  ],
+  [
+   "射速",
+   "180",
+   "發/分",
+   "A"
+  ],
+  [
+   "口徑",
+   "25",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Mk 38 Mod 0／Mod 1",
+   "year": 1986,
+   "note": "人工操作",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "裝在美國海軍各型軍艦上對付小型快艇，也用在離岸支援船。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Mark 38 machine gun system",
+   "url": "https://en.wikipedia.org/wiki/Mark_38_machine_gun_system"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：25-мм артиллерийская установка Mark 38",
+   "url": "https://ru.wikipedia.org/wiki/25-мм_артиллерийская_установка_Mark_38"
+  }
+ },
+ "aliases": [
+  "mk 38",
+  "mark 38",
+  "mk38 mod 2",
+  "typhoon weapon system",
+  "巨毒蛇 25 mm 艦砲"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "25×137 mm 高爆燃燒彈與脫殼穿甲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "光電與紅外線瞄準具、雷射測距儀",
+    "note": "Mod 2 起",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "遙控或人工操作單管砲座",
+    "note": "M242 鏈砲",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有 Mk 38 Mod 2／Mod 3（遙控、光電瞄準）、Mk 38 Mod 4（MSI-Defence 設計）；條目沒有寫明年份。",
+ "combat_note": "條目沒有單獨列出戰果。"
+}

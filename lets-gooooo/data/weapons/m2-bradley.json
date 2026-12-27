@@ -20,6 +20,23 @@
   "HR",
   "LB"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "HR": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ]
+ },
  "summary": "載步兵上戰場並能打戰車的履帶車：25 mm 鏈砲打輕裝甲，拖式飛彈打主力戰車。1991 年波灣戰爭擊毀的伊拉克裝甲車比 M1 戰車還多。",
  "specs": {
   "weight_t": {
@@ -116,14 +133,16 @@
    "src": "WP"
   },
   "fording_m": {
-   "value": 1,
-   "src": "WP",
-   "note": "早期型裝浮幕可浮渡，後期取消；搜尋或摘要取得，待核對原文"
+   "value": null,
+   "searched": [
+    "Wikipedia：M2 Bradley",
+    "德文維基百科：M2 Bradley",
+    "法文維基百科：M2 Bradley"
+   ]
   },
   "obstacle": {
    "value": "越壕 2.5 m、垂直牆 0.76–0.9 m",
-   "src": "BAE",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WP"
   },
   "built_count": {
    "value": 6785,
@@ -227,7 +246,7 @@
    "date": "2023 起",
    "conflict": "俄烏戰爭",
    "who": "烏克蘭",
-   "result": "截至 2025-11 約損失 185 輛（待核對）",
+   "result": "截至 2025-11 有影像證實損失 185 輛，其中 96 輛全毀",
    "src": "WP"
   }
  ],
@@ -350,8 +369,8 @@
   ],
   "mg": [
    {
-    "name": "M240C 7.62 mm 並列機槍",
-    "note": "2,200 發",
+    "id": "fn-mag",
+    "note": "並列型 M240C；2,200 發",
     "src": "WP"
    }
   ],

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type26",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -18,6 +18,17 @@
   "AU",
   "CA"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ]
+ },
  "summary": "英國的反潛巡防艦，澳洲、加拿大與挪威都採用同一設計。預計 2028 年起服役。",
  "specs": {
   "displacement_std_t": {
@@ -73,11 +84,9 @@
    "src": "T26"
   },
   "power_shp": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 26 frigate",
-    "中文維基百科：26 型巡防艦"
-   ]
+   "value": 46500,
+   "note": "MT30 燃氣渦輪；另有 2 具電動機",
+   "src": "WJA"
   },
   "radar": {
    "value": "Type 997 Artisan；SharpEye 與 Scanter 6000 導航",
@@ -87,7 +96,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Type 26 frigate",
-    "中文維基百科：26 型巡防艦"
+    "中文維基百科：26 型巡防艦",
+    "Wikipedia（俄文）：Фрегаты типа 26",
+    "Wikipedia（德文）：City-Klasse (2028)",
+    "Wikipedia（法文）：Type 26 (frégate)",
+    "Wikipedia（中文）：26型巡防舰",
+    "Wikipedia（日文）：26型フリゲート"
    ]
   },
   "sonar_suite": {
@@ -189,6 +203,11 @@
    "type": "維基",
    "title": "Wikipedia：Link 16",
    "url": "https://en.wikipedia.org/wiki/Link_16"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：26型フリゲート",
+   "url": "https://ja.wikipedia.org/wiki/26型フリゲート"
   }
  },
  "ships": [
@@ -468,8 +487,8 @@
     "src": "T26"
    },
    {
-    "name": "DS30M Mk 2 30 mm 機砲",
-    "note": "×2",
+    "id": "ds30m",
+    "note": "Mk 2；×2",
     "src": "T26"
    },
    {
@@ -480,7 +499,7 @@
   ],
   "asw": [
    {
-    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "id": "sting-ray",
     "note": "由直升機掛載",
     "src": "T26"
    },
@@ -492,8 +511,11 @@
   ],
   "aircraft": [
    {
-    "name": "野貓直升機或灰背隼直升機",
-    "note": "機庫可容 2 架",
+    "id": "aw159",
+    "src": "T26"
+   },
+   {
+    "id": "aw101",
     "src": "T26"
    }
   ],

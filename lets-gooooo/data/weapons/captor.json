@@ -1,0 +1,168 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "captor",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "airborne",
+ "icon": "radar",
+ "name": {
+  "zh": "CAPTOR 機載雷達",
+  "en": "Euroradar CAPTOR"
+ },
+ "year": null,
+ "maker": "Euroradar 聯合團隊",
+ "countries": [
+  "GB",
+  "DE",
+  "IT",
+  "ES"
+ ],
+ "branches": {
+  "GB": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ]
+ },
+ "summary": "歐洲颱風戰機的雷達。早期的 CAPTOR-M 還是用機械轉動的天線，後來的 CAPTOR-E 換成主動相位陣列，還能兼做電子攻擊。",
+ "specs": {
+  "band": {
+   "value": "X 波段",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Euroradar CAPTOR",
+    "Radartutorial：CAPTOR",
+    "Defense Archives：The Captor-M Radar"
+   ]
+  },
+  "array_width_m": {
+   "value": 0.7,
+   "text": "天線直徑超過 700 mm",
+   "src": "D"
+  },
+  "peak_power": {
+   "value": "14 kW",
+   "src": "R"
+  },
+  "tracks": {
+   "value": "20",
+   "note": "CAPTOR-M，其中 8 個可同時接戰",
+   "src": "D"
+  },
+  "weight_t": {
+   "value": 0.193,
+   "text": "193 公斤",
+   "src": "A"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Euroradar CAPTOR",
+    "Radartutorial：CAPTOR",
+    "Defense Archives：The Captor-M Radar"
+   ]
+  },
+  "radar_type": {
+   "value": "CAPTOR-M 為機械掃描脈衝都卜勒；CAPTOR-E 為主動電子掃描陣列",
+   "src": "A"
+  },
+  "role": {
+   "value": "戰鬥機射控",
+   "src": "A"
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Euroradar CAPTOR",
+    "Radartutorial：CAPTOR",
+    "Defense Archives：The Captor-M Radar"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "193",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "對空搜索、跟蹤並導引流星飛彈，也能對地製圖。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Euroradar CAPTOR",
+   "url": "https://en.wikipedia.org/wiki/Euroradar_CAPTOR"
+  },
+  "R": {
+   "type": "Radartutorial",
+   "title": "Radartutorial：CAPTOR",
+   "url": "https://www.radartutorial.eu/19.kartei/08.airborne/karte066.en.html"
+  },
+  "D": {
+   "type": "專業媒體",
+   "title": "Defense Archives：The Captor-M Radar",
+   "url": "https://defensearchives.com/editorials/the-captor-m-radar/"
+  }
+ },
+ "aliases": [
+  "captor",
+  "captor-m",
+  "captor-e",
+  "ecr-90",
+  "ecrs",
+  "caesar radar"
+ ],
+ "equip": {
+  "missile": [
+   {
+    "id": "meteor",
+    "src": "A"
+   },
+   {
+    "id": "aim-120",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "eurofighter-typhoon",
+    "src": "A"
+   }
+  ],
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Euroradar CAPTOR",
+    "Radartutorial：CAPTOR",
+    "Defense Archives：The Captor-M Radar"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "隨颱風戰機於 2003 年服役",
+  "src": "A"
+ },
+ "variants_note": "CAPTOR-M 為機械掃描；CAPTOR-E 再分 ECRS Mk0、Mk1、Mk2 三種，Mk1 與 Mk2 加上電子攻擊能力。",
+ "combat_note": "條目沒有寫出這款雷達的單獨戰果。"
+}

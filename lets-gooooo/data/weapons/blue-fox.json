@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "blue-fox",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "radar",
  "role": "airborne",
@@ -17,6 +17,14 @@
   "GB",
   "IN"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ]
+ },
  "summary": "英國海鷂 FRS.1 的機鼻雷達，由山貓直升機的海浪雷達改來。看水面艦很在行，往下看飛機就常被海浪雜波蓋掉。",
  "specs": {
   "band": {
@@ -36,17 +44,17 @@
    ]
   },
   "array_width_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ferranti Blue Fox",
-    "Wikipedia：British Aerospace Sea Harrier"
-   ]
+   "value": 0.508,
+   "text": "約 0.51",
+   "note": "圓形平板天線直徑",
+   "src": "WJA"
   },
   "peak_power": {
    "value": null,
    "searched": [
     "Wikipedia：Ferranti Blue Fox",
-    "Wikipedia：British Aerospace Sea Harrier"
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia（日文）：ブルーフォックス・レーダー"
    ]
   },
   "coverage": {
@@ -60,7 +68,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Ferranti Blue Fox",
-    "Wikipedia：British Aerospace Sea Harrier"
+    "Wikipedia：British Aerospace Sea Harrier",
+    "Wikipedia（日文）：ブルーフォックス・レーダー"
    ]
   },
   "weight_t": {
@@ -69,11 +78,8 @@
    "src": "A"
   },
   "radar_type": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Ferranti Blue Fox",
-    "Wikipedia：British Aerospace Sea Harrier"
-   ]
+   "value": "單脈衝",
+   "src": "WJA"
   },
   "role": {
    "value": "海上搜索、空對空測距",
@@ -132,6 +138,11 @@
    "type": "維基",
    "title": "Wikipedia：British Aerospace Sea Harrier",
    "url": "https://en.wikipedia.org/wiki/British_Aerospace_Sea_Harrier"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ブルーフォックス・レーダー",
+   "url": "https://ja.wikipedia.org/wiki/ブルーフォックス・レーダー"
   }
  },
  "equip": {

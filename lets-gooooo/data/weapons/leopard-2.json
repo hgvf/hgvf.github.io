@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "leopard-2",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "vehicle",
  "role": "mbt",
@@ -35,6 +35,68 @@
   "HU",
   "UA"
  ],
+ "branches": {
+  "DE": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "SG": [
+   "army"
+  ],
+  "QA": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "AT": [
+   "army"
+  ],
+  "CH": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "德國主力戰車，全系列約造 3,600 輛，二十國使用。1,500 馬力柴油機推 62 噸；A6 起換 55 倍徑 120 mm 長砲管，穿甲更強。",
  "specs": {
   "weight_t": {
@@ -105,30 +167,24 @@
    "src": "WP"
   },
   "stabilizer": {
-   "value": "WNA-H22 雙軸穩定",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "WNA-H22 電液穩定；A5 起改全電動 EWNA",
+   "src": "WDE"
   },
   "bms": {
-   "value": "IFIS 戰場管理系統（A5 起，A7 整合）",
-   "src": "KNDS",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "IFIS 戰場管理系統",
+   "src": "WP"
   },
   "armor": {
    "value": "第三代複合裝甲；A5 起砲塔正面加楔形附加裝甲",
    "src": "WP"
   },
   "era": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Leopard 2",
-    "網路搜尋：Leopard 2A6／2A7 specifications"
-   ]
+   "value": "原廠量產型沒有；Leopard 2 A-RC 3.0 概念車才有",
+   "src": "WDE"
   },
   "aps": {
-   "value": "A7A1、2A8 裝 Trophy；A6 沒有",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "A7A1、A8 裝 Trophy",
+   "src": "WDE"
   },
   "soft_kill": {
    "value": "76 mm 煙幕彈發射器 ×16",
@@ -137,12 +193,11 @@
   "fording_m": {
    "value": 1.2,
    "src": "WP",
-   "note": "裝呼吸管 4 m；搜尋或摘要取得，待核對原文"
+   "note": "裝呼吸管 4 m"
   },
   "obstacle": {
    "value": "垂直牆 1.1 m、越壕 3 m",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WDE"
   },
   "built_count": {
    "value": 3600,
@@ -173,7 +228,7 @@
    "value": 920,
    "src": "WP",
    "text": "920–940",
-   "note": "A6 砲塔正面，民間估計，可信度低；搜尋或摘要取得，待核對原文"
+   "note": "A6 砲塔正面，民間估計"
   },
   "armor_ce_mm": {
    "value": null,
@@ -377,6 +432,11 @@
    "type": "官方",
    "title": "KNDS：Leopard 2 A7",
    "url": "https://knds.de/en/systems-products/tracked-vehicles/main-battle-tank/leopard-2-a7"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Leopard 2",
+   "url": "https://de.wikipedia.org/wiki/Leopard_2"
   }
  },
  "variants_note": "A4 是數量最多的型別；2A8 是目前新造型，裝 Trophy。",
@@ -407,7 +467,7 @@
   ],
   "mg": [
    {
-    "name": "MG3 7.62 mm 機槍",
+    "id": "mg3",
     "note": "×2，共 4,750 發",
     "src": "WP"
    }

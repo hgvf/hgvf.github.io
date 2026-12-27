@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m777",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "towed",
@@ -22,6 +22,30 @@
   "SA",
   "UA"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "marines"
+  ],
+  "AU": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CO": [
+   "marines"
+  ],
+  "IN": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "大量使用鈦合金的 155 mm 牽引砲，只有 4.2 噸。哈沙姆之戰的美軍火砲名單裡有它。",
  "specs": {
   "caliber_mm": {
@@ -60,36 +84,20 @@
    "src": "A"
   },
   "loader": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M777 howitzer",
-    "Wikipedia：Battle of Khasham",
-    "Army Technology：M777"
-   ]
+   "value": "人工裝填，彈丸與發射藥分開",
+   "src": "WRU"
   },
   "ready_rounds": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M777 howitzer",
-    "Wikipedia：Battle of Khasham",
-    "Army Technology：M777"
-   ]
+   "na": "牽引砲，彈藥由砲班另外搬運"
   },
   "emplace_min": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M777 howitzer",
-    "Wikipedia：Battle of Khasham",
-    "Army Technology：M777"
-   ]
+   "value": 3,
+   "text": "不到 3",
+   "src": "WRU"
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M777 howitzer",
-    "Wikipedia：Battle of Khasham",
-    "Army Technology：M777"
-   ]
+   "value": "A1／A2 型用數位射控系統",
+   "src": "A"
   },
   "mobility": {
    "value": "牽引，可由 CH-47 或 MV-22 吊運",
@@ -109,20 +117,13 @@
    "src": "A"
   },
   "built_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M777 howitzer",
-    "Wikipedia：Battle of Khasham",
-    "Army Technology：M777"
-   ]
+   "value": 1100,
+   "text": "1,100 門以上",
+   "src": "WFR"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M777 howitzer",
-    "Wikipedia：Battle of Khasham",
-    "Army Technology：M777"
-   ]
+   "value": "202.5 萬美元（2008 年）；373.8 萬美元（2017 年）",
+   "src": "A"
   }
  },
  "facts": [],
@@ -244,6 +245,16 @@
    "type": "介紹",
    "title": "Army Technology：M777",
    "url": "https://www.army-technology.com/projects/ufh/"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：155-мм гаубица M777",
+   "url": "https://ru.wikipedia.org/wiki/155-мм_гаубица_M777"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：M777 (canon d'artillerie)",
+   "url": "https://fr.wikipedia.org/wiki/M777_(canon_d%27artillerie)"
   }
  },
  "equip": {

@@ -1,0 +1,197 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "k-4",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "K-4 潛射彈道飛彈",
+  "en": "K-4"
+ },
+ "year": 2024,
+ "maker": "印度國防研究發展組織（DRDO）",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "印度第二代潛射彈道飛彈，射程 3,500 公里，由殲敵者級攜帶。飛行中可做三維機動，用來閃避飛彈防禦。",
+ "specs": {
+  "range": {
+   "value": 3500,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  },
+  "weight_kg": {
+   "value": 17000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 12,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 130,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2500,
+   "text": "2,000–2,500",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "text": "10（據稱）",
+   "src": "de"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  },
+  "basing": {
+   "value": "核動力潛艦，水下發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3,500",
+   "km",
+   "A"
+  ],
+  [
+   "重量",
+   "17",
+   "噸",
+   "A"
+  ],
+  [
+   "長度",
+   "12",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "燃氣產生器把飛彈從水下推出，出水後點火轉向目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：K-4 (missile)",
+   "url": "https://en.wikipedia.org/wiki/K-4_(missile)"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：K-4 (Rakete)",
+   "url": "https://de.wikipedia.org/wiki/K-4_(Rakete)"
+  }
+ },
+ "aliases": [
+  "k4",
+  "kalam-4"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "中段慣性加衛星導航，末段地形匹配",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "核彈頭",
+    "note": "約 2–2.5 噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：K-4 (missile)",
+    "德文維基百科：K-4 (Rakete)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "氣體推出",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有公開的改型。",
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見殲敵者級名冊。",
+ "suppliers": [
+  [
+   "量產",
+   "Bharat Dynamics",
+   "A"
+  ]
+ ]
+}

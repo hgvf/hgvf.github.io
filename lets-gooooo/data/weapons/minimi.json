@@ -1,0 +1,448 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "minimi",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "mg",
+ "icon": "gun",
+ "name": {
+  "zh": "FN 米尼米輕機槍（M249）",
+  "en": "FN Minimi"
+ },
+ "year": 1980,
+ "maker": "FN 赫斯塔爾",
+ "countries": [
+  "BE",
+  "AR",
+  "AU",
+  "AZ",
+  "BR",
+  "BI",
+  "CA",
+  "CL",
+  "CN",
+  "CO",
+  "HR",
+  "CY",
+  "CZ",
+  "DK",
+  "TL",
+  "FR",
+  "GR",
+  "HU",
+  "ID",
+  "IQ",
+  "IE",
+  "IT",
+  "JP",
+  "KW",
+  "LV",
+  "LB",
+  "LY",
+  "LT",
+  "LU",
+  "MY",
+  "MX",
+  "NP",
+  "NL",
+  "NZ",
+  "NO",
+  "PK",
+  "PG",
+  "PE",
+  "PH",
+  "PL",
+  "PT",
+  "RS",
+  "SN",
+  "SI",
+  "ES",
+  "LK",
+  "SY",
+  "SE",
+  "CH",
+  "TW",
+  "TH",
+  "TN",
+  "TR",
+  "UA",
+  "AE",
+  "GB",
+  "US",
+  "YE"
+ ],
+ "branches": {
+  "BE": [
+   "army"
+  ],
+  "AR": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "AZ": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "BI": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "CO": [
+   "army"
+  ],
+  "HR": [
+   "army"
+  ],
+  "CY": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ],
+  "TL": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "HU": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "IE": [
+   "army"
+  ],
+  "IT": [
+   "army"
+  ],
+  "JP": [
+   "army"
+  ],
+  "KW": [
+   "army"
+  ],
+  "LV": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "LU": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "NP": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "NZ": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "PG": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ],
+  "SN": [
+   "army"
+  ],
+  "SI": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "LK": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "CH": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "TN": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ],
+  "YE": [
+   "army"
+  ]
+ },
+ "summary": "5.56 mm 班用輕機槍，平常用彈鏈，也能直接插 M16 的彈匣。美軍型叫 M249，七十五國以上採用，讓每個班都有持續火力。",
+ "signature": [
+  {
+   "name": "彈鏈與步槍彈匣都能用",
+   "text": "平常從左側吃彈鏈，彈鏈打完可以直接插 M16 的 30 發彈匣繼續射擊，不必換零件。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "5.56×45 mm NATO；7.62×51 mm NATO",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，長行程活塞，開放待擊",
+   "src": "A"
+  },
+  "feed": {
+   "value": "100 或 200 發彈鏈，也能用 30 發 M16 彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1150,
+   "text": "700–1,150",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 925,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN Minimi",
+    "日文維基百科：ミニミ軽機関銃",
+    "德文維基百科：FN Minimi",
+    "法文維基百科：FN Minimi",
+    "義大利文維基百科：FN Minimi",
+    "韓文維基百科：FN 미니미",
+    "俄文維基百科：FN Minimi",
+    "中文維基百科：FN Minimi輕機槍"
+   ]
+  },
+  "barrel_mm": {
+   "value": 465,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.04,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 7.1,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "ja"
+  },
+  "sights": {
+   "value": "300–1,000 m 可調覘孔照門與準星",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN Minimi",
+    "日文維基百科：ミニミ軽機関銃",
+    "德文維基百科：FN Minimi",
+    "法文維基百科：FN Minimi",
+    "義大利文維基百科：FN Minimi",
+    "韓文維基百科：FN 미니미",
+    "俄文維基百科：FN Minimi",
+    "中文維基百科：FN Minimi輕機槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN Minimi",
+    "日文維基百科：ミニミ軽機関銃",
+    "德文維基百科：FN Minimi",
+    "法文維基百科：FN Minimi",
+    "義大利文維基百科：FN Minimi",
+    "韓文維基百科：FN 미니미",
+    "俄文維基百科：FN Minimi",
+    "中文維基百科：FN Minimi輕機槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "7.1",
+   "kg",
+   "A"
+  ],
+  [
+   "射速",
+   "1,150",
+   "發/分",
+   "A"
+  ],
+  [
+   "採用國",
+   "75 以上",
+   "國",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "步兵班的持續火力，美軍每個火力組配一挺 M249。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1989-12-20",
+   "conflict": "入侵巴拿馬",
+   "who": "美國",
+   "result": "美軍使用 M249，之後的波斯灣戰爭與阿富汗戰爭也用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：FN Minimi",
+   "url": "https://en.wikipedia.org/wiki/FN_Minimi"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ミニミ軽機関銃",
+   "url": "https://ja.wikipedia.org/wiki/ミニミ軽機関銃"
+  }
+ },
+ "aliases": [
+  "m249",
+  "saw",
+  "米尼米",
+  "mk 46",
+  "mk 48",
+  "minimi",
+  "m249班用機槍",
+  "米尼米機槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.56×45 mm 彈鏈",
+    "src": "A"
+   },
+   {
+    "name": "5.56×45 mm 彈匣",
+    "src": "A"
+   },
+   {
+    "name": "7.62×51 mm 機槍彈",
+    "note": "Mk 3 型",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "覘孔照門與準星",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "兩腳架",
+    "src": "A"
+   },
+   {
+    "name": "三腳架",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FN Minimi",
+    "日文維基百科：ミニミ軽機関銃",
+    "德文維基百科：FN Minimi",
+    "法文維基百科：FN Minimi",
+    "義大利文維基百科：FN Minimi",
+    "韓文維基百科：FN 미니미",
+    "俄文維基百科：FN Minimi",
+    "中文維基百科：FN Minimi輕機槍"
+   ]
+  }
+ },
+ "variants_note": "Para 型用短槍管與伸縮槍托，Mk 3 是現行改良型，另有 7.62 mm 型；美軍編號 M249，特戰型是 Mk 46 與 Mk 48。"
+}

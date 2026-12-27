@@ -1,0 +1,169 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "2m-3",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-small",
+ "icon": "gun",
+ "name": {
+  "zh": "2M-3 雙聯裝 25 mm 艦砲",
+  "en": "2M-3"
+ },
+ "year": 1953,
+ "maker": "圖拉機械廠",
+ "countries": [
+  "RU",
+  "CN",
+  "VN",
+  "KP"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯替魚雷快艇設計的雙管自衛砲，兩根砲管上下排列，由砲手坐在上面瞄準。1953 年服役後從魚雷艇一路裝到大型艦。",
+ "specs": {
+  "caliber_mm": {
+   "value": 25,
+   "src": "ru"
+  },
+  "barrel_calibers": {
+   "value": 80,
+   "text": "砲管長 2,000 mm 換算",
+   "src": "de"
+  },
+  "range_gun": {
+   "value": 3,
+   "text": "斜距有效 3",
+   "src": "ru"
+  },
+  "rate_of_fire": {
+   "value": 470,
+   "text": "每管 470–480（試驗值）",
+   "src": "ru"
+  },
+  "muzzle_velocity_ms": {
+   "value": 850,
+   "src": "de"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：25-мм спаренное универсальное орудие 2М-3",
+    "德文維基百科：25-mm-Zwillings-Geschütz 2M-3"
+   ]
+  },
+  "elevation_deg": {
+   "value": "−10 至 +85",
+   "src": "de"
+  },
+  "ready_rounds": {
+   "value": 130,
+   "text": "每管彈鼓 65",
+   "src": "ru"
+  },
+  "weight_t": {
+   "value": 1.5,
+   "src": "de"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "俄文維基百科：25-мм спаренное универсальное орудие 2М-3",
+    "德文維基百科：25-mm-Zwillings-Geschütz 2M-3"
+   ]
+  },
+  "fire_control": {
+   "value": "砲手目視瞄準",
+   "src": "ru"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "3",
+   "km",
+   "ru"
+  ],
+  [
+   "射速",
+   "470",
+   "發/分",
+   "ru"
+  ],
+  [
+   "口徑",
+   "25",
+   "mm",
+   "ru"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "2M-3",
+   "year": 1953,
+   "src": "ru"
+  }
+ ],
+ "usage": [
+  {
+   "text": "最初為 183 型與 184 型魚雷快艇設計。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：25-мм спаренное универсальное орудие 2М-3",
+   "url": "https://ru.wikipedia.org/wiki/25-мм_спаренное_универсальное_орудие_2М-3"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：25-mm-Zwillings-Geschütz 2M-3",
+   "url": "https://de.wikipedia.org/wiki/25-mm-Zwillings-Geschütz_2M-3"
+  }
+ },
+ "aliases": [
+  "2m-3",
+  "2м-3",
+  "2m-3m",
+  "61 式 25 mm"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "25 mm 砲彈，65 發彈鼓",
+    "src": "ru"
+   }
+  ],
+  "fc": [
+   {
+    "name": "目視瞄準具",
+    "src": "ru"
+   }
+  ],
+  "mount": [
+   {
+    "name": "上下雙管甲板砲座",
+    "note": "110-PM 自動砲",
+    "src": "ru"
+   }
+  ]
+ },
+ "variants_note": "另有 2M-3M（改良型）；條目沒有寫明年份。",
+ "combat_note": "查過的資料沒有單獨列出戰果。"
+}

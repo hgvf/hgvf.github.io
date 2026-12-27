@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "soryu-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "sub",
  "role": "ssp",
@@ -16,7 +16,24 @@
  "countries": [
   "JP"
  ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
  "summary": "日本第一種 AIP 潛艦，共 12 艘。前 10 艘用瑞典授權的史特林引擎延長潛航；最後兩艘拿掉 AIP，改成全世界最早服役的鋰離子電池潛艦。",
+ "signature": [
+  {
+   "name": "X 形尾舵",
+   "text": "日本潛艦首次改用 X 形舵，淺海機動更靈活，也不容易碰底。",
+   "src": "WP"
+  },
+  {
+   "name": "由 AIP 改成鋰電池",
+   "text": "前 10 艘裝史特林引擎；最後兩艘拆掉 AIP，成為世界首批鋰離子電池潛艦。",
+   "src": "WP"
+  }
+ ],
  "specs": {
   "displacement_surf_t": {
    "value": 2900,
@@ -44,11 +61,9 @@
    "src": "WP"
   },
   "depth_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sōryū-class submarine",
-    "網路搜尋：Sōryū-class submarine 規格"
-   ]
+   "value": 275,
+   "note": "俄文條目列為工作深度；日方未公布",
+   "src": "WRU"
   },
   "range_nm": {
    "value": 6100,
@@ -71,7 +86,11 @@
    "value": null,
    "searched": [
     "Wikipedia：Sōryū-class submarine",
-    "網路搜尋：Sōryū-class submarine 規格"
+    "網路搜尋：Sōryū-class submarine 規格",
+    "Wikipedia（俄文）：Подводные лодки типа «Сорю»",
+    "Wikipedia（德文）：Sōryū-Klasse (2009)",
+    "Wikipedia（法文）：Classe Sōryū",
+    "Wikipedia（日文）：そうりゅう型潜水艦"
    ]
   },
   "crew": {
@@ -94,19 +113,9 @@
    "value": "X 型艉舵；船體沿用親潮級水滴與葉捲混合外形",
    "src": "WP"
   },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sōryū-class submarine",
-    "網路搜尋：Sōryū-class submarine 規格"
-   ]
-  },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sōryū-class submarine",
-    "網路搜尋：Sōryū-class submarine 規格"
-   ]
+   "value": "ZQX-11 潛艦戰術狀況表示裝置",
+   "src": "WJA"
   },
   "datalink": {
    "value": null,
@@ -388,6 +397,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：そうりゅう型潜水艦",
    "url": "https://ja.wikipedia.org/wiki/そうりゅう型潜水艦"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки типа «Сорю»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_типа_«Сорю»"
   }
  },
  "combat_note": "沒有實戰紀錄。蒼龍號 2021 年 2 月上浮時與商船擦撞。",
@@ -445,7 +459,7 @@
   ],
   "torpedo": [
    {
-    "name": "89 式重型魚雷",
+    "id": "type-89-torpedo",
     "note": "備彈共 30 枚",
     "src": "WP"
    },

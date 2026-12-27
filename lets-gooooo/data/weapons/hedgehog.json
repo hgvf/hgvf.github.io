@@ -1,0 +1,225 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hedgehog",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "mortar",
+ "icon": "torp",
+ "name": {
+  "zh": "刺蝟砲",
+  "en": "Hedgehog"
+ },
+ "year": 1942,
+ "maker": "英國雜項武器發展局",
+ "countries": [
+  "GB",
+  "US",
+  "CA",
+  "ES",
+  "DK",
+  "PH"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "US": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "DK": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ]
+ },
+ "summary": "二戰英國發明的前投反潛武器：把 24 枚小炸彈成圈射到船頭前方，碰到潛艦才爆，不碰就不炸、聲納不中斷。平均 5.7 次攻擊就擊沉一艘，深水炸彈要 60.5 次。",
+ "signature": [
+  {
+   "name": "碰到才炸",
+   "text": "一次往船頭前方拋出 24 枚小炸彈，打中潛艦才會爆；沒打中就不會攪亂海水，聲納不必中斷。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 0.26,
+   "text": "0.2–0.26",
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "無動力，入水後每秒下沉約 7 公尺"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hedgehog (weapon)",
+    "俄文維基百科：Хеджхог",
+    "德文維基百科：Hedgehog (Granatwaffe)",
+    "法文維基百科：Hérisson (arme)",
+    "義大利文維基百科：Porcospino (arma)",
+    "日文維基百科：ヘッジホッグ (兵器)",
+    "中文維基百科：刺蝟砲"
+   ]
+  },
+  "weight_kg": {
+   "value": 29.5,
+   "text": "單發",
+   "src": "ru"
+  },
+  "length_m": {
+   "value": 0.91,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 17.8,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 15.9,
+   "text": "13.6 TNT 或 15.9 Torpex",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "TNT 或 Torpex，觸發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "插桿迫砲發射藥",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "驅逐艦、巡防艦、護航艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Hedgehog (weapon)",
+    "俄文維基百科：Хеджхог",
+    "德文維基百科：Hedgehog (Granatwaffe)",
+    "法文維基百科：Hérisson (arme)",
+    "義大利文維基百科：Porcospino (arma)",
+    "日文維基百科：ヘッジホッグ (兵器)",
+    "中文維基百科：刺蝟砲"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "齊射",
+   "24",
+   "發",
+   "A"
+  ],
+  [
+   "射程",
+   "260",
+   "公尺",
+   "A"
+  ],
+  [
+   "擊沉率",
+   "1／5.7",
+   "次攻擊",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "英、美、加護航艦在大西洋戰役中大量使用，也用於太平洋。",
+   "src": "A"
+  },
+  {
+   "text": "二戰期間英國用它發動 268 次攻擊，擊沉 47 艘。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1942-11",
+   "conflict": "大西洋戰役",
+   "who": "盟軍護航艦",
+   "result": "裝了一百艘之後，1942 年 11 月才首次擊沉潛艦",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Hedgehog (weapon)",
+   "url": "https://en.wikipedia.org/wiki/Hedgehog_(weapon)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Хеджхог",
+   "url": "https://ru.wikipedia.org/wiki/Хеджхог"
+  }
+ },
+ "aliases": [
+  "hedgehog",
+  "刺猬炮",
+  "刺蝟彈",
+  "anti-submarine projector"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "無導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "插桿迫砲發射藥",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "13.6 kg TNT 或 15.9 kg Torpex",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "note": "碰到硬物才爆",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "24 發插桿發射架",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦上聲納",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無導引，由聲納方位瞄準",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "美國另有較輕的捕鼠器（Mousetrap）火箭版。"
+}

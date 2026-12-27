@@ -42,12 +42,16 @@ export function makerCatalog(map, ix) {
   return out;
 }
 
+// 「蘇聯」「美國 11 家船廠」「德國（廠商待查）」 say where something was built, not who built it.
+const NOT_A_FIRM = /^(?:美國|英國|法國|德國|蘇聯|俄羅斯|中國|北韓|伊朗|伊拉克|烏克蘭|日本)$|\d+ ?家|多家|待查|宣稱/;
+
 /** Companies nobody has described yet still get a page: the first name in 「製造商」 becomes its own entry. */
 export function withUnknown(map, makers) {
   const all = { ...makers }, ix = makerIndex(makers);
   for (const r of Object.values(map)) {
     if (!r.maker || ix.ids(r.maker).length) continue;
-    const en = r.maker.split(/[（(，,、；;／]/)[0].trim(), id = 'x-' + [...en.toLowerCase()].map(c => /[a-z0-9]/.test(c) ? c : /\s|[-_.&]/.test(c) ? '-' : c.codePointAt(0).toString(36)).join('');
+    const en = r.maker.split(/[（(，,、；;／]/)[0].trim(); if (NOT_A_FIRM.test(en)) continue;
+    const id = 'x-' + [...en.toLowerCase()].map(c => /[a-z0-9]/.test(c) ? c : /\s|[-_.&]/.test(c) ? '-' : c.codePointAt(0).toString(36)).join('');
     if (en) all[id] ??= { en, country: r.countries?.[0] };
   }
   return all;

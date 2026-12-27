@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "rim7",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "summary": "麻雀空對空飛彈的艦載型，北約多國用作短程防空，ESSM 由它發展而來。",
  "specs": {
   "range": {
@@ -38,11 +43,9 @@
    ]
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-7 Sea Sparrow",
-    "Designation-Systems：AIM/RIM-7"
-   ]
+   "value": 15240,
+   "text": "6–15,240",
+   "src": "WRU"
   },
   "speed_mach": {
    "value": 4,
@@ -77,11 +80,7 @@
    "src": "W7"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RIM-7 Sea Sparrow",
-    "Designation-Systems：AIM/RIM-7"
-   ]
+   "na": "反應時間取決於發射艦的作戰系統，不是飛彈本身的規格"
   },
   "unit_cost": {
    "value": "16.54 萬美元（年份未載）",
@@ -208,6 +207,11 @@
    "type": "維基",
    "title": "Wikipedia：Nimitz-class aircraft carrier",
    "url": "https://en.wikipedia.org/wiki/Nimitz-class_aircraft_carrier"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：RIM-7 Sea Sparrow",
+   "url": "https://ru.wikipedia.org/wiki/RIM-7_Sea_Sparrow"
   }
  },
  "variants_note": "RIM-7M／P 為後期型，彈頭改爆破破片",

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "defa-552",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "aircraft",
@@ -17,6 +17,16 @@
   "FR",
   "AR"
  ],
+ "branches": {
+  "FR": [
+   "navy",
+   "air"
+  ],
+  "AR": [
+   "navy",
+   "air"
+  ]
+ },
  "summary": "法國 30 mm 轉膛機砲，幻象與超級軍旗等戰機使用，外銷很廣。",
  "specs": {
   "caliber_mm": {
@@ -47,15 +57,14 @@
    "value": null,
    "searched": [
     "Wikipedia：DEFA cannon",
-    "中文維基百科：德發轉輪式機炮"
+    "中文維基百科：德發轉輪式機炮",
+    "Wikipedia（日文）：DEFA 550",
+    "Wikipedia（德文）：DEFA (Kanone)",
+    "Wikipedia（法文）：Canon DEFA 30 mm"
    ]
   },
   "elevation_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：DEFA cannon",
-    "中文維基百科：德發轉輪式機炮"
-   ]
+   "na": "固定朝前，靠飛機對準目標"
   },
   "ready_rounds": {
    "value": 125,
@@ -70,13 +79,6 @@
    "value": 0,
    "src": "WD",
    "text": "飛行員操作"
-  },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：DEFA cannon",
-    "中文維基百科：德發轉輪式機炮"
-   ]
   }
  },
  "facts": [],

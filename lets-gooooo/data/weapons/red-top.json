@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "red-top",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "紅頂",
+  "en": "Red Top"
+ },
+ "year": 1964,
+ "maker": "霍克西德利動力",
+ "countries": [
+  "GB",
+  "SA",
+  "KW"
+ ],
+ "branches": {
+  "GB": [
+   "air",
+   "navy"
+  ],
+  "SA": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ]
+ },
+ "summary": "火紋的後繼者：更快、射程更遠、彈頭加大到 31 公斤，尋標頭可以從更多角度鎖定。裝在閃電式與海雌狐上，一直用到 1988 年閃電式退役。",
+ "specs": {
+  "unit_cost": {
+   "value": "18,000 英鎊",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 154,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.32,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 23,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.91,
+   "src": "A"
+  },
+  "range": {
+   "value": 12.07,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 31,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3.2,
+   "src": "A"
+  },
+  "datalink": {
+   "na": "紅外線尋標，發射後自己追熱源"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Red Top (missile)",
+    "日文維基百科：レッドトップ (ミサイル)",
+    "俄文維基百科：Hawker Siddeley Red Top"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Red Top (missile)",
+    "日文維基百科：レッドトップ (ミサイル)",
+    "俄文維基百科：Hawker Siddeley Red Top"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Red Top (missile)",
+    "日文維基百科：レッドトップ (ミサイル)",
+    "俄文維基百科：Hawker Siddeley Red Top"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "12.07",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3.2",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "154",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "只能在雲層外使用；攔截超音速目標時可以從側面甚至迎頭發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Red Top (missile)",
+   "url": "https://en.wikipedia.org/wiki/Red_Top_(missile)"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：レッドトップ (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/レッドトップ_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "red top",
+  "blue jay mk 4",
+  "firestreak mk iv"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線尋標頭",
+    "note": "有限度的全向攻擊能力，不能穿雲使用",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Linnet 固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "環形高爆破片彈頭",
+    "note": "31 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "綠花環紅外線近炸引信",
+    "note": "另有觸發引信備援",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Red Top (missile)",
+    "日文維基百科：レッドトップ (ミサイル)",
+    "俄文維基百科：Hawker Siddeley Red Top"
+   ]
+  },
+  "platform": [
+   {
+    "name": "閃電式戰鬥機",
+    "src": "A"
+   },
+   {
+    "name": "海雌狐戰鬥機",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Red Top (missile)",
+    "日文維基百科：レッドトップ (ミサイル)",
+    "俄文維基百科：Hawker Siddeley Red Top"
+   ]
+  }
+ },
+ "variants_note": "沒有查到量產的其他型號。",
+ "combat_note": "沒有查到實戰戰果。"
+}

@@ -1,0 +1,234 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rbu-6000",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "RBU-6000「龍捲風-2」反潛火箭",
+  "en": "RBU-6000"
+ },
+ "year": 1960,
+ "maker": "莫斯科熱工研究所",
+ "countries": [
+  "RU",
+  "CN",
+  "IN",
+  "VN",
+  "DZ",
+  "PL",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯軍艦最常見的反潛武器，十二根發射管排成馬蹄形，火箭把深水炸彈成片打出去，由甲板下自動裝填。也能攔截來襲魚雷；改良的 90R 火箭會放出能自己找潛艦的深水炸彈。",
+ "signature": [
+  {
+   "name": "自動裝填的十二管火箭",
+   "text": "發射架打完會自己轉直，由甲板下的彈庫一枚枚往上補，不用人上甲板。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 5.8,
+   "text": "0.35–5.8",
+   "src": "ja"
+  },
+  "speed_kn": {
+   "na": "火箭空中飛行，入水後以每秒約 11.5 公尺下沉"
+  },
+  "depth_m": {
+   "value": 500,
+   "text": "10–500",
+   "src": "ja"
+  },
+  "weight_kg": {
+   "value": 110,
+   "text": "單發火箭 110；發射器 3,100",
+   "src": "ja"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBU-6000",
+    "日文維基百科：RBU-6000",
+    "德文維基百科：RBU-6000",
+    "法文維基百科：RBU-6000",
+    "義大利文維基百科：RBU-6000",
+    "俄文維基百科：РБУ-6000",
+    "瑞典文維基百科：RBU-6000"
+   ]
+  },
+  "diameter_cm": {
+   "value": 21.2,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": 25,
+   "src": "ja"
+  },
+  "warhead_type": {
+   "value": "高爆；改良的 90R 為 19.5 公斤錐形裝藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無導引；90R 火箭放出的彈體可在水中歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "蘇聯與俄國大多數水面艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RBU-6000",
+    "日文維基百科：RBU-6000",
+    "德文維基百科：RBU-6000",
+    "法文維基百科：RBU-6000",
+    "義大利文維基百科：RBU-6000",
+    "俄文維基百科：РБУ-6000",
+    "瑞典文維基百科：RBU-6000"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "5.8",
+   "km",
+   "ja"
+  ],
+  [
+   "管數",
+   "12",
+   "管",
+   "A"
+  ],
+  [
+   "彈頭",
+   "25",
+   "公斤",
+   "ja"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RBU-6000",
+   "year": 1960,
+   "src": "A"
+  },
+  {
+   "name": "RPK-8 用 90R1 火箭",
+   "year": 2017,
+   "note": "近炸引信，開始量產",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "可一次射 1、2、4、8 或 12 發，近距離打潛艦或攔魚雷。",
+   "src": "A"
+  },
+  {
+   "text": "印度、中國、越南等國的蘇聯系軍艦也大量裝備。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RBU-6000",
+   "url": "https://en.wikipedia.org/wiki/RBU-6000"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：RBU-6000",
+   "url": "https://ja.wikipedia.org/wiki/RBU-6000"
+  }
+ },
+ "aliases": [
+  "rbu-6000",
+  "smerch-2",
+  "рбу-6000",
+  "rbu 6000",
+  "rgb-60"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "標準的 RGB-60 火箭沒有導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭引擎",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "25 kg 深水炸彈",
+    "src": "ja"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與定深引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "十二聯裝馬蹄形發射器",
+    "note": "甲板下自動裝填",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "暴風射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "空中",
+   "method": "無導引，照射控系統算好的方位齊射",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "combat_note": "查過的資料沒有擊沉潛艦的紀錄；烏克蘭戰爭中有人把它裝到地面車輛上。"
+}

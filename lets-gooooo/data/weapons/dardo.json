@@ -1,0 +1,282 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "dardo",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "達多近迫武器系統（DARDO）",
+  "en": "DARDO"
+ },
+ "year": null,
+ "maker": "布雷達／奧托·梅萊拉",
+ "countries": [
+  "IT",
+  "AR",
+  "CO",
+  "MY",
+  "EC",
+  "PE",
+  "AE",
+  "BH",
+  "NG",
+  "TH",
+  "TW",
+  "DZ",
+  "BD",
+  "EG",
+  "ID",
+  "KW",
+  "LY",
+  "OM",
+  "PH",
+  "QA",
+  "SA",
+  "KR",
+  "TN",
+  "TR",
+  "TM",
+  "VE",
+  "VN"
+ ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "CO": [
+   "navy"
+  ],
+  "MY": [
+   "navy"
+  ],
+  "EC": [
+   "navy"
+  ],
+  "PE": [
+   "navy"
+  ],
+  "AE": [
+   "navy"
+  ],
+  "BH": [
+   "navy"
+  ],
+  "NG": [
+   "navy"
+  ],
+  "TH": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "KW": [
+   "navy"
+  ],
+  "LY": [
+   "navy"
+  ],
+  "OM": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ],
+  "QA": [
+   "navy"
+  ],
+  "SA": [
+   "navy"
+  ],
+  "KR": [
+   "navy"
+  ],
+  "TN": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "TM": [
+   "navy"
+  ],
+  "VE": [
+   "navy"
+  ],
+  "VN": [
+   "navy"
+  ]
+ },
+ "summary": "義大利不走小口徑高射速路線，改用兩門 40 mm 波佛斯砲打近炸引信彈：打得遠、一發就夠重。敵方飛彈逼近到一公里內，「快速四十」型會自動改換穿甲彈。",
+ "signature": [
+  {
+   "name": "用 40 mm 大口徑當近迫砲",
+   "text": "別人用 20 到 30 mm 高射速砲，它用兩門 40 mm 砲打大顆砲彈。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 40,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 12.5,
+   "text": "對空有效 4；對海最大 12.5",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 600,
+   "text": "600；快速四十型 900",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1000,
+   "src": "zh"
+  },
+  "ready_rounds": {
+   "value": 736,
+   "text": "A 型砲座 736；B 型 444",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 5500,
+   "text": "5,400–5,600",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "RTN-10X 搜索與 RTN-20X 追蹤雷達自動射控",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DARDO",
+    "中文維基百科：標槍式近迫武器系統",
+    "西班牙文維基百科：Breda Dardo",
+    "法文維基百科：DARDO",
+    "義大利文維基百科：Breda Dardo",
+    "日文維基百科：ダルド (CIWS)",
+    "俄文維基百科：Dardo"
+   ]
+  },
+  "ammo_type": {
+   "value": "高爆近炸彈；快速四十型加尾翼穩定脫殼穿甲彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "600",
+   "發/分",
+   "A"
+  ],
+  [
+   "口徑",
+   "40",
+   "mm",
+   "A"
+  ],
+  [
+   "彈艙",
+   "736",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "義大利海軍與十多國海軍的巡防艦、巡邏艦採用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：DARDO",
+   "url": "https://en.wikipedia.org/wiki/DARDO"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：標槍式近迫武器系統",
+   "url": "https://zh.wikipedia.org/wiki/標槍式近迫武器系統"
+  }
+ },
+ "aliases": [
+  "dardo",
+  "breda 40l70",
+  "twin 40l70 compact",
+  "fast forty",
+  "標槍近迫砲",
+  "快速四十"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "兩門波佛斯 40 mm L/70",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "RTN-10X 獵戶座搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "RTN-20X 獵戶座追蹤雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DARDO",
+    "中文維基百科：標槍式近迫武器系統",
+    "西班牙文維基百科：Breda Dardo",
+    "法文維基百科：DARDO",
+    "義大利文維基百科：Breda Dardo",
+    "日文維基百科：ダルド (CIWS)",
+    "俄文維基百科：Dardo"
+   ]
+  },
+  "ammo": [
+   {
+    "name": "40×364 mmR 高爆近炸彈",
+    "src": "A"
+   },
+   {
+    "name": "尾翼穩定脫殼穿甲彈",
+    "note": "快速四十型",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "1965 年起生產使用",
+  "src": "zh"
+ },
+ "variants_note": "另有快速四十（射速 900 發，雙彈種切換，有單管與雙管）；條目沒有寫明年份。",
+ "combat_note": "條目沒有列出戰果。"
+}

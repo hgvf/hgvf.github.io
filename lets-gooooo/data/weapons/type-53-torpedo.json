@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "type-53-torpedo",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "asw",
  "role": "torpedo-heavy",
@@ -20,6 +20,23 @@
   "IN",
   "CU"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "CN": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "CU": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯 533 毫米重型魚雷的總稱，從 1927 年用到今天，換過好幾代動力與尋標方式。1962 年前往古巴的狐步級潛艦，每艘帶 22 枚，其中一枚裝了核彈頭。",
  "specs": {
   "range": {
@@ -33,25 +50,20 @@
    "src": "A"
   },
   "depth_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 53 torpedo",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 14,
+   "text": "2–14",
+   "note": "53-61 型的航行深度",
+   "src": "WJA"
   },
   "weight_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 53 torpedo",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 2070,
+   "note": "53-65K",
+   "src": "WRU"
   },
   "length_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 53 torpedo",
-    "Wikipedia：Soviet submarine B-59"
-   ]
+   "value": 7.945,
+   "note": "53-65K",
+   "src": "WRU"
   },
   "diameter_cm": {
    "value": 53.3,
@@ -82,7 +94,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Type 53 torpedo",
-    "Wikipedia：Soviet submarine B-59"
+    "Wikipedia：Soviet submarine B-59",
+    "Wikipedia（俄文）：53-65",
+    "Wikipedia（法文）：Torpille Type 53",
+    "Wikipedia（日文）：53-61 (魚雷)"
    ]
   }
  },
@@ -199,6 +214,16 @@
    "type": "Wikipedia",
    "title": "德文維基百科：53-65",
    "url": "https://de.wikipedia.org/wiki/53-65"
+  },
+  "WJA": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：53-61 (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/53-61_(魚雷)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：53-65",
+   "url": "https://ru.wikipedia.org/wiki/53-65"
   }
  },
  "equip": {

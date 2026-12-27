@@ -1,0 +1,178 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-64-rifle",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "64 式步槍",
+  "en": "Howa Type 64"
+ },
+ "year": 1964,
+ "maker": "豐和工業",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "army",
+   "navy",
+   "air",
+   "coast"
+  ]
+ },
+ "summary": "日本自行設計的 7.62 mm 自動步槍，子彈減少裝藥來降低後座力，照門與腳架都能收折。1989 年由 89 式接替，但海上自衛隊與海上保安廳還在用；2001 年海保就是拿它向北韓工作船射擊。",
+ "signature": [
+  {
+   "name": "減裝藥子彈",
+   "text": "為了讓日本士兵好控制，特製了減少裝藥的 7.62 mm 子彈，後座比 M14 小、更準。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "7.62×51 mm NATO（減少裝藥）",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式短行程活塞，偏轉槍機",
+   "src": "A"
+  },
+  "feed": {
+   "value": "20 發彈匣",
+   "src": "A"
+  },
+  "sights": {
+   "value": "機械瞄具，可折收",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 4.4,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 0.99,
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 450,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 700,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 400,
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 500,
+   "src": "A"
+  },
+  "built_count": {
+   "value": 230000,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Howa Type 64",
+    "日文維基百科：九州南西海域工作船事件",
+    "西班牙文維基百科：Howa Tipo 64",
+    "法文維基百科：Howa Type 64",
+    "日文維基百科：64式7.62mm小銃",
+    "韓文維基百科：일본 64식 소총",
+    "俄文維基百科：Type 64 (автоматическая винтовка)",
+    "中文維基百科：豐和64式7.62毫米自動步槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "4.4",
+   "公斤",
+   "A"
+  ],
+  [
+   "射速",
+   "500",
+   "發/分",
+   "A"
+  ],
+  [
+   "有效射程",
+   "400",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "陸上自衛隊曾作標準步槍；現在多半用在艦艇警戒與儀隊。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2001-12-22",
+   "conflict": "九州西南海域工作船事件",
+   "who": "日本海上保安廳",
+   "result": "在巡視船上向北韓工作船射擊",
+   "src": "AM"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Howa Type 64",
+   "url": "https://en.wikipedia.org/wiki/Howa_Type_64"
+  },
+  "AM": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：九州南西海域工作船事件",
+   "url": "https://ja.wikipedia.org/wiki/九州南西海域工作船事件"
+  }
+ },
+ "aliases": [
+  "howa type 64",
+  "64式7.62mm小銃",
+  "64式小銃",
+  "六四式",
+  "豐和 64 式"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "7.62×51 mm 步槍彈",
+    "note": "減少裝藥的專用彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "可折照門與準星",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "手持武器；海保巡視船員使用",
+   "src": "A"
+  }
+ },
+ "variants_note": "另有少量裝光學瞄具的精準射手型，供特警隊使用。"
+}

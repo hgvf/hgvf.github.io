@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "lynx",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -16,7 +16,20 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "army",
+   "navy"
+  ]
+ },
  "summary": "英法合作的艦載直升機，42 型、21 型與 22 型都搭載，可反潛也可發射海鷗飛彈。",
+ "signature": [
+  {
+   "name": "BERP 旋翼",
+   "text": "換上特殊槳尖的試驗旋翼後，1986 年創下直升機速度紀錄（400.87 km/h），至今仍是傳統直升機的紀錄。",
+   "src": "FLY"
+  }
+ ],
  "specs": {
   "max_speed_kmh": {
    "value": 324,
@@ -55,7 +68,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Westland Lynx",
-    "中文維基百科：韋斯特蘭山貓直升機"
+    "中文維基百科：韋斯特蘭山貓直升機",
+    "Wikipedia（日文）：アグスタウェストランド リンクス"
    ]
   },
   "empty_kg": {
@@ -97,7 +111,8 @@
    "value": null,
    "searched": [
     "Wikipedia：Westland Lynx",
-    "中文維基百科：韋斯特蘭山貓直升機"
+    "中文維基百科：韋斯特蘭山貓直升機",
+    "Wikipedia（日文）：アグスタウェストランド リンクス"
    ]
   },
   "engine_maker": {
@@ -132,11 +147,7 @@
    "src": "FLY"
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Lynx",
-    "Wikipedia：Rolls-Royce Gem"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "mission_sensors": {
    "value": "Seaspray 雷達；部分型號有吊放聲納或拖曳磁探儀",
@@ -321,7 +332,7 @@
   },
   "asw": [
    {
-    "name": "鬼鰻（Sting Ray）輕型魚雷",
+    "id": "sting-ray",
     "note": "×2",
     "src": "FLY"
    },

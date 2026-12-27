@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "wessex",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "heli",
  "role": "maritime",
@@ -19,6 +19,21 @@
   "BN",
   "OM"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "AU": [
+   "navy"
+  ],
+  "BN": [
+   "air"
+  ],
+  "OM": [
+   "navy",
+   "air"
+  ]
+ },
  "summary": "英國海軍冷戰時期的反潛直升機，由美國 S-58 改裝渦輪引擎而來。1982 年安特里姆號的「漢弗萊」一架救人又打潛艦。",
  "specs": {
   "first_flight": {
@@ -26,24 +41,16 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Wessex",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
-   ]
+   "value": "海軍 1989 年、英國空軍 2003 年除役",
+   "src": "WRU"
   },
   "max_speed_kmh": {
    "value": 212,
    "src": "A"
   },
   "ferry_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Wessex",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
-   ]
+   "value": 770,
+   "src": "WRU"
   },
   "endurance_h": {
    "value": null,
@@ -67,12 +74,8 @@
    "note": "13,500 磅，全備重量"
   },
   "payload_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Wessex",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
-   ]
+   "value": 2268,
+   "src": "WRU"
   },
   "length_air_m": {
    "value": 20.07,
@@ -112,16 +115,13 @@
    "searched": [
     "Wikipedia：Westland Wessex",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
+    "Wikipedia：HMS Antrim (D18)",
+    "Wikipedia（中文）：威塞克斯式直昇機"
    ]
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Wessex",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
-   ]
+   "value": "勞斯萊斯 Gnome H.1200",
+   "src": "WZH"
   },
   "avionics": {
    "value": null,
@@ -144,7 +144,8 @@
    "searched": [
     "Wikipedia：Westland Wessex",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
+    "Wikipedia：HMS Antrim (D18)",
+    "Wikipedia（中文）：威塞克斯式直昇機"
    ]
   },
   "compat_weapons": {
@@ -156,7 +157,8 @@
    "searched": [
     "Wikipedia：Westland Wessex",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
+    "Wikipedia：HMS Antrim (D18)",
+    "Wikipedia（中文）：威塞克斯式直昇機"
    ]
   },
   "chaff": {
@@ -164,16 +166,12 @@
    "searched": [
     "Wikipedia：Westland Wessex",
     "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
+    "Wikipedia：HMS Antrim (D18)",
+    "Wikipedia（中文）：威塞克斯式直昇機"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Westland Wessex",
-    "Wikipedia：Operation Paraquet",
-    "Wikipedia：HMS Antrim (D18)"
-   ]
+   "na": "直升機，沒有裝受油管"
   },
   "mission_sensors": {
    "value": "吊放聲納、搜索雷達",
@@ -300,6 +298,16 @@
    "type": "官方",
    "title": "英國國家檔案館：Wessex HU Mk 5 前射機槍試驗報告（AVIA 18/2352）",
    "url": "https://beta.nationalarchives.gov.uk/catalogue/id/C10771334"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Westland Wessex",
+   "url": "https://ru.wikipedia.org/wiki/Westland_Wessex"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：威塞克斯式直昇機",
+   "url": "https://zh.wikipedia.org/wiki/威塞克斯式直昇機"
   }
  },
  "variants_note": "年份未查到的型號：HU.5（突擊運輸型）。",

@@ -1,0 +1,239 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rt-21",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "RT-21 洲際彈道飛彈（SS-16）",
+  "en": "RT-21 Temp 2S (SS-16 Sinner)"
+ },
+ "year": 1976,
+ "maker": "莫斯科熱力工程研究所",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ]
+ },
+ "summary": "世界第一種可在公路上機動的洲際飛彈。受限於裁軍條約，蘇聯不得生產與部署，是否真的上線至今有爭議；它的前兩節後來變成 RSD-10 中程飛彈，也是白楊的前身。",
+ "specs": {
+  "range": {
+   "value": 10500,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-21 Temp 2S",
+    "俄文維基百科：Темп-2С"
+   ]
+  },
+  "weight_kg": {
+   "value": 43000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 18.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 179,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1000,
+   "text": "投擲重量 1,000",
+   "src": "ru"
+  },
+  "accuracy_cep_m": {
+   "value": 1640,
+   "text": "450–1,640",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-21 Temp 2S",
+    "俄文維基百科：Темп-2С"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-21 Temp 2S",
+    "俄文維基百科：Темп-2С"
+   ]
+  },
+  "basing": {
+   "value": "公路機動發射車",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 40,
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-21 Temp 2S",
+    "俄文維基百科：Темп-2С"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-21 Temp 2S",
+    "俄文維基百科：Темп-2С"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "10,500",
+   "km",
+   "A"
+  ],
+  [
+   "發射準備",
+   "40",
+   "分鐘",
+   "A"
+  ],
+  [
+   "重量",
+   "43",
+   "噸",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RT-21 Temp 2S",
+   "year": 1976,
+   "note": "公路機動型",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "飛彈可以在發射車上存放 5 年，接到命令後約 40 分鐘發射。",
+   "src": "A"
+  },
+  {
+   "text": "以「長期儲存計畫」的名義，實際從 1976 年 2 月起由普列謝茨克的兩支部隊值班，1985 年撤下。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RT-21 Temp 2S",
+   "url": "https://en.wikipedia.org/wiki/RT-21_Temp_2S"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Темп-2С",
+   "url": "https://ru.wikipedia.org/wiki/Темп-2С"
+  }
+ },
+ "aliases": [
+  "ss-16",
+  "sinner",
+  "temp-2s",
+  "15zh42"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "65–150 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-21 Temp 2S",
+    "俄文維基百科：Темп-2С"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "公路機動發射車",
+    "note": "飛彈可在車上存放 5 年",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "54th Independent Engineering Test Unit",
+   "zh": "第 54 獨立工程測試部隊",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "普列謝茨克",
+   "status": "retired",
+   "note": "1976 年 2 月 21 日起值班，1985 年撤下",
+   "src": "ru"
+  },
+  {
+   "name": "57th Independent Engineering Test Unit",
+   "zh": "第 57 獨立工程測試部隊",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "普列謝茨克",
+   "status": "retired",
+   "note": "1976 年 7 月 22 日起值班，1985 年撤下",
+   "src": "ru"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "生產",
+   "沃特金斯克機械製造廠",
+   "A"
+  ],
+  [
+   "發射車",
+   "巴里卡迪工廠",
+   "A"
+  ]
+ ]
+}

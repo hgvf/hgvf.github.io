@@ -1,0 +1,634 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "c-130",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "aircraft",
+ "role": "transport",
+ "icon": "jet",
+ "name": {
+  "zh": "C-130 力士型運輸機",
+  "en": "Lockheed C-130 Hercules"
+ },
+ "year": 1956,
+ "maker": "洛克希德（今洛克希德馬丁）",
+ "countries": [
+  "US",
+  "TW",
+  "JP",
+  "KR",
+  "GB",
+  "FR",
+  "DE",
+  "IT",
+  "AU",
+  "CA",
+  "IL",
+  "IN",
+  "DZ",
+  "AR",
+  "AT",
+  "BD",
+  "BO",
+  "CL",
+  "CO",
+  "DK",
+  "EC",
+  "EG",
+  "ET",
+  "GR",
+  "ID",
+  "IR",
+  "IQ",
+  "JO",
+  "KW",
+  "LY",
+  "MY",
+  "MX",
+  "MA",
+  "NL",
+  "NO",
+  "OM",
+  "PK",
+  "PE",
+  "PH",
+  "PL",
+  "PT",
+  "RO",
+  "SA",
+  "SG",
+  "SD",
+  "SE",
+  "TH",
+  "TN",
+  "TR",
+  "AE",
+  "VE",
+  "AO",
+  "BE",
+  "BR",
+  "HN",
+  "VN",
+  "ES",
+  "YE",
+  "BW",
+  "CM",
+  "TD",
+  "GA",
+  "LR",
+  "NZ",
+  "NE",
+  "NG",
+  "ZA",
+  "LK",
+  "UY",
+  "ZM",
+  "AF"
+ ],
+ "branches": {
+  "US": [
+   "air",
+   "navy",
+   "marines",
+   "coast"
+  ],
+  "TW": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "GB": [
+   "air"
+  ],
+  "FR": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "IT": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ],
+  "CA": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "AR": [
+   "air"
+  ],
+  "AT": [
+   "air"
+  ],
+  "BD": [
+   "air"
+  ],
+  "BO": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ],
+  "CO": [
+   "air"
+  ],
+  "DK": [
+   "air"
+  ],
+  "EC": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "ET": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "IQ": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "KW": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ],
+  "MX": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "NL": [
+   "air"
+  ],
+  "NO": [
+   "air"
+  ],
+  "OM": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "PE": [
+   "air"
+  ],
+  "PH": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "PT": [
+   "air"
+  ],
+  "RO": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "SG": [
+   "air"
+  ],
+  "SD": [
+   "air"
+  ],
+  "SE": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ],
+  "TN": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "AE": [
+   "air"
+  ],
+  "VE": [
+   "air"
+  ],
+  "AO": [
+   "air"
+  ],
+  "BE": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "HN": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "YE": [
+   "air"
+  ],
+  "BW": [
+   "air"
+  ],
+  "CM": [
+   "air"
+  ],
+  "TD": [
+   "air"
+  ],
+  "GA": [
+   "air"
+  ],
+  "LR": [
+   "air"
+  ],
+  "NZ": [
+   "air"
+  ],
+  "NE": [
+   "air"
+  ],
+  "NG": [
+   "air"
+  ],
+  "ZA": [
+   "air"
+  ],
+  "LK": [
+   "air"
+  ],
+  "UY": [
+   "air"
+  ],
+  "ZM": [
+   "air"
+  ],
+  "AF": [
+   "air"
+  ]
+ },
+ "summary": "全世界用得最廣的四發渦槳運輸機，1950 年代設計，到現在還在生產 J 型。能在沒鋪過的短跑道起降，衍生出砲艇機、加油機與電戰機；台灣空軍也用它。",
+ "specs": {
+  "payload_kg": {
+   "value": 19051,
+   "text": "42,000 lb",
+   "src": "A"
+  },
+  "takeoff_m": {
+   "value": 1093,
+   "text": "最大起飛重 3,586 ft；輕載時 1,400 ft",
+   "src": "A"
+  },
+  "stol": {
+   "value": "可在未整備的短跑道起降",
+   "src": "A"
+  },
+  "cabin": {
+   "value": "貨艙長 12.2 m、寬 2.7 m、高 2.7 m，尾門裝卸；可載部隊、傷患或車輛",
+   "src": "A"
+  },
+  "refuel": {
+   "value": "HC-130 與 MC-130 等改型可為直升機空中加油；瑞典與西班牙的 TP-84T 改裝了加油設備",
+   "src": "A"
+  },
+  "flares": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  },
+  "avionics": {
+   "value": "C-130J：數位座艙、任務電腦與飛行管理系統；AN/APN-241 彩色氣象導航雷達（升級型）",
+   "src": "A"
+  },
+  "length_air_m": {
+   "value": 29.79,
+   "src": "de"
+  },
+  "height_m": {
+   "value": 11.66,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 40.41,
+   "src": "A"
+  },
+  "empty_kg": {
+   "value": 34383,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 70308,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 592.6,
+   "src": "A"
+  },
+  "ferry_range_km": {
+   "value": 7399,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 10058,
+   "src": "A"
+  },
+  "climb_ms": {
+   "value": 9.296,
+   "src": "A"
+  },
+  "crew": {
+   "value": 5,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Allison T56-A-15 渦槳 ×4",
+   "src": "A"
+  },
+  "thrust": {
+   "value": "每具 4,590 軸馬力",
+   "src": "A"
+  },
+  "first_flight": {
+   "value": "1954-08-23",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 2700,
+   "src": "A"
+  },
+  "retired": {
+   "value": "仍在服役",
+   "src": "A"
+  },
+  "combat_radius_km": {
+   "na": "運輸機，以航程衡量"
+  },
+  "hardpoints": {
+   "na": "運輸機，不掛武器"
+  },
+  "armament": {
+   "na": "標準運輸型沒有武裝"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  },
+  "engine_maker": {
+   "value": "艾里遜（Allison，今勞斯萊斯）",
+   "src": "A"
+  },
+  "seats": {
+   "value": "5 名組員",
+   "src": "A"
+  },
+  "compat_weapons": {
+   "na": "運輸機，不掛武器"
+  },
+  "landing_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  },
+  "helmet": {
+   "na": "運輸機，不用頭盔瞄具"
+  },
+  "chaff": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "極速",
+   "592.6",
+   "km/h",
+   "A"
+  ],
+  [
+   "航程",
+   "7,399",
+   "km",
+   "A"
+  ],
+  [
+   "產量",
+   "2,700",
+   "架",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "C-130A",
+   "year": 1956,
+   "note": "開始服役",
+   "src": "A"
+  },
+  {
+   "name": "C-130J 超級力士",
+   "year": 1999,
+   "note": "六葉螺旋槳與數位座艙",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "把部隊與補給直接送到前線的泥土跑道，或在低空把貨物用降落傘拖出機艙。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1958-09-02",
+   "conflict": "冷戰偵察任務",
+   "who": "美國空軍",
+   "result": "編號 56-0528 的電子偵察型在亞美尼亞上空被蘇聯戰鬥機擊落，全員罹難",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Lockheed C-130 Hercules",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_C-130_Hercules"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Lockheed C-130",
+   "url": "https://de.wikipedia.org/wiki/Lockheed_C-130"
+  }
+ },
+ "aliases": [
+  "c130",
+  "c-130h",
+  "c-130j",
+  "hercules",
+  "力士型",
+  "大力士",
+  "超級力士"
+ ],
+ "equip": {
+  "comms": [
+   {
+    "name": "Link 16",
+    "note": "部分升級機",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "AN/APN-241 彩色雷達",
+    "note": "升級型",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "Allison T56-A-15 渦槳",
+    "note": "×4",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lockheed C-130 Hercules",
+    "德文維基百科：Lockheed C-130",
+    "西班牙文維基百科：Lockheed C-130 Hercules",
+    "法文維基百科：Lockheed C-130 Hercules",
+    "義大利文維基百科：Lockheed C-130 Hercules",
+    "日文維基百科：C-130 (航空機)",
+    "韓文維基百科：록히드 C-130 허큘리스",
+    "俄文維基百科：Lockheed C-130 Hercules",
+    "土耳其文維基百科：Lockheed C-130 Hercules",
+    "中文維基百科：C-130運輸機"
+   ]
+  }
+ },
+ "units_note": "使用國非常多，部隊未逐一列出。"
+}

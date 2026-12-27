@@ -1,0 +1,244 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aasm",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "missile",
+ "name": {
+  "zh": "AASM 鐵鎚導引武器",
+  "en": "Armement Air-Sol Modulaire"
+ },
+ "year": 2007,
+ "maker": "賽峰電子與防務",
+ "countries": [
+  "FR",
+  "EG",
+  "HR",
+  "ID",
+  "IN",
+  "MA",
+  "QA",
+  "UA"
+ ],
+ "branches": {
+  "FR": [
+   "air",
+   "navy"
+  ],
+  "EG": [
+   "air"
+  ],
+  "HR": [
+   "air"
+  ],
+  "ID": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "MA": [
+   "air"
+  ],
+  "QA": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
+ "summary": "法國的模組化導引炸彈套件，除了折疊尾翼還多了一顆火箭，低空投放也能飛出去打背後的目標。2024 年起烏克蘭也在用。",
+ "signature": [
+  {
+   "name": "火箭助推增程",
+   "text": "尾部套件裡有火箭助推器，低空投放也能飛得遠，和只靠滑翔的導引炸彈不同。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 70,
+   "text": "超過 70（高空投放）",
+   "src": "de"
+  },
+  "weight_kg": {
+   "value": 340,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.1,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "text": "250；另有 125、500、1,000 公斤級",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "通用炸彈本體（Mk 82 或 BLU-111 等）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性與衛星；可加紅外線或雷射末端導引",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 1,
+   "text": "1（末端導引型）；10（基本型）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "16.4 萬歐元（2011 年度）",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Armement Air-Sol Modulaire",
+    "德文維基百科：Armement Air-Sol Modulaire",
+    "法文維基百科：Armement air-sol modulaire",
+    "義大利文維基百科：AASM",
+    "日文維基百科：AASM (ミサイル)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Armement Air-Sol Modulaire",
+    "德文維基百科：Armement Air-Sol Modulaire",
+    "法文維基百科：Armement air-sol modulaire",
+    "義大利文維基百科：AASM",
+    "日文維基百科：AASM (ミサイル)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "70",
+   "km",
+   "de"
+  ],
+  [
+   "誤差",
+   "1",
+   "公尺",
+   "A"
+  ],
+  [
+   "重量",
+   "340",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "讓戰機在防空飛彈射程外投彈，也能從低空往上甩、打背後的目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2008-04-20",
+   "conflict": "阿富汗戰爭",
+   "who": "法國",
+   "result": "飆風投下兩枚支援地面部隊，第一次實戰使用",
+   "src": "A"
+  },
+  {
+   "date": "2011-03-24",
+   "conflict": "利比亞內戰",
+   "who": "法國",
+   "result": "在米蘇拉塔機場炸毀一架剛落地的 G-2 教練攻擊機；整場戰爭共投下 225 枚",
+   "src": "A"
+  },
+  {
+   "date": "2024-03-05",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "首次有使用紀錄；法國每月供應約 50 枚",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Armement Air-Sol Modulaire",
+   "url": "https://en.wikipedia.org/wiki/Armement_Air-Sol_Modulaire"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Armement Air-Sol Modulaire",
+   "url": "https://de.wikipedia.org/wiki/Armement_Air-Sol_Modulaire"
+  }
+ },
+ "aliases": [
+  "aasm",
+  "aasm hammer",
+  "hammer",
+  "armement air-sol modulaire",
+  "鐵鎚"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線成像尋標器",
+    "src": "A"
+   },
+   {
+    "name": "雷射尋標器",
+    "note": "可打移動目標",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "mk-82",
+    "note": "250 公斤級",
+    "src": "A"
+   },
+   {
+    "name": "BLU-111 炸彈",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Armement Air-Sol Modulaire",
+    "德文維基百科：Armement Air-Sol Modulaire",
+    "法文維基百科：Armement air-sol modulaire",
+    "義大利文維基百科：AASM",
+    "日文維基百科：AASM (ミサイル)"
+   ]
+  },
+  "platform": [
+   {
+    "id": "rafale",
+    "src": "A"
+   },
+   {
+    "id": "mirage-2000",
+    "src": "A"
+   },
+   {
+    "id": "tejas",
+    "note": "印度",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "分成 125、250、500、1,000 公斤級；導引頭有衛星、紅外線與雷射三種。"
+}

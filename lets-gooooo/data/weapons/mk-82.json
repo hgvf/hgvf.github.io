@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "mk-82",
- "status": "draft",
- "revision": "2026-12-25T13:00:00Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "munition",
  "category": "bomb",
  "role": "unguided",
@@ -16,14 +16,17 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ]
+ },
  "summary": "美國最常見的 500 磅通用炸彈，換上不同尾翼和導引套件就能變成減速彈、雷射炸彈或衛星炸彈。1986 年夜襲利比亞時，F-111F 與 A-6E 都帶了減速型。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mark 82 bomb",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "na": "自由落體炸彈，距離取決於投放高度與速度"
   },
   "weight_kg": {
    "value": 241,
@@ -46,23 +49,12 @@
    "value": "Tritonal、Comp H-6 或 PBXN-109 高爆",
    "src": "A"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mark 82 bomb",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
-  },
   "guidance": {
    "value": "無（可加裝 JDAM 或雷射套件）",
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mark 82 bomb",
-    "Wikipedia：1986 United States bombing of Libya"
-   ]
+   "na": "無導引炸彈，精度取決於載機瞄準"
   },
   "launch_platforms": {
    "value": "幾乎所有美製攻擊機",
@@ -163,5 +155,9 @@
     "src": "A"
    }
   ]
+ },
+ "year_text": {
+  "text": "1950 年代",
+  "src": "A"
  }
 }

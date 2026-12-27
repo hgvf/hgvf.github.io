@@ -1,0 +1,384 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lynx-ifv",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "ifv",
+ "icon": "tank",
+ "name": {
+  "zh": "山貓 KF41 步兵戰鬥車",
+  "en": "Lynx"
+ },
+ "year": 2022,
+ "maker": "萊茵金屬陸地系統",
+ "countries": [
+  "HU",
+  "UA"
+ ],
+ "branches": {
+  "HU": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
+ "summary": "萊茵金屬自費開發的步兵戰鬥車，車體與任務套件分開，八小時內能改成別的型別。匈牙利首先買 218 輛並在國內設廠，烏克蘭也接收。",
+ "signature": [
+  {
+   "name": "底盤與任務模組分離",
+   "text": "車輛分成基本車體與任務套件兩部分，換裝套件就能變成不同用途的車型。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "crew": {
+   "value": 3,
+   "text": "3；另載步兵 8",
+   "src": "A"
+  },
+  "troops": {
+   "value": 8,
+   "text": "6–8",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.73,
+   "text": "7.22（KF31）；7.73（KF41）",
+   "src": "fr"
+  },
+  "max_speed_kmh": {
+   "value": 70,
+   "src": "A"
+  },
+  "caliber_mm_main": {
+   "value": 30,
+   "text": "30（可換 35 或 50）",
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "Lance 砲塔：MK30-2/ABM 30 mm 或 Wotan 35 mm 機砲",
+   "src": "A"
+  },
+  "secondary_guns": {
+   "value": "7.62 mm 並列機槍；12.7 mm 遙控武器站",
+   "src": "A"
+  },
+  "soft_kill": {
+   "value": "ROSY 快速煙幕、雷射告警與聲響槍聲定位",
+   "src": "A"
+  },
+  "stabilizer": {
+   "value": "有",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "利勃海爾柴油機",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "利勃海爾（Liebherr）",
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 1140,
+   "text": "760（KF31）；1,140（KF41）",
+   "src": "A"
+  },
+  "armor": {
+   "value": "模組化附加裝甲，防地雷車底",
+   "src": "A"
+  },
+  "fording_m": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "obstacle": {
+   "value": "攀越 1 m 直牆、爬坡 60%",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 44,
+   "text": "38（KF31）；44（KF41）",
+   "src": "ru"
+  },
+  "width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "height_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "road_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "pwr": {
+   "value": 25.9,
+   "note": "1140 hp ÷ 44 t 換算",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "bms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  },
+  "era": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "44",
+   "公噸",
+   "ru"
+  ],
+  [
+   "極速",
+   "70",
+   "km/h",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "KF31",
+   "year": 2016,
+   "note": "公開亮相",
+   "src": "A"
+  },
+  {
+   "name": "KF41",
+   "year": 2018,
+   "note": "加長型公開",
+   "src": "A"
+  },
+  {
+   "name": "Lynx KF41",
+   "year": 2022,
+   "note": "首批交付匈牙利",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "匈牙利機械化旅取代 BMP-1 的新座車，也是多國換裝的熱門選項。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+   "url": "https://en.wikipedia.org/wiki/Lynx_(Rheinmetall_armoured_fighting_vehicle)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lynx (véhicule militaire blindé)",
+   "url": "https://fr.wikipedia.org/wiki/Lynx_(véhicule_militaire_blindé)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Lynx (БМП)",
+   "url": "https://ru.wikipedia.org/wiki/Lynx_(БМП)"
+  }
+ },
+ "aliases": [
+  "lynx",
+  "kf41",
+  "kf31",
+  "山貓",
+  "lynx kf41"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "Lance 砲塔",
+    "note": "30 或 35 mm 機砲",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "可程式空爆彈（ABM）",
+    "src": "A"
+   },
+   {
+    "name": "尾翼穩定脫殼穿甲彈",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "7.62 mm 並列機槍",
+    "src": "A"
+   },
+   {
+    "name": "12.7 mm 遙控武器站",
+    "src": "A"
+   }
+  ],
+  "atgm": [
+   {
+    "name": "Spike LR2",
+    "note": "砲塔側面雙聯裝",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "SEOSS 全景瞄準具",
+    "src": "A"
+   },
+   {
+    "name": "聲響槍聲定位系統",
+    "src": "A"
+   }
+  ],
+  "aps": [
+   {
+    "name": "ROSY 快速煙幕系統",
+    "src": "A"
+   },
+   {
+    "name": "StrikeShield 主動防禦系統",
+    "note": "選配",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "利勃海爾柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Lynx (Rheinmetall armoured fighting vehicle)",
+    "法文維基百科：Lynx (véhicule militaire blindé)",
+    "俄文維基百科：Lynx (БМП)",
+    "德文維基百科：Lynx (Schützenpanzer)",
+    "西班牙文維基百科：Lynx (vehículo blindado de combate Rheinmetall)",
+    "義大利文維基百科：KF41 Lynx",
+    "日文維基百科：リンクス歩兵戦闘車",
+    "土耳其文維基百科：Lynx (zırhlı savaş aracı)",
+    "中文維基百科：山貓步兵戰車"
+   ]
+  }
+ },
+ "combat_note": "已交付烏克蘭，查過的條目沒有逐場作戰記載。",
+ "units_note": "部隊未逐一列出。"
+}

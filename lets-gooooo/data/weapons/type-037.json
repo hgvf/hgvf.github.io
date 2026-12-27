@@ -1,8 +1,8 @@
 {
  "schema": "lets-weapon/1",
  "id": "type-037",
- "status": "draft",
- "revision": "2026-12-25T13:34:30Z",
+ "status": "verified",
+ "revision": "2026-12-25T15:20:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "corvette",
@@ -21,6 +21,26 @@
   "MM",
   "PK"
  ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ],
+  "KP": [
+   "navy"
+  ],
+  "MM": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
  "summary": "中國 1960 年代自行設計的近海獵潛艇，速度快、火力密，造了一百多艘。1974 年兩艘趕到西沙，把已經失去動力的日早號擊沉。",
  "specs": {
   "displacement_std_t": {
@@ -58,7 +78,9 @@
    "searched": [
     "Wikipedia：Type 037 corvette",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（中文）：037型反潜护卫艇",
+    "Wikipedia（日文）：海南型哨戒艇"
    ]
   },
   "crew": {
@@ -66,12 +88,8 @@
    "src": "A"
   },
   "vls_cells": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 037 corvette",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "value": 0,
+   "src": "A"
   },
   "propulsion": {
    "value": "柴油機 ×4，四軸",
@@ -85,14 +103,6 @@
    "value": "351 型（Pot Head）平面搜索雷達",
    "src": "A"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 037 corvette",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
-  },
   "sonar_suite": {
    "value": "Tamir-II 艦殼聲納或 SJD-3 伸縮式聲納",
    "src": "A"
@@ -102,20 +112,14 @@
    "searched": [
     "Wikipedia：Type 037 corvette",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（中文）：037型反潜护卫艇",
+    "Wikipedia（日文）：海南型哨戒艇"
    ]
   },
   "armament": {
    "value": "66 型雙聯 57 mm 砲 ×2、61 型雙聯 25 mm 砲 ×2、反潛火箭 ×4、深水炸彈",
    "src": "A"
-  },
-  "aviation": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 037 corvette",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
   },
   "built_count": {
    "value": 100,
@@ -127,32 +131,16 @@
    "searched": [
     "Wikipedia：Type 037 corvette",
     "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
+    "Wikipedia：Battle of the Paracel Islands",
+    "Wikipedia（中文）：037型反潜护卫艇",
+    "Wikipedia（日文）：海南型哨戒艇"
    ]
   },
   "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 037 corvette",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
-  },
-  "launchers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 037 corvette",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於數位作戰系統"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Type 037 corvette",
-    "中文維基百科：西沙海戰",
-    "Wikipedia：Battle of the Paracel Islands"
-   ]
+   "na": "原始設計早於艦隊資料網路，各艦獨立作戰"
   },
   "datalink": {
    "value": null,
@@ -212,7 +200,7 @@
    "src": "B"
   }
  ],
- "ships_note": "參加西沙海戰的是增援的 281 與 282；全級未逐艘列出。",
+ "ships_note": "列西沙海戰參戰艇與各國艇隊，不是逐艦名冊。",
  "units_note": "部隊未逐一列出。",
  "aliases": [
   "hainan",
@@ -359,5 +347,78 @@
     "src": "A"
    }
   ]
- }
+ },
+ "ships": [
+  {
+   "name": "Type 037 281",
+   "zh": "281 艇",
+   "pennant": "281",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "1974 年西沙海戰增援",
+   "src": "C"
+  },
+  {
+   "name": "Type 037 282",
+   "zh": "282 艇",
+   "pennant": "282",
+   "country": "CN",
+   "builder": "中國船廠",
+   "status": "unknown",
+   "note": "1974 年西沙海戰增援",
+   "src": "C"
+  },
+  {
+   "name": "Korean People's Navy",
+   "zh": "北韓",
+   "pennant": "",
+   "country": "KP",
+   "builder": "中國",
+   "status": "unknown",
+   "note": "1975–1978 年 6 艘",
+   "src": "A"
+  },
+  {
+   "name": "Pakistan Navy",
+   "zh": "巴基斯坦",
+   "pennant": "",
+   "country": "PK",
+   "builder": "中國",
+   "status": "decommissioned",
+   "note": "1976–1980 年 4 艘，全部除役",
+   "src": "A"
+  },
+  {
+   "name": "Bangladesh Navy",
+   "zh": "孟加拉",
+   "pennant": "",
+   "country": "BD",
+   "builder": "中國",
+   "status": "unknown",
+   "note": "1982–1985 年 2 艘",
+   "src": "A"
+  },
+  {
+   "name": "Egyptian Navy",
+   "zh": "埃及",
+   "pennant": "",
+   "country": "EG",
+   "builder": "中國",
+   "status": "unknown",
+   "note": "1983–1984 年 6 艘",
+   "src": "A"
+  },
+  {
+   "name": "Myanmar Navy",
+   "zh": "緬甸",
+   "pennant": "",
+   "country": "MM",
+   "builder": "中國",
+   "status": "unknown",
+   "note": "1991–1993 年 10 艘",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
 }

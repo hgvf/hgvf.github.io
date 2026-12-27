@@ -1,0 +1,220 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tp47",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "47 型魚雷（Torped 47）",
+  "en": "Torped 47"
+ },
+ "year": 2022,
+ "maker": "紳寶動力",
+ "countries": [
+  "SE",
+  "FI"
+ ],
+ "branches": {
+  "SE": [
+   "navy"
+  ],
+  "FI": [
+   "navy"
+  ]
+ },
+ "summary": "瑞典取代 45 型的新一代輕型魚雷，同樣是 400 mm、可線導，改用可充電鋰電池與噴射推進器，在波羅的海淺水裡能跑一個多小時。2023 年芬蘭也開始接收。",
+ "specs": {
+  "range": {
+   "value": 20,
+   "text": "20 以上（可超過 1 小時）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 40,
+   "text": "40 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 300,
+   "text": "300 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 340,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.85,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 50,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "全向高爆，鈍感裝藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導（預留光纖），終端主動／被動數位聲納歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "可充電鋰電池，直流電動機，噴射推進器",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "岸上固定管、水面艦、潛艦、直升機、飛機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torped 47",
+    "法文維基百科：Torped 47",
+    "日文維基百科：Tp 47",
+    "俄文維基百科：SLWT",
+    "瑞典文維基百科：Torped 47"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torped 47",
+    "法文維基百科：Torped 47",
+    "日文維基百科：Tp 47",
+    "俄文維基百科：SLWT",
+    "瑞典文維基百科：Torped 47"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "20+",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "40+",
+   "節",
+   "A"
+  ],
+  [
+   "全重",
+   "340",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "潛艦、水面艦、直升機都能發射，專打淺水潛艦，也能打水面艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Torped 47",
+   "url": "https://en.wikipedia.org/wiki/Torped_47"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Torped 47",
+   "url": "https://fr.wikipedia.org/wiki/Torped_47"
+  }
+ },
+ "aliases": [
+  "torped 47",
+  "tp 47",
+  "tp47",
+  "slwt",
+  "47 型輕型魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "數位主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "直流電動機與噴射推進器",
+    "note": "可充電鋰電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "約 50 kg 全向高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torped 47",
+    "法文維基百科：Torped 47",
+    "日文維基百科：Tp 47",
+    "俄文維基百科：SLWT",
+    "瑞典文維基百科：Torped 47"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "400 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "visby-class",
+    "src": "A"
+   },
+   {
+    "id": "gotland-class",
+    "src": "A"
+   },
+   {
+    "id": "vastergotland-class",
+    "note": "改裝後的南曼蘭級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "線導控制台",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動／被動數位聲納",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "只有一種型別。",
+ "combat_note": "沒有實戰紀錄。"
+}

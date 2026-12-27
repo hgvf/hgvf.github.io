@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mig-21",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -29,7 +29,59 @@
   "MZ",
   "KP"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "SY": [
+   "air"
+  ],
+  "CU": [
+   "air"
+  ],
+  "PL": [
+   "navy",
+   "air"
+  ],
+  "RO": [
+   "air"
+  ],
+  "HR": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "ML": [
+   "air"
+  ],
+  "MZ": [
+   "air"
+  ],
+  "KP": [
+   "air"
+  ]
+ },
  "summary": "產量最多的超音速戰鬥機。三角翼、單引擎、便宜又快，越戰時在地面雷達引導下從雲層鑽出來攻擊；1967 年的波洛行動就是針對它設的局。",
+ "signature": [
+  {
+   "name": "進氣口激波錐",
+   "text": "機鼻進氣口中央的圓錐會隨速度前後移動調節進氣，雷達也塞在裡面，因此雷達尺寸受限。",
+   "src": "A"
+  }
+ ],
  "generation": {
   "value": 2,
   "src": "G"
@@ -40,41 +92,31 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "多國已除役；北韓、安哥拉仍在使用",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 2175,
    "src": "A"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 265,
+   "text": "238–265（掛 4 枚空對空飛彈，西方算法）",
+   "note": "俄方算法：不掛武器 660，掛 4 枚 440–500",
+   "src": "B"
   },
   "ferry_range_km": {
-   "value": 793,
-   "src": "A",
-   "note": "2 枚 R-3S 加 800 L 副油箱的航程"
+   "value": 1466,
+   "text": "1,466（加機腹副油箱）；內油 1,210",
+   "src": "B"
   },
   "ceiling_m": {
    "value": 17500,
    "src": "A"
   },
   "climb_ms": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 235,
+   "src": "WRU"
   },
   "empty_kg": {
    "value": 5850,
@@ -117,14 +159,6 @@
    "value": "40.2 kN（後燃 69.6 kN）",
    "src": "A"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "armament": {
    "value": "GSh-23L 23 mm 機砲 200 發；K-13 飛彈 2–4 枚",
    "src": "A"
@@ -134,12 +168,8 @@
    "src": "A"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "50 萬盧布（1971 年）",
+   "src": "WRU"
   },
   "engine_maker": {
    "value": "圖曼斯基",
@@ -149,49 +179,9 @@
    "value": "1",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "compat_weapons": {
    "value": "K-13（R-3S）、R-13M、S-24 火箭、500 kg 炸彈",
    "src": "A"
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
   },
   "takeoff_m": {
    "value": 830,
@@ -203,19 +193,19 @@
    "note": "使用邊界層吹氣與減速傘"
   },
   "stol": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "沒有專門設計；著陸用減速傘",
+   "src": "WRU"
   },
   "refuel": {
    "value": null,
    "searched": [
     "Wikipedia：Mikoyan-Gurevich MiG-21",
     "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（俄文）：МиГ-21",
+    "Wikipedia（德文）：Mikojan-Gurewitsch MiG-21",
+    "Wikipedia（法文）：Mikoyan-Gourevitch MiG-21",
+    "Wikipedia（日文）：MiG-21 (航空機)"
    ]
   },
   "afterburner": {
@@ -235,12 +225,8 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "原型沒有；羅馬尼亞 LanceR 改裝 DASH",
+   "src": "B"
   },
   "twr": {
    "value": 0.76,
@@ -252,12 +238,7 @@
    "note": "後期型；早期型 7G"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mikoyan-Gurevich MiG-21",
-    "中文維基百科：米格-21戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -446,8 +427,8 @@
   ],
   "gun": [
    {
-    "name": "GSh-23L 23 mm 機砲",
-    "note": "200 發",
+    "id": "gsh-23",
+    "note": "GSh-23L；200 發",
     "src": "A"
    }
   ],

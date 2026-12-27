@@ -1,0 +1,174 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ak-726",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "naval-medium",
+ "icon": "gun",
+ "name": {
+  "zh": "AK-726 雙聯裝 76 mm 艦砲",
+  "en": "AK-726"
+ },
+ "year": 1964,
+ "maker": "兵工廠設計局（列寧格勒）",
+ "countries": [
+  "RU",
+  "IN",
+  "BG",
+  "PL",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "BG": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "蘇聯 1960 年代驅逐艦與巡防艦的標準艦砲，兩根砲管、半自動裝填，需要九個人伺候。口徑小、射速不夠應付飛彈，後來由 AK-100 與 AK-176 接替。",
+ "specs": {
+  "caliber_mm": {
+   "value": 76.2,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 59,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 15.7,
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 90,
+   "text": "每管 40–45",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 980,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 5.9,
+   "src": "A"
+  },
+  "elevation_deg": {
+   "value": "−10 至 +85",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-726",
+    "俄文維基百科：АК-726",
+    "德文維基百科：AK-726",
+    "法文維基百科：AK-726",
+    "日文維基百科：AK-726"
+   ]
+  },
+  "weight_t": {
+   "value": 26,
+   "src": "A"
+  },
+  "crew": {
+   "value": 9,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "雷達射控",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "15.7",
+   "km",
+   "A"
+  ],
+  [
+   "射速",
+   "90",
+   "發/分",
+   "A"
+  ],
+  [
+   "口徑",
+   "76.2",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AK-726",
+   "year": 1964,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "裝在米爾卡級、科特林級、肯達級、卡辛級等蘇聯軍艦，並外銷東歐國家。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AK-726",
+   "url": "https://en.wikipedia.org/wiki/AK-726"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АК-726",
+   "url": "https://ru.wikipedia.org/wiki/АК-726"
+  }
+ },
+ "aliases": [
+  "ak-726",
+  "zif-67",
+  "ак-726",
+  "76 mm ak-726"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "76.2 mm 高爆與防空砲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "雷達射控系統",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "雙聯裝封閉砲塔",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "kiev-class",
+    "src": "ru"
+   }
+  ]
+ },
+ "combat_note": "查過的資料沒有實戰戰果紀錄。"
+}

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "bofors-40mm",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "system",
  "category": "gun",
  "role": "naval-small",
@@ -23,6 +23,33 @@
   "AR",
   "IR"
  ],
+ "branches": {
+  "SE": [
+   "navy"
+  ],
+  "US": [
+   "navy",
+   "air"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "IR": [
+   "navy"
+  ]
+ },
  "summary": "史上最普及的中口徑防空機砲，二戰到 1980 年代的小艦艇都看得到。",
  "specs": {
   "caliber_mm": {
@@ -61,15 +88,13 @@
    "value": null,
    "searched": [
     "Wikipedia：Bofors 40 mm L/60 gun",
-    "Wikipedia：Battle of Latakia"
+    "Wikipedia：Battle of Latakia",
+    "Wikipedia（俄文）：Bofors L60"
    ]
   },
   "weight_t": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Bofors 40 mm L/60 gun",
-    "Wikipedia：Battle of Latakia"
-   ]
+   "value": 2.46,
+   "src": "WRU"
   },
   "crew": {
    "value": 4,
@@ -135,6 +160,11 @@
    "type": "維基",
    "title": "Wikipedia：La Combattante II type fast attack craft",
    "url": "https://en.wikipedia.org/wiki/La_Combattante_II_type_fast_attack_craft"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Bofors L60",
+   "url": "https://ru.wikipedia.org/wiki/Bofors_L60"
   }
  },
  "equip": {

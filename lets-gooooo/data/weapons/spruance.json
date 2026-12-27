@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "spruance",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "destroyer",
@@ -16,6 +16,11 @@
  "countries": [
   "US"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ]
+ },
  "badge": "已退役",
  "summary": "以反潛為主的驅逐艦，艦體設計後來延伸出提康德羅加級。",
  "specs": {
@@ -53,11 +58,9 @@
    "text": "20 節"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Spruance-class destroyer",
-    "中文維基百科：史普魯恩斯級"
-   ]
+   "value": 45,
+   "note": "以食物存量計算",
+   "src": "WRU"
   },
   "crew": {
    "value": 334,
@@ -109,14 +112,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Spruance-class destroyer",
-    "中文維基百科：史普魯恩斯級"
-   ]
-  },
-  "combat_system": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Spruance-class destroyer",
-    "Wikipedia：Naval Tactical Data System"
+    "中文維基百科：史普魯恩斯級",
+    "Wikipedia（俄文）：Эскадренные миноносцы типа «Спрюэнс»",
+    "Wikipedia（德文）：Spruance-Klasse",
+    "Wikipedia（法文）：Classe Spruance",
+    "Wikipedia（中文）：斯普鲁恩斯级驱逐舰",
+    "Wikipedia（日文）：スプルーアンス級駆逐艦"
    ]
   },
   "launchers": {
@@ -124,18 +125,12 @@
    "src": "SP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Spruance-class destroyer",
-    "Wikipedia：Naval Tactical Data System"
-   ]
+   "value": "NTDS 海軍戰術資料系統，全數位戰鬥系統",
+   "src": "WJA"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Spruance-class destroyer",
-    "Wikipedia：Link 16"
-   ]
+   "value": "NTDS 海軍戰術資料系統",
+   "src": "WJA"
   }
  },
  "facts": [
@@ -196,6 +191,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：スプルーアンス級駆逐艦",
    "url": "https://ja.wikipedia.org/wiki/スプルーアンス級駆逐艦"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Эскадренные миноносцы типа «Спрюэнс»",
+   "url": "https://ru.wikipedia.org/wiki/Эскадренные_миноносцы_типа_«Спрюэнс»"
   }
  },
  "ships": [

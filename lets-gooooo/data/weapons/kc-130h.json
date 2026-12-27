@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "kc-130h",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "tanker",
@@ -18,6 +18,17 @@
   "BR",
   "IL"
  ],
+ "branches": {
+  "AR": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ]
+ },
  "summary": "以 C-130H 運輸機改成的空中加油機，翼下兩具加油莢艙。阿根廷 2 架在 1982 年替天鷹與超級軍旗加油。",
  "specs": {
   "first_flight": {
@@ -25,22 +36,15 @@
    "src": "WC"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed C-130 Hercules",
-    "中文維基百科：C-130 運輸機"
-   ]
+   "value": "仍在服役",
+   "src": "WFR"
   },
   "max_speed_kmh": {
    "value": 593,
    "src": "WC"
   },
   "combat_radius_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed C-130 Hercules",
-    "中文維基百科：C-130 運輸機"
-   ]
+   "na": "加油機，以航程與可轉供油量衡量"
   },
   "ferry_range_km": {
    "value": 7400,
@@ -68,11 +72,7 @@
    "src": "WC"
   },
   "hardpoints": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed C-130 Hercules",
-    "中文維基百科：C-130 運輸機"
-   ]
+   "na": "加油機，不掛武器"
   },
   "length_air_m": {
    "value": 29.8,
@@ -98,19 +98,8 @@
    "value": "4 × 4,590 shp",
    "src": "WC"
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed C-130 Hercules",
-    "中文維基百科：C-130 運輸機"
-   ]
-  },
   "armament": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed C-130 Hercules",
-    "中文維基百科：C-130 運輸機"
-   ]
+   "na": "加油機，沒有武裝"
   },
   "built_count": {
    "value": 33,
@@ -129,13 +118,6 @@
    "value": "多人機組",
    "src": "FKC"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin KC-130",
-    "Wikipedia：Lockheed C-130 Hercules"
-   ]
-  },
   "datalink": {
    "value": null,
    "searched": [
@@ -151,20 +133,6 @@
    "value": "不掛武器",
    "src": "FKC"
   },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin KC-130",
-    "Wikipedia：Lockheed C-130 Hercules"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Lockheed Martin KC-130",
-    "Wikipedia：Lockheed C-130 Hercules"
-   ]
-  },
   "takeoff_m": {
    "value": 953,
    "src": "FKC",
@@ -174,7 +142,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Lockheed Martin KC-130",
-    "Wikipedia：Lockheed C-130 Hercules"
+    "Wikipedia：Lockheed C-130 Hercules",
+    "Wikipedia（德文）：Lockheed KC-130",
+    "Wikipedia（法文）：Lockheed KC-130 Hercules",
+    "Wikipedia（日文）：KC-130 (航空機)"
    ]
   },
   "stol": {
@@ -282,6 +253,11 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/ARA to AN/ARC 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-ara2arc.html"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lockheed KC-130 Hercules",
+   "url": "https://fr.wikipedia.org/wiki/Lockheed_KC-130_Hercules"
   }
  },
  "variants_note": "KC-130 系列另有 F、R、T、J 型；H 型為外銷",

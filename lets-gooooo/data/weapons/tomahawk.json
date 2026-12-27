@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "tomahawk",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "munition",
  "category": "lam",
  "role": "cruise",
@@ -17,7 +17,22 @@
   "US",
   "GB"
  ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "美國長程巡弋飛彈，由水面艦與潛艦發射，1991 年起參與歷次對地打擊。",
+ "signature": [
+  {
+   "name": "地形比對導引",
+   "text": "沿途比對地形高度與地面影像，低空繞過防空。",
+   "src": "WTH"
+  }
+ ],
  "specs": {
   "range": {
    "value": 1600,
@@ -60,11 +75,10 @@
    "src": "DT"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Tomahawk",
-    "Designation-Systems：BGM-109"
-   ]
+   "value": 10,
+   "text": "約 10",
+   "note": "使用 GPS 或 DSMAC",
+   "src": "WTH"
   },
   "flight_altitude_m": {
    "value": 30,
@@ -413,10 +427,6 @@
    }
   ],
   "platform": [
-   {
-    "name": "維吉尼亞級潛艦",
-    "src": "WTH"
-   },
    {
     "name": "Typhon 陸基發射系統",
     "src": "WTH"

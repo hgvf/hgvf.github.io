@@ -1,0 +1,193 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ls-6",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "glide",
+ "icon": "missile",
+ "name": {
+  "zh": "雷石六型滑翔導引炸彈",
+  "en": "LS PGB"
+ },
+ "year": 2006,
+ "maker": "洛陽光電技術發展中心（中航工業）",
+ "countries": [
+  "CN",
+  "PK",
+  "BD",
+  "EG",
+  "RS"
+ ],
+ "branches": {
+  "CN": [
+   "air",
+   "navy"
+  ],
+  "PK": [
+   "air"
+  ],
+  "BD": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "RS": [
+   "air"
+  ]
+ },
+ "summary": "中國的滑翔導引套件，折疊彈翼用複合材料製成，500 公斤型從 11 公里高度投下可飛 60 公里。也賣給巴基斯坦、塞爾維亞等國。",
+ "specs": {
+  "range": {
+   "value": 60,
+   "text": "60（500 公斤型）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 500,
+   "text": "50、100、250、500 四種",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "text": "50、100、250、500 四種",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "通用炸彈",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性與衛星；可加影像比對或雷射",
+   "src": "A"
+  },
+  "fuze": {
+   "value": "觸發或近發",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.2,
+   "note": "500 公斤型，彙整網站的數字",
+   "src": "G"
+  },
+  "diameter_cm": {
+   "value": 37.7,
+   "note": "500 公斤型，彙整網站的數字",
+   "src": "G"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：LS PGB",
+    "GlobalMilitary：LS-6 Thunder Stone"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：LS PGB",
+    "GlobalMilitary：LS-6 Thunder Stone"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "60",
+   "km",
+   "A"
+  ],
+  [
+   "重量",
+   "500",
+   "公斤",
+   "A"
+  ],
+  [
+   "大小",
+   "4",
+   "種",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "讓戰機在防空飛彈射程外投放，攻擊固定目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：LS PGB",
+   "url": "https://en.wikipedia.org/wiki/LS_PGB"
+  },
+  "G": {
+   "type": "資料庫",
+   "title": "GlobalMilitary：LS-6 Thunder Stone",
+   "url": "https://www.globalmilitary.net/bombs/ls-6-thunder-stone"
+  }
+ },
+ "aliases": [
+  "ls-6",
+  "lei shi",
+  "thunder stone",
+  "雷石-6",
+  "雷石6"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "影像比對或雷射尋標器",
+    "note": "選配",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "通用炸彈",
+    "note": "50 到 500 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近發引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "j-10",
+    "src": "A"
+   },
+   {
+    "id": "j-20",
+    "note": "小直徑型",
+    "src": "A"
+   },
+   {
+    "id": "jf-17",
+    "src": "A"
+   },
+   {
+    "id": "mig-29",
+    "note": "塞爾維亞、埃及",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "載機射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "依大小分成 50、100、250、500 公斤型；雷射導引的姊妹系列叫雷霆（LT）。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

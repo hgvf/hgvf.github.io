@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "aim-120",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "aam",
  "role": "bvr",
@@ -25,39 +25,63 @@
   "GB",
   "DE"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "navy",
+   "air",
+   "marines"
+  ],
+  "TW": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "DE": [
+   "air"
+  ]
+ },
  "summary": "美國的射後不理中程飛彈，發射後自己開雷達找目標。2019 年 2 月 27 日，巴基斯坦用它擊落印度一架 MiG-21，印度軍方拿出彈體殘骸當證據。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
+   "value": 75,
+   "text": "55–75",
+   "note": "A／B 型；C-5 約 105 km、D 型約 160–180 km",
+   "src": "WDE"
   },
   "min_range_km": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
+   "value": 2,
+   "note": "AIM-120A",
+   "src": "WRU"
   },
   "speed_mach": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
+   "value": 4,
+   "src": "A"
   },
   "weight_kg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
+   "value": 157,
+   "note": "AIM-120A；C-5 起 161.5 kg",
+   "src": "WDE"
   },
   "length_m": {
    "value": 3.65,
@@ -79,25 +103,12 @@
    "value": "高爆破片",
    "src": "A"
   },
-  "fuze": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
-  },
   "guidance": {
    "value": "慣性＋資料鏈中段修正，末端主動雷達",
    "src": "A"
   },
   "off_boresight_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不以尋標器離軸角為規格"
   },
   "propulsion": {
    "value": "固體火箭",
@@ -112,12 +123,7 @@
    "src": "A"
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：AIM-120 AMRAAM",
-    "Wikipedia：2019 Jammu and Kashmir airstrikes",
-    "印度政府新聞局：2019-02-28 三軍聯合聲明"
-   ]
+   "na": "中程飛彈由載機雷達指定目標，不靠頭盔指向"
   },
   "datalink": {
    "value": "有",
@@ -213,6 +219,16 @@
    "type": "政府",
    "title": "印度政府新聞局：2019-02-28 三軍聯合聲明",
    "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1566724"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：AIM-120 AMRAAM",
+   "url": "https://ru.wikipedia.org/wiki/AIM-120_AMRAAM"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AIM-120 AMRAAM",
+   "url": "https://de.wikipedia.org/wiki/AIM-120_AMRAAM"
   }
  },
  "equip": {

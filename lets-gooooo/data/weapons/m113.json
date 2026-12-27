@@ -1,0 +1,522 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m113",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "M113 裝甲運兵車",
+  "en": "M113 armored personnel carrier"
+ },
+ "year": 1960,
+ "maker": "FMC（後聯合防衛、BAE Systems）",
+ "countries": [
+  "US",
+  "TW",
+  "KR",
+  "AU",
+  "IL",
+  "TR",
+  "EG",
+  "VN",
+  "DE",
+  "IT",
+  "UA",
+  "AR",
+  "BH",
+  "BJ",
+  "BO",
+  "BA",
+  "BR",
+  "KH",
+  "CA",
+  "CL",
+  "CO",
+  "CY",
+  "EC",
+  "GR",
+  "GT",
+  "IR",
+  "ID",
+  "JO",
+  "KW",
+  "LY",
+  "LT",
+  "MA",
+  "MK",
+  "PK",
+  "PE",
+  "PH",
+  "PL",
+  "PT",
+  "SA",
+  "SG",
+  "ES",
+  "SD",
+  "SY",
+  "TH",
+  "TN",
+  "UY",
+  "YE",
+  "NZ",
+  "AF",
+  "DK",
+  "IQ",
+  "LB",
+  "NO",
+  "CH",
+  "ET"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "IT": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AR": [
+   "army"
+  ],
+  "BH": [
+   "army"
+  ],
+  "BJ": [
+   "army"
+  ],
+  "BO": [
+   "army"
+  ],
+  "BA": [
+   "army"
+  ],
+  "BR": [
+   "army",
+   "marines"
+  ],
+  "KH": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "CO": [
+   "army"
+  ],
+  "CY": [
+   "army"
+  ],
+  "EC": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "GT": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "KW": [
+   "army"
+  ],
+  "LY": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "MA": [
+   "army"
+  ],
+  "MK": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "SG": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "SD": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "TN": [
+   "army"
+  ],
+  "UY": [
+   "army"
+  ],
+  "YE": [
+   "army"
+  ],
+  "NZ": [
+   "army"
+  ],
+  "AF": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "LB": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "CH": [
+   "army"
+  ],
+  "ET": [
+   "army"
+  ]
+ },
+ "summary": "鋁合金裝甲的履帶運兵車，輕到能空運、空投、浮渡，連同衍生型造了八萬輛以上，用遍五十多國。台灣的 CM-21 就是從它發展來的。",
+ "signature": [
+  {
+   "name": "鋁合金車體",
+   "text": "第一種量產的鋁合金車體戰鬥車輛，重量比前代輕得多。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "crew": {
+   "value": 2,
+   "text": "2；另載步兵 11",
+   "src": "A"
+  },
+  "troops": {
+   "value": 11,
+   "text": "11–15",
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "M2 12.7 mm 機槍",
+   "src": "A"
+  },
+  "secondary_guns": {
+   "value": "依改型加裝",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "Detroit Diesel 6V53T 柴油機",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "Detroit Diesel",
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 275,
+   "src": "A"
+  },
+  "armor": {
+   "value": "5083 鋁合金，28–44 mm",
+   "src": "A"
+  },
+  "fording_m": {
+   "na": "na 可浮渡，水上時速 5.8 km"
+  },
+  "built_count": {
+   "value": 80000,
+   "text": "80,000 以上（全系列）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M113 armored personnel carrier",
+    "德文維基百科：M113",
+    "西班牙文維基百科：M113",
+    "法文維基百科：M113",
+    "義大利文維基百科：M113",
+    "日文維基百科：M113装甲兵員輸送車",
+    "韓文維基百科：M113 장갑차",
+    "俄文維基百科：M113",
+    "土耳其文維基百科：M113",
+    "中文維基百科：M113裝甲運兵車"
+   ]
+  },
+  "era": {
+   "value": "可加掛反應裝甲或柵欄裝甲",
+   "src": "A"
+  },
+  "soft_kill": {
+   "value": "四管煙幕彈發射器（改良型加裝）",
+   "src": "A"
+  },
+  "obstacle": {
+   "value": "可浮渡；可加掛防地雷裝甲",
+   "src": "A"
+  },
+  "bms": {
+   "na": "na 原始設計早於數位戰場管理系統"
+  },
+  "ready_rounds": {
+   "na": "na 車頂只裝機槍或榴彈機槍，沒有主砲彈艙"
+  },
+  "stabilizer": {
+   "na": "na 機槍手動操作，沒有穩定器"
+  },
+  "fire_control": {
+   "na": "na 機槍手動瞄準，沒有射控系統"
+  },
+  "weight_t": {
+   "value": 12.3,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.863,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.686,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.5,
+   "src": "de"
+  },
+  "max_speed_kmh": {
+   "value": 67.6,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 480,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 22.36,
+   "src": "A"
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M113 armored personnel carrier",
+    "德文維基百科：M113",
+    "西班牙文維基百科：M113",
+    "法文維基百科：M113",
+    "義大利文維基百科：M113",
+    "日文維基百科：M113装甲兵員輸送車",
+    "韓文維基百科：M113 장갑차",
+    "俄文維基百科：M113",
+    "土耳其文維基百科：M113",
+    "中文維基百科：M113裝甲運兵車"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "12.3",
+   "公噸",
+   "A"
+  ],
+  [
+   "極速",
+   "67.6",
+   "km/h",
+   "A"
+  ],
+  [
+   "產量",
+   "80,000",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M113",
+   "year": 1960,
+   "note": "開始服役",
+   "src": "A"
+  },
+  {
+   "name": "M113A1",
+   "year": 1964,
+   "note": "換柴油機",
+   "src": "A"
+  },
+  {
+   "name": "M113A2",
+   "year": 1979,
+   "note": "改良冷卻與懸吊",
+   "src": "A"
+  },
+  {
+   "name": "M113A3",
+   "year": 1987,
+   "note": "275 hp 發動機",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "把步兵送到戰場邊緣再下車；也改成指揮、救護、迫砲與防空車。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1962-04",
+   "conflict": "越南戰爭",
+   "who": "南越陸軍",
+   "result": "首次投入作戰，兩個機械化連在湄公河三角洲使用",
+   "src": "A"
+  },
+  {
+   "date": "1963-01",
+   "conflict": "越南戰爭 · 北邑之戰",
+   "who": "南越陸軍",
+   "result": "裸露在外的機槍手傷亡慘重，後來加裝防盾",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M113 armored personnel carrier",
+   "url": "https://en.wikipedia.org/wiki/M113_armored_personnel_carrier"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M113",
+   "url": "https://de.wikipedia.org/wiki/M113"
+  }
+ },
+ "aliases": [
+  "m113",
+  "m113a3",
+  "apc",
+  "acav",
+  "裝甲運兵車"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "m2-browning",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "M60 7.62 mm 機槍",
+    "note": "ACAV 改裝，兩側加防盾",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M113 armored personnel carrier",
+    "德文維基百科：M113",
+    "西班牙文維基百科：M113",
+    "法文維基百科：M113",
+    "義大利文維基百科：M113",
+    "日文維基百科：M113装甲兵員輸送車",
+    "韓文維基百科：M113 장갑차",
+    "俄文維基百科：M113",
+    "土耳其文維基百科：M113",
+    "中文維基百科：M113裝甲運兵車"
+   ]
+  },
+  "engine": [
+   {
+    "name": "Detroit Diesel 6V53T 柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M113 armored personnel carrier",
+    "德文維基百科：M113",
+    "西班牙文維基百科：M113",
+    "法文維基百科：M113",
+    "義大利文維基百科：M113",
+    "日文維基百科：M113装甲兵員輸送車",
+    "韓文維基百科：M113 장갑차",
+    "俄文維基百科：M113",
+    "土耳其文維基百科：M113",
+    "中文維基百科：M113裝甲運兵車"
+   ]
+  },
+  "aps": [
+   {
+    "name": "煙幕彈發射器",
+    "note": "改良型，4 管",
+    "src": "A"
+   }
+  ]
+ },
+ "units_note": "部隊未逐一列出。"
+}

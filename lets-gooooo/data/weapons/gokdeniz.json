@@ -1,0 +1,179 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gokdeniz",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "藍海近迫武器系統（Gökdeniz）",
+  "en": "Aselsan Gökdeniz"
+ },
+ "year": 2019,
+ "maker": "阿塞爾桑（Aselsan）",
+ "countries": [
+  "TR",
+  "TM",
+  "PK",
+  "PH",
+  "UA"
+ ],
+ "branches": {
+  "TR": [
+   "navy"
+  ],
+  "TM": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ],
+  "PH": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ]
+ },
+ "summary": "土耳其把自走防空砲「科爾庫特」搬上軍艦的版本，兩門 35 mm 砲打自製的 ATOM 空爆彈，在飛彈前方炸出鎢珠彈幕。已裝在土耳其、巴基斯坦、菲律賓、烏克蘭軍艦上。",
+ "specs": {
+  "caliber_mm": {
+   "value": 35,
+   "src": "tr"
+  },
+  "range_gun": {
+   "value": 4,
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1100,
+   "text": "每管 550",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1175,
+   "text": "ATOM 1,020；高爆 1,175",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aselsan Gökdeniz",
+    "土耳其文維基百科：ASELSAN GÖKDENİZ"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aselsan Gökdeniz",
+    "土耳其文維基百科：ASELSAN GÖKDENİZ"
+   ]
+  },
+  "guidance": {
+   "value": "雷達與光電自動射控",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Aselsan Gökdeniz",
+    "土耳其文維基百科：ASELSAN GÖKDENİZ"
+   ]
+  },
+  "ammo_type": {
+   "value": "ATOM 35 mm 程式化空爆彈、高爆燃燒曳光彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,100",
+   "發/分",
+   "A"
+  ],
+  [
+   "射程",
+   "4",
+   "km",
+   "A"
+  ],
+  [
+   "口徑",
+   "35",
+   "mm",
+   "tr"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "2019 年開始生產，用來取代海天頂等進口系統。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Aselsan Gökdeniz",
+   "url": "https://en.wikipedia.org/wiki/Aselsan_Gökdeniz"
+  },
+  "tr": {
+   "type": "Wikipedia",
+   "title": "土耳其文維基百科：ASELSAN GÖKDENİZ",
+   "url": "https://tr.wikipedia.org/wiki/ASELSAN_GÖKDENİZ"
+  }
+ },
+ "aliases": [
+  "gokdeniz",
+  "gökdeniz",
+  "aselsan gokdeniz",
+  "korkut-d",
+  "35 mm atom"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "兩門厄利孔型 35 mm 砲",
+    "note": "MKEK 授權生產",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "阿塞爾桑射控雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光電感測器",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "ATOM 35 mm 空爆彈",
+    "note": "程式化引信放出鎢珠",
+    "src": "A"
+   },
+   {
+    "name": "高爆燃燒曳光彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "ada-class",
+    "note": "烏克蘭馬澤帕號",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

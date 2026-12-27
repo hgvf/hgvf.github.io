@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-29rm",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-29RM 潛射彈道飛彈（SS-N-23）",
+  "en": "R-29RM Shtil (SS-N-23 Skiff)"
+ },
+ "year": 1986,
+ "maker": "馬克耶夫設計局",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "液體燃料潛射飛彈裡「酬載對重量」效率最高的設計，三節但尺寸不大。裝在德爾塔 IV 型上，後來直接改良成現役的藍天。",
+ "specs": {
+  "range": {
+   "value": 8300,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29RM Shtil",
+    "俄文維基百科：Р-29РМ"
+   ]
+  },
+  "weight_kg": {
+   "value": 40300,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 14.8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 190,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2800,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "text": "500–550",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29RM Shtil",
+    "俄文維基百科：Р-29РМ"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29RM Shtil",
+    "俄文維基百科：Р-29РМ"
+   ]
+  },
+  "basing": {
+   "value": "潛艦，水下 55 公尺以內發射",
+   "src": "R"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29RM Shtil",
+    "俄文維基百科：Р-29РМ"
+   ]
+  },
+  "warhead_count": {
+   "value": 4,
+   "text": "4（實際生產）；設計最多 10",
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節液體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "改良型換裝新的突防裝置",
+   "src": "R"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29RM Shtil",
+    "俄文維基百科：Р-29РМ"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "8,300",
+   "km",
+   "A"
+  ],
+  [
+   "酬載",
+   "2.8",
+   "噸",
+   "A"
+  ],
+  [
+   "每艦",
+   "16",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-29RM",
+   "year": 1986,
+   "src": "A"
+  },
+  {
+   "name": "R-29RMU",
+   "year": 1988,
+   "note": "可低彈道、從北極高緯度發射",
+   "src": "A"
+  },
+  {
+   "name": "R-29RMU2 藍天",
+   "year": 2007,
+   "note": "另立條目",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "16 枚可在一次齊射中全部打完，潛艦保持 6–7 節、55 公尺以淺。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-29RM Shtil",
+   "url": "https://en.wikipedia.org/wiki/R-29RM_Shtil"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-29РМ",
+   "url": "https://ru.wikipedia.org/wiki/Р-29РМ"
+  }
+ },
+ "aliases": [
+  "ss-n-23",
+  "skiff",
+  "rsm-54",
+  "3m37",
+  "shtil"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "3D37",
+    "note": "第一節",
+    "src": "R"
+   },
+   {
+    "name": "3D38",
+    "note": "第二節",
+    "src": "R"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "四顆分導式熱核彈頭",
+    "note": "每顆 20 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-29RM Shtil",
+    "俄文維基百科：Р-29РМ"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "note": "每艘 16 管",
+    "src": "R"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用；改裝成「平靜」號衛星火箭。",
+ "units_note": "由彈道飛彈潛艦攜帶，部署情形見德爾塔級名冊。",
+ "suppliers": [
+  [
+   "量產",
+   "克拉斯諾亞爾斯克機械製造廠",
+   "A"
+  ]
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "dm2a4",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "DM2A4 海豹重型魚雷",
+  "en": "DM2A4"
+ },
+ "year": 2004,
+ "maker": "阿特拉斯電子",
+ "countries": [
+  "DE",
+  "ES",
+  "GR",
+  "TR",
+  "PK",
+  "IL",
+  "EG",
+  "AE"
+ ],
+ "branches": {
+  "DE": [
+   "navy"
+  ],
+  "ES": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ],
+  "TR": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ],
+  "IL": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "AE": [
+   "navy"
+  ]
+ },
+ "summary": "德國 212 型潛艦的主力魚雷，世界第一種用光纖線導的魚雷，頻寬遠大於銅線，潛艦等於多了一具聲納。電池可裝 2 到 4 組，依需要換取射程或體積。",
+ "signature": [
+  {
+   "name": "第一種光纖線導魚雷",
+   "text": "潛艦與魚雷之間用光纖連線，傳得比銅線又多又快，也不容易被干擾。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "50 以上",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 50,
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DM2A4",
+    "日文維基百科：DM2A4 ゼーヘヒト",
+    "德文維基百科：DM2A4 Seehecht",
+    "西班牙文維基百科：DM2A4",
+    "法文維基百科：DM2A4"
+   ]
+  },
+  "weight_kg": {
+   "value": 1530,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.6,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 260,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "塑性炸藥，威力約 460 公斤 TNT",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光纖線導，終端主動／被動聲納與尾流歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "銀鋅電池，高頻永磁電動機",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：DM2A4",
+    "日文維基百科：DM2A4 ゼーヘヒト",
+    "德文維基百科：DM2A4 Seehecht",
+    "西班牙文維基百科：DM2A4",
+    "法文維基百科：DM2A4"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50+",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "260",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "DM2A3",
+   "year": 1989,
+   "note": "13–28 公里，18–35 節",
+   "src": "ja"
+  },
+  {
+   "name": "DM2A4",
+   "year": 2004,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "由潛艦發射，全程可由潛艦透過光纖接管。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：DM2A4",
+   "url": "https://en.wikipedia.org/wiki/DM2A4"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：DM2A4 ゼーヘヒト",
+   "url": "https://ja.wikipedia.org/wiki/DM2A4_ゼーヘヒト"
+  }
+ },
+ "aliases": [
+  "dm2a4",
+  "seehecht",
+  "seahake mod 4",
+  "海鱺",
+  "dm2a4 seehecht"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "共形陣列聲納與尾流感測器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "高頻永磁電動機",
+    "note": "2 到 4 組銀鋅電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "260 kg 塑性炸藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "agosta-class",
+    "note": "巴基斯坦阿戈斯塔 90B",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "光纖線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "光纖線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納或尾流歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "外銷型稱為 SeaHake mod 4。",
+ "combat_note": "沒有實戰紀錄。"
+}

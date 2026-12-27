@@ -1,0 +1,216 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kord",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "mg",
+ "icon": "gun",
+ "name": {
+  "zh": "Kord 12.7 mm 重機槍",
+  "en": "Kord machine gun"
+ },
+ "year": 1998,
+ "maker": "狄格特亞列夫工廠",
+ "countries": [
+  "RU",
+  "NA",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "NA": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
+ "summary": "蘇聯解體後 NSV 的產線留在哈薩克，俄國就自己做了這挺接替。後座小到能裝在兩腳架上由一個人射擊，這在 12.7 mm 重機槍裡很少見。",
+ "signature": [
+  {
+   "name": "能架兩腳架射擊的重機槍",
+   "text": "後座夠小、槍身夠輕，一個人就能用兩腳架射擊 12.7 mm 彈，一般重機槍都得裝在三腳架或車上。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "12.7×108 mm",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "50 發彈鏈",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 650,
+   "text": "600–650",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 860,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 2000,
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 1070,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.98,
+   "note": "6P50-1",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 25.5,
+   "text": "25.5（槍身）；32（兩腳架型）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "src": "ru"
+  },
+  "sights": {
+   "value": "照門與準星，可裝光學與夜視瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kord machine gun",
+    "俄文維基百科：Корд (пулемёт)",
+    "德文維基百科：Kord (Maschinengewehr)",
+    "法文維基百科：Mitrailleuse Kord",
+    "義大利文維基百科：Kord (mitragliatrice)",
+    "日文維基百科：Kord重機関銃",
+    "中文維基百科：Kord重機槍"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kord machine gun",
+    "俄文維基百科：Корд (пулемёт)",
+    "德文維基百科：Kord (Maschinengewehr)",
+    "法文維基百科：Mitrailleuse Kord",
+    "義大利文維基百科：Kord (mitragliatrice)",
+    "日文維基百科：Kord重機関銃",
+    "中文維基百科：Kord重機槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "有效射程",
+   "2,000",
+   "m",
+   "A"
+  ],
+  [
+   "射速",
+   "650",
+   "發/分",
+   "A"
+  ],
+  [
+   "槍身",
+   "25.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "俄軍步兵的重火力，也裝在 T-90 與 T-14 等車頂上。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2008-08",
+   "conflict": "俄喬戰爭",
+   "who": "俄羅斯",
+   "result": "俄軍使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Kord machine gun",
+   "url": "https://en.wikipedia.org/wiki/Kord_machine_gun"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Корд (пулемёт)",
+   "url": "https://ru.wikipedia.org/wiki/Корд_(пулемёт)"
+  }
+ },
+ "aliases": [
+  "科爾德",
+  "корд",
+  "6p50",
+  "kord重機槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "12.7×108 mm 重機槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "照門與準星",
+    "src": "A"
+   },
+   {
+    "name": "光學與夜視瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "兩腳架",
+    "note": "6P50-1",
+    "src": "A"
+   },
+   {
+    "name": "三腳架",
+    "note": "6P50-2、6P50-3",
+    "src": "A"
+   },
+   {
+    "name": "戰車頂槍架",
+    "note": "6P49",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Kord machine gun",
+    "俄文維基百科：Корд (пулемёт)",
+    "德文維基百科：Kord (Maschinengewehr)",
+    "法文維基百科：Mitrailleuse Kord",
+    "義大利文維基百科：Kord (mitragliatrice)",
+    "日文維基百科：Kord重機関銃",
+    "中文維基百科：Kord重機槍"
+   ]
+  }
+ },
+ "variants_note": "6P50-1 是兩腳架型，6P50-2 與 6P50-3 是三腳架型，6P49 裝在戰車上。"
+}

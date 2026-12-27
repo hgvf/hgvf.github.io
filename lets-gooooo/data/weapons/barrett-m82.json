@@ -1,0 +1,407 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "barrett-m82",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "sniper",
+ "icon": "gun",
+ "name": {
+  "zh": "巴雷特 M82／M107 反器材步槍",
+  "en": "Barrett M82"
+ },
+ "year": 1989,
+ "maker": "巴雷特槍械公司",
+ "countries": [
+  "US",
+  "AU",
+  "AT",
+  "BH",
+  "BE",
+  "BT",
+  "BW",
+  "BR",
+  "CA",
+  "CL",
+  "CO",
+  "HR",
+  "CZ",
+  "DK",
+  "EG",
+  "SV",
+  "FI",
+  "FR",
+  "GE",
+  "DE",
+  "GR",
+  "IN",
+  "ID",
+  "IL",
+  "IT",
+  "JO",
+  "KW",
+  "XK",
+  "LT",
+  "MY",
+  "MX",
+  "MD",
+  "NL",
+  "NZ",
+  "NO",
+  "OM",
+  "PK",
+  "PH",
+  "PT",
+  "QA",
+  "RO",
+  "SA",
+  "RS",
+  "SG",
+  "SK",
+  "SI",
+  "ES",
+  "SE",
+  "KR",
+  "TR",
+  "TH",
+  "UA",
+  "AE",
+  "GB"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "AT": [
+   "army"
+  ],
+  "BH": [
+   "army"
+  ],
+  "BE": [
+   "army"
+  ],
+  "BT": [
+   "army"
+  ],
+  "BW": [
+   "army"
+  ],
+  "BR": [
+   "army"
+  ],
+  "CA": [
+   "army"
+  ],
+  "CL": [
+   "army"
+  ],
+  "CO": [
+   "army"
+  ],
+  "HR": [
+   "army"
+  ],
+  "CZ": [
+   "army"
+  ],
+  "DK": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SV": [
+   "army"
+  ],
+  "FI": [
+   "army"
+  ],
+  "FR": [
+   "army"
+  ],
+  "GE": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "IT": [
+   "army"
+  ],
+  "JO": [
+   "army"
+  ],
+  "KW": [
+   "army"
+  ],
+  "XK": [
+   "army"
+  ],
+  "LT": [
+   "army"
+  ],
+  "MY": [
+   "army"
+  ],
+  "MX": [
+   "army"
+  ],
+  "MD": [
+   "army"
+  ],
+  "NL": [
+   "army"
+  ],
+  "NZ": [
+   "army"
+  ],
+  "NO": [
+   "army"
+  ],
+  "OM": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "PH": [
+   "army"
+  ],
+  "PT": [
+   "army"
+  ],
+  "QA": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "RS": [
+   "army"
+  ],
+  "SG": [
+   "army"
+  ],
+  "SK": [
+   "army"
+  ],
+  "SI": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "TH": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ],
+  "GB": [
+   "army"
+  ]
+ },
+ "summary": "用 .50 重機槍彈的半自動步槍，一個人就能在一公里半以外打壞雷達、卡車和停著的飛機。槍管會後退，加上大型制退器，後座壓到肩膀受得了。",
+ "signature": [
+  {
+   "name": "槍管後座的半自動反器材步槍",
+   "text": "射擊時整根槍管往後退再開鎖，加上箭頭形制退器，把 .50 重機槍彈的後座降到一個人可以連續射擊。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "cartridge": {
+   "value": "12.7×99 mm NATO（.50 BMG）",
+   "src": "A"
+  },
+  "action": {
+   "value": "槍管後座式，轉栓閉鎖，半自動",
+   "src": "A"
+  },
+  "feed": {
+   "value": "5 或 10 發彈匣",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barrett M82",
+    "日文維基百科：バレットM82",
+    "德文維基百科：Barrett M82",
+    "法文維基百科：Barrett M82",
+    "義大利文維基百科：Barrett M82",
+    "韓文維基百科：배럿 M82",
+    "俄文維基百科：Barrett M82",
+    "中文維基百科：巴雷特M82狙擊步槍"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": 853,
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 1800,
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 737,
+   "text": "508–737（20–29 吋）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.448,
+   "text": "1.22–1.45（48–57 吋）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 14,
+   "text": "13.5–14.8",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "照門與準星，滑軌可裝狙擊鏡",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 100000,
+   "text": "100,000 以上",
+   "src": "ja"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barrett M82",
+    "日文維基百科：バレットM82",
+    "德文維基百科：Barrett M82",
+    "法文維基百科：Barrett M82",
+    "義大利文維基百科：Barrett M82",
+    "韓文維基百科：배럿 M82",
+    "俄文維基百科：Barrett M82",
+    "中文維基百科：巴雷特M82狙擊步槍"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "有效射程",
+   "1,800",
+   "m",
+   "A"
+  ],
+  [
+   "口徑",
+   "12.7",
+   "mm",
+   "A"
+  ],
+  [
+   "重量",
+   "14",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "打擊雷達、車輛、停放的飛機與掩體後的人員，也用來引爆未爆彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "美國",
+   "result": "陸戰隊先買了約 125 支，用在沙漠之盾與沙漠風暴行動",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Barrett M82",
+   "url": "https://en.wikipedia.org/wiki/Barrett_M82"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：バレットM82",
+   "url": "https://ja.wikipedia.org/wiki/バレットM82"
+  }
+ },
+ "aliases": [
+  "m107",
+  "barrett",
+  "巴雷特",
+  "light fifty",
+  "m82a1",
+  "巴雷特m82",
+  "反器材步槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "12.7×99 mm 重機槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "滑軌狙擊鏡",
+    "src": "A"
+   },
+   {
+    "name": "照門與準星",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "折疊兩腳架",
+    "src": "A"
+   }
+  ],
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "M82A1 是主力型，M82A2 是無托肩扛型（停產），M107 是美國陸軍的制式編號，M107A1 減重並可裝抑制器。"
+}

@@ -1,0 +1,184 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ak-12",
+ "status": "verified",
+ "revision": "2026-12-26T23:58:00Z",
+ "kind": "munition",
+ "category": "infantry",
+ "role": "rifle",
+ "icon": "gun",
+ "name": {
+  "zh": "AK-12 突擊步槍",
+  "en": "AK-12"
+ },
+ "year": 2018,
+ "maker": "卡拉什尼科夫集團",
+ "countries": [
+  "RU",
+  "AM",
+  "BY",
+  "KP"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ],
+  "KP": [
+   "army"
+  ]
+ },
+ "summary": "俄軍「戰士」單兵系統選用的新一代卡拉什尼科夫步槍，保留原來的可靠機構，加上皮卡汀尼滑軌和可調槍托。",
+ "specs": {
+  "cartridge": {
+   "value": "5.45×39 mm",
+   "src": "A"
+  },
+  "action": {
+   "value": "導氣式，長行程活塞，轉栓閉鎖",
+   "src": "A"
+  },
+  "feed": {
+   "value": "30 發彈匣，也能用 RPK 系列彈鼓",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 700,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 880,
+   "text": "880–900",
+   "src": "A"
+  },
+  "eff_range_m": {
+   "value": 440,
+   "note": "直射距離",
+   "src": "A"
+  },
+  "barrel_mm": {
+   "value": 415,
+   "src": "fr"
+  },
+  "length_m": {
+   "value": 0.922,
+   "note": "槍托折起 0.688",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 3.7,
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "sights": {
+   "value": "照門與準星，滑軌可裝光學瞄具",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 150000,
+   "text": "150,000 以上",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AK-12",
+    "法文維基百科：AK-12",
+    "德文維基百科：AK-12",
+    "義大利文維基百科：AK-12",
+    "日文維基百科：AK-12",
+    "俄文維基百科：АК-12",
+    "中文維基百科：AK-12突击步枪"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "產量",
+   "15 萬以上",
+   "支",
+   "A"
+  ],
+  [
+   "射速",
+   "700",
+   "發/分",
+   "A"
+  ],
+  [
+   "重量",
+   "3.7",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "俄軍步兵與空降部隊逐步用它替換 AK-74M。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "俄軍前線部隊大量使用，2023 年再依戰場意見推出改良型",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AK-12",
+   "url": "https://en.wikipedia.org/wiki/AK-12"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AK-12",
+   "url": "https://fr.wikipedia.org/wiki/AK-12"
+  }
+ },
+ "aliases": [
+  "ak12",
+  "ак-12",
+  "ak-12突擊步槍"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "5.45×39 mm 步槍彈",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "照門與準星",
+    "src": "A"
+   },
+   {
+    "name": "皮卡汀尼滑軌光學瞄具",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "none": "none 步槍，手持使用",
+   "src": "A"
+  },
+  "platform": {
+   "none": "none 手持武器",
+   "src": "A"
+  }
+ },
+ "variants_note": "AK-15 用 7.62×39 mm、AK-19 用 5.56 mm、AK-308 用 7.62×51 mm；AK-12K 與 AK-12SK 是短槍管型。"
+}

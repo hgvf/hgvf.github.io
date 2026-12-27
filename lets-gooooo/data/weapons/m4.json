@@ -1,0 +1,240 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m4",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "slbm",
+ "icon": "missile",
+ "name": {
+  "zh": "M4 潛射彈道飛彈",
+  "en": "M4"
+ },
+ "year": 1985,
+ "maker": "Aérospatiale",
+ "countries": [
+  "FR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
+ "summary": "法國第一種能帶分導彈頭的飛彈，一枚帶 6 顆 15 萬噸彈頭。1985 年起裝上可畏級（首艦除外），後來發展成 M45。",
+ "specs": {
+  "range": {
+   "value": 5000,
+   "text": "4,000–5,000",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 36000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 193,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "src": "ru"
+  },
+  "basing": {
+   "value": "彈道飛彈潛艦，水下發射",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "有，突防輔助裝置",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "5,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "6",
+   "顆",
+   "A"
+  ],
+  [
+   "威力",
+   "15",
+   "萬噸／顆",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "M4-A",
+   "year": 1985,
+   "note": "TN 70 彈頭，射程 4,000 公里，用到 2001 年",
+   "src": "fr"
+  },
+  {
+   "name": "M4-B",
+   "year": 1987,
+   "note": "TN 71 彈頭，射程 5,000 公里，用到 2005 年",
+   "src": "fr"
+  },
+  {
+   "name": "M45",
+   "year": 1996,
+   "note": "後繼型，換 TN 75 彈頭",
+   "src": "fr"
+  }
+ ],
+ "usage": [
+  {
+   "text": "6 顆彈頭可散落在長 150 公里、寬 120 公里的範圍內，並帶突防裝置干擾攔截。",
+   "src": "fr"
+  },
+  {
+   "text": "1986 年 3 月的一次試射飛了 6,000 公里，外界傳說那就是 M45 的第一次測試。",
+   "src": "W"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M4 (missile)",
+   "url": "https://en.wikipedia.org/wiki/M4_(missile)"
+  },
+  "W": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M45 (missile)",
+   "url": "https://en.wikipedia.org/wiki/M45_(missile)"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：M4 (ракета)",
+   "url": "https://ru.wikipedia.org/wiki/M4_(ракета)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Missile M4",
+   "url": "https://fr.wikipedia.org/wiki/Missile_M4"
+  }
+ },
+ "aliases": [
+  "m-4",
+  "msbs",
+  "tn-71"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "TN 70 熱核彈頭",
+    "note": "M4-A，15 萬噸 ×6",
+    "src": "fr"
+   },
+   {
+    "name": "TN 71 熱核彈頭",
+    "note": "M4-B，15 萬噸 ×6",
+    "src": "fr"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "潛艦垂直發射筒",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M4 (missile)",
+    "Wikipedia：M45 (missile)",
+    "俄文維基百科：M4 (ракета)",
+    "法文維基百科：Missile M4"
+   ]
+  }
+ },
+ "combat_note": "沒有實戰使用。",
+ "units_note": "由可畏級攜帶，每艘 16 枚；艦艇見可畏級名冊。"
+}

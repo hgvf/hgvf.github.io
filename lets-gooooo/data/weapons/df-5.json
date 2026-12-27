@@ -1,0 +1,275 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "df-5",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "東風五型洲際彈道飛彈",
+  "en": "DF-5 (CSS-4)"
+ },
+ "year": 1981,
+ "maker": "首都航太機械公司（211 廠）",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "rocket"
+  ]
+ },
+ "summary": "中國最大的發射井飛彈，也是第一種能打到美國全境的中國飛彈。新的東風-5C 在 2025 年閱兵亮相，據估最多帶 10 顆彈頭。發射前要花半小時以上加注。",
+ "specs": {
+  "range": {
+   "value": 13000,
+   "text": "13,000 以上；DF-5C 約 20,000",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 22,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 183000,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 32.6,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 335,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 8000,
+   "text": "7,000–10,200",
+   "note": "投擲重量",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 800,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dongfeng 5",
+    "Wikipedia：People's Liberation Army Rocket Force",
+    "德文維基百科：Dongfeng 5"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dongfeng 5",
+    "Wikipedia：People's Liberation Army Rocket Force",
+    "德文維基百科：Dongfeng 5"
+   ]
+  },
+  "basing": {
+   "value": "發射井，旁邊另挖大量假井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 60,
+   "text": "30–60（加注燃料）",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "text": "1（A 型）；B、C 型為多彈頭，最多 10",
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料（偏二甲肼／四氧化二氮）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dongfeng 5",
+    "Wikipedia：People's Liberation Army Rocket Force",
+    "德文維基百科：Dongfeng 5"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dongfeng 5",
+    "Wikipedia：People's Liberation Army Rocket Force",
+    "德文維基百科：Dongfeng 5"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13,000",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "1–10",
+   "顆",
+   "A"
+  ],
+  [
+   "CEP",
+   "800",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "DF-5",
+   "year": 1981,
+   "src": "A"
+  },
+  {
+   "name": "DF-5A",
+   "year": 1986,
+   "note": "射程 15,000 km 以上，1986 年開始研發",
+   "src": "A"
+  },
+  {
+   "name": "DF-5B",
+   "year": 2015,
+   "note": "分導式多彈頭",
+   "src": "A"
+  },
+  {
+   "name": "DF-5C",
+   "year": 2025,
+   "note": "閱兵首次公開",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "藏在山區發射井，發射前加注；另挖淺坑假井，讓對手分不出真假。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Dongfeng 5",
+   "url": "https://en.wikipedia.org/wiki/Dongfeng_5"
+  },
+  "P": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：People's Liberation Army Rocket Force",
+   "url": "https://en.wikipedia.org/wiki/People%27s_Liberation_Army_Rocket_Force"
+  }
+ },
+ "aliases": [
+  "css-4",
+  "東風5",
+  "东风-5",
+  "df-5a",
+  "df-5b",
+  "df-5c",
+  "dong feng 5"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節液體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "400–500 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "分導式多彈頭",
+    "note": "DF-5B／C",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Dongfeng 5",
+    "Wikipedia：People's Liberation Army Rocket Force",
+    "德文維基百科：Dongfeng 5"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "解放軍火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用；長征二號系列火箭由它衍生。",
+ "units": [
+  {
+   "name": "631 Brigade",
+   "zh": "火箭軍 631 旅",
+   "country": "CN",
+   "branch": "解放軍火箭軍",
+   "qty": 6,
+   "status": "active",
+   "note": "DF-5B，另增建 6 座井",
+   "src": "P"
+  },
+  {
+   "name": "633 Brigade",
+   "zh": "火箭軍 633 旅",
+   "country": "CN",
+   "branch": "解放軍火箭軍",
+   "base": "湖南會同",
+   "qty": 6,
+   "status": "active",
+   "note": "DF-5A",
+   "src": "P"
+  },
+  {
+   "name": "634 Brigade",
+   "zh": "火箭軍 634 旅",
+   "country": "CN",
+   "branch": "解放軍火箭軍",
+   "base": "湖南岳陽",
+   "qty": 12,
+   "status": "planned",
+   "note": "12 座井 2025 年仍在施工，機型未確定",
+   "src": "P"
+  },
+  {
+   "name": "661 Brigade",
+   "zh": "火箭軍 661 旅",
+   "country": "CN",
+   "branch": "解放軍火箭軍",
+   "base": "河南盧氏",
+   "qty": 6,
+   "status": "active",
+   "note": "DF-5B",
+   "src": "P"
+  }
+ ],
+ "units_asof": "2026-12"
+}

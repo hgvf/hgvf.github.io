@@ -1,0 +1,167 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rb-04",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "ssm",
+ "role": "subsonic",
+ "icon": "missile",
+ "name": {
+  "zh": "Rb 04",
+  "en": "RB 04"
+ },
+ "year": 1962,
+ "maker": "紳寶",
+ "countries": [
+  "SE"
+ ],
+ "branches": {
+  "SE": [
+   "air"
+  ]
+ },
+ "summary": "瑞典早期的掠海反艦飛彈，1962 年就有主動雷達、射後不理，比多數西方同類早十年以上。用在長矛式與雷式攻擊機上，後繼就是 RBS 15。",
+ "specs": {
+  "warhead_kg": {
+   "value": 300,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RB 04",
+    "俄文維基百科：Robot 04"
+   ]
+  },
+  "weight_kg": {
+   "value": 600,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 4.45,
+   "src": "ru"
+  },
+  "diameter_cm": {
+   "value": 50,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 2.04,
+   "src": "A"
+  },
+  "range": {
+   "value": 32,
+   "src": "A"
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RB 04",
+    "俄文維基百科：Robot 04"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RB 04",
+    "俄文維基百科：Robot 04"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RB 04",
+    "俄文維基百科：Robot 04"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "32",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "300",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "攻擊機編隊低空齊射，飛彈會自動分散到艦隊裡不同的船。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RB 04",
+   "url": "https://en.wikipedia.org/wiki/RB_04"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Robot 04",
+   "url": "https://ru.wikipedia.org/wiki/Robot_04"
+  }
+ },
+ "aliases": [
+  "robot 304",
+  "rb04e",
+  "rb 04c"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "note": "可追干擾源",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆預製破片彈頭",
+    "note": "300 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發或近炸引信",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "薩博 32 長矛式",
+    "src": "A"
+   },
+   {
+    "name": "薩博 37 雷式",
+    "note": "AJ 37",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RB 04",
+    "俄文維基百科：Robot 04"
+   ]
+  }
+ },
+ "variants_note": "Rb 04C、04D、04E 依序改良發動機與尋標頭。",
+ "combat_note": "從未實戰；1981 年蘇聯潛艦擱淺卡爾斯克魯納事件時曾待命。"
+}

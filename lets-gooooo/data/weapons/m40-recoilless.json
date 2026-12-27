@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "m40-recoilless",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "artillery",
  "role": "towed",
@@ -23,6 +23,32 @@
   "TR",
   "IL"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ]
+ },
  "summary": "名字寫 106 mm、口徑其實是 105 mm 的反戰車無後座力砲，可架在地上或吉普車上。朗維營地只有兩門，卻擋下了衝在最前面的 PT-76。",
  "specs": {
   "caliber_mm": {
@@ -31,12 +57,9 @@
    "src": "A"
   },
   "barrel_calibers": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M40 recoilless rifle",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": 26,
+   "note": "砲管 2.73 m 換算",
+   "src": "WDE"
   },
   "base_range_km": {
    "value": 1.35,
@@ -56,7 +79,10 @@
    "searched": [
     "Wikipedia：M40 recoilless rifle",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：106-мм безоткатное орудие М40",
+    "Wikipedia（德文）：M40 (rückstoßfreies Geschütz)",
+    "Wikipedia（法文）：Canon sans recul M40"
    ]
   },
   "muzzle_velocity_ms": {
@@ -69,44 +95,29 @@
    "src": "A"
   },
   "elevation_deg": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M40 recoilless rifle",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "−17° 至 +65°（砲架兩腳之間）",
+   "src": "A"
   },
   "loader": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M40 recoilless rifle",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": "人工裝填",
+   "src": "WRU"
   },
   "ready_rounds": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M40 recoilless rifle",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "人工逐發裝填，砲上沒有備彈"
   },
   "emplace_min": {
    "value": null,
    "searched": [
     "Wikipedia：M40 recoilless rifle",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：106-мм безоткатное орудие М40",
+    "Wikipedia（德文）：M40 (rückstoßfreies Geschütz)",
+    "Wikipedia（法文）：Canon sans recul M40"
    ]
   },
   "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M40 recoilless rifle",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "na": "人工瞄準操作"
   },
   "mobility": {
    "value": "三腳架，或裝在輕型車輛上",
@@ -122,19 +133,18 @@
    "src": "A"
   },
   "crew": {
-   "value": null,
-   "searched": [
-    "Wikipedia：M40 recoilless rifle",
-    "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
-   ]
+   "value": 3,
+   "src": "WRU"
   },
   "built_count": {
    "value": null,
    "searched": [
     "Wikipedia：M40 recoilless rifle",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：106-мм безоткатное орудие М40",
+    "Wikipedia（德文）：M40 (rückstoßfreies Geschütz)",
+    "Wikipedia（法文）：Canon sans recul M40"
    ]
   },
   "unit_cost": {
@@ -142,7 +152,10 @@
    "searched": [
     "Wikipedia：M40 recoilless rifle",
     "Wikipedia：Battle of Lang Vei",
-    "ARSOF History：Lang Vei"
+    "ARSOF History：Lang Vei",
+    "Wikipedia（俄文）：106-мм безоткатное орудие М40",
+    "Wikipedia（德文）：M40 (rückstoßfreies Geschütz)",
+    "Wikipedia（法文）：Canon sans recul M40"
    ]
   }
  },
@@ -261,6 +274,16 @@
    "type": "史料",
    "title": "ARSOF History：Lang Vei",
    "url": "https://arsof-history.org/articles/19_aug_lang_vei_page_1.html"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：106-мм безоткатное орудие М40",
+   "url": "https://ru.wikipedia.org/wiki/106-мм_безоткатное_орудие_М40"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M40 (rückstoßfreies Geschütz)",
+   "url": "https://de.wikipedia.org/wiki/M40_(rückstoßfreies_Geschütz)"
   }
  },
  "equip": {

@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "rpg-7",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "infantry",
  "role": "rocket",
@@ -24,6 +24,35 @@
   "PK",
   "UA"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "CN": [
+   "army"
+  ],
+  "VN": [
+   "army"
+  ],
+  "SY": [
+   "army"
+  ],
+  "IR": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "全世界最普遍的肩射反裝甲武器，便宜、耐用、訓練一天就會用。已生產九百萬具以上。",
  "specs": {
   "cartridge": {
@@ -39,11 +68,9 @@
    "src": "A"
   },
   "rate_of_fire": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RPG-7",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": 4,
+   "text": "4–6",
+   "src": "WFR"
   },
   "muzzle_velocity_ms": {
    "value": 115,
@@ -59,7 +86,8 @@
    "value": null,
    "searched": [
     "Wikipedia：RPG-7",
-    "Wikipedia：Valley of Tears"
+    "Wikipedia：Valley of Tears",
+    "Wikipedia（俄文）：РПГ-7"
    ]
   },
   "length_m": {
@@ -89,11 +117,10 @@
    "src": "A"
   },
   "penetration_mm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：RPG-7",
-    "Wikipedia：Valley of Tears"
-   ]
+   "value": 300,
+   "text": "300–600",
+   "note": "依彈種；均質鋼甲",
+   "src": "A"
   },
   "warhead_type": {
    "value": "高爆反裝甲、縱列、溫壓、殺傷",
@@ -167,6 +194,11 @@
    "type": "維基",
    "title": "Wikipedia：Valley of Tears",
    "url": "https://en.wikipedia.org/wiki/Valley_of_Tears"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：RPG-7",
+   "url": "https://fr.wikipedia.org/wiki/RPG-7"
   }
  },
  "variants_note": "年份未查到的型號：RPG-7V2（現行生產型）、RPG-7D3（傘兵用可拆型）、69 式（中國）（中國仿製型）。",

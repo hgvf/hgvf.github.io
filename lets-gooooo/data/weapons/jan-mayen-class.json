@@ -1,0 +1,281 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "jan-mayen-class",
+ "status": "verified",
+ "revision": "2026-12-26T20:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "揚馬延級巡邏艦",
+  "en": "Jan Mayen-class patrol vessel"
+ },
+ "year": 2023,
+ "maker": "瓦德造船（朗斯坦）",
+ "countries": [
+  "NO"
+ ],
+ "branches": {
+  "NO": [
+   "coast"
+  ]
+ },
+ "summary": "挪威海岸防衛隊的新型破冰巡邏艦，標準排水量 9,800 噸，比前一代大得多，接替諾爾角級。",
+ "specs": {
+  "displacement_std_t": {
+   "value": 9800,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 136.4,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 22,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 6.2,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 23,
+   "src": "A"
+  },
+  "crew": {
+   "value": 100,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "MTU 20V 8000 M91L 柴油機 ×2",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 3,
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "power_shp": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "23",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在挪威專屬經濟區與北極海域巡邏、護漁與搜救。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Jan Mayen-class patrol vessel",
+   "url": "https://en.wikipedia.org/wiki/Jan_Mayen-class_patrol_vessel"
+  }
+ },
+ "aliases": [
+  "Jan Mayen",
+  "W310",
+  "Bjørnøya",
+  "Hopen"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "MTU 20V 8000 M91L 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "TRS-3D/32 三維雷達",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "9LV 戰鬥系統",
+    "src": "A"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "SS1221 聲納",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "CEROS 200 射控雷達",
+    "src": "A"
+   },
+   {
+    "name": "EOS 500 光電指揮儀",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "id": "bofors57",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "ciws": [
+   {
+    "name": "機槍",
+    "src": "A"
+   }
+  ],
+  "aircraft": [
+   {
+    "name": "SH-60／MH-60 海鷹直升機",
+    "note": "×1",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "條目列出的武裝裡沒有飛彈發射器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "條目列出的武裝裡沒有防空飛彈",
+   "src": "A"
+  },
+  "strike": {
+   "none": "條目列出的武裝裡沒有反艦或對地飛彈",
+   "src": "A"
+  },
+  "asw": {
+   "none": "條目列出的武裝裡沒有反潛武器",
+   "src": "A"
+  },
+  "radar_sfc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  },
+  "decoy": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Jan Mayen-class patrol vessel",
+    "德文維基百科：Jan-Mayen-Klasse"
+   ]
+  }
+ },
+ "ships": [
+  {
+   "name": "Jan Mayen",
+   "pennant": "W310",
+   "country": "NO",
+   "laid_down": "2020-04",
+   "launched": "2021-08",
+   "commissioned": "2023",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Bjørnøya",
+   "pennant": "W311",
+   "country": "NO",
+   "laid_down": "2020-04",
+   "commissioned": "2023-11",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Hopen",
+   "pennant": "W312",
+   "country": "NO",
+   "commissioned": "2024-09",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

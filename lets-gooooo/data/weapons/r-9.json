@@ -1,0 +1,269 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "r-9",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "R-9 洲際彈道飛彈（SS-8）",
+  "en": "R-9 Desna (SS-8 Sasin)"
+ },
+ "year": 1964,
+ "maker": "OKB-1（科羅廖夫設計局）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ]
+ },
+ "summary": "蘇聯最後一種使用液態氧的洲際飛彈。把 R-7 需要數小時的發射準備縮短到 20 分鐘，也有發射井型，但很快被燃料可以長期儲存的飛彈取代，只部署約 30 枚，1976 年全部除役。",
+ "specs": {
+  "range": {
+   "value": 16000,
+   "text": "12,500–16,000（依彈頭）",
+   "src": "ru"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-9 Desna",
+    "俄文維基百科：Р-9А"
+   ]
+  },
+  "weight_kg": {
+   "value": 80400,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 24.19,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 268,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2200,
+   "text": "1,700–2,200",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 2000,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-9 Desna",
+    "俄文維基百科：Р-9А"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-9 Desna",
+    "俄文維基百科：Р-9А"
+   ]
+  },
+  "basing": {
+   "value": "地面發射場與發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 20,
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "2 節液體燃料（煤油／液態氧）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：R-9 Desna",
+    "俄文維基百科：Р-9А"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "16,000",
+   "km",
+   "ru"
+  ],
+  [
+   "發射準備",
+   "20",
+   "分鐘",
+   "A"
+  ],
+  [
+   "彈頭",
+   "5",
+   "百萬噸",
+   "ru"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "R-9",
+   "year": 1964,
+   "note": "地面發射場與發射井兩種",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "發射井一組三座，未加注的飛彈可以待命一年，接到命令後 20 分鐘內發射。",
+   "src": "A"
+  },
+  {
+   "text": "自動化的地面發射場同樣 20 分鐘可射，兩個半小時後能再射一枚。",
+   "src": "A"
+  },
+  {
+   "text": "用過冷液態氧才能把加注縮短到 20 分鐘；它的第二節後來改成閃電號、聯合號運載火箭的第三節。",
+   "src": "ru"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：R-9 Desna",
+   "url": "https://en.wikipedia.org/wiki/R-9_Desna"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Р-9А",
+   "url": "https://ru.wikipedia.org/wiki/Р-9А"
+  }
+ },
+ "aliases": [
+  "ss-8",
+  "sasin",
+  "desna",
+  "傑斯納",
+  "8k75"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "note": "引爆前最後 10 秒用無線電高度計修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "第一節 RD-111",
+    "src": "A"
+   },
+   {
+    "name": "第二節 RD-0106",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "熱核彈頭",
+    "note": "165 萬、230 萬或 500 萬噸",
+    "src": "ru"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "無線電高度計",
+    "note": "引爆前最後 10 秒啟用",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "地下發射井",
+    "note": "三座一組，加注前可待命一年",
+    "src": "A"
+   },
+   {
+    "name": "「山谷」自動化地面發射場",
+    "note": "兩個半小時後可再射",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯戰略火箭軍",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。1963 年 10 月 24 日，拜科努爾的發射井因氧氣外洩起火，7 人罹難。",
+ "units": [
+  {
+   "name": "28th Guards Rocket Division",
+   "zh": "第 28 近衛火箭師",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "科澤爾斯克",
+   "qty": 15,
+   "status": "retired",
+   "note": "地面與發射井共 15 座，1964–1976 年",
+   "src": "ru"
+  },
+  {
+   "name": "329th and 63rd Missile Regiments",
+   "zh": "第 329、63 飛彈團",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "普列謝茨克",
+   "qty": 4,
+   "status": "retired",
+   "note": "1964 年 12 月 15 日起值班",
+   "src": "ru"
+  },
+  {
+   "name": "93rd Rocket Brigade",
+   "zh": "第 93 火箭旅",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "秋明",
+   "status": "retired",
+   "note": "1976 年解編",
+   "src": "ru"
+  },
+  {
+   "name": "290th Independent Missile Regiment",
+   "zh": "第 290 獨立飛彈團",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "鄂木斯克",
+   "status": "retired",
+   "note": "1976 年解編",
+   "src": "ru"
+  }
+ ],
+ "units_asof": "2026-12",
+ "suppliers": [
+  [
+   "第一節發動機",
+   "OKB-456（格盧什科設計局）",
+   "A"
+  ],
+  [
+   "第二節發動機",
+   "OKB-154（科斯別格設計局）",
+   "A"
+  ]
+ ]
+}

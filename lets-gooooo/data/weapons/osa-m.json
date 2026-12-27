@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "osa-m",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -22,31 +22,47 @@
   "LY",
   "GR"
  ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "UA": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "LY": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ]
+ },
  "summary": "蘇聯艦艇的短程防空飛彈，平時發射架縮在甲板下，要用才升起來。",
  "specs": {
   "range": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K33 Osa",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 12,
+   "src": "WFR"
   },
   "min_range_km": {
    "value": null,
    "searched": [
     "Wikipedia：9K33 Osa",
     "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：Оса (зенитный ракетный комплекс)"
    ]
   },
   "ceiling_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K33 Osa",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 5000,
+   "src": "WFR"
   },
   "speed_mach": {
    "value": 2.4,
@@ -63,12 +79,8 @@
    "src": "A"
   },
   "diameter_cm": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K33 Osa",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
+   "value": 20.96,
+   "src": "WFR"
   },
   "warhead_kg": {
    "value": 19,
@@ -91,14 +103,6 @@
    "value": "ZIF-122 可收放雙臂發射架",
    "src": "A"
   },
-  "fire_control_radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K33 Osa",
-    "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
-   ]
-  },
   "reaction_time_s": {
    "value": 26,
    "src": "A",
@@ -109,7 +113,8 @@
    "searched": [
     "Wikipedia：9K33 Osa",
     "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：Оса (зенитный ракетный комплекс)"
    ]
   },
   "combat_system": {
@@ -117,7 +122,8 @@
    "searched": [
     "Wikipedia：9K33 Osa",
     "Wikipedia：Slava-class cruiser",
-    "Wikipedia：Sinking of the Moskva"
+    "Wikipedia：Sinking of the Moskva",
+    "Wikipedia（俄文）：Оса (зенитный ракетный комплекс)"
    ]
   }
  },
@@ -184,6 +190,11 @@
    "type": "維基",
    "title": "Wikipedia：Sinking of the Moskva",
    "url": "https://en.wikipedia.org/wiki/Sinking_of_the_Moskva"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：9K33 Osa",
+   "url": "https://fr.wikipedia.org/wiki/9K33_Osa"
   }
  },
  "equip": {

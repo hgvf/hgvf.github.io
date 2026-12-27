@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "absalon",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "ship",
  "role": "frigate",
@@ -16,7 +16,19 @@
  "countries": [
   "DK"
  ],
+ "branches": {
+  "DK": [
+   "navy"
+  ]
+ },
  "summary": "丹麥的多用途艦，有可載車輛與人員的彈性甲板；原屬支援艦，後改列巡防艦。",
+ "signature": [
+  {
+   "name": "彈性甲板",
+   "text": "軍艦中段有一層 915 平方公尺的車庫甲板，可載戰車、醫院或指揮所。",
+   "src": "AS"
+  }
+ ],
  "specs": {
   "displacement_std_t": {
    "value": 4500,
@@ -49,11 +61,8 @@
    "text": "15 節"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Absalon-class frigate",
-    "中文維基百科：阿布薩隆級巡防艦"
-   ]
+   "value": 28,
+   "src": "WRU"
   },
   "crew": {
    "value": 100,
@@ -173,6 +182,11 @@
    "type": "維基",
    "title": "Wikipedia：Absalon-class frigate",
    "url": "https://en.wikipedia.org/wiki/Absalon-class_frigate"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Корабли управления и поддержки типа «Абсалон»",
+   "url": "https://ru.wikipedia.org/wiki/Корабли_управления_и_поддержки_типа_«Абсалон»"
   }
  },
  "ships": [
@@ -309,7 +323,7 @@
   ],
   "ciws": [
    {
-    "name": "千禧 35 mm 近迫砲",
+    "id": "millennium",
     "note": "×2",
     "src": "AC"
    },
@@ -326,7 +340,7 @@
     "src": "AC"
    },
    {
-    "name": "MU90 輕型魚雷",
+    "id": "mu90",
     "src": "AC"
    }
   ],

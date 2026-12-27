@@ -1,0 +1,248 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "derby",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "bvr",
+ "icon": "missile",
+ "name": {
+  "zh": "德比",
+  "en": "Derby"
+ },
+ "year": null,
+ "maker": "拉斐爾",
+ "countries": [
+  "IL",
+  "IN",
+  "SG",
+  "BR",
+  "CL",
+  "CO"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ],
+  "IN": [
+   "air",
+   "ad"
+  ],
+  "SG": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "CL": [
+   "air"
+  ],
+  "CO": [
+   "air"
+  ]
+ },
+ "summary": "以色列的主動雷達中程飛彈，等於把怪蛇 4 型放大、換成雷達尋標頭。也是蜘蛛防空系統的雷達導引彈；2015 年公布的增程型射程加倍。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "50；I-Derby ER 約 100（54 浬）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 118,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.62,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.64,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 23,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  },
+  "diameter_cm": {
+   "value": 16,
+   "src": "de"
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "off_boresight_deg": {
+   "na": "雷達導引，不看離軸角"
+  },
+  "helmet": {
+   "na": "雷達導引，不用頭盔瞄具"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "4",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "118",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "I-Derby ER",
+   "year": 2015,
+   "note": "雙脈衝發動機，射程約 100 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "與怪蛇 5 型搭配：一個看雷達、一個看熱影像，敵機很難同時騙過兩種。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Python (missile)",
+   "url": "https://en.wikipedia.org/wiki/Python_(missile)"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Python-3",
+   "url": "https://de.wikipedia.org/wiki/Python-3"
+  }
+ },
+ "aliases": [
+  "i-derby",
+  "i-derby er",
+  "alto",
+  "德比飛彈"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標頭",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體燃料火箭",
+    "note": "ER 型為雙脈衝",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "note": "23 公斤",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "spyder",
+    "note": "地面發射",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  },
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Python (missile)",
+    "德文維基百科：Python-3",
+    "法文維基百科：Rafael Python",
+    "日文維基百科：パイソン (ミサイル)",
+    "韓文維基百科：파이썬 (미사일)",
+    "中文維基百科：巨蟒飛彈"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2000 年代初問世（各使用國採購年不一）",
+  "src": "A"
+ },
+ "combat_note": "沒有查到明確的公開戰果。"
+}

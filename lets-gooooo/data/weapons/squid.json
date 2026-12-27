@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "squid",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "mortar",
+ "icon": "torp",
+ "name": {
+  "zh": "烏賊反潛迫砲",
+  "en": "Squid"
+ },
+ "year": 1943,
+ "maker": "英國雜項武器發展局",
+ "countries": [
+  "GB",
+  "CA",
+  "SE"
+ ],
+ "branches": {
+  "GB": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ],
+  "SE": [
+   "navy"
+  ]
+ },
+ "summary": "接替刺蝟砲的英國反潛迫砲，三管各射一枚 200 公斤深水炸彈，由聲納自動決定發射時機與爆炸深度。戰時 50 次攻擊擊沉 17 艘，是命中率最高的反潛武器之一；後繼是林波。",
+ "signature": [
+  {
+   "name": "船頭前方的三管深彈砲",
+   "text": "三枚深水炸彈往前拋，在潛艦周圍落成三角形，同時在設定深度引爆，靠水壓夾擊。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 0.25,
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "無動力，入水後靠重力下沉"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Squid (weapon)",
+    "德文維基百科：Squid (Waffe)",
+    "法文維基百科：Squid (arme)",
+    "日文維基百科：スキッド (兵器)",
+    "俄文維基百科：Squid (противолодочный бомбомёт)",
+    "瑞典文維基百科：Squid (vapen)"
+   ]
+  },
+  "weight_kg": {
+   "value": 200,
+   "text": "單發；整座約 10 噸",
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Squid (weapon)",
+    "德文維基百科：Squid (Waffe)",
+    "法文維基百科：Squid (arme)",
+    "日文維基百科：スキッド (兵器)",
+    "俄文維基百科：Squid (противолодочный бомбомёт)",
+    "瑞典文維基百科：Squid (vapen)"
+   ]
+  },
+  "diameter_cm": {
+   "value": 30.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 94,
+   "src": "de"
+  },
+  "warhead_type": {
+   "value": "Minol II 高爆藥，定時引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無導引，由聲納自動控制發射",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "迫砲發射藥",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "巡防艦、護航艦、驅逐艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Squid (weapon)",
+    "德文維基百科：Squid (Waffe)",
+    "法文維基百科：Squid (arme)",
+    "日文維基百科：スキッド (兵器)",
+    "俄文維基百科：Squid (противолодочный бомбомёт)",
+    "瑞典文維基百科：Squid (vapen)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "250",
+   "公尺",
+   "A"
+  ],
+  [
+   "管數",
+   "3",
+   "管",
+   "A"
+  ],
+  [
+   "彈頭",
+   "94",
+   "公斤",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "二戰期間裝在 70 艘巡防艦與護航艦上。",
+   "src": "A"
+  },
+  {
+   "text": "瑞典用到 1982 年驅逐艦除役。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1944-07-31",
+   "conflict": "大西洋戰役",
+   "who": "英國巡防艦基林湖號",
+   "result": "首次戰果，擊沉德國潛艦 U-333",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Squid (weapon)",
+   "url": "https://en.wikipedia.org/wiki/Squid_(weapon)"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Squid (Waffe)",
+   "url": "https://de.wikipedia.org/wiki/Squid_(Waffe)"
+  }
+ },
+ "aliases": [
+  "squid",
+  "烏賊砲",
+  "squid mortar"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "無導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "迫砲發射藥",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "94 kg Minol II",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "定時引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三管 12 吋迫砲",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦上聲納測距儀",
+    "note": "自動在最佳時機擊發",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "無導引，聲納測距儀自動擊發",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型；後繼是林波（Limbo）。"
+}

@@ -1,0 +1,377 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "casspir",
+ "status": "verified",
+ "revision": "2026-12-26T23:59:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "Casspir 防地雷裝甲車",
+  "en": "Casspir"
+ },
+ "year": 1981,
+ "maker": "TFM、Reumech OMC（今 Denel）",
+ "countries": [
+  "ZA",
+  "IN",
+  "NA",
+  "NP",
+  "ID",
+  "AO",
+  "BJ",
+  "BI",
+  "CD",
+  "DJ",
+  "EG",
+  "GH",
+  "IQ",
+  "ML",
+  "MZ",
+  "PK",
+  "PE",
+  "SA",
+  "SN",
+  "SO",
+  "TZ",
+  "UG",
+  "US",
+  "MW",
+  "SL"
+ ],
+ "branches": {
+  "ZA": [
+   "army",
+   "other"
+  ],
+  "IN": [
+   "army"
+  ],
+  "NA": [
+   "army"
+  ],
+  "NP": [
+   "army"
+  ],
+  "ID": [
+   "army"
+  ],
+  "AO": [
+   "army"
+  ],
+  "BJ": [
+   "army"
+  ],
+  "BI": [
+   "army"
+  ],
+  "CD": [
+   "army"
+  ],
+  "DJ": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "GH": [
+   "army"
+  ],
+  "IQ": [
+   "army"
+  ],
+  "ML": [
+   "army"
+  ],
+  "MZ": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ],
+  "PE": [
+   "army"
+  ],
+  "SA": [
+   "army"
+  ],
+  "SN": [
+   "army"
+  ],
+  "SO": [
+   "army"
+  ],
+  "TZ": [
+   "army"
+  ],
+  "UG": [
+   "army"
+  ],
+  "US": [
+   "army"
+  ],
+  "MW": [
+   "army"
+  ],
+  "SL": [
+   "army"
+  ]
+ },
+ "summary": "南非為了對付地雷設計的四輪運兵車，V 型車底高高架起，把爆炸往兩側導開。二十多年後美軍在伊拉克大買的 MRAP，觀念就源自它。",
+ "signature": [
+  {
+   "name": "V 型車底",
+   "text": "車底斷面呈 V 型，把地雷爆炸的力量導向兩側，是防地雷車的代表設計。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "crew": {
+   "value": 2,
+   "text": "2；另載步兵 12",
+   "src": "A"
+  },
+  "troops": {
+   "value": 12,
+   "src": "A"
+  },
+  "main_gun": {
+   "value": "1 至 3 挺 7.62 mm 機槍",
+   "text": "1 至 3 挺 7.62 mm 機槍，或 20 mm 機砲",
+   "src": "A"
+  },
+  "secondary_guns": {
+   "value": "12 個射孔",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "ADE OM352A 渦輪柴油機",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "Atlantis Diesel Engines（賓士授權）",
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 166,
+   "text": "166（124 kW）",
+   "src": "A"
+  },
+  "armor": {
+   "value": "V 型銲接鋼車體，離地高",
+   "src": "A"
+  },
+  "fording_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Casspir",
+    "德文維基百科：Casspir",
+    "西班牙文維基百科：Casspir",
+    "法文維基百科：Casspir",
+    "日文維基百科：キャスパー装甲兵員輸送車",
+    "俄文維基百科：Casspir"
+   ]
+  },
+  "built_count": {
+   "value": 2800,
+   "text": "約 2,800",
+   "src": "A"
+  },
+  "obstacle": {
+   "value": "離地高，四輪驅動",
+   "src": "A"
+  },
+  "bms": {
+   "na": "na 原始設計早於數位戰場管理系統"
+  },
+  "ready_rounds": {
+   "na": "na 車頂只裝機槍或榴彈機槍，沒有主砲彈艙"
+  },
+  "stabilizer": {
+   "na": "na 機槍手動操作，沒有穩定器"
+  },
+  "fire_control": {
+   "na": "na 機槍手動瞄準，沒有射控系統"
+  },
+  "era": {
+   "na": "na 輕裝甲車體，沒有反應裝甲"
+  },
+  "weight_t": {
+   "value": 10.88,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.9,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.45,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.85,
+   "src": "de"
+  },
+  "max_speed_kmh": {
+   "value": 98,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 770,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 15.3,
+   "note": "166 hp ÷ 10.88 t 換算",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Casspir",
+    "德文維基百科：Casspir",
+    "西班牙文維基百科：Casspir",
+    "法文維基百科：Casspir",
+    "日文維基百科：キャスパー装甲兵員輸送車",
+    "俄文維基百科：Casspir"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Casspir",
+    "德文維基百科：Casspir",
+    "西班牙文維基百科：Casspir",
+    "法文維基百科：Casspir",
+    "日文維基百科：キャスパー装甲兵員輸送車",
+    "俄文維基百科：Casspir"
+   ]
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Casspir",
+    "德文維基百科：Casspir",
+    "西班牙文維基百科：Casspir",
+    "法文維基百科：Casspir",
+    "日文維基百科：キャスパー装甲兵員輸送車",
+    "俄文維基百科：Casspir"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "全重",
+   "10.88",
+   "公噸",
+   "A"
+  ],
+  [
+   "極速",
+   "98",
+   "km/h",
+   "A"
+  ],
+  [
+   "產量",
+   "2,800",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Casspir",
+   "year": 1981,
+   "note": "開始服役",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "在布滿地雷的邊境載步兵巡邏、追擊，輪子炸飛也能保住車內的人。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1980s",
+   "conflict": "南非邊境戰爭",
+   "who": "南非警察與陸軍",
+   "result": "鐵撬棍（Koevoet）反游擊部隊在納米比亞北部大量使用",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Casspir",
+   "url": "https://en.wikipedia.org/wiki/Casspir"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Casspir",
+   "url": "https://de.wikipedia.org/wiki/Casspir"
+  }
+ },
+ "aliases": [
+  "casspir",
+  "卡斯皮爾",
+  "mrap"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "7.62 mm 機槍",
+    "note": "最多 3 挺",
+    "src": "A"
+   },
+   {
+    "name": "20 mm 機砲",
+    "note": "選配",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "7.62 mm 機槍",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Casspir",
+    "德文維基百科：Casspir",
+    "西班牙文維基百科：Casspir",
+    "法文維基百科：Casspir",
+    "日文維基百科：キャスパー装甲兵員輸送車",
+    "俄文維基百科：Casspir"
+   ]
+  },
+  "engine": [
+   {
+    "name": "Atlantis Diesel Engines OM352A 渦輪柴油機",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Casspir",
+    "德文維基百科：Casspir",
+    "西班牙文維基百科：Casspir",
+    "法文維基百科：Casspir",
+    "日文維基百科：キャスパー装甲兵員輸送車",
+    "俄文維基百科：Casspir"
+   ]
+  },
+  "aps": {
+   "none": "沒有主動防禦系統，1980 年代設計",
+   "src": "A"
+  }
+ },
+ "units_note": "部隊未逐一列出。"
+}

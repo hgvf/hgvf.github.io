@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "f-4c",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "aircraft",
  "role": "fighter",
@@ -27,6 +27,47 @@
   "ES",
   "AU"
  ],
+ "branches": {
+  "US": [
+   "navy",
+   "air",
+   "marines"
+  ],
+  "GB": [
+   "navy",
+   "air"
+  ],
+  "DE": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "IR": [
+   "air"
+  ],
+  "JP": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "GR": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "ES": [
+   "air"
+  ],
+  "AU": [
+   "air"
+  ]
+ },
  "summary": "又大又重的雙座雙引擎戰機，美國空軍、海軍、陸戰隊都用。越戰初期沒有內建機砲，全靠麻雀與響尾蛇；波洛行動用它偽裝成 F-105，一天宣稱擊落 7 架米格-21。",
  "generation": {
   "value": 3,
@@ -38,12 +79,8 @@
    "src": "A"
   },
   "retired": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "美國 1996 年退出戰鬥任務；土耳其 F-4E 至少用到 2030 年",
+   "src": "A"
   },
   "max_speed_kmh": {
    "value": 2370,
@@ -120,12 +157,8 @@
    "note": "全系列"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "190 萬美元（1965 年）",
+   "src": "A"
   },
   "engine_maker": {
    "value": "通用電氣",
@@ -135,49 +168,13 @@
    "value": "2",
    "src": "A"
   },
-  "avionics": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "F-4N 改良型裝 AN/ASW-25",
+   "src": "WDE"
   },
   "compat_weapons": {
    "value": "AIM-7、AIM-9、炸彈、火箭莢艙、機砲莢艙",
    "src": "A"
-  },
-  "flares": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
-  },
-  "chaff": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
   },
   "takeoff_m": {
    "value": 1369,
@@ -192,28 +189,22 @@
    "searched": [
     "Wikipedia：McDonnell Douglas F-4 Phantom II",
     "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
+    "Wikipedia：Jet fighter generations",
+    "Wikipedia（德文）：McDonnell F-4",
+    "Wikipedia（日文）：F-4 (戦闘機)"
    ]
   },
   "refuel": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "可；橫越美國的紀錄飛行中多次空中加油",
+   "src": "A"
   },
   "afterburner": {
    "value": "有",
    "src": "A"
   },
   "intake": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "兩側進氣，一片固定斜板加一片可變斜板",
+   "src": "A"
   },
   "hobs": {
    "value": null,
@@ -224,32 +215,20 @@
    ]
   },
   "helmet": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": "AN/AVG-8 目視目標獲得系統，首款實戰化頭盔瞄具（美國海軍 F-4J）",
+   "src": "A"
   },
   "twr": {
    "value": 0.86,
    "src": "A"
   },
   "g_limit": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "value": 7.33,
+   "text": "+7.33／−3",
+   "src": "B"
   },
   "stealth": {
-   "value": null,
-   "searched": [
-    "Wikipedia：McDonnell Douglas F-4 Phantom II",
-    "中文維基百科：F-4幽靈II戰鬥機",
-    "Wikipedia：Jet fighter generations"
-   ]
+   "na": "1970 年代以前的設計，早於匿蹤技術"
   }
  },
  "facts": [],
@@ -285,6 +264,30 @@
    "year": 1963,
    "note": "美國空軍第一種型號",
    "src": "A"
+  },
+  {
+   "name": "F-4D",
+   "year": 1965,
+   "note": "首飛年；美國空軍改良對地能力的型號，伊朗、南韓也用",
+   "src": "WDE"
+  },
+  {
+   "name": "F-4E",
+   "year": 1965,
+   "note": "原型機首飛年；第一種在機鼻內裝 M61 機砲的型號，以色列、伊朗、土耳其、希臘都買",
+   "src": "WDE"
+  },
+  {
+   "name": "F-4J",
+   "year": 1966,
+   "note": "美國海軍改良型，522 架",
+   "src": "A"
+  },
+  {
+   "name": "F-4EJ",
+   "year": 1968,
+   "note": "日本購買與授權生產，共 140 架",
+   "src": "B"
   }
  ],
  "variants_note": "後續有 D 型（改良轟炸瞄準）、內建 M61 機砲的 E 型、反雷達的 G 型；規格表以 E 型數據為準。",
@@ -330,6 +333,13 @@
    "who": "伊朗空軍",
    "result": "空戰與對海攻擊",
    "src": "B"
+  },
+  {
+   "date": "1981-04-04",
+   "conflict": "兩伊戰爭 · H-3 空襲",
+   "who": "伊朗空軍 8 架 F-4E",
+   "result": "低空飛越敵境、空中加油四次，炸毀伊拉克最西端的 H-3 機場",
+   "src": "H3"
   }
  ],
  "units": [
@@ -389,7 +399,10 @@
   "phantom",
   "幽靈",
   "鬼怪",
-  "f-4"
+  "f-4",
+  "f-4d",
+  "f-4e",
+  "f-4j"
  ],
  "sources": {
   "A": {
@@ -441,6 +454,16 @@
    "type": "Designation-Systems",
    "title": "Designation-Systems：AN/APT to AN/APY 裝備清單",
    "url": "https://www.designation-systems.net/usmilav/jetds/an-apt2apy.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：McDonnell F-4",
+   "url": "https://de.wikipedia.org/wiki/McDonnell_F-4"
+  },
+  "H3": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：H-3 airstrike",
+   "url": "https://en.wikipedia.org/wiki/H-3_airstrike"
   }
  },
  "equip": {
@@ -484,8 +507,8 @@
   ],
   "gun": [
    {
-    "name": "M61A1 火神 20 mm 機砲",
-    "note": "C 型沒有內建，E 型起才有 640 發",
+    "id": "m61",
+    "note": "M61A1；C 型沒有內建，E 型起才有 640 發",
     "src": "A"
    },
    {
@@ -544,12 +567,12 @@
     "src": "A"
    },
    {
-    "name": "Mk 20 石眼集束炸彈",
+    "id": "rockeye",
     "note": "×12",
     "src": "A"
    },
    {
-    "name": "AGM-62 白星眼電視導引炸彈",
+    "id": "walleye",
     "note": "×4",
     "src": "A"
    },

@@ -1,0 +1,212 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rs-26",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "RS-26 邊界洲際彈道飛彈",
+  "en": "RS-26 Rubezh (SS-X-31)"
+ },
+ "maker": "莫斯科熱力工程研究所",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "rocket"
+  ]
+ },
+ "summary": "拿亞爾斯少裝一節改成的公路機動飛彈，射程剛好超過 5,500 公里，名義上算洲際飛彈，實際多做中程試射，西方批評它鑽條約漏洞。2018 年採購凍結，經費轉給先鋒滑翔載具。",
+ "specs": {
+  "range": {
+   "value": 5800,
+   "text": "5,800（已展示）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 20,
+   "text": "20 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 36287,
+   "text": "約 36,300（80,000 磅）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "warhead_kg": {
+   "value": 800,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 250,
+   "text": "90–250",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "basing": {
+   "value": "公路機動發射車",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "warhead_count": {
+   "value": 4,
+   "text": "4（每顆 15 萬或 30 萬噸），或一具先鋒改型",
+   "src": "A"
+  },
+  "stages": {
+   "value": "固體燃料；最後一節或彈頭段可用液體",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "5,800",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "4",
+   "顆",
+   "A"
+  ],
+  [
+   "CEP",
+   "90–250",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RS-26",
+   "year": 2011,
+   "note": "試射型，未部署",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "多次從卡普斯京亞爾射向約 2,000 公里外的薩雷沙甘，西方認為這才是它真正的任務距離。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RS-26 Rubezh",
+   "url": "https://en.wikipedia.org/wiki/RS-26_Rubezh"
+  }
+ },
+ "aliases": [
+  "ss-x-31",
+  "rubezh",
+  "邊界"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引加格洛納斯衛星修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "多節固體火箭",
+    "note": "比亞爾斯少一節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "分導式熱核彈頭 ×4",
+    "note": "15 萬或 30 萬噸",
+    "src": "A"
+   },
+   {
+    "name": "先鋒滑翔載具的改型",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RS-26 Rubezh",
+    "俄文維基百科：РС-26 «Рубеж»"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "公路機動發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "俄羅斯戰略火箭軍",
+    "note": "未量產部署",
+    "src": "A"
+   }
+  ]
+ },
+ "year_text": {
+  "text": "未部署（2011 年首次試射）",
+  "src": "A"
+ },
+ "combat_note": "2024 年 11 月 21 日聶伯市遇襲時，烏克蘭起初說是 RS-26；俄方隨後表示用的是新型中程飛彈「榛樹」。",
+ "units_note": "計畫中止，沒有部署過單位。"
+}

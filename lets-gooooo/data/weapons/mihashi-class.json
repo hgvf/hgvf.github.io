@@ -1,0 +1,334 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mihashi-class",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "三橋型巡視船（180 噸型）",
+  "en": "Mihashi-class patrol vessel"
+ },
+ "year": 1988,
+ "maker": "三菱重工業（下關）、日立造船（神奈川）",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "coast"
+  ]
+ },
+ "summary": "為了對付越來越快的走私船與可疑船而設計的高速巡視船：螺旋槳加一具噴水推進器，船中央的駕駛艙裝防彈玻璃，全員座椅都有減震。2001 年「稻佐號」開火、「霧島號」強行靠舷，都是這一型。",
+ "signature": [
+  {
+   "name": "巡視船第一次用噴水推進",
+   "text": "兩側螺旋槳跑高速、中央噴水推進器負責低速靠近，同時滿足追得上與停得住。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "propulsion": {
+   "value": "柴油機 ×3：兩側機帶螺旋槳、中央機帶噴水推進器",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "length_ship_m": {
+   "value": 43,
+   "src": "ja"
+  },
+  "beam_m": {
+   "value": 7.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 1.65,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 35,
+   "src": "A"
+  },
+  "crew": {
+   "value": 15,
+   "src": "A"
+  },
+  "range_nm": {
+   "value": 600,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "displacement_full_t": {
+   "value": 200,
+   "text": "200（總噸 182）",
+   "src": "A"
+  },
+  "power_shp": {
+   "value": 9400,
+   "text": "9,400 馬力",
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "滿載排水量",
+   "200",
+   "噸",
+   "A"
+  ],
+  [
+   "航速",
+   "35",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "在對馬海峽到日本海之間高速追蹤可疑船，並在惡劣海況下長時間監視。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2001-12-22",
+   "conflict": "九州西南海域工作船事件",
+   "who": "稻佐號（PS-03）、霧島號（PS-04）",
+   "result": "稻佐號警告射擊與正當防衛射擊；霧島號強行靠舷時中彈，防彈玻璃擋住子彈，工作船自爆沉沒",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：みはし型巡視船",
+   "url": "https://ja.wikipedia.org/wiki/みはし型巡視船"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：みはし型巡視船",
+   "url": "https://ja.wikipedia.org/wiki/みはし型巡視船"
+  }
+ },
+ "aliases": [
+  "mihashi",
+  "みはし",
+  "みはし型",
+  "しんざん型",
+  "inasa",
+  "いなさ",
+  "きりしま",
+  "PS-03",
+  "PS-04"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "m61",
+    "note": "日本 JM61-RFS 遙控砲座；1 門；早期為 13 mm 單管機槍",
+    "src": "A"
+   }
+  ],
+  "ciws": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "asw": {
+   "none": "巡視船不裝反潛武器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "ew": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "航海雷達",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "cms": {
+   "value": null,
+   "searched": [
+    "日文維基百科：みはし型巡視船",
+    "日文維基百科：びざん型巡視船 (2代)",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "radar_air": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "radar_fc": {
+   "none": "沒有；機砲靠紅外線監視裝置瞄準",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "柴油機",
+    "note": "兩側 3,500 馬力 ×2、中央 2,400 馬力 ×1",
+    "src": "A"
+   },
+   {
+    "name": "噴水推進器",
+    "note": "中央 1 具，巡視船第一次採用",
+    "src": "A"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "しんざん（舊名 みはし、あきよし）",
+   "zh": "真山號",
+   "pennant": "PS-01",
+   "builder": "三菱重工業（下關）",
+   "laid_down": "1987-12-16",
+   "launched": "1988-06-18",
+   "commissioned": "1988-09-09",
+   "decommissioned": "2019-01-28",
+   "status": "decommissioned",
+   "homeport": "秋田",
+   "country": "JP",
+   "src": "A"
+  },
+  {
+   "name": "さろま",
+   "zh": "佐呂間號",
+   "pennant": "PS-02",
+   "builder": "日立造船（神奈川）",
+   "laid_down": "1988-12-12",
+   "launched": "1989-06-28",
+   "commissioned": "1989-11-24",
+   "decommissioned": "2022-09-26",
+   "status": "decommissioned",
+   "homeport": "根室",
+   "country": "JP",
+   "src": "A"
+  },
+  {
+   "name": "いなさ",
+   "zh": "稻佐號",
+   "pennant": "PS-03",
+   "builder": "三菱重工業（下關）",
+   "laid_down": "1989-05-18",
+   "launched": "1989-10-20",
+   "commissioned": "1990-01-31",
+   "decommissioned": "2020-06-19",
+   "status": "decommissioned",
+   "homeport": "唐津",
+   "note": "2001 年工作船事件中開火並中彈",
+   "country": "JP",
+   "src": "A"
+  },
+  {
+   "name": "きりしま",
+   "zh": "霧島號",
+   "pennant": "PS-04",
+   "builder": "日立造船（神奈川）",
+   "laid_down": "1989-05-10",
+   "launched": "1990-01-18",
+   "commissioned": "1991-03-22",
+   "decommissioned": "2022-11-25",
+   "status": "decommissioned",
+   "homeport": "日向",
+   "note": "2001 年工作船事件中強行靠舷並中彈",
+   "country": "JP",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

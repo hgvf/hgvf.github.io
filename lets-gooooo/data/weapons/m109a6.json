@@ -18,6 +18,17 @@
   "TW",
   "UA"
  ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
  "summary": "美國陸軍履帶自走砲，1963 年 M109 的大改版。自動定位與射控讓單車能在停車一分鐘內開火；台灣現役的是較舊的 A2／A5，新購 A7 交期延後。",
  "specs": {
   "caliber_mm": {
@@ -46,7 +57,13 @@
    "value": null,
    "searched": [
     "Wikipedia：M109A6 Paladin",
-    "網路搜尋：M109A6 Paladin 規格"
+    "網路搜尋：M109A6 Paladin 規格",
+    "Wikipedia：M109 howitzer",
+    "Wikipedia（俄文）：M109 (САУ)",
+    "Wikipedia（德文）：M109 (Panzerhaubitze)",
+    "Wikipedia（法文）：M109 (automoteur d'artillerie)",
+    "Wikipedia（中文）：M109自走砲",
+    "Wikipedia（日文）：M109 155mm自走榴弾砲"
    ]
   },
   "ammo_type": {
@@ -55,8 +72,7 @@
   },
   "elevation_deg": {
    "value": "−3 至 +75",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WRU"
   },
   "loader": {
    "value": "人工裝填，液壓輔助推彈",
@@ -68,14 +84,13 @@
   },
   "emplace_min": {
    "value": 1,
-   "src": "WP",
+   "src": "WZH",
    "text": "1 分鐘內",
-   "note": "停車到首發；搜尋或摘要取得，待核對原文"
+   "note": "接到射擊命令到首發"
   },
   "fire_control": {
-   "value": "車載自動射控：定位定向、彈道計算、初速測量、砲身自動瞄準",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "全自動射控（AFCS）：接到命令後自動計算射擊參數、調整砲身俯仰與方位；另有全球定位導航",
+   "src": "WZH"
   },
   "mobility": {
    "value": "履帶",
@@ -156,9 +171,9 @@
   },
   {
    "name": "M109A5",
-   "year": 1990,
-   "note": "M284 砲管（年份待核對）",
-   "src": "WP"
+   "year": 1992,
+   "note": "換 M284 砲管",
+   "src": "WZH"
   },
   {
    "name": "M109A6",
@@ -268,6 +283,16 @@
    "type": "Wikipedia",
    "title": "德文維基百科：M109 (Panzerhaubitze)",
    "url": "https://de.wikipedia.org/wiki/M109_(Panzerhaubitze)"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：M109 (САУ)",
+   "url": "https://ru.wikipedia.org/wiki/M109_(САУ)"
+  },
+  "WZH": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：M109自走砲",
+   "url": "https://zh.wikipedia.org/wiki/M109自走砲"
   }
  },
  "aliases": [

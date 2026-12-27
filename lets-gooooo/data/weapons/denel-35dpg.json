@@ -1,0 +1,147 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "denel-35dpg",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "丹尼爾 35 mm 雙用途砲（35DPG）",
+  "en": "Denel 35 mm Dual Purpose Gun"
+ },
+ "year": 2005,
+ "maker": "丹尼爾陸地系統",
+ "countries": [
+  "ZA"
+ ],
+ "branches": {
+  "ZA": [
+   "navy"
+  ]
+ },
+ "summary": "南非自製的雙管 35 mm 近防砲，裝在勇氣級巡防艦的直升機庫頂上。一次 25 發短連射，空爆彈就能在飛彈前方撒出約 3,800 顆鎢珠。",
+ "specs": {
+  "caliber_mm": {
+   "value": 35,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 6,
+   "text": "對海 6；對空 4",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1100,
+   "text": "每管 550",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1175,
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 480,
+   "text": "每門 240",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 6500,
+   "text": "含彈藥；空重 5,500",
+   "src": "zh"
+  },
+  "guidance": {
+   "value": "雷達與光電（紅外線、可見光）射控",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Denel 35 mm Dual Purpose Gun",
+    "中文維基百科：丹尼爾35毫米高平兩用砲"
+   ]
+  },
+  "ammo_type": {
+   "value": "AHEAD 程式化空爆彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,100",
+   "發/分",
+   "A"
+  ],
+  [
+   "射程",
+   "6",
+   "km",
+   "A"
+  ],
+  [
+   "彈艙",
+   "480",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "平時也能用於海上執法，精準打擊以避免波及無辜。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Denel 35 mm Dual Purpose Gun",
+   "url": "https://en.wikipedia.org/wiki/Denel_35_mm_Dual_Purpose_Gun"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：丹尼爾35毫米高平兩用砲",
+   "url": "https://zh.wikipedia.org/wiki/丹尼爾35毫米高平兩用砲"
+  }
+ },
+ "aliases": [
+  "35dpg",
+  "denel 35 mm",
+  "ga35",
+  "丹尼爾雙用途砲"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "兩門 GA35 35 mm 砲",
+    "note": "由厄利孔 35 mm 改良",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "艦上射控雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線與可見光光電儀",
+    "src": "A"
+   }
+  ],
+  "ammo": [
+   {
+    "name": "AHEAD 空爆彈",
+    "note": "25 發放出約 3,800 顆鎢珠",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

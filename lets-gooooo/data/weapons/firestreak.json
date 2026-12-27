@@ -1,0 +1,220 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "firestreak",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "aam",
+ "role": "wvr",
+ "icon": "missile",
+ "name": {
+  "zh": "火紋",
+  "en": "Firestreak"
+ },
+ "year": 1957,
+ "maker": "德哈維蘭螺旋槳",
+ "countries": [
+  "GB",
+  "KW",
+  "SA"
+ ],
+ "branches": {
+  "GB": [
+   "air",
+   "navy"
+  ],
+  "KW": [
+   "air"
+  ],
+  "SA": [
+   "air"
+  ]
+ },
+ "summary": "英國第一種大量服役的紅外線空對空飛彈，1957 年起用。只能追尾攻擊，但彈頭有 22.7 公斤，比同時期的響尾蛇大得多。",
+ "specs": {
+  "range": {
+   "value": 6.4,
+   "text": "約 4 哩",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "text": "載機速度再加 1.6 馬赫左右",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 136,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.19,
+   "src": "ja"
+  },
+  "diameter_cm": {
+   "value": 22.3,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 0.75,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 22.7,
+   "src": "A"
+  },
+  "datalink": {
+   "na": "紅外線尋標，發射後自己追熱源"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：De Havilland Firestreak",
+    "日文維基百科：ファイアストリーク (ミサイル)",
+    "德文維基百科：Firestreak",
+    "法文維基百科：De Havilland Firestreak",
+    "俄文維基百科：Firestreak"
+   ]
+  },
+  "off_boresight_deg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：De Havilland Firestreak",
+    "日文維基百科：ファイアストリーク (ミサイル)",
+    "德文維基百科：Firestreak",
+    "法文維基百科：De Havilland Firestreak",
+    "俄文維基百科：Firestreak"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：De Havilland Firestreak",
+    "日文維基百科：ファイアストリーク (ミサイル)",
+    "德文維基百科：Firestreak",
+    "法文維基百科：De Havilland Firestreak",
+    "俄文維基百科：Firestreak"
+   ]
+  },
+  "helmet": {
+   "value": null,
+   "searched": [
+    "Wikipedia：De Havilland Firestreak",
+    "日文維基百科：ファイアストリーク (ミサイル)",
+    "德文維基百科：Firestreak",
+    "法文維基百科：De Havilland Firestreak",
+    "俄文維基百科：Firestreak"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "6.4",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "3",
+   "馬赫",
+   "A"
+  ],
+  [
+   "全重",
+   "136",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "攔截機繞到轟炸機後方，尋標頭鎖定熱源後發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：De Havilland Firestreak",
+   "url": "https://en.wikipedia.org/wiki/De_Havilland_Firestreak"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ファイアストリーク (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/ファイアストリーク_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "firestreak",
+  "blue jay",
+  "藍松鴉"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線尋標頭",
+    "note": "只能從目標後方鎖定",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Magpie 固體燃料火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "環形高爆破片彈頭",
+    "note": "22.7 公斤",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "紅外線近炸引信",
+    "note": "另有連續線圈觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "value": null,
+   "searched": [
+    "Wikipedia：De Havilland Firestreak",
+    "日文維基百科：ファイアストリーク (ミサイル)",
+    "德文維基百科：Firestreak",
+    "法文維基百科：De Havilland Firestreak",
+    "俄文維基百科：Firestreak"
+   ]
+  },
+  "platform": [
+   {
+    "name": "閃電式戰鬥機",
+    "src": "A"
+   },
+   {
+    "name": "海雌狐戰鬥機",
+    "src": "A"
+   },
+   {
+    "name": "標槍式戰鬥機",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：De Havilland Firestreak",
+    "日文維基百科：ファイアストリーク (ミサイル)",
+    "德文維基百科：Firestreak",
+    "法文維基百科：De Havilland Firestreak",
+    "俄文維基百科：Firestreak"
+   ]
+  }
+ },
+ "variants_note": "後續的藍松鴉 Mk 4 改良很大，另取名「紅頂」。",
+ "combat_note": "沒有查到對敵機的戰果；1954 年由毒液式首次空中發射，擊毀靶機。"
+}

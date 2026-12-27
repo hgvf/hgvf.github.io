@@ -1,0 +1,207 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "varunastra",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "水神之箭重型魚雷（Varunastra）",
+  "en": "Varunastra"
+ },
+ "year": 2016,
+ "maker": "巴拉特動力",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "navy"
+  ]
+ },
+ "summary": "印度自製的重型反潛魚雷，名字取自印度教海神伐樓拿的神箭。條目稱它是唯一帶衛星定位的魚雷，方便找到與回收訓練彈。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "40–50",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 50,
+   "text": "40–50",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 600,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1500,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.78,
+   "src": "fr"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "光纖線導，主動／被動聲納歸向，衛星定位輔助",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "氧化銀鋅電池電動",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "軍艦、潛艦",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 1 億至 1.2 億盧比",
+   "src": "A"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Varunastra (torpedo)",
+    "法文維基百科：Varunastra (torpille)",
+    "韓文維基百科：바루나스트라 (어뢰)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "600",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "印度驅逐艦、巡防艦、巡邏艦與潛艦通用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Varunastra (torpedo)",
+   "url": "https://en.wikipedia.org/wiki/Varunastra_(torpedo)"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Varunastra (torpille)",
+   "url": "https://fr.wikipedia.org/wiki/Varunastra_(torpille)"
+  }
+ },
+ "aliases": [
+  "varunastra",
+  "伐樓拿之箭",
+  "瓦魯納斯特拉"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "共形陣列聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "電動機",
+    "note": "氧化銀鋅電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "250 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Varunastra (torpedo)",
+    "法文維基百科：Varunastra (torpille)",
+    "韓文維基百科：바루나스트라 (어뢰)"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "visakhapatnam-class",
+    "src": "A"
+   },
+   {
+    "id": "kolkata-class",
+    "src": "A"
+   },
+   {
+    "id": "kamorta-class",
+    "src": "A"
+   },
+   {
+    "id": "kilo-class",
+    "note": "辛杜戈什級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "光纖線導射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "光纖線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型；共訂購 136 枚。",
+ "combat_note": "沒有實戰紀錄。"
+}

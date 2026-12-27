@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "mk19",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "infantry",
  "role": "grenade",
@@ -21,6 +21,27 @@
   "SE",
   "TR"
  ],
+ "branches": {
+  "US": [
+   "army",
+   "marines"
+  ],
+  "TW": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "EG": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ]
+ },
  "summary": "皮帶供彈的 40 mm 自動榴彈機槍，裝在車上或三腳架，用來壓制步兵與輕裝甲。",
  "specs": {
   "cartridge": {
@@ -66,7 +87,9 @@
    "value": null,
    "searched": [
     "Wikipedia：Mk 19 grenade launcher",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
+    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads",
+    "Wikipedia（日文）：Mk19 自動擲弾銃",
+    "Wikipedia（法文）：Mk19 (lance-grenades)"
    ]
   },
   "sights": {
@@ -74,11 +97,10 @@
    "src": "A"
   },
   "built_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Mk 19 grenade launcher",
-    "美國陸軍特戰歷史處《Veritas》：Debecka Crossroads"
-   ]
+   "value": 35000,
+   "text": "約 35,000",
+   "note": "1984 年起的 Mod 3",
+   "src": "WFR"
   },
   "unit_cost": {
    "value": "約 20,000 美元",
@@ -165,6 +187,11 @@
    "type": "維基",
    "title": "Wikipedia：Oshkosh M-ATV",
    "url": "https://en.wikipedia.org/wiki/Oshkosh_M-ATV"
+  },
+  "WFR": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Mk19 (lance-grenades)",
+   "url": "https://fr.wikipedia.org/wiki/Mk19_(lance-grenades)"
   }
  },
  "equip": {

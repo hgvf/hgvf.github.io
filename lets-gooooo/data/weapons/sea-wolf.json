@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "sea-wolf",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "sam",
  "role": "point",
@@ -16,6 +16,11 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "英國全自動點防禦飛彈，用來攔截貼海反艦飛彈，福克蘭戰爭首次參戰。",
  "specs": {
   "range": {
@@ -72,18 +77,13 @@
    "src": "FSW"
   },
   "reaction_time_s": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sea Wolf",
-    "日文維基百科：シーウルフ"
-   ]
+   "value": 5,
+   "text": "5–6",
+   "src": "WRU"
   },
   "unit_cost": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Sea Wolf",
-    "日文維基百科：シーウルフ"
-   ]
+   "value": "每枚約 30 萬美元（1990 年代初）",
+   "src": "WRU"
   },
   "combat_system": {
    "value": "GWS.25：自動指令視線導引，可自動接戰",
@@ -207,6 +207,11 @@
    "type": "維基",
    "title": "Wikipedia：Type 22 frigate",
    "url": "https://en.wikipedia.org/wiki/Type_22_frigate"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Sea Wolf (зенитный ракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Sea_Wolf_(зенитный_ракетный_комплекс)"
   }
  },
  "todo": [

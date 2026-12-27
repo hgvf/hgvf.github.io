@@ -1,0 +1,172 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sea-zenith",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "gun",
+ "icon": "ciws",
+ "name": {
+  "zh": "海天頂近迫武器系統",
+  "en": "Sea Zenith"
+ },
+ "year": 1986,
+ "maker": "厄利孔·康特拉夫斯",
+ "countries": [
+  "TR"
+ ],
+ "branches": {
+  "TR": [
+   "navy"
+  ]
+ },
+ "summary": "瑞士設計、只有土耳其買的四管近防砲。砲塔往後傾斜裝，仰角可以超過頭頂到 127 度，專門對付最後一刻從正上方俯衝下來的飛彈。",
+ "signature": [
+  {
+   "name": "仰角超過頭頂",
+   "text": "砲塔傾斜安裝，砲口可以越過正上方抬到 127 度，專打從頭頂俯衝下來的飛彈。",
+   "src": "ja"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 25,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 2,
+   "src": "ja"
+  },
+  "rate_of_fire": {
+   "value": 3400,
+   "text": "每管約 800",
+   "src": "ja"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1335,
+   "src": "ja"
+  },
+  "ready_rounds": {
+   "value": 1660,
+   "text": "甲板下，每管約 410",
+   "src": "it"
+  },
+  "weight_kg": {
+   "value": 5450,
+   "src": "ja"
+  },
+  "guidance": {
+   "value": "海上衛士雷達自動射控",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Zenith",
+    "日文維基百科：シー・ガード",
+    "義大利文維基百科：Seaguard",
+    "俄文維基百科：Sea Guard"
+   ]
+  },
+  "ammo_type": {
+   "value": "25×184 mm 砲彈",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "3,400",
+   "發/分",
+   "ja"
+  ],
+  [
+   "砲管",
+   "4",
+   "根",
+   "A"
+  ],
+  [
+   "仰角",
+   "127",
+   "度",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "每艘土耳其 MEKO 200 型巡防艦裝三座：艦艏一座、艦艉兩座。",
+   "src": "it"
+  },
+  {
+   "text": "新艦與改裝艦改用土耳其自製的藍海。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sea Zenith",
+   "url": "https://en.wikipedia.org/wiki/Sea_Zenith"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：シー・ガード",
+   "url": "https://ja.wikipedia.org/wiki/シー・ガード"
+  },
+  "it": {
+   "type": "Wikipedia",
+   "title": "義大利文維基百科：Seaguard",
+   "url": "https://it.wikipedia.org/wiki/Seaguard"
+  }
+ },
+ "aliases": [
+  "sea zenith",
+  "sea guard",
+  "seaguard",
+  "oerlikon kbb",
+  "海天頂"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "四門厄利孔 KBB 25 mm 砲",
+    "note": "各自獨立，一門故障其他照打",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "海上衛士雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sea Zenith",
+    "日文維基百科：シー・ガード",
+    "義大利文維基百科：Seaguard",
+    "俄文維基百科：Sea Guard"
+   ]
+  },
+  "ammo": [
+   {
+    "name": "25×184 mm 砲彈",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "亞武茲級巡防艦",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "1989 年以前稱為海上衛士（Sea Guard）。",
+ "combat_note": "沒有實戰紀錄。"
+}

@@ -1,0 +1,315 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "amami-class",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "platform",
+ "category": "ship",
+ "role": "coastguard",
+ "icon": "ship",
+ "name": {
+  "zh": "奄美型巡視船",
+  "en": "Amami-class patrol vessel"
+ },
+ "year": 1992,
+ "maker": "日立造船（神奈川）、三菱重工業（下關）",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "coast"
+  ]
+ },
+ "summary": "日本海上保安廳第一種跑到 25 節的中型巡視船，船尾有滑道，航行中就能收放高速小艇。2001 年在九州西南外海追北韓工作船時，奄美號強行靠舷，艦橋被打出許多彈孔、三人受傷，之後才加強防彈與遙控機砲。",
+ "signature": [
+  {
+   "name": "船尾滑道",
+   "text": "船尾開一條滑道，航行中就能把高速小艇放下、收回。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "speed_ship_kn": {
+   "value": 25,
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "新潟-皮爾斯蒂克 16PA4V-200VGA 柴油機 ×2；雙軸可變螺距螺旋槳",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 4,
+   "src": "A"
+  },
+  "displacement_std_t": {
+   "value": 343,
+   "text": "343（常備）；350 噸型",
+   "src": "A"
+  },
+  "displacement_full_t": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "length_ship_m": {
+   "value": 56,
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 7.5,
+   "src": "A"
+  },
+  "draft_m": {
+   "value": 1.92,
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "range_nm": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "power_shp": {
+   "value": 7000,
+   "text": "7,000 馬力",
+   "src": "A"
+  },
+  "vls_cells": {
+   "na": "沒有垂直發射系統"
+  },
+  "endurance_days": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "combat_system": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "sonar_suite": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "航速",
+   "25",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "追趕越界漁船與可疑船隻，船尾滑道能快速放出小艇登檢。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2001-12-22",
+   "conflict": "九州西南海域工作船事件",
+   "who": "奄美號（PM-95）",
+   "result": "強行靠舷時遭北韓工作船以自動步槍、機槍射擊，3 名保安官受傷；還擊後工作船沉沒",
+   "src": "AM"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：あまみ型巡視船",
+   "url": "https://ja.wikipedia.org/wiki/あまみ型巡視船"
+  },
+  "AM": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：九州南西海域工作船事件",
+   "url": "https://ja.wikipedia.org/wiki/九州南西海域工作船事件"
+  }
+ },
+ "aliases": [
+  "amami",
+  "あまみ",
+  "あまみ型",
+  "奄美號",
+  "PM-95",
+  "350 噸型巡視船"
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "m61",
+    "note": "日本 JM61-RFS 遙控砲座；1 門；早期為手動 JM61-M",
+    "src": "A"
+   }
+  ],
+  "ciws": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "aircraft": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "asw": {
+   "none": "巡視船不裝反潛武器",
+   "src": "A"
+  },
+  "sam": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "strike": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "sonar": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "ew": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "decoy": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "radar_sfc": [
+   {
+    "name": "航海雷達",
+    "src": "A"
+   }
+  ],
+  "launcher": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "cms": {
+   "value": null,
+   "searched": [
+    "日文維基百科：あまみ型巡視船",
+    "日文維基百科：九州南西海域工作船事件"
+   ]
+  },
+  "radar_air": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "radar_fc": {
+   "none": "沒有；機砲靠紅外線監視裝置瞄準",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "新潟-皮爾斯蒂克 16PA4V-200VGA 柴油機",
+    "note": "×2",
+    "src": "A"
+   }
+  ]
+ },
+ "ships": [
+  {
+   "name": "あまみ",
+   "zh": "奄美號",
+   "pennant": "PM-95",
+   "builder": "日立造船（神奈川）",
+   "laid_down": "1991-10-22",
+   "launched": "1992-06-22",
+   "commissioned": "1992-09-28",
+   "decommissioned": "2024-01-09",
+   "status": "decommissioned",
+   "homeport": "佐世保",
+   "note": "2001 年工作船事件中受損",
+   "country": "JP",
+   "src": "A"
+  },
+  {
+   "name": "くろかみ（舊名 まつうら）",
+   "zh": "黑髮號",
+   "pennant": "PM-96",
+   "builder": "日立造船（神奈川）",
+   "laid_down": "1994-09-09",
+   "launched": "1995-05-31",
+   "commissioned": "1995-11-24",
+   "decommissioned": "2022-12-05",
+   "status": "decommissioned",
+   "homeport": "德山",
+   "country": "JP",
+   "src": "A"
+  },
+  {
+   "name": "いぶき（舊名 くなしり、いしかり）",
+   "zh": "伊吹號",
+   "pennant": "PM-97",
+   "builder": "三菱重工業（下關）",
+   "laid_down": "1997-09-30",
+   "launched": "1998-05-26",
+   "commissioned": "1998-08-26",
+   "decommissioned": "2026-07-31",
+   "status": "decommissioned",
+   "homeport": "高松",
+   "country": "JP",
+   "src": "A"
+  },
+  {
+   "name": "ほろべつ（舊名 みなべ）",
+   "zh": "幌別號",
+   "pennant": "PM-98",
+   "builder": "三菱重工業（下關）",
+   "laid_down": "1997-09-30",
+   "launched": "1998-05-26",
+   "commissioned": "1998-08-26",
+   "status": "active",
+   "homeport": "小樽",
+   "country": "JP",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12",
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

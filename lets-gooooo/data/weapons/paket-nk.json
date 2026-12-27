@@ -1,0 +1,223 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "paket-nk",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "封包-NK 反潛與反魚雷系統",
+  "en": "Paket-NK"
+ },
+ "year": 2008,
+ "maker": "區域科研生產企業（戰術飛彈集團）",
+ "countries": [
+  "RU",
+  "DZ"
+ ],
+ "branches": {
+  "RU": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ]
+ },
+ "summary": "俄國新式水面艦標準配備，同一組發射箱可裝兩種小魚雷：熱動力反潛魚雷打潛艦，火箭動力的 M-15 專門攔截朝自己衝來的魚雷。",
+ "specs": {
+  "range": {
+   "value": 20,
+   "text": "反潛型 20；反魚雷型 1.4",
+   "src": "ru"
+  },
+  "speed_kn": {
+   "value": 50,
+   "text": "最高 50",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 600,
+   "text": "反潛型 600；反魚雷型 800",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paket-NK",
+    "俄文維基百科：Пакет-НК",
+    "法文維基百科：Paket-E/NK"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paket-NK",
+    "俄文維基百科：Пакет-НК",
+    "法文維基百科：Paket-E/NK"
+   ]
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 60,
+   "text": "反潛型 60；反魚雷型 80",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "反潛型雙平面聲納歸向；反魚雷型聲納加慣性導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "反潛型熱動力引擎；反魚雷型固體燃料噴水火箭",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "SM-588 發射箱（1、2、4、8 聯裝）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paket-NK",
+    "俄文維基百科：Пакет-НК",
+    "法文維基百科：Paket-E/NK"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paket-NK",
+    "俄文維基百科：Пакет-НК",
+    "法文維基百科：Paket-E/NK"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "反潛射程",
+   "20",
+   "km",
+   "ru"
+  ],
+  [
+   "攔截距離",
+   "1.4",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "50",
+   "節",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "封包-NK",
+   "year": 2008,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦上聲納聽到來襲魚雷後，發射 M-15 去攔截。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Paket-NK",
+   "url": "https://en.wikipedia.org/wiki/Paket-NK"
+  },
+  "ru": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Пакет-НК",
+   "url": "https://ru.wikipedia.org/wiki/Пакет-НК"
+  }
+ },
+ "aliases": [
+  "paket-nk",
+  "paket-e/nk",
+  "пакет-нк",
+  "封包反魚雷系統",
+  "mtt"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "雙平面聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "熱動力引擎",
+    "note": "反潛型",
+    "src": "A"
+   },
+   {
+    "name": "固體燃料噴水火箭",
+    "note": "反魚雷型",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "60 或 80 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Paket-NK",
+    "俄文維基百科：Пакет-НК",
+    "法文維基百科：Paket-E/NK"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "SM-588 模組發射箱",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "steregushchiy-class",
+    "src": "A"
+   },
+   {
+    "id": "gorshkov-class",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦上專用射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "終端",
+   "method": "聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "外銷型稱為 Paket-E/NK。",
+ "combat_note": "沒有實戰紀錄。"
+}

@@ -1,0 +1,875 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "delta-class",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "platform",
+ "category": "sub",
+ "role": "ssbn",
+ "icon": "ship",
+ "name": {
+  "zh": "德爾塔級彈道飛彈潛艦（667B 系列）",
+  "en": "Delta class (Project 667B/BD/BDR/BDRM)"
+ },
+ "year": 1972,
+ "maker": "北方機械製造廠",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "branches": {
+  "SU": [
+   "navy"
+  ],
+  "RU": [
+   "navy"
+  ]
+ },
+ "summary": "蘇俄海基核武的骨幹，分 I 到 IV 四型共 43 艘。飛彈射程夠遠，不必穿過北約的水下聲納防線就能打到目標。IV 型現在仍在服役。",
+ "specs": {
+  "length_ship_m": {
+   "value": 139,
+   "note": "I 型",
+   "src": "A"
+  },
+  "beam_m": {
+   "value": 12,
+   "src": "A"
+  },
+  "speed_ship_kn": {
+   "value": 12,
+   "src": "A"
+  },
+  "speed_sub_kn": {
+   "value": 25,
+   "src": "A"
+  },
+  "crew": {
+   "value": 120,
+   "src": "A"
+  },
+  "how_it_works": {
+   "value": "2 座壓水式反應爐，推動 2 具渦輪與雙軸",
+   "src": "A"
+  },
+  "quieting": {
+   "value": "II 型起渦輪裝減震器、管路用橡膠隔離，外殼加消音塗層",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 43,
+   "text": "43（I 型 18、II 型 4、III 型 14、IV 型 7）",
+   "src": "A"
+  },
+  "launchers": {
+   "value": "I 型 12 管；II、III、IV 型 16 管",
+   "src": "A"
+  },
+  "displacement_surf_t": {
+   "value": 7800,
+   "text": "7,800（I 型）；9,350（II 型）；8,940（III 型）；10,210（IV 型）",
+   "src": "ja"
+  },
+  "displacement_sub_t": {
+   "value": 10000,
+   "text": "10,000（I 型）；10,500（II 型）；10,600（III 型）；12,100（IV 型）",
+   "src": "ja"
+  },
+  "depth_m": {
+   "value": 450,
+   "text": "極限 450，實用 390",
+   "src": "ja"
+  },
+  "endurance_days": {
+   "value": 80,
+   "text": "約 80",
+   "src": "zh"
+  },
+  "range_nm": {
+   "na": "核動力，航程不受燃料限制"
+  },
+  "submerged_range_nm": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "submerged_days": {
+   "na": "核動力，不必浮出充電；受限於糧食"
+  },
+  "drive_type": {
+   "value": "核動力",
+   "src": "A"
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Delta-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667Б «Мурена»",
+    "俄文維基百科：Подводные лодки проекта 667БД «Мурена-М»",
+    "俄文維基百科：Подводные лодки проекта 667БДР «Кальмар»",
+    "日文維基百科：デルタ型原子力潜水艦",
+    "中文維基百科：667B型核潜艇",
+    "俄文維基百科：Подводные лодки класса Дельта",
+    "法文維基百科：Classe Delta"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Delta-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667Б «Мурена»",
+    "俄文維基百科：Подводные лодки проекта 667БД «Мурена-М»",
+    "俄文維基百科：Подводные лодки проекта 667БДР «Кальмар»",
+    "日文維基百科：デルタ型原子力潜水艦",
+    "中文維基百科：667B型核潜艇",
+    "俄文維基百科：Подводные лодки класса Дельта",
+    "法文維基百科：Classe Delta"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Delta-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667Б «Мурена»",
+    "俄文維基百科：Подводные лодки проекта 667БД «Мурена-М»",
+    "俄文維基百科：Подводные лодки проекта 667БДР «Кальмар»",
+    "日文維基百科：デルタ型原子力潜水艦",
+    "中文維基百科：667B型核潜艇",
+    "俄文維基百科：Подводные лодки класса Дельта",
+    "法文維基百科：Classe Delta"
+   ]
+  },
+  "ew_suite": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Delta-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667Б «Мурена»",
+    "俄文維基百科：Подводные лодки проекта 667БД «Мурена-М»",
+    "俄文維基百科：Подводные лодки проекта 667БДР «Кальмар»",
+    "日文維基百科：デルタ型原子力潜水艦",
+    "中文維基百科：667B型核潜艇",
+    "俄文維基百科：Подводные лодки класса Дельта",
+    "法文維基百科：Classe Delta"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "飛彈",
+   "16",
+   "枚",
+   "A"
+  ],
+  [
+   "建造",
+   "43",
+   "艘",
+   "A"
+  ],
+  [
+   "現役",
+   "5",
+   "艘",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "德爾塔 I 型（667B）",
+   "year": 1972,
+   "src": "A"
+  },
+  {
+   "name": "德爾塔 II 型（667BD）",
+   "year": 1975,
+   "src": "C"
+  },
+  {
+   "name": "德爾塔 III 型（667BDR）",
+   "year": 1976,
+   "src": "D"
+  },
+  {
+   "name": "德爾塔 IV 型（667BDRM）",
+   "year": 1984,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "I 型可以在北極海的海冰邊緣巡邏。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Delta-class submarine",
+   "url": "https://en.wikipedia.org/wiki/Delta-class_submarine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 667Б «Мурена»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_667Б_«Мурена»"
+  },
+  "C": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 667БД «Мурена-М»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_667БД_«Мурена-М»"
+  },
+  "D": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Подводные лодки проекта 667БДР «Кальмар»",
+   "url": "https://ru.wikipedia.org/wiki/Подводные_лодки_проекта_667БДР_«Кальмар»"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：デルタ型原子力潜水艦",
+   "url": "https://ja.wikipedia.org/wiki/デルタ型原子力潜水艦"
+  },
+  "zh": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：667B型核潜艇",
+   "url": "https://zh.wikipedia.org/wiki/667B型核潜艇"
+  }
+ },
+ "aliases": [
+  "delta",
+  "667b",
+  "667bdr",
+  "667bdrm",
+  "德爾塔",
+  "三角洲"
+ ],
+ "equip": {
+  "engine": [
+   {
+    "name": "壓水式反應爐 ×2、蒸汽渦輪 ×2",
+    "note": "雙軸，每軸 38.7 MW",
+    "src": "A"
+   }
+  ],
+  "tube": [
+   {
+    "name": "533 mm 魚雷管 ×4",
+    "src": "A"
+   },
+   {
+    "name": "400 mm 魚雷管 ×2",
+    "src": "A"
+   }
+  ],
+  "torpedo": [
+   {
+    "name": "SET-40 反潛魚雷",
+    "note": "400 mm 管使用",
+    "src": "A"
+   }
+  ],
+  "decoy": [
+   {
+    "name": "MG-44 游動噪音誘餌",
+    "note": "400 mm 管發射",
+    "src": "A"
+   }
+  ],
+  "strike": [
+   {
+    "id": "r-29",
+    "note": "I、II 型",
+    "src": "A"
+   },
+   {
+    "id": "r-29r",
+    "note": "III 型",
+    "src": "D"
+   },
+   {
+    "id": "r-29rm",
+    "note": "IV 型",
+    "src": "A"
+   },
+   {
+    "id": "sineva",
+    "note": "IV 型現用",
+    "src": "A"
+   }
+  ],
+  "cms": [
+   {
+    "name": "Almaz-BDR 作戰系統",
+    "note": "III 型",
+    "src": "zh"
+   }
+  ],
+  "radar_sfc": [
+   {
+    "name": "信天翁",
+    "note": "III 型",
+    "src": "ja"
+   }
+  ],
+  "sonar": [
+   {
+    "name": "刻赤",
+    "note": "I 型",
+    "src": "ja"
+   },
+   {
+    "name": "盧比孔",
+    "note": "II、III 型",
+    "src": "ja"
+   }
+  ],
+  "gun": {
+   "none": "沒有",
+   "src": "A"
+  },
+  "ew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Delta-class submarine",
+    "俄文維基百科：Подводные лодки проекта 667Б «Мурена»",
+    "俄文維基百科：Подводные лодки проекта 667БД «Мурена-М»",
+    "俄文維基百科：Подводные лодки проекта 667БДР «Кальмар»",
+    "日文維基百科：デルタ型原子力潜水艦",
+    "中文維基百科：667B型核潜艇",
+    "俄文維基百科：Подводные лодки класса Дельта",
+    "法文維基百科：Classe Delta"
+   ]
+  }
+ },
+ "combat_note": "沒有實戰使用。",
+ "ships": [
+  {
+   "name": "K-279",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1970-03-30",
+   "launched": "1971-12-20",
+   "commissioned": "1972-12-27",
+   "decommissioned": "1992",
+   "status": "scrapped",
+   "note": "I 型；2001 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-447 Kislovodsk",
+   "zh": "基斯洛沃茨克號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-03-18",
+   "launched": "1972-12-31",
+   "commissioned": "1973-09-30",
+   "decommissioned": "2004",
+   "status": "scrapped",
+   "note": "I 型；2004 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-450",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1971-07-30",
+   "launched": "1973-04-15",
+   "commissioned": "1973-12-29",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型；1998 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-385",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1971-10-20",
+   "launched": "1973-06-18",
+   "commissioned": "1973-12-30",
+   "decommissioned": "1994",
+   "status": "scrapped",
+   "note": "I 型；2003 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-457",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1971-12-31",
+   "launched": "1973-08-25",
+   "commissioned": "1973-12-30",
+   "decommissioned": "1999",
+   "status": "scrapped",
+   "note": "I 型；2003 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-465",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-03-22",
+   "launched": "1973-12-02",
+   "commissioned": "1974-09-30",
+   "decommissioned": "1994",
+   "status": "scrapped",
+   "note": "I 型；2000 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-460",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-06-05",
+   "launched": "1974-02-07",
+   "commissioned": "1974-09-20",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；1998 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-472",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-08-10",
+   "launched": "1974-04-26",
+   "commissioned": "1974-11-14",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；1998 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-475",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1972-10-17",
+   "launched": "1974-06-25",
+   "commissioned": "1974-12-23",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；1998 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-171",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1973-01-24",
+   "launched": "1974-08-04",
+   "commissioned": "1974-12-29",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2001 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-366",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1973-03-06",
+   "launched": "1974-06-08",
+   "commissioned": "1974-12-30",
+   "decommissioned": "1993",
+   "status": "scrapped",
+   "note": "I 型；2003 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-417",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1974-05-09",
+   "launched": "1975-05-06",
+   "commissioned": "1975-12-20",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；1999 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-477",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1974-12-05",
+   "launched": "1975-07-13",
+   "commissioned": "1975-12-30",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2003 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-497",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1975-02-21",
+   "launched": "1976-04-29",
+   "commissioned": "1976-10-31",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2003 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-500",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1975-07-25",
+   "launched": "1976-07-14",
+   "commissioned": "1976-12-19",
+   "decommissioned": "2000",
+   "status": "scrapped",
+   "note": "I 型；2004 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-512",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1976-01-21",
+   "launched": "1976-09-26",
+   "commissioned": "1977-08-18",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2003 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-523",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1976-07-01",
+   "launched": "1977-05-03",
+   "commissioned": "1977-10-30",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "I 型；2000 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-530",
+   "country": "SU",
+   "builder": "列寧共青團船廠（共青城）",
+   "laid_down": "1976-11-05",
+   "launched": "1977-07-23",
+   "commissioned": "1977-12-28",
+   "decommissioned": "1999",
+   "status": "scrapped",
+   "note": "I 型；2001 年拆解",
+   "src": "B"
+  },
+  {
+   "name": "K-182 60 Let Velikogo Oktyabrya",
+   "zh": "偉大十月六十週年號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1973-04-10",
+   "launched": "1975-01-12",
+   "commissioned": "1975-09-30",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "II 型；2000 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-92",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1973-07-09",
+   "launched": "1975-05-03",
+   "commissioned": "1975-12-17",
+   "decommissioned": "1995",
+   "status": "scrapped",
+   "note": "II 型；2000 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-193",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1973-09-03",
+   "launched": "1975-07-01",
+   "commissioned": "1975-12-30",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "II 型；1998 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-421",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1973-11-30",
+   "launched": "1975-07-01",
+   "commissioned": "1975-12-30",
+   "decommissioned": "1996",
+   "status": "scrapped",
+   "note": "II 型；1999 年拆解",
+   "src": "C"
+  },
+  {
+   "name": "K-424",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1974-01-30",
+   "launched": "1975-12-31",
+   "commissioned": "1976-12-30",
+   "decommissioned": "1995-03-28",
+   "status": "scrapped",
+   "note": "III 型；1998 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-441",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1974-05-07",
+   "launched": "1976-05-25",
+   "commissioned": "1976-12-30",
+   "decommissioned": "1995-03-28",
+   "status": "scrapped",
+   "note": "III 型；2000 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-449",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1975-11-19",
+   "launched": "1976-07-29",
+   "commissioned": "1976-12-30",
+   "decommissioned": "2001",
+   "status": "scrapped",
+   "note": "III 型；2003 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-455",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1976-10-16",
+   "launched": "1977-02-16",
+   "commissioned": "1977-08-30",
+   "decommissioned": "2000",
+   "status": "scrapped",
+   "note": "III 型；2003 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-490",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1976-11-06",
+   "launched": "1977-03-21",
+   "commissioned": "1977-10-30",
+   "decommissioned": "2003",
+   "status": "scrapped",
+   "note": "III 型；2006 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-487",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1976-12-09",
+   "launched": "1977-06-04",
+   "commissioned": "1977-12-27",
+   "decommissioned": "1998",
+   "status": "scrapped",
+   "note": "III 型；1999 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-496 Borisoglebsk",
+   "zh": "鮑里索格列布斯克號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "launched": "1977-08-13",
+   "commissioned": "1977-12-30",
+   "decommissioned": "2009-08-14",
+   "status": "scrapped",
+   "note": "III 型；2010 年拆解；來源的日期前後矛盾，未列",
+   "src": "D"
+  },
+  {
+   "name": "K-506 Zelenograd",
+   "zh": "澤廖諾格勒號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1975-12-29",
+   "launched": "1979-03-26",
+   "decommissioned": "2010",
+   "status": "scrapped",
+   "note": "III 型；2016 年拆解；來源的日期前後矛盾，未列",
+   "src": "D"
+  },
+  {
+   "name": "K-211 Petropavlovsk-Kamchatsky",
+   "zh": "堪察加彼得羅巴甫洛夫斯克號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1979-04-19",
+   "launched": "1979-12-13",
+   "commissioned": "1980-08-28",
+   "decommissioned": "2010-11-19",
+   "status": "scrapped",
+   "note": "III 型；2021 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-223 Podolsk",
+   "zh": "波多爾斯克號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1979-11-19",
+   "launched": "1980-04-30",
+   "commissioned": "1980-12-25",
+   "decommissioned": "2016",
+   "status": "scrapped",
+   "note": "III 型；2020 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-180",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1980-04-27",
+   "launched": "1980-11-08",
+   "commissioned": "1981-08-25",
+   "decommissioned": "2003",
+   "status": "scrapped",
+   "note": "III 型；2004 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-433 Svyatoy Georgiy Pobedonosets",
+   "zh": "聖喬治勝利者號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1979-08-24",
+   "launched": "1980-06-20",
+   "commissioned": "1980-12-15",
+   "decommissioned": "2018",
+   "status": "scrapped",
+   "note": "III 型；2022 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-129",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1979-04-09",
+   "launched": "1981-04-15",
+   "commissioned": "1981-11-05",
+   "status": "reserve",
+   "note": "III 型",
+   "src": "D"
+  },
+  {
+   "name": "K-44 Ryazan",
+   "zh": "梁贊號",
+   "country": "SU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1980-01-31",
+   "launched": "1982-01-19",
+   "commissioned": "1982-09-18",
+   "decommissioned": "2023",
+   "status": "scrapped",
+   "note": "III 型；2023 年拆解",
+   "src": "D"
+  },
+  {
+   "name": "K-51 Verkhoturye",
+   "zh": "上圖里耶號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1981-02-23",
+   "launched": "1984-03-07",
+   "commissioned": "1984-12-28",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "note": "IV 型",
+   "src": "A"
+  },
+  {
+   "name": "K-84 Ekaterinburg",
+   "zh": "葉卡捷琳堡號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1982-02-17",
+   "launched": "1985-03-17",
+   "commissioned": "1985-12-30",
+   "decommissioned": "2020",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "note": "IV 型",
+   "src": "A"
+  },
+  {
+   "name": "BS-64 Podmoskovye",
+   "zh": "莫斯科近郊號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1982-12-18",
+   "launched": "1986-02-02",
+   "commissioned": "1986-12-23",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "note": "IV 型；改裝為特種任務潛艦",
+   "src": "A"
+  },
+  {
+   "name": "K-114 Tula",
+   "zh": "圖拉號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1984-02-22",
+   "launched": "1987-01-22",
+   "commissioned": "1987-10-30",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "note": "IV 型",
+   "src": "A"
+  },
+  {
+   "name": "K-117 Bryansk",
+   "zh": "布良斯克號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1985-04-20",
+   "launched": "1988-02-08",
+   "commissioned": "1988-09-30",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "note": "IV 型",
+   "src": "A"
+  },
+  {
+   "name": "K-18 Karelia",
+   "zh": "卡累利阿號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1986-02-07",
+   "launched": "1989-02-02",
+   "commissioned": "1989-10-10",
+   "status": "reserve",
+   "homeport": "北方艦隊",
+   "note": "IV 型",
+   "src": "A"
+  },
+  {
+   "name": "K-407 Novomoskovsk",
+   "zh": "新莫斯科夫斯克號",
+   "country": "RU",
+   "builder": "北方機械製造廠（北德文斯克）",
+   "laid_down": "1987-02-02",
+   "launched": "1990-02-28",
+   "commissioned": "1990-11-27",
+   "status": "active",
+   "homeport": "北方艦隊",
+   "note": "IV 型",
+   "src": "A"
+  }
+ ],
+ "ships_asof": "2026-12"
+}

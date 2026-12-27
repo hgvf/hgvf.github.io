@@ -1,0 +1,228 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tp613",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-heavy",
+ "icon": "torp",
+ "name": {
+  "zh": "613 型重型魚雷（Torped 613）",
+  "en": "Torped 613"
+ },
+ "year": 1983,
+ "maker": "瑞典國營兵工廠（FFV）",
+ "countries": [
+  "SE",
+  "NO",
+  "DK",
+  "PL",
+  "SG"
+ ],
+ "branches": {
+  "SE": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ],
+  "DK": [
+   "navy"
+  ],
+  "PL": [
+   "navy"
+  ],
+  "SG": [
+   "navy"
+  ]
+ },
+ "summary": "瑞典、挪威、丹麥共同開發的線導重型魚雷，燒酒精與過氧化氫，跑得遠又幾乎沒有氣泡尾跡；潛艦、魚雷快艇和岸上固定管都能射。",
+ "signature": [
+  {
+   "name": "過氧化氫推進",
+   "text": "燒高濃度過氧化氫和酒精，廢氣只有水蒸氣和二氧化碳，航跡很淡、跑得又遠。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 30,
+   "text": "30（低速）；20（高速）",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 45,
+   "text": "45 以上",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torped 613",
+    "日文維基百科：Tp 613 (魚雷)",
+    "法文維基百科：Torped 613",
+    "瑞典文維基百科：Torped 613"
+   ]
+  },
+  "weight_kg": {
+   "value": 1765,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.025,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 53.3,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "Hexotonal 高爆藥",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "線導，聲納與尾流歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "過氧化氫與酒精雙燃料活塞引擎",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "潛艦、魚雷快艇、岸防陣地",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Torped 613",
+    "日文維基百科：Tp 613 (魚雷)",
+    "法文維基百科：Torped 613",
+    "瑞典文維基百科：Torped 613"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "30",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "45+",
+   "節",
+   "A"
+  ],
+  [
+   "彈頭",
+   "250",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Tp 611",
+   "year": 1966,
+   "src": "ja"
+  },
+  {
+   "name": "Tp 612",
+   "year": 1975,
+   "src": "ja"
+  },
+  {
+   "name": "Tp 613",
+   "year": 1983,
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "冷戰時期瑞典潛艦、快艇與岸防的主力，由 62 型接替。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Torped 613",
+   "url": "https://en.wikipedia.org/wiki/Torped_613"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：Tp 613 (魚雷)",
+   "url": "https://ja.wikipedia.org/wiki/Tp_613_(魚雷)"
+  }
+ },
+ "aliases": [
+  "torped 613",
+  "tp 613",
+  "tp613",
+  "tp 61",
+  "tp617"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動／被動聲納尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "雙燃料活塞引擎",
+    "note": "過氧化氫與酒精",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "250 kg Hexotonal 彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "慣性觸發與近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "533 mm 魚雷管",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "雙向線導",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "中途",
+   "method": "雙向線導",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "聲納與尾流歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "combat_note": "沒有實戰紀錄。"
+}

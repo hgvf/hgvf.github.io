@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "charles-de-gaulle",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "catobar",
@@ -17,7 +17,19 @@
  "countries": [
   "FR"
  ],
+ "branches": {
+  "FR": [
+   "navy"
+  ]
+ },
  "summary": "法國唯一的航艦，也是美國以外唯一的核動力航艦。4 萬 2 千噸，用兩具蒸汽彈射器放飛疾風 M 與 E-2C，能與美國航艦互相起降。",
+ "signature": [
+  {
+   "name": "美國以外唯一核動力航艦",
+   "text": "用兩座潛艦反應爐推動，配蒸氣彈射器。",
+   "src": "WP"
+  }
+ ],
  "specs": {
   "namesake": {
    "value": "法國總統 Charles de Gaulle",
@@ -63,7 +75,11 @@
    "value": null,
    "searched": [
     "Wikipedia：Charles de Gaulle (R91)",
-    "網路搜尋：Charles de Gaulle (R91) 規格"
+    "網路搜尋：Charles de Gaulle (R91) 規格",
+    "Wikipedia：French aircraft carrier Charles de Gaulle",
+    "Wikipedia（俄文）：Шарль де Голль (авианосец)",
+    "Wikipedia（德文）：Charles de Gaulle (Schiff)",
+    "Wikipedia（法文）：Charles de Gaulle (porte-avions)"
    ]
   },
   "displacement_full_t": {
@@ -88,19 +104,12 @@
    "src": "WP"
   },
   "range_nm": {
-   "value": null,
-   "src": "WP",
-   "searched": [
-    "Wikipedia：Charles de Gaulle（只寫不受燃料限制，食物 45 天）",
-    "Navypedia 搜尋摘要"
-   ]
+   "na": "核動力，航程不受燃料限制"
   },
   "endurance_days": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Charles de Gaulle (R91)",
-    "網路搜尋：Charles de Gaulle (R91) 規格"
-   ]
+   "value": 45,
+   "note": "以食物存量計算",
+   "src": "WP"
   },
   "crew": {
    "value": 1950,
@@ -141,9 +150,8 @@
    "src": "WP"
   },
   "deck": {
-   "value": "全長 261.5 m；斜角甲板 195 m、8.3°",
-   "src": "NP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "全長 261.5 m、最大寬 64.36 m，斜角甲板",
+   "src": "WFRC"
   },
   "unit_cost": {
    "value": "30 億歐元（2001 年）",
@@ -155,34 +163,27 @@
   },
   "arresting": {
    "value": "攔截索 3 條",
-   "src": "NP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WFRC"
   },
   "elevators": {
-   "value": "舷側升降機 ×2，21 × 12 m，載重 36 噸",
-   "src": "NP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "右舷舷側升降機 ×2，21 × 12 m，各載重 36 噸",
+   "src": "WFRC"
   },
   "sortie_rate": {
    "value": "10–15 架次／日（2015 年實戰）",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WP"
   },
   "combat_system": {
-   "value": "SENIT 8；2027 年大修時換 SETIS 3.0",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "SENIT 8",
+   "src": "WFRC"
   },
   "launchers": {
    "value": "Sylver A43 垂直發射 8 管 ×4；Sadral 六聯裝 ×2",
    "src": "WP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Charles de Gaulle (R91)",
-    "網路搜尋：Charles de Gaulle (R91) 規格"
-   ]
+   "value": "SENIT 8 作戰管理系統",
+   "src": "WFRC"
   },
   "datalink": {
    "value": "Link 16",
@@ -396,7 +397,7 @@
     "src": "WP"
    },
    {
-    "name": "20F2 20 mm 機砲",
+    "id": "20f2",
     "note": "×8，原配置",
     "src": "WP"
    }
@@ -417,7 +418,7 @@
     "src": "WP"
    },
    {
-    "name": "NH90 開曼直升機",
+    "id": "nh90",
     "note": "×2",
     "src": "WP"
    },

@@ -1,0 +1,167 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nebo-m",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "ground",
+ "icon": "radar",
+ "name": {
+  "zh": "天空-M 機動雷達系統",
+  "en": "Nebo-M"
+ },
+ "year": null,
+ "maker": "下諾夫哥羅德無線電技術研究所（NNIIRT）",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "ad"
+  ]
+ },
+ "summary": "俄國用來抓匿蹤機的機動雷達組。把公尺波、分公尺波與公分波三種波段的雷達裝在不同卡車上，由指揮車把資料合成一張圖。",
+ "signature": [
+  {
+   "name": "三個頻段的雷達組成一套",
+   "text": "米波、分米波、厘米波雷達各裝一輛車，資料在指揮車裡融合。匿蹤機很難同時躲過三種波長。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "VHF、L 與 X 三種波段（分別由三部雷達車負責）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 600,
+   "text": "600（公尺波車）",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "360 度，三座標",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "主動電子掃描陣列（L、X 波段車）；三座標監視雷達（VHF 車）",
+   "src": "A"
+  },
+  "role": {
+   "value": "偵測匿蹤飛機與彈道飛彈",
+   "src": "A"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "600",
+   "km",
+   "A"
+  ],
+  [
+   "波段",
+   "3",
+   "種",
+   "A"
+  ],
+  [
+   "雷達車",
+   "3",
+   "輛",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "部署在防空部隊前方，用低頻波段先發現匿蹤機，再由高頻波段車精確跟蹤。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Nebo-M",
+   "url": "https://en.wikipedia.org/wiki/Nebo-M"
+  }
+ },
+ "aliases": [
+  "nebo-m",
+  "55zh6m",
+  "55zh6me",
+  "небо-м",
+  "天空-m",
+  "涅博-m"
+ ],
+ "equip": {
+  "platform": [
+   {
+    "name": "24 噸 8×8 卡車",
+    "note": "指揮車 1 輛、雷達車 1–3 輛",
+    "src": "A"
+   },
+   {
+    "name": "BAZ-6909-015 底盤",
+    "src": "A"
+   }
+  ],
+  "missile": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  },
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nebo-M",
+    "俄文維基百科：Небо-М"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2010 年開始生產，2012–2013 年開始交付俄軍",
+  "src": "A"
+ },
+ "variants_note": "由三種雷達車組成：RLM-M（公尺波）、RLM-D（分公尺波，源自對手-G）與 RLM-S（公分波，源自伽馬-S1）。",
+ "combat_note": "沒有查到公開的實戰紀錄。"
+}

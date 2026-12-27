@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "matador",
+ "status": "verified",
+ "revision": "2026-12-26T12:00:00Z",
+ "kind": "munition",
+ "category": "lam",
+ "role": "cruise",
+ "icon": "missile",
+ "name": {
+  "zh": "MGM-1 鬥牛士",
+  "en": "MGM-1 Matador"
+ },
+ "year": 1952,
+ "maker": "馬丁",
+ "countries": [
+  "US",
+  "DE"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "DE": [
+   "air"
+  ]
+ },
+ "summary": "美國第一種服役的地對地巡弋飛彈，放大版的 V-1，帶 5 萬噸級核彈頭。1950 年代部署在西德、南韓與臺灣臺南，後繼者是「權杖」飛彈。",
+ "specs": {
+  "range": {
+   "value": 1000,
+   "text": "400（A 型）；1,000（C 型）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 0.85,
+   "text": "約 1,050 km/h",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 820,
+   "text": "490–820",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 5443,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 11.89,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 121.9,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  },
+  "flight_altitude_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "1,000",
+   "km",
+   "ja"
+  ],
+  [
+   "全重",
+   "5,443",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "助推器把飛彈推離斜架，地面雷達站一路引導到目標上空俯衝。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：MGM-1 Matador",
+   "url": "https://en.wikipedia.org/wiki/MGM-1_Matador"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：MGM-1 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/MGM-1_(ミサイル)"
+  }
+ },
+ "aliases": [
+  "matador",
+  "b-61",
+  "tm-61",
+  "mace",
+  "mgm-13"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "地面雷達追蹤、無線電指令導引",
+    "note": "C 型加 Shanicle 雙曲線導航",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "J33-A-37 渦輪噴射發動機",
+    "note": "固體助推器燃燒 2 秒",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W5 核彈頭",
+    "note": "約 5 萬噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拖車式發射架",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：MGM-1 Matador",
+    "日文維基百科：MGM-1 (ミサイル)",
+    "德文維基百科：MGM-1 Matador",
+    "法文維基百科：MGM-1 Matador",
+    "韓文維基百科：MGM-1 마타도르",
+    "俄文維基百科：MGM-1 Matador",
+    "中文維基百科：MGM-1飛彈"
+   ]
+  }
+ },
+ "variants_note": "A 型為雷達指令導引，C 型增程；改良後繼型為 MGM-13 權杖。",
+ "combat_note": "沒有實戰使用。"
+}

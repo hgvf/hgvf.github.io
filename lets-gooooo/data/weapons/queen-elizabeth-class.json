@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "queen-elizabeth-class",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-26T21:00:00Z",
  "kind": "platform",
  "category": "carrier",
  "role": "stovl",
@@ -16,13 +16,30 @@
  "countries": [
   "GB"
  ],
+ "branches": {
+  "GB": [
+   "navy"
+  ]
+ },
  "summary": "英國海軍史上最大的軍艦，滿載約 8 萬噸，兩艘都在服役。沒有彈射器與攔截索，靠 12° 滑躍甲板起降 F-35B，艦橋分成航行與航空管制兩座艦島。",
+ "signature": [
+  {
+   "name": "雙艦島",
+   "text": "前島管航行、後島管飛行，是唯一採雙艦島的航空母艦級。",
+   "src": "WP"
+  }
+ ],
  "specs": {
   "displacement_std_t": {
    "value": null,
    "searched": [
     "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
+    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格",
+    "Wikipedia（俄文）：Авианосцы типа «Куин Элизабет»",
+    "Wikipedia（德文）：Queen-Elizabeth-Klasse (2017)",
+    "Wikipedia（法文）：Classe Queen Elizabeth (porte-avions)",
+    "Wikipedia（中文）：伊莉莎白女王級航空母艦",
+    "Wikipedia（日文）：クイーン・エリザベス級航空母艦"
    ]
   },
   "displacement_full_t": {
@@ -56,7 +73,12 @@
    "value": null,
    "searched": [
     "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
+    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格",
+    "Wikipedia（俄文）：Авианосцы типа «Куин Элизабет»",
+    "Wikipedia（德文）：Queen-Elizabeth-Klasse (2017)",
+    "Wikipedia（法文）：Classe Queen Elizabeth (porte-avions)",
+    "Wikipedia（中文）：伊莉莎白女王級航空母艦",
+    "Wikipedia（日文）：クイーン・エリザベス級航空母艦"
    ]
   },
   "crew": {
@@ -69,36 +91,16 @@
    "src": "WP"
   },
   "power_shp": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
+   "value": 108000,
+   "src": "WJA"
   },
   "radar": {
    "value": "S1850M 長程對空、Type 997 Artisan 三維",
    "src": "WP"
   },
-  "fire_control": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
-  },
-  "sonar_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
-  },
   "ew_suite": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
+   "value": "艦上沒有列出專屬系統；艦載 Merlin 直升機帶完整電戰裝備",
+   "src": "WP"
   },
   "armament": {
    "value": "方陣 ×3、12.7 mm 機槍；30 mm 砲預留",
@@ -109,9 +111,8 @@
    "src": "WP"
   },
   "deck": {
-   "value": "約 280 × 70 m；12° 滑躍甲板",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "280 × 70 m；12° 滑躍甲板",
+   "src": "RN"
   },
   "built_count": {
    "value": 2,
@@ -135,24 +136,19 @@
   },
   "sortie_rate": {
    "value": "110 架次／日（設計最大）",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WP"
   },
   "combat_system": {
-   "value": "BAE CMS-1",
-   "src": "BAE",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "INTeACT 戰鬥管理系統（BAE Systems）",
+   "src": "INT"
   },
   "launchers": {
    "value": "沒有飛彈發射架，防空靠護衛艦與方陣",
    "src": "WP"
   },
   "integration": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Queen Elizabeth-class aircraft carrier",
-    "網路搜尋：Queen Elizabeth-class aircraft carrier 規格"
-   ]
+   "value": "設計時就把與美國海軍互通列入考量",
+   "src": "WP"
   },
   "datalink": {
    "value": null,
@@ -274,6 +270,11 @@
    "type": "Wikipedia",
    "title": "日文維基百科：クイーン・エリザベス級航空母艦",
    "url": "https://ja.wikipedia.org/wiki/クイーン・エリザベス級航空母艦"
+  },
+  "INT": {
+   "type": "官方",
+   "title": "BAE Systems：INTeACT Combat Management System",
+   "url": "https://www.baesystems.com/en/product/combat-management-systems"
   }
  },
  "variants_note": "兩艘規格相同；曾考慮改成彈射型，2012 年放棄。",
@@ -364,8 +365,8 @@
     "src": "WP"
    },
    {
-    "name": "DS30M Mk 2 30 mm 機砲",
-    "note": "預留 ×4，未裝",
+    "id": "ds30m",
+    "note": "Mk 2；預留 ×4，未裝",
     "src": "WP"
    }
   ],
@@ -385,11 +386,11 @@
     "src": "WP"
    },
    {
-    "name": "野貓直升機",
+    "id": "aw159",
     "src": "WP"
    },
    {
-    "name": "契努克直升機",
+    "id": "ch-47",
     "src": "WP"
    }
   ],

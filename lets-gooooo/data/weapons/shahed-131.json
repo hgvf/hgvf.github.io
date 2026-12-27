@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "shahed-131",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "drone",
  "role": "loitering",
@@ -18,6 +18,17 @@
   "RU",
   "YE"
  ],
+ "branches": {
+  "IR": [
+   "irgc"
+  ],
+  "RU": [
+   "air"
+  ],
+  "YE": [
+   "other"
+  ]
+ },
  "summary": "見證者 136 的小一號，三角翼、後置螺旋槳的自殺無人機。2019 年攻擊沙烏地油廠的無人機是不是它，說法不一。",
  "specs": {
   "range": {
@@ -42,7 +53,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Shahed 131",
-    "Wikipedia：Abqaiq–Khurais attack"
+    "Wikipedia：Abqaiq–Khurais attack",
+    "Wikipedia（德文）：HESA Shahed 131",
+    "Wikipedia（中文）：沙赫德131",
+    "Wikipedia（日文）：シャヘド131"
    ]
   },
   "mtow_kg": {
@@ -53,7 +67,10 @@
    "value": null,
    "searched": [
     "Wikipedia：Shahed 131",
-    "Wikipedia：Abqaiq–Khurais attack"
+    "Wikipedia：Abqaiq–Khurais attack",
+    "Wikipedia（德文）：HESA Shahed 131",
+    "Wikipedia（中文）：沙赫德131",
+    "Wikipedia（日文）：シャヘド131"
    ]
   },
   "length_m": {
@@ -77,13 +94,6 @@
    "value": "汪克爾轉子引擎（仿製 MDR-208），後推螺旋槳",
    "src": "A"
   },
-  "sensors": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Shahed 131",
-    "Wikipedia：Abqaiq–Khurais attack"
-   ]
-  },
   "launch_method": {
    "value": "發射架加助推器",
    "src": "A"
@@ -93,11 +103,8 @@
    "src": "A"
   },
   "engine_maker": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Shahed 131",
-    "Wikipedia：Abqaiq–Khurais attack"
-   ]
+   "value": "Shahed-783／788 轉子引擎，仿北京 MDR-208",
+   "src": "WRU"
   },
   "datalink": {
    "value": null,
@@ -107,13 +114,6 @@
    ]
   },
   "autonomy": {
-   "value": null,
-   "searched": [
-    "Wikipedia：Shahed 131",
-    "Wikipedia：Abqaiq–Khurais attack"
-   ]
-  },
-  "compat_weapons": {
    "value": null,
    "searched": [
     "Wikipedia：Shahed 131",
@@ -212,6 +212,11 @@
    "type": "維基",
    "title": "Wikipedia：Abqaiq–Khurais attack",
    "url": "https://en.wikipedia.org/wiki/Abqaiq–Khurais_attack"
+  },
+  "WRU": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Shahed 131",
+   "url": "https://ru.wikipedia.org/wiki/Shahed_131"
   }
  },
  "variants_note": "年份未查到的型號：Shahed 131（基本型）。",

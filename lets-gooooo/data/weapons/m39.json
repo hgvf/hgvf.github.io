@@ -1,0 +1,205 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m39",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "M39 20 mm 航空機砲",
+  "en": "M39 cannon"
+ },
+ "year": 1952,
+ "maker": "春田兵工廠設計，龐帝克／福特生產",
+ "countries": [
+  "US",
+  "TW",
+  "KR",
+  "BR",
+  "MX",
+  "TH",
+  "CH"
+ ],
+ "branches": {
+  "US": [
+   "air"
+  ],
+  "TW": [
+   "air"
+  ],
+  "KR": [
+   "air"
+  ],
+  "BR": [
+   "air"
+  ],
+  "MX": [
+   "air"
+  ],
+  "TH": [
+   "air"
+  ],
+  "CH": [
+   "air"
+  ]
+ },
+ "summary": "美國以二戰德國毛瑟 MG 213 為藍本做的單管轉膛砲。1953 年初裝在 F-86 上送到韓國試打，擊落 6 架、擊傷 12 架米格機；至今仍是 F-5 戰機的標準機砲。",
+ "specs": {
+  "caliber_mm": {
+   "value": 20,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M39 cannon",
+    "日文維基百科：ポンティアック M39",
+    "德文維基百科：20-mm-Cannon M39",
+    "義大利文維基百科：M39 (cannone)",
+    "中文維基百科：M39機炮"
+   ]
+  },
+  "range_gun": {
+   "value": 5,
+   "text": "有效 2",
+   "src": "ja"
+  },
+  "rate_of_fire": {
+   "value": 1500,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1030,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M39 cannon",
+    "日文維基百科：ポンティアック M39",
+    "德文維基百科：20-mm-Cannon M39",
+    "義大利文維基百科：M39 (cannone)",
+    "中文維基百科：M39機炮"
+   ]
+  },
+  "elevation_deg": {
+   "na": "固定裝在機身，隨飛機瞄準"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M39 cannon",
+    "日文維基百科：ポンティアック M39",
+    "德文維基百科：20-mm-Cannon M39",
+    "義大利文維基百科：M39 (cannone)",
+    "中文維基百科：M39機炮"
+   ]
+  },
+  "weight_t": {
+   "value": 0.081,
+   "src": "A"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "戰機瞄準具",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,500",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,030",
+   "m/s",
+   "A"
+  ],
+  [
+   "全重",
+   "81",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "T-160",
+   "year": 1952,
+   "note": "韓戰試用",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "F-86H、F-100、F-101 與 F-5 的標準機砲，後來多由 M61 取代。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1953",
+   "conflict": "韓戰「GunVal」計畫",
+   "who": "美國空軍 F-86F",
+   "result": "擊落 6 架米格機、擊傷 12 架",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：M39 cannon",
+   "url": "https://en.wikipedia.org/wiki/M39_cannon"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ポンティアック M39",
+   "url": "https://ja.wikipedia.org/wiki/ポンティアック_M39"
+  }
+ },
+ "aliases": [
+  "m39",
+  "m39a2",
+  "t-160",
+  "pontiac m39"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "20×102 mm 砲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "戰機瞄準具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "機身內固定，五膛轉膛",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "F-100 超級軍刀",
+    "src": "A"
+   },
+   {
+    "name": "F-101 巫毒",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "另有 M39A2（F-5E 使用）；條目沒有寫明年份。"
+}

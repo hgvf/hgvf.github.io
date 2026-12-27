@@ -1,0 +1,248 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "a244s",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "torpedo-light",
+ "icon": "torp",
+ "name": {
+  "zh": "A244/S 輕型魚雷",
+  "en": "A244 torpedo"
+ },
+ "year": 1971,
+ "maker": "懷海德（WASS，今李奧納多）",
+ "countries": [
+  "IT",
+  "DZ",
+  "AR",
+  "BD",
+  "CL",
+  "EC",
+  "IN",
+  "ID",
+  "IR",
+  "LY",
+  "MY",
+  "NG"
+ ],
+ "branches": {
+  "IT": [
+   "navy"
+  ],
+  "DZ": [
+   "navy"
+  ],
+  "AR": [
+   "navy"
+  ],
+  "BD": [
+   "navy"
+  ],
+  "CL": [
+   "navy"
+  ],
+  "EC": [
+   "navy"
+  ],
+  "IN": [
+   "navy"
+  ],
+  "ID": [
+   "navy"
+  ],
+  "IR": [
+   "navy"
+  ],
+  "LY": [
+   "navy"
+  ],
+  "MY": [
+   "navy"
+  ],
+  "NG": [
+   "navy"
+  ]
+ },
+ "summary": "義大利設計來取代美國 Mk 44 的輕型反潛魚雷，尺寸相同、可用同一種 Mk 32 發射管，成了各國海軍最常見的外銷輕型魚雷之一；中國的魚七與印度的 NST58 都以它為本。",
+ "specs": {
+  "range": {
+   "value": 13.5,
+   "text": "Mod 3；早期型 6–6.5",
+   "src": "A"
+  },
+  "speed_kn": {
+   "value": 39,
+   "text": "30–39",
+   "src": "A"
+  },
+  "depth_m": {
+   "value": 600,
+   "text": "10 到 600 以上",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 254,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.75,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 32.4,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 45.4,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆，符合鈍感彈藥標準",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "主動／被動聲納歸向（CIACIO-S 尋標器）",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "氯化銀／鎂海水電池，對轉雙槳無刷電動機",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "水面艦、直升機與巡邏機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "14.5 萬美元",
+   "src": "ja"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "13.5",
+   "km",
+   "A"
+  ],
+  [
+   "航速",
+   "39",
+   "節",
+   "A"
+  ],
+  [
+   "下潛",
+   "600+",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "A244",
+   "year": 1971,
+   "note": "單頻尋標器",
+   "src": "A"
+  },
+  {
+   "name": "A244/S",
+   "year": 1984,
+   "note": "三頻脈波、可設定程式的尋標器",
+   "src": "A"
+  },
+  {
+   "name": "A244/S Mod 3",
+   "year": 1998,
+   "note": "改用 MU90 的導引技術，射程加倍",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "水面艦從魚雷管射出，或由直升機投下，入水後按設定路線搜索潛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：A244 torpedo",
+   "url": "https://en.wikipedia.org/wiki/A244_torpedo"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：A244",
+   "url": "https://ja.wikipedia.org/wiki/A244"
+  }
+ },
+ "aliases": [
+  "a244",
+  "a244/s mod 3",
+  "a-244/s",
+  "a244 魚雷"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "CIACIO-S 聲納尋標器",
+    "note": "Mod 3",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "對轉雙槳電動機",
+    "note": "海水電池",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "45.4 kg 高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與近炸引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "mk32",
+    "note": "符合北約 12.75 吋標準",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：A244 torpedo",
+    "日文維基百科：A244",
+    "德文維基百科：A244/S",
+    "法文維基百科：Torpille A244/S",
+    "義大利文維基百科：A244/S"
+   ]
+  }
+ },
+ "guidance": [
+  {
+   "phase": "搜索",
+   "method": "依程式走搜索路線，三種頻率脈波",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "主動／被動聲納歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "combat_note": "查過的資料沒有實戰命中紀錄。"
+}

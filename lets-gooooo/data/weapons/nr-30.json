@@ -1,0 +1,196 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nr-30",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "NR-30 30 mm 航空機砲",
+  "en": "Nudelman-Rikhter NR-30"
+ },
+ "year": 1954,
+ "maker": "OKB-16 設計局",
+ "countries": [
+  "RU",
+  "CN",
+  "PK",
+  "VN",
+  "EG",
+  "PL",
+  "SU",
+  "SY"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "PK": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "EG": [
+   "air"
+  ],
+  "PL": [
+   "air"
+  ],
+  "SU": [
+   "navy"
+  ],
+  "SY": [
+   "navy"
+  ]
+ },
+ "summary": "米格-15 同時裝 23 mm 快砲和 37 mm 重砲，彈道完全兜不攏；NR-30 折衷兩者，一種砲就夠了，成為米格-19、早期米格-21 與蘇-7 的主砲。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "de"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nudelman-Rikhter NR-30",
+    "德文維基百科：Nudelman-Richter NR-30",
+    "義大利文維基百科：Nudelman-Rikhter NR-30",
+    "俄文維基百科：НР-30",
+    "瑞典文維基百科：Nudelman-Richter NR-30",
+    "中文維基百科：NR-30機炮"
+   ]
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nudelman-Rikhter NR-30",
+    "德文維基百科：Nudelman-Richter NR-30",
+    "義大利文維基百科：Nudelman-Rikhter NR-30",
+    "俄文維基百科：НР-30",
+    "瑞典文維基百科：Nudelman-Richter NR-30",
+    "中文維基百科：NR-30機炮"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 900,
+   "text": "850–1,000",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 780,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Nudelman-Rikhter NR-30",
+    "德文維基百科：Nudelman-Richter NR-30",
+    "義大利文維基百科：Nudelman-Rikhter NR-30",
+    "俄文維基百科：НР-30",
+    "瑞典文維基百科：Nudelman-Richter NR-30",
+    "中文維基百科：NR-30機炮"
+   ]
+  },
+  "elevation_deg": {
+   "na": "固定裝在機身，隨飛機瞄準"
+  },
+  "ready_rounds": {
+   "value": 70,
+   "text": "每門通常 70",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.066,
+   "src": "A"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "戰機瞄準具",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "900",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "780",
+   "m/s",
+   "A"
+  ],
+  [
+   "全重",
+   "66",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "蘇聯、中國與盟邦廣泛使用；巴基斯坦的 F-6C 一直用到 2002 年。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Nudelman-Rikhter NR-30",
+   "url": "https://en.wikipedia.org/wiki/Nudelman-Rikhter_NR-30"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Nudelman-Richter NR-30",
+   "url": "https://de.wikipedia.org/wiki/Nudelman-Richter_NR-30"
+  }
+ },
+ "aliases": [
+  "nr-30",
+  "нр-30",
+  "nudelman-rikhter nr-30",
+  "30-1 式機砲"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×155 mm 砲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "戰機瞄準具",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "機翼根或機身固定，短後座",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "mig-21",
+    "note": "早期型",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "中國仿製型稱為 30-1 式，用於殲-6。",
+ "combat_note": "搭載機的戰史見各機頁面。"
+}

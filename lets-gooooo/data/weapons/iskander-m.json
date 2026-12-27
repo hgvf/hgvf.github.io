@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "iskander-m",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "munition",
  "category": "ballistic",
  "role": "srbm",
@@ -19,6 +19,20 @@
   "DZ",
   "BY"
  ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "AM": [
+   "army"
+  ],
+  "DZ": [
+   "army"
+  ],
+  "BY": [
+   "army"
+  ]
+ },
  "summary": "俄國的車載短程彈道飛彈，彈道壓得低、飛行中會閃，還會放誘餌。2023 年 5 月 16 日與匕首、口徑一起射向基輔。",
  "specs": {
   "range": {
@@ -57,12 +71,10 @@
    "src": "A"
   },
   "accuracy_cep_m": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K720 Iskander",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": 5,
+   "text": "5–7",
+   "note": "末端光電導引時",
+   "src": "A"
   },
   "apogee_km": {
    "value": 50,
@@ -98,12 +110,9 @@
    ]
   },
   "warhead_count": {
-   "value": null,
-   "searched": [
-    "Wikipedia：9K720 Iskander",
-    "The War Zone：基輔遭遇最複雜的一次齊射",
-    "Kyiv Independent：防空一夜擊落 18 枚飛彈"
-   ]
+   "value": 1,
+   "note": "可選集束、破片、穿地等",
+   "src": "A"
   },
   "stages": {
    "value": "單節固體燃料",
@@ -111,6 +120,15 @@
   },
   "decoys": {
    "value": "有，部分批次會釋放",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 50,
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "note": "發射車",
    "src": "A"
   }
  },

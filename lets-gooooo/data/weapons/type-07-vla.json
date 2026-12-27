@@ -1,0 +1,208 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "type-07-vla",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "munition",
+ "category": "asw",
+ "role": "rocket",
+ "icon": "torp",
+ "name": {
+  "zh": "07 式垂直發射反潛火箭",
+  "en": "Type 07 vertical-launch anti-submarine rocket"
+ },
+ "year": 2007,
+ "maker": "三菱重工業",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "日本自製的垂直發射反潛火箭，飛得比美製阿斯洛克更快更遠。因為是超音速，魚雷丟出來之前要先用降落傘減速，光這個難題就讓開發延長了兩年。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "text": "30 以上",
+   "src": "A"
+  },
+  "speed_kn": {
+   "na": "空中以超音速飛行"
+  },
+  "depth_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 07 vertical-launch anti-submarine rocket",
+    "德文維基百科：Typ 07 VL-ASROC",
+    "法文維基百科：Type 07 VL-ASROC",
+    "義大利文維基百科：Type 07 SUM",
+    "日文維基百科：07式垂直発射魚雷投射ロケット",
+    "韓文維基百科：07식 수직발사어뢰투사로켓"
+   ]
+  },
+  "weight_kg": {
+   "value": 1284,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6.535,
+   "src": "de"
+  },
+  "diameter_cm": {
+   "value": 45,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "na": "酬載是魚雷"
+  },
+  "warhead_type": {
+   "value": "97 式或 12 式短魚雷",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性導引",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩級固體火箭，推力向量控制",
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "Mk 41 垂直發射系統",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 07 vertical-launch anti-submarine rocket",
+    "德文維基百科：Typ 07 VL-ASROC",
+    "法文維基百科：Type 07 VL-ASROC",
+    "義大利文維基百科：Type 07 SUM",
+    "日文維基百科：07式垂直発射魚雷投射ロケット",
+    "韓文維基百科：07식 수직발사어뢰투사로켓"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 07 vertical-launch anti-submarine rocket",
+    "德文維基百科：Typ 07 VL-ASROC",
+    "法文維基百科：Type 07 VL-ASROC",
+    "義大利文維基百科：Type 07 SUM",
+    "日文維基百科：07式垂直発射魚雷投射ロケット",
+    "韓文維基百科：07식 수직발사어뢰투사로켓"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "30+",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "1,284",
+   "公斤",
+   "A"
+  ],
+  [
+   "全長",
+   "6.54",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "護衛艦從遠處攻擊聲納發現的潛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Type 07 vertical-launch anti-submarine rocket",
+   "url": "https://en.wikipedia.org/wiki/Type_07_vertical-launch_anti-submarine_rocket"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Typ 07 VL-ASROC",
+   "url": "https://de.wikipedia.org/wiki/Typ_07_VL-ASROC"
+  }
+ },
+ "aliases": [
+  "07式垂直発射魚雷投射ロケット",
+  "新アスロック",
+  "new asroc",
+  "07 式反潛飛彈"
+ ],
+ "equip": {
+  "seeker": {
+   "none": "由放出的魚雷負責歸向",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "兩級固體火箭引擎",
+    "note": "推力向量控制",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "id": "type-97-torpedo",
+    "src": "A"
+   },
+   {
+    "id": "type-12-torpedo",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Type 07 vertical-launch anti-submarine rocket",
+    "德文維基百科：Typ 07 VL-ASROC",
+    "法文維基百科：Type 07 VL-ASROC",
+    "義大利文維基百科：Type 07 SUM",
+    "日文維基百科：07式垂直発射魚雷投射ロケット",
+    "韓文維基百科：07식 수직발사어뢰투사로켓"
+   ]
+  },
+  "launcher": [
+   {
+    "id": "mk41",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦上聲納與射控系統",
+    "src": "A"
+   }
+  ]
+ },
+ "guidance": [
+  {
+   "phase": "飛行",
+   "method": "慣性導引",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "終端",
+   "method": "短魚雷入水後自行歸向",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "variants_note": "沒有分型。",
+ "combat_note": "沒有實戰紀錄。"
+}

@@ -1,0 +1,180 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "an-tpq-37",
+ "status": "verified",
+ "revision": "2026-12-26T21:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "ground",
+ "icon": "radar",
+ "name": {
+  "zh": "AN/TPQ-37 火力發現者砲兵定位雷達",
+  "en": "AN/TPQ-37 Firefinder radar"
+ },
+ "year": 1980,
+ "maker": "休斯飛機、ThalesRaytheonSystems",
+ "countries": [
+  "US",
+  "IL",
+  "KR",
+  "TW",
+  "IN"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "IL": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "TW": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ]
+ },
+ "summary": "能從天上抓到砲彈與火箭彈，算出對方火砲在哪裡，再叫自己的火砲還擊。1970 年代末由休斯開發，1980 年開始服役，2010 年延坪島砲擊時韓軍就靠它鎖定北韓砲兵。",
+ "signature": [
+  {
+   "name": "用雷達抓砲彈找大砲",
+   "text": "不找飛機，專門追蹤飛在空中的砲彈與火箭彈，反推發射陣地，幾秒內就能算出位置。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "S 波段（15 個頻道）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 50,
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "相位陣列砲兵定位雷達",
+   "src": "A"
+  },
+  "role": {
+   "value": "偵測來襲砲彈與火箭彈，反推發射位置",
+   "src": "A"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/TPQ-37 Firefinder radar",
+    "Wikipedia：Bombardment of Yeonpyeong",
+    "韓文維基百科：AN/TPQ-37 파이어파인더"
+   ]
+  },
+  "skim_range_km": {
+   "na": "只看空中的砲彈，沒有貼海目標的問題"
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/TPQ-37 Firefinder radar",
+    "Wikipedia：Bombardment of Yeonpyeong",
+    "韓文維基百科：AN/TPQ-37 파이어파인더"
+   ]
+  },
+  "tracks": {
+   "value": "同時最多 10 個目標",
+   "src": "ko"
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/TPQ-37 Firefinder radar",
+    "Wikipedia：Bombardment of Yeonpyeong",
+    "韓文維基百科：AN/TPQ-37 파이어파인더"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：AN/TPQ-37 Firefinder radar",
+    "Wikipedia：Bombardment of Yeonpyeong",
+    "韓文維基百科：AN/TPQ-37 파이어파인더"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "50",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AN/TPQ-37",
+   "year": 1980,
+   "note": "最初作戰能力",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "天線車立在後方，盯著地平線上方；砲彈一出現就追蹤、算出彈道，通知砲兵反擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2010-11-23",
+   "conflict": "延坪島砲擊事件",
+   "who": "韓國陸戰隊",
+   "result": "用來追查北韓砲兵位置，供 K9 自走砲還擊",
+   "src": "Y"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：AN/TPQ-37 Firefinder radar",
+   "url": "https://en.wikipedia.org/wiki/AN/TPQ-37_Firefinder_radar"
+  },
+  "Y": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Bombardment of Yeonpyeong",
+   "url": "https://en.wikipedia.org/wiki/Bombardment_of_Yeonpyeong"
+  },
+  "ko": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：AN/TPQ-37 파이어파인더",
+   "url": "https://ko.wikipedia.org/wiki/AN/TPQ-37_파이어파인더"
+  }
+ },
+ "aliases": [
+  "firefinder",
+  "tpq-37",
+  "火力發現者",
+  "反砲兵雷達",
+  "砲兵雷達"
+ ],
+ "equip": {
+  "partner": [
+   {
+    "name": "AN/TPQ-36",
+    "note": "較短程的同系列雷達",
+    "src": "A"
+   }
+  ],
+  "missile": {
+   "none": "純粹定位雷達，不導引飛彈",
+   "src": "A"
+  },
+  "platform": [
+   {
+    "name": "卡車拖曳的天線車與指揮方艙",
+    "src": "A"
+   }
+  ]
+ }
+}

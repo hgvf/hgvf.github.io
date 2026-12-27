@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "fcs-3",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "multifunction",
+ "icon": "radar",
+ "name": {
+  "zh": "FCS-3 艦載多功能雷達與射控系統",
+  "en": "FCS-3"
+ },
+ "year": null,
+ "maker": "日本防衛省技術研究本部",
+ "countries": [
+  "JP"
+ ],
+ "branches": {
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "日本自製的艦載主動相位陣列雷達與射控系統，大陣面搜索跟蹤、小陣面照明導引，裝在日向級、秋月級與朝日級護衛艦上。",
+ "signature": [
+  {
+   "name": "大小兩組陣面",
+   "text": "大的 C 頻段陣面負責搜索與追蹤，小的 X 頻段陣面負責射控照射。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "band": {
+   "value": "C 波段（搜索跟蹤）與 X 波段（射控）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 200,
+   "text": "200 以上（早期型）",
+   "src": "ja"
+  },
+  "tracks": {
+   "value": "約 300 個（早期型）",
+   "src": "ja"
+  },
+  "coverage": {
+   "value": "四面固定陣列，涵蓋 360 度",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "主動電子掃描陣列",
+   "src": "A"
+  },
+  "role": {
+   "value": "對空搜索、跟蹤與導引海麻雀改良型",
+   "src": "A"
+  },
+  "array_width_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FCS-3",
+    "日文維基百科：FCS-3",
+    "法文維基百科：FCS-3",
+    "韓文維基百科：FCS-3",
+    "俄文維基百科：FCS-3",
+    "中文維基百科：FCS-3"
+   ]
+  },
+  "peak_power": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FCS-3",
+    "日文維基百科：FCS-3",
+    "法文維基百科：FCS-3",
+    "韓文維基百科：FCS-3",
+    "俄文維基百科：FCS-3",
+    "中文維基百科：FCS-3"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FCS-3",
+    "日文維基百科：FCS-3",
+    "法文維基百科：FCS-3",
+    "韓文維基百科：FCS-3",
+    "俄文維基百科：FCS-3",
+    "中文維基百科：FCS-3"
+   ]
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FCS-3",
+    "日文維基百科：FCS-3",
+    "法文維基百科：FCS-3",
+    "韓文維基百科：FCS-3",
+    "俄文維基百科：FCS-3",
+    "中文維基百科：FCS-3"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "跟蹤",
+   "300",
+   "個",
+   "A"
+  ],
+  [
+   "陣面",
+   "4",
+   "面",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "替護衛艦擋住貼海飛行的反艦飛彈，並能保護旁邊的船。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：FCS-3",
+   "url": "https://en.wikipedia.org/wiki/FCS-3"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：FCS-3",
+   "url": "https://ja.wikipedia.org/wiki/FCS-3"
+  }
+ },
+ "aliases": [
+  "fcs-3",
+  "fcs-3a",
+  "ops-50",
+  "00式射撃指揮装置3型",
+  "00式射撃指揮装置"
+ ],
+ "equip": {
+  "missile": [
+   {
+    "id": "essm",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "hyuga-class",
+    "note": "首次搭載",
+    "src": "A"
+   },
+   {
+    "id": "akizuki-class",
+    "note": "FCS-3A",
+    "src": "A"
+   },
+   {
+    "id": "asahi-class",
+    "note": "改用氮化鎵",
+    "src": "A"
+   },
+   {
+    "id": "izumo-class",
+    "note": "OPS-50，省略射控功能",
+    "src": "A"
+   }
+  ],
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：FCS-3",
+    "日文維基百科：FCS-3",
+    "法文維基百科：FCS-3",
+    "韓文維基百科：FCS-3",
+    "俄文維基百科：FCS-3",
+    "中文維基百科：FCS-3"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "2000 年定型為 00 式；2007 年首次裝上日向級護衛艦",
+  "src": "A"
+ },
+ "variants_note": "FCS-3 裝在日向級；FCS-3A 裝在秋月級，換氮化鎵模組後探測距離接近兩倍；OPS-50 裝在出雲級，沒有射控功能。",
+ "combat_note": "沒有參加過實戰。"
+}

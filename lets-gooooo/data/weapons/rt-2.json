@@ -1,0 +1,231 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rt-2",
+ "status": "verified",
+ "revision": "2026-12-25T16:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "icbm",
+ "icon": "missile",
+ "name": {
+  "zh": "RT-2 洲際彈道飛彈（SS-13）",
+  "en": "RT-2 (SS-13 Savage)"
+ },
+ "year": 1968,
+ "maker": "OKB-1（科羅廖夫設計局）",
+ "countries": [
+  "SU"
+ ],
+ "branches": {
+  "SU": [
+   "rocket"
+  ]
+ },
+ "summary": "蘇聯第一種固體燃料洲際飛彈，概念和義勇兵相同。蘇聯當時固體火箭技術不成熟，只部署約 60 枚，但它的上面兩節後來發展成機動型飛彈，是白楊飛彈的遠祖。",
+ "specs": {
+  "range": {
+   "value": 10000,
+   "text": "9,400–10,000",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-2",
+    "俄文維基百科：РТ-2",
+    "德文維基百科：RS-12 (Rakete)",
+    "法文維基百科：RT-2"
+   ]
+  },
+  "weight_kg": {
+   "value": 45100,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 21.5,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 170,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 600,
+   "note": "投擲重量",
+   "src": "R"
+  },
+  "accuracy_cep_m": {
+   "value": 1900,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-2",
+    "俄文維基百科：РТ-2",
+    "德文維基百科：RS-12 (Rakete)",
+    "法文維基百科：RT-2"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-2",
+    "俄文維基百科：РТ-2",
+    "德文維基百科：RS-12 (Rakete)",
+    "法文維基百科：RT-2"
+   ]
+  },
+  "basing": {
+   "value": "發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 5,
+   "text": "3–5",
+   "src": "R"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "3 節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "RT-2P 彈頭艙另裝多具誘餌",
+   "src": "de"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-2",
+    "俄文維基百科：РТ-2",
+    "德文維基百科：RS-12 (Rakete)",
+    "法文維基百科：RT-2"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "10,000",
+   "km",
+   "A"
+  ],
+  [
+   "部署",
+   "約 60",
+   "枚",
+   "A"
+  ],
+  [
+   "CEP",
+   "1.9",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "RT-2（8K98）",
+   "year": 1968,
+   "src": "A"
+  },
+  {
+   "name": "RT-2P（8K98P）",
+   "year": 1972,
+   "note": "改良型，用到 1994 年",
+   "src": "R"
+  }
+ ],
+ "usage": [
+  {
+   "text": "固體燃料不必加注，3 到 5 分鐘內就能發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：RT-2",
+   "url": "https://en.wikipedia.org/wiki/RT-2"
+  },
+  "R": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：РТ-2",
+   "url": "https://ru.wikipedia.org/wiki/РТ-2"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：RS-12 (Rakete)",
+   "url": "https://de.wikipedia.org/wiki/RS-12_(Rakete)"
+  }
+ },
+ "aliases": [
+  "ss-13",
+  "savage",
+  "8k98",
+  "rs-12"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "自主式慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "三節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "單顆熱核彈頭",
+    "note": "60 萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RT-2",
+    "俄文維基百科：РТ-2",
+    "德文維基百科：RS-12 (Rakete)",
+    "法文維基百科：RT-2"
+   ]
+  },
+  "launcher": [
+   {
+    "name": "發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "蘇聯戰略火箭軍約什卡爾奧拉飛彈基地",
+    "src": "A"
+   }
+  ]
+ },
+ "combat_note": "沒有實戰使用。",
+ "units": [
+  {
+   "name": "Yoshkar-Ola missile field",
+   "zh": "約什卡爾奧拉飛彈基地",
+   "country": "SU",
+   "branch": "戰略火箭軍",
+   "base": "馬里自治共和國",
+   "qty": 60,
+   "status": "retired",
+   "note": "約 60 枚",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}

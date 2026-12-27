@@ -1,0 +1,190 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gsh-30-1",
+ "status": "verified",
+ "revision": "2026-12-26T23:23:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aircraft",
+ "icon": "gun",
+ "name": {
+  "zh": "GSh-30-1 30 mm 航空機砲",
+  "en": "Gryazev-Shipunov GSh-30-1"
+ },
+ "year": 1980,
+ "maker": "伊熱夫斯克機械廠",
+ "countries": [
+  "RU",
+  "IN",
+  "CN",
+  "UA",
+  "DZ",
+  "VN",
+  "MY"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "DZ": [
+   "air"
+  ],
+  "VN": [
+   "air"
+  ],
+  "MY": [
+   "air"
+  ]
+ },
+ "summary": "米格-29 與蘇-27 系列的機砲，只有 46 公斤，是最輕的 30 mm 機砲之一。砲管後面套著水箱，靠水蒸發降溫；配合雷射測距，據稱三到五發就能打下一架飛機。",
+ "signature": [
+  {
+   "name": "砲管外套水箱",
+   "text": "水受熱蒸發帶走熱量，讓單管 30 mm 砲能承受高射速，重量只有 46 公斤。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "de"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gryazev-Shipunov GSh-30-1",
+    "德文維基百科：Grjasew-Schipunow GSch-301",
+    "法文維基百科：Griazev-Chipounov GCh-30-1",
+    "義大利文維基百科：Gryazev-Shipunov GSh-301",
+    "日文維基百科：GSh-30-1 (機関砲)",
+    "俄文維基百科：ГШ-30-1",
+    "土耳其文維基百科：GŞ-30-1",
+    "中文維基百科：GSh-30-1機炮"
+   ]
+  },
+  "range_gun": {
+   "value": 1.8,
+   "text": "對空 0.2–1.8",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1500,
+   "text": "1,500–1,800",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 900,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Gryazev-Shipunov GSh-30-1",
+    "德文維基百科：Grjasew-Schipunow GSch-301",
+    "法文維基百科：Griazev-Chipounov GCh-30-1",
+    "義大利文維基百科：Gryazev-Shipunov GSh-301",
+    "日文維基百科：GSh-30-1 (機関砲)",
+    "俄文維基百科：ГШ-30-1",
+    "土耳其文維基百科：GŞ-30-1",
+    "中文維基百科：GSh-30-1機炮"
+   ]
+  },
+  "elevation_deg": {
+   "na": "固定裝在機身，隨飛機瞄準"
+  },
+  "ready_rounds": {
+   "value": 150,
+   "text": "蘇-27 系列",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.046,
+   "src": "A"
+  },
+  "crew": {
+   "na": "由飛行員射擊"
+  },
+  "fire_control": {
+   "value": "雷射測距與戰機瞄準系統",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射速",
+   "1,500",
+   "發/分",
+   "A"
+  ],
+  [
+   "全重",
+   "46",
+   "公斤",
+   "A"
+  ],
+  [
+   "砲管壽命",
+   "2,000",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "蘇愷側衛系列裝在右翼根，備彈 150 發。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Gryazev-Shipunov GSh-30-1",
+   "url": "https://en.wikipedia.org/wiki/Gryazev-Shipunov_GSh-30-1"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Grjasew-Schipunow GSch-301",
+   "url": "https://de.wikipedia.org/wiki/Grjasew-Schipunow_GSch-301"
+  }
+ },
+ "aliases": [
+  "gsh-30-1",
+  "gsh-301",
+  "гш-301",
+  "9a-4071k"
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×165 mm 砲彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "雷射測距儀與瞄準系統",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "翼根固定，短後座、蒸發水冷",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "沒有分型。",
+ "combat_note": "搭載機的戰史見各機頁面。"
+}

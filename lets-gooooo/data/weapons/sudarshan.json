@@ -1,0 +1,182 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sudarshan",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "munition",
+ "category": "bomb",
+ "role": "guided",
+ "icon": "missile",
+ "name": {
+  "zh": "蘇達善雷射導引炸彈",
+  "en": "Sudarshan laser-guided bomb"
+ },
+ "year": 2013,
+ "maker": "巴拉特電子（ADE 設計）",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "air"
+  ]
+ },
+ "summary": "印度第一款自製的雷射導引炸彈套件，裝在 450 公斤級傳統炸彈上。名字取自印度教毗濕奴神手上的神輪。",
+ "specs": {
+  "range": {
+   "value": 9,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 450,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雷射駕束導引",
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "450 公斤級高爆炸彈",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 450,
+   "note": "炸彈本體重量",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.8,
+   "note": "彙整網站的數字",
+   "src": "G"
+  },
+  "diameter_cm": {
+   "value": 35,
+   "note": "彙整網站的數字",
+   "src": "G"
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sudarshan laser-guided bomb",
+    "GlobalMilitary：Sudarshan LGB",
+    "India TV：Know more about India's first laser-guided bomb Sudarshan"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sudarshan laser-guided bomb",
+    "GlobalMilitary：Sudarshan LGB",
+    "India TV：Know more about India's first laser-guided bomb Sudarshan"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "重量",
+   "450",
+   "公斤",
+   "A"
+  ],
+  [
+   "射程",
+   "9",
+   "km",
+   "A"
+  ],
+  [
+   "誤差",
+   "10",
+   "公尺",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "給印度空軍的攻擊機打地面固定目標，減少對進口套件的依賴。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sudarshan laser-guided bomb",
+   "url": "https://en.wikipedia.org/wiki/Sudarshan_laser-guided_bomb"
+  },
+  "G": {
+   "type": "資料庫",
+   "title": "GlobalMilitary：Sudarshan LGB",
+   "url": "https://www.globalmilitary.net/bombs/sudarshan-lgb"
+  }
+ },
+ "aliases": [
+  "sudarshan",
+  "sudarshan lgb",
+  "सुदर्शन",
+  "妙見神輪"
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷射尋標器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "450 kg 級通用炸彈",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sudarshan laser-guided bomb",
+    "GlobalMilitary：Sudarshan LGB",
+    "India TV：Know more about India's first laser-guided bomb Sudarshan"
+   ]
+  },
+  "platform": [
+   {
+    "id": "mirage-2000",
+    "src": "A"
+   },
+   {
+    "id": "jaguar",
+    "src": "A"
+   },
+   {
+    "id": "mig-29",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "src": "A"
+   },
+   {
+    "id": "tejas",
+    "src": "A"
+   },
+   {
+    "name": "MiG-27 攻擊機",
+    "note": "已退役",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "機上或地面雷射標定裝置",
+    "src": "A"
+   }
+  ]
+ },
+ "variants_note": "條目只列出這一種量產型。",
+ "combat_note": "沒有查到實戰紀錄。"
+}

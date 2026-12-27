@@ -2,7 +2,7 @@
  "schema": "lets-weapon/1",
  "id": "s-400",
  "status": "verified",
- "revision": "2026-12-25T13:34:30Z",
+ "revision": "2026-12-25T15:00:00Z",
  "kind": "platform",
  "category": "airdefense",
  "role": "lrad",
@@ -21,6 +21,26 @@
   "BY",
   "DZ"
  ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "CN": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "BY": [
+   "air"
+  ],
+  "DZ": [
+   "ad"
+  ]
+ },
  "summary": "俄國長程防空系統，同一個營可混裝四種飛彈，最遠宣稱 400 公里。土耳其買它導致被踢出 F-35 計畫；烏克蘭用無人機與飛彈擊毀過多套。",
  "specs": {
   "compat_missiles": {
@@ -65,12 +85,11 @@
   "engage_count": {
    "value": 36,
    "src": "WP",
-   "note": "整套系統同時接戰 36 個、導引 72 枚；搜尋或摘要取得，待核對原文"
+   "note": "整套系統同時接戰 36 個、導引 72 枚"
   },
   "tracks": {
-   "value": "91N6E 最多約 300 條航跡",
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "value": "同時偵測 300 個目標、追蹤其中 100 個",
+   "src": "WDE"
   },
   "c2": {
    "value": "30K6E 管制系統、55K6E 指揮車",
@@ -78,15 +97,11 @@
   },
   "integration": {
    "value": "可指揮 S-300PMU1／PMU2，與鎧甲系統分層",
-   "src": "APA",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WP"
   },
   "datalink": {
-   "value": null,
-   "searched": [
-    "Wikipedia：S-400 Triumf",
-    "網路搜尋：S-400 Triumf 規格"
-   ]
+   "value": "飛彈以雙向資料鏈接收航向修正",
+   "src": "WDE"
   },
   "reaction_time_s": {
    "value": 10,
@@ -95,8 +110,7 @@
   },
   "emplace_min": {
    "value": 5,
-   "src": "WP",
-   "note": "搜尋或摘要取得，待核對原文"
+   "src": "WP"
   },
   "mobility": {
    "value": "輪式，公路 60 km/h",
@@ -105,13 +119,15 @@
   "crew": {
    "value": 5,
    "src": "APA",
-   "note": "55K6E 指揮車操作員；搜尋或摘要取得，待核對原文"
+   "note": "55K6E 指揮車操作員"
   },
   "built_count": {
    "value": null,
    "searched": [
     "Wikipedia：S-400 Triumf",
-    "網路搜尋：S-400 Triumf 規格"
+    "網路搜尋：S-400 Triumf 規格",
+    "Wikipedia：S-400 missile system",
+    "Wikipedia（俄文）：С-400"
    ]
   },
   "unit_cost": {
@@ -246,6 +262,11 @@
    "type": "分析",
    "title": "Air Power Australia：S-400",
    "url": "https://ausairpower.net/APA-S-400-Triumf.html"
+  },
+  "WDE": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：S-400 Triumf",
+   "url": "https://de.wikipedia.org/wiki/S-400_Triumf"
   }
  },
  "variants_note": "外銷型飛彈代號加 E；差別主要在配哪幾種飛彈。",

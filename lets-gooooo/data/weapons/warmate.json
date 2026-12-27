@@ -1,0 +1,272 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "warmate",
+ "status": "verified",
+ "revision": "2026-12-26T23:47:00Z",
+ "kind": "platform",
+ "category": "drone",
+ "role": "loitering",
+ "icon": "jet",
+ "name": {
+  "zh": "戰友（Warmate）遊蕩彈藥",
+  "en": "WB Electronics Warmate"
+ },
+ "year": 2016,
+ "maker": "WB 集團",
+ "countries": [
+  "PL",
+  "UA",
+  "AE",
+  "GE",
+  "IN",
+  "LY",
+  "TR"
+ ],
+ "branches": {
+  "PL": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AE": [
+   "air"
+  ],
+  "GE": [
+   "air"
+  ],
+  "IN": [
+   "air"
+  ],
+  "LY": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ]
+ },
+ "summary": "波蘭的小型電動遊蕩彈藥，全重不到六公斤，可換破片、成形裝藥或溫壓彈頭。烏克蘭大量使用，2025 年印巴衝突中也有出現。",
+ "specs": {
+  "range": {
+   "value": 30,
+   "src": "A"
+  },
+  "endurance_h": {
+   "value": 1,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 120,
+   "text": "平飛 120；攻擊 150",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 3000,
+   "src": "A"
+  },
+  "mtow_kg": {
+   "value": 5.7,
+   "src": "A"
+  },
+  "payload_kg": {
+   "value": 1.4,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 1.1,
+   "src": "A"
+  },
+  "wingspan_m": {
+   "value": 1.6,
+   "src": "ja"
+  },
+  "warhead_kg": {
+   "value": 1.4,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "操作員看影像遙控，自動影像追蹤鎖定後斷訊也能命中",
+   "src": "A"
+  },
+  "launch_method": {
+   "value": "彈射器射出；TL 型從發射筒射出",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "約 2.6 萬美元（2017 年）",
+   "src": "A"
+  },
+  "autonomy": {
+   "value": "有自動、盤旋、巡航、搜索與攻擊等模式",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": null,
+   "searched": [
+    "Wikipedia：WB Electronics Warmate",
+    "日文維基百科：ウォーメイト (航空機)",
+    "俄文維基百科：Warmate",
+    "中文維基百科：WB Electronics Warmate無人機"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "Wikipedia：WB Electronics Warmate",
+    "日文維基百科：ウォーメイト (航空機)",
+    "俄文維基百科：Warmate",
+    "中文維基百科：WB Electronics Warmate無人機"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "30",
+   "km",
+   "A"
+  ],
+  [
+   "續航",
+   "60",
+   "分鐘",
+   "A"
+  ],
+  [
+   "全重",
+   "5.7",
+   "公斤",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "步兵小組背著走，用來打戰線後方的車輛、火砲與掩體。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "由波蘭軍援與民間募款取得，用於前線",
+   "src": "A"
+  },
+  {
+   "date": "2025",
+   "conflict": "印度與巴基斯坦衝突",
+   "who": "印度",
+   "result": "投入 2025 年的攻擊行動",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：WB Electronics Warmate",
+   "url": "https://en.wikipedia.org/wiki/WB_Electronics_Warmate"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：ウォーメイト (航空機)",
+   "url": "https://ja.wikipedia.org/wiki/ウォーメイト_(航空機)"
+  }
+ },
+ "aliases": [
+  "warmate",
+  "wb electronics",
+  "戰友"
+ ],
+ "equip": {
+  "sensor": [
+   {
+    "name": "日間或熱像攝影機",
+    "src": "A"
+   }
+  ],
+  "seeker": [
+   {
+    "name": "影像導引與自動追蹤",
+    "src": "A"
+   }
+  ],
+  "payload": [
+   {
+    "name": "高爆破片彈頭",
+    "note": "300 g 炸藥",
+    "src": "A"
+   },
+   {
+    "name": "成形裝藥彈頭",
+    "note": "穿深 200–240 mm",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "彈射器",
+    "src": "A"
+   },
+   {
+    "name": "發射筒",
+    "note": "TL 型",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "電動馬達",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：WB Electronics Warmate",
+    "日文維基百科：ウォーメイト (航空機)",
+    "俄文維基百科：Warmate",
+    "中文維基百科：WB Electronics Warmate無人機"
+   ]
+  }
+ },
+ "variants_note": "另有偵察用的 Warmate-R、筒射的 Warmate-TL 與更大的 Warmate 2（30 kg、射程 30–240 km）。",
+ "units": [
+  {
+   "name": "Polish Special Forces",
+   "zh": "波蘭特種部隊",
+   "country": "PL",
+   "branch": "特種部隊",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Territorial Defence Force",
+   "zh": "波蘭領土防衛部隊",
+   "country": "PL",
+   "branch": "領土防衛部隊",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Armed Forces of Ukraine",
+   "zh": "烏克蘭武裝部隊",
+   "country": "UA",
+   "branch": "跨軍種",
+   "status": "active",
+   "src": "A"
+  },
+  {
+   "name": "Libyan National Army",
+   "zh": "利比亞國民軍",
+   "country": "LY",
+   "branch": "陸軍",
+   "status": "active",
+   "note": "2020 年由阿聯取得",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12"
+}
