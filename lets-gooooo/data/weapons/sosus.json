@@ -1,0 +1,129 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sosus",
+ "status": "verified",
+ "revision": "2026-12-27T13:00:00Z",
+ "kind": "system",
+ "category": "sonar",
+ "role": "network",
+ "icon": "sonar",
+ "name": {
+  "zh": "SOSUS 海底監聽網",
+  "en": "SOSUS"
+ },
+ "year": null,
+ "maker": "美國海軍（計畫代號凱撒計畫）",
+ "countries": [
+  "US",
+  "GB",
+  "CA"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "CA": [
+   "navy"
+  ]
+ },
+ "summary": "冷戰時美國偷偷鋪在大西洋與太平洋海底的水下麥克風陣列，靠海中的深層聲道，可以在極遠處聽到蘇聯潛艦。1968 年天蠍號潛艦失事後，也是靠它的紀錄找到殘骸。",
+ "specs": {
+  "band": {
+   "value": "低頻聲波",
+   "src": "A"
+  },
+  "mode": {
+   "value": "被動監聽",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOSUS",
+    "德文維基百科：Sound Surveillance System",
+    "日文維基百科：SOSUS",
+    "俄文維基百科：СОСУС",
+    "中文維基百科：SOSUS"
+   ]
+  },
+  "coverage": {
+   "value": "橫跨格陵蘭、冰島、英國之間的缺口與兩大洋沿岸",
+   "src": "A"
+  },
+  "weight_t": {
+   "na": "固定在海底的電纜陣列"
+  },
+  "role": {
+   "value": "固定式海底監聽網，由岸上設施處理訊號",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [],
+ "variants": [],
+ "usage": [
+  {
+   "text": "鋪在海底的水下麥克風陣列靠深層聲道遠距聆聽，由岸上設施分析潛艦的聲音。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1962-07-06",
+   "conflict": "格陵蘭—冰島—英國缺口",
+   "who": "巴貝多監聽站",
+   "result": "首次偵測到進入大西洋的蘇聯核潛艦",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：SOSUS",
+   "url": "https://en.wikipedia.org/wiki/SOSUS"
+  }
+ },
+ "aliases": [
+  "sosus",
+  "iuss",
+  "project caesar",
+  "凱撒計畫"
+ ],
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOSUS",
+    "德文維基百科：Sound Surveillance System",
+    "日文維基百科：SOSUS",
+    "俄文維基百科：СОСУС",
+    "中文維基百科：SOSUS"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：SOSUS",
+    "德文維基百科：Sound Surveillance System",
+    "日文維基百科：SOSUS",
+    "俄文維基百科：СОСУС",
+    "中文維基百科：SOSUS"
+   ]
+  }
+ },
+ "year_text": {
+  "text": "1950 年代起建置；1991 年解密",
+  "src": "A"
+ },
+ "signature": [
+  {
+   "name": "鋪在海底的大耳朵",
+   "text": "水下麥克風排在大陸斜坡的深層聲道裡，用電纜接回岸上，兩組以上同時聽到就能交叉定位。",
+   "src": "A"
+  }
+ ],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

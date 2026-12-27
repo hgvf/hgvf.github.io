@@ -159,19 +159,6 @@
     "中文維基百科：欧洲多用途巡防舰"
    ]
   },
-  "radar": {
-   "value": null,
-   "searched": [
-    "Wikipedia：FREMM multipurpose frigate",
-    "德文維基百科：FREMM",
-    "法文維基百科：Frégate multi-missions",
-    "義大利文維基百科：Classe FREMM",
-    "日文維基百科：FREMM計画",
-    "韓文維基百科：아키텐급 호위함",
-    "俄文維基百科：Фрегаты типа FREMM",
-    "中文維基百科：欧洲多用途巡防舰"
-   ]
-  },
   "ew_suite": {
    "value": null,
    "searched": [
@@ -258,7 +245,7 @@
     "src": "A"
    },
    {
-    "name": "MTU 4000 系列柴油機",
+    "id": "mtu-4000",
     "src": "A"
    },
    {
@@ -268,27 +255,35 @@
   ],
   "radar_fc": [
    {
-    "name": "Héraklès 光電指揮儀",
+    "name": "Sagem Najir 射控系統",
+    "note": "法國反潛型初期，76 mm 砲用",
+    "src": "A"
+   },
+   {
+    "id": "stir",
+    "note": "STIR 1.2 EO Mk 2；法國防空型起就裝，2025 年起換到全部反潛型",
+    "src": "A"
+   },
+   {
+    "name": "Leonardo NA-25 DARDO-F 射控系統",
+    "note": "義大利型",
     "src": "A"
    }
   ],
   "sonar": [
    {
-    "name": "Thales UMS 4110 艦體聲納",
-    "src": "A"
-   },
-   {
-    "name": "CAPTAS 可變深度聲納",
-    "src": "A"
-   },
-   {
     "name": "Thales UMS 4110 CL 艦體聲納",
+    "note": "法、義兩型",
+    "src": "A"
+   },
+   {
+    "id": "captas",
     "src": "A"
    }
   ],
   "launcher": [
    {
-    "name": "Sylver 垂直發射系統",
+    "id": "sylver",
     "note": "×4",
     "src": "A"
    }
@@ -381,19 +376,18 @@
     "中文維基百科：欧洲多用途巡防舰"
    ]
   },
-  "radar_air": {
-   "value": null,
-   "searched": [
-    "Wikipedia：FREMM multipurpose frigate",
-    "德文維基百科：FREMM",
-    "法文維基百科：Frégate multi-missions",
-    "義大利文維基百科：Classe FREMM",
-    "日文維基百科：FREMM計画",
-    "韓文維基百科：아키텐급 호위함",
-    "俄文維基百科：Фрегаты типа FREMM",
-    "中文維基百科：欧洲多用途巡防舰"
-   ]
-  },
+  "radar_air": [
+   {
+    "id": "herakles",
+    "note": "法國型，多功能被動電子掃描陣列雷達",
+    "src": "A"
+   },
+   {
+    "name": "Leonardo Kronos Grand Naval（MFRA）主動電子掃描雷達",
+    "note": "義大利型",
+    "src": "A"
+   }
+  ],
   "radar_sfc": {
    "value": null,
    "searched": [

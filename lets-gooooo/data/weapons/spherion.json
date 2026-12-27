@@ -1,0 +1,136 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "spherion",
+ "status": "verified",
+ "revision": "2026-12-27T13:00:00Z",
+ "kind": "system",
+ "category": "sonar",
+ "role": "hull",
+ "icon": "sonar",
+ "name": {
+  "zh": "Spherion 球形聲納",
+  "en": "Thales Spherion (TSM 2633)"
+ },
+ "year": 1985,
+ "maker": "Thomson-CSF（今泰雷茲）",
+ "countries": [
+  "AU",
+  "NO",
+  "TW",
+  "NZ",
+  "SA"
+ ],
+ "branches": {
+  "AU": [
+   "navy"
+  ],
+  "NO": [
+   "navy"
+  ],
+  "TW": [
+   "navy"
+  ],
+  "NZ": [
+   "navy"
+  ],
+  "SA": [
+   "navy"
+  ]
+ },
+ "summary": "法國專供外銷的艦用聲納，160 個發射單元排成一顆球，不只看四周，也能調整上下角度。法國自己沒有用。",
+ "specs": {
+  "band": {
+   "value": "6–8 kHz",
+   "src": "A"
+  },
+  "mode": {
+   "value": "主動加被動",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 24,
+   "src": "A"
+  },
+  "coverage": {
+   "value": "全周",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 6,
+   "text": "6,000 kg（整套；球形陣列 1,830 kg）",
+   "src": "ja"
+  },
+  "role": {
+   "value": "艦艏或可變深度反潛搜索",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "24",
+   "km",
+   "A"
+  ],
+  [
+   "重量",
+   "6",
+   "公噸",
+   "ja"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "艦用主動聲納，球形陣列可看四周並調整上下角度搜索潛艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：スフェリオン・ソナー",
+   "url": "https://ja.wikipedia.org/wiki/スフェリオン・ソナー"
+  },
+  "ja": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：スフェリオン・ソナー",
+   "url": "https://ja.wikipedia.org/wiki/スフェリオン・ソナー"
+  }
+ },
+ "aliases": [
+  "spherion",
+  "tsm 2633",
+  "tsm-2633",
+  "斯佛里昂"
+ ],
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "日文維基百科：スフェリオン・ソナー",
+    "日文維基百科：デリー級駆逐艦",
+    "日文維基百科：レキウ級フリゲート"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "日文維基百科：スフェリオン・ソナー",
+    "日文維基百科：デリー級駆逐艦",
+    "日文維基百科：レキウ級フリゲート"
+   ]
+  }
+ },
+ "signature": [
+  {
+   "name": "球形陣列",
+   "text": "名字就來自這顆直徑 1.15 公尺的球，可以把波束往上下抬。",
+   "src": "A"
+  }
+ ],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

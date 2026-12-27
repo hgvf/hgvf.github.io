@@ -1,0 +1,151 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "wurzburg",
+ "status": "verified",
+ "revision": "2026-12-27T13:00:00Z",
+ "kind": "system",
+ "category": "radar",
+ "role": "ground",
+ "icon": "radar",
+ "name": {
+  "zh": "維爾茨堡雷達",
+  "en": "Würzburg radar"
+ },
+ "year": 1940,
+ "maker": "Telefunken（德律風根）",
+ "countries": [
+  "DE"
+ ],
+ "branches": {
+  "DE": [
+   "air",
+   "navy"
+  ]
+ },
+ "summary": "二戰德軍指引高射砲與夜間戰機的碟形雷達。1942 年英國傘兵突襲法國布呂內瓦勒，直接把零件拆走帶回去研究，才找出干擾它的方法。",
+ "specs": {
+  "band": {
+   "value": "UHF（約 560 MHz）",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 70,
+   "src": "de"
+  },
+  "array_width_m": {
+   "value": 7.5,
+   "note": "大型版",
+   "src": "A"
+  },
+  "peak_power": {
+   "value": "8 kW",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "方位 360 度、仰角 0–90 度",
+   "src": "A"
+  },
+  "radar_type": {
+   "value": "碟形天線，機械瞄準",
+   "src": "A"
+  },
+  "role": {
+   "value": "目標追蹤與射控",
+   "src": "A"
+  },
+  "skim_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Würzburg radar",
+    "德文維基百科：Würzburg (Radar)",
+    "日文維基百科：ウルツブルグ (レーダー)"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Würzburg radar",
+    "德文維基百科：Würzburg (Radar)",
+    "日文維基百科：ウルツブルグ (レーダー)"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Würzburg radar",
+    "德文維基百科：Würzburg (Radar)",
+    "日文維基百科：ウルツブルグ (レーダー)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "偵測距離",
+   "70",
+   "km",
+   "de"
+  ]
+ ],
+ "variants": [],
+ "usage": [
+  {
+   "text": "用碟形天線精確追蹤目標，指引高射砲與夜間戰機。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1942-02",
+   "conflict": "布呂內瓦勒突襲",
+   "who": "英國傘兵",
+   "result": "拆走雷達零件帶回英國研究",
+   "src": "A"
+  }
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Würzburg radar",
+   "url": "https://en.wikipedia.org/wiki/Würzburg_radar"
+  },
+  "de": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Würzburg (Radar)",
+   "url": "https://de.wikipedia.org/wiki/Würzburg_(Radar)"
+  }
+ },
+ "aliases": [
+  "wurzburg",
+  "würzburg",
+  "würzburg-riese",
+  "維爾茨堡"
+ ],
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Würzburg radar",
+    "德文維基百科：Würzburg (Radar)",
+    "日文維基百科：ウルツブルグ (レーダー)"
+   ]
+  },
+  "missile": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Würzburg radar",
+    "德文維基百科：Würzburg (Radar)",
+    "日文維基百科：ウルツブルグ (レーダー)"
+   ]
+  },
+  "platform": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Würzburg radar",
+    "德文維基百科：Würzburg (Radar)",
+    "日文維基百科：ウルツブルグ (レーダー)"
+   ]
+  }
+ },
+ "variants_note": "查過的條目沒有列出可確認年份的改型。"
+}

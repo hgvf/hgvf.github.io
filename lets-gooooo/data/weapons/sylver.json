@@ -1,0 +1,201 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sylver",
+ "status": "verified",
+ "revision": "2026-12-27T13:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "role": "vls",
+ "icon": "vls",
+ "name": {
+  "zh": "SYLVER 垂直發射系統",
+  "en": "SYLVER VLS"
+ },
+ "year": 2001,
+ "maker": "Naval Group（海軍集團）",
+ "countries": [
+  "FR",
+  "IT",
+  "GB",
+  "SG",
+  "MA",
+  "EG",
+  "SA",
+  "GR"
+ ],
+ "branches": {
+  "FR": [
+   "navy"
+  ],
+  "IT": [
+   "navy"
+  ],
+  "GB": [
+   "navy"
+  ],
+  "SG": [
+   "navy"
+  ],
+  "MA": [
+   "navy"
+  ],
+  "EG": [
+   "navy"
+  ],
+  "SA": [
+   "navy"
+  ],
+  "GR": [
+   "navy"
+  ]
+ },
+ "summary": "歐洲版的垂直發射系統，八管一組，兩排飛彈中間留排煙道。A43 短、A50 裝遠程防空飛彈、A70 長到可以放巡弋飛彈，45 型與 FREMM 都用它。",
+ "specs": {
+  "cells": {
+   "value": 8,
+   "text": "每組 8 管（A35 為 4 管）",
+   "src": "A"
+  },
+  "munitions": {
+   "value": "紫菀 15／30、VL MICA、MdCN 巡弋飛彈",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "組件 2.59 × 2.27 m；高 5.33 m（A43）、6.08 m（A50）、7.60 m（A70）",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 7.5,
+   "text": "A43 7.5 t；A50 8.0 t",
+   "src": "fr"
+  },
+  "rate_of_fire_launch": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sylver vertical launching system",
+    "法文維基百科：Sylver (arme)",
+    "日文維基百科：シルヴァー (ミサイル発射機)",
+    "俄文維基百科：Sylver (УВП)",
+    "中文維基百科：Sylver垂直發射系統"
+   ]
+  },
+  "role": {
+   "value": "防空與對地",
+   "src": "A"
+  },
+  "integration": {
+   "value": "每組占甲板約 6 m²",
+   "src": "A"
+  },
+  "users": {
+   "value": "戴高樂號、地平線級、45 型、FREMM、可畏級等",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "管數",
+   "8",
+   "管",
+   "A"
+  ],
+  [
+   "重量",
+   "7.5",
+   "公噸",
+   "fr"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "A35",
+   "year": 0,
+   "note": "為 VL MICA 設計，未完成",
+   "src": "A"
+  },
+  {
+   "name": "A43",
+   "year": 0,
+   "note": "紫菀 15",
+   "src": "A"
+  },
+  {
+   "name": "A50",
+   "year": 0,
+   "note": "紫菀 30",
+   "src": "A"
+  },
+  {
+   "name": "A70",
+   "year": 0,
+   "note": "MdCN 巡弋飛彈",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "艦上的垂直發射井，八管一組，依長度裝填不同飛彈，發射時廢氣從中間的排煙道排出。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Sylver vertical launching system",
+   "url": "https://en.wikipedia.org/wiki/Sylver_vertical_launching_system"
+  },
+  "fr": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Sylver (arme)",
+   "url": "https://fr.wikipedia.org/wiki/Sylver_(arme)"
+  }
+ },
+ "aliases": [
+  "sylver",
+  "sylver a50",
+  "sylver a43",
+  "sylver a70",
+  "席爾瓦"
+ ],
+ "equip": {
+  "munition": [
+   {
+    "name": "紫菀 15 防空飛彈",
+    "src": "A"
+   },
+   {
+    "name": "紫菀 30 防空飛彈",
+    "src": "A"
+   },
+   {
+    "id": "mica",
+    "note": "垂直發射型",
+    "src": "A"
+   },
+   {
+    "id": "mdcn",
+    "note": "A70",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "horizon-class",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Sylver vertical launching system",
+    "法文維基百科：Sylver (arme)",
+    "日文維基百科：シルヴァー (ミサイル発射機)",
+    "俄文維基百科：Sylver (УВП)",
+    "中文維基百科：Sylver垂直發射系統"
+   ]
+  }
+ },
+ "combat_note": "查過的條目沒有記載實戰使用。"
+}

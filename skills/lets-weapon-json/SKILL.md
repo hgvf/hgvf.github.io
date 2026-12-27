@@ -644,7 +644,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `sonar` 聲納（kind: `system`）
 
-`role` 選一個：`hull` 艦體聲納、`towed` 拖曳陣列聲納、`dipping` 吊放聲納
+`role` 選一個：`hull` 艦體聲納、`towed` 拖曳陣列聲納、`dipping` 吊放與可變深度聲納、`suite` 潛艦聲納系統、`mine` 獵雷聲納、`buoy` 聲納浮標、`network` 海底監聽網
 
 - `band` 頻段：文字
 - `detect_range_km` 偵測距離：數字，km。註明目標種類與高度
@@ -735,7 +735,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `engine` 動力系統（kind: `system`）
 
-`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機
+`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機
 
 - `power_shp` 軸馬力：數字，shp
 - `weight_t` 重量：數字，t
@@ -749,6 +749,12 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
 - `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
+不用填的：`nuclear` 免 熱效率；`jet` 免 軸馬力。
+
+`nuclear` 核反應爐另外要填：
+
+- `thermal_mw` 熱功率：數字，MW
 
 `jet` 噴射發動機另外要填：
 
