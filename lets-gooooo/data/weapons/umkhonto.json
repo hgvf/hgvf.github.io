@@ -1,0 +1,212 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "umkhonto",
+ "name": {
+  "zh": "長矛防空飛彈",
+  "en": "Umkhonto"
+ },
+ "year": 2006,
+ "maker": "南非 Denel Dynamics",
+ "countries": [
+  "ZA",
+  "FI",
+  "DZ"
+ ],
+ "branches": {
+  "ZA": [
+   "navy"
+  ],
+  "FI": [
+   "navy"
+  ]
+ },
+ "summary": "南非 Denel 的艦載垂直發射防空飛彈，基本型用全向紅外線尋標、射後不理，資料鏈中途更新。裝在南非勇士級巡防艦與芬蘭海軍艦艇上；另發展雷達導引的增程型。",
+ "specs": {
+  "range": {
+   "value": 20,
+   "src": "A",
+   "text": "20（IR）；增程型 30／60"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Umkhonto (missile)",
+    "中文維基百科：長矛飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 8000,
+   "src": "A",
+   "text": "8,000（IR）；ER 型 12,000"
+  },
+  "speed_mach": {
+   "value": 2,
+   "src": "A",
+   "note": "約 2,470 km/h"
+  },
+  "weight_kg": {
+   "value": 130,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.32,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 18,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 23,
+   "src": "A",
+   "note": "近發引信"
+  },
+  "warhead_type": {
+   "value": "高爆破片，近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "全向紅外線歸向，射後不理，資料鏈中途更新",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "垂直發射（勇士級 32 管）",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "由艦載搜索雷達指派，飛彈以紅外線自主歸向",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Umkhonto (missile)",
+    "中文維基百科：長矛飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Umkhonto (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於艦艇作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "20",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "8,000",
+   "m",
+   "A"
+  ],
+  [
+   "彈頭",
+   "23",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Umkhonto-IR Block II",
+   "year": 2006,
+   "note": "紅外線歸向，射程約 20 km",
+   "src": "A"
+  }
+ ],
+ "variants_note": "Block III（Umkhonto-ER-IR）增程到 30–35 km；Umkhonto-R 改主動雷達尋標、射程 60 km（研發／規劃中）。",
+ "usage": [
+  {
+   "text": "由艦載搜索雷達指派目標即可垂直冷射，飛彈經資料鏈中途更新、末端紅外線自主歸向。",
+   "src": "A"
+  },
+  {
+   "text": "全向紅外線尋標可從各方位接戰，適合抵禦掠海反艦飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "南非勇士級巡防艦、芬蘭哈米納級飛彈快艇配備；以試射為主，無公開實戰擊落紀錄。",
+ "aliases": [
+  "umkhonto",
+  "長矛",
+  "umkhonto-ir"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Umkhonto (missile)",
+   "url": "https://en.wikipedia.org/wiki/Umkhonto_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "全向紅外線尋標器",
+    "note": "射後不理",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "垂直發射系統",
+    "note": "勇士級 32 管",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "南非勇士級巡防艦",
+    "src": "A"
+   },
+   {
+    "name": "芬蘭哈米納級、哈門瑪級",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載搜索雷達",
+    "note": "飛彈紅外線自主歸向",
+    "src": "A"
+   }
+  ]
+ }
+}

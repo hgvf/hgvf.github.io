@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "starstreak",
+ "name": {
+  "zh": "星光高速防空飛彈",
+  "en": "Starstreak (HVM)"
+ },
+ "year": 1997,
+ "maker": "英國泰雷茲（原蕭特飛彈系統）",
+ "countries": [
+  "GB",
+  "ZA",
+  "TH",
+  "ID",
+  "MY",
+  "UA"
+ ],
+ "branches": {
+  "GB": [
+   "army"
+  ]
+ },
+ "summary": "英國的超高速雷射駕束防空飛彈，發射後加速到三馬赫以上，分裂成三枚鎢合金飛鏢沿雷射束命中。因為不追熱源，幾乎不受熱焰彈干擾。",
+ "specs": {
+  "range": {
+   "value": 7,
+   "src": "A",
+   "text": "0.3–7"
+  },
+  "min_range_km": {
+   "value": 0.3,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 7000,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "src": "A",
+   "text": ">3（發射後 >4）"
+  },
+  "weight_kg": {
+   "value": 14,
+   "src": "A",
+   "note": "飛彈"
+  },
+  "length_m": {
+   "value": 1.397,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 13,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 0.9,
+   "src": "A",
+   "text": "三枚各約 0.9 kg 鎢合金飛鏢，每枚含 450 g 炸藥"
+  },
+  "warhead_type": {
+   "value": "三枚鎢合金飛鏢（延遲觸發）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雷射駕束導引（SACLOS），三飛鏢齊射",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "兩段固體火箭（高速衝刺）",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射（密封發射管＋瞄準單元）；LML 三聯裝、Stormer 車載",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Starstreak",
+    "中文維基百科：星光飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Starstreak",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵／座架防空，無整合式作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "7",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "7,000",
+   "m",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 3+",
+   "",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "三枚雷射駕束飛鏢",
+   "text": "發射後分裂成三枚超高速鎢合金飛鏢，沿雷射束飛向目標，不追熱源，熱焰彈難以反制。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Starstreak",
+   "year": 1997,
+   "note": "基本型 HVM",
+   "src": "A"
+  },
+  {
+   "name": "Starstreak II",
+   "year": 2007,
+   "note": "射程、升限與致命性提升",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "射手以瞄準單元把雷射束壓在目標上，飛彈與三枚飛鏢沿束飛行到命中。",
+   "src": "A"
+  },
+  {
+   "text": "可肩射，也可裝在 Stormer 裝甲車上（8 枚待發、8 枚再裝填）。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-04",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "據報擊落一架俄軍 Mi-28N 直升機，後續亦用於打擊多架無人機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "starstreak",
+  "星光",
+  "hvm",
+  "starstreak ii"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Starstreak",
+   "url": "https://en.wikipedia.org/wiki/Starstreak"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "雷射駕束接收器",
+    "note": "三飛鏢沿束飛行",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩段固體火箭",
+    "note": "高速衝刺",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "三枚鎢合金飛鏢",
+    "note": "每枚含 450 g 炸藥",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "延遲觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射密封發射管",
+    "note": "另有 LML 三聯裝",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "Stormer 車載、RapidRanger 等",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手瞄準單元壓束導引",
+   "src": "A"
+  }
+ }
+}

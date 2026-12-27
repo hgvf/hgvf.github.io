@@ -1,0 +1,199 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "qw-1",
+ "name": {
+  "zh": "前衛一號肩射防空飛彈",
+  "en": "QW-1 Vanguard (QianWei-1)"
+ },
+ "year": 1992,
+ "maker": "中國航天科工（CASIC）",
+ "countries": [
+  "CN",
+  "PK",
+  "IR",
+  "BD"
+ ],
+ "branches": {
+  "CN": [
+   "army"
+  ]
+ },
+ "summary": "中國第一款外形與性能接近針式／刺針的肩射防空飛彈，被動紅外線尋標。衍生出 QW 系列多款改型，並授權或仿製為巴基斯坦 Anza、伊朗 Misagh。",
+ "specs": {
+  "range": {
+   "value": 5,
+   "src": "A",
+   "text": "0.5–5"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 4000,
+   "src": "A",
+   "text": "30–4,000"
+  },
+  "speed_mach": {
+   "value": 1.8,
+   "src": "A",
+   "note": "約 600 m/s"
+  },
+  "weight_kg": {
+   "value": 16.5,
+   "src": "A",
+   "note": "全系統"
+  },
+  "length_m": {
+   "value": 1.477,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 7.1,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.42,
+   "src": "A"
+  },
+  "warhead_type": {
+   "value": "高爆破片，觸發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動紅外線尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒（亦有 TD-2000 車載系統）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：QW missile",
+    "中文維基百科：前衛便攜式防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：QW missile",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "5",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "4,000",
+   "m",
+   "A"
+  ],
+  [
+   "系統重",
+   "16.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "QW-1",
+   "year": 1992,
+   "note": "基本型（CH-SA-7）",
+   "src": "A"
+  }
+ ],
+ "variants_note": "QW-1M 現代化；QW-11／QW-18 加近發引信與雙波段尋標；QW-2 用紫外線／紅外線；QW-3 為半主動雷射。巴基斯坦仿製為 Anza-2／3，伊朗為 Misagh。",
+ "usage": [
+  {
+   "text": "操作方式類似刺針：鎖定熱源後發射、射後不理。",
+   "src": "A"
+  },
+  {
+   "text": "可整合進 TD-2000 等車載多聯裝防空系統。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "巴基斯坦與葉門有實戰使用與擊落紀錄，細節未詳載。",
+ "aliases": [
+  "qw-1",
+  "qianwei",
+  "前衛",
+  "vanguard",
+  "qw1"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：QW missile",
+   "url": "https://en.wikipedia.org/wiki/QW_missile"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動紅外線尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "TD-2000 車載系統",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手目視與音調鎖定",
+   "src": "A"
+  }
+ }
+}

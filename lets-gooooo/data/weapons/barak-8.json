@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "area",
+ "icon": "missile",
+ "id": "barak-8",
+ "name": {
+  "zh": "巴拉克 8 防空飛彈",
+  "en": "Barak 8 (LR-SAM / MR-SAM)"
+ },
+ "year": 2016,
+ "maker": "以色列 IAI＋印度 DRDO",
+ "countries": [
+  "IL",
+  "IN",
+  "AZ",
+  "AE"
+ ],
+ "branches": {
+  "IL": [
+   "navy"
+  ],
+  "IN": [
+   "navy",
+   "air",
+   "army"
+  ]
+ },
+ "summary": "以色列與印度合研的中長程防空飛彈，雙向資料鏈加主動雷達尋標，艦載以 8 聯裝垂直發射，是印度加爾各答級、維薩卡帕特南級驅逐艦的區域防空主力。",
+ "specs": {
+  "range": {
+   "value": 100,
+   "src": "A",
+   "text": "100（單節 LRSAM）；雙節增程型 150"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 16000,
+   "src": "A",
+   "text": "一說 20,000；增程型 30,000"
+  },
+  "speed_mach": {
+   "value": 2,
+   "src": "A",
+   "text": "2（LRSAM）；MRSAM Mach 3"
+  },
+  "weight_kg": {
+   "value": 275,
+   "src": "A",
+   "note": "不含助推器"
+  },
+  "length_m": {
+   "value": 4.5,
+   "src": "A",
+   "note": "不含助推器"
+  },
+  "diameter_cm": {
+   "value": 22.5,
+   "src": "A",
+   "note": "彈體；增程型助推段約 54 cm"
+  },
+  "warhead_kg": {
+   "value": 60,
+   "src": "A",
+   "note": "近發引信"
+  },
+  "warhead_type": {
+   "value": "高爆破片，近發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "雙向資料鏈＋主動雷達歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "無煙雙脈衝火箭，推力向量控制",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "8 聯裝垂直發射模組",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "EL/M-2248 MF-STAR 相位陣列雷達",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 8",
+    "中文維基百科：巴拉克8防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Barak 8",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於加爾各答級、維薩卡帕特南級等艦作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "16,000",
+   "m",
+   "A"
+  ],
+  [
+   "彈頭",
+   "60",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "LR-SAM",
+   "year": 2016,
+   "note": "艦載長程型，約 100 km",
+   "src": "A"
+  }
+ ],
+ "variants_note": "MR-SAM 為陸基型（印度空軍與陸軍，約 70 km）；Barak-8ER 加助推器延伸到 150 km。",
+ "usage": [
+  {
+   "text": "由 MF-STAR 相位陣列雷達導控，飛彈垂直發射後經雙向資料鏈修正，末端主動雷達歸向。",
+   "src": "A"
+  },
+  {
+   "text": "雙脈衝火箭可在末端再點火，保留攔截高機動目標所需的能量。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "以試射與部署為主；2025 年印度媒體報導曾攔截巴基斯坦火箭，說法未完全證實。",
+ "aliases": [
+  "barak 8",
+  "巴拉克8",
+  "lr-sam",
+  "mr-sam",
+  "barak-8"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Barak 8",
+   "url": "https://en.wikipedia.org/wiki/Barak_8"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "主動雷達尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "無煙雙脈衝火箭",
+    "note": "推力向量控制",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭（約 60 kg）",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "8 聯裝垂直發射模組",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "加爾各答級、維薩卡帕特南級驅逐艦等",
+    "src": "A"
+   },
+   {
+    "name": "以色列薩爾 5 型、陸基單位",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "EL/M-2248 MF-STAR 相位陣列雷達",
+    "src": "A"
+   }
+  ]
+ }
+}

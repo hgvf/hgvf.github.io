@@ -1,0 +1,217 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "hj-8",
+ "role": "infantry",
+ "name": {
+  "zh": "紅箭-8 反裝甲飛彈",
+  "en": "HJ-8 (Hongjian-8)"
+ },
+ "year": 1985,
+ "maker": "中國北方工業（Norinco）",
+ "countries": [
+  "CN",
+  "PK",
+  "EG",
+  "MY",
+  "PE",
+  "BD"
+ ],
+ "branches": {
+  "CN": [
+   "army"
+  ],
+  "PK": [
+   "army"
+  ]
+ },
+ "summary": "中國 1980 年代服役的導線反裝甲飛彈，外形與性能近似西方的拖式。巴基斯坦授權生產為 Baktar-Shikan，在斯里蘭卡、敘利亞、加薩等地都有實戰。",
+ "specs": {
+  "range": {
+   "value": 4,
+   "src": "A",
+   "text": "0.1–4（HJ-8E）；HJ-8H 地面 6"
+  },
+  "min_range_km": {
+   "value": 0.1,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 220,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 24.5,
+   "src": "A",
+   "note": "HJ-8E 飛彈；全系統含三腳架更重"
+  },
+  "length_m": {
+   "value": 1.566,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-8",
+    "中文維基百科：紅箭-8反坦克飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲（HJ-8C／D 為串聯）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 800,
+   "src": "A",
+   "text": "800–1,100（HJ-8E，0°入射）"
+  },
+  "guidance": {
+   "value": "導線導引 SACLOS（光學追蹤）",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "src": "A",
+   "note": "HJ-8L"
+  },
+  "launch_platforms": {
+   "value": "三腳架；BJ212 等車載；Z-9W、Mi-17 直升機",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-8",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "4",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "800–1,100",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "24.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "HJ-8",
+   "year": 1985,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "HJ-8A／B／C／D／E／L 逐步提升射程與穿甲（HJ-8C／D 加串聯彈頭破反應裝甲，HJ-8E 重 24.5 kg、附熱像）；HJ-8H 射程 6 km；巴基斯坦授權生產為 Baktar-Shikan。",
+ "usage": [
+  {
+   "text": "架在三腳架上，射手框住目標發射後持續照準，經導線導引到命中。",
+   "src": "A"
+  },
+  {
+   "text": "可裝在越野車或直升機上作車載／空射反裝甲。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2009",
+   "conflict": "斯里蘭卡內戰",
+   "who": "斯里蘭卡",
+   "result": "用於打擊猛虎組織工事，並曾打擊海上快艇",
+   "src": "A"
+  },
+  {
+   "date": "2013 起",
+   "conflict": "敘利亞內戰",
+   "who": "反抗軍",
+   "result": "影片顯示擊毀 T-72 戰車",
+   "src": "A"
+  },
+  {
+   "date": "2024",
+   "conflict": "加薩戰爭",
+   "who": "卡桑旅",
+   "result": "攻擊以軍 Namer 裝甲運兵車",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "hj-8",
+  "hongjian-8",
+  "紅箭-8",
+  "baktar-shikan",
+  "aft-8"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HJ-8",
+   "url": "https://en.wikipedia.org/wiki/HJ-8"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾紅外線曳光追蹤",
+    "note": "發射器光學追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "note": "HJ-8C／D 為串聯",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "三腳架發射器",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "光學／熱像瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "車載與 Z-9W、Mi-17 直升機",
+    "src": "A"
+   }
+  ]
+ }
+}

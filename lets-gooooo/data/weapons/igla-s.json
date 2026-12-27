@@ -1,0 +1,223 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "igla-s",
+ "name": {
+  "zh": "9K338 針-S 肩射防空飛彈（SA-24）",
+  "en": "9K338 Igla-S (SA-24 Grinch)"
+ },
+ "year": 2004,
+ "maker": "俄羅斯 KBM 科洛姆納機械設計局",
+ "countries": [
+  "RU",
+  "VN",
+  "SI",
+  "AZ",
+  "IR"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ]
+ },
+ "summary": "針式家族的最新一代，射程更遠、尋標器更靈敏、抗脈衝紅外干擾能力更強，彈頭也更重。原廠宣稱命中率可達 0.8–0.9。",
+ "specs": {
+  "range": {
+   "value": 6,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K338 Igla-S",
+    "中文維基百科：9K338針-S防空飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 3500,
+   "src": "A",
+   "note": "與針式家族同級"
+  },
+  "speed_mach": {
+   "value": 1.9,
+   "src": "A",
+   "note": "約 570 m/s"
+  },
+  "weight_kg": {
+   "value": 19,
+   "src": "A",
+   "text": "飛彈 11.7；全系統 19"
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K338 Igla-S",
+    "中文維基百科：9K338針-S防空飛彈"
+   ]
+  },
+  "diameter_cm": {
+   "value": 7.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2.5,
+   "src": "A",
+   "note": "較前型重，含 HMX 約 585 g"
+  },
+  "warhead_type": {
+   "value": "破片，觸發引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動紅外線／紫外線雙波段，抗脈衝紅外反制",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒（亦有車載 Strelets 模組）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K338 Igla-S",
+    "中文維基百科：9K338針-S防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K338 Igla-S",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "6",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "3,500",
+   "m",
+   "A"
+  ],
+  [
+   "系統重",
+   "19",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "9K338 Igla-S（SA-24）",
+   "year": 2004,
+   "note": "射程 6 km、彈頭加重",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "操作方式與針式相同，但尋標器周圍加裝抗脈衝紅外反制的輔助偵測器。",
+   "src": "A"
+  },
+  {
+   "text": "可裝在卡車、裝甲車上組成 Strelets 多聯裝防空模組。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2011",
+   "conflict": "利比亞內戰",
+   "who": "利比亞政府軍",
+   "result": "向英軍海洋號的阿帕契直升機發射三枚，均被熱焰彈誘開",
+   "src": "A"
+  },
+  {
+   "date": "2015-03-23",
+   "conflict": "利比亞內戰",
+   "who": "各方",
+   "result": "疑以車載 Igla-S（Strelets）擊落一架 MiG-23UB",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "sa-24",
+  "grinch",
+  "針-s",
+  "igla-s",
+  "9k338"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K338 Igla-S",
+   "url": "https://en.wikipedia.org/wiki/9K338_Igla-S"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線／紫外線雙波段尋標器",
+    "note": "抗脈衝紅外反制",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "破片彈頭",
+    "note": "較前型重，含 HMX 約 585 g",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "note": "亦有 Strelets 車載模組",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "卡車、裝甲車 Strelets 模組",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手目視與音調鎖定",
+   "src": "A"
+  }
+ }
+}

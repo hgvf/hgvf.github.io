@@ -1,0 +1,200 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "nlaw",
+ "role": "infantry",
+ "name": {
+  "zh": "NLAW 新一代輕型反裝甲武器",
+  "en": "NLAW (Next-generation Light Anti-tank Weapon)"
+ },
+ "year": 2009,
+ "maker": "瑞典紳寶動力（Saab Bofors Dynamics）＋泰雷茲英國",
+ "countries": [
+  "SE",
+  "GB",
+  "FI",
+  "UA",
+  "CH",
+  "ID"
+ ],
+ "branches": {
+  "GB": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ]
+ },
+ "summary": "瑞典與英國合研的拋棄式單兵反裝甲武器，用「預測瞄準線」原理：射手先追瞄目標約 3 秒，飛彈記下其運動後射後不理，可越頂攻擊或直攻。2022 年俄烏開戰初期由英國大量援烏成名。",
+ "specs": {
+  "range": {
+   "value": 0.8,
+   "src": "A",
+   "text": "有效 20–800；最大 1,000 m"
+  },
+  "min_range_km": {
+   "value": 0.02,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 200,
+   "src": "A",
+   "text": "最大 200；軟發射出筒 40"
+  },
+  "weight_kg": {
+   "value": 12.5,
+   "src": "A",
+   "note": "全系統"
+  },
+  "length_m": {
+   "value": 1.02,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 15,
+   "src": "A",
+   "note": "彈頭口徑；彈體 115 mm"
+  },
+  "warhead_kg": {
+   "value": 1.8,
+   "src": "A",
+   "note": "高爆反裝甲"
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 500,
+   "src": "A",
+   "text": ">500"
+  },
+  "guidance": {
+   "value": "預測瞄準線（PLOS）＋慣性，射後不理",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "單兵肩射，拋棄式",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：NLAW",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "0.8",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "500+",
+   "mm",
+   "A"
+  ],
+  [
+   "系統重",
+   "12.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "NLAW",
+   "year": 2009,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "英軍型號為 K170A1（Mk1）與 K170A2（Mk2）。",
+ "usage": [
+  {
+   "text": "射手持續追瞄目標約三秒讓飛彈記下其運動，發射後飛彈自行預測攔截點，可在戰車上方約一公尺引爆行越頂攻擊。",
+   "src": "A"
+  },
+  {
+   "text": "採軟發射，離開射手後才點主火箭，可在掩體或建物內發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "英國於 2022 年 3 月前援烏逾 4,000 具，開戰初期大量用於反裝甲",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "nlaw",
+  "mbt law",
+  "rb 57"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：NLAW",
+   "url": "https://en.wikipedia.org/wiki/NLAW"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "預測瞄準線（PLOS）導引",
+    "note": "射手追瞄後射後不理",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "兩段軟發射",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "note": "可越頂或直攻",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拋棄式發射筒",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "整合式光學瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   }
+  ]
+ }
+}

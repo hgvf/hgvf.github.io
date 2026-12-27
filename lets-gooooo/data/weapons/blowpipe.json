@@ -1,0 +1,223 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "blowpipe",
+ "name": {
+  "zh": "吹管肩射防空飛彈",
+  "en": "Blowpipe"
+ },
+ "year": 1975,
+ "maker": "英國蕭特兄弟（Short Brothers）",
+ "countries": [
+  "GB",
+  "EC",
+  "TH",
+  "OM",
+  "QA",
+  "CA"
+ ],
+ "branches": {
+  "GB": [
+   "army",
+   "marines"
+  ]
+ },
+ "summary": "英國早期的肩射防空飛彈，特別之處是採無線電指令、射手要用搖桿把飛彈一路「開」到目標。1982 年福克蘭戰爭雙方都用過，但人工導引使命中率偏低。",
+ "specs": {
+  "range": {
+   "value": 3.5,
+   "src": "A",
+   "text": "有效 0.5–3.5"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blowpipe (missile)",
+    "中文維基百科：吹管飛彈"
+   ]
+  },
+  "speed_mach": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 22,
+   "src": "A",
+   "text": "飛彈含筒 14.5；全系統 22"
+  },
+  "length_m": {
+   "value": 1.35,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 7.6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2.2,
+   "src": "A",
+   "note": "成形裝藥"
+  },
+  "warhead_type": {
+   "value": "成形裝藥（空心裝藥）",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "無線電指令瞄準線（MCLOS），射手以搖桿操控",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射（瞄準器＋發射管）；LML 三聯裝；潛艦 SLAM",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blowpipe (missile)",
+    "中文維基百科：吹管飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Blowpipe (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "3.5",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "2.2",
+   "kg",
+   "A"
+  ],
+  [
+   "系統重",
+   "22",
+   "kg",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "搖桿人工導引",
+   "text": "射手發射後要用搖桿把飛彈一路「開」向目標，迎面攻擊時命中率偏低。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "吹管",
+   "year": 1975,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "潛射型 SLAM 把六枚飛彈裝在潛望鏡桅桿上；後繼為標槍（Javelin）與星光（Starstreak）。",
+ "usage": [
+  {
+   "text": "發射後飛彈由無線電指令導引，射手全程以搖桿修正飛行到命中。",
+   "src": "A"
+  },
+  {
+   "text": "發射前要先目視偵測、對準、發射，操作者在福克蘭往往只有約 20 秒反應時間。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982-05-28",
+   "conflict": "福克蘭戰爭",
+   "who": "英國皇家陸戰隊",
+   "result": "古斯綠地擊落一架阿根廷海軍 MB-339A；全戰役英軍發射約 95 枚、半數故障",
+   "src": "A"
+  },
+  {
+   "date": "1995",
+   "conflict": "塞內帕戰爭",
+   "who": "厄瓜多",
+   "result": "主要用於打擊秘魯 Mi-17／Mi-8 直升機",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "blowpipe",
+  "吹管",
+  "shorts blowpipe"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Blowpipe (missile)",
+   "url": "https://en.wikipedia.org/wiki/Blowpipe_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": {
+   "none": "無尋標頭，由射手以搖桿人工導引",
+   "src": "A"
+  },
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "成形裝藥彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射管",
+    "note": "另有 LML 三聯裝、潛射 SLAM",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "潛艦 SLAM 桅桿",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手以瞄準器與搖桿指令導引",
+   "src": "A"
+  }
+ }
+}

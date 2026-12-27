@@ -1,0 +1,246 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "rim-116-ram",
+ "name": {
+  "zh": "RIM-116 滾轉彈體飛彈（RAM）",
+  "en": "RIM-116 Rolling Airframe Missile"
+ },
+ "year": 1992,
+ "maker": "美國通用動力（今雷神）＋德國 Diehl",
+ "countries": [
+  "US",
+  "DE",
+  "JP",
+  "KR",
+  "GR",
+  "TR",
+  "EG",
+  "SA",
+  "AE",
+  "QA",
+  "MX"
+ ],
+ "branches": {
+  "US": [
+   "navy"
+  ],
+  "DE": [
+   "navy"
+  ],
+  "JP": [
+   "navy"
+  ]
+ },
+ "summary": "美德合研的艦載近迫點防禦飛彈，邊飛邊滾、用被動射頻與紅外線雙模尋標攔截反艦飛彈。21 聯裝發射器裝在大批美軍與盟邦軍艦上，另有結合方陣感測器的 SeaRAM。",
+ "specs": {
+  "range": {
+   "value": 9,
+   "src": "A",
+   "text": "9（Block 1）；一說 10"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-116 Rolling Airframe Missile",
+    "中文維基百科：RIM-116滾體飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-116 Rolling Airframe Missile",
+    "中文維基百科：RIM-116滾體飛彈"
+   ]
+  },
+  "speed_mach": {
+   "value": 2,
+   "src": "A",
+   "text": ">2"
+  },
+  "weight_kg": {
+   "value": 73.5,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 2.79,
+   "src": "A",
+   "note": "Block 2 為 2.88"
+  },
+  "diameter_cm": {
+   "value": 12.7,
+   "src": "A",
+   "note": "Block 2 為 15.9"
+  },
+  "warhead_kg": {
+   "value": 11.3,
+   "src": "A",
+   "note": "破片"
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動射頻歸向＋紅外線雙模尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭（滾轉彈體）",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "Mk 49 發射系統 Mk 144 發射器（21 聯裝）；SeaRAM 11 聯裝",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "多與各艦 ESM／雷達整合；SeaRAM 自帶方陣式雷達與紅外線感測器",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-116 Rolling Airframe Missile",
+    "中文維基百科：RIM-116滾體飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：RIM-116 Rolling Airframe Missile",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於各艦作戰系統；SeaRAM 自帶射控",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "9",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "11.3",
+   "kg",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 2+",
+   "",
+   "A"
+  ]
+ ],
+ "signature": [
+  {
+   "name": "滾轉彈體雙模導引",
+   "text": "飛彈邊飛邊滾、以兩片舵面導引，先循敵雷達射頻、再轉紅外線歸向。",
+   "src": "A"
+  }
+ ],
+ "variants": [
+  {
+   "name": "Block 0（RIM-116A）",
+   "year": 1992,
+   "note": "射頻歸向＋紅外線末端",
+   "src": "A"
+  },
+  {
+   "name": "Block 1（RIM-116B）",
+   "year": 1999,
+   "note": "增加純紅外線導引模式",
+   "src": "A"
+  },
+  {
+   "name": "Block 2（RIM-116C）",
+   "year": 2015,
+   "note": "彈體加粗、機動與射程提升",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "用來攔截掠海反艦飛彈：先用被動射頻尋標循敵彈雷達，近距改紅外線歸向。",
+   "src": "A"
+  },
+  {
+   "text": "SeaRAM 把 11 聯裝發射器與方陣雷達整合成獨立裝置，可自主接戰。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "美、德等多國海軍廣泛配備為最後一道點防禦；未見公開的實戰攔截統計。",
+ "aliases": [
+  "rim-116",
+  "ram",
+  "searam",
+  "滾體飛彈",
+  "rolling airframe missile"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：RIM-116 Rolling Airframe Missile",
+   "url": "https://en.wikipedia.org/wiki/RIM-116_Rolling_Airframe_Missile"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "被動射頻／紅外線雙模尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "滾轉彈體",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Mk 144 發射器（21 聯裝）",
+    "note": "SeaRAM 為 11 聯裝",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美軍航艦、兩棲艦、濱海戰鬥艦",
+    "src": "A"
+   },
+   {
+    "name": "德國、希臘、南韓等多國軍艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "各艦 ESM／雷達；SeaRAM 自帶感測器",
+    "src": "A"
+   }
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "area",
+ "icon": "missile",
+ "id": "hhq-9",
+ "name": {
+  "zh": "海紅旗-9 艦載防空飛彈",
+  "en": "HHQ-9"
+ },
+ "year": 2004,
+ "maker": "中國航天科工（CASIC）",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ]
+ },
+ "summary": "中國海紅旗-9 是陸基紅旗-9 的艦載版，為 052C／052D 驅逐艦與 055 型的長程區域防空主力，配合 346 型相位陣列雷達以冷射式垂直發射。",
+ "specs": {
+  "range": {
+   "value": 100,
+   "src": "A",
+   "text": "約 100；HHQ-9B 更遠"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-9",
+    "中文維基百科：紅旗-9飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-9",
+    "中文維基百科：紅旗-9飛彈"
+   ]
+  },
+  "speed_mach": {
+   "value": 4.2,
+   "src": "A",
+   "note": "Mach 4+"
+  },
+  "weight_kg": {
+   "value": 2000,
+   "src": "A",
+   "note": "約"
+  },
+  "length_m": {
+   "value": 6.8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 56,
+   "src": "A",
+   "note": "次級彈體約 560 mm；助推段約 700 mm"
+  },
+  "warhead_kg": {
+   "value": 180,
+   "src": "A"
+  },
+  "guidance": {
+   "value": "慣性＋中途指令修正，末端 TVM／主動雷達歸向",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "冷射式轉輪垂直發射（052C）／通用垂直發射（052D、055）",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "346 型（海之星）相位陣列雷達",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-9",
+    "中文維基百科：紅旗-9飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-9",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於 052C／052D／055 型作戰系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "速度",
+   "Mach 4+",
+   "",
+   "A"
+  ],
+  [
+   "彈頭",
+   "180",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "海紅旗-9",
+   "year": 2004,
+   "note": "052C 首裝的艦載版",
+   "src": "A"
+  }
+ ],
+ "variants_note": "HHQ-9B 射程進一步延伸並加被動紅外線尋標；陸基與外銷型有 HQ-9B、FD-2000 等。",
+ "usage": [
+  {
+   "text": "由 346 型相位陣列雷達搜索與導控，飛彈冷射出管後點火爬升，末端以 TVM／主動雷達歸向。",
+   "src": "A"
+  },
+  {
+   "text": "052C 用轉輪式冷射垂直發射，052D 與 055 改用通用垂直發射系統可混裝各型飛彈。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "艦載型未見公開實戰紀錄；陸基型於 2025 年印巴衝突中首次投入實戰。",
+ "aliases": [
+  "hhq-9",
+  "海紅旗-9",
+  "hhq9",
+  "hq-9 naval"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HQ-9",
+   "url": "https://en.wikipedia.org/wiki/HQ-9"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "TVM／主動雷達末端歸向",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭（約 180 kg）",
+    "note": "種類未公開",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "冷射式轉輪／通用垂直發射系統",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "052C、052D 驅逐艦與 055 型",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "346 型（海之星）相位陣列雷達",
+    "src": "A"
+   }
+  ]
+ }
+}

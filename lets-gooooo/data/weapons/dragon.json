@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "dragon",
+ "role": "infantry",
+ "name": {
+  "zh": "M47 龍式反裝甲飛彈",
+  "en": "M47 Dragon (FGM-77)"
+ },
+ "year": 1975,
+ "maker": "美國麥克唐納道格拉斯／雷神",
+ "countries": [
+  "US",
+  "IR",
+  "MA",
+  "SA",
+  "TH"
+ ],
+ "branches": {
+  "US": [
+   "army",
+   "marines"
+  ]
+ },
+ "summary": "美國 1970 年代的單兵中程反裝甲飛彈，射手得全程以瞄準器追瞄到命中。穿甲與射程有限，1990 年代起由標槍取代；伊朗仿製為 Saeghe。",
+ "specs": {
+  "range": {
+   "value": 1,
+   "src": "A",
+   "text": "有效 65–1,000；Dragon III 1,500 m"
+  },
+  "min_range_km": {
+   "value": 0.065,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 110,
+   "src": "A",
+   "text": "85–110（Dragon／II）；Dragon III 185–220"
+  },
+  "weight_kg": {
+   "value": 14.57,
+   "src": "A",
+   "text": "14.57（含日瞄）／21.29（含夜瞄）；彈體 11.5"
+  },
+  "length_m": {
+   "value": 1.154,
+   "src": "A",
+   "note": "發射筒"
+  },
+  "diameter_cm": {
+   "value": 14,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.6,
+   "src": "A",
+   "note": "Octol 空心裝藥"
+  },
+  "warhead_type": {
+   "value": "空心裝藥高爆反裝甲",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 330,
+   "src": "A",
+   "text": "330（Dragon）／約 610（Dragon II）"
+  },
+  "guidance": {
+   "value": "導線導引 SACLOS",
+   "src": "A"
+  },
+  "crew": {
+   "value": 1,
+   "src": "A"
+  },
+  "launch_platforms": {
+   "value": "單兵肩射，附兩腳架",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：M47 Dragon",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "1.0",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "330",
+   "mm",
+   "A"
+  ],
+  [
+   "系統重",
+   "14.6",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Dragon（M222）",
+   "year": 1975,
+   "note": "基本型，穿甲 330 mm",
+   "src": "A"
+  },
+  {
+   "name": "Dragon II",
+   "year": 1988,
+   "note": "新彈頭，穿甲約 610 mm",
+   "src": "A"
+  },
+  {
+   "name": "Dragon III",
+   "year": 1991,
+   "note": "串聯彈頭，射程 1,500 m，陸戰隊使用",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "射手坐姿肩扛，從發射到命中都要以瞄準器框住目標，飛彈靠側推火箭修正彈道。",
+   "src": "A"
+  },
+  {
+   "text": "發射後筒身拋棄，重新裝上新彈即可再射。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1983",
+   "conflict": "入侵格瑞那達",
+   "who": "美國",
+   "result": "美軍配備使用",
+   "src": "A"
+  },
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "美國",
+   "result": "美軍步兵反裝甲武器之一",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "fgm-77",
+  "dragon ii",
+  "dragon iii",
+  "龍式",
+  "saeghe"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：M47 Dragon",
+   "url": "https://en.wikipedia.org/wiki/M47_Dragon"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾紅外線曳光追蹤",
+    "note": "瞄準器追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "側推火箭群",
+    "note": "沿彈體環列，脈衝點火修正彈道",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "空心裝藥高爆反裝甲彈頭",
+    "note": "Dragon III 為串聯",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拋棄式發射筒",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "日間追蹤器",
+    "note": "另有夜間熱像追蹤器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   }
+  ]
+ }
+}

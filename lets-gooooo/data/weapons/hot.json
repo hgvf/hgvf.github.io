@@ -1,0 +1,221 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "hot",
+ "role": "vehicle",
+ "name": {
+  "zh": "HOT 反裝甲飛彈",
+  "en": "HOT (Haut subsonique Optiquement téléguidé Tiré d'un Tube)"
+ },
+ "year": 1978,
+ "maker": "歐洲飛彈公司（Euromissile，今 MBDA）",
+ "countries": [
+  "FR",
+  "DE",
+  "SA",
+  "KW",
+  "EG",
+  "SY"
+ ],
+ "branches": {
+  "FR": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ]
+ },
+ "summary": "法德合研的車載／直升機重型反裝甲飛彈，裝在裝甲車與羚羊、虎式直升機上。波斯灣與利比亞戰場上，法國羚羊直升機發射它獵殺大批地面目標。",
+ "specs": {
+  "range": {
+   "value": 4.3,
+   "src": "A",
+   "text": "4.0（HOT-1／2）／4.3（HOT-3）；最小 75 m"
+  },
+  "min_range_km": {
+   "value": 0.075,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 240,
+   "src": "A",
+   "note": "約 864 km/h"
+  },
+  "weight_kg": {
+   "value": 24.5,
+   "src": "A",
+   "text": "24.5（HOT-3）；23.5（HOT-1／2）"
+  },
+  "length_m": {
+   "value": 1.3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 15,
+   "src": "A",
+   "note": "HOT-2／3；HOT-1 為 13.6"
+  },
+  "warhead_kg": {
+   "value": 6.48,
+   "src": "A",
+   "text": "6.48（HOT-3 串聯）；HOT-1／2 為 5 kg"
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲（HOT-3 串聯）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 1250,
+   "src": "A",
+   "text": "800（HOT-1）／900（HOT-2）／1,250（HOT-3）"
+  },
+  "guidance": {
+   "value": "導線導引 SACLOS（光學追蹤）",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HOT (missile)",
+    "中文維基百科：HOT反坦克飛彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "車載（VAB Mephisto、Jaguar 1）與直升機（羚羊、BO-105、虎式）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HOT (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "4.3",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "1,250",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "24.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "HOT-1",
+   "year": 1976,
+   "note": "單一空心裝藥，穿甲 800 mm",
+   "src": "A"
+  },
+  {
+   "name": "HOT-2",
+   "year": 1985,
+   "note": "口徑放大，穿甲 900 mm",
+   "src": "A"
+  },
+  {
+   "name": "HOT-3",
+   "year": 1998,
+   "note": "串聯彈頭，穿甲 1,250 mm，射程 4.3 km",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "從車載發射箱或直升機掛架發射，射手以光學瞄準器持續照準，經導線導引。",
+   "src": "A"
+  },
+  {
+   "text": "直升機可在接觸線後方躲低空接戰，再升高發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "法國",
+   "result": "60 架羚羊直升機發射 187 枚 HOT，摧毀 127 個目標",
+   "src": "A"
+  },
+  {
+   "date": "2011",
+   "conflict": "利比亞內戰（哈爾馬坦行動）",
+   "who": "法國",
+   "result": "羚羊直升機發射 425 枚 HOT",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "hot-3",
+  "hot missile"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HOT (missile)",
+   "url": "https://en.wikipedia.org/wiki/HOT_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾曳光追蹤",
+    "note": "發射器光學追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "兩段：彈射與續航",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "note": "HOT-3 為串聯",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "發射／儲存筒",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "光學／熱像瞄準器",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "VAB Mephisto、Jaguar 1 車載",
+    "src": "A"
+   },
+   {
+    "name": "羚羊、虎式等直升機",
+    "src": "A"
+   }
+  ]
+ }
+}

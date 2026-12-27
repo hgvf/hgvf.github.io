@@ -1,0 +1,214 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T17:00:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "point",
+ "icon": "missile",
+ "id": "hhq-7",
+ "name": {
+  "zh": "海紅旗-7 艦載防空飛彈",
+  "en": "HHQ-7 (FM-90N)"
+ },
+ "year": 1999,
+ "maker": "中國（崇風機電技術設計研究所）",
+ "countries": [
+  "CN",
+  "PK",
+  "BD"
+ ],
+ "branches": {
+  "CN": [
+   "navy"
+  ],
+  "PK": [
+   "navy"
+  ]
+ },
+ "summary": "中國逆向法國響尾蛇而成的艦載短程防空飛彈，裝八聯裝發射架，是中國海軍護衛艦與早期驅逐艦的點防禦主力，外銷型稱 FM-90N。",
+ "specs": {
+  "range": {
+   "value": 15,
+   "src": "A",
+   "text": "有效 15（慢速目標）／8（高速目標）"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-7",
+    "中文維基百科：紅旗-7飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-7",
+    "中文維基百科：紅旗-7飛彈"
+   ]
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-7",
+    "中文維基百科：紅旗-7飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 84.5,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 15.6,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-7",
+    "中文維基百科：紅旗-7飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "高爆破片",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "指令導引版與紅外線歸向版",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "八聯裝發射架（051B 深圳艦等）",
+   "src": "A"
+  },
+  "fire_control_radar": {
+   "value": "艦載追蹤雷達與光電追蹤儀（指令導引）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-7",
+    "中文維基百科：紅旗-7飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HQ-7",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "value": "整合於艦艇作戰系統（無獨立名稱）",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "15",
+   "km",
+   "A"
+  ],
+  [
+   "彈重",
+   "84.5",
+   "kg",
+   "A"
+  ],
+  [
+   "彈徑",
+   "156",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "海紅旗-7",
+   "year": 1999,
+   "note": "051B 深圳艦首裝的艦載版",
+   "src": "A"
+  }
+ ],
+ "variants_note": "陸基型 HQ-7／HQ-7B，外銷稱 FM-80／FM-90，艦載外銷型為 FM-90N。",
+ "usage": [
+  {
+   "text": "艦載雷達與光電儀追蹤目標與飛彈，發射架經指令把飛彈導向目標。",
+   "src": "A"
+  },
+  {
+   "text": "八聯裝發射架多配在護衛艦艦艏或機庫上方作近迫點防禦。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "中國海軍護衛艦與驅逐艦的點防禦飛彈，無公開實戰紀錄。",
+ "aliases": [
+  "hhq-7",
+  "海紅旗-7",
+  "fm-90n",
+  "hhq7",
+  "hq-7 naval"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HQ-7",
+   "url": "https://en.wikipedia.org/wiki/HQ-7"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "指令導引／紅外線歸向",
+    "note": "依型號",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "近發引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "八聯裝發射架",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "051B 深圳艦與多型護衛艦",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "name": "艦載追蹤雷達與光電追蹤儀",
+    "src": "A"
+   }
+  ]
+ }
+}

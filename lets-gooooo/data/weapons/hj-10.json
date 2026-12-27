@@ -1,0 +1,182 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "hj-10",
+ "role": "vehicle",
+ "name": {
+  "zh": "紅箭-10 反裝甲飛彈（AFT-10）",
+  "en": "HJ-10 (Hongjian-10)"
+ },
+ "year": 2011,
+ "maker": "中國兵器工業集團（西安現代控制技術研究所／Norinco）",
+ "countries": [
+  "CN"
+ ],
+ "branches": {
+  "CN": [
+   "army"
+  ]
+ },
+ "summary": "中國車載的非視距重型反裝甲飛彈，用光纖人在迴路導引，可反戰車、反直升機與對地攻擊。裝在 ZBD-04A 等車上，一車帶八枚。",
+ "specs": {
+  "range": {
+   "value": 10,
+   "src": "A",
+   "text": "3–10；增程型 25"
+  },
+  "min_range_km": {
+   "value": 3,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 150,
+   "src": "A",
+   "text": "巡航 150；攻擊段 230–250"
+  },
+  "weight_kg": {
+   "value": 150,
+   "src": "A",
+   "note": "系統重"
+  },
+  "length_m": {
+   "value": 1.85,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 16.5,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 48,
+   "src": "A",
+   "text": "43–48"
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲或高爆破片（可更換）",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 1400,
+   "src": "A",
+   "text": "串聯高爆反裝甲，破反應裝甲後約 1,400（Jane's）"
+  },
+  "guidance": {
+   "value": "光纖人在迴路指令導引；CCD／紅外線影像尋標，可射前或射後修正",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "src": "A",
+   "note": "雙座操作站"
+  },
+  "launch_platforms": {
+   "value": "車載：ZBD-04A（8 枚）、ZBD-05、VN1、卡車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：HJ-10",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "10",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "1,400",
+   "mm",
+   "A"
+  ],
+  [
+   "彈徑",
+   "165",
+   "mm",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "紅箭-10",
+   "year": 2011,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "AFT-10 為對地攻擊型軍方編號；另有射程延伸到 25 km 的增程型。",
+ "usage": [
+  {
+   "text": "由裝甲車上的發射箱齊射，操作手透過光纖影像在飛行途中選定或更換瞄點，能打視線外目標。",
+   "src": "A"
+  },
+  {
+   "text": "可換裝高爆破片彈頭對付工事、直升機與輕目標。",
+   "src": "A"
+  }
+ ],
+ "combat_note": "未見公開實戰紀錄；2014 年「和平使命」上海合作組織聯合演習首度公開亮相。",
+ "aliases": [
+  "hj-10",
+  "aft-10",
+  "紅箭-10",
+  "hongjian-10"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：HJ-10",
+   "url": "https://en.wikipedia.org/wiki/HJ-10"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "CCD／紅外線影像尋標器",
+    "note": "光纖人在迴路",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "串聯高爆反裝甲彈頭",
+    "note": "可換高爆破片",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "車載發射箱",
+    "note": "ZBD-04A 帶 8 枚",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "雙座操作／射控站",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "ZBD-04A、ZBD-05、VN1 車載",
+    "src": "A"
+   }
+  ]
+ }
+}

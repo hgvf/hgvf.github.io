@@ -1,0 +1,235 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:45:00Z",
+ "kind": "munition",
+ "category": "sam",
+ "role": "manpads",
+ "icon": "missile",
+ "id": "igla",
+ "name": {
+  "zh": "9K38 針式肩射防空飛彈（SA-18）",
+  "en": "9K38 Igla (SA-18 Grouse)"
+ },
+ "year": 1983,
+ "maker": "蘇聯 KBM 科洛姆納機械設計局",
+ "countries": [
+  "RU",
+  "IN",
+  "VN",
+  "SY",
+  "EG",
+  "BR"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "IN": [
+   "army"
+  ]
+ },
+ "summary": "蘇聯第二代肩射防空飛彈，紅外線／紫外線雙波段尋標能辨識熱焰彈。多場衝突中擊落過多架戰機與直升機，是全球最廣泛使用的肩射防空武器之一。",
+ "specs": {
+  "range": {
+   "value": 5.2,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K38 Igla",
+    "中文維基百科：9K38針式防空飛彈"
+   ]
+  },
+  "ceiling_m": {
+   "value": 3500,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 1.9,
+   "src": "A",
+   "note": "峰值約 570 m/s"
+  },
+  "weight_kg": {
+   "value": 17.9,
+   "src": "A",
+   "text": "飛彈 10.8；全系統 17.9"
+  },
+  "length_m": {
+   "value": 1.574,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 7.2,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.17,
+   "src": "A",
+   "note": "含炸藥約 390 g"
+  },
+  "warhead_type": {
+   "value": "破片，觸發與擦地引信",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "被動紅外線／紫外線雙波段尋標",
+   "src": "A"
+  },
+  "propulsion": {
+   "value": "固體火箭",
+   "src": "A"
+  },
+  "launcher_type": {
+   "value": "肩射發射筒（可配 Dzhigit 雙聯座）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K38 Igla",
+    "中文維基百科：9K38針式防空飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K38 Igla",
+    "SIPRI Arms Transfers Database"
+   ]
+  },
+  "combat_system": {
+   "na": "單兵肩射，沒有作戰系統"
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "5.2",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "3,500",
+   "m",
+   "A"
+  ],
+  [
+   "系統重",
+   "17.9",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "9K310 Igla-1（SA-16）",
+   "year": 1981,
+   "note": "較早型",
+   "src": "A"
+  },
+  {
+   "name": "9K38 Igla（SA-18）",
+   "year": 1983,
+   "note": "雙波段尋標、抗反制",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "射手鎖定目標熱源後發射，雙波段尋標能分辨熱焰彈與真實目標。",
+   "src": "A"
+  },
+  {
+   "text": "可裝上 Dzhigit 雙聯座提高命中率與再射速度。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1992-08-01",
+   "conflict": "印巴衝突",
+   "who": "印度",
+   "result": "Igla 首次實戰，攻擊兩架巴基斯坦 Lama 直升機",
+   "src": "A"
+  },
+  {
+   "date": "1994-04-16",
+   "conflict": "波士尼亞戰爭",
+   "who": "塞族部隊",
+   "result": "擊落英國皇家海軍海獵鷹戰機",
+   "src": "A"
+  },
+  {
+   "date": "2002-08-19",
+   "conflict": "第二次車臣戰爭",
+   "who": "車臣分離分子",
+   "result": "擊落 Mi-26，127 人罹難",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "sa-18",
+  "grouse",
+  "針式",
+  "igla",
+  "9k38"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K38 Igla",
+   "url": "https://en.wikipedia.org/wiki/9K38_Igla"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線／紫外線雙波段尋標器",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "破片彈頭",
+    "note": "含炸藥約 390 g",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "觸發與擦地引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "肩射發射筒",
+    "note": "可配 Dzhigit 雙聯座",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵",
+    "src": "A"
+   },
+   {
+    "name": "車載與艦載座架",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "none": "由射手目視與音調鎖定",
+   "src": "A"
+  }
+ }
+}

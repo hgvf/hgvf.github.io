@@ -1,0 +1,237 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "spike",
+ "role": "infantry",
+ "name": {
+  "zh": "長釘反裝甲飛彈",
+  "en": "Spike"
+ },
+ "year": 1997,
+ "maker": "以色列拉斐爾先進防衛系統（Rafael）",
+ "countries": [
+  "IL",
+  "DE",
+  "SG",
+  "KR",
+  "PL",
+  "NL",
+  "FI"
+ ],
+ "branches": {
+  "IL": [
+   "army"
+  ],
+  "DE": [
+   "army"
+  ]
+ },
+ "summary": "以色列拉斐爾的模組化反裝甲飛彈家族，從單兵 SR 到 32 公里的非視距 NLOS 都有。多數型號採紅外線影像射後不理，LR／ER 還可用光纖人在迴路繞射與中途改瞄。",
+ "specs": {
+  "range": {
+   "value": 4,
+   "src": "A",
+   "text": "SR 1.5／MR 2.5／LR 4–5.5／ER 8–10／NLOS 32（陸基）"
+  },
+  "min_range_km": {
+   "value": 0.2,
+   "src": "A",
+   "note": "LR／MR；SR 最小 50 m"
+  },
+  "speed_ms": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spike (missile)（infobox）",
+    "中文維基百科：長釘反坦克飛彈"
+   ]
+  },
+  "weight_kg": {
+   "value": 14,
+   "src": "A",
+   "text": "14（MR／LR 飛彈）；ER 34"
+  },
+  "length_m": {
+   "value": 1.2,
+   "src": "A",
+   "note": "MR／LR；ER 1.67"
+  },
+  "diameter_cm": {
+   "value": 13,
+   "src": "A",
+   "note": "MR／LR；ER 17"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spike (missile)",
+    "中文維基百科：長釘反坦克飛彈"
+   ]
+  },
+  "warhead_type": {
+   "value": "串聯高爆反裝甲",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 700,
+   "src": "A",
+   "text": "LR >700；ER 約 1,000"
+  },
+  "guidance": {
+   "value": "紅外線影像尋標、射後不理；LR／ER 另有光纖人在迴路",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spike (missile)",
+    "中文維基百科：長釘反坦克飛彈"
+   ]
+  },
+  "launch_platforms": {
+   "value": "三腳架單兵、車載、直升機、艦載與 NLOS 地面發射車",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：Spike (missile)",
+    "SIPRI Arms Transfers Database"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "4–8",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "700–1,000",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "14",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Spike-SR",
+   "year": 2012,
+   "note": "單兵短程，50–1,500 m",
+   "src": "A"
+  },
+  {
+   "name": "Spike-MR（Gil）",
+   "year": 1997,
+   "note": "中程 2,500 m",
+   "src": "A"
+  },
+  {
+   "name": "Spike-LR",
+   "year": 1997,
+   "note": "長程 4 km，後升級 5.5 km",
+   "src": "A"
+  },
+  {
+   "name": "Spike-ER（Dandy）",
+   "year": 1997,
+   "note": "增程 8 km，穿甲約 1,000 mm",
+   "src": "A"
+  }
+ ],
+ "variants_note": "Spike-LR2 射程 5.5 km（直升機 10 km）；Spike NLOS（Tamuz）非視距 32 km，1981 年即在以軍服役。",
+ "usage": [
+  {
+   "text": "發射前以影像尋標鎖定目標即可射後不理；長程型可透過光纖回傳影像、由射手中途改選瞄點。",
+   "src": "A"
+  },
+  {
+   "text": "可選頂攻或直攻，用來打戰車頂部或工事。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2006-07",
+   "conflict": "2006 黎巴嫩戰爭",
+   "who": "以色列",
+   "result": "用於反裝甲與打擊目標",
+   "src": "A"
+  },
+  {
+   "date": "2020-09",
+   "conflict": "2020 納戈爾諾-卡拉巴赫戰爭",
+   "who": "亞塞拜然",
+   "result": "用於打擊亞美尼亞裝甲",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "spike-lr",
+  "spike-er",
+  "spike-mr",
+  "tamuz",
+  "長釘"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：Spike (missile)",
+   "url": "https://en.wikipedia.org/wiki/Spike_(missile)"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "紅外線／電視影像尋標器",
+    "note": "射後不理；LR／ER 另有光纖回傳",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "串聯高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "發射／儲存筒",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "指揮發射單元（CLU）",
+    "note": "含日視與熱像",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（三腳架）",
+    "src": "A"
+   },
+   {
+    "name": "車載、直升機、艦載",
+    "src": "A"
+   }
+  ]
+ }
+}

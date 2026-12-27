@@ -1,0 +1,211 @@
+{
+ "schema": "lets-weapon/1",
+ "status": "verified",
+ "revision": "2026-12-27T16:30:00Z",
+ "kind": "munition",
+ "category": "atgm",
+ "icon": "missile",
+ "id": "fagot",
+ "role": "infantry",
+ "name": {
+  "zh": "9M111 低音管反裝甲飛彈（AT-4）",
+  "en": "9M111 Fagot (AT-4 Spigot)"
+ },
+ "year": 1970,
+ "maker": "蘇聯圖拉 KBP 儀器設計局",
+ "countries": [
+  "RU",
+  "UA",
+  "IR",
+  "RO",
+  "BG",
+  "HU",
+  "VN"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
+ "summary": "蘇聯 1970 年服役的步兵導線反裝甲飛彈，用 9P135 三腳架發射，是華約步兵班的標準反戰車武器。與較重的競賽飛彈共用同一具發射架。",
+ "specs": {
+  "range": {
+   "value": 2,
+   "src": "A",
+   "text": "2（9M111）；9M111M 2.5"
+  },
+  "min_range_km": {
+   "value": 0.07,
+   "src": "A"
+  },
+  "speed_ms": {
+   "value": 186,
+   "src": "A",
+   "text": "飛行 186，出筒 80"
+  },
+  "weight_kg": {
+   "value": 12.5,
+   "src": "A",
+   "text": "12.5（飛彈）；9P135 發射架 22.5"
+  },
+  "length_m": {
+   "value": 1.1,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 12,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 1.7,
+   "src": "A",
+   "note": "高爆反裝甲"
+  },
+  "warhead_type": {
+   "value": "高爆反裝甲",
+   "src": "A"
+  },
+  "penetration_mm": {
+   "value": 400,
+   "src": "A",
+   "text": "400（9M111）；9M111-2 460；9M111M 600"
+  },
+  "guidance": {
+   "value": "導線導引 SACLOS",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A",
+   "text": "三人組：射手持發射架，兩人各背兩枚彈"
+  },
+  "launch_platforms": {
+   "value": "9P135 三腳架；BMP-1P、BTR-D、UAZ-469 車載",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "Wikipedia：9K111 Fagot",
+    "中文維基百科：9M111反坦克飛彈"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "2",
+   "km",
+   "A"
+  ],
+  [
+   "穿甲",
+   "400",
+   "mm",
+   "A"
+  ],
+  [
+   "彈重",
+   "12.5",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "9M111 Fagot（AT-4A）",
+   "year": 1970,
+   "note": "基本型，射程 2,000 m",
+   "src": "A"
+  }
+ ],
+ "variants_note": "9M111-2（AT-4B）穿甲 460 mm；9M111M Faktoriya／Fagot-M（AT-4C）改良發動機、射程 2,500 m、穿甲 600 mm。北韓仿製為 Bulsae-2／3。",
+ "usage": [
+  {
+   "text": "架在 9P135 三腳架上，射手框住目標發射後持續照準，發射架經導線修正彈道。",
+   "src": "A"
+  },
+  {
+   "text": "發射架可換裝熱像夜瞄（9P135M3），具夜間接戰能力。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1980 起",
+   "conflict": "蘇聯–阿富汗戰爭",
+   "who": "蘇聯",
+   "result": "步兵反裝甲與打擊工事",
+   "src": "A"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "俄烏雙方",
+   "result": "前線仍廣泛使用",
+   "src": "A"
+  }
+ ],
+ "aliases": [
+  "at-4",
+  "spigot",
+  "低音管",
+  "9m111",
+  "9k111"
+ ],
+ "sources": {
+  "A": {
+   "type": "維基",
+   "title": "Wikipedia：9K111 Fagot",
+   "url": "https://en.wikipedia.org/wiki/9K111_Fagot"
+  }
+ },
+ "equip": {
+  "seeker": [
+   {
+    "name": "彈尾紅外線曳光燈",
+    "note": "發射架光學追蹤、導線傳令",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "note": "氣體發生器彈射出筒",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆反裝甲彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "9P135 三腳架發射架",
+    "src": "A"
+   }
+  ],
+  "sight": [
+   {
+    "name": "9Sh119 光學瞄準器",
+    "note": "可加裝熱像夜瞄",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "步兵（9P135）",
+    "src": "A"
+   },
+   {
+    "name": "BMP-1P、BTR-D 車載",
+    "src": "A"
+   }
+  ]
+ }
+}
