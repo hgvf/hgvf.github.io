@@ -1,0 +1,153 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-29T06:20:00+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude-opus-4-8"
+  },
+  "event_window": {
+    "start": "2026-12-27",
+    "end": "2026-12-28"
+  },
+  "event_count": 1,
+  "digest": {
+    "themes_distribution": {
+      "AI infrastructure": 1,
+      "semiconductor": 1
+    },
+    "importance_distribution": {
+      "high": 1
+    },
+    "top_tickers": ["NVDA", "AMD", "2330.TW", "ASML"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261227-001",
+      "slug": "us-export-controls-modernization-act-nvda-blackwell-china-ban",
+      "event_date": "2026-12-27",
+      "published_at": "2026-12-27",
+      "ingested_at": "2026-12-29T06:20:00+08:00",
+
+      "event_type": "trade_policy",
+      "event_type_secondary": [],
+      "themes": ["AI infrastructure", "semiconductor"],
+      "regions": ["US", "CN", "NL", "JP"],
+      "importance_score": 88,
+      "importance_tier": "high",
+      "evidence_level": "reported",
+
+      "title_zh": "川普不簽署也不否決，《2026 出口管制現代化法》將自動生效：立法封殺 NVIDIA Blackwell 對中銷售、強制晶片追蹤，2027 元旦上路",
+      "title_original": "Trump Won't Sign but Won't Veto Export Controls Modernization Act of 2026; Nvidia Blackwell China Ban, Chip-Tracking Take Effect Jan 1",
+      "summary_zh": "美國國會日前以一致同意通過《Export Controls Modernization Act of 2026》，川普於 12/27（週日）在社群平台表示「不會簽署」該法、批評其對美中關係造成嚴重損害，但同時聲明「不會否決」，法案將在無總統簽署下於 2027/1/1 自動生效。法案重點：（1）將 NVIDIA 最先進 Blackwell AI 晶片對中國銷售正式入法禁止；（2）要求出口的高階晶片內建位置驗證／防轉移追蹤技術；（3）責成行政部門與盟國更緊密協調，防止半導體製造設備等硬體流入特定國家；（4）加重出口管制違規罰則；（5）要求行政部門每次核准特定晶片售中須通報國會。",
+      "why_it_matters": "此法把過去多以行政命令與個案許可（如 H200 案件式放行）運作的對中先進晶片管制「法制化」，大幅降低未來行政部門單方鬆綁的彈性，等於替 NVIDIA Blackwell／Rubin 這類旗艦 AI 加速器對中銷售的通路上鎖；盟國協調條款使 ASML（荷）與日系半導體設備商對中出貨面臨對齊壓力，晶片位置追蹤條款則壓縮經新加坡等第三地的轉口灰色通路。得利方為美國本土與盟國 AI 供應鏈、以及非中國稀土／磁材的替代供應商；受衝擊方為 NVIDIA、AMD（中國資料中心營收通路收窄）與其代工夥伴 TSMC 的相關訂單能見度。最大外溢風險為北京以稀土出口禁令反制（中國佔 2024 年全球磁用精煉稀土約 91%），一旦落實將反噬 NVIDIA、AMD 伺服器與國防供應鏈的永磁材料取得，形成晶片對稀土的雙向卡脖子。",
+
+      "tickers": ["NVDA", "AMD", "2330.TW", "ASML"],
+      "companies": [
+        {
+          "name": "U.S. Government (Congress / Bureau of Industry and Security)",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "regulator"
+        },
+        {
+          "name": "NVIDIA Corporation",
+          "ticker": "NVDA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        },
+        {
+          "name": "Advanced Micro Devices, Inc.",
+          "ticker": "AMD",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "affected_party"
+        },
+        {
+          "name": "ASML Holding N.V.",
+          "ticker": "ASML",
+          "exchange": "NASDAQ",
+          "country": "NL",
+          "role": "affected_party"
+        },
+        {
+          "name": "Taiwan Semiconductor Manufacturing Co., Ltd.",
+          "ticker": "2330.TW",
+          "exchange": "TWSE",
+          "country": "TW",
+          "role": "affected_party"
+        },
+        {
+          "name": "People's Republic of China (Ministry of Commerce)",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "affected_party"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["advanced-node wafers", "HBM", "rare earth permanent magnet"],
+        "component": "advanced AI accelerators (NVIDIA Blackwell)",
+        "supplier": ["NVIDIA Corporation", "Advanced Micro Devices, Inc."],
+        "customer": ["China data center / AI operators"],
+        "end_market": ["AI infrastructure", "data center"]
+      },
+
+      "products": ["NVIDIA Blackwell GPU", "advanced AI accelerators", "semiconductor manufacturing equipment"],
+      "materials": [],
+
+      "change": {
+        "type": "statutory_export_control",
+        "before": "對中先進 AI 晶片管制主要依行政命令與個案許可運作（如 H200 案件式放行），Blackwell 雖未獲准但未入法；盟國設備協調屬非正式層級",
+        "after": "《Export Controls Modernization Act of 2026》法制化：Blackwell 對中銷售明文禁止、強制晶片位置追蹤、法定要求與盟國協調設備管制、加重罰則並須通報國會，2027/1/1 生效"
+      },
+
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2027-01-01"
+      },
+
+      "search_keywords": [
+        "nvidia", "nvda", "amd", "asml", "tsmc", "2330.tw", "2330",
+        "export controls modernization act", "export controls", "出口管制",
+        "blackwell", "ai chip", "ai 晶片", "半導體", "semiconductor",
+        "china", "中國", "trade policy", "trade_policy", "chip ban", "晶片禁令",
+        "chip tracking", "location verification", "晶片追蹤",
+        "rare earth", "稀土", "retaliation", "trump", "川普",
+        "bis", "commerce department", "盟國協調", "data center"
+      ],
+
+      "sources": [
+        {
+          "publisher": "PBS NewsHour (AP)",
+          "source_type": "wire",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him",
+          "is_primary": true,
+          "accessed_at": "2026-12-29T06:05:00+08:00"
+        },
+        {
+          "publisher": "NBC News",
+          "source_type": "wire",
+          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142",
+          "is_primary": false,
+          "accessed_at": "2026-12-29T06:06:00+08:00"
+        },
+        {
+          "publisher": "Euronews",
+          "source_type": "wire",
+          "url": "https://www.euronews.com/2026/12/28/trump-says-he-wont-sign-chips-export-control-bill",
+          "is_primary": false,
+          "accessed_at": "2026-12-29T06:07:00+08:00"
+        }
+      ]
+    }
+  ]
+}
