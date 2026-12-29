@@ -1,0 +1,226 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kn-23",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "火星-11A 彈道飛彈（KN-23）",
+  "en": "Hwasong-11A (KN-23)"
+ },
+ "year": 2019,
+ "maker": "2·11 工廠",
+ "countries": [
+  "KP",
+  "RU"
+ ],
+ "branches": {
+  "KP": [
+   "rocket"
+  ],
+  "RU": [
+   "army"
+  ]
+ },
+ "summary": "北韓版的伊斯坎德爾，外形相近但尺寸更大。彈道低平，末段還能拉起；據報俄軍也在烏克蘭使用。",
+ "specs": {
+  "range": {
+   "value": 900,
+   "text": "190–900",
+   "note": "依彈頭重量而異",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11A",
+    "韓文維基百科：화성-11가형"
+   ]
+  },
+  "weight_kg": {
+   "value": 3415,
+   "text": "3,415–8,729（各方估計差距很大）",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8.77,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 110,
+   "text": "1.1 m",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "text": "500–1,500",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 35,
+   "text": "35–200；2025 年報導為 50–100",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 50,
+   "text": "37–60",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11A",
+    "韓文維基百科：화성-11가형"
+   ]
+  },
+  "basing": {
+   "value": "輪型或履帶發射車、鐵路車廂、發射井",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11A",
+    "韓文維基百科：화성-11가형"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "低彈道飛行，末段拉起機動",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "900",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "500",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "3,415",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "衍生出放大型、鐵路型與潛射型，火星-11 系列各型另計。",
+ "usage": [
+  {
+   "text": "飛行高度低、時間短，末段拉起，讓防空雷達難以預測落點。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023 起",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "據報由俄軍使用",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "慣性，可能加衛星導航",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "末段",
+   "method": "拉起機動",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引，可能加衛星導航",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "傳統高爆彈頭",
+    "src": "A"
+   },
+   {
+    "name": "核彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "8×8 輪型發射車",
+    "src": "A"
+   },
+   {
+    "name": "履帶發射車",
+    "src": "A"
+   },
+   {
+    "name": "鐵路車廂",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "朝鮮人民軍戰略軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11A",
+    "韓文維基百科：화성-11가형"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "查過的條目沒有列出部隊番號。",
+ "aliases": [
+  "kn-23",
+  "hwasong-11a",
+  "화성-11가",
+  "火星11甲"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Hwasong-11A",
+   "url": "https://en.wikipedia.org/wiki/Hwasong-11A"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：화성-11가형",
+   "url": "https://ko.wikipedia.org/wiki/화성-11가형"
+  }
+ }
+}

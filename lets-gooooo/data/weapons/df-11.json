@@ -1,0 +1,206 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "df-11",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "東風-11 彈道飛彈（M-11）",
+  "en": "DF-11 (M-11, CSS-7)"
+ },
+ "year": 1992,
+ "maker": "中國航天三江集團；固體火箭發動機研究院",
+ "countries": [
+  "CN",
+  "PK"
+ ],
+ "branches": {
+  "CN": [
+   "rocket"
+  ],
+  "PK": [
+   "army"
+  ]
+ },
+ "summary": "中國的固體燃料短程彈道飛彈。外銷型稱為 M-11，美國情報單位曾指它賣到巴基斯坦。",
+ "specs": {
+  "range": {
+   "value": 300,
+   "text": "300；DF-11A 700、DF-11AZT 600",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "英文維基百科：DF-11",
+    "中文維基百科：东风-11短程弹道导弹"
+   ]
+  },
+  "weight_kg": {
+   "value": 3800,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.5,
+   "text": "7.5–8.5",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 86,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 500,
+   "text": "500–600；改良型 200 以下",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：DF-11",
+    "中文維基百科：东风-11短程弹道导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：DF-11",
+    "中文維基百科：东风-11短程弹道导弹"
+   ]
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 15,
+   "text": "15–30",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：DF-11",
+    "中文維基百科：东风-11短程弹道导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "300",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "500",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "3,800",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "DF-11",
+   "year": 1992,
+   "note": "基本型",
+   "src": "A"
+  }
+ ],
+ "variants_note": "另有增程的 DF-11A 與鑽地型 DF-11AZT，條目沒有寫年份。",
+ "usage": [
+  {
+   "text": "固體燃料把發射準備縮短到 15–30 分鐘。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "天文慣性導引（環形雷射陀螺）加北斗衛星",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆子彈藥、燃料空氣彈頭",
+    "src": "A"
+   },
+   {
+    "name": "核彈頭",
+    "note": "2、10 或 20 千噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "輪型發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "解放軍火箭軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：DF-11",
+    "中文維基百科：东风-11短程弹道导弹"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "查過的條目沒有列出部隊番號。",
+ "aliases": [
+  "df-11",
+  "m-11",
+  "css-7",
+  "东风-11",
+  "東風11"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：DF-11",
+   "url": "https://en.wikipedia.org/wiki/DF-11"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：东风-11短程弹道导弹",
+   "url": "https://zh.wikipedia.org/wiki/东风-11短程弹道导弹"
+  }
+ }
+}

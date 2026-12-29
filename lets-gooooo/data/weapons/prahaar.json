@@ -1,0 +1,194 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "prahaar",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "打擊戰術彈道飛彈（Prahaar）",
+  "en": "Prahaar"
+ },
+ "year_text": {
+  "text": "2011 年首次試射，尚未大量服役",
+  "src": "A"
+ },
+ "maker": "Bharat Dynamics；DRDO 設計",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "army"
+  ]
+ },
+ "summary": "印度用來接替大地 I 型的固體燃料戰術飛彈，一輛發射車裝六枚，兩三分鐘就能發射，補上火箭砲之上 150 公里這一段射程。",
+ "specs": {
+  "range": {
+   "value": 150,
+   "text": "150；外銷型 Pragati 170、Pranash 200",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1280,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.32,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 42,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 250,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Prahaar (missile)",
+    "西班牙文維基百科：Prahaar (misil)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Prahaar (missile)",
+    "西班牙文維基百科：Prahaar (misil)"
+   ]
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 2,
+   "text": "2–3",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "飛行中可機動",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "150",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "250",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "1,280",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "不需發射前準備，2–3 分鐘即可發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "光纖陀螺慣性加多星系衛星導航",
+    "src": "A"
+   },
+   {
+    "name": "主動雷達尋標器",
+    "note": "末段",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   },
+   {
+    "name": "集束彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Tatra 8×8 發射車",
+    "note": "每車 6 枚",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "印度陸軍（規劃接替大地 I 型）",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Prahaar (missile)",
+    "西班牙文維基百科：Prahaar (misil)"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "仍在測試與評估，查過的條目沒有列出部隊。",
+ "aliases": [
+  "prahaar",
+  "pragati",
+  "pranash",
+  "普拉哈爾"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Prahaar (missile)",
+   "url": "https://en.wikipedia.org/wiki/Prahaar_(missile)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "西班牙文維基百科：Prahaar (misil)",
+   "url": "https://es.wikipedia.org/wiki/Prahaar_(misil)"
+  }
+ }
+}

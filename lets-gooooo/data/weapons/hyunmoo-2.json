@@ -1,0 +1,233 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hyunmoo-2",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "玄武-2 彈道飛彈",
+  "en": "Hyunmoo-2"
+ },
+ "year": 2006,
+ "maker": "Hanwha；國防科學研究所（ADD）設計",
+ "countries": [
+  "KR"
+ ],
+ "branches": {
+  "KR": [
+   "army"
+  ]
+ },
+ "summary": "南韓自製的地對地彈道飛彈。早期受飛彈協議限制只有 300 公里，後來的 2B、2C 型加到 500 與 800 公里。",
+ "specs": {
+  "range": {
+   "value": 800,
+   "text": "2A 型 300、2B 型 500、2C 型 800",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "text": "超過 4 馬赫",
+   "note": "條目只給玄武系列共用的數值",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "length_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "diameter_cm": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "warhead_kg": {
+   "value": 500,
+   "text": "2C 型為原本的一半",
+   "src": "A"
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 30,
+   "text": "2B 型 30；2C 型 1–5",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "basing": {
+   "value": "公路機動，彈筒發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "800",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "500",
+   "kg",
+   "A"
+  ],
+  [
+   "服役",
+   "2006",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Hyunmoo-2A",
+   "year": 2006,
+   "note": "射程 300 km；韓文條目記載 2006 年 7 月部署",
+   "src": "B"
+  },
+  {
+   "name": "Hyunmoo-2B",
+   "year": 2009,
+   "note": "射程 500 km；英文條目作 2009 年底服役，韓文條目作 2015 年",
+   "src": "A"
+  },
+  {
+   "name": "Hyunmoo-2C",
+   "year": 2017,
+   "note": "射程 800 km，彈頭減半",
+   "src": "A"
+  }
+ ],
+ "variants_note": "各條目的服役年份不一致，以註記為準。",
+ "usage": [
+  {
+   "text": "2B 型從南韓中部發射，就能涵蓋北韓全境。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "傳統高爆彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四軸發射車",
+    "note": "2A、2B 型",
+    "src": "A"
+   },
+   {
+    "name": "K501 五軸發射車",
+    "note": "2C 型",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "大韓民國國軍",
+    "src": "A"
+   }
+  ],
+  "seeker": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hyunmoo",
+    "韓文維基百科：현무 (미사일)"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "查過的條目沒有列出部隊番號。",
+ "aliases": [
+  "hyunmoo 2",
+  "玄武2",
+  "현무-2",
+  "hyunmoo-2b",
+  "hyunmoo-2c"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Hyunmoo",
+   "url": "https://en.wikipedia.org/wiki/Hyunmoo"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：현무 (미사일)",
+   "url": "https://ko.wikipedia.org/wiki/현무_(미사일)"
+  }
+ }
+}

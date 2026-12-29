@@ -1,0 +1,211 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kn-24",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "火星-11B 彈道飛彈（KN-24）",
+  "en": "Hwasong-11B (KN-24)"
+ },
+ "year": 2019,
+ "maker": "北韓（製造單位未公開）",
+ "countries": [
+  "KP",
+  "RU"
+ ],
+ "branches": {
+  "KP": [
+   "rocket"
+  ],
+  "RU": [
+   "army"
+  ]
+ },
+ "summary": "外形像美國 ATACMS 的北韓固體燃料飛彈，一輛發射車裝兩枚。據報俄軍也在烏克蘭使用。",
+ "specs": {
+  "range": {
+   "value": 410,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6.2,
+   "text": "2.1 km/s（換算約 6 馬赫）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11B",
+    "韓文維基百科：화성-11나형"
+   ]
+  },
+  "length_m": {
+   "value": 7.2,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 100,
+   "text": "1.0 m",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 400,
+   "text": "400–500",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 35,
+   "text": "35–200",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 50,
+   "text": "20–50",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11B",
+    "韓文維基百科：화성-11나형"
+   ]
+  },
+  "basing": {
+   "value": "輪型或履帶發射車",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11B",
+    "韓文維基百科：화성-11나형"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "壓低彈道，飛行中拉起機動",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "410",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "400",
+   "kg",
+   "A"
+  ],
+  [
+   "長度",
+   "7.2",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "2020 年 10 月閱兵展示 9 輛履帶發射車，每車兩枚。",
+   "src": "B"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2024-02-15",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "烏克蘭媒體稱基輔附近攔截一枚，消息來源可靠度存疑",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引，可能加衛星導航",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "傳統高爆彈頭",
+    "src": "A"
+   },
+   {
+    "name": "集束彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "履帶或 8×8 輪型發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "朝鮮人民軍戰略軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Hwasong-11B",
+    "韓文維基百科：화성-11나형"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "KPA Strategic Force",
+   "zh": "朝鮮人民軍戰略軍",
+   "country": "KP",
+   "branch": "戰略軍",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "kn-24",
+  "hwasong-11b",
+  "화성-11나",
+  "火星11乙"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Hwasong-11B",
+   "url": "https://en.wikipedia.org/wiki/Hwasong-11B"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：화성-11나형",
+   "url": "https://ko.wikipedia.org/wiki/화성-11나형"
+  }
+ }
+}

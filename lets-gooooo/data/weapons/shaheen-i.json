@@ -1,0 +1,203 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "shaheen-i",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "沙欣-1 彈道飛彈（哈塔夫-4）",
+  "en": "Shaheen-I (Hatf-IV)"
+ },
+ "year": 2003,
+ "maker": "National Defence Complex",
+ "countries": [
+  "PK"
+ ],
+ "branches": {
+  "PK": [
+   "army"
+  ]
+ },
+ "summary": "巴基斯坦 1995 年起發展的固體燃料飛彈，可帶核彈頭，1999 年 4 月首次試射，2003 年服役。",
+ "specs": {
+  "range": {
+   "value": 750,
+   "text": "750；IA 型 900",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shaheen-I",
+    "日文維基百科：シャーヒーン1"
+   ]
+  },
+  "weight_kg": {
+   "value": 9500,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 12,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 100,
+   "text": "1.0 m",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 700,
+   "text": "700；IA 型 1,000",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 50,
+   "text": "25–50",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shaheen-I",
+    "日文維基百科：シャーヒーン1"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shaheen-I",
+    "日文維基百科：シャーヒーン1"
+   ]
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shaheen-I",
+    "日文維基百科：シャーヒーン1"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "固體燃料；條目內單節、兩節說法並存",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "彈頭可用小推進器修正彈道",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "750",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "700",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "9,500",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "改良型 Shaheen-IA 射程增加，條目沒有寫明服役年份。",
+ "usage": [
+  {
+   "text": "末段以小推進器與衛星導航修正彈頭落點。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引加末段修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "單節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆彈頭",
+    "src": "A"
+   },
+   {
+    "name": "核彈頭",
+    "note": "35–40 千噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "MAZ-7310 8×8 發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "巴基斯坦陸軍戰略部隊司令部",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shaheen-I",
+    "日文維基百科：シャーヒーン1"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Army Strategic Forces Command",
+   "zh": "巴基斯坦陸軍戰略部隊司令部",
+   "country": "PK",
+   "branch": "陸軍",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "shaheen-1",
+  "hatf-iv",
+  "hatf 4",
+  "沙欣1"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Shaheen-I",
+   "url": "https://en.wikipedia.org/wiki/Shaheen-I"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：シャーヒーン1",
+   "url": "https://ja.wikipedia.org/wiki/シャーヒーン1"
+  }
+ }
+}

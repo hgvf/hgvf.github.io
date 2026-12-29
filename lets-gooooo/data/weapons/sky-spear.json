@@ -1,0 +1,190 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sky-spear",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "天戟飛彈",
+  "en": "Sky Spear (Tien Chi)"
+ },
+ "year": 2001,
+ "maker": "國家中山科學研究院",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "army"
+  ]
+ },
+ "summary": "中山科學研究院以天弓二型防空飛彈改成的短程彈道飛彈，加上一節助推器後射程約 300 公里，曾部署在東引。",
+ "specs": {
+  "range": {
+   "value": 300,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 4,
+   "text": "4–5 馬赫",
+   "src": "B"
+  },
+  "weight_kg": {
+   "value": 1150,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 8,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 41,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 500,
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sky Spear",
+    "中文維基百科：天戟短程彈道飛彈"
+   ]
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sky Spear",
+    "中文維基百科：天戟短程彈道飛彈"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sky Spear",
+    "中文維基百科：天戟短程彈道飛彈"
+   ]
+  },
+  "basing": {
+   "value": "發射車或發射井；曾部署東引",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sky Spear",
+    "中文維基百科：天戟短程彈道飛彈"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "兩節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sky Spear",
+    "中文維基百科：天戟短程彈道飛彈"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "300",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "500",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "1,150",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "打地面目標不必做耗能的機動，所以射程比原型防空飛彈遠。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引加 GPS",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "note": "由天弓二型加裝助推器",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "子彈藥彈頭",
+    "note": "沒有單一彈頭型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "機動發射車或發射井",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "中華民國國軍東引守軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sky Spear",
+    "中文維基百科：天戟短程彈道飛彈"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "2001 年初報導約有 50 枚，部署在東引與另一處未公開地點。",
+ "aliases": [
+  "tien chi",
+  "天戟",
+  "sky spear"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sky Spear",
+   "url": "https://en.wikipedia.org/wiki/Sky_Spear"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：天戟短程彈道飛彈",
+   "url": "https://zh.wikipedia.org/wiki/天戟短程彈道飛彈"
+  }
+ }
+}

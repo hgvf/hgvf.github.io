@@ -1,0 +1,209 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nasr",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "勝利戰術核飛彈（哈塔夫-9）",
+  "en": "Nasr (Hatf-IX)"
+ },
+ "year": 2013,
+ "maker": "National Development Complex",
+ "countries": [
+  "PK"
+ ],
+ "branches": {
+  "PK": [
+   "army"
+  ]
+ },
+ "summary": "巴基斯坦針對印度「冷啟動」裝甲突擊準備的戰場核武，射程只有 70 公里，一車四枚。",
+ "specs": {
+  "range": {
+   "value": 70,
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  },
+  "weight_kg": {
+   "value": 1200,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 6,
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 40,
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 400,
+   "src": "A"
+  },
+  "guidance": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "text": "10（宣稱，未經證實）",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "飛行中可機動，用來閃避攔截",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "70",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "400",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "1,200",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "與 A-100E 火箭砲共用中國製 8×8 發射車。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "motor": [
+   {
+    "name": "單節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "戰術核彈頭",
+    "note": "0.5–5 千噸",
+    "src": "A"
+   },
+   {
+    "name": "高爆或集束彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "8×8 發射車",
+    "note": "每車 4 枚",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "巴基斯坦陸軍戰略部隊司令部",
+    "src": "A"
+   }
+  ],
+  "seeker": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  },
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nasr (missile)",
+    "西班牙文維基百科：Nasr (misil)"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Army Strategic Forces Command",
+   "zh": "巴基斯坦陸軍戰略部隊司令部",
+   "country": "PK",
+   "branch": "陸軍",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "nasr",
+  "hatf-ix",
+  "hatf 9",
+  "納斯爾"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Nasr (missile)",
+   "url": "https://en.wikipedia.org/wiki/Nasr_(missile)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "西班牙文維基百科：Nasr (misil)",
+   "url": "https://es.wikipedia.org/wiki/Nasr_(misil)"
+  }
+ }
+}

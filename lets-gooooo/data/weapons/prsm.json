@@ -1,0 +1,243 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "prsm",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "精準打擊飛彈（PrSM）",
+  "en": "Precision Strike Missile (PrSM)"
+ },
+ "year": 2023,
+ "maker": "Lockheed Martin",
+ "countries": [
+  "US",
+  "AU"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ]
+ },
+ "summary": "接替 ATACMS 的新一代陸軍彈道飛彈，彈體變細，一個發射箱能裝兩枚，射程又更遠。後續型要加上反艦尋標器。",
+ "signature": [
+  {
+   "name": "一箱兩枚",
+   "text": "彈體比 ATACMS 細，同一個發射箱可以裝兩枚。",
+   "src": "A"
+  }
+ ],
+ "specs": {
+  "range": {
+   "value": 500,
+   "text": "500 以上",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Precision Strike Missile",
+    "德文維基百科：Precision Strike Missile"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Precision Strike Missile",
+    "德文維基百科：Precision Strike Missile"
+   ]
+  },
+  "length_m": {
+   "value": 3.96,
+   "text": "13 呎",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 43,
+   "text": "17 吋",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 91,
+   "text": "200 磅",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 15,
+   "text": "約 15",
+   "src": "B"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Precision Strike Missile",
+    "德文維基百科：Precision Strike Missile"
+   ]
+  },
+  "unit_cost": {
+   "value": "低於 350 萬美元（第一階段）",
+   "src": "A"
+  },
+  "basing": {
+   "value": "公路機動，M270 或 HIMARS 發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Precision Strike Missile",
+    "德文維基百科：Precision Strike Missile"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Precision Strike Missile",
+    "德文維基百科：Precision Strike Missile"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "500",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "91",
+   "kg",
+   "A"
+  ],
+  [
+   "長度",
+   "3.96",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "分階段發展：第一階段為基本型，第二階段加反艦尋標器，第三階段換新彈頭。",
+ "usage": [
+  {
+   "text": "每個發射箱裝兩枚，發射車的待射彈量比 ATACMS 多一倍。",
+   "src": "A"
+  },
+  {
+   "text": "也研究過由艦艇的 Mk 41 垂直發射系統發射。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2026",
+   "conflict": "2026 年伊朗戰爭",
+   "who": "美國",
+   "result": "投入實戰",
+   "src": "A"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "中段",
+   "method": "慣性＋GPS",
+   "note": "",
+   "src": "A"
+  },
+  {
+   "phase": "末段（反艦型）",
+   "method": "反輻射＋紅外線影像",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引加 GPS",
+    "src": "A"
+   },
+   {
+    "name": "反輻射加紅外線影像尋標器",
+    "note": "陸基反艦型",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆破片彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "id": "himars",
+    "note": "每個發射箱 2 枚",
+    "src": "A"
+   },
+   {
+    "name": "M270A2 多管火箭系統",
+    "note": "每個發射箱 2 枚",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國陸軍",
+    "src": "A"
+   },
+   {
+    "name": "澳洲陸軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Precision Strike Missile",
+    "德文維基百科：Precision Strike Missile"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "查過的條目沒有列出部隊番號。",
+ "aliases": [
+  "prsm",
+  "精確打擊導彈",
+  "精準打擊飛彈"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Precision Strike Missile",
+   "url": "https://en.wikipedia.org/wiki/Precision_Strike_Missile"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Precision Strike Missile",
+   "url": "https://de.wikipedia.org/wiki/Precision_Strike_Missile"
+  }
+ }
+}

@@ -1,0 +1,215 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pralay",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "浩劫戰術彈道飛彈（Pralay）",
+  "en": "Pralay"
+ },
+ "year_text": {
+  "text": "2025–2027 年間陸續服役",
+  "src": "A"
+ },
+ "maker": "Bharat Dynamics、Bharat Electronics；Research Centre Imarat 設計",
+ "countries": [
+  "IN"
+ ],
+ "branches": {
+  "IN": [
+   "army",
+   "air"
+  ]
+ },
+ "summary": "印度的準彈道飛彈，彈道平、末段會機動，用傳統彈頭打擊雷達站、指揮所與前進機場，規劃編入整合火箭軍。",
+ "specs": {
+  "range": {
+   "value": 500,
+   "text": "150–500",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6.1,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 5000,
+   "text": "約 5 公噸",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.5,
+   "text": "7.5–11",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 75,
+   "text": "42–75",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 350,
+   "text": "350–700；另有 500–1,000 型",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 10,
+   "text": "小於 10",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pralay (missile)",
+    "西班牙文維基百科：Pralay (misil)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pralay (missile)",
+    "西班牙文維基百科：Pralay (misil)"
+   ]
+  },
+  "basing": {
+   "value": "公路機動，彈筒發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 10,
+   "text": "展開後 10 分鐘內；下令到發射約 60 秒",
+   "src": "A"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "兩節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": "低平彈道，末段機動彈頭",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "500",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "350",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "5,000",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "只配傳統彈頭，不受印度「不首先使用」核武政策限制。",
+   "src": "A"
+  },
+  {
+   "text": "2025 年 12 月 31 日由同一輛車快速連射兩枚。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引",
+    "src": "A"
+   },
+   {
+    "name": "毫米波景像比對與雷達成像",
+    "note": "末段",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "兩節固體火箭",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "高爆預製破片彈頭",
+    "src": "A"
+   },
+   {
+    "name": "侵徹彈頭",
+    "src": "A"
+   },
+   {
+    "name": "跑道破壞彈頭",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "Ashok Leyland 12×12 發射車",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "印度整合火箭軍（規劃）",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pralay (missile)",
+    "西班牙文維基百科：Pralay (misil)"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Integrated Rocket Force",
+   "zh": "印度整合火箭軍",
+   "country": "IN",
+   "branch": "陸軍",
+   "status": "planned",
+   "note": "2023 年 9 月核准採購一個團",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "pralay",
+  "普拉雷"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Pralay (missile)",
+   "url": "https://en.wikipedia.org/wiki/Pralay_(missile)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "西班牙文維基百科：Pralay (misil)",
+   "url": "https://es.wikipedia.org/wiki/Pralay_(misil)"
+  }
+ }
+}
