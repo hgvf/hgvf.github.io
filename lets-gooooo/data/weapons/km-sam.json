@@ -1,0 +1,286 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "km-sam",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "天弓（Cheongung）防空飛彈系統",
+  "en": "KM-SAM Cheongung (M-SAM)"
+ },
+ "year": 2015,
+ "maker": "LIG Defense & Aerospace、Hanwha Aerospace；國防科學研究所（ADD）設計",
+ "countries": [
+  "KR",
+  "AE",
+  "SA",
+  "IQ"
+ ],
+ "branches": {
+  "KR": [
+   "air"
+  ],
+  "AE": [
+   "army"
+  ],
+  "SA": [
+   "ad"
+  ],
+  "IQ": [
+   "ad"
+  ]
+ },
+ "summary": "南韓借助俄國 9M96 技術自製的中程防空系統，用來替換鷹式。第二階段能直撞攔截彈道飛彈，2023 年起接連賣到阿聯、沙烏地與伊拉克。",
+ "specs": {
+  "range": {
+   "value": 50,
+   "text": "第一階段 40；第二階段 50",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M-SAM",
+    "韓文維基百科：천궁 (미사일)"
+   ]
+  },
+  "ceiling_m": {
+   "value": 20000,
+   "text": "第一階段 15 km；第二階段 20 km",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 8,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "1 部多功能雷達、1 座接戰管制站、4–6 具發射架、1 部發電機",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "tracks": {
+   "value": "多功能雷達可在 100 km 內偵測目標，最多同時接戰 6 個",
+   "src": "A"
+  },
+  "integration": {
+   "value": "接戰管制站、多功能雷達與發射架組成一個連；上接 L-SAM、並列愛國者",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "飛彈中途以資料鏈更新航向",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M-SAM",
+    "韓文維基百科：천궁 (미사일)"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M-SAM",
+    "韓文維基百科：천궁 (미사일)"
+   ]
+  },
+  "mobility": {
+   "value": "輪型發射車",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M-SAM",
+    "韓文維基百科：천궁 (미사일)"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M-SAM",
+    "韓文維基百科：천궁 (미사일)"
+   ]
+  },
+  "unit_cost": {
+   "value": "阿聯 12 個連約 35 億美元（2023 年）；沙烏地 10 個連 32 億美元（2024 年）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "50",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "20,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "2015",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Block 1",
+   "year": 2015,
+   "note": "射程 40 km，用於防空",
+   "src": "A"
+  },
+  {
+   "name": "Block 2",
+   "year": 2018,
+   "note": "射程 50 km，直撞攔截彈道飛彈；年份為開始生產年",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "作為南韓飛彈防禦網的中低層，與愛國者 PAC-3 搭配。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2026-03",
+   "conflict": "2026 年伊朗戰爭",
+   "who": "阿拉伯聯合大公國",
+   "result": "兩個連據報攔截伊朗飛彈，成功率 96%",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "天弓飛彈",
+    "note": "400 kg、4.5–5 馬赫、主動雷達導引",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "8 聯裝垂直發射車",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "X 頻 3D 相位陣列多功能雷達",
+    "note": "每分鐘 40 轉",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "X 頻 3D 相位陣列多功能雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "主動雷達尋標器",
+    "note": "裝在飛彈上",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "接戰管制站（ECS）",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "發電機車",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M-SAM",
+    "韓文維基百科：천궁 (미사일)"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Republic of Korea Air Force",
+   "zh": "大韓民國空軍",
+   "country": "KR",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 19,
+   "note": "連數；Block 1 為 18 個連",
+   "src": "A"
+  },
+  {
+   "name": "UAE",
+   "zh": "阿聯陸軍",
+   "country": "AE",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 2,
+   "note": "連數；共訂購 12 個連",
+   "src": "A"
+  },
+  {
+   "name": "Royal Saudi Air Defense Forces",
+   "zh": "沙烏地皇家防空軍",
+   "country": "SA",
+   "branch": "防空軍",
+   "status": "planned",
+   "qty": 10,
+   "note": "連數，2024 年 2 月訂購",
+   "src": "A"
+  },
+  {
+   "name": "Iraqi Air Defence Command",
+   "zh": "伊拉克防空司令部",
+   "country": "IQ",
+   "branch": "防空軍",
+   "status": "planned",
+   "qty": 8,
+   "note": "連數，2024 年 9 月訂購",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "km-sam",
+  "m-sam",
+  "cheongung",
+  "天弓",
+  "천궁"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：M-SAM",
+   "url": "https://en.wikipedia.org/wiki/M-SAM"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：천궁 (미사일)",
+   "url": "https://ko.wikipedia.org/wiki/천궁_(미사일)"
+  }
+ }
+}

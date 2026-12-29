@@ -1,0 +1,234 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-350",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "S-350 勇士",
+  "en": "S-350 Vityaz"
+ },
+ "year": 2019,
+ "maker": "Almaz-Antey",
+ "countries": [
+  "RU",
+  "DZ"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ],
+  "DZ": [
+   "ad"
+  ]
+ },
+ "summary": "俄國用來汰換 S-300PS 的中程防空系統，源頭是俄韓合作的 M-SAM 計畫。一輛發射車裝 12 枚 9M96，待射彈量是 S-300 的三倍。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "1.5–120；對彈道飛彈 1.5–30",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 1.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 30000,
+   "text": "10 m–30 km；對彈道飛彈 2–25 km",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 12,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "1 輛 50K6A 指揮車、1–2 部 50N6A 雷達、4–8 輛 50P6 發射車",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 16,
+   "text": "空氣動力目標 16、彈道目標 12",
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  },
+  "integration": {
+   "value": "同時導引 32 枚飛彈；指揮車可自主運作",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  },
+  "emplace_min": {
+   "value": 5,
+   "src": "A"
+  },
+  "mobility": {
+   "value": "各車都用 BAZ 輪型底盤",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "30,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "2019",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "一部雷達兼管搜索、照射與飛彈導引，全向涵蓋。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "9M96 系列飛彈",
+    "note": "射程 12–120 km",
+    "src": "A"
+   },
+   {
+    "name": "9M100 飛彈",
+    "note": "紅外線導引，射程 10–15 km",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "50P6 發射車",
+    "note": "每車 12 枚 9M96",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "50N6A 多功能相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "50N6A 多功能相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "50K6A 指揮車",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "BAZ 輪型底盤",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-350 missile system",
+    "俄文維基百科：С-350"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "2020 年 6 月簽約採購四套；查過的條目沒有逐一列出番號。",
+ "aliases": [
+  "s-350",
+  "vityaz",
+  "С-350",
+  "勇士",
+  "s350"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：S-350 missile system",
+   "url": "https://en.wikipedia.org/wiki/S-350_missile_system"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：С-350",
+   "url": "https://ru.wikipedia.org/wiki/С-350"
+  }
+ }
+}

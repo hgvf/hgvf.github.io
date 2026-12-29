@@ -1,0 +1,270 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sky-bow-ii",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "天弓二型防空飛彈系統",
+  "en": "Sky Bow II (Tien Kung II)"
+ },
+ "year": 1997,
+ "maker": "國家中山科學研究院",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "air"
+  ]
+ },
+ "summary": "台灣自製的長程防空飛彈，改用主動雷達導引，末段不再需要照明雷達。多數藏在地下發射窖，也能裝進天弓三型的機動發射箱。",
+ "specs": {
+  "range": {
+   "value": 200,
+   "text": "200（中文條目）；英文條目作 150",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "每個天弓連配五座地下發射窖，每座四具四聯裝發射管",
+   "src": "A"
+  },
+  "radar": {
+   "value": "長白相位陣列雷達，最大探測距離 450 km",
+   "src": "C"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "integration": {
+   "value": "長白相位陣列雷達兼管搜索與中途導引，末段由飛彈主動雷達自行歸向",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "mobility": {
+   "value": "以地窖部署為主；可裝入天弓三型的機動發射箱混合部署",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "unit_cost": {
+   "value": "每枚約新台幣 3,200 萬元",
+   "src": "A"
+  }
+ },
+ "facts": [
+  [
+   "彈頭的另一說法",
+   "英文條目作 90 kg，中文條目作 150 kg",
+   "C"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "服役",
+   "1997",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "衍生出地對地的天弓二 S（天戟）與天弓二 B，另有探空火箭型。",
+ "usage": [
+  {
+   "text": "對飛機效果好，對彈道飛彈只有有限的攔截能力。",
+   "src": "C"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "missile": [
+   {
+    "name": "天弓二型飛彈",
+    "note": "1,135 kg、4.3–4.5 馬赫",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "地下發射窖",
+    "note": "每座四具四聯裝發射管",
+    "src": "A"
+   },
+   {
+    "name": "機動四聯裝發射箱",
+    "note": "與天弓三型共用",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "長白相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "長白相位陣列雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "主動雷達尋標器",
+    "note": "裝在飛彈上",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓二型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Air Defense and Missile Command",
+   "zh": "空軍防空暨飛彈指揮部",
+   "country": "TW",
+   "branch": "空軍",
+   "status": "active",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "天弓二型",
+  "弓二",
+  "tien kung ii",
+  "tk-2",
+  "sky bow 2"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：天弓二型防空飛彈",
+   "url": "https://zh.wikipedia.org/wiki/天弓二型防空飛彈"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sky Bow",
+   "url": "https://en.wikipedia.org/wiki/Sky_Bow"
+  },
+  "C": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sky Bow",
+   "url": "https://en.wikipedia.org/wiki/Sky_Bow"
+  }
+ }
+}

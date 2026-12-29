@@ -1,0 +1,262 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sky-bow-iii",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "天弓三型防空飛彈系統",
+  "en": "Sky Bow III (Tien Kung III)"
+ },
+ "year": 2015,
+ "maker": "國家中山科學研究院",
+ "countries": [
+  "TW"
+ ],
+ "branches": {
+  "TW": [
+   "air"
+  ]
+ },
+ "summary": "台灣自製、能攔截彈道飛彈的防空系統，用來接替鷹式。單套價格約為愛國者三型的六分之一，1996 年台海危機後開始研發。",
+ "specs": {
+  "range": {
+   "value": 200,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓三型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "ceiling_m": {
+   "value": 45000,
+   "text": "45 km",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "一套含相位陣列雷達、戰術指揮中心、通信中繼車、電源車與發射架",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 24,
+   "src": "A"
+  },
+  "tracks": {
+   "value": "同時追蹤 150 個目標；射控雷達可追蹤 100 批",
+   "src": "A"
+  },
+  "integration": {
+   "value": "指揮中心經光纖或通信中繼車接收上層指管與雷達資料；可接入長山雷達取得預警",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "射控雷達提供雙向資料鏈，不需獨立照明雷達",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓三型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓三型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "mobility": {
+   "value": "拖車式機動部署",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓三型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  },
+  "built_count": {
+   "value": 12,
+   "text": "首批 12 套（2015–2024 年）；其後再訂 12 套",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "12 套編列新台幣 748 億元（2015–2024 年）",
+   "src": "A"
+  }
+ },
+ "facts": [
+  [
+   "尋標器頻段",
+   "Ku 波段主動雷達",
+   "C"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "45,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "2015",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "艦載型海弓三已完成與 Mk 41、華陽垂直發射系統的整合測試，尚未服役。",
+ "usage": [
+  {
+   "text": "攔截飛機、巡弋飛彈、反輻射飛彈與彈道飛彈。",
+   "src": "A"
+  },
+  {
+   "text": "年產量由 48 枚提升到 96 枚。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "missile": [
+   {
+    "name": "天弓三型飛彈",
+    "note": "870 kg、7 馬赫",
+    "src": "A"
+   },
+   {
+    "id": "sky-bow-ii",
+    "note": "發射箱可相容",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拖車式四聯裝垂直發射架",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "機動型中程三維相列射控雷達",
+    "note": "S 波段，探測約 400 km",
+    "src": "A"
+   },
+   {
+    "name": "長山主動相位陣列雷達",
+    "note": "偵蒐超過 500 km",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "機動型中程三維相列射控雷達",
+    "note": "同時導引 24 枚",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "主動雷達尋標器",
+    "note": "裝在飛彈上",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "戰術指揮中心",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "通信中繼車",
+    "src": "A"
+   },
+   {
+    "name": "電源車",
+    "src": "A"
+   },
+   {
+    "name": "雷達誘標車",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "中文維基百科：天弓三型防空飛彈",
+    "英文維基百科：Sky Bow",
+    "英文維基百科：Sky Bow"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Air Defense and Missile Command",
+   "zh": "空軍防空暨飛彈指揮部",
+   "country": "TW",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 12,
+   "note": "採購套數",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "天弓三型",
+  "弓三",
+  "tien kung iii",
+  "tk-3",
+  "sky bow 3",
+  "海弓三"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：天弓三型防空飛彈",
+   "url": "https://zh.wikipedia.org/wiki/天弓三型防空飛彈"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sky Bow",
+   "url": "https://en.wikipedia.org/wiki/Sky_Bow"
+  },
+  "C": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sky Bow",
+   "url": "https://en.wikipedia.org/wiki/Sky_Bow"
+  }
+ }
+}

@@ -1,0 +1,265 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hq-22",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "紅旗-22 防空飛彈系統",
+  "en": "HQ-22 (FK-3)"
+ },
+ "year": 2019,
+ "maker": "中國航天科工集團（CASIC）",
+ "countries": [
+  "CN",
+  "RS",
+  "TH"
+ ],
+ "branches": {
+  "CN": [
+   "air"
+  ],
+  "RS": [
+   "air"
+  ],
+  "TH": [
+   "navy"
+  ]
+ },
+ "summary": "中國用來大量替換紅旗-2 的平價防空系統。外銷型 FK-3 賣給塞爾維亞，是第一種進入歐洲的中國中長程防空系統。",
+ "specs": {
+  "range": {
+   "value": 170,
+   "text": "HQ-22 170；FK-3 100",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 5,
+   "src": "B"
+  },
+  "ceiling_m": {
+   "value": 27000,
+   "text": "27 km",
+   "src": "B"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "4–8 輛發射車加雷達車",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 6,
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "integration": {
+   "value": "半主動雷達導引；強干擾環境下可改用無線電指令",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "mobility": {
+   "value": "軍用卡車自走",
+   "src": "B"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "170",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "27,000",
+   "m",
+   "B"
+  ],
+  [
+   "服役",
+   "2019",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "HQ-22 為中國自用型，FK-3 為外銷型。",
+ "usage": [
+  {
+   "text": "採半主動雷達導引來壓低成本。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "missile": [
+   {
+    "name": "HQ-22 飛彈",
+    "note": "6 馬赫",
+    "src": "A"
+   },
+   {
+    "name": "FK-3 飛彈",
+    "note": "外銷型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "輪型發射車",
+    "note": "每車 4 枚",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "雷達車",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "雷達車",
+    "note": "可同時接戰 6 個目標",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "指揮方艙",
+    "src": "B"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-22",
+    "中文維基百科：红旗-22中远程防空导弹"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "PLA Air Force",
+   "zh": "中國人民解放軍空軍",
+   "country": "CN",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 130,
+   "note": "130 具以上",
+   "src": "A"
+  },
+  {
+   "name": "Serbian Air Force and Air Defence",
+   "zh": "塞爾維亞空軍暨防空軍",
+   "country": "RS",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 4,
+   "note": "FK-3，連數",
+   "src": "A"
+  },
+  {
+   "name": "Air and Coastal Defense Command",
+   "zh": "泰國海軍防空與海岸防衛司令部",
+   "country": "TH",
+   "branch": "海軍",
+   "status": "active",
+   "qty": 3,
+   "note": "FK-3，連數",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "hq-22",
+  "fk-3",
+  "红旗-22",
+  "ch-sa-20"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：HQ-22",
+   "url": "https://en.wikipedia.org/wiki/HQ-22"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：红旗-22中远程防空导弹",
+   "url": "https://zh.wikipedia.org/wiki/红旗-22中远程防空导弹"
+  }
+ }
+}

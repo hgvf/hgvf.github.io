@@ -1,0 +1,246 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "s-500",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "bmd",
+ "icon": "vls",
+ "name": {
+  "zh": "S-500 普羅米修斯",
+  "en": "S-500 Prometey"
+ },
+ "year": 2021,
+ "maker": "Almaz-Antey",
+ "countries": [
+  "RU"
+ ],
+ "branches": {
+  "RU": [
+   "air"
+  ]
+ },
+ "summary": "俄國補在 S-400 之上的防空與反彈道飛彈系統，宣稱能攔截高超音速武器與低軌衛星，但實際能力外界難以證實。",
+ "specs": {
+  "range": {
+   "value": 600,
+   "text": "反彈道飛彈 600；防空 500",
+   "note": "規劃值",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "missiles_per_launcher": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "battery_layout": {
+   "value": "77P6 發射車、55K6MA 與 85Zh6-2 指揮車、91N6A(M)、96L6-TsP、76T6、77T6 雷達",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 10,
+   "text": "最多 10 個彈道或高超音速目標",
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "integration": {
+   "value": "用來補強 S-400 與 A-235",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "reaction_time_s": {
+   "value": 4,
+   "text": "約 4 秒",
+   "src": "A"
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "mobility": {
+   "value": "BAZ 系列 6×6、8×8、10×10 重型卡車",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "unit_cost": {
+   "value": "2020 年估每套約 7–8 億美元，2023 年估最高 25 億美元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "600",
+   "km",
+   "A"
+  ],
+  [
+   "服役",
+   "2021",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "到 2023 年為止，攔截高超音速飛彈的能力還沒有實測過。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "missile": [
+   {
+    "name": "40N6M",
+    "note": "防空",
+    "src": "A"
+   },
+   {
+    "name": "77N6、77N6-N1",
+    "note": "反彈道飛彈與反衛星",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "77P6 發射車",
+    "note": "BAZ-69096 10×10",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "91N6A(M) 搜索與戰管雷達",
+    "src": "A"
+   },
+   {
+    "name": "96L6-TsP 搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "76T6 多模式接戰雷達",
+    "src": "A"
+   },
+   {
+    "name": "77T6 反彈道飛彈接戰雷達",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "55K6MA 指揮車",
+    "src": "A"
+   },
+   {
+    "name": "85Zh6-2 指揮車",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "BAZ 重型卡車",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：S-500 missile system",
+    "俄文維基百科：С-500"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "15th Aerospace Army",
+   "zh": "第 15 航太集團軍",
+   "country": "RU",
+   "branch": "航太軍",
+   "status": "active",
+   "note": "2021 年首套進入服役",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "s-500",
+  "prometey",
+  "С-500",
+  "triumfator-m",
+  "s500"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：S-500 missile system",
+   "url": "https://en.wikipedia.org/wiki/S-500_missile_system"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：С-500",
+   "url": "https://ru.wikipedia.org/wiki/С-500"
+  }
+ }
+}

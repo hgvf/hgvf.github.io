@@ -1,0 +1,260 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "l-sam",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "bmd",
+ "icon": "vls",
+ "name": {
+  "zh": "L-SAM 長程防空系統",
+  "en": "L-SAM"
+ },
+ "year_text": {
+  "text": "2024 年完成研發，預定 2028 年部署",
+  "src": "A"
+ },
+ "maker": "Hanwha Aerospace、LIG Defense & Aerospace；國防科學研究所（ADD）設計",
+ "countries": [
+  "KR"
+ ],
+ "branches": {
+  "KR": [
+   "air"
+  ]
+ },
+ "summary": "南韓飛彈防禦網的上層系統，用來在末段高空攔截北韓的 KN-23、KN-24。反彈道飛彈型以動能彈頭直撞目標。",
+ "specs": {
+  "range": {
+   "value": 150,
+   "text": "第一階段 150；第二階段滑翔攔截彈 450",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "ceiling_m": {
+   "value": 60000,
+   "text": "第一階段 60 km；攔截高度 50–60 km",
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "missiles_per_launcher": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "integration": {
+   "value": "反飛機與反彈道飛彈兩種攔截彈共用一套系統，上接預警、下接愛國者 PAC-3 與 KM-SAM",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "mobility": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "150",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "60,000",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "第二階段加入滑翔階段攔截彈，仍在發展。",
+ "usage": [
+  {
+   "text": "2022 年 11 月到 2023 年 6 月四次攔截測試成功三次。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "查過的條目沒有記載實戰使用。",
+ "equip": {
+  "missile": [
+   {
+    "name": "反彈道飛彈攔截彈",
+    "note": "三節，動能直撞",
+    "src": "A"
+   },
+   {
+    "name": "反飛機攔截彈",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "L-MFR 多功能雷達",
+    "note": "S 頻，主動相位陣列",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "L-MFR 多功能雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線影像尋標器",
+    "note": "裝在攔截彈上",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "launcher": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：L-SAM",
+    "韓文維基百科：L-SAM"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Republic of Korea Air Force",
+   "zh": "大韓民國空軍",
+   "country": "KR",
+   "branch": "空軍",
+   "status": "planned",
+   "note": "預定 2028 年部署",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "l-sam",
+  "장거리 지대공 미사일"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：L-SAM",
+   "url": "https://en.wikipedia.org/wiki/L-SAM"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "韓文維基百科：L-SAM",
+   "url": "https://ko.wikipedia.org/wiki/L-SAM"
+  }
+ }
+}
