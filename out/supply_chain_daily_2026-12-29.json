@@ -1,0 +1,625 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-30T06:05:04+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude"
+  },
+  "event_window": {
+    "start": "2026-12-29",
+    "end": "2026-12-29"
+  },
+  "event_count": 4,
+  "digest": {
+    "themes_distribution": {
+      "CCL": 1,
+      "PCB": 2,
+      "AI infrastructure": 2,
+      "advanced packaging": 2,
+      "semiconductor": 1,
+      "memory": 1,
+      "critical minerals": 1,
+      "data center": 1
+    },
+    "importance_distribution": {
+      "high": 1,
+      "relevant": 3
+    },
+    "top_tickers": [
+      "600183.SS",
+      "002129.SZ",
+      "LZM",
+      "2245.HK",
+      "001246.SZ",
+      "603175.SS"
+    ]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261228-001",
+      "slug": "capacity-shengyi-suzhou-high-speed-ccl-plant",
+      "event_date": "2026-12-28",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": [
+        "CCL",
+        "PCB",
+        "AI infrastructure",
+        "advanced packaging"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "importance_score": 84,
+      "title_zh": "生益科技擬投 68.8 億元人民幣建蘇州第二工廠，年增 6,500 萬平方公尺高性能 CCL",
+      "title_original": "生益科技关于苏州生益科技有限公司投资建设科创东区第二工厂项目的公告",
+      "summary_zh": "生益科技董事會 12/28 通過、12/29 晚間公告，由全資子公司蘇州生益投資約 68.8 億元人民幣興建「科創東區第二工廠」，規劃年產 6,500 萬平方公尺覆銅板（CCL）與 8,400 萬公尺商品黏結片，涵蓋 AI 伺服器高頻高速材料、封裝基板材料及車用 FR-4。一期約 38.3 億元、預計 2028 年投產，二期約 30.5 億元、預計 2030 年投產；仍需股東會、土地招拍掛、環評等核准。",
+      "why_it_matters": "新增產能約當公司 2025 年 CCL 產量（約 1.58 億平方公尺）的 41%，加上 4 月公布的 52 億元東莞案（年產 4,800 萬平方公尺），2028 年起合計規劃新增約 71%。若如期投產，生益在高速 CCL 與封裝基板材料的供貨能力將明顯放大，對台光電、台燿、聯茂等同業的份額與議價力構成中期壓力（推論），並提供 PCB 廠更多在地選擇。但最早 2028 年才開出，無法緩解眼前 CCL 緊缺；上游低介電玻纖布與銅箔需求反而可能先被推升。",
+      "tickers": [
+        "600183.SS"
+      ],
+      "companies": [
+        {
+          "name": "Shengyi Technology Co., Ltd.",
+          "ticker": "600183.SS",
+          "exchange": "SSE",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "Suzhou Shengyi Technology Co., Ltd.",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "investee"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "low-Dk glass fabric",
+          "copper foil",
+          "resin"
+        ],
+        "component": "high-speed CCL / prepreg / package substrate material",
+        "supplier": [
+          "Shengyi Technology Co., Ltd."
+        ],
+        "customer": [],
+        "end_market": [
+          "AI server",
+          "advanced packaging",
+          "automotive electronics",
+          "5G communication"
+        ]
+      },
+      "products": [
+        "copper clad laminate",
+        "prepreg",
+        "package substrate material"
+      ],
+      "materials": [
+        "glass fabric",
+        "copper foil",
+        "resin"
+      ],
+      "change": {
+        "type": "greenfield_capacity_expansion",
+        "before": "2025 年 CCL 產量約 1.58 億平方公尺；4 月已規劃東莞新增 4,800 萬平方公尺",
+        "after": "蘇州再規劃新增 6,500 萬平方公尺 CCL 與 8,400 萬公尺黏結片，2028／2030 年分期投產"
+      },
+      "financial_data": {
+        "amount": 6880000000,
+        "currency": "CNY",
+        "capacity_change_pct": 41,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "600183.ss",
+        "600183",
+        "shengyi",
+        "shengyi technology",
+        "生益科技",
+        "蘇州生益",
+        "ccl",
+        "copper clad laminate",
+        "覆銅板",
+        "銅箔基板",
+        "prepreg",
+        "黏結片",
+        "pcb",
+        "ai infrastructure",
+        "ai server",
+        "ai伺服器",
+        "advanced packaging",
+        "封裝基板",
+        "high-speed ccl",
+        "capacity",
+        "擴產",
+        "蘇州",
+        "suzhou",
+        "glass fabric",
+        "玻纖布",
+        "copper foil",
+        "銅箔"
+      ],
+      "sources": [
+        {
+          "publisher": "生益科技 — 上交所公告 2026-085",
+          "source_type": "primary",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833320824_1.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "東方財富網",
+          "source_type": "trade",
+          "url": "https://finance.eastmoney.com/a/202612293967145864.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "東方財富網（2025 年產量）",
+          "source_type": "trade",
+          "url": "https://finance.eastmoney.com/a/202604243718557397.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        }
+      ],
+      "importance_tier": "high",
+      "published_at": "2026-12-29",
+      "ingested_at": "2026-12-30T06:05:04+08:00",
+      "evidence_level": "confirmed"
+    },
+    {
+      "event_id": "SC-20261229-001",
+      "slug": "capacity-tcl-zhonghuan-hefei-12-inch-wafer-jv",
+      "event_date": "2026-12-29",
+      "event_type": "capacity",
+      "event_type_secondary": [
+        "strategic_investment"
+      ],
+      "themes": [
+        "semiconductor",
+        "memory",
+        "advanced packaging"
+      ],
+      "regions": [
+        "CN"
+      ],
+      "importance_score": 79,
+      "title_zh": "TCL 中環子公司擬與合肥國資合資，投 82 億元人民幣建 12 吋矽晶圓廠",
+      "title_original": "TCL中环:关于子公司投资建设项目暨投资设立合资公司的公告",
+      "summary_zh": "TCL 中環董事會 12/29 通過，控股子公司中環領先擬在合肥投資約 82 億元人民幣，規劃 12 吋拋光片 40 萬片／月、磊晶片 20 萬片／月，用於邏輯、NAND、DRAM、CIS、驅動 IC 與高階封裝。合資公司註冊資本 31 億元，中環領先持股 54.84%，合肥建投與合肥海恆各 22.58%。建設期 60 個月，第 16 個月移交場地，設備搬入後約 9 個月小批量生產；尚需股東會通過。",
+      "why_it_matters": "此案與 7 月公布的深圳案（約 119.6 億元、70 萬片／月）相加，中環領先半年內規劃的 12 吋新產能已超過媒體所載宜興現有約 70 萬片／月。合肥國資入股並就近布局當地晶圓廠聚落，有助提高中國 12 吋矽晶圓自給率；若順利投產，信越、SUMCO、環球晶等海外供應商在中國成熟製程與記憶體客戶的份額和長約價格將面臨壓力（推論）。小批量生產最快約在啟動後 25 個月，且須通過客戶認證，短期供給不變。",
+      "tickers": [
+        "002129.SZ"
+      ],
+      "companies": [
+        {
+          "name": "TCL Zhonghuan Renewable Energy Technology Co., Ltd.",
+          "ticker": "002129.SZ",
+          "exchange": "SZSE",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "Zhonghuan Advanced Semiconductor Technology Co., Ltd. (中環領先)",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "合肥建投新興產業股權投資基金",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "investor"
+        },
+        {
+          "name": "合肥海恆新興產業股權投資基金",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "investor"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "electronic-grade polysilicon"
+        ],
+        "component": "300mm polished / epitaxial silicon wafer",
+        "supplier": [
+          "中環領先"
+        ],
+        "customer": [],
+        "end_market": [
+          "logic",
+          "DRAM",
+          "NAND",
+          "CIS",
+          "display driver IC",
+          "advanced packaging"
+        ]
+      },
+      "products": [
+        "300mm polished wafer",
+        "300mm epitaxial wafer"
+      ],
+      "materials": [
+        "silicon wafer",
+        "polysilicon"
+      ],
+      "change": {
+        "type": "jv_greenfield_capacity",
+        "before": "媒體所載宜興 12 吋產能約 70 萬片／月，另有深圳 70 萬片／月規劃案",
+        "after": "再規劃合肥拋光片 40 萬片／月、磊晶片 20 萬片／月，並引入合肥國資持股 45.16%"
+      },
+      "financial_data": {
+        "amount": 8200000000,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "002129.sz",
+        "002129",
+        "tcl zhonghuan",
+        "tcl中環",
+        "中環領先",
+        "zhonghuan advanced",
+        "silicon wafer",
+        "矽晶圓",
+        "大硅片",
+        "12-inch",
+        "12吋",
+        "300mm",
+        "epitaxial wafer",
+        "磊晶片",
+        "polished wafer",
+        "拋光片",
+        "semiconductor",
+        "半導體",
+        "memory",
+        "dram",
+        "nand",
+        "advanced packaging",
+        "capacity",
+        "strategic_investment",
+        "合肥",
+        "hefei",
+        "合資",
+        "joint venture",
+        "擴產"
+      ],
+      "sources": [
+        {
+          "publisher": "TCL中環 — 深交所公告 2026-077",
+          "source_type": "primary",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833324644_1.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "同花順財經",
+          "source_type": "trade",
+          "url": "http://stock.10jqka.com.cn/20261229/c683398920.shtml",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "騰訊新聞（宜興、深圳產能）",
+          "source_type": "trade",
+          "url": "https://news.qq.com/rain/a/20260727A09AGY00",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        }
+      ],
+      "importance_tier": "relevant",
+      "published_at": "2026-12-29",
+      "ingested_at": "2026-12-30T06:05:04+08:00",
+      "evidence_level": "confirmed"
+    },
+    {
+      "event_id": "SC-20261229-002",
+      "slug": "strategic-investment-lygend-lzm-kabanga-nickel",
+      "event_date": "2026-12-29",
+      "event_type": "strategic_investment",
+      "event_type_secondary": [],
+      "themes": [
+        "critical minerals"
+      ],
+      "regions": [
+        "TZ",
+        "CN",
+        "GB"
+      ],
+      "importance_score": 78,
+      "title_zh": "力勤資源擬以 8.31 億美元收購坦尚尼亞 Kabanga 鎳礦 84% 股權，簽 60 天排他備忘錄",
+      "title_original": "Lifezone Metals Announces Exclusive Memorandum of Agreement with Lygend for Proposed Sale of Tembo Nickel Stake",
+      "summary_zh": "Lifezone Metals 子公司 Kabanga Nickel 與中國力勤資源簽署協議備忘錄，擬以 8.31 億美元（無現金、無負債口徑）出售 Tembo Nickel 84% 股權，後者持有 Kabanga 硫化鎳礦採礦許可；其餘 16% 由坦尚尼亞政府持有。雙方有 60 天排他期洽簽正式股權買賣協議。交易尚未定案，仍須盡職調查、估值，以及中國 ODI、交易所、坦尚尼亞礦業與競爭主管機關核准。",
+      "why_it_matters": "Kabanga 可行性研究規劃 18 年產出約 90.2 萬噸鎳、13.4 萬噸銅與 6.9 萬噸鈷（精礦含量），是少數待開發的大型高品位硫化鎳礦。Lifezone 10 月曾證實與美國 DFC 參與的 Orion 聯盟洽談；若改由力勤取得，西方將少一個非中資的鎳鈷來源，力勤則在印尼紅土鎳礦之外新增硫化礦料源，降低單一地區依賴。目前只是排他談判，SPA 簽署與坦尚尼亞核准才是真正關卡。",
+      "tickers": [
+        "LZM",
+        "2245.HK",
+        "001246.SZ"
+      ],
+      "companies": [
+        {
+          "name": "Lygend Resources & Technology Co., Ltd.",
+          "ticker": "2245.HK",
+          "exchange": "HKEX",
+          "country": "CN",
+          "role": "investor"
+        },
+        {
+          "name": "Lygend Resources & Technology Co., Ltd. (A-share)",
+          "ticker": "001246.SZ",
+          "exchange": "SZSE",
+          "country": "CN",
+          "role": "investor"
+        },
+        {
+          "name": "Lifezone Metals Limited",
+          "ticker": "LZM",
+          "exchange": "NYSE",
+          "country": "GB",
+          "role": "affected_party"
+        },
+        {
+          "name": "Tembo Nickel Corporation Limited",
+          "ticker": null,
+          "exchange": null,
+          "country": "TZ",
+          "role": "investee"
+        },
+        {
+          "name": "Government of Tanzania",
+          "ticker": null,
+          "exchange": null,
+          "country": "TZ",
+          "role": "regulator"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "nickel sulphide ore"
+        ],
+        "component": "nickel / copper / cobalt concentrate",
+        "supplier": [
+          "Tembo Nickel Corporation Limited"
+        ],
+        "customer": [
+          "Lygend Resources & Technology Co., Ltd."
+        ],
+        "end_market": [
+          "battery materials",
+          "stainless steel",
+          "superalloys"
+        ]
+      },
+      "products": [
+        "nickel concentrate"
+      ],
+      "materials": [
+        "nickel",
+        "cobalt",
+        "copper"
+      ],
+      "change": {
+        "type": "proposed_mine_control_transfer",
+        "before": "Lifezone 持有 84%、坦尚尼亞政府 16%，專案尋求股權夥伴與融資",
+        "after": "力勤取得 60 天排他談判權，若成交將持有 84%，控制權轉入中資"
+      },
+      "financial_data": {
+        "amount": 831000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "lzm",
+        "lifezone",
+        "lifezone metals",
+        "2245.hk",
+        "2245",
+        "001246.sz",
+        "001246",
+        "lygend",
+        "力勤資源",
+        "力勤",
+        "kabanga",
+        "卡班加",
+        "tembo nickel",
+        "nickel",
+        "鎳",
+        "鎳礦",
+        "cobalt",
+        "鈷",
+        "copper",
+        "銅",
+        "critical minerals",
+        "關鍵礦物",
+        "tanzania",
+        "坦尚尼亞",
+        "strategic_investment",
+        "併購",
+        "acquisition",
+        "dfc",
+        "orion",
+        "nickel sulphide",
+        "硫化鎳"
+      ],
+      "sources": [
+        {
+          "publisher": "力勤資源 — 深交所公告 2026-030",
+          "source_type": "primary",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833321191_1.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "Lifezone Metals — SEC Form 6-K",
+          "source_type": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001958217/000121390026133336/ea031679301ex99-1.htm",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "The Northern Miner",
+          "source_type": "trade",
+          "url": "https://www.northernminer.com/news/lifezone-in-831m-kabanga-sale-talks-with-chinas-lygend/1003903923/",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        }
+      ],
+      "importance_tier": "relevant",
+      "published_at": "2026-12-29",
+      "ingested_at": "2026-12-30T06:05:04+08:00",
+      "evidence_level": "confirmed"
+    },
+    {
+      "event_id": "SC-20261229-003",
+      "slug": "capacity-dynamic-electronics-thailand-ai-pcb-phase-2",
+      "event_date": "2026-12-29",
+      "event_type": "capacity",
+      "event_type_secondary": [],
+      "themes": [
+        "PCB",
+        "AI infrastructure",
+        "data center"
+      ],
+      "regions": [
+        "TH",
+        "CN"
+      ],
+      "importance_score": 75,
+      "title_zh": "超穎電子擬投 70.4 億元人民幣，擴建泰國 AI 算力高階 PCB 第二期",
+      "title_original": "超颖电子关于投资建设高阶印制电路板项目第二期的公告",
+      "summary_zh": "超穎電子董事會 12/29 通過，由全資子公司泰國超穎在巴真府 304 工業園投資約 70.4 億元人民幣，興建 P6、P7 廠房與精密鑽孔中心，擴充伺服器及儲存用高多層板與高階 HDI。建設期 30 個月，連同第一期，兩案投資約 103.55 億元。公告未揭露新增面積產能與客戶名稱；案件仍在前期籌備，需股東會及主管機關核准。",
+      "why_it_matters": "第二期投資額約為第一期的兩倍，顯示高階 AI 伺服器板的新增產能正往中國以外移動，以配合海外算力客戶的供應鏈布局要求。若如期完成，客戶可增加一個泰國產高多層／HDI 來源，在泰國設廠的其他 PCB 廠將面對更激烈的訂單、人力與鑽孔設備競爭（推論），高階 CCL 需求也會隨之增加。主要變數是客戶認證與資金：泰國廠仍在爬坡，第三季獲利已受固定成本拖累。",
+      "tickers": [
+        "603175.SS"
+      ],
+      "companies": [
+        {
+          "name": "Dynamic Electronics (超穎電子電路股份有限公司)",
+          "ticker": "603175.SS",
+          "exchange": "SSE",
+          "country": "CN",
+          "role": "supplier"
+        },
+        {
+          "name": "Dynamic Technology Manufacturing (Thailand) Co., Ltd.",
+          "ticker": null,
+          "exchange": null,
+          "country": "TH",
+          "role": "investee"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "high-speed CCL",
+          "copper foil",
+          "drilling equipment"
+        ],
+        "component": "high-layer-count PCB / HDI",
+        "supplier": [
+          "Dynamic Technology Manufacturing (Thailand) Co., Ltd."
+        ],
+        "customer": [],
+        "end_market": [
+          "AI server",
+          "storage",
+          "switch",
+          "AI accelerator card"
+        ]
+      },
+      "products": [
+        "high-layer-count PCB",
+        "HDI PCB"
+      ],
+      "materials": [
+        "CCL",
+        "copper foil"
+      ],
+      "change": {
+        "type": "offshore_capacity_expansion",
+        "before": "泰國第一期 AI 高階 PCB 案投資約 33 億元，產能爬坡中",
+        "after": "加碼第二期 70.4 億元，新建 P6、P7 廠與鑽孔中心，兩期合計約 103.55 億元"
+      },
+      "financial_data": {
+        "amount": 7040137500,
+        "currency": "CNY",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "603175.ss",
+        "603175",
+        "超穎電子",
+        "超颖电子",
+        "dynamic electronics",
+        "泰國超穎",
+        "pcb",
+        "印刷電路板",
+        "hdi",
+        "high-layer-count pcb",
+        "高多層板",
+        "ai infrastructure",
+        "ai server",
+        "ai伺服器",
+        "data center",
+        "thailand",
+        "泰國",
+        "巴真府",
+        "capacity",
+        "擴產",
+        "ccl",
+        "storage",
+        "switch",
+        "交換機"
+      ],
+      "sources": [
+        {
+          "publisher": "超穎電子 — 上交所公告 2026-071",
+          "source_type": "primary",
+          "url": "https://pdf.dfcfw.com/pdf/H2_AN202612291833307530_1.pdf",
+          "is_primary": true,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "21 世紀經濟報導",
+          "source_type": "trade",
+          "url": "https://www.21jingji.com/article/20261229/herald/a644bf6f6ae28ed52b1c59064ec2e39d.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        },
+        {
+          "publisher": "同花順財經",
+          "source_type": "trade",
+          "url": "http://news.10jqka.com.cn/20261229/c683397810.shtml",
+          "is_primary": false,
+          "accessed_at": "2026-12-30T06:05:04+08:00"
+        }
+      ],
+      "importance_tier": "relevant",
+      "published_at": "2026-12-29",
+      "ingested_at": "2026-12-30T06:05:04+08:00",
+      "evidence_level": "confirmed"
+    }
+  ]
+}
