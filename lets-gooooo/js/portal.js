@@ -1,6 +1,6 @@
 // portal.js — front page: one battle, one weapon and one 戰役地圖集 entry a day, face down until turned over.
 import { typeLabel } from './classify.js';
-import { getJSON, loadBattleIndex, loadWeapons, spec as loadSpec, esc, country, ROOT } from './store.js';
+import { getJSON, loadBattleIndex, loadWeapon, spec as loadSpec, esc, country, ROOT } from './store.js';
 import { artReady, artTag, artFile } from './art.js';
 import { twDay, addDays, pick } from './daily.js';
 import { flagLink } from './flags.js';
@@ -13,8 +13,9 @@ const long = d => new Date(d + 'T00:00:00Z').toLocaleDateString('zh-TW', { timeZ
 function streak(seen, today) { let n = 0, d = seen[today]?.length ? today : addDays(today, -1); while (seen[d]?.length) { n++; d = addDays(d, -1); } return n; }
 
 try {
-  const [battles, weapons, S, atlasIx, sched] = await Promise.all([loadBattleIndex({ fresh: false }), loadWeapons({ fresh: false }), loadSpec(), fetch(ROOT + '../war-atlas/data/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => ({ battles: [] })), getJSON('data/generated/daily.json'), artReady]);
-  const atlas = Object.fromEntries(atlasIx.battles.map(b => [b.id, b])), pools = { battle: Object.keys(battles), weapon: Object.keys(weapons).filter(k => weapons[k].kpi?.length), atlas: Object.keys(atlas) };
+  const [battles, W, S, atlasIx, sched] = await Promise.all([loadBattleIndex({ fresh: false }), getJSON('data/generated/portal.json'), loadSpec(), fetch(ROOT + '../war-atlas/data/index.json', { cache: 'no-cache' }).then(r => r.json()).catch(() => ({ battles: [] })), getJSON('data/generated/daily.json'), artReady]);
+  const atlas = Object.fromEntries(atlasIx.battles.map(b => [b.id, b])), pools = { battle: Object.keys(battles), weapon: W.daily, atlas: Object.keys(atlas) };
+  const weapons = {};   // full records of the days looked at so far
   let day = twDay(); const first = Object.keys(sched.days).sort()[0];
   const seenOf = d => new Set(store.get()[d] || []);
 
@@ -31,8 +32,10 @@ try {
   const glyph = c => `<svg viewBox="0 0 200 100" class="gl" aria-hidden="true"><path d="${G[{ ship: 'ship', carrier: 'ship', sub: 'sub', aircraft: 'aircraft', drone: 'aircraft', heli: 'heli', radar: 'radar', sonar: 'radar', ew: 'radar', gun: 'gun', ciws: 'gun', launcher: 'box', tube: 'box', engine: 'box', vehicle: 'vehicle', artillery: 'vehicle', infantry: 'gun', cms: 'radar' }[c] || 'missile']}"/></svg>`;
   function worldBits(b) { let s = ''; for (let i = 0; i < 9; i++) s += `<path d="M0 ${i * 13}Q50 ${i * 13 - 9} 100 ${i * 13}T200 ${i * 13}"/>`; const c = b.sides.map(x => /^#[0-9a-f]{3,8}$/i.test(x.color) ? x.color : '#b8562a'); return `${s}<path d="M34 72C64 70 74 56 95 52" class="mv" style="stroke:${c[0]}"/><path d="M168 24C140 28 130 42 107 48" class="mv" style="stroke:${c[1] || '#2c4f7c'}"/><circle cx="101" cy="50" r="6"/>`; }
 
-  function cards() {
-    const ids = pick(sched, day, pools), seen = seenOf(day), today = twDay();
+  async function cards() {
+    const ids = pick(sched, day, pools), want = day;
+    if (ids[1] && !weapons[ids[1]]) { const r = await loadWeapon(ids[1]).catch(e => console.warn(e)); if (r) weapons[r.id] = r; if (day !== want) return; }
+    const seen = seenOf(day), today = twDay();
     $('date').textContent = long(day); $('dayh').textContent = day === today ? '今天的三張' : '這一天的三張';
     $('three').innerHTML = KIND.map((k, i) => { const f = ids[i] && face[k](ids[i]), on = seen.has(k); return !f ? '' : `<article class="fc ${k}${on ? ' on' : ''}"><div class="in"><button class="cover" data-turn="${k}"${on ? ' tabindex="-1" aria-hidden="true"' : ''} aria-label="翻開今天的${NAME[k]}"><span class="dot"></span><b>${NAME[k]}</b><em>翻開</em></button><div class="front"${on ? '' : ' inert'}><div class="pic">${f.pic}${f.badge ? `<span class="badge">${f.badge}</span>` : ''}</div><div class="tx"><small class="k">${NAME[k]}</small><h3>${esc(f.title)}</h3><small>${esc(f.sub)}</small>${f.body}<a class="btn pri" href="${f.href}">${f.go}</a></div></div></div></article>`; }).join('');
     const n = streak(store.get(), today); $('streak').textContent = n > 1 ? `連續 ${n} 天` : ''; document.title = (day === today && seen.size < 3 ? `(${3 - seen.size}) ` : '') + "Let's gooooo";
@@ -52,9 +55,9 @@ try {
   $('calbox').addEventListener('click', e => { const a = e.target.closest('[data-m]'), d = e.target.closest('[data-day]'); if (a) { const [y, m] = month.split('-').map(Number); month = new Date(Date.UTC(y, m - 1 + +a.dataset.m, 1)).toISOString().slice(0, 7); calendar(); } if (d) { day = d.dataset.day; cards(); calendar(); } });
 
   const wars = new Set(atlasIx.battles.flatMap(b => b.wars || [])).size, nations = new Set(Object.values(battles).flatMap(b => Object.values(b.sides).flatMap(s => s.countries))).size;
-  $('sites').innerHTML = [['battle', 'replay/index.html', '一分鐘一分鐘看一次交戰怎麼發生', [[pools.battle.length, '場戰例'], [nations, '個國家']]], ['weapon', 'weapons/index.html', '規格、同類比較、實戰紀錄與攔截模擬', [[Object.keys(weapons).length, '項裝備'], [new Set(Object.values(weapons).flatMap(w => w.countries || [])).size, '個使用國']]], ['atlas', '../war-atlas/index.html', '在地圖上看整場戰役的部隊與戰線', [[pools.atlas.length, '場戰役'], [wars, '場戰爭']]]].map(([k, h, t, n]) => `<a class="site ${k}" href="${h}"><h2>${NAME[k]}</h2><p>${t}</p>${kpi(n)}</a>`).join('');
+  $('sites').innerHTML = [['battle', 'replay/index.html', '一分鐘一分鐘看一次交戰怎麼發生', [[pools.battle.length, '場戰例'], [nations, '個國家']]], ['weapon', 'weapons/index.html', '規格、同類比較、實戰紀錄與攔截模擬', [[W.weapons, '項裝備'], [W.countries, '個使用國']]], ['atlas', '../war-atlas/index.html', '在地圖上看整場戰役的部隊與戰線', [[pools.atlas.length, '場戰役'], [wars, '場戰爭']]]].map(([k, h, t, n]) => `<a class="site ${k}" href="${h}"><h2>${NAME[k]}</h2><p>${t}</p>${kpi(n)}</a>`).join('');
   document.querySelectorAll('[data-add]').forEach(b => b.addEventListener('click', () => openAdd(b.dataset.add)));
-  cards();
+  await cards();
   // a page left open past midnight (Taiwan) moves to the new day by itself
   let last = twDay(); const roll = () => { const t = twDay(); if (t !== last) { if (day === last) day = t; last = t; cards(); } }; setInterval(roll, 60000); document.addEventListener('visibilitychange', () => { if (!document.hidden) roll(); });
   document.body.dataset.ready = '1';

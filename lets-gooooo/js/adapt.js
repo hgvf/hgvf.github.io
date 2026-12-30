@@ -2,18 +2,21 @@ import { tiers } from './classify.js';
 import { country } from './store.js';
 import { equipSlots, slotState } from './validate.js';
 // adapt.js — turns data/weapons/*.json records into the compact tables weapons/app.js draws from.
-export function adapt(map, spec, terms) {
-  const D = { SRC: { Q: ['?', '尚未對照來源', ''] }, E: {}, CC: {}, CAT: {}, DER: {}, SUP: {}, GRP: {}, DIR: {}, ALIAS: {}, USE: {}, SIM: {}, PROF: {}, GUIDE: {}, GTERM: terms };
+// `map` holds light records from the index; D.fill(record) swaps in a full one when its page opens.
+// Pass an earlier `D` to rebuild its tables in place (the app keeps references to them).
+export function adapt(map, spec, terms, D = { SRC: {}, E: {}, CC: {}, CAT: {}, DER: {}, SUP: {}, GRP: {}, DIR: {}, ALIAS: {}, USE: {}, SIM: {}, PROF: {}, GUIDE: {} }) {
+  delete D.GTERM; delete D.fill; for (const t of Object.values(D)) for (const k of Object.keys(t)) delete t[k];
+  D.SRC.Q = ['?', '尚未對照來源', '']; D.GTERM = terms;
   for (const [c, v] of Object.entries(spec.categories)) { D.CAT[c] = v.zh; D.GRP[c] = v.group; }
   for (const f of Object.values(spec.fields)) if (f.dir) D.DIR[f.label] = f.dir;
   const T = { system: 'sys', munition: 'mun', platform: 'plat' };
-  for (const r of Object.values(map)) {
+  const put = r => {
     const sk = k => k === 'unverified' || !r.sources?.[k] ? 'Q' : `${r.id}:${k}`;
     for (const [k, s] of Object.entries(r.sources || {})) D.SRC[`${r.id}:${k}`] = [s.type || '來源', s.title, /^https?:\/\//.test(s.url) ? s.url.replace(/["'<>]/g, encodeURIComponent) : ''];
     // the demo's profile / sim / supplier tables carry source keys in fixed places
     const rekey = v => Array.isArray(v) ? v.map((x, i) => i === v.length - 1 && typeof x === 'string' && (x === 'unverified' || r.sources?.[x]) ? sk(x) : rekey(x))
       : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'src' ? sk(x) : rekey(x)])) : v;
-    const e = D.E[r.id] = { t: T[r.kind], cat: r.category, ic: r.icon || spec.categories[r.category].icon, zh: r.name.zh, en: r.name.en, yr: r.year, yt: r.year ?? r.year_text?.text ?? '', mk: r.maker || '', cc: r.countries || [], note: r.badge || '', st: [], facts: [], tiers: tiers(r, spec), rec: r };
+    const e = D.E[r.id] = { t: T[r.kind], cat: r.category, ic: r.icon || spec.categories[r.category].icon, zh: r.name.zh, en: r.name.en, yr: r.year, yt: r.year ?? r.year_text?.text ?? '', mk: r.maker || '', cc: r.countries || [], note: r.badge || '', st: [], facts: [], tiers: tiers(r, spec), rec: r, lite: !r.schema };
     [...e.cc, ...(r.ships || []).flatMap(s => [s.country, s.to].filter(Boolean))].forEach(c => { D.CC[c] ??= country(c); });
     if (r.class) e.cls = r.class; if (r.hotspot) e.hs = r.hotspot; if (r.count) { e.n = r.count; e.ns = sk(r.count_src); }
     for (const [k, c] of Object.entries(r.specs || {})) {
@@ -36,8 +39,10 @@ export function adapt(map, spec, terms) {
     if (r.suppliers) D.SUP[r.id] = rekey(r.suppliers);
     if (r.derived) D.DER[r.id] = rekey(r.derived);
     for (const a of r.aliases || []) D.ALIAS[a] = r.id;
-  }
-  link(D, map, spec);
+  };
+  Object.values(map).forEach(put);
+  const wire = link(D, map, spec);
+  D.fill = r => { map[r.id] = r; put(r); wire(r); };
   return D;
 }
 /** 搭載, slot by slot: { key, label, group, icon, items: [[id|null, name, note, src]], none, src, unk }. */
@@ -49,18 +54,22 @@ function slots(r, spec, map, sk) {
       items: st === 'has' ? v.map(x => map[x.id] ? [x.id, map[x.id].name.zh, x.note || '', sk(x.src)] : [null, x.name || x.id, x.note || '', sk(x.src)]) : [] };
   });
 }
-/** Each link is written once, on either side; the other side's page is filled in from here. */
+/** Each link is written once, on either side; the other side's page is filled in from here. Returns wire(record) for one page. */
 function link(D, map, spec) {
-  const back = {};
+  const back = {}, fits = {};
+  const fit = (id, [key, item]) => {
+    const eq = D.E[id].eq; if (eq.some(s => s.items.some(x => x[0] === item[0]))) return false;
+    const f = spec.equip[key], s = eq.find(x => x.key === key);
+    if (s) { s.items.push(item); s.none = ''; s.unk = null; } else eq.push({ key, label: f.label, group: f.group, icon: f.icon, none: '', src: '', unk: null, items: [item] });
+    return true;
+  };
   // a part that names its carrier under 搭載平台: add it to the slot of the carrier where that kind of part belongs
   for (const r of Object.values(map)) for (const [id, , note, src] of D.E[r.id].eq.find(s => s.key === 'platform')?.items || []) {
-    const c = id && map[id], eq = c && D.E[id].eq; if (!c || eq.some(s => s.items.some(x => x[0] === r.id))) continue;
-    const key = (spec.equip_home[r.category] || []).find(k => spec.categories[c.category].equip.includes(k)); if (!key) continue;
-    const f = spec.equip[key], item = [r.id, r.name.zh, note, src], s = eq.find(x => x.key === key);
-    if (s) { s.items.push(item); s.none = ''; s.unk = null; } else eq.push({ key, label: f.label, group: f.group, icon: f.icon, none: '', src: '', unk: null, items: [item] });
+    const c = id && map[id], key = c && (spec.equip_home[r.category] || []).find(k => spec.categories[c.category].equip.includes(k)); if (!key) continue;
+    const x = [key, [r.id, r.name.zh, note, src]]; if (fit(id, x)) (fits[id] ??= []).push(x);
   }
   for (const r of Object.values(map)) for (const s of D.E[r.id].eq) if (s.key !== 'platform') for (const [id, , note, src] of s.items) if (id && !(back[id] ??= []).some(x => x[0] === r.id)) back[id].push([r.id, note, src]);
-  for (const r of Object.values(map)) {
+  const join = r => {
     const e = D.E[r.id], own = new Set(e.eq.flatMap(s => s.items.map(x => x[0]))), kindOf = id => map[id].kind, firing = id => ['launcher', 'tube'].includes(map[id].category);
     const inbound = (back[r.id] || []).filter(x => !own.has(x[0])), item = x => [x[0], map[x[0]].name.zh, x[1], x[2]];
     const add = (key, label, group, icon, L) => {
@@ -77,5 +86,7 @@ function link(D, map, spec) {
     if (r.kind !== 'platform') merge('on', ids(s => s.key === 'platform')); else merge('at', ids(s => s.key === 'aboard'));
     merge('by', ids(s => s.key === 'launcher' && r.kind === 'munition').filter(x => firing(x[0])));
     merge('loads', ids(s => !['platform', 'aboard', 'within'].includes(s.key) && !(s.key === 'launcher' && r.kind === 'munition')));
-  }
+  };
+  Object.values(map).forEach(join);
+  return r => { (fits[r.id] || []).forEach(x => fit(r.id, x)); join(r); };
 }

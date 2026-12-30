@@ -11,7 +11,7 @@ export function pool(map, { hasArt, battles = [], scope = '', level = 'known' })
   const all = Object.values(map), n = {}, seen = {};
   for (const r of all) n[r.category] = (n[r.category] || 0) + 1;
   for (const b of battles) for (const id of b.weapons || []) seen[id] = (seen[id] || 0) + 1;
-  const fame = r => (r.combat?.length || 0) + (seen[r.id] || 0) * 3 + Math.min(r.countries.length, 12) / 2 + (r.signature?.length ? 1 : 0);
+  const fame = r => (r.combat?.length || r.fights || 0) + (seen[r.id] || 0) * 3 + Math.min(r.countries.length, 12) / 2 + (r.signature?.length ? 1 : 0);
   const cats = scope ? WIDE.find(([l]) => l === scope)?.[1] || [] : null;
   return all.filter(r => !r.class && n[r.category] >= MIN_PEERS && hasArt(r.id) && (!cats || cats.includes(r.category)) && (level !== 'known' || fame(r) >= 5)).map(r => r.id);
 }

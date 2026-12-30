@@ -5,7 +5,7 @@ import { typeLabel } from '../js/classify.js';
 const KEY = 'lets-quiz', CHOICES = [0, 0, 0, 6, 3], ZOOM = [.2, .32, .48, .72, 1];   // per step: how many options, how much of the picture
 const LEVELS = [['known', '常見的武器', '打過仗、進過戰例或很多國家在用'], ['all', '全部', '冷門的也會出現']];
 
-/** ctx: { map, spec, esc, flag, flagBtn, country, slots(id), art(id) → url, battles } */
+/** ctx: { map, spec, esc, flag, flagBtn, country, slots(id), art(id) → url, battles, full(id) → promise of the whole record, isFull(id) } */
 export function createQuiz(root, ctx) {
   const { map, spec, esc, flag, flagBtn, country, art } = ctx, opt = { hasArt: id => !!art(id), battles: ctx.battles };
   let S = { scope: '', level: 'known', best: {}, seen: [], run: null };
@@ -33,7 +33,7 @@ export function createQuiz(root, ctx) {
   }
   function start() {
     const ids = draw(map, pool(map, { ...opt, scope: S.scope, level: S.level }), S.seen);
-    S.run = { ids, i: 0, step: 0, miss: [], pts: [], opts: null, over: false, focus: null }; S.seen = [...ids, ...S.seen].slice(0, 80); render(); top();
+    S.run = { ids, i: 0, step: 0, miss: [], pts: [], opts: null, over: false, focus: null }; S.seen = [...ids, ...S.seen].slice(0, 80); S.run.ids.forEach(id => ctx.full(id).catch(() => {})); render(); top();
   }
 
   // ── one question ──
@@ -45,6 +45,13 @@ export function createQuiz(root, ctx) {
     return `<li><b>${esc(map[g].name.zh)}</b>${out.join(' · ')}</li>`;
   }
   function question(fresh) {
+    const want = cur();
+    if (!ctx.isFull(want)) {   // clues need the whole record, not just its line in the index
+      const still = () => S.run && !S.run.end && cur() === want;
+      root.innerHTML = '<p class="qzwait" role="status">讀取題目…</p>';
+      ctx.full(want).then(() => still() && question(fresh), () => { if (still()) root.innerHTML = '<p class="qzwait" role="alert">題目讀取失敗，請檢查網路。</p><div class="qzact"><button class="qzgo" data-qretry>再試一次</button><button class="chipb" data-qquit>離開</button></div>'; });
+      return;
+    }
     const R = S.run, id = cur(), r = map[id], cl = C(id), now = POINTS[R.step], last = R.step === STEPS - 1, n = CHOICES[R.step];
     if (n && !R.over) {
       if (!R.opts) R.opts = options(map, id, n, R.miss);
@@ -132,7 +139,7 @@ export function createQuiz(root, ctx) {
   root.addEventListener('click', e => {
     const t = s => e.target.closest(s); let b;
     if ((b = t('[data-qs]'))) { S.scope = b.dataset.qs; home(); save(); } else if ((b = t('[data-ql]'))) { S.level = b.dataset.ql; home(); save(); }
-    else if (t('[data-qgo]')) start(); else if (t('[data-qhome]') || t('[data-qquit]')) { S.run = null; sel = ''; home(); save(); }
+    else if (t('[data-qretry]')) question(false); else if (t('[data-qgo]')) start(); else if (t('[data-qhome]') || t('[data-qquit]')) { S.run = null; sel = ''; home(); save(); }
     else if (t('[data-qdd]')) { const ul = root.querySelector('#qzl'), open = ul.hidden; root.querySelector('#qzi').focus({ preventScroll: true }); menu(open); }
     else if ((b = t('[data-qo]'))) choose(b.dataset.qo); else if ((b = t('[data-qa]'))) guess(b.dataset.qa);
     else if (t('[data-qhint]')) { const R = S.run; sel = ''; if (R.step === STEPS - 1) close(0); else { R.step++; question(true); say('多了一條提示'); focusAnswer(); } }

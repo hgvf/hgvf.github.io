@@ -3,9 +3,11 @@ import { orgIndex, groupItems, serviceName, homeService } from '../js/orgs.js';
 
 /** ctx: { map, spec, esc, flag, country, cards(items) → html, makerIds(record) → ids, makerName(id) } */
 export function createOrg(root, ctx) {
-  const { map, spec, esc, flag, country, cards } = ctx, ix = orgIndex(map, spec), B = spec.branches;
+  const { map, spec, esc, flag, country, cards } = ctx, B = spec.branches;
   const REG = Object.fromEntries(Object.entries(B.regions).flatMap(([z, l]) => l.split(' ').map(c => [c, z])));
-  const list = Object.keys(ix).sort((a, b) => ix[b].ids.length - ix[a].ids.length || country(a).localeCompare(country(b), 'zh-Hant'));
+  let ix, list;
+  const reindex = () => { ix = orgIndex(map, spec); list = Object.keys(ix).sort((a, b) => ix[b].ids.length - ix[a].ids.length || country(a).localeCompare(country(b), 'zh-Hant')); };
+  reindex();
   let c = '', k = '', q = '', reg = '';
 
   const name = (c, k) => { const n = serviceName(spec, c, k); return country(c) + n; };
@@ -38,7 +40,7 @@ export function createOrg(root, ctx) {
   root.addEventListener('input', e => { if (e.target.id === 'oq') { q = e.target.value.trim().toLowerCase(); home(); } });
   root.addEventListener('click', e => { const b = e.target.closest('[data-reg]'); if (b) { reg = b.dataset.reg; home(); } });
   return {
-    has: (c, k) => !!ix[c] && (!k || !!ix[c].svc[k]), name, svcChips, sections,
+    reindex, has: (c, k) => !!ix[c] && (!k || !!ix[c].svc[k]), name, svcChips, sections,
     home: (c, from) => homeService(ix, map, spec, c, from), count: (c, k) => ix[c].svc[k].length,
     /** Go to a country (and service); an unknown one falls back to the list. */
     show(nc = '', nk = '') { c = ix[nc] ? nc : ''; k = c && ix[c].svc[nk] ? nk : ''; render(); },
