@@ -1,0 +1,504 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-31T06:04:52+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude"
+  },
+  "event_window": {
+    "start": "2026-12-30",
+    "end": "2026-12-30"
+  },
+  "event_count": 3,
+  "digest": {
+    "themes_distribution": {
+      "semiconductor": 1,
+      "memory": 1,
+      "HBM": 1,
+      "AI infrastructure": 2,
+      "data center": 2,
+      "power grid": 2
+    },
+    "importance_distribution": {
+      "critical": 0,
+      "high": 2,
+      "relevant": 1
+    },
+    "top_tickers": [
+      "000660.KS",
+      "ASML",
+      "NRG",
+      "GEV",
+      "006400.KS",
+      "STLA"
+    ]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261230-001",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "ingested_at": "2026-12-31T06:04:52+08:00",
+      "slug": "capacity-sk-hynix-asml-duv-scanners",
+      "event_type": "capacity",
+      "event_type_secondary": [
+        "supply_agreement"
+      ],
+      "themes": [
+        "semiconductor",
+        "memory",
+        "HBM",
+        "AI infrastructure"
+      ],
+      "regions": [
+        "KR",
+        "NL"
+      ],
+      "importance_score": 88,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "SK hynix 董事會核准向 ASML 採購 65.3 億歐元 DUV 曝光機，分批交付至 2028 年底",
+      "title_original": "SK hynix to Buy DUV Scanners from ASML for EUR 6,530 Million",
+      "summary_zh": "SK hynix 12/30 公告，董事會核准向 ASML Netherlands B.V. 購買 DUV 曝光機，金額 65.3 億歐元（約 9.31 兆韓元，占 2025 年底總資產 5.3%），含安裝與改造費用，約兩年內分批交付、逐台付款，最後一批預定 2028/12/31。公司未揭露台數與投入廠區；韓媒引述業界估計約 80–100 台，預期用於興建中的龍仁園區與清州 M15X。加上 3 月公告的 11.95 兆韓元 EUV 採購，今年宣布的 ASML 採購合計約 21.3 兆韓元。",
+      "why_it_matters": "DUV 用於 DRAM 與 NAND 的大多數曝光層，是新廠能否轉為實際晶圓產出的必要設備；SK hynix 先前已鎖定 EUV，此次補上 DUV，降低 2027–2028 年擴產卡在設備交期的風險。得利者為 ASML，取得橫跨兩年的非 EUV 訂單能見度；在曝光機供給偏緊下，較晚下單的記憶體與成熟製程業者可能面臨更長交期（此為推論，ASML 與 SK hynix 均未表示會影響其他客戶）。中期而言，新增 DRAM／NAND 供給將緩解 AI 伺服器客戶的缺貨，但也會削弱 2028 年後的記憶體議價力。",
+      "tickers": [
+        "000660.KS",
+        "SKHY",
+        "ASML",
+        "ASML.AS"
+      ],
+      "companies": [
+        {
+          "name": "SK hynix Inc.",
+          "ticker": "000660.KS",
+          "exchange": "KRX",
+          "country": "KR",
+          "role": "customer"
+        },
+        {
+          "name": "ASML Holding N.V.",
+          "ticker": "ASML",
+          "exchange": "NASDAQ",
+          "country": "NL",
+          "role": "supplier"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "lithography equipment"
+        ],
+        "component": "DUV scanner",
+        "supplier": [
+          "ASML Holding N.V."
+        ],
+        "customer": [
+          "SK hynix Inc."
+        ],
+        "end_market": [
+          "DRAM",
+          "NAND",
+          "HBM",
+          "AI servers"
+        ]
+      },
+      "products": [
+        "DUV scanner",
+        "DRAM",
+        "NAND",
+        "HBM"
+      ],
+      "materials": [],
+      "change": {
+        "type": "equipment_capacity_commitment",
+        "before": "2026 年 3 月已公告 11.95 兆韓元 EUV 採購（2027 年底前交付），DUV 尚無同等規模的公告承諾",
+        "after": "新增 65.3 億歐元 DUV 採購，分批交付至 2028 年底；台數與對應晶圓產能未揭露"
+      },
+      "financial_data": {
+        "amount": 6530000000,
+        "currency": "EUR",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "sk hynix",
+        "sk海力士",
+        "海力士",
+        "000660.ks",
+        "000660",
+        "skhy",
+        "asml",
+        "asml.as",
+        "艾司摩爾",
+        "duv",
+        "euv",
+        "lithography",
+        "scanner",
+        "曝光機",
+        "微影",
+        "dram",
+        "nand",
+        "hbm",
+        "memory",
+        "記憶體",
+        "semiconductor",
+        "半導體",
+        "ai infrastructure",
+        "capacity",
+        "supply_agreement",
+        "擴產",
+        "設備採購",
+        "m15x",
+        "yongin",
+        "龍仁",
+        "cheongju",
+        "清州"
+      ],
+      "sources": [
+        {
+          "publisher": "SK hynix — SEC Form 6-K",
+          "source_type": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/0002120882/000119312526513909/d525747d6k.htm",
+          "is_primary": true,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        },
+        {
+          "publisher": "ETNews",
+          "source_type": "trade",
+          "url": "https://www.etnews.com/20261230000441",
+          "is_primary": false,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        },
+        {
+          "publisher": "Seoul Economic Daily",
+          "source_type": "trade",
+          "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
+          "is_primary": false,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261230-002",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "ingested_at": "2026-12-31T06:04:52+08:00",
+      "slug": "supply-agreement-nrg-hyperscaler-1gw-texas-gas-ppa",
+      "event_type": "supply_agreement",
+      "event_type_secondary": [
+        "capacity"
+      ],
+      "themes": [
+        "AI infrastructure",
+        "data center",
+        "power grid"
+      ],
+      "regions": [
+        "US"
+      ],
+      "importance_score": 81,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+      "title_zh": "NRG 與未具名 hyperscaler 簽 1GW 長期購電協議，將投資 32 億美元在德州自建 1.2GW 燃氣電廠",
+      "title_original": "NRG Announces Power Purchase Agreement and Development of 1.2 GW of New Natural Gas Generation in Texas",
+      "summary_zh": "NRG Energy 12/30 宣布與一家投資等級的全球雲端與 AI hyperscaler（未具名）簽訂長期購電協議，供應德州約 1GW 新資料中心負載，並在 Donie 附近興建、持有並營運 1.2GW 共址燃氣電廠，總投資約 32 億美元，預期收益期為商轉後 15 年。首部機組預計 2029 年底上線，2030 年初達全部合約容量；剩餘約 200MW 可供應 ERCOT。雙方另就德州另一地點 2.4GW 洽談，尚未定案。",
+      "why_it_matters": "合約把 AI 負載直接綁定新建電源，而非競購 ERCOT 既有電力，NRG 因此由售電商轉為 hyperscaler 的專屬發電供應商，公司預期全面營運後年增約 5 億美元調整後核心獲利。電廠動用 NRG 與 GE Vernova、Kiewit 旗下 TIC 合作案已鎖定的設備與施工產能，等於再占用一部分稀缺的燃氣輪機與 EPC 名額，未預先卡位的電力開發商與資料中心業者取得時程更不利。以公告金額推算約每 kW 2,670 美元，顯示自備電源的成本門檻；但 2029 年底才供電，無法緩解近兩年的電力瓶頸。",
+      "tickers": [
+        "NRG",
+        "GEV"
+      ],
+      "companies": [
+        {
+          "name": "NRG Energy, Inc.",
+          "ticker": "NRG",
+          "exchange": "NYSE",
+          "country": "US",
+          "role": "supplier"
+        },
+        {
+          "name": "Undisclosed cloud and AI hyperscaler",
+          "ticker": null,
+          "exchange": null,
+          "country": null,
+          "role": "customer"
+        },
+        {
+          "name": "GE Vernova Inc.",
+          "ticker": "GEV",
+          "exchange": "NYSE",
+          "country": "US",
+          "role": "supplier"
+        },
+        {
+          "name": "TIC (Kiewit Corporation)",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "supplier"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "gas turbine",
+          "natural gas",
+          "EPC services"
+        ],
+        "component": "dedicated natural gas generation",
+        "supplier": [
+          "NRG Energy, Inc."
+        ],
+        "customer": [
+          "Undisclosed cloud and AI hyperscaler"
+        ],
+        "end_market": [
+          "AI data center"
+        ]
+      },
+      "products": [
+        "power purchase agreement",
+        "natural gas power plant",
+        "gas turbine"
+      ],
+      "materials": [
+        "natural gas"
+      ],
+      "change": {
+        "type": "long_term_power_purchase_agreement",
+        "before": "NRG 的 Bring Your Own Power 策略尚無首個落地專案",
+        "after": "首案簽約：約 1GW 供應單一 hyperscaler，新建 1.2GW 燃氣機組，2029 年底起分批上線"
+      },
+      "financial_data": {
+        "amount": 3200000000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": 15,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "nrg",
+        "nrg energy",
+        "gev",
+        "ge vernova",
+        "kiewit",
+        "tic",
+        "hyperscaler",
+        "雲端業者",
+        "ppa",
+        "power purchase agreement",
+        "購電協議",
+        "natural gas",
+        "天然氣",
+        "gas turbine",
+        "燃氣輪機",
+        "燃氣電廠",
+        "texas",
+        "德州",
+        "ercot",
+        "donie",
+        "data center",
+        "資料中心",
+        "ai infrastructure",
+        "power grid",
+        "電力",
+        "supply_agreement",
+        "capacity",
+        "1gw",
+        "bring your own power"
+      ],
+      "sources": [
+        {
+          "publisher": "NRG Energy — SEC Form 8-K Ex. 99.1",
+          "source_type": "primary",
+          "url": "https://www.sec.gov/Archives/edgar/data/0001013871/000110465926141492/tm2632852d1_ex99-1.htm",
+          "is_primary": true,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        },
+        {
+          "publisher": "CNBC",
+          "source_type": "wire",
+          "url": "https://www.cnbc.com/2026/12/30/nrg-energy-to-build-3point2-billion-texas-plant-under-15-year-ai-hyperscaler-deal.html",
+          "is_primary": false,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        },
+        {
+          "publisher": "POWER Magazine",
+          "source_type": "trade",
+          "url": "https://www.powermag.com/nrg-energys-first-bring-your-own-power-gas-fired-plant-to-supply-ai-hyperscaler-in-texas/",
+          "is_primary": false,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261230-003",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "ingested_at": "2026-12-31T06:04:52+08:00",
+      "slug": "strategic-investment-samsung-sdi-stellantis-starplus",
+      "event_type": "strategic_investment",
+      "event_type_secondary": [
+        "supplier_change"
+      ],
+      "themes": [
+        "power grid",
+        "data center"
+      ],
+      "regions": [
+        "KR",
+        "US",
+        "NL"
+      ],
+      "importance_score": 78,
+      "importance_tier": "relevant",
+      "evidence_level": "confirmed",
+      "title_zh": "Samsung SDI 以約 8.12 億美元買下 Stellantis 所持 StarPlus 49% 股權，獨資掌握印第安納電池廠並轉向儲能",
+      "title_original": "Stellantis Reaches Strategic Agreement to Sell StarPlus Energy Stake to Samsung SDI",
+      "summary_zh": "Samsung SDI 12/30 宣布以現金約 8.12 億美元（1.0821 兆韓元）收購 Stellantis 持有的 StarPlus Energy 49% 股權，持股由 51% 升至 100%。該合資公司 2022 年成立，廠址為印第安納州 Kokomo。交易待美國能源部核准，韓媒報導預計 2027 年內完成。據 The Elec，一廠四條產線中已有三條分配給 ESS，其中一條已量產 LFP 電池，另兩條目標 2027 上半年，客戶包括 Tesla 與一家全球 ESS 系統整合商。",
+      "why_it_matters": "車廠退出後，Samsung SDI 可自行決定產線配置，把原為 Stellantis 電動車規劃的美國電池產能轉供電網與資料中心儲能，增加北美非中國 LFP 電池來源，對同樣搶攻美國 ESS 的 LG Energy Solution 等業者形成競爭。Stellantis 換回現金並卸下合資負擔，但失去對在地電芯產能的股權掌控，日後改以一般採購關係取得電池，雙方仍在商討供應與技術合作。這是 Samsung SDI 繼 8 月與 GM 結束合資後，第二座轉為獨資的美國基地；風險是產能利用率與 ESS 需求的波動改由其單獨承擔。",
+      "tickers": [
+        "006400.KS",
+        "STLA",
+        "TSLA"
+      ],
+      "companies": [
+        {
+          "name": "Samsung SDI Co., Ltd.",
+          "ticker": "006400.KS",
+          "exchange": "KRX",
+          "country": "KR",
+          "role": "investor"
+        },
+        {
+          "name": "Stellantis N.V.",
+          "ticker": "STLA",
+          "exchange": "NYSE",
+          "country": "NL",
+          "role": "affected_party"
+        },
+        {
+          "name": "StarPlus Energy LLC",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "investee"
+        },
+        {
+          "name": "Tesla, Inc.",
+          "ticker": "TSLA",
+          "exchange": "NASDAQ",
+          "country": "US",
+          "role": "customer"
+        },
+        {
+          "name": "U.S. Department of Energy",
+          "ticker": null,
+          "exchange": null,
+          "country": "US",
+          "role": "regulator"
+        }
+      ],
+      "supply_chain": {
+        "upstream": [
+          "LFP battery materials",
+          "NCA battery materials"
+        ],
+        "component": "lithium-ion battery cell",
+        "supplier": [
+          "Samsung SDI Co., Ltd.",
+          "StarPlus Energy LLC"
+        ],
+        "customer": [
+          "Stellantis N.V.",
+          "Tesla, Inc."
+        ],
+        "end_market": [
+          "energy storage systems",
+          "EV"
+        ]
+      },
+      "products": [
+        "LFP battery",
+        "NCA battery",
+        "energy storage system"
+      ],
+      "materials": [
+        "LFP"
+      ],
+      "change": {
+        "type": "joint_venture_buyout",
+        "before": "StarPlus Energy 由 Samsung SDI 51%、Stellantis 49% 合資，原為電動車電池規劃",
+        "after": "Samsung SDI 將持股 100%（待美國能源部核准），產線持續轉向 ESS 用電池"
+      },
+      "financial_data": {
+        "amount": 811930000,
+        "currency": "USD",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": null
+      },
+      "search_keywords": [
+        "samsung sdi",
+        "三星sdi",
+        "006400.ks",
+        "006400",
+        "stellantis",
+        "stla",
+        "starplus energy",
+        "starplus",
+        "tesla",
+        "tsla",
+        "特斯拉",
+        "kokomo",
+        "indiana",
+        "印第安納",
+        "battery",
+        "電池",
+        "lfp",
+        "磷酸鐵鋰",
+        "nca",
+        "ess",
+        "energy storage",
+        "儲能",
+        "ev",
+        "電動車",
+        "joint venture",
+        "合資",
+        "power grid",
+        "data center",
+        "strategic_investment",
+        "supplier_change",
+        "department of energy"
+      ],
+      "sources": [
+        {
+          "publisher": "Samsung SDI / Stellantis press release (EuropaWire)",
+          "source_type": "primary",
+          "url": "https://news.europawire.eu/samsung-sdi-to-take-full-ownership-of-starplus-energy-in-agreement-with-stellantis/2026/12/30/12/06/03/197825/",
+          "is_primary": true,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        },
+        {
+          "publisher": "The Elec",
+          "source_type": "trade",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=67632",
+          "is_primary": false,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        },
+        {
+          "publisher": "The Korea Times",
+          "source_type": "trade",
+          "url": "https://www.koreatimes.co.kr/business/companies/20261230/samsung-sdi-to-take-full-ownership-of-us-battery-plant",
+          "is_primary": false,
+          "accessed_at": "2026-12-31T06:04:52+08:00"
+        }
+      ]
+    }
+  ]
+}
