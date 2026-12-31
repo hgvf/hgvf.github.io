@@ -1,7 +1,8 @@
 """Ground-based air and missile defence systems: a launch vehicle or trailer with its missiles raised."""
 from strike import *
 from modern import trailer
-from armor import jacks
+from armor import jacks, eye
+from kit import tyre
 
 def tubes(L, r, ys, zs, G, D='army', cap='cream', square=False, rings_=5, x0=-.4):
     """A raised pack of launch canisters along +x, round or square."""
@@ -73,3 +74,36 @@ def tor():
     [box(-1.1 + i * .42, s * .55, 3.42, .3, .6, .04, 'gun') for i in range(4) for s in S2]; box(1.05, 0, 2.6, .25, 1.6, 1.3, G); cyl((1.15, 0, 2.6), (1.24, 0, 2.6), .72, 'cream', n=28); cyl((1.24, 0, 2.6), (1.5, 0, 2.6), .07, 'gun', n=12); box(1.0, 1.05, 2.8, .3, .3, .4, G)
     cyl((-1.8, 0, 3.3), (-1.8, 0, 3.85), .16, 'gun', n=16)
     with at(-1.8, 0, 4.25, pitch=-12): rings(G, [[(.0, -1.15, -.4), (.0, 1.15, -.4), (.25, 1.05, .5), (.25, -1.05, .5)], [(.1, -1.15, -.4), (.1, 1.15, -.4), (.35, 1.05, .5), (.35, -1.05, .5)]])
+
+# ---------- 圖鑑補完：野戰防空（公開百科規格；遊戲/科普示意）----------
+@model('tunguska', 7.93, az=-48)
+def tunguska():
+    G = 'green'; tracked(G, 7.5, 1.8); cyl((-.2, 0, 1.8), (-.2, 0, 2.05), 1.25, 'army', n=28); blk(-1.7, 1.0, 2.4, 2.05, 2.95, G, f=.25, b=.15, s=.12)
+    for s in S2:
+        with at(.4, s * 1.25, 2.55, pitch=12): cyl((0, 0, 0), (2.8, 0, 0), .05, 'gun'); cyl((0, -.14, 0), (2.8, -.14, 0), .05, 'gun')
+        for z in (2.4, 2.65, 2.9): cyl((-.2, s * .95, z), (3.0, s * .95, z), .1, G, n=12); cyl((3.0, s * .95, z), (3.12, s * .95, z), .09, 'cream', n=12)
+    cyl((-1.5, 0, 2.95), (-1.5, 0, 3.45), .16, 'gun')
+    with at(-1.5, 0, 3.65, pitch=-10): dish(.5, 'army')
+@model('9k35', 6.6, az=-48)
+def strela10():
+    G = 'green'; tracked(G, 6.45, 1.55); box(-.2, 0, 1.7, 1.6, 1.4, .5, G); eye(.4, 0, 1.95, G)
+    with at(-.2, 0, 2.1, pitch=18):
+        box(0, 0, 0, .6, 1.8, .5, G)
+        for y in (-.6, -.2, .2, .6): cyl((.2, y, .1), (2.4, y, .1), .11, 'army', n=12); cyl((2.4, y, .1), (2.52, y, .1), .1, 'cream', n=12)
+@model('roland', 6.9, az=-48)
+def roland():
+    G = 'nato'; tracked(G, 6.7, 1.7); cyl((-.3, 0, 1.7), (-.3, 0, 1.95), 1.0, 'army', n=26); box(-.3, 0, 2.15, 1.5, 1.7, .7, G); eye(.5, 0, 2.4, G)
+    for s in S2:
+        with at(-.3, s * .78, 2.55, pitch=10): cyl((0, 0, 0), (2.2, 0, 0), .2, G, n=18); cyl((2.2, 0, 0), (2.32, 0, 0), .18, 'cream', n=18)
+    cyl((-1.3, 0, 2.5), (-1.3, 0, 2.95), .16, 'gun')
+@model('rapier-sam', 4.2, az=-50, el=14)
+def rapier():
+    G = 'olive'; box(0, 0, .72, 3.2, 1.1, .32, G); [tyre(x, s * .98, .5, .5, .3, G) for s in S2 for x in (-.5, .5)]
+    cyl((0, 0, .9), (0, 0, 1.35), .48, G, n=22); box(0, 0, 1.55, .8, 1.5, .55, G); eye(.5, 0, 1.7, G, .3, .3, .24)
+    for s in S2:
+        for z in (1.45, 1.9): cyl((.3, s * .62, z), (2.5, s * .62, z), .085, 'army', n=12); cyl((2.5, s * .62, z), (2.62, s * .62, z), .075, 'cream', n=12)
+@model('sky-sabre', 10, az=-48)
+def skysabre():
+    G = 'nato'; trailer(G, 9)
+    with at(-1.0, 0, 1.6, pitch=84):
+        tubes(3.2, .13, (-.6, -.2, .2, .6), (.3, .7), G, square=True, rings_=3); box(1.4, 0, -.2, 3.0, 2.0, .2, 'army')

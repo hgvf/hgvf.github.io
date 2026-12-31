@@ -423,3 +423,67 @@ def rockeye():
     for k in range(4):
         with at(-.78, 0, 0, roll=45 + k * 90): prism([(.05, .1), (-.35, .36), (-.42, .36), (-.38, .08)], -.008, .008, 'jet')
 model('rockeye', 2.34, az=-50, el=16)(rockeye)
+
+# ---------- 圖鑑補完：更多戰車（公開百科規格；遊戲/科普示意，數值抽象為像素模型）----------
+# WWII 德國
+tankm('panzer-iv', 5.89, 2.88, 1.9, 'ger', lambda G, z: t_weld(G, z, [(-1.15, 1.0), (1.0, 1.0), (1.15, .55)], .62, sm=0, cit=False, eyes=False, bask=.4, B='ger'), total=7.02, gr=.05, n=8, wr=.22, gl=.18, nz=.6, skirt='thin', SK='ger', h=1.5, up=.03, evac=False)
+tankm('tiger-i', 6.32, 3.56, 1.9, 'ger', lambda G, z: t_weld(G, z, [(-1.35, 1.25), (1.25, 1.25), (1.4, .7)], .72, sm=0, cit=False, eyes=False, B='ger'), total=8.45, gr=.062, n=8, wr=.4, gl=.12, nz=.5, h=1.55, up=.03, evac=False)
+tankm('tiger-ii', 7.38, 3.76, 2.0, 'ger', lambda G, z: t_weld(G, z, [(-1.6, 1.25), (1.3, 1.3), (1.7, .6)], .78, sm=0, cit=False, eyes=False, B='ger'), total=10.3, gr=.065, n=9, wr=.42, gl=.3, nz=.5, h=1.6, up=.03, evac=False)
+tankm('panther-tank', 6.87, 3.42, 1.95, 'ger', lambda G, z: t_weld(G, z, [(-1.45, 1.15), (1.2, 1.2), (1.75, .55)], .6, sm=0, cit=False, eyes=False, B='ger'), total=8.66, gr=.055, n=8, wr=.42, gl=.34, nz=.42, h=1.5, up=.03, evac=False)
+# 蘇聯重戰車
+tankm('kv-1', 6.75, 3.32, 2.0, 'green', lambda G, z: t_weld(G, z, [(-1.3, 1.1), (1.1, 1.15), (1.3, .6)], .66, sm=0, cit=False, eyes=False, B='green'), total=6.95, gr=.05, n=6, wr=.36, gl=.2, nz=.55, h=1.55, up=.03, evac=False)
+tankm('is-2', 6.77, 3.09, 1.8, 'green', lambda G, z: (cast_turret(0, 1.4, z, .78, G), cup(-.2, .4, z + .68, G, .3)), total=9.9, gr=.085, n=6, wr=.4, gl=.18, nz=.42, h=1.5, up=.04, evac=False)
+tankm('is-3', 6.9, 3.09, 1.6, 'green', lambda G, z: t_dome(G, z, 1.45, .62, snork=0, luna=0), total=9.85, gr=.085, n=6, wr=.4, gl=.42, nz=.3, h=1.35, up=.04, evac=False)
+tankm('t-10', 7.04, 3.52, 1.9, 'green', lambda G, z: t_dome(G, z, 1.5, .7, snork=0, luna=0), total=10.6, gr=.085, n=7, wr=.4, gl=.3, nz=.4, h=1.5, up=.04, evac=False)
+# 美國
+tankm('m24', 5.03, 2.95, 1.6, 'odg', lambda G, z: (cast_turret(0, 1.15, z, .6, G), cup(-.15, .4, z + .52, G, .28, gun=False)), total=5.6, gr=.05, n=5, wr=.3, gl=.22, nz=.5, h=1.3, up=.03, evac=False)
+tankm('m3-stuart', 4.53, 2.24, 1.8, 'odg', lambda G, z: t_weld(G, z, [(-.85, .85), (.75, .85), (.9, .5)], .6, sm=0, cit=False, eyes=False, B='odg'), total=4.53, gr=.03, n=4, wr=.33, gl=.16, nz=.7, h=1.45, up=.02, evac=False)
+tankm('m41', 5.8, 3.2, 1.8, 'odg', lambda G, z: (cast_turret(0, 1.3, z, .66, G), cup(-.2, .42, z + .58, G, .3)), total=8.2, gr=.05, n=5, wr=.34, gl=.24, nz=.55, h=1.4, up=.04, evac=False)
+tankm('m26', 6.33, 3.51, 1.8, 'odg', lambda G, z: (cast_turret(0, 1.42, z, .72, G), cup(-.2, .45, z + .64, G, .32)), total=8.6, gr=.065, n=6, wr=.33, gl=.28, nz=.5, h=1.5, up=.04, evac=False)
+tankm('m47', 6.31, 3.51, 1.9, 'nato', lambda G, z: (cast_turret(.1, 1.5, z, .74, G), cup(-.3, .45, z + .66, G, .32), eye(.7, -.4, z + .8, G)), total=8.5, gr=.065, n=6, wr=.33, gl=.3, nz=.52, h=1.55, up=.04, evac=False)
+tankm('m48', 6.42, 3.63, 1.9, 'nato', lambda G, z: (cast_turret(.05, 1.55, z, .8, G), cup(-.25, .45, z + .72, G, .34)), total=8.7, gr=.065, n=6, wr=.35, gl=.34, nz=.55, h=1.55, up=.04, evac=False)
+tankm('m60', 6.95, 3.63, 2.0, 'nato', lambda G, z: (cast_turret(.15, 1.5, z, .78, G, .1), cup(-.3, .42, z + .7, G, .34)), total=9.3, gr=.075, n=6, wr=.35, gl=.3, nz=.6, h=1.6, up=.05)
+tankm('m551', 6.3, 2.82, 1.7, 'odg', lambda G, z: (cast_turret(0, 1.3, z, .78, G), cup(-.2, .42, z + .7, G, .3)), total=6.3, gr=.11, n=5, wr=.33, gl=.3, nz=.55, h=1.4, up=.03, evac=False)
+tankm('m10-booker', 7.0, 3.3, 2.0, 'nato', lambda G, z: t_wedge(G, z, [(-1.8, 1.1), (.2, 1.35), (1.5, .65)], .8, 2.0, bask=.4, B='army', cit=True), total=9.9, gr=.075, n=7, wr=.33, gl=.3, nz=.55, skirt='thin', h=1.6, up=.05)
+# 英國
+tankm('chieftain', 7.52, 3.5, 1.9, 'nato', lambda G, z: (cast_turret(.1, 1.6, z, .6, G), cup(-.35, .45, z + .54, G, .32)), total=10.8, gr=.075, n=6, wr=.35, gl=.4, nz=.3, h=1.5, up=.03, evac=False)
+tankm('challenger-1', 8.33, 3.52, 1.95, 'nato', lambda G, z: t_wedge(G, z, [(-2.3, 1.2), (.1, 1.42), (1.9, .7), (2.05, .4)], .78, 2.2, bask=.4, B='army', cit=True, side=2.2), total=11.5, gr=.075, n=6, wr=.4, gl=.3, nz=.4, skirt='thick', h=1.5, gx=1.9)
+tankm('vickers-mbt', 7.56, 3.17, 1.9, 'jungle', lambda G, z: t_weld(G, z, [(-1.4, 1.15), (1.2, 1.2), (1.45, .6)], .6, sm=2, cit=False, B='army', bask=.4), total=9.8, gr=.075, n=6, wr=.33, gl=.3, nz=.55, h=1.5, up=.05)
+# 其他
+tankm('type-61', 6.3, 2.95, 1.9, 'jungle', lambda G, z: (cast_turret(.1, 1.4, z, .7, G), cup(-.25, .42, z + .62, G, .3)), total=8.19, gr=.05, n=6, wr=.33, gl=.3, nz=.55, h=1.5, up=.04, evac=False)
+tankm('tr-85', 6.6, 3.3, 1.8, 'green', lambda G, z: (cast_turret(.05, 1.42, z, .82, G), cup(-.2, .5, z + .74, G, .32)), total=9.0, gr=.072, n=6, wr=.4, gl=.2, nz=.5, h=1.45, up=.04)
+tankm('m-84', 6.86, 3.57, 1.6, 'green', lambda G, z: t_dome(G, z, 1.3, .78), total=9.53, gr=.09, **SOV)
+tankm('vt-4', 7.0, 3.4, 1.7, 'jungle', lambda G, z: t_wedge(G, z, [(-1.7, 1.05), (.3, 1.35), (1.35, .6)], .8, 2.2, bask=.5, cit=True), total=10.1, era='army', gr=.09, **{**SOV, 'skirt': 'thick'})
+tankm('2s25', 7.07, 3.15, 1.6, 'green', lambda G, z: t_dome(G, z, 1.3, .7, snork=0, luna=0), total=9.77, gr=.09, n=7, wr=.33, gl=.3, nz=.5, h=1.3, up=.05)
+
+# ---------- 圖鑑補完：裝甲車／輪型載具／自走防空（公開百科規格；遊戲/科普示意）----------
+# 輪型甲車（砲塔車）
+wheeled('aml', 3.79, 1.97, 1.5, 'sand', [1.0, -1.0], lambda G, z: gunturret(G, z, [(-.75, .6), (.3, .7), (.7, .4)], .5, 3.1, r=.05, bask=.2, cit=False, x=.5), r=.5, size=5.1, gl=.26, nz=.9)
+wheeled('ee-9', 5.2, 2.6, 1.7, 'jungle', [1.9, .3, -1.7], lambda G, z: gunturret(G, z, [(-1.1, .85), (.3, .95), (.9, .5)], .6, 4.0, r=.05, bask=.3, cit=False, x=.8), r=.55, size=6.5, gl=.26, nz=1.0)
+wheeled('rooikat', 7.1, 2.9, 2.0, 'sand', [2.7, 1.4, -1.0, -2.5], lambda G, z: gunturret(G, z, [(-1.6, 1.0), (.3, 1.15), (1.1, .55)], .72, 4.9, r=.05, bask=.4, x=1.0), r=.62, size=8.8, gl=.24, nz=1.1)
+# 輪型 APC
+wheeled('ot-64', 7.44, 2.5, 2.0, 'green', [2.6, 1.3, -1.0, -2.4], lambda G, z: (cyl((.6, 0, z), (.6, 0, z + .4), .55, G), box(.7, 0, z + .55, .5, .5, .3, G), mg(.9, 0, z + .7), cup(-.4, .4, z + .5, G, .3)), r=.55, gl=.2, nz=1.1)
+wheeled('btr-152', 6.83, 2.32, 1.5, 'green', [2.2, .9, -1.6], lambda G, z: (box(-.6, 0, z + .02, 3.2, 2.0, .08, G), cup(.3, 0, z + .1, G, .26)), r=.52, gl=.28, nz=1.1)
+wheeled('humvee', 4.57, 2.16, 1.75, 'sand', [1.5, -1.4], lambda G, z: (box(-.2, 0, z + .02, 2.4, 1.9, .12, G), box(.9, 0, z - .2, .9, 1.7, .5, 'glass'), cup(-.6, 0, z + .1, G, .26, .12)), r=.44, gl=.3, nz=1.0, wind=False)
+wheeled('bushmaster', 7.18, 2.5, 2.3, 'sand', [2.3, -2.0], lambda G, z: (box(-.3, 0, z + .02, 4.0, 2.1, .1, G), cup(-.8, 0, z + .1, G, .3), mg(.4, 0, z + .2)), r=.55, gl=.22, nz=1.6, bel=.75)
+# 履帶載具
+trackm('amx-10p', 5.78, 2.78, 1.3, 'nato', lambda G, z: t_auto(G, z, .1, .7, .55, .03, 2.2, .78, 0, 1.2), size=6.0, n=5, wr=.3, gl=.26, nz=.8)
+trackm('bmd-1', 5.4, 2.63, 1.1, 'green', lambda G, z: (cast_turret(0, .95, z, .5, G), cyl((.3, 0, z + .3), (1.9, 0, z + .4), .055, G), cyl((-.3, .2, z + .55), (.1, .2, z + .6), .09, 'army')), size=5.4, n=5, wr=.28, gl=.3, nz=.6)
+trackm('btr-50', 7.08, 3.14, 1.3, 'green', lambda G, z: (box(-.3, 0, z + .02, 3.2, 2.4, .1, G), cup(.4, .5, z + .14, G, .3), cup(.4, -.5, z + .14, G, .28, gun=False)), size=7.08, n=6, wr=.3, gl=.24, nz=.7)
+trackm('fv432', 5.25, 2.8, 1.3, 'nato', lambda G, z: (box(-.2, 0, z + .02, 3.4, 2.4, .5, G), cup(.6, .5, z + .6, G, .3), mg(.8, .5, z + .72), box(1.4, 0, z - .1, .1, 2.0, .5, 'glass')), size=5.25, n=5, wr=.3, gl=.2, nz=.85)
+trackm('fv101', 4.79, 2.24, 1.15, 'jungle', lambda G, z: (cast_turret(0, .9, z, .52, G), cyl((.2, 0, z + .3), (1.8, 0, z + .38), .05, G), cup(-.25, .3, z + .5, G, .24)), size=5.6, n=5, wr=.28, gl=.26, nz=.8)
+trackm('kurganets-25', 7.2, 3.2, 1.4, 'green', lambda G, z: (box(-.3, 0, z + .3, 1.6, 1.4, .5, G), cyl((.4, 0, z + .7), (2.3, 0, z + .78), .03, 'gun'), [cyl((-.2, s * .8, z + .6), (.6, s * .8, z + .64), .08, 'army') for s in S2], eye(.5, 0, z + .55, G)), size=7.6, n=6, wr=.33, gl=.24, nz=.85, skirt='thin')
+trackm('t-15', 8.7, 3.5, 1.55, 'green', lambda G, z: (box(-.5, 0, z + .4, 1.8, 1.5, .55, G), cyl((.5, 0, z + .82), (2.6, 0, z + .9), .032, 'gun'), [cyl((-.3, s * .85, z + .7), (.7, s * .85, z + .75), .09, 'army') for s in S2], eye(.6, 0, z + .62, G)), size=9.6, n=7, wr=.36, gl=.26, nz=.85, skirt='thick')
+# 自走防空（SPAAG）
+trackm('m42', 5.82, 3.23, 1.35, 'odg', lambda G, z: (slab([(-.9, 1.0), (.9, 1.0), (1.0, .5)], z, z + .6, G, .8), dual(G, .32, .6, z + .5, 3.8, .05, 8)), size=6.6, n=5, wr=.33, gl=.24, nz=.8)
+trackm('m163', 4.86, 2.69, 1.35, 'odg', lambda G, z: (cyl((0, 0, z), (0, 0, z + .4), .7, G), box(.2, -.1, z + .3, .7, .9, .45, G), cyl((.5, .1, z + .35), (1.8, .1, z + .35), .04, 'gun'), cyl((.9, -.55, z + .45), (.9, -.55, z + .7), .16, 'radome'), cup(-.35, .35, z + .4, G, .24)), size=4.86, n=5, wr=.3, gl=.22, nz=.85)
+trackm('zsu-37', 5.25, 2.7, 1.25, 'green', lambda G, z: (slab([(-.8, .9), (.7, .9), (.85, .45)], z, z + .55, G, .8), cyl((.5, 0, z + .4), (3.2, 0, z + .5), .035, 'gun'), cup(-.3, .3, z + .55, G, .24, gun=False)), size=6.0, n=6, wr=.33, gl=.24, nz=.8)
+
+# ---------- 圖鑑補完：自走砲／火砲（公開百科規格；遊戲/科普示意）----------
+openspg('2s5', 8.33, 3.25, 'green', 6, 8.6, .1, 11.2, 1, deck=1.35, cab=False, tx=-1.4, wr=.36)
+openspg('m107', 6.46, 3.15, 'odg', 5, 11.5, .13, 16.0, 0, deck=1.4, cab=False, tx=-1.5, wr=.4)
+openspg('m110-spg', 5.72, 3.15, 'odg', 5, 6.8, .17, 10.0, 0, deck=1.4, cab=False, tx=-1.5, wr=.4)
+openspg('m7-priest', 6.0, 2.88, 'odg', 6, 3.3, .075, 6.2, 0, deck=1.35, cab=True, tx=-1.0, wr=.33)
+spgm('auf1', 6.59, 3.1, 1.6, 'nato', [(-2.8, 1.3), (.4, 1.45), (1.3, .8)], 1.5, 6.2, .1, total=10.25, pitch=6, k=.86, evac=1, n=5, wr=.33, gl=.28, nz=.85)
+spgm('m1299', 6.19, 3.15, 1.55, 'nato', [(-2.6, 1.35), (.4, 1.45), (1.2, .85)], 1.4, 8.4, .1, total=13.3, pitch=6, k=.86, evac=1, n=7, wr=.3, gl=.26, nz=.85, skirt='thin')
+towed('fh-88', 11.0, 'jungle', 6.8, .11, wr=.6, trail=4.6, spread=22, jacket=.4, apu=True)
