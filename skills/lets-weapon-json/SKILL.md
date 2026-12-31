@@ -805,7 +805,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `engine` 動力系統（kind: `system`）
 
-`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機、`ramjet` 衝壓發動機（要多填，見下）、`piston` 航空活塞發動機、`propulsor` 船用推進器
+`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`petrol` 車用汽油引擎、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機、`ramjet` 衝壓發動機（要多填，見下）、`piston` 航空活塞發動機、`propulsor` 船用推進器
 
 - `power_shp` 軸馬力：數字，shp
 - `weight_t` 重量：數字，t

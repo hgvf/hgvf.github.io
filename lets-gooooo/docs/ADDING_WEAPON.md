@@ -114,6 +114,7 @@ node lets-gooooo/tools/lets.mjs gaps          # 每一項還缺什麼
 | 瞄準莢艙、紅外線搜索追蹤、頭盔與夜視系統 | `optic` |
 | 主動防護系統、反應裝甲、複合裝甲 | `protect` |
 | 飛機用的活塞發動機 | `engine`，`role` 選 `piston` |
+| 戰車用的汽油引擎 | `engine`，`role` 選 `petrol` |
 
 用途（`role`）會多出專屬欄位：戰鬥機要填進氣道、頭盔瞄具、離軸發射；戰車要填主動防禦、反應裝甲與正面防護；AIP 潛艦要填燃料電池與充電方式。做好的範例：`type-212a`、`f-16c`、`m1a2-sepv3`、`aegis`。
 
