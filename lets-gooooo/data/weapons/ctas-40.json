@@ -1,0 +1,132 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ctas-40",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "40 CTAS 機砲",
+  "en": "CTA International 40CTAS"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1994 年開始研製",
+  "src": "A"
+ },
+ "maker": "CTA 國際（BAE 系統與 KNDS 合資）",
+ "countries": [
+  "FR",
+  "GB"
+ ],
+ "summary": "把彈頭整個縮進彈殼的「埋頭彈」機砲，砲彈短胖好收納。英國阿賈克斯與法國美洲豹偵察車都用。",
+ "specs": {
+  "caliber_mm": {
+   "value": 40,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 70,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "最大 4 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 200,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1500,
+   "text": "900–1,500",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "法文維基百科：40 CTC",
+    "英文維基百科：CTA International"
+   ]
+  },
+  "weight_t": {
+   "value": 0.34,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "40",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "200",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,500",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "用旋轉砲閂裝彈，配自動裝填與電腦控制。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "65×255 mm 埋頭彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "法文維基百科：40 CTC",
+    "英文維基百科：CTA International"
+   ]
+  },
+  "platform": [
+   {
+    "name": "阿賈克斯偵察車",
+    "src": "A"
+   },
+   {
+    "name": "美洲豹偵察車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "ctas-40",
+  "40ctas"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：40 CTC",
+   "url": "https://fr.wikipedia.org/wiki/40_CTC"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：CTA International",
+   "url": "https://en.wikipedia.org/wiki/CTA_International"
+  }
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "90mm-m3",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "M3 90 公釐戰車砲",
+  "en": "90 mm M3"
+ },
+ "year": 1943,
+ "maker": "美國陸軍軍械部",
+ "countries": [
+  "US"
+ ],
+ "summary": "高射砲改成的戰車砲，威力跟虎式的 88 砲差不多。M36 驅逐戰車與 M26 潘興用它。",
+ "specs": {
+  "caliber_mm": {
+   "value": 90,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 50,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "英文維基百科：90 mm gun M1/M2/M3",
+    "法文維基百科：Canon de 90 mm M1"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 10,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 823,
+   "text": "2,700 呎／秒",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 10.9,
+   "text": "M82 穿甲彈 24.11 磅",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：90 mm gun M1/M2/M3",
+    "法文維基百科：Canon de 90 mm M1"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "90",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "10",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "823",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在 M36 與 M26，也由戰後戰車沿用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "M71 高爆彈",
+    "src": "A"
+   },
+   {
+    "name": "M77 與 M82 穿甲彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：90 mm gun M1/M2/M3",
+    "法文維基百科：Canon de 90 mm M1"
+   ]
+  },
+  "platform": [
+   {
+    "name": "M36 驅逐戰車",
+    "src": "A"
+   },
+   {
+    "name": "M26 潘興戰車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "90mm-m3"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：90 mm gun M1/M2/M3",
+   "url": "https://en.wikipedia.org/wiki/90_mm_gun_M1/M2/M3"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Canon de 90 mm M1",
+   "url": "https://fr.wikipedia.org/wiki/Canon_de_90_mm_M1"
+  }
+ }
+}

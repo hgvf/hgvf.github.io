@@ -1,0 +1,90 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "voith-schneider",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "propulsor",
+ "icon": "engine",
+ "name": {
+  "zh": "福伊特擺線推進器",
+  "en": "Voith Schneider Propeller"
+ },
+ "year": 1926,
+ "maker": "福伊特",
+ "countries": [
+  "DE",
+  "GB"
+ ],
+ "summary": "船底一個轉盤，插著一圈直立的葉片，改變葉片角度就能立刻把推力轉向任何方向。水下噪音低，拖船與掃雷艦愛用。",
+ "specs": {
+  "power_shp": {
+   "value": 5230,
+   "text": "單具 160–3,900 kW",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Voith Schneider Propeller",
+    "德文維基百科：Voith-Schneider-Antrieb"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Voith Schneider Propeller",
+    "德文維基百科：Voith-Schneider-Antrieb"
+   ]
+  },
+  "engine_type": {
+   "value": "擺線推進器（直立葉片）",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "輸入功率",
+   "單具 160–3,900 kW",
+   "馬力",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "1929 年德國掃雷艇 R8 首先採用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "推進器本身沒有實戰紀錄，請看搭載的艦艇。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Voith Schneider Propeller",
+    "德文維基百科：Voith-Schneider-Antrieb"
+   ]
+  }
+ },
+ "aliases": [
+  "voith-schneider",
+  "cycloidal"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Voith Schneider Propeller",
+   "url": "https://en.wikipedia.org/wiki/Voith_Schneider_Propeller"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Voith-Schneider-Antrieb",
+   "url": "https://de.wikipedia.org/wiki/Voith-Schneider-Antrieb"
+  }
+ }
+}

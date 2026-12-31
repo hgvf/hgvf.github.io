@@ -175,6 +175,11 @@
    "type": "Wikipedia",
    "title": "法文維基百科：Otomat et Milas",
    "url": "https://fr.wikipedia.org/wiki/Otomat_et_Milas"
+  },
+  "TA": {
+   "type": "Wikipedia",
+   "title": "Wikipedia：Turbomeca Arbizon",
+   "url": "https://en.wikipedia.org/wiki/Turbomeca_Arbizon"
   }
  },
  "aliases": [
@@ -192,8 +197,31 @@
   ],
   "motor": [
    {
-    "name": "渦輪噴射發動機",
-    "note": "兩側固體助推器",
+    "id": "arbizon",
+    "note": "兩側另有固體助推器",
+    "src": "TA"
+   }
+  ],
+  "booster": [
+   {
+    "name": "側掛助推器",
+    "src": "A"
+   }
+  ],
+  "control": [
+   {
+    "name": "四片可動主翼",
+    "src": "A"
+   },
+   {
+    "name": "四片尾翼",
+    "src": "A"
+   }
+  ],
+  "wing": [
+   {
+    "name": "可折疊主翼",
+    "note": "Mk 2 Block II",
     "src": "A"
    }
   ],

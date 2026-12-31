@@ -1,0 +1,156 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rh-120",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "Rh-120 滑膛砲",
+  "en": "Rheinmetall Rh-120"
+ },
+ "year": 1979,
+ "maker": "萊茵金屬",
+ "countries": [
+  "DE",
+  "US",
+  "JP",
+  "KR"
+ ],
+ "summary": "西方戰車最常見的主砲。44 倍徑的先裝在豹 2 與 M1A1，加長到 55 倍徑的初速更高。北約 120 公釐彈藥都能共用。",
+ "specs": {
+  "caliber_mm": {
+   "value": 120,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 55,
+   "text": "44 或 55",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "DM63 穿甲彈 4 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rheinmetall Rh-120",
+    "德文維基百科：Rheinmetall 120-mm-Glattrohrkanone"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": 1750,
+   "text": "L/44 1,530–1,650；L/55 1,640–1,750",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rheinmetall Rh-120",
+    "德文維基百科：Rheinmetall 120-mm-Glattrohrkanone"
+   ]
+  },
+  "weight_t": {
+   "value": 1.347,
+   "text": "L/55 砲身 1.35、含砲架 4.16；L/44 砲身 1.19、含砲架 3.78",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "120",
+   "mm",
+   "A"
+  ],
+  [
+   "初速",
+   "1,750",
+   "m/s",
+   "A"
+  ],
+  [
+   "倍徑",
+   "55",
+   "倍",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "L/44",
+   "year": 1979,
+   "note": "砲身長 5.3 m",
+   "src": "A"
+  }
+ ],
+ "facts": [
+  [
+   "改型",
+   "L/55：長 1.32 m，1990 年代為打穿新裝甲而做",
+   "A"
+  ]
+ ],
+ "usage": [
+  {
+   "text": "裝在主力戰車砲塔，裝填手或自動裝填機送彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "120×570 mm 穿甲彈（DM63、M829 系列）",
+    "src": "A"
+   },
+   {
+    "name": "高爆反戰車彈",
+    "src": "A"
+   },
+   {
+    "name": "LAHAT 砲射飛彈",
+    "note": "射程 8 km",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "L/44",
+    "src": "A"
+   },
+   {
+    "name": "L/55",
+    "src": "A"
+   },
+   {
+    "name": "M256",
+    "note": "美國授權型",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "rh-120",
+  "l44",
+  "l55",
+  "m256"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Rheinmetall Rh-120",
+   "url": "https://en.wikipedia.org/wiki/Rheinmetall_Rh-120"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Rheinmetall 120-mm-Glattrohrkanone",
+   "url": "https://de.wikipedia.org/wiki/Rheinmetall_120-mm-Glattrohrkanone"
+  }
+ }
+}

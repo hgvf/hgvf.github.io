@@ -1,0 +1,124 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "f-34-gun",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "F-34 戰車砲",
+  "en": "76 mm F-34"
+ },
+ "year": null,
+ "year_text": {
+  "text": "條目沒有列出服役年份",
+  "src": "A"
+ },
+ "maker": "第 92 號工廠（格拉賓設計局）",
+ "countries": [
+  "RU",
+  "DE"
+ ],
+ "summary": "T-34/76 的主砲。當年主管機關不敢批准，設計師和工廠自己先裝上去量產，前線評價太好，才補了正式許可。",
+ "specs": {
+  "caliber_mm": {
+   "value": 76.2,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 42.5,
+   "text": "41.5–42.5",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 2,
+   "text": "最大 2 km、有效 800 m",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 10,
+   "text": "5–10",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 680,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 6.23,
+   "text": "高爆彈",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：76 mm tank gun M1940 F-34",
+    "俄文維基百科：76-мм танковая пушка образца 1940 года (Ф-34)"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "76.2",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "10",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "680",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在 T-34/76，改型 ZiS-5 裝在 KV-1。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "76.2×385 mm 定裝彈",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "ZiS-5",
+    "note": "KV-1 用的改型",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "f-34-gun",
+  "zis-5"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：76 mm tank gun M1940 F-34",
+   "url": "https://en.wikipedia.org/wiki/76_mm_tank_gun_M1940_F-34"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：76-мм танковая пушка образца 1940 года (Ф-34)",
+   "url": "https://ru.wikipedia.org/wiki/76-мм_танковая_пушка_образца_1940_года_(Ф-34)"
+  }
+ }
+}

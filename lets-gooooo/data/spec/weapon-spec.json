@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 4,
  "statuses": {
   "demo": "展示用：從 demo 搬來，數字未逐一查核，不可當成正式資料",
   "draft": "草稿：已開始查，還有必填規格沒處理",
@@ -45,6 +45,9 @@
    "equip": [
     "seeker",
     "motor",
+    "booster",
+    "control",
+    "wing",
     "warhead",
     "fuze",
     "launcher",
@@ -91,6 +94,9 @@
    "equip": [
     "seeker",
     "motor",
+    "booster",
+    "control",
+    "wing",
     "warhead",
     "fuze",
     "launcher",
@@ -187,6 +193,9 @@
    "equip": [
     "seeker",
     "motor",
+    "booster",
+    "control",
+    "wing",
     "warhead",
     "fuze",
     "launcher",
@@ -229,6 +238,9 @@
    "equip": [
     "seeker",
     "motor",
+    "booster",
+    "control",
+    "wing",
     "warhead",
     "fuze",
     "launcher",
@@ -362,6 +374,9 @@
    "equip": [
     "seeker",
     "motor",
+    "booster",
+    "control",
+    "wing",
     "warhead",
     "launcher",
     "sight",
@@ -558,7 +573,7 @@
    ]
   },
   "gun": {
-   "zh": "艦砲與機砲",
+   "zh": "艦砲、戰車砲與機砲",
    "kind": "system",
    "icon": "gun",
    "group": "gun",
@@ -577,6 +592,30 @@
     },
     "aa": {
      "zh": "高射砲"
+    },
+    "tank": {
+     "zh": "戰車砲",
+     "omit": [
+      "elevation_deg",
+      "ready_rounds",
+      "crew",
+      "fire_control"
+     ],
+     "equip_omit": [
+      "fc"
+     ]
+    },
+    "vehicle": {
+     "zh": "車載機砲",
+     "omit": [
+      "elevation_deg",
+      "ready_rounds",
+      "crew",
+      "fire_control"
+     ],
+     "equip_omit": [
+      "fc"
+     ]
     }
    },
    "fields": [
@@ -953,6 +992,23 @@
     },
     "turboshaft": {
      "zh": "渦輪軸發動機"
+    },
+    "ramjet": {
+     "zh": "衝壓發動機",
+     "add": [
+      "thrust_kn",
+      "speed_mach"
+     ],
+     "omit": [
+      "power_shp"
+     ]
+    },
+    "propulsor": {
+     "zh": "船用推進器",
+     "omit": [
+      "efficiency",
+      "fuel"
+     ]
     }
    },
    "fields": [
@@ -1142,7 +1198,8 @@
     "ciws",
     "asw",
     "aircraft",
-    "engine"
+    "engine",
+    "propulsor"
    ]
   },
   "carrier": {
@@ -1225,7 +1282,8 @@
     "ciws",
     "asw",
     "aircraft",
-    "engine"
+    "engine",
+    "propulsor"
    ]
   },
   "sub": {
@@ -1319,7 +1377,8 @@
     "torpedo",
     "strike",
     "gun",
-    "engine"
+    "engine",
+    "propulsor"
    ]
   },
   "aircraft": {
@@ -3530,6 +3589,12 @@
    "icon": "engine",
    "hint": "主機、發動機、反應爐的型號與數量"
   },
+  "propulsor": {
+   "label": "推進器",
+   "group": "power",
+   "icon": "engine",
+   "hint": "螺旋槳、噴水推進、泵噴、吊艙推進器的種類與數量"
+  },
   "chassis": {
    "label": "底盤或牽引車",
    "group": "power",
@@ -3577,6 +3642,24 @@
    "group": "power",
    "icon": "engine",
    "hint": "火箭馬達、渦輪噴射、加力器的型號"
+  },
+  "booster": {
+   "label": "助推器",
+   "group": "power",
+   "icon": "engine",
+   "hint": "發射時先推一把、用完會丟掉的那一段；沒有就寫「沒有」"
+  },
+  "control": {
+   "label": "噴嘴與控制",
+   "group": "power",
+   "icon": "engine",
+   "hint": "靠什麼轉彎：向量噴嘴、燃氣舵、側推，或尾舵、前翼、彈翼"
+  },
+  "wing": {
+   "label": "彈翼",
+   "group": "air",
+   "icon": "jet",
+   "hint": "主翼、摺疊翼、長脊翼、尾翼的形式與數量"
   },
   "warhead": {
    "label": "彈頭",

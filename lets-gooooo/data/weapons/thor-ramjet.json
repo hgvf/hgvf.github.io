@@ -1,0 +1,119 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "thor-ramjet",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "ramjet",
+ "icon": "engine",
+ "name": {
+  "zh": "索爾衝壓發動機",
+  "en": "Bristol Thor"
+ },
+ "year": null,
+ "year_text": {
+  "text": "隨警犬式飛彈服役",
+  "src": "A"
+ },
+ "maker": "布里斯托航空發動機",
+ "countries": [
+  "GB"
+ ],
+ "summary": "警犬式防空飛彈的衝壓發動機，一枚彈掛兩具。改良型讓警犬二型跑到 2.7 馬赫。",
+ "specs": {
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Bristol Thor",
+    "英文維基百科：Bloodhound (missile)"
+   ]
+  },
+  "dimensions": {
+   "value": "長 103.9 吋（2.64 m）、直徑 15.75 吋（0.40 m）",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "海平面全推力時每磅推力每小時耗油 2.5 磅",
+   "src": "A"
+  },
+  "fuel": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Bristol Thor",
+    "英文維基百科：Bloodhound (missile)"
+   ]
+  },
+  "engine_type": {
+   "value": "衝壓發動機",
+   "src": "A"
+  },
+  "thrust_kn": {
+   "value": 23.5,
+   "text": "5,275 磅力（2 馬赫、海平面，BT.1）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 2.7,
+   "text": "警犬二型略高於 2.7 馬赫",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "推力",
+   "23.5",
+   "kN",
+   "A"
+  ],
+  [
+   "速度",
+   "2.7",
+   "Mach",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "警犬式先由四具助推火箭推到超音速，兩具衝壓發動機再接手。",
+   "src": "B"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Bristol Thor",
+    "英文維基百科：Bloodhound (missile)"
+   ]
+  },
+  "platform": [
+   {
+    "name": "警犬式防空飛彈",
+    "note": "一枚兩具",
+    "src": "B"
+   }
+  ]
+ },
+ "aliases": [
+  "thor-ramjet",
+  "bristol-thor"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Bristol Thor",
+   "url": "https://en.wikipedia.org/wiki/Bristol_Thor"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Bloodhound (missile)",
+   "url": "https://en.wikipedia.org/wiki/Bloodhound_(missile)"
+  }
+ }
+}

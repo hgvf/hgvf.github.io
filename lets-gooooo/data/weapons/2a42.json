@@ -1,0 +1,116 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "2a42",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "2A42 機砲",
+  "en": "Shipunov 2A42"
+ },
+ "year": 1980,
+ "maker": "KBP 設計，圖拉機械廠生產",
+ "countries": [
+  "RU"
+ ],
+ "summary": "BMP-2 的 30 公釐機砲，兩邊各供一種彈，快慢兩檔射速。Ka-50 與 Mi-28 直升機也掛它。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 80,
+   "src": "B"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "榴彈 4 km、曳光穿甲彈 2 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 800,
+   "text": "慢速 200–300、快速 550–800",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 960,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shipunov 2A42",
+    "俄文維基百科：30-мм пушка 2А42"
+   ]
+  },
+  "weight_t": {
+   "value": 0.115,
+   "src": "B"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "30",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "800",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "960",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "砲手可以選彈種與快慢兩檔射速。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×165 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shipunov 2A42",
+    "俄文維基百科：30-мм пушка 2А42"
+   ]
+  }
+ },
+ "aliases": [
+  "2a42"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Shipunov 2A42",
+   "url": "https://en.wikipedia.org/wiki/Shipunov_2A42"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：30-мм пушка 2А42",
+   "url": "https://ru.wikipedia.org/wiki/30-мм_пушка_2А42"
+  }
+ }
+}

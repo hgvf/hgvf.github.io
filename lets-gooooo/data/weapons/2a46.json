@@ -1,0 +1,147 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "2a46",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "2A46 滑膛砲",
+  "en": "2A46（D-81TM）"
+ },
+ "year": 1970,
+ "maker": "第九砲兵工廠、莫托維利哈",
+ "countries": [
+  "RU",
+  "UA",
+  "CN",
+  "IN",
+  "PL",
+  "IR"
+ ],
+ "summary": "T-64 到 T-90 都用的 125 公釐砲，配自動裝填，彈頭與發射藥分開。中國的 ZPT-98 與烏克蘭的 KBA-3 也從它來。",
+ "specs": {
+  "caliber_mm": {
+   "value": 125,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 48,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 3,
+   "text": "穿甲彈與高爆反戰車彈 3 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "英文維基百科：2A46 125 mm gun",
+    "俄文維基百科：2А46"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": 1800,
+   "text": "穿甲彈 1,715–1,800",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：2A46 125 mm gun",
+    "俄文維基百科：2А46"
+   ]
+  },
+  "weight_t": {
+   "value": 2.675,
+   "text": "2A46 2.675；2A46M 2.4",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "125",
+   "mm",
+   "A"
+  ],
+  [
+   "初速",
+   "1,800",
+   "m/s",
+   "A"
+  ],
+  [
+   "倍徑",
+   "48",
+   "倍",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "2A46-2",
+   "year": 1973,
+   "note": "裝在 T-64B 與 T-80",
+   "src": "A"
+  },
+  {
+   "name": "2A46-1",
+   "year": 1976,
+   "note": "裝在 T-72A",
+   "src": "A"
+  }
+ ],
+ "facts": [],
+ "usage": [
+  {
+   "text": "配自動裝填機，先送彈頭再送發射藥。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "125 mm 分裝式穿甲彈",
+    "src": "A"
+   },
+   {
+    "name": "高爆反戰車彈",
+    "src": "A"
+   },
+   {
+    "name": "高爆榴彈",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "2A46M 系列",
+    "note": "砲身壽命較長",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "2a46",
+  "d-81tm",
+  "2a46m"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：2A46 125 mm gun",
+   "url": "https://en.wikipedia.org/wiki/2A46_125_mm_gun"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：2А46",
+   "url": "https://ru.wikipedia.org/wiki/2А46"
+  }
+ }
+}

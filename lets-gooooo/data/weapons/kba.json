@@ -1,0 +1,121 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kba",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "KBA 機砲",
+  "en": "Oerlikon KBA"
+ },
+ "year": 1973,
+ "maker": "厄利空（今萊茵金屬義大利）",
+ "countries": [
+  "CH",
+  "IT"
+ ],
+ "summary": "25 公釐機砲裡射速數一數二快的，每分鐘 600 發，也能調慢或單發。義大利的標槍與箭式戰鬥車用它，許多義大利軍艦也裝。",
+ "specs": {
+  "caliber_mm": {
+   "value": 25,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 87,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 5.85,
+   "text": "最大 5.85 km、有效 2.7 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 600,
+   "text": "100–600 可調",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1400,
+   "text": "1,100–1,400",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Oerlikon KBA",
+    "德文維基百科：KBA (Kanone)"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Oerlikon KBA",
+    "德文維基百科：KBA (Kanone)"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "25",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "600",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,400",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "兩邊各供一種彈，砲手按鈕切換。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "25×137 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Oerlikon KBA",
+    "德文維基百科：KBA (Kanone)"
+   ]
+  }
+ },
+ "aliases": [
+  "kba"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Oerlikon KBA",
+   "url": "https://en.wikipedia.org/wiki/Oerlikon_KBA"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：KBA (Kanone)",
+   "url": "https://de.wikipedia.org/wiki/KBA_(Kanone)"
+  }
+ }
+}

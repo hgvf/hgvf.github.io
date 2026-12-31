@@ -185,6 +185,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
 - `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.booster` 助推器：發射時先推一把、用完會丟掉的那一段；沒有就寫「沒有」
+- `equip.control` 噴嘴與控制：靠什麼轉彎：向量噴嘴、燃氣舵、側推，或尾舵、前翼、彈翼
+- `equip.wing` 彈翼：主翼、摺疊翼、長脊翼、尾翼的形式與數量
 - `equip.warhead` 彈頭：彈頭型號、重量、類型
 - `equip.fuze` 引信：近發、觸發、延遲
 - `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
@@ -215,6 +218,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
 - `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.booster` 助推器：發射時先推一把、用完會丟掉的那一段；沒有就寫「沒有」
+- `equip.control` 噴嘴與控制：靠什麼轉彎：向量噴嘴、燃氣舵、側推，或尾舵、前翼、彈翼
+- `equip.wing` 彈翼：主翼、摺疊翼、長脊翼、尾翼的形式與數量
 - `equip.warhead` 彈頭：彈頭型號、重量、類型
 - `equip.fuze` 引信：近發、觸發、延遲
 - `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
@@ -286,6 +292,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
 - `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.booster` 助推器：發射時先推一把、用完會丟掉的那一段；沒有就寫「沒有」
+- `equip.control` 噴嘴與控制：靠什麼轉彎：向量噴嘴、燃氣舵、側推，或尾舵、前翼、彈翼
+- `equip.wing` 彈翼：主翼、摺疊翼、長脊翼、尾翼的形式與數量
 - `equip.warhead` 彈頭：彈頭型號、重量、類型
 - `equip.fuze` 引信：近發、觸發、延遲
 - `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
@@ -315,6 +324,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
 - `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.booster` 助推器：發射時先推一把、用完會丟掉的那一段；沒有就寫「沒有」
+- `equip.control` 噴嘴與控制：靠什麼轉彎：向量噴嘴、燃氣舵、側推，或尾舵、前翼、彈翼
+- `equip.wing` 彈翼：主翼、摺疊翼、長脊翼、尾翼的形式與數量
 - `equip.warhead` 彈頭：彈頭型號、重量、類型
 - `equip.fuze` 引信：近發、觸發、延遲
 - `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
@@ -401,6 +413,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 - `equip.seeker` 導引與尋標器：尋標器或導引裝置的型號、體制
 - `equip.motor` 發動機：火箭馬達、渦輪噴射、加力器的型號
+- `equip.booster` 助推器：發射時先推一把、用完會丟掉的那一段；沒有就寫「沒有」
+- `equip.control` 噴嘴與控制：靠什麼轉彎：向量噴嘴、燃氣舵、側推，或尾舵、前翼、彈翼
+- `equip.wing` 彈翼：主翼、摺疊翼、長脊翼、尾翼的形式與數量
 - `equip.warhead` 彈頭：彈頭型號、重量、類型
 - `equip.launcher` 發射系統：垂直發射、旋臂、發射箱、發射架、掛架
 - `equip.sight` 瞄具與附件：瞄準鏡、腳架、附件
@@ -528,9 +543,9 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 還要附 `units` 部隊編制。
 
-### `gun` 艦砲與機砲（kind: `system`）
+### `gun` 艦砲、戰車砲與機砲（kind: `system`）
 
-`role` 選一個：`naval-large` 大口徑艦砲（100 mm 以上）、`naval-medium` 中口徑艦砲（57–76 mm）、`naval-small` 小口徑艦砲、`aircraft` 機砲、`aa` 高射砲
+`role` 選一個：`naval-large` 大口徑艦砲（100 mm 以上）、`naval-medium` 中口徑艦砲（57–76 mm）、`naval-small` 小口徑艦砲、`aircraft` 機砲、`aa` 高射砲、`tank` 戰車砲、`vehicle` 車載機砲
 
 - `caliber_mm` 口徑：數字，mm
 - `barrel_calibers` 倍徑：數字，倍
@@ -550,6 +565,8 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.fc` 搭配的射控：導引或射控雷達、指揮儀、戰鬥系統
 - `equip.mount` 砲塔與改型：砲塔、砲架、授權型的型號
 - `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
+不用填的：`tank` 免 搭配的射控、仰角、待發彈藥、乘員、射控；`vehicle` 免 搭配的射控、仰角、待發彈藥、乘員、射控。
 
 ### `artillery` 陸上火砲（kind: `platform`）
 
@@ -735,7 +752,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `engine` 動力系統（kind: `system`）
 
-`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機
+`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機、`ramjet` 衝壓發動機（要多填，見下）、`propulsor` 船用推進器
 
 - `power_shp` 軸馬力：數字，shp
 - `weight_t` 重量：數字，t
@@ -750,7 +767,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
 - `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
-不用填的：`nuclear` 免 熱效率；`jet` 免 軸馬力。
+不用填的：`nuclear` 免 熱效率；`jet` 免 軸馬力；`ramjet` 免 軸馬力；`propulsor` 免 熱效率、燃料。
 
 `nuclear` 核反應爐另外要填：
 
@@ -762,6 +779,11 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `afterburner` 後燃器：文字。有無；開後燃與不開的推力
 - `bypass` 旁通比：文字
 - `twr` 推重比：數字。註明重量條件
+
+`ramjet` 衝壓發動機另外要填：
+
+- `thrust_kn` 推力：數字，kN。最大（開後燃）；軍用推力寫進 text
+- `speed_mach` 速度：數字，Mach
 
 ### `ship` 水面艦（kind: `platform`）
 
@@ -809,6 +831,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.asw` 反潛武器與發射管：魚雷、反潛火箭、深水炸彈與發射管
 - `equip.aircraft` 艦載機：常態或最多搭載的機型與數量
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.propulsor` 推進器：螺旋槳、噴水推進、泵噴、吊艙推進器的種類與數量
 
 不用填的：`corvette` 免 戰鬥系統；`fast-attack` 免 戰鬥系統、艦載機；`amphibious` 免 戰鬥系統、反潛武器與發射管；`mine` 免 戰鬥系統、艦載機、反艦與對地飛彈；`minelayer` 免 戰鬥系統、戰鬥系統；`replenishment` 免 戰鬥系統、反艦與對地飛彈、反潛武器與發射管、聲納、戰鬥系統、聲納、VLS、系統整合；`rescue` 免 戰鬥系統、反艦與對地飛彈、防空飛彈、反潛武器與發射管、發射系統、戰鬥系統、發射系統、VLS、系統整合；`intelligence` 免 戰鬥系統、反艦與對地飛彈、反潛武器與發射管、發射系統、戰鬥系統、發射系統、VLS、系統整合；`coastguard` 免 戰鬥系統、戰鬥系統、VLS、系統整合。
 
@@ -864,6 +887,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.asw` 反潛武器與發射管：魚雷、反潛火箭、深水炸彈與發射管
 - `equip.aircraft` 艦載機：常態或最多搭載的機型與數量
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.propulsor` 推進器：螺旋槳、噴水推進、泵噴、吊艙推進器的種類與數量
 
 艦級還要附 `ships` 逐艦名冊。
 
@@ -910,6 +934,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.strike` 反艦與對地飛彈：反艦、巡弋、彈道、空對地、反輻射飛彈
 - `equip.gun` 主砲與機砲：主砲、副砲、機砲
 - `equip.engine` 動力：主機、發動機、反應爐的型號與數量
+- `equip.propulsor` 推進器：螺旋槳、噴水推進、泵噴、吊艙推進器的種類與數量
 
 `ssbn` 彈道飛彈潛艦另外要填：
 

@@ -1,0 +1,129 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rd-500",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "jet",
+ "icon": "engine",
+ "name": {
+  "zh": "RD-500 渦輪噴射發動機",
+  "en": "Klimov RD-500"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1948 年 9 月通過國家驗收",
+  "src": "A"
+ },
+ "maker": "克里莫夫設計局",
+ "countries": [
+  "RU"
+ ],
+ "summary": "蘇聯仿製的勞斯萊斯德文特 V，推力一樣、只重 13.7 公斤。Yak-23 戰鬥機用它，短壽命的 RD-500K 則裝在彗星飛彈上。",
+ "specs": {
+  "weight_t": {
+   "value": 0.5807,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 2.11 m、直徑 1.09 m",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "每公斤推力每小時耗油 1.4 kg",
+   "src": "A"
+  },
+  "fuel": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Klimov RD-500",
+    "俄文維基百科：РД-500"
+   ]
+  },
+  "engine_type": {
+   "value": "單級離心式渦輪噴射，9 個燃燒筒",
+   "src": "A"
+  },
+  "thrust_kn": {
+   "value": 15.9,
+   "src": "A"
+  },
+  "afterburner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Klimov RD-500",
+    "俄文維基百科：РД-500"
+   ]
+  },
+  "bypass": {
+   "na": "渦輪噴射沒有外旁通"
+  },
+  "twr": {
+   "value": 2.73,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "推力",
+   "15.9",
+   "kN",
+   "A"
+  ],
+  [
+   "重量",
+   "0.5807",
+   "公噸",
+   "A"
+  ],
+  [
+   "推重比",
+   "2.73",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "Yak-23 戰鬥機的動力。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Klimov RD-500",
+    "俄文維基百科：РД-500"
+   ]
+  },
+  "platform": [
+   {
+    "name": "Yak-23 戰鬥機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "rd-500",
+  "rd-500k"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Klimov RD-500",
+   "url": "https://en.wikipedia.org/wiki/Klimov_RD-500"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：РД-500",
+   "url": "https://ru.wikipedia.org/wiki/РД-500"
+  }
+ }
+}

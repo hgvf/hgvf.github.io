@@ -1,0 +1,132 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk44-gun",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "Mk44 大毒蛇二型機砲",
+  "en": "Mk44 Bushmaster II"
+ },
+ "year": 1994,
+ "maker": "諾斯洛普格魯曼",
+ "countries": [
+  "US",
+  "NO",
+  "TW",
+  "FI",
+  "SG",
+  "PL",
+  "CH"
+ ],
+ "summary": "M242 放大到 30 公釐，七成零件共用。史崔克、CV90 與我國雲豹都裝，換幾個零件就能改打 40 公釐。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mk44 Bushmaster II",
+    "德文維基百科：Bushmaster II"
+   ]
+  },
+  "range_gun": {
+   "value": 5.1,
+   "text": "陸用 3 km、艦用 5.1 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 200,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1080,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mk44 Bushmaster II",
+    "德文維基百科：Bushmaster II"
+   ]
+  },
+  "weight_t": {
+   "value": 0.156,
+   "text": "344 磅",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "30",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "200",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,080",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在步兵戰車與艦艇，零件與 M242 大半共用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×173 mm 彈藥",
+    "src": "A"
+   },
+   {
+    "name": "40×180 mm 彈藥",
+    "note": "換砲管後",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "XM813",
+    "note": "史崔克與布萊德雷用",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "mk44-gun",
+  "bushmaster-ii",
+  "xm813"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Mk44 Bushmaster II",
+   "url": "https://en.wikipedia.org/wiki/Mk44_Bushmaster_II"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Bushmaster II",
+   "url": "https://de.wikipedia.org/wiki/Bushmaster_II"
+  }
+ }
+}

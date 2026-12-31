@@ -1,0 +1,128 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "cn120-26",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "CN120-26 滑膛砲",
+  "en": "CN120-26（Modèle F1）"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1980 年代設計",
+  "src": "B"
+ },
+ "maker": "GIAT（今 KNDS 法國）",
+ "countries": [
+  "FR",
+  "AE"
+ ],
+ "summary": "勒克萊爾的主砲，52 倍徑，22 發自動裝填，一分鐘可以打 12 發。彈藥跟北約 120 公釐通用。",
+ "specs": {
+  "caliber_mm": {
+   "value": 120,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 52,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "穿甲彈 4 km、高爆反戰車彈 3 km",
+   "src": "B"
+  },
+  "rate_of_fire": {
+   "value": 12,
+   "text": "最高 12",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1790,
+   "text": "穿甲彈",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：CN120-26",
+    "法文維基百科：GIAT CN120-26"
+   ]
+  },
+  "weight_t": {
+   "value": 2.74,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "120",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "12",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,790",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [
+  [
+   "產量",
+   "超過 800 門",
+   "A"
+  ]
+ ],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "勒克萊爾砲塔尾艙的 22 發自動裝填機供彈。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "120×570 mm 穿甲彈與高爆反戰車彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：CN120-26",
+    "法文維基百科：GIAT CN120-26"
+   ]
+  }
+ },
+ "aliases": [
+  "cn120-26"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：CN120-26",
+   "url": "https://en.wikipedia.org/wiki/CN120-26"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：GIAT CN120-26",
+   "url": "https://fr.wikipedia.org/wiki/GIAT_CN120-26"
+  }
+ }
+}

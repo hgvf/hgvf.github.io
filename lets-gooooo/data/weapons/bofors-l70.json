@@ -1,0 +1,130 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bofors-l70",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "波佛斯 40 公釐 L/70 機砲",
+  "en": "Bofors 40 mm L/70"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1940 年代後期研製",
+  "src": "A"
+ },
+ "maker": "波佛斯（今 BAE 系統波佛斯）",
+ "countries": [
+  "SE",
+  "IT",
+  "IN",
+  "IR"
+ ],
+ "summary": "二戰名砲 L/60 的後繼，砲管更長、射速快一倍以上。本來專打飛機，後來也能打穿甲彈與可設定引信的彈藥，CV90 就拿它當主砲。",
+ "specs": {
+  "caliber_mm": {
+   "value": 40,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 70,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Bofors 40 mm Automatic Gun L/70",
+    "法文維基百科：Bofors 40 mm L/70"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 330,
+   "text": "240–330",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1000,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 0.96,
+   "text": "全彈",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 2.4,
+   "text": "砲 2.4、含砲架 4.8",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "40",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "330",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,000",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [
+  [
+   "產量",
+   "超過 5,000 門",
+   "A"
+  ]
+ ],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "防空陣地、軍艦與步兵戰車都能裝。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "40×365 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Bofors 40 mm Automatic Gun L/70",
+    "法文維基百科：Bofors 40 mm L/70"
+   ]
+  }
+ },
+ "aliases": [
+  "bofors-l70"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Bofors 40 mm Automatic Gun L/70",
+   "url": "https://en.wikipedia.org/wiki/Bofors_40_mm_Automatic_Gun_L/70"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Bofors 40 mm L/70",
+   "url": "https://fr.wikipedia.org/wiki/Bofors_40_mm_L/70"
+  }
+ }
+}

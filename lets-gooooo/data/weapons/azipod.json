@@ -1,0 +1,100 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "azipod",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "propulsor",
+ "icon": "engine",
+ "name": {
+  "zh": "Azipod 吊艙推進器",
+  "en": "ABB Azipod"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1989 年開始做原型，隔年裝船",
+  "src": "A"
+ },
+ "maker": "ABB（原史特龍堡與瓦錫蘭船廠）",
+ "countries": [
+  "FI",
+  "NO"
+ ],
+ "summary": "把電動馬達塞進船底的吊艙，螺旋槳直接裝在上面，整個吊艙可以轉。船轉彎更靈活，也能倒著破冰，破冰船與油輪很早就用。",
+ "specs": {
+  "power_shp": {
+   "value": 15288,
+   "text": "單具 1.5 MW（原型）到 11.4 MW",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Azipod",
+    "法文維基百科：Azipod"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Azipod",
+    "法文維基百科：Azipod"
+   ]
+  },
+  "engine_type": {
+   "value": "電動吊艙推進器，定距槳，可水平旋轉",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "輸入功率",
+   "單具 1.5 MW（原型）到 11.4 MW",
+   "馬力",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [
+  [
+   "省油",
+   "剛推出時比傳統推進省油，後來傳統設計追上，差距縮到 6–8%",
+   "A"
+  ]
+ ],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "整個吊艙可以轉方向，船因此更靈活。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "推進器本身沒有實戰紀錄，請看搭載的艦艇。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Azipod",
+    "法文維基百科：Azipod"
+   ]
+  }
+ },
+ "aliases": [
+  "azipod",
+  "podded-propulsion"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Azipod",
+   "url": "https://en.wikipedia.org/wiki/Azipod"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Azipod",
+   "url": "https://fr.wikipedia.org/wiki/Azipod"
+  }
+ }
+}

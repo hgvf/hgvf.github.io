@@ -1,0 +1,123 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "d-10",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "D-10 線膛砲",
+  "en": "D-10"
+ },
+ "year": 1944,
+ "maker": "彼得羅夫設計局",
+ "countries": [
+  "RU"
+ ],
+ "summary": "二戰末先裝在 SU-100 驅逐戰車，戰後成為 T-54 與 T-55 的主砲，很多國家到現在還在打。",
+ "specs": {
+  "caliber_mm": {
+   "value": 100,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 53.5,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 16,
+   "text": "最大 14.6–16 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 6,
+   "text": "平均 4，最高 5–6",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 895,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：D-10 tank gun",
+    "俄文維基百科：100-мм танковая пушка Д-10"
+   ]
+  },
+  "weight_t": {
+   "value": 1.438,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "100",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "6",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "895",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在 SU-100 與 T-54／55，由裝填手手動裝填。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "100×695 mm 定裝彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：D-10 tank gun",
+    "俄文維基百科：100-мм танковая пушка Д-10"
+   ]
+  },
+  "platform": [
+   {
+    "name": "SU-100 驅逐戰車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "d-10",
+  "d-10t"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：D-10 tank gun",
+   "url": "https://en.wikipedia.org/wiki/D-10_tank_gun"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：100-мм танковая пушка Д-10",
+   "url": "https://ru.wikipedia.org/wiki/100-мм_танковая_пушка_Д-10"
+  }
+ }
+}
