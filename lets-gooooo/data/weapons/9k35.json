@@ -1,0 +1,254 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "9k35",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "missile",
+ "name": {
+  "zh": "9K35 箭-10 防空車",
+  "en": "9K35 Strela-10"
+ },
+ "year": 1976,
+ "maker": "薩拉托夫、傑格佳廖夫工廠",
+ "countries": [
+  "SU",
+  "RU",
+  "UA",
+  "IN",
+  "SY",
+  "SK"
+ ],
+ "summary": "MT-LB 頂上四個飛彈箱，跟著戰車團跑。飛彈認熱源也認影子，不用雷達照射，被打的人不容易察覺。",
+ "specs": {
+  "compat_missiles": {
+   "value": "9M37、9M333，也能用箭-1 的飛彈",
+   "src": "A"
+  },
+  "range": {
+   "value": 5,
+   "text": "5 km",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "ceiling_m": {
+   "value": 3500,
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "MT-LB 改裝",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "radar": {
+   "value": "9S86 測距雷達",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "mobility": {
+   "value": "履帶自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "5",
+   "",
+   "A"
+  ],
+  [
+   "射高",
+   "3,500",
+   "m",
+   "A"
+  ],
+  [
+   "待發飛彈",
+   "4",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "改型叫箭-10M4，加上夜視能力。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "result": "伊拉克使用",
+   "src": "A"
+  },
+  {
+   "date": "2014 起",
+   "conflict": "俄烏戰爭",
+   "result": "雙方使用",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "9M333 飛彈",
+    "src": "A"
+   },
+   {
+    "name": "9M37 飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四聯裝發射箱",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "9S80 目標搜索雷達",
+    "note": "連級，另一輛車",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "9S86 測距雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  },
+  "gun": [
+   {
+    "name": "PKT 7.62 mm 機槍",
+    "note": "部分車",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "9S482 指揮站",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "id": "mt-lb",
+    "src": "A"
+   }
+  ],
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：9K35 Strela-10",
+    "德文維基百科：9K35 Strela-10"
+   ]
+  }
+ },
+ "aliases": [
+  "9k35",
+  "sa-13"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：9K35 Strela-10",
+   "url": "https://en.wikipedia.org/wiki/9K35_Strela-10"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：9K35 Strela-10",
+   "url": "https://de.wikipedia.org/wiki/9K35_Strela-10"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

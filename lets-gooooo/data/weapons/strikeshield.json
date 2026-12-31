@@ -1,0 +1,116 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "strikeshield",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "hard",
+ "icon": "tank",
+ "name": {
+  "zh": "StrikeShield 主動防禦系統（AMAP-ADS）",
+  "en": "ADS / StrikeShield"
+ },
+ "year": 2011,
+ "maker": "萊茵金屬",
+ "countries": [
+  "DE",
+  "HU",
+  "SE",
+  "SG"
+ ],
+ "summary": "把感測器和攔截器一格一格分散貼在車身四周，哪邊有東西來就哪邊反應，動作極快。新版直接做進間隙裝甲裡。",
+ "specs": {
+  "mode": {
+   "value": "車身周圍的感測與反制模組，最靠近撞擊點的那一格啟動",
+   "src": "A"
+  },
+  "role": {
+   "value": "在貼近車身處摧毀火箭彈與反戰車飛彈",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 500,
+   "text": "輕車 140，重車 500",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AMAP-ADS",
+    "俄文維基百科：AMAP ADS"
+   ]
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AMAP-ADS",
+    "俄文維基百科：AMAP ADS"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AMAP-ADS",
+    "俄文維基百科：AMAP ADS"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AMAP-ADS",
+    "俄文維基百科：AMAP ADS"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "500",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "瑞典叫它 AAC，法國叫 Shark。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "amap",
+    "note": "同一個防護家族",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "lynx-ifv",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "strikeshield",
+  "amap-ads"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：AMAP-ADS",
+   "url": "https://en.wikipedia.org/wiki/AMAP-ADS"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：AMAP ADS",
+   "url": "https://ru.wikipedia.org/wiki/AMAP_ADS"
+  }
+ }
+}

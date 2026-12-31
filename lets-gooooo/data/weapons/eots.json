@@ -1,0 +1,130 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "eots",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "irst",
+ "icon": "radar",
+ "name": {
+  "zh": "EOTS 光電瞄準系統",
+  "en": "AN/AAQ-40 EOTS"
+ },
+ "year": 2015,
+ "maker": "洛克希德馬丁",
+ "countries": [
+  "US",
+  "GB",
+  "JP",
+  "IL",
+  "IT"
+ ],
+ "summary": "F-35 下巴那塊多面的藍寶石玻璃。等於把狙擊手莢艙做進機身裡，不用外掛，也不破壞匿蹤。",
+ "specs": {
+  "mode": {
+   "value": "前視紅外線、紅外線搜索追蹤、雷射指示與測距",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP",
+    "英文維基百科：Lockheed Martin F-35 Lightning II"
+   ]
+  },
+  "role": {
+   "value": "對空對地目標的搜索、追蹤與標定",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP",
+    "英文維基百科：Lockheed Martin F-35 Lightning II"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP",
+    "英文維基百科：Lockheed Martin F-35 Lightning II"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP",
+    "英文維基百科：Lockheed Martin F-35 Lightning II"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP",
+    "英文維基百科：Lockheed Martin F-35 Lightning II"
+   ]
+  }
+ },
+ "kpi": [],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "固定在機頭下方，前視與下視都看得到。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "das",
+    "src": "A"
+   },
+   {
+    "id": "apg-81",
+    "src": "A"
+   },
+   {
+    "id": "sniper",
+    "note": "同源",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-35",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "eots",
+  "aaq-40"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sniper Advanced Targeting Pod",
+   "url": "https://en.wikipedia.org/wiki/Sniper_Advanced_Targeting_Pod"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Sniper ATP",
+   "url": "https://de.wikipedia.org/wiki/Sniper_ATP"
+  },
+  "C": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Lockheed Martin F-35 Lightning II",
+   "url": "https://en.wikipedia.org/wiki/Lockheed_Martin_F-35_Lightning_II"
+  }
+ }
+}

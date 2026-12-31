@@ -1,0 +1,118 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pave-spike",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "pod",
+ "icon": "radar",
+ "name": {
+  "zh": "鋪路釘瞄準莢艙",
+  "en": "AN/AVQ-23 Pave Spike"
+ },
+ "year": 1976,
+ "maker": "西屋",
+ "countries": [
+  "US",
+  "GB",
+  "TR"
+ ],
+ "summary": "F-4 用的白天瞄準莢艙，細得可以塞進機腹掛麻雀飛彈的凹槽，不拖慢飛機。",
+ "specs": {
+  "mode": {
+   "value": "電視攝影機跟雷射對準同一點",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pave Spike",
+    "日文維基百科：AN/ASQ-153"
+   ]
+  },
+  "role": {
+   "value": "白天替雷射導引炸彈照目標",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pave Spike",
+    "日文維基百科：AN/ASQ-153"
+   ]
+  },
+  "weight_kg": {
+   "value": 209,
+   "text": "420 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 144 吋（3.66 m）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pave Spike",
+    "日文維基百科：AN/ASQ-153"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "209",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "波灣戰爭時英國掠奪者還帶著它替龍捲風照目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Pave Spike",
+    "日文維基百科：AN/ASQ-153"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-4c",
+    "note": "F-4D/E",
+    "src": "A"
+   },
+   {
+    "id": "buccaneer",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "pave-spike",
+  "avq-23",
+  "asq-153"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Pave Spike",
+   "url": "https://en.wikipedia.org/wiki/Pave_Spike"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AN/ASQ-153",
+   "url": "https://ja.wikipedia.org/wiki/AN/ASQ-153"
+  }
+ }
+}

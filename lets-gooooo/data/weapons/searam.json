@@ -1,0 +1,154 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "searam",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "missile",
+ "icon": "ciws",
+ "name": {
+  "zh": "SeaRAM 海公羊近迫系統",
+  "en": "SeaRAM"
+ },
+ "year": 2008,
+ "maker": "雷神",
+ "countries": [
+  "US",
+  "JP",
+  "SA",
+  "KR"
+ ],
+ "summary": "方陣的雷達與底座，把機砲換成十一枚 RAM 飛彈。射程比機砲遠，來襲飛彈還在好幾公里外就能攔。",
+ "specs": {
+  "caliber_mm": {
+   "na": "發射飛彈，沒有砲管"
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SeaRAM weapon system",
+    "德文維基百科：SeaRAM",
+    "英文維基百科：RIM-116 Rolling Airframe Missile"
+   ]
+  },
+  "rate_of_fire": {
+   "na": "發射飛彈，沒有射速"
+  },
+  "muzzle_velocity_ms": {
+   "na": "發射飛彈，沒有初速"
+  },
+  "ready_rounds": {
+   "value": 11,
+   "text": "枚 RAM 飛彈@B",
+   "src": "C"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SeaRAM weapon system",
+    "德文維基百科：SeaRAM",
+    "英文維基百科：RIM-116 Rolling Airframe Missile"
+   ]
+  },
+  "guidance": {
+   "value": "方陣的雷達與光電找目標，飛彈自己用被動雷達與紅外線追",
+   "src": "B"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SeaRAM weapon system",
+    "德文維基百科：SeaRAM",
+    "英文維基百科：RIM-116 Rolling Airframe Missile"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "待發彈藥",
+   "11",
+   "發",
+   "C"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "自成一套，不靠船上的戰鬥系統也能作戰。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "gun": [
+   {
+    "name": "none",
+    "src": "A"
+   },
+   {
+    "name": "src",
+    "src": "A"
+   }
+  ],
+  "radar": [
+   {
+    "name": "方陣系統的 Ku 波段雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SeaRAM weapon system",
+    "德文維基百科：SeaRAM",
+    "英文維基百科：RIM-116 Rolling Airframe Missile"
+   ]
+  },
+  "ammo": [
+   {
+    "id": "rim-116-ram",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "independence-class",
+    "src": "A"
+   },
+   {
+    "id": "burke",
+    "note": "駐西班牙的幾艘",
+    "src": "A"
+   },
+   {
+    "id": "izumo-class",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "searam",
+  "mk 15 mod 31"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：SeaRAM weapon system",
+   "url": "https://en.wikipedia.org/wiki/SeaRAM_weapon_system"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：SeaRAM",
+   "url": "https://de.wikipedia.org/wiki/SeaRAM"
+  },
+  "C": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：RIM-116 Rolling Airframe Missile",
+   "url": "https://en.wikipedia.org/wiki/RIM-116_Rolling_Airframe_Missile"
+  }
+ }
+}

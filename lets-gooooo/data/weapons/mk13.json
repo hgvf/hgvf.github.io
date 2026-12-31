@@ -1,0 +1,137 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk13",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "role": "rail",
+ "icon": "vls",
+ "name": {
+  "zh": "Mk 13 單臂飛彈發射架",
+  "en": "Mark 13 GMLS"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1960 年代",
+  "src": "A"
+ },
+ "maker": "FMC／聯合防務／BAE",
+ "countries": [
+  "US",
+  "AU",
+  "TW",
+  "ES",
+  "TR",
+  "EG",
+  "PL",
+  "BH",
+  "JP"
+ ],
+ "summary": "一根手臂從甲板下抓飛彈、轉頭、發射、再抓下一枚，外號「獨臂強盜」。派里級艦艏那支就是它。",
+ "specs": {
+  "cells": {
+   "value": 40,
+   "text": "外圈 24、內圈 16，其中一格放測試彈",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 13 missile launcher",
+    "法文維基百科：Lance-missiles Mk 13"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 13 missile launcher",
+    "法文維基百科：Lance-missiles Mk 13"
+   ]
+  },
+  "rate_of_fire_launch": {
+   "value": "標準飛彈每 8 秒一枚；魚叉每 22 秒一枚",
+   "src": "A"
+  },
+  "role": {
+   "value": "艦隊防空與反艦",
+   "src": "A"
+  },
+  "integration": {
+   "value": "接 Mk 74 飛彈射控或 Mk 92 射控系統",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "待發格數",
+   "40",
+   "格",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "美國海軍 2004 年前拆光了，成功級等外銷艦還在用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "munition": [
+   {
+    "id": "sm1",
+    "src": "A"
+   },
+   {
+    "id": "harpoon",
+    "src": "A"
+   },
+   {
+    "name": "RIM-24 韃靼飛彈",
+    "src": "A"
+   }
+  ],
+  "fc": [
+   {
+    "id": "mk92-fcs",
+    "src": "A"
+   },
+   {
+    "name": "Mk 74 飛彈射控系統",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "perry",
+    "src": "A"
+   },
+   {
+    "id": "cheng-kung-class",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "mk13",
+  "mk 13 gmls",
+  "one-armed bandit"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Mark 13 missile launcher",
+   "url": "https://en.wikipedia.org/wiki/Mark_13_missile_launcher"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lance-missiles Mk 13",
+   "url": "https://fr.wikipedia.org/wiki/Lance-missiles_Mk_13"
+  }
+ }
+}

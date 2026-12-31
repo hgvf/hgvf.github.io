@@ -1,0 +1,112 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "gjb-5860",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "role": "vls",
+ "icon": "vls",
+ "name": {
+  "zh": "共架垂直發射系統（GJB 5860-2006）",
+  "en": "GJB 5860-2006 VLS"
+ },
+ "year": null,
+ "year_text": {
+  "text": "出處沒寫年份；先裝在 052D 型",
+  "src": "B"
+ },
+ "maker": "中國船舶系統",
+ "countries": [
+  "CN"
+ ],
+ "summary": "中國的通用垂發標準：方形、每格 85 公分寬，分三種深度，冷發射、熱發射都行，短格可以塞四枚小飛彈。",
+ "specs": {
+  "cells": {
+   "na": "標準規定的是單格尺寸，格數由各艦決定"
+  },
+  "dimensions": {
+   "value": "每格 850 mm 見方，深 9 m、7 m 或 3.3 m",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：GJB 5860-2006",
+    "日文維基百科：GJB 5860-2006型"
+   ]
+  },
+  "rate_of_fire_launch": {
+   "value": null,
+   "searched": [
+    "英文維基百科：GJB 5860-2006",
+    "日文維基百科：GJB 5860-2006型"
+   ]
+  },
+  "role": {
+   "value": "防空、反艦、對地與反潛共用",
+   "src": "A"
+  },
+  "integration": {
+   "value": "冷熱發射共用，熱發射採同心筒，每格自己排焰",
+   "src": "A"
+  }
+ },
+ "kpi": [],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "第一個用上的是 052D 型驅逐艦。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "munition": [
+   {
+    "id": "hhq-9",
+    "src": "A"
+   },
+   {
+    "id": "yj-18",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：GJB 5860-2006",
+    "日文維基百科：GJB 5860-2006型"
+   ]
+  },
+  "platform": [
+   {
+    "id": "type-052d",
+    "src": "A"
+   },
+   {
+    "id": "type-055",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "gjb-5860",
+  "中国通用垂发"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：GJB 5860-2006",
+   "url": "https://en.wikipedia.org/wiki/GJB_5860-2006"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：GJB 5860-2006型",
+   "url": "https://ja.wikipedia.org/wiki/GJB_5860-2006型"
+  }
+ }
+}

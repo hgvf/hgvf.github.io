@@ -1,0 +1,252 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m110-spg",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "artillery",
+ "role": "spg",
+ "icon": "tank",
+ "name": {
+  "zh": "M110 203 mm 自走榴彈砲",
+  "en": "M110 howitzer"
+ },
+ "year": 1963,
+ "maker": "通用汽車等",
+ "countries": [
+  "US",
+  "TW",
+  "JP",
+  "DE",
+  "GR",
+  "IL",
+  "IR",
+  "KR",
+  "NL",
+  "TR",
+  "GB"
+ ],
+ "summary": "美軍用過最大的自走榴彈砲，一顆砲彈九十幾公斤。冷戰時可以打核砲彈；台灣也有。",
+ "specs": {
+  "caliber_mm": {
+   "value": 203,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "base_range_km": {
+   "value": 25,
+   "text": "依型別 16.8 到 25",
+   "src": "A"
+  },
+  "ext_range": {
+   "value": "火箭增程彈 30 公里",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1.5,
+   "text": "急射兩分鐘 3 發；持續兩分鐘 1 發",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "elevation_deg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "loader": {
+   "value": "液壓推彈，也可人力推彈",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "mobility": {
+   "value": "自走履帶",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 28.3,
+   "text": "31.2 短噸",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10.8,
+   "src": "A"
+  },
+  "crew": {
+   "value": 13,
+   "text": "駕駛 1、砲手 2、裝填手 2，另有 8 人坐支援車",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "max_speed_kmh": {
+   "value": 54.7,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "power_hp": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "armor": {
+   "value": "13 mm",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "203",
+   "mm",
+   "A"
+  ],
+  [
+   "基本射程",
+   "25",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "28.3",
+   "t",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "波灣戰爭結束後，有的砲管拿去做成鑽地炸彈 GBU-28 的彈殼。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1965–1973",
+   "conflict": "越南戰爭",
+   "result": "美國陸軍與陸戰隊使用",
+   "src": "A"
+  },
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "result": "英美都帶去",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "ammo": [
+   {
+    "name": "203 mm 高爆彈",
+    "src": "A"
+   },
+   {
+    "name": "203 mm 火箭增程彈",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  },
+  "mg": {
+   "none": "沒有裝機槍",
+   "src": "A"
+  },
+  "chassis": [
+   {
+    "name": "跟 M107 共用的底盤",
+    "src": "A"
+   }
+  ],
+  "engine": [
+   {
+    "name": "底特律柴油機 8V71T",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M110 howitzer",
+    "德文維基百科：M110"
+   ]
+  }
+ },
+ "aliases": [
+  "m110-spg",
+  "m110a2"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：M110 howitzer",
+   "url": "https://en.wikipedia.org/wiki/M110_howitzer"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M110",
+   "url": "https://de.wikipedia.org/wiki/M110"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

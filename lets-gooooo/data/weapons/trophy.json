@@ -1,0 +1,121 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "trophy",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "hard",
+ "icon": "tank",
+ "name": {
+  "zh": "戰利品主動防禦系統",
+  "en": "Trophy"
+ },
+ "year": 2010,
+ "maker": "拉斐爾",
+ "countries": [
+  "IL",
+  "US",
+  "DE",
+  "GB"
+ ],
+ "summary": "砲塔四面貼平板雷達，發現火箭彈飛來，側面的轉動發射器就打出一片小彈丸把它打掉。2011 年在加薩邊境第一次實戰攔截成功。",
+ "specs": {
+  "mode": {
+   "value": "EL/M-2133 雷達追蹤，旋轉發射器射出成排的自鍛破片",
+   "src": "A"
+  },
+  "role": {
+   "value": "攔截火箭彈與反戰車飛彈，順便告訴車組敵人在哪",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 820,
+   "text": "重型；中型 480",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Trophy (countermeasure)",
+    "德文維基百科：Trophy (APS)"
+   ]
+  },
+  "coverage": {
+   "value": "雷達 360 度",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Trophy (countermeasure)",
+    "德文維基百科：Trophy (APS)"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Trophy (countermeasure)",
+    "德文維基百科：Trophy (APS)"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "820",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "也在 Stryker 與布萊德雷上測試過。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "name": "EL/M-2133 射控雷達",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "merkava",
+    "src": "A"
+   },
+   {
+    "id": "namer",
+    "src": "A"
+   },
+   {
+    "id": "m1a2-sepv3",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "trophy",
+  "windbreaker",
+  "me'il ruach"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Trophy (countermeasure)",
+   "url": "https://en.wikipedia.org/wiki/Trophy_(countermeasure)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Trophy (APS)",
+   "url": "https://de.wikipedia.org/wiki/Trophy_(APS)"
+  }
+ }
+}

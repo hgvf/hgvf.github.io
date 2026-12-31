@@ -715,6 +715,59 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 - `equip.missile` 使用飛彈：整套系統使用的飛彈，新舊型都列
 - `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
 
+### `optic` 光電與瞄準系統（kind: `system`）
+
+`role` 選一個：`pod` 瞄準莢艙、`irst` 機上光電與紅外線搜索、`turret` 直升機觀瞄系統、`helmet` 頭盔瞄準具、`recon` 偵察莢艙、`mad` 磁異探測器
+
+- `mode` 工作方式：文字
+- `band` 頻段：文字
+- `role` 用途：文字
+- `detect_range_km` 偵測距離：數字，km。註明目標種類與高度
+- `weight_kg` 全重：數字，kg
+- `dimensions` 尺寸：文字
+- `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+- `users` 搭載平台：文字（可由 `equip.platform` 帶入）
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
+### `protect` 裝甲與主動防護（kind: `system`）
+
+`role` 選一個：`hard` 硬殺式主動防禦（要多填，見下）、`soft` 軟殺式主動防禦（要多填，見下）、`era` 反應裝甲（要多填，見下）、`passive` 複合裝甲與附加裝甲（要多填，見下）
+
+- `mode` 工作方式：文字
+- `role` 用途：文字
+- `weight_kg` 全重：數字，kg
+- `unit_cost` 單價：文字。幣別＋年份＋來源口徑
+- `users` 搭載平台：文字（可由 `equip.platform` 帶入）
+
+搭載（每一格都要填，寫法見「搭載」一節）：
+
+- `equip.partner` 搭配系統：一起運作的雷達、戰鬥系統、飛彈或聲納
+- `equip.platform` 發射或搭載平台：由哪些艦艇、飛機、車輛、部隊使用；資料庫裡的平台會自動列入
+
+`hard` 硬殺式主動防禦另外要填：
+
+- `coverage` 涵蓋範圍：文字
+- `reaction_time_s` 反應時間：數字，秒
+- `ready_rounds` 待發彈藥：數字，發
+
+`soft` 軟殺式主動防禦另外要填：
+
+- `coverage` 涵蓋範圍：文字
+- `reaction_time_s` 反應時間：數字，秒
+- `ready_rounds` 待發彈藥：數字，發
+
+`era` 反應裝甲另外要填：
+
+- `dimensions` 尺寸：文字
+
+`passive` 複合裝甲與附加裝甲另外要填：
+
+- `dimensions` 尺寸：文字
+
 ### `launcher` 發射器（kind: `system`）
 
 `role` 選一個：`vls` 垂直發射系統、`canister` 固定式發射箱、`rail` 旋臂發射架
@@ -752,7 +805,7 @@ description: "Research one weapon, sensor or platform for the user's 武器資�
 
 ### `engine` 動力系統（kind: `system`）
 
-`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機、`ramjet` 衝壓發動機（要多填，見下）、`propulsor` 船用推進器
+`role` 選一個：`gas-turbine` 艦用燃氣渦輪、`diesel` 柴油機、`nuclear` 核反應爐（要多填，見下）、`jet` 噴射發動機（要多填，見下）、`turboprop` 渦輪螺旋槳發動機、`turboshaft` 渦輪軸發動機、`ramjet` 衝壓發動機（要多填，見下）、`piston` 航空活塞發動機、`propulsor` 船用推進器
 
 - `power_shp` 軸馬力：數字，shp
 - `weight_t` 重量：數字，t

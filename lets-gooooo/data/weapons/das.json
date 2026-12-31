@@ -1,0 +1,117 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "das",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "irst",
+ "icon": "radar",
+ "name": {
+  "zh": "DAS 分散式孔徑系統",
+  "en": "AN/AAQ-37 DAS"
+ },
+ "year": null,
+ "year_text": {
+  "text": "2011 年已在演習中展示",
+  "src": "B"
+ },
+ "maker": "諾斯洛普格魯曼；2023 年起雷神",
+ "countries": [
+  "US",
+  "GB",
+  "JP",
+  "IL",
+  "IT"
+ ],
+ "summary": "F-35 全身六顆紅外線攝影機，把四面八方拼成一整顆球。飛行員低頭能「看穿」機身地板。",
+ "specs": {
+  "mode": {
+   "value": "六具高解析度紅外線感測器，不用飛行員操作",
+   "src": "A"
+  },
+  "band": {
+   "value": "紅外線",
+   "src": "A"
+  },
+  "role": {
+   "value": "飛彈警告、全周影像與目標追蹤",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 1300,
+   "text": "超過 800 哩，追彈道飛彈",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAQ-37 Distributed Aperture System",
+    "法文維基百科：AN/AAQ-37"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAQ-37 Distributed Aperture System",
+    "法文維基百科：AN/AAQ-37"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAQ-37 Distributed Aperture System",
+    "法文維基百科：AN/AAQ-37"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "偵測距離",
+   "1,300",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "曾經同時追蹤好幾枚小型次軌道火箭。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "eots",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-35",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "das",
+  "aaq-37"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：AN/AAQ-37 Distributed Aperture System",
+   "url": "https://en.wikipedia.org/wiki/AN/AAQ-37_Distributed_Aperture_System"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：AN/AAQ-37",
+   "url": "https://fr.wikipedia.org/wiki/AN/AAQ-37"
+  }
+ }
+}

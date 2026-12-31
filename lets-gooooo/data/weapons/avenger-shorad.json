@@ -1,0 +1,254 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "avenger-shorad",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "missile",
+ "name": {
+  "zh": "復仇者防空系統",
+  "en": "AN/TWQ-1 Avenger"
+ },
+ "year": 1989,
+ "maker": "波音",
+ "countries": [
+  "US",
+  "TW",
+  "EG"
+ ],
+ "summary": "悍馬車頂裝一座旋轉砲塔，左右各四枚刺針飛彈，邊跑邊打。台灣跟埃及都買了，九一一一週年時還擺在五角大廈四周。",
+ "specs": {
+  "compat_missiles": {
+   "value": "FIM-92 刺針",
+   "src": "A"
+  },
+  "range": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "launcher_vehicle": {
+   "value": "悍馬車",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 8,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "mobility": {
+   "value": "輪式自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "基本型；加裝指揮終端為 3",
+   "src": "A"
+  },
+  "built_count": {
+   "value": 1100,
+   "text": "到 2002 年超過 1,100",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "待發飛彈",
+   "8",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "從構想到交車測試只花了十個月。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "result": "首次部署",
+   "src": "A"
+  },
+  {
+   "date": "1990 年代",
+   "conflict": "波士尼亞",
+   "result": "隨北約部隊部署",
+   "src": "A"
+  },
+  {
+   "date": "2001 起",
+   "conflict": "阿富汗與伊拉克",
+   "result": "隨美軍部署",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "id": "stinger",
+    "note": "×8",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "四聯裝刺針發射箱 ×2",
+    "src": "A"
+   }
+  ],
+  "radar_air": {
+   "none": "車上沒有雷達，靠外部情報提示",
+   "src": "A"
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "sensor": [
+   {
+    "name": "前視紅外線與雷射測距",
+    "src": "A"
+   }
+  ],
+  "gun": [
+   {
+    "name": "12.7 mm 機槍",
+    "src": "A"
+   }
+  ],
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  },
+  "chassis": [
+   {
+    "id": "humvee",
+    "src": "A"
+   }
+  ],
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/TWQ-1 Avenger",
+    "日文維基百科：アベンジャーシステム"
+   ]
+  }
+ },
+ "aliases": [
+  "avenger-shorad",
+  "twq-1",
+  "avenger"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：AN/TWQ-1 Avenger",
+   "url": "https://en.wikipedia.org/wiki/AN/TWQ-1_Avenger"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：アベンジャーシステム",
+   "url": "https://ja.wikipedia.org/wiki/アベンジャーシステム"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

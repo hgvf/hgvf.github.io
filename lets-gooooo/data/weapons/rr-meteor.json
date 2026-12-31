@@ -1,0 +1,114 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rr-meteor",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "diesel",
+ "icon": "engine",
+ "name": {
+  "zh": "流星戰車引擎",
+  "en": "Rolls-Royce Meteor"
+ },
+ "year": 1941,
+ "maker": "勞斯萊斯；後來由 Rover 生產",
+ "countries": [
+  "GB"
+ ],
+ "summary": "把噴火戰鬥機的梅林引擎拿掉增壓器、降低馬力，改成戰車引擎。克倫威爾、百夫長都靠它跑，一直生產到 1964 年。",
+ "specs": {
+  "power_shp": {
+   "value": 810,
+   "text": "550–810，依型號",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.835,
+   "text": "1,841 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rolls-Royce Meteor",
+    "德文維基百科：Rolls-Royce Meteor"
+   ]
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rolls-Royce Meteor",
+    "德文維基百科：Rolls-Royce Meteor"
+   ]
+  },
+  "fuel": {
+   "value": "汽油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "V12 水冷汽油引擎，排氣量 27 公升",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "810",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.835",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在英國巡航戰車與百夫長的車尾。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rolls-Royce Meteor",
+    "德文維基百科：Rolls-Royce Meteor"
+   ]
+  },
+  "platform": [
+   {
+    "id": "centurion",
+    "src": "A"
+   },
+   {
+    "name": "克倫威爾巡航戰車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "rr-meteor",
+  "rover meteor"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Rolls-Royce Meteor",
+   "url": "https://en.wikipedia.org/wiki/Rolls-Royce_Meteor"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Rolls-Royce Meteor",
+   "url": "https://de.wikipedia.org/wiki/Rolls-Royce_Meteor"
+  }
+ }
+}

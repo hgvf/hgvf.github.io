@@ -1,0 +1,107 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "astazou",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "turboshaft",
+ "icon": "engine",
+ "name": {
+  "zh": "Astazou 渦輪軸發動機",
+  "en": "Turbomeca Astazou"
+ },
+ "year": 1957,
+ "maker": "透博梅卡",
+ "countries": [
+  "FR",
+  "GB",
+  "AR"
+ ],
+ "summary": "法國的小型渦輪發動機，拿庇里牛斯山的山峰命名。瞪羚直升機用渦輪軸型，阿根廷的普卡拉攻擊機用渦槳型。",
+ "specs": {
+  "power_shp": {
+   "value": 1027,
+   "text": "渦槳型起飛；直升機型較小",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.206,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 2,000 mm（含螺旋槳）、直徑 546 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Turbomeca Astazou",
+    "法文維基百科：Turbomeca Astazou"
+   ]
+  },
+  "fuel": {
+   "value": "Jet A-1、JP-4、JP-5",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "單軸渦輪；兩級軸流加一級離心壓縮機",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "1,027",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.206",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "原始型只有 110 公斤、240 kW；到 1993 年造了 2,200 具。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Turbomeca Astazou",
+    "法文維基百科：Turbomeca Astazou"
+   ]
+  },
+  "platform": [
+   {
+    "id": "gazelle",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "astazou"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Turbomeca Astazou",
+   "url": "https://en.wikipedia.org/wiki/Turbomeca_Astazou"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Turbomeca Astazou",
+   "url": "https://fr.wikipedia.org/wiki/Turbomeca_Astazou"
+  }
+ }
+}

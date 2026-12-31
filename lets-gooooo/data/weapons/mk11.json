@@ -1,0 +1,128 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk11",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "role": "rail",
+ "icon": "vls",
+ "name": {
+  "zh": "Mk 11 雙臂飛彈發射架",
+  "en": "Mark 11 GMLS"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1960 年代初",
+  "src": "A"
+ },
+ "maker": "條目未載廠商",
+ "countries": [
+  "US",
+  "AU",
+  "DE"
+ ],
+ "summary": "亞當斯級驅逐艦早期型用的雙臂發射架。後來發現一根手臂就夠快，改成更輕的 Mk 13。",
+ "specs": {
+  "cells": {
+   "value": 42,
+   "text": "外圈 24、內圈 18",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 11 missile launcher",
+    "法文維基百科：Lance-missiles Mk 11"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 11 missile launcher",
+    "法文維基百科：Lance-missiles Mk 11"
+   ]
+  },
+  "rate_of_fire_launch": {
+   "value": "每 20 秒一輪韃靼飛彈齊射",
+   "src": "A"
+  },
+  "role": {
+   "value": "艦隊防空，後來加上反艦",
+   "src": "A"
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 11 missile launcher",
+    "法文維基百科：Lance-missiles Mk 11"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "待發格數",
+   "42",
+   "格",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "驅逐艦裝在艦艉，巡洋艦則在舯部左右各一座。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "munition": [
+   {
+    "id": "sm1",
+    "src": "A"
+   },
+   {
+    "id": "harpoon",
+    "note": "New Threat Upgrade 之後",
+    "src": "A"
+   },
+   {
+    "name": "RIM-24 韃靼飛彈",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 11 missile launcher",
+    "法文維基百科：Lance-missiles Mk 11"
+   ]
+  },
+  "platform": [
+   {
+    "id": "charles-f-adams-class",
+    "note": "前十三艘",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "mk11",
+  "mk 11 gmls"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Mark 11 missile launcher",
+   "url": "https://en.wikipedia.org/wiki/Mark_11_missile_launcher"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lance-missiles Mk 11",
+   "url": "https://fr.wikipedia.org/wiki/Lance-missiles_Mk_11"
+  }
+ }
+}

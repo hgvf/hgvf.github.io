@@ -1,0 +1,112 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m-105",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "piston",
+ "icon": "engine",
+ "name": {
+  "zh": "M-105 發動機",
+  "en": "Klimov M-105"
+ },
+ "year": 1938,
+ "maker": "克里莫夫設計局",
+ "countries": [
+  "SU"
+ ],
+ "summary": "蘇聯二戰產量最大的飛機引擎之一，約 12.9 萬具，Yak 系列戰鬥機與 Pe-2 轟炸機都靠它。",
+ "specs": {
+  "power_shp": {
+   "value": 1100,
+   "text": "820 kW，2,700 轉起飛",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.575,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 2,027 mm、寬 777 mm、高 945 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "每千瓦時耗油 328 g",
+   "src": "A"
+  },
+  "fuel": {
+   "value": "94 辛烷值以上汽油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "60 度 V12 水冷，附增壓器，35.1 公升",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "1,100",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.575",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "兩排汽缸中間留空，可以裝一門從槳軸射擊的機砲。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Klimov M-105",
+    "俄文維基百科：М-105 (двигатель)"
+   ]
+  },
+  "platform": [
+   {
+    "name": "Yak-1 戰鬥機",
+    "src": "A"
+   },
+   {
+    "name": "Pe-2 轟炸機",
+    "src": "A"
+   },
+   {
+    "name": "LaGG-3 戰鬥機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "m-105",
+  "vk-105",
+  "m-105pf"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Klimov M-105",
+   "url": "https://en.wikipedia.org/wiki/Klimov_M-105"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：М-105 (двигатель)",
+   "url": "https://ru.wikipedia.org/wiki/М-105_(двигатель)"
+  }
+ }
+}
