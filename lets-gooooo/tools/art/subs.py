@@ -126,6 +126,10 @@ sub('type-095', 122, 6.1, m='subd', sail=(.66, .74, 4.6, 2.3), stern=.32, bow=.1
 
 # ---------- diesel-electric and air-independent boats ----------
 sub('type-xxi', 76.7, 3.0, m='navyd', sail=(.52, .68, 3.4, 2.2), planes='hull', n=2, hump=1, stern=.3, bow=.15); _xxi = MODELS['type-xxi']['fn']
+# ---------- WWII diesel-electric boats ----------
+sub('type-vii', 67.1, 3.0, m='navyd', sail=(.45, .60, 3.6, 2.0), planes='hull', n=2, hump=1, stern=.32, bow=.17, deck=(.18, .86, 10, 2.6))
+sub('type-ix', 76.8, 3.3, m='navyd', sail=(.45, .585, 3.8, 2.1), planes='hull', n=2, hump=1, stern=.3, bow=.16, deck=(.16, .88, 12, 3.0))
+sub('gato-class', 95.0, 4.0, m='navyd', sail=(.43, .565, 4.2, 2.6), planes='hull', n=2, hump=1, stern=.3, bow=.15, deck=(.15, .9, 12, 3.4))
 MODELS['type-xxi']['fn'] = lambda: (_xxi(), [(cyl((u, 0, 6.2), (u, 0, 7.0), .8, 'gun', n=14), [cyl((u + s * .3, k * .22, 6.7), (u + s * 2.1, k * .22, 6.9), .07, 'gun', n=6) for k in S2]) for u, s in ((12.4, 1), (3.4, -1))])
 sub('whiskey-class', 76, 3.1, sail=(.50, .62, 3.8, 2.0), n=2, hump=1, win=True, stern=.3, bow=.14, **RU)
 sub('romeo-class', 76.6, 3.3, sail=(.495, .63, 4.2, 2.1), n=2, hump=1, dome=True, win=True, stern=.3, bow=.14, **RU)
