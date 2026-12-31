@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2027-01-01T06:20:00+08:00",
+  "generator": {
+    "name": "supply-chain-intelligence-daily",
+    "version": "1.0",
+    "model": "claude-opus-4-8"
+  },
+  "event_window": {
+    "start": "2026-12-29",
+    "end": "2026-12-30"
+  },
+  "event_count": 2,
+  "digest": {
+    "themes_distribution": {
+      "memory": 1,
+      "HBM": 1,
+      "semiconductor": 1,
+      "AI infrastructure": 1,
+      "humanoid robotics": 1,
+      "robotics": 1,
+      "industrial automation": 1,
+      "defense": 1
+    },
+    "importance_distribution": {
+      "high": 2
+    },
+    "top_tickers": ["000660.KS", "ASML", "9880.HK"]
+  },
+  "events": [
+    {
+      "event_id": "SC-20261230-001",
+      "slug": "skhynix-asml-duv-scanner-capacity-purchase",
+      "event_date": "2026-12-30",
+      "published_at": "2026-12-30",
+      "ingested_at": "2027-01-01T06:20:00+08:00",
+
+      "event_type": "capacity",
+      "event_type_secondary": ["supply_agreement"],
+      "themes": ["memory", "HBM", "semiconductor", "AI infrastructure"],
+      "regions": ["KR", "NL"],
+      "importance_score": 86,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+
+      "title_zh": "SK海力士公告斥資65.3億歐元（約9.31兆韓元）向ASML採購DUV微影機台，2028年底前分批到貨擴充記憶體產能",
+      "title_original": "SK hynix Discloses EUR 6.53 Billion (KRW 9.31 Trillion) ASML DUV Lithography Scanner Purchase, Deliveries Through End-2028",
+      "summary_zh": "SK海力士於12月30日透過韓國金融監理揭露系統（DART）公告，將向ASML採購總額65.3億歐元（約9.31兆韓元，以12月29日匯率換算）的DUV（深紫外）微影機台，含相關機具、安裝與改機，金額約當2025年底合併總資產的5.3%。機台將分批採購、最終於2028年12月31日前到貨，款項依機台交付分期支付。此為繼3月以69.1億歐元採購EUV機台後、SK海力士2026年第二筆巨額ASML設備訂單，兩案合計契約金額達134.4億歐元（約21.26兆韓元），用途為記憶體量產。公司第三季揭露其2027、2028年逾五成產能已由14家主要客戶以長約鎖定，並預期記憶體供不應求將延續至2030年。",
+      "why_it_matters": "此筆記憶體史上罕見的巨額DUV設備預購，實質把ASML未來兩年的DUV機台產出鎖定給SK海力士，提前卡位在HBM／DRAM嚴重缺貨、SK海力士警告2027年將出現史上最嚴重供給短缺的背景下的量產瓶頸；對ASML而言是打破EUV主導印象的破紀錄DUV訂單，提升其2027年DUV擴產（目標+30%）的訂單能見度與議價力，但也意味三星、美光等同業未來兩年在成熟/非EUV層的機台交期與產能擴張將面臨更激烈的排擠。對下游NVIDIA、AMD與雲端業者，雖新產能要到2028年後才明顯開出、短期無法紓解HBM缺貨，但確立了SK海力士延續記憶體龍頭地位、對AI伺服器記憶體供給的主導權。",
+
+      "tickers": ["000660.KS", "ASML"],
+      "companies": [
+        {
+          "name": "SK hynix Inc.",
+          "ticker": "000660.KS",
+          "exchange": "KRX",
+          "country": "KR",
+          "role": "customer"
+        },
+        {
+          "name": "ASML Holding N.V.",
+          "ticker": "ASML",
+          "exchange": "Euronext Amsterdam / NASDAQ",
+          "country": "NL",
+          "role": "supplier"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["DUV lithography scanner", "semiconductor manufacturing equipment"],
+        "component": "HBM / DRAM / NAND memory",
+        "supplier": ["ASML Holding N.V."],
+        "customer": ["SK hynix Inc."],
+        "end_market": ["AI infrastructure", "data center", "AI accelerators", "memory"]
+      },
+
+      "products": ["DUV lithography scanner", "HBM", "DRAM"],
+      "materials": [],
+
+      "change": {
+        "type": "capex_equipment_procurement",
+        "before": "SK海力士2026年僅於3月公告69.1億歐元EUV機台訂單；DUV成熟層機台擴產未有大規模長約鎖定",
+        "after": "追加65.3億歐元DUV機台預購，分批到貨至2028年底，等同鎖定ASML兩年DUV機台產出，兩筆ASML設備訂單合計134.4億歐元"
+      },
+
+      "financial_data": {
+        "amount": 6530000000,
+        "currency": "EUR",
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": 2,
+        "effective_date": "2026-12-30"
+      },
+
+      "search_keywords": [
+        "sk hynix", "skhynix", "sk海力士", "000660", "000660.ks",
+        "asml", "艾司摩爾",
+        "duv", "deep ultraviolet", "lithography", "微影", "深紫外",
+        "euv",
+        "memory", "記憶體", "hbm", "dram",
+        "capacity", "產能", "擴產", "capex", "設備訂單",
+        "semiconductor", "半導體",
+        "ai infrastructure", "dart",
+        "9.31 trillion won", "6.53 billion euro"
+      ],
+
+      "sources": [
+        {
+          "publisher": "SK hynix — DART Regulatory Filing (rcpNo 20261230801171)",
+          "source_type": "primary",
+          "url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261230801171",
+          "is_primary": true,
+          "accessed_at": "2027-01-01T06:05:00+08:00"
+        },
+        {
+          "publisher": "Seoul Economic Daily",
+          "source_type": "wire",
+          "url": "https://en.sedaily.com/business/2026/12/30/sk-hynix-adds-93-trillion-won-in-duv-lithography-tools",
+          "is_primary": false,
+          "accessed_at": "2027-01-01T06:06:00+08:00"
+        },
+        {
+          "publisher": "Yahoo Finance / Reuters",
+          "source_type": "wire",
+          "url": "https://finance.yahoo.com/news/sk-hynix-spend-nearly-7bn-091532790.html",
+          "is_primary": false,
+          "accessed_at": "2027-01-01T06:07:00+08:00"
+        },
+        {
+          "publisher": "unite.ai",
+          "source_type": "trade",
+          "url": "https://www.unite.ai/sk-hynix-plans-two-year-asml-duv-purchase-as-ai-memory-demand-grows/",
+          "is_primary": false,
+          "accessed_at": "2027-01-01T06:08:00+08:00"
+        }
+      ]
+    },
+    {
+      "event_id": "SC-20261229-001",
+      "slug": "china-legged-humanoid-robot-export-controls-no63",
+      "event_date": "2026-12-29",
+      "published_at": "2026-11-30",
+      "ingested_at": "2027-01-01T06:20:00+08:00",
+
+      "event_type": "trade_policy",
+      "event_type_secondary": ["supply_disruption"],
+      "themes": ["humanoid robotics", "robotics", "industrial automation", "defense"],
+      "regions": ["CN"],
+      "importance_score": 89,
+      "importance_tier": "high",
+      "evidence_level": "confirmed",
+
+      "title_zh": "中國對足式／輪足式機器人、高扭矩關節及相關軟體技術實施出口管制，12月29日正式生效",
+      "title_original": "China's Export Controls on Legged/Wheel-Legged Robots, High-Torque Joints and Related Software Take Effect Dec. 29",
+      "summary_zh": "中國商務部與海關總署依2026年第63號公告（11月30日發布、經國務院批准），自12月29日起對達特定性能門檻的足式與輪足式機器人、一體化高扭矩關節，以及相關操作、導航、人機互動與多機協作軟體與技術實施出口管制，出口商須事先申請許可證（為許可制、非全面禁運）。管制門檻包含具備無線電／衛星通信能力、最高速度達每小時20公里（輪足式25公里）、可在逾55℃高溫或低於−30℃低溫穩定運作等；單／雙足（人形）硬體大致獲排除，惟因2D905／2E905未列雙足例外，人形機器人訓練用軟體與技術似落入管制範圍。商務部以偵察、排爆等軍民兩用風險為由，並稱符合規定之許可申請將予以批准。消息於12月初公布後，宇樹科技（未上市）股價一度重挫近9%、優必選（9880.HK）港股跌逾5%。",
+      "why_it_matters": "中國人形機器人產業2026年前三季出貨量約佔全球97%，此次管制等同在全球機器人供應鏈最關鍵的上游——高扭矩一體化關節／致動器與運動控制軟體——設下中國可裁量的出口閘門，繼稀土之後再添一張供應鏈籌碼。對Tesla Optimus、Figure等仰賴中國關節與減速機供料的西方人形機器人整機廠，意味零組件交期與取得風險上升、被迫加速在日本（Harmonic Drive、Nidec）、南韓與歐美尋找替代關節供應並承受較高成本；對宇樹、優必選等中國出口商則新增許可申請的時間與不確定性成本，壓抑其外銷動能。軟體技術落入管制更可能延緩非中國業者取得中國成熟運動控制堆疊的管道，長期推升全球「去中國化」機器人關節在地化投資。",
+
+      "tickers": ["9880.HK"],
+      "companies": [
+        {
+          "name": "Ministry of Commerce of the People's Republic of China (MOFCOM) & General Administration of Customs (GACC)",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "regulator"
+        },
+        {
+          "name": "UBTech Robotics Corp Ltd",
+          "ticker": "9880.HK",
+          "exchange": "HKEX",
+          "country": "CN",
+          "role": "affected_party"
+        },
+        {
+          "name": "Unitree Robotics (Hangzhou Yushu Technology)",
+          "ticker": null,
+          "exchange": null,
+          "country": "CN",
+          "role": "affected_party"
+        }
+      ],
+
+      "supply_chain": {
+        "upstream": ["high-torque integrated joints / actuators", "harmonic reducers", "motion-control software"],
+        "component": "legged / wheel-legged robots, humanoid robot subsystems",
+        "supplier": ["Chinese legged-robot and joint/actuator exporters"],
+        "customer": ["global humanoid robot OEMs", "industrial automation integrators", "defense/security buyers"],
+        "end_market": ["humanoid robotics", "industrial automation", "defense"]
+      },
+
+      "products": ["legged robots", "wheel-legged robots", "humanoid robots", "high-torque integrated joints", "motion-control software"],
+      "materials": [],
+
+      "change": {
+        "type": "export_license_requirement",
+        "before": "中國足式／輪足式機器人、高扭矩關節及相關軟體技術可自由出口，無須出口許可",
+        "after": "達性能門檻之足式／輪足式機器人、一體化高扭矩關節及相關軟體技術須向商務部申請出口許可證，12月29日起生效（許可制）"
+      },
+
+      "financial_data": {
+        "amount": null,
+        "currency": null,
+        "capacity_change_pct": null,
+        "price_change_pct": null,
+        "revenue_exposure_pct": null,
+        "contract_duration_years": null,
+        "effective_date": "2026-12-29"
+      },
+
+      "search_keywords": [
+        "china", "中國", "mofcom", "商務部", "海關總署", "export control", "出口管制",
+        "announcement 63", "第63號公告",
+        "legged robot", "足式機器人", "wheel-legged", "輪足式",
+        "humanoid robot", "人形機器人", "robot dog", "機器狗", "四足",
+        "high-torque joint", "一體化關節", "actuator", "致動器", "harmonic reducer", "諧波減速機",
+        "unitree", "宇樹", "ubtech", "優必選", "9880", "9880.hk",
+        "robotics", "humanoid robotics", "industrial automation", "defense", "軍民兩用",
+        "trade policy"
+      ],
+
+      "sources": [
+        {
+          "publisher": "MOFCOM / GACC Announcement No. 63 of 2026 (via Reuters, Robotics & Automation News)",
+          "source_type": "primary",
+          "url": "https://roboticsandautomationnews.com/2026/12/17/china-to-impose-export-controls-on-certain-legged-robot-items/108840/",
+          "is_primary": true,
+          "accessed_at": "2027-01-01T06:10:00+08:00"
+        },
+        {
+          "publisher": "Interesting Engineering",
+          "source_type": "trade",
+          "url": "https://interestingengineering.com/ai-robotics/china-to-restrict-humanoid-robots-exports",
+          "is_primary": false,
+          "accessed_at": "2027-01-01T06:11:00+08:00"
+        },
+        {
+          "publisher": "經濟日報 (UDN)",
+          "source_type": "wire",
+          "url": "https://udn.com/news/story/7333/9912260",
+          "is_primary": false,
+          "accessed_at": "2027-01-01T06:12:00+08:00"
+        },
+        {
+          "publisher": "鉅亨網 (cnYES)",
+          "source_type": "wire",
+          "url": "https://news.cnyes.com/news/id/6676141",
+          "is_primary": false,
+          "accessed_at": "2027-01-01T06:13:00+08:00"
+        }
+      ]
+    }
+  ]
+}
