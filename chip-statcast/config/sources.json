@@ -1,0 +1,34 @@
+{
+  "license": {
+    "name": "政府資料開放授權條款－第1版",
+    "url": "https://data.gov.tw/license",
+    "agency": "金融監督管理委員會證券期貨局",
+    "attribution": "資料來源：金融監督管理委員會證券期貨局，依「政府資料開放授權條款－第1版」公開，經政府資料開放平臺（data.gov.tw）登記；此處的百分位、IC 與其他統計是本站另行計算的衍生結果。"
+  },
+  "sources": [
+    {"id": "quotes", "dataset": 11370, "title": "上櫃股票行情", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_daily_close_quotes", "freq": "每日", "required": true, "min_rows": 700, "use": "開高低收、均價、成交量值、發行股數、次日參考價（還原權值）"},
+    {"id": "insti", "dataset": 11856, "title": "上櫃股票三大法人買賣明細資訊", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_3insti_daily_trading", "freq": "每日", "required": true, "min_rows": 400, "use": "外資、投信、自營商個股買賣超"},
+    {"id": "hot", "dataset": 11628, "title": "上櫃股票熱門股證券商進出排行", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_active_broker_volume", "freq": "每日", "required": true, "min_rows": 200, "use": "熱門 30 檔 × 前 10 大券商的買量與賣量"},
+    {"id": "branch", "dataset": 17250, "title": "上櫃各券商當日營業金額統計表", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_daily_broker1", "freq": "每日", "required": true, "min_rows": 600, "use": "每個分點的上櫃成交金額（不分個股、不分買賣）"},
+    {"id": "margin", "dataset": 11387, "title": "上櫃股票融資融券餘額", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_mainboard_margin_balance", "freq": "每日", "required": true, "min_rows": 600, "use": "融資、融券餘額與使用率"},
+    {"id": "sbl", "dataset": 11632, "title": "上櫃股票融券借券賣出餘額", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_margin_sbl", "freq": "每日", "required": true, "min_rows": 600, "use": "借券賣出餘額"},
+    {"id": "foreign", "dataset": 20214, "title": "上櫃僑外資及陸資持股比例排行表", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_3insti_qfii", "freq": "每日", "required": false, "min_rows": 600, "use": "外資持股比例"},
+    {"id": "index", "dataset": 11391, "title": "櫃買指數歷史資料", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_index", "freq": "每日", "required": true, "min_rows": 1, "use": "基準指數開高低收、交易日曆"},
+    {"id": "index_tr", "dataset": 20219, "title": "櫃買指數與報酬指數之收市指數", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_reward_index", "freq": "每日", "required": true, "min_rows": 1, "use": "含息基準"},
+    {"id": "disposal", "dataset": 11396, "title": "上櫃處置有價證券資訊", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/tpex_disposal_information", "freq": "每日", "required": false, "min_rows": 0, "use": "標記處置中的股票"},
+    {"id": "tdcc", "dataset": 11452, "title": "集保戶股權分散表", "publisher": "集保結算所", "url": "https://opendata.tdcc.com.tw/getOD.ashx?id=1-5", "freq": "每週", "required": true, "min_rows": 10000, "use": "大戶、散戶持股比例與股東人數"},
+    {"id": "company", "dataset": 25036, "title": "上櫃公司基本資料", "publisher": "櫃買中心", "url": "https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O", "freq": "每日", "required": false, "min_rows": 600, "use": "產業別、簡稱"},
+    {"id": "staff", "dataset": 44722, "title": "證券商營業員男女人數統計資料", "publisher": "證交所", "url": "https://openapi.twse.com.tw/v1/opendata/OpenData_BRK01", "freq": "不定期", "required": false, "min_rows": 500, "use": "分點營業員人數（算人均成交）"},
+    {"id": "taiex", "dataset": 11755, "title": "發行量加權股價指數歷史資料", "publisher": "證交所", "url": "https://openapi.twse.com.tw/v1/indicesReport/MI_5MINS_HIST", "freq": "每日", "required": false, "min_rows": 1, "use": "可切換的第二基準"},
+    {"id": "taiex_tr", "dataset": 11871, "title": "發行量加權股價報酬指數", "publisher": "證交所", "url": "https://openapi.twse.com.tw/v1/indicesReport/MFI94U", "freq": "每日", "required": false, "min_rows": 1, "use": "第二基準（含息）"}
+  ],
+  "rejected": [
+    {"title": "證交所買賣日報表（bsr.twse.com.tw）", "gives": "個股 × 分點 × 價位", "why": "有圖形驗證碼；網站條款禁止爬蟲下載，也禁止未經書面同意的重製與散布。沒有登記在政府資料開放平臺，所以不適用開放授權的例外。"},
+    {"title": "櫃買中心券商買賣證券日報表", "gives": "個股 × 分點 × 價位", "why": "有 Turnstile 驗證；條款同樣禁止自動化下載，也沒有登記為開放資料。"},
+    {"title": "證交所三大法人個股買賣超（T86）", "gives": "上市個股法人買賣超", "why": "只在網站頁面提供，沒有登記為開放資料。上市股票因此不納入。"},
+    {"title": "券商或看盤網站的主力進出頁", "gives": "每檔前 15 大分點", "why": "轉載自付費資料，網站條款不允許擷取。"},
+    {"title": "FinMind 分點資料", "gives": "個股 × 分點", "why": "需要付費贊助方案，不符合免費條件；免費部分的原始來源授權也不明確。"},
+    {"title": "Yahoo Finance（yfinance）", "gives": "還原股價歷史", "why": "Yahoo 的條款只允許個人使用，不能轉發。"},
+    {"title": "證交所與櫃買中心的資訊商品", "gives": "完整分點歷史", "why": "合法，但要付費簽約。之後若要做完整的個股 × 分點版本，這是唯一乾淨的路。"}
+  ]
+}

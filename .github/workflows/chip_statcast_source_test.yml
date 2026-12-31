@@ -1,0 +1,30 @@
+name: Chip Statcast — source test
+
+# 只測「GitHub 的主機能不能抓到開放資料」：抓一次、核對、印出結果，不存檔、不發布、沒有排程。
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/bold-bell-74efxi]
+    paths: ['chip-statcast/pipeline/**', 'chip-statcast/config/**', '.github/workflows/chip_statcast_source_test.yml']
+
+permissions:
+  contents: read
+
+concurrency: { group: chip-statcast-source-test, cancel-in-progress: true }
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults: { run: { working-directory: chip-statcast/pipeline } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.13' }
+      - run: pip install -q -r requirements.txt
+      - run: python -m unittest discover -s tests
+      - name: Fetch every source once
+        run: python run.py fetch --store "$RUNNER_TEMP/cold"
+      - name: Cross-check
+        if: always()
+        run: python run.py check --store "$RUNNER_TEMP/cold"
