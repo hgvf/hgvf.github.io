@@ -232,3 +232,196 @@ model('5tdf', 1.7, **D_)(lambda: flat(1.27, .96, .58, 5)); model('6td', 1.9, **D
 q = lambda i, **k: model(i, k.get('r', .95) * 7.6, **N)(lambda: reactor(**k))
 q('s2w', loops=2, sg='h', m='cream', r=.9, h=3.8, rods=7); q('s1b', loops=2, integ=0, sg='v', tall=.8, r=1.1, h=3.6, m='metal', pumps=0, rods=9); q('s5w', loops=2, r=.95, h=3.7, m='engw'); q('s5g', loops=2, r=1.0, h=3.9, pumps=0, tall=1.25, m='engg'); q('s6g', loops=2, r=1.05, h=4.0, m='jet'); q('s6w', loops=4, r=1.05, h=3.8, tall=.95, m='engw'); q('s8g', loops=2, r=1.2, h=4.5, tall=1.3, pumps=1, m='engg'); q('s9g', loops=2, r=1.05, h=3.8, tall=1.1, m='metal', pumps=1, prz=1, rods=7)
 q('d2g', loops=2, sg='h', r=1.0, h=3.6, m='jet'); q('a2w', loops=4, sg='v', r=1.0, h=3.9, m='cream', tall=.9); q('a4w', loops=4, r=1.35, h=4.4, m='engw', tall=1.1, rods=13); q('a1b', loops=4, r=1.35, h=4.2, m='metal', tall=1.0, rods=9, prz=1, s2='metal'); q('ok-650', loops=4, integ=1, r=1.1, h=4.0, m='engg', prz=1, shield='castg'); q('ok-550', loops=3, integ=1, r=.85, h=3.0, m='hot', prz=0, shield='castg', rods=5); q('kn-3', loops=4, r=1.25, h=4.2, m='engg', tall=.9, shield='castg', rods=11); q('vm-reactor', loops=4, r=.85, h=3.4, m='castg', tall=.85, shield='castg', rods=6); q('rr-pwr', loops=2, r=1.05, h=3.9, m='rn', shield='rndeck'); q('k15', loops=1, integ=1, r=1.15, h=3.6, m='blue2', shield='engw', prz=1, rods=9)
+
+# ================= 圖鑑補完：活塞、衝壓、船用推進器等 =================
+kit.MAT.update({'alu3': ('9fa6a4', .07, .45, .45), 'crank': ('6a6f70', .12, .55, .3)})
+
+def radial(rows, n, d, l, m='alu2', barrel='gun', head='crank', fan=0, cm='steel', fins=6):
+    """Air-cooled radial piston engine: rows of cylinders in a star, crankcase hub, prop shaft toward +X."""
+    r = d / 2; hub = r * .36; X = lambda u: l * (.5 - u)
+    cyl((X(-.1), 0, 0), (X(-.04), 0, 0), r * .18, 'steel', n=18); cyl((X(-.04), 0, 0), (X(.02), 0, 0), r * .12, cm, n=16)  # prop shaft
+    cyl((X(.02), 0, 0), (X(.34), 0, 0), hub, m, hub * .92, n=30); cyl((X(.34), 0, 0), (X(.80), 0, 0), hub * .94, m, n=28)
+    cyl((X(.80), 0, 0), (X(1.0), 0, 0), hub * .8, cm, hub * .52, n=28)  # supercharger / accessory case
+    if fan:
+        for k in range(12):
+            with at(X(.0), 0, 0, roll=k * 30): box(0, 0, r * .34, .03, r * .1, r * .36, 'steel')
+        cyl((X(-.03), 0, 0), (X(.03), 0, 0), r * .14, 'metal', n=16)
+    rowu = [.42] if rows == 1 else [.34, .60]
+    for ri, u in enumerate(rowu):
+        x = X(u); off = (math.pi / n) if ri == 1 else 0
+        for k in range(n):
+            a = off + k * math.tau / n; c, s = math.cos(a), math.sin(a); base = hub * .95; tip = r * .99
+            br = r * math.sin(math.pi / n) * .72; P = lambda q: (x, q * c, q * s)
+            cyl(P(base), P(tip * .82), br, barrel, n=12)
+            for i in range(fins):
+                q = base + (tip * .82 - base) * (.18 + .72 * i / max(1, fins - 1)); cyl((x, (q - .008) * c, (q - .008) * s), (x, (q + .008) * c, (q + .008) * s), br * 1.4, barrel, n=12)
+            cyl(P(tip * .82), P(tip), br * 1.2, head, n=12); box(x, tip * c, tip * s, br * 1.1, br * 1.6, br * 1.1, head)
+            tube([(x + br * 1.25, base * c, base * s), (x + br * 1.25, tip * .82 * c, tip * .82 * s)], br * .2, 'steel', 6)  # pushrod tube
+            with at(x - br * 1.0, tip * .9 * c, tip * .9 * s, roll=math.degrees(a)): tube([(0, 0, 0), (-l * .12, 0, 0)], br * .22, 'hot', 8)  # exhaust stub
+    stand(X(.2), X(.78), r)
+
+def ramjet(l, d, spike=1, m='steel', di=.72):
+    """Ramjet: intake with centrebody spike, combustor duct, convergent-divergent nozzle."""
+    r = d / 2; X = lambda u: l * (.5 - u)
+    if spike: body([(X(-.04), .004, .004), (X(.05), r * .2, r * .2), (X(.15), r * .4, r * .4), (X(.2), r * .42, r * .42)], 'gun', 20)
+    cyl((X(.12), 0, 0), (X(.16), 0, 0), r * 1.02, 'steel', r * .8, n=34); cyl((X(.16), 0, 0), (X(.80), 0, 0), r, m, n=34)
+    [cyl((X(u + .006), 0, 0), (X(u - .006), 0, 0), r * 1.02, 'gun', n=34) for u in (.3, .5, .7)]
+    for k in range(4):
+        with at(roll=45 + k * 90): box(X(.45), 0, r * 1.02, l * .2, r * .08, r * .14, 'gun')  # fuel manifold
+    cyl((X(.80), 0, 0), (X(.90), 0, 0), r, 'hot', r * di, n=32); cyl((X(.90), 0, 0), (X(1.0), 0, 0), r * di, 'hot', r * (di + .1), n=32); cyl((X(1.0), 0, 0), (X(1.004), 0, 0), r * di * .9, 'black', n=28)
+    stand(X(.24), X(.76), r)
+
+def multibank():
+    """Chrysler A57: five inline-six car engines grouped around a central drive gear."""
+    l, R = 1.6, .62; X = lambda u: l * (.5 - u)
+    for k in range(5):
+        a = math.tau * k / 5 + math.pi / 2; c, s = math.cos(a), math.sin(a); cy, cz = R * .62 * c, R * .62 * s
+        with at(0, cy, cz, roll=math.degrees(a) - 90):
+            box(0, 0, 0, l * .9, .34, .3, 'crank')
+            for i in range(6): box((i - 2.5) * l * .14, 0, .24, l * .1, .24, .2, 'castg')
+            tube([(-l * .42, 0, .12), (l * .42, 0, .12)], .04, 'hot', 8)
+    cyl((X(.02), 0, 0), (X(.18), 0, 0), R * .5, 'crank', n=26); cyl((X(-.08), 0, 0), (X(.02), 0, 0), R * .18, 'steel', n=18)  # output
+    cyl((X(.9), 0, 0), (X(1.0), 0, 0), R * .55, 'gun', R * .4, n=26); [box(X(.5), R * c, R * s, l * .8, .06, .06, 'steel') for a in (0, 2.5, 5) for c, s in [(math.cos(a), math.sin(a))]]
+    stand(X(.2), X(.8), R)
+
+def opposed_v(l, d, n=6):
+    """Fairbanks-Morse 38: vertical opposed-piston inline diesel, a crankcase top and bottom with finned cylinders between."""
+    r = d / 2; X = lambda u: l * (.5 - u)
+    box(0, 0, r * .3, l, r * 1.2, r * .6, 'crank'); box(0, 0, r * 2.5, l, r * 1.2, r * .6, 'crank')  # lower & upper crankcases
+    for i in range(n):
+        x = (i - (n - 1) / 2) * l * .84 / n
+        cyl((x, 0, r * .55), (x, 0, r * 2.25), r * .3, 'castg', n=18)  # liner
+        for j in range(9): cyl((x, 0, r * (.65 + j * .19)), (x, 0, r * (.70 + j * .19)), r * .42, 'gun', n=18)  # cooling fins
+        tube([(x, r * .5, r * .6), (x, r * .5, r * 2.2)], r * .05, 'copper')  # fuel line
+        tube([(x, -r * .5, r * .6), (x, -r * .5, r * 2.2)], r * .07, 'hot', 8)  # exhaust riser
+    cyl((X(-.02), 0, r * 1.4), (X(-.14), 0, r * 1.4), r * .45, 'gun', r * .3, n=24); cyl((X(-.14), 0, r * 1.4), (X(-.2), 0, r * 1.4), r * .15, 'metal', n=16)  # output shaft / blower
+    box(l * .56, 0, r * 1.4, l * .1, r * 1.0, r * 1.6, 'engg')  # gear housing
+    [tube([(-l * .45, s * r * .56, r * (.5 if s < 0 else 2.6)), (l * .45, s * r * .56, r * (.5 if s < 0 else 2.6))], r * .09, 'steel', 10) for s in S2]  # manifolds
+
+def twinpac(l, d):
+    """PT6T Twin-Pac: two PT6 turboshafts side by side into a combining gearbox."""
+    for s in S2:
+        with at(0, s * d * .62, 0, yaw=-s * 6): shaft(l, d, out='rear', ex='rear', sep=0, gb=0, m='castg')
+    box(l * .5 + .12, 0, 0, .3, d * 1.9, d * .8, 'alu2'); cyl((l * .5 + .27, 0, d * .2), (l * .5 + .5, 0, d * .2), d * .16, 'metal', n=16)
+
+def waterjet(l, d):
+    """Kamewa waterjet: intake duct up from the keel, impeller housing, steering/reversing nozzle."""
+    r = d / 2; X = lambda u: l * (.5 - u)
+    body([(X(.05), r, r, -r * .3), (X(.2), r * .85, r * .85, -r * .1), (X(.42), r * .7, r * .7, 0)], 'metal', 22)
+    tube([(X(.1), 0, -r * .2), (X(.05), 0, -r * 1.2)], r * .55, 'steel', 20)  # inlet from keel
+    cyl((X(.42), 0, 0), (X(.66), 0, 0), r * .72, 'steel', n=26); face(X(.5), r * .66, 6, .4, 'steel', cone=.3, cm='gun')
+    cyl((X(.66), 0, 0), (X(.86), 0, 0), r * .6, 'gun', r * .5, n=24)  # stator/nozzle
+    cyl((X(.86), 0, 0), (X(1.0), 0, 0), r * .5, 'metal', r * .42, n=24); cyl((X(1.0), 0, 0), (X(1.02), 0, 0), r * .44, 'black', n=22)
+    with at(X(.92), 0, 0): box(0, 0, r * .7, r * .5, r * 1.3, r * .5, 'steel')  # steering deflector
+    stand(X(.3), X(.6), r, -r * .4)
+
+def azipod(l, d):
+    """Azipod: a steerable podded thruster, motor pod below a strut, propeller at front."""
+    r = d / 2
+    box(0, 0, r * 2.3, l * .3, r * 1.1, r * 1.6, 'navyd'); cyl((0, 0, r * 1.0), (0, 0, r * 2.6), r * .5, 'steel', n=24)  # strut
+    body([(l * .5, r * .18, r * .18), (l * .2, r, r), (-l * .2, r, r), (-l * .48, r * .4, r * .4)], 'cream', 26)  # pod
+    blades(l * .5 + r * .2, r * 1.9, 4, 'gun', sweep=.6, w=.12, pitch=34)
+    cyl((l * .5, 0, 0), (l * .5 + r * .25, 0, 0), r * .2, 'steel', r * .12, n=18)  # hub cap
+    cross(-l * .46, -l * .52, -l * .4, -l * .5, r * .5, r * .3, .03, 'cream')
+
+def pumpjet(l, d):
+    """Submarine pump-jet: a shroud ring (cut short at the front so the rotor shows) over rotor and stator vanes, centrebody."""
+    r = d / 2; X = lambda u: l * (.5 - u)
+    cyl((X(.34), 0, 0), (X(.92), 0, 0), r, 'sub', r * .97, n=40)  # duct shroud, starts behind the rotor
+    [cyl((X(u + .01), 0, 0), (X(u - .01), 0, 0), r * 1.02, 'subd', n=40) for u in (.4, .88)]
+    cyl((X(.26), 0, 0), (X(.34), 0, 0), r * .9, 'subd', r * .97, n=40)  # inlet lip ring
+    body([(X(.06), r * .3, r * .3), (X(.34), r * .4, r * .4), (X(.72), r * .34, r * .34), (X(.98), r * .16, r * .16)], 'gun', 26)  # centrebody / tailcone
+    for k in range(11):  # rotor (visible ahead of the shroud)
+        with at(X(.36), 0, 0, roll=k * 360 / 11): prism([(-r * .14, r * .38), (r * .16, r * .38), (r * .1, r * .95), (-r * .1, r * .95)], -.012, .012, 'steel')
+    for k in range(13):  # stator
+        with at(X(.66), 0, 0, roll=k * 360 / 13 + 14): prism([(-r * .14, r * .34), (r * .12, r * .34), (r * .08, r * .96), (-r * .1, r * .96)], -.009, .009, 'gun')
+    stand(X(.45), X(.82), r)
+
+def voith():
+    """Voith-Schneider cycloidal propeller: a rotor disc with vertical blades hanging below."""
+    R, h = 1.1, .9
+    cyl((0, 0, 0), (0, 0, .35), R, 'navyd', n=36); cyl((0, 0, -.05), (0, 0, 0), R * 1.08, 'gun', n=36)  # mounting plate
+    for k in range(5):
+        a = math.tau * k / 5; c, s = math.cos(a), math.sin(a)
+        with at(R * .7 * c, R * .7 * s, -h / 2, roll=0): prism([(-.06, -h / 2), (.18, -h / 2), (.18, h / 2), (-.06, h / 2)], -.4, .4, 'steel') if 0 else None
+        box(R * .7 * c, R * .7 * s, -h / 2, .5, .1, h, 'steel')  # vertical blade
+        cyl((R * .7 * c, R * .7 * s, 0), (R * .7 * c, R * .7 * s, .3), .06, 'gun', n=10)
+    cyl((0, 0, .35), (0, 0, .62), R * .3, 'steel', n=24)
+
+def smallflat(l, w, h, n=4, turbo=0, m='alu3'):
+    """Small horizontally-opposed aircraft engine (Rotax / Limbach family)."""
+    box(0, 0, h * .5, l * .6, w * .4, h * .5, 'crank')
+    for s in S2:
+        for i in range(n // 2): x = (i - (n // 2 - 1) / 2) * l * .34; cyl((x, s * w * .2, h * .5), (x, s * w * .52, h * .5), h * .26, m, n=16); [cyl((x, s * w * (.3 + j * .07), h * .5), (x, s * w * (.33 + j * .07), h * .5), h * .3, 'gun', n=14) for j in range(3)]; cyl((x, s * w * .52, h * .5), (x, s * w * .56, h * .5), h * .22, 'castg', n=14)
+    cyl((l * .32, 0, h * .5), (l * .44, 0, h * .5), h * .34, 'steel', n=24); cyl((l * .44, 0, h * .5), (l * .5, 0, h * .5), h * .14, 'metal', n=16)  # prop flange
+    box(0, 0, h * .95, l * .4, w * .3, h * .2, 'steel')  # airbox
+    if turbo:
+        with at(-l * .3, w * .3, h * .3): cyl((-.06, 0, 0), (.04, 0, 0), h * .16, 'hot', n=16); cyl((.04, 0, 0), (.1, 0, 0), h * .18, 'metal', n=16); cyl((.1, 0, 0), (.14, 0, 0), h * .1, 'gun', n=14)
+
+# ---- radials ----
+ra = lambda i, rows, n, d, l, **k: model(i, max(l, d * 1.1), az=-46, el=20)(lambda: radial(rows, n, d, l, **k))
+ra('r-1820', 1, 9, 1.38, 1.22, m='crank', barrel='gun')
+ra('r-2800', 2, 9, 1.34, 1.56, m='crank')
+ra('r-3350', 2, 9, 1.41, 1.93, m='alu2')
+ra('bmw-801', 2, 7, 1.29, 2.0, m='crank', fan=1)
+ra('ash-82', 2, 7, 1.26, 1.86, m='alu2')
+ra('sakae', 2, 7, 1.15, 1.5, m='crank')
+
+# ---- inline/V aero & tank piston ----
+va = lambda i, n, l, w, h, **k: model(i, l * 1.2, az=-48, el=22)(lambda: vee(n, l, w, h, **k))
+va('merlin', 6, 1.8, .75, 1.05, ang=60, m='alu2', head='steel', cov='alu2', turbo=0, block='castg', fins=0)
+va('v-1710', 6, 2.18, .78, 1.0, ang=60, m='alu2', head='steel', cov='alu2', turbo=0, block='castg')
+va('m-105', 6, 2.0, .76, 1.0, ang=60, m='alu2', head='steel', cov='alu2', turbo=0, block='castg')
+va('db-605', 6, 2.0, .78, 1.0, ang=60, m='alu2', head='gun', cov='castg', turbo=1, block='castg')
+va('hl230', 6, 1.3, 1.2, 1.0, ang=60, m='castg', head='engg', cov='castg', turbo=0, block='castg')
+va('ford-gaa', 4, 1.3, 1.1, 1.05, ang=60, m='alu2', head='steel', cov='alu2', turbo=0, block='castg')
+va('rr-meteor', 6, 1.75, .9, 1.05, ang=60, m='alu2', head='steel', cov='alu2', turbo=0, block='castg')
+va('dd-92', 4, 1.3, 1.0, 1.1, ang=90, m='engg', head='engg', cov='engg', turbo=2, block='engg')
+model('chrysler-a57', 1.7, az=-46, el=22)(multibank)
+model('fm-38', 2.6, az=-44, el=24)(lambda: opposed_v(2.6, .7, 8))
+
+# ---- turbofans ----
+f('cf6', 4.8, 2.69, m='engw', core=.42, cowl=.42, n=34, long=0, cm='steel')
+f('cfm56', 2.5, 1.73, m='engw', core=.46, cowl=.42, n=30)
+f('atf3', 1.37, .85, m='engg', core=.5, cowl=.4, n=22, long=1)
+f('ai-25', 1.99, .82, m='engg', core=.54, cowl=.4, n=22)
+model('r95-300', 3.2, az=-46, el=17)(lambda: jet(3.2, .44, ab=.3, fl=5, np=10, gb=0, hub=.42, pp=5, cone=.6, m='engg', waist=.88))
+model('trdd-50', .85, az=-46, el=17)(lambda: fan(.85, .33, long=1, m='steel', n=16, gb=1))
+model('f112', .94, az=-46, el=17)(lambda: fan(.94, .3, long=1, m='steel', n=16, gb=0))
+model('f121', .7, az=-46, el=17)(lambda: fan(.7, .26, long=1, m='engw', n=14, gb=0))
+
+# ---- turbojets ----
+model('j33', 2.6, az=-46, el=17)(lambda: centri(2.6, 1.27, cans=10))
+model('rd-500', 2.3, az=-46, el=17)(lambda: centri(2.3, 1.08, cans=9, m='castg'))
+j('j69', 1.12, .57, ab=0, fl=4, gb=0, cone=.6, hub=.48, pp=5, m='castg', waist=.9)
+j('arbizon', 1.3, .4, ab=0, fl=4, gb=0, cone=.6, hub=.5, pp=5, m='engg')
+j('ktj-3200', 1.1, .38, ab=0, fl=4, gb=0, cone=.6, hub=.48, pp=4, m='steel')
+j('tj100', .35, .27, ab=0, fl=3, gb=0, cone=.7, hub=.5, pp=4, m='engw', st=1)
+j('tri-40', .5, .29, ab=0, fl=3, gb=0, cone=.7, hub=.5, pp=4, m='engg', st=1)
+
+# ---- turboprops / turboshafts ----
+t('tv7-117', 2.14, .68, 1.85, 6, sweep=1.0, w=.13, m='engg', gx=.2)
+s('astazou', 1.43, .42, ex='rear', out='front', m='castg', box_=1, cm='castg')
+s('turmo', 1.99, .52, ex='side', out='rear', m='castg', cm='castg', c3='steel')
+s('t63', 1.0, .48, ex='rear', out='front', box_=1, m='alu2', c3='copper')
+s('lhtec-t800', 1.0, .55, sep=1, m='metal', cm='alu2', ex='rear')
+s('rr-gnome', 1.4, .53, ex='side', out='rear', m='steel')
+s('d-25v', 2.6, 1.1, ex='rear', out='rear', m='engg', c3='steel', gb=1)
+model('pt6t', 2.0, az=-44, el=18)(lambda: twinpac(1.7, .48))
+
+# ---- ramjets ----
+model('rj43', 4.5, az=-46, el=16)(lambda: ramjet(4.5, .71, spike=1, m='steel'))
+model('odin-ramjet', 3.6, az=-46, el=16)(lambda: ramjet(3.6, .42, spike=1, m='steel', di=.78))
+model('thor-ramjet', 4.0, az=-46, el=16)(lambda: ramjet(4.0, .56, spike=1, m='steel'))
+
+# ---- marine gas turbine & propulsors ----
+g('lm1600', 5.5, 2.1, 2.3, .56, m='jet')
+model('azipod', 6.5, az=-44, el=18)(lambda: azipod(6.0, 2.2))
+model('pump-jet', 3.6, az=-42, el=16)(lambda: pumpjet(3.4, 2.6))
+model('kamewa-waterjet', 3.0, az=-44, el=18)(lambda: waterjet(2.8, 1.1))
+model('voith-schneider', 2.6, az=-40, el=26)(voith)
+
+# ---- small flat (UAV) ----
+model('rotax-912', .7, az=-46, el=22)(lambda: smallflat(.6, 1.1, .5, 4))
+model('rotax-914', .75, az=-46, el=22)(lambda: smallflat(.62, 1.12, .5, 4, turbo=1))
+model('limbach-l550', .72, az=-46, el=22)(lambda: smallflat(.58, 1.05, .48, 4, m='castg'))

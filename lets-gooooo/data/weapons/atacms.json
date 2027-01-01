@@ -1,0 +1,274 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "atacms",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "MGM-140 陸軍戰術飛彈",
+  "en": "MGM-140 ATACMS"
+ },
+ "year": 1991,
+ "maker": "Lockheed Martin（原 Ling-Temco-Vought）",
+ "countries": [
+  "US",
+  "AU",
+  "KR",
+  "MA",
+  "RO",
+  "GR",
+  "TR",
+  "PL",
+  "UA",
+  "AE"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "AU": [
+   "army"
+  ],
+  "KR": [
+   "army"
+  ],
+  "MA": [
+   "army"
+  ],
+  "RO": [
+   "army"
+  ],
+  "GR": [
+   "army"
+  ],
+  "TR": [
+   "army"
+  ],
+  "PL": [
+   "army"
+  ],
+  "UA": [
+   "army"
+  ],
+  "AE": [
+   "army"
+  ]
+ },
+ "summary": "美國陸軍用 M270 與 HIMARS 發射的短程彈道飛彈，一個發射箱裝一枚。1991 年波灣戰爭首次實戰，2023 年起烏克蘭也開始使用。",
+ "specs": {
+  "range": {
+   "value": 300,
+   "text": "最遠 300",
+   "note": "依型別而異",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 3,
+   "text": "超過 3 馬赫",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1674,
+   "text": "3,690 磅",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 3.96,
+   "text": "13 呎",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 61,
+   "text": "24 吋",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 213,
+   "text": "213（WDU-18/B）或 247（WDU-40/B）",
+   "note": "單一彈頭型；子彈藥型裝 950 或 300 枚 M74",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 9,
+   "text": "約 9（M57）；早期型 225–250",
+   "note": "早期型數字出自俄文條目",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": 50,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "M39 約 82 萬美元（1998 年度）；M57 約 170 萬美元（2021 年度）",
+   "src": "A"
+  },
+  "basing": {
+   "value": "公路機動，M270 或 HIMARS 發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：ATACMS",
+    "俄文維基百科：MGM-140 ATACMS"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：ATACMS",
+    "俄文維基百科：MGM-140 ATACMS"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "300",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "213",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "1,674",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "和 M270、HIMARS 的火箭彈共用發射車，不必另外養一套飛彈部隊。",
+   "src": "A"
+  },
+  {
+   "text": "取代 MGM-52 長矛飛彈，擔任縱深打擊。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1991",
+   "conflict": "波斯灣戰爭",
+   "who": "美國",
+   "result": "首次實戰使用，由 M270 發射 32 枚",
+   "src": "A"
+  },
+  {
+   "date": "2003",
+   "conflict": "伊拉克戰爭",
+   "who": "美國",
+   "result": "發射超過 450 枚",
+   "src": "A"
+  },
+  {
+   "date": "2023 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "獲供應後投入實戰",
+   "src": "B"
+  }
+ ],
+ "guidance": [
+  {
+   "phase": "全程",
+   "method": "慣性＋GPS",
+   "note": "",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "seeker": [
+   {
+    "name": "慣性導引加 GPS 修正",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "固體火箭發動機",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "M74 子彈藥",
+    "note": "Block 1 裝 950 枚、Block 1A 裝 300 枚",
+    "src": "A"
+   },
+   {
+    "name": "WDU-18/B 高爆破片彈頭",
+    "note": "213 kg",
+    "src": "A"
+   },
+   {
+    "name": "WDU-40/B 侵徹彈頭",
+    "note": "247 kg",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M270 多管火箭系統",
+    "src": "A"
+   },
+   {
+    "id": "himars",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國陸軍野戰砲兵",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：ATACMS",
+    "俄文維基百科：MGM-140 ATACMS"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "各國由配備 M270 或 HIMARS 的火箭砲部隊使用，查過的條目沒有逐一列出番號。",
+ "aliases": [
+  "atacms",
+  "陸軍戰術導彈",
+  "m39",
+  "m57",
+  "陸軍戰術飛彈系統"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：ATACMS",
+   "url": "https://en.wikipedia.org/wiki/ATACMS"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：MGM-140 ATACMS",
+   "url": "https://ru.wikipedia.org/wiki/MGM-140_ATACMS"
+  }
+ }
+}

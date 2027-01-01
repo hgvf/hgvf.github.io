@@ -1,0 +1,274 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "vickers-mbt",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "mbt",
+ "icon": "tank",
+ "name": {
+  "zh": "維克斯主力戰車",
+  "en": "Vickers MBT"
+ },
+ "year": 1965,
+ "maker": "維克斯；印度授權生產",
+ "countries": [
+  "GB",
+  "IN",
+  "KE",
+  "NG",
+  "KW"
+ ],
+ "summary": "便宜外銷車：薄裝甲、好砲、好引擎零件拼成。印度授權生產後叫勝利式，是印度第一種國產戰車。",
+ "specs": {
+  "weight_t": {
+   "value": 38,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 9.73,
+   "text": "砲管朝前",
+   "src": "A"
+  },
+  "width_m": {
+   "value": 3.17,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.44,
+   "src": "A"
+  },
+  "crew": {
+   "value": 4,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 48,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 480,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 535,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 14.1,
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "利蘭 L60 多燃料；後期換底特律 12V-71T",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 44,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "起初用測距機槍；Mk 7 換馬可尼數位射控",
+   "src": "A"
+  },
+  "sensors": {
+   "value": "Mk 7 有 SFIM 全景瞄準具與飛利浦熱像",
+   "src": "A"
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "bms": {
+   "na": "年代早於數位戰場管理系統"
+  },
+  "armor": {
+   "value": "砲盾 80 mm、車體正面 60–80 mm",
+   "src": "A"
+  },
+  "era": {
+   "na": "年代早於反應裝甲"
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "fording_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "obstacle": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "caliber_mm_main": {
+   "value": 105,
+   "src": "A"
+  },
+  "gun_type": {
+   "value": "105 mm L7A1 線膛砲",
+   "src": "A"
+  },
+  "main_round": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "loader": {
+   "value": "人工裝填",
+   "src": "A"
+  },
+  "armor_ke_mm": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "armor_ce_mm": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "38",
+   "公噸",
+   "A"
+  ],
+  [
+   "最高速度",
+   "48",
+   "km/h",
+   "A"
+  ],
+  [
+   "馬力",
+   "535",
+   "hp",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "用一挺 12.7 機槍先打一串來測距離，彈道跟主砲差不多。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1971",
+   "conflict": "第三次印巴戰爭",
+   "result": "印度的勝利式參戰",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "l7-gun",
+    "note": "L7A1，44 發",
+    "src": "A"
+   }
+  ],
+  "ammo": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "mg": [
+   {
+    "name": "L6A1 12.7 mm 測距機槍",
+    "note": "700 發",
+    "src": "A"
+   },
+   {
+    "name": "7.62 mm 機槍 ×2",
+    "note": "各 1,300 發",
+    "src": "A"
+   }
+  ],
+  "atgm": {
+   "none": "沒有配反戰車飛彈",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  },
+  "aps": {
+   "none": "年代早於主動防禦系統",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "利蘭 L60 多燃料引擎",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Vickers MBT",
+    "德文維基百科：Vickers MBT"
+   ]
+  }
+ },
+ "aliases": [
+  "vickers-mbt",
+  "vijayanta"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Vickers MBT",
+   "url": "https://en.wikipedia.org/wiki/Vickers_MBT"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Vickers MBT",
+   "url": "https://de.wikipedia.org/wiki/Vickers_MBT"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

@@ -1,0 +1,125 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rarden",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "拉登機砲",
+  "en": "L21A1 RARDEN"
+ },
+ "year": 1970,
+ "maker": "皇家輕兵器廠，後由 BAE 系統接手",
+ "countries": [
+  "GB"
+ ],
+ "summary": "英國戰士步兵戰車的 30 公釐砲。三發一夾、要用手裝，射速不高，但彈殼往前拋、煙不會跑進砲塔。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 81,
+   "text": "砲管 2,440 mm 換算",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4,
+   "text": "最大 4 km",
+   "src": "B"
+  },
+  "rate_of_fire": {
+   "value": 90,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1175,
+   "text": "脫殼穿甲彈 1,175、榴彈 1,070",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：RARDEN",
+    "德文維基百科：Rarden (Kanone)"
+   ]
+  },
+  "weight_t": {
+   "value": 0.113,
+   "text": "110–113 公斤",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "30",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "90",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,175",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "三發一夾，手動裝填。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×170 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：RARDEN",
+    "德文維基百科：Rarden (Kanone)"
+   ]
+  },
+  "platform": [
+   {
+    "name": "彎刀式偵察車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "rarden",
+  "l21a1"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：RARDEN",
+   "url": "https://en.wikipedia.org/wiki/RARDEN"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Rarden (Kanone)",
+   "url": "https://de.wikipedia.org/wiki/Rarden_(Kanone)"
+  }
+ }
+}

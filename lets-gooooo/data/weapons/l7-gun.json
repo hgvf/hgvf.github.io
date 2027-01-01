@@ -1,0 +1,129 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "l7-gun",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "L7 線膛砲",
+  "en": "Royal Ordnance L7"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1950 年代後期設計",
+  "src": "A"
+ },
+ "maker": "英國皇家兵工廠",
+ "countries": [
+  "GB",
+  "DE",
+  "US",
+  "JP",
+  "KR",
+  "TW"
+ ],
+ "summary": "冷戰西方戰車的共同語言。百夫長先換上，豹 1、M60 與七四式也跟著用，到現在還看得到。",
+ "specs": {
+  "caliber_mm": {
+   "value": 105,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 52,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 4,
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 10,
+   "text": "最高 10",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Royal Ordnance L7",
+    "德文維基百科：Royal Ordnance L7"
+   ]
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Royal Ordnance L7",
+    "德文維基百科：Royal Ordnance L7"
+   ]
+  },
+  "weight_t": {
+   "value": 1.282,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "105",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "10",
+   "發/分",
+   "A"
+  ],
+  [
+   "倍徑",
+   "52",
+   "倍",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在主力戰車砲塔，也有國家拿來替老戰車升級。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "105×617 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "M68",
+    "note": "美國改型",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "l7-gun",
+  "m68",
+  "l7a3"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Royal Ordnance L7",
+   "url": "https://en.wikipedia.org/wiki/Royal_Ordnance_L7"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Royal Ordnance L7",
+   "url": "https://de.wikipedia.org/wiki/Royal_Ordnance_L7"
+  }
+ }
+}

@@ -8,7 +8,7 @@
 <link rel="icon" href="../art/icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="../css/font.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
 <link rel="stylesheet" href="../css/weapons.css">
 <link rel="stylesheet" href="../css/quiz.css">
 <!-- 給 agent：新增或補齊武器資料，請讀 ../AGENTS.md（規格：../data/spec/weapon-spec.json） -->
@@ -62,6 +62,7 @@
 <div class="ov" id="simOv"><div class="vsm" role="dialog" aria-label="攔截模擬"><div id="simBody"></div></div></div>
 <div class="ov" id="cmpOv"><div class="cmpm glass" role="dialog" aria-label="並排比較"><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px"><h3 style="font-size:24px">並排比較</h3><button class="ib" id="cmpX" aria-label="關閉">✕</button></div><div id="cmpBody"></div></div></div>
 <div class="tray glass" id="tray"></div>
+<script type="module" src="boot.js"></script>
 <script type="module" src="main.js"></script>
 </body>
 </html>

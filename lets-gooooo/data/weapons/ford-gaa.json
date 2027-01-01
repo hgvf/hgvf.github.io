@@ -1,0 +1,101 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ford-gaa",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "petrol",
+ "icon": "engine",
+ "name": {
+  "zh": "GAA 汽油引擎",
+  "en": "Ford GAA"
+ },
+ "year": 1940,
+ "maker": "福特",
+ "countries": [
+  "US"
+ ],
+ "summary": "全鋁 V8 戰車引擎。福特原本想替英國生產梅林引擎，談不成後拿那份心得自己做了一具，成了 M4A3 雪曼的動力。",
+ "specs": {
+  "power_shp": {
+   "value": 500,
+   "text": "2,600 轉時的淨輸出",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.667,
+   "text": "1,470 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 59 吋（1.50 m）、寬 33.25 吋、高 47.8 吋",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Ford GAA engine",
+    "英文維基百科：M26 Pershing"
+   ]
+  },
+  "fuel": {
+   "value": "汽油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "60 度 V8 水冷汽油引擎，32 氣門雙頂置凸輪軸",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "500",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.667",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "雙磁電機加雙火星塞，一組壞了還能走。衍生的 GAF 用在潘興戰車。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Ford GAA engine",
+    "英文維基百科：M26 Pershing"
+   ]
+  }
+ },
+ "aliases": [
+  "ford-gaa",
+  "ford gaf"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Ford GAA engine",
+   "url": "https://en.wikipedia.org/wiki/Ford_GAA_engine"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：M26 Pershing",
+   "url": "https://en.wikipedia.org/wiki/M26_Pershing"
+  }
+ }
+}

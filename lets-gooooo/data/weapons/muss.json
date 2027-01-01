@@ -1,0 +1,118 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "muss",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "soft",
+ "icon": "tank",
+ "name": {
+  "zh": "MUSS 多功能自衛系統",
+  "en": "MUSS"
+ },
+ "year": 2006,
+ "maker": "亨索爾特",
+ "countries": [
+  "DE",
+  "GB"
+ ],
+ "summary": "完全被動的軟殺系統：四顆感測頭看飛彈尾焰與雷射，再用干擾燈與煙幕讓飛彈找不到車。德國美洲獅步兵戰鬥車標配。",
+ "specs": {
+  "mode": {
+   "value": "紫外線飛彈警告加雷射警告，用紅外線干擾燈與煙幕彈反制",
+   "src": "A"
+  },
+  "role": {
+   "value": "干擾反戰車飛彈",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 150,
+   "text": "65–150",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MUSS (countermeasure)",
+    "德文維基百科：MUSS"
+   ]
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MUSS (countermeasure)",
+    "德文維基百科：MUSS"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MUSS (countermeasure)",
+    "德文維基百科：MUSS"
+   ]
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MUSS (countermeasure)",
+    "德文維基百科：MUSS"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "150",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "到 2020 年交了 342 套。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "name": "PMILDS 飛彈警告器",
+    "note": "源自 AN/AAR-60",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "puma",
+    "src": "A"
+   },
+   {
+    "id": "challenger-2",
+    "note": "英國測試",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "muss"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：MUSS (countermeasure)",
+   "url": "https://en.wikipedia.org/wiki/MUSS_(countermeasure)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：MUSS",
+   "url": "https://de.wikipedia.org/wiki/MUSS"
+  }
+ }
+}

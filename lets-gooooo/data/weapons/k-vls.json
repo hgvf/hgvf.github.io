@@ -1,0 +1,132 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "k-vls",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "role": "vls",
+ "icon": "vls",
+ "name": {
+  "zh": "K-VLS 韓國垂直發射系統",
+  "en": "Korean Vertical Launching System"
+ },
+ "year": 2003,
+ "maker": "韓國國防科學研究所設計，韓華製造",
+ "countries": [
+  "KR"
+ ],
+ "summary": "南韓自製的熱發射垂直發射系統，四格一組，防空、反潛、巡弋飛彈都放得下。",
+ "specs": {
+  "cells": {
+   "value": 4,
+   "text": "每組",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "每組長 3.0 m、寬 2.4 m、高 9.8 m（KVLS-II）",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Korean vertical launching system",
+    "法文維基百科：Système de lancement vertical coréen"
+   ]
+  },
+  "rate_of_fire_launch": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Korean vertical launching system",
+    "法文維基百科：Système de lancement vertical coréen"
+   ]
+  },
+  "role": {
+   "value": "防空、反潛與對地攻擊",
+   "src": "A"
+  },
+  "integration": {
+   "value": "熱發射；KVLS-II 加大排焰能力",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "待發格數",
+   "4",
+   "格",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "世宗大王級同時裝了 Mk 41 與 K-VLS。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "munition": [
+   {
+    "id": "km-sam",
+    "src": "A"
+   },
+   {
+    "id": "haeseong",
+    "src": "A"
+   },
+   {
+    "id": "hyunmoo-3",
+    "src": "A"
+   },
+   {
+    "id": "hong-sang-eo",
+    "note": "紅鯊反潛飛彈",
+    "src": "A"
+   },
+   {
+    "name": "K-SAAM 海弓防空飛彈",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Korean vertical launching system",
+    "法文維基百科：Système de lancement vertical coréen"
+   ]
+  },
+  "platform": [
+   {
+    "id": "sejong",
+    "src": "A"
+   },
+   {
+    "id": "dosan-class",
+    "note": "安昌浩級潛艦",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "k-vls",
+  "kvls",
+  "kvls-ii"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Korean vertical launching system",
+   "url": "https://en.wikipedia.org/wiki/Korean_vertical_launching_system"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Système de lancement vertical coréen",
+   "url": "https://fr.wikipedia.org/wiki/Système_de_lancement_vertical_coréen"
+  }
+ }
+}

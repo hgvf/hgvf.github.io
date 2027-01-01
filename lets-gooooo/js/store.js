@@ -6,7 +6,7 @@ const cache = {};
 export const getJSON = path => (cache[path] ??= fetch(ROOT + path, { cache: 'no-cache' }).then(r => {
   if (!r.ok) throw new Error(`${path} 讀取失敗（${r.status}）`);
   return r.json();
-}));
+}).catch(e => { delete cache[path]; throw e; }));
 export const spec = () => getJSON('data/spec/weapon-spec.json');
 
 /** The Firebase client is only loaded when it is reachable; offline the repo data still works. */
@@ -25,14 +25,21 @@ async function newer(kind, have, check) {
 }
 const byId = list => Object.fromEntries(list.map(r => [r.id, r]));
 
-export async function loadWeapons({ fresh = true, wait = 2500 } = {}) {
-  const map = byId((await getJSON('data/generated/weapons.json')).weapons);
-  if (fresh) {
-    const s = await spec();
-    const add = await Promise.race([newer('weapons', map, r => validateWeapon(r, s)), new Promise(ok => setTimeout(ok, wait, []))]);
-    for (const r of add) map[r.id] = r;
-  }
-  return map;
+/** Every weapon, cut down to what lists, links and comparisons need. The full record comes from loadWeapon(id). */
+export const loadWeapons = async () => byId((await getJSON('data/generated/weapon-index.json')).weapons);
+export const loadWeapon = id => getJSON(`data/weapons/${id}.json`);
+/** Records saved on the site since the last sync. Slow or offline is fine: the page does not wait for it. */
+export const newerWeapons = async map => { const s = await spec(); return newer('weapons', map, r => validateWeapon(r, s)); };
+const LIGHT = ['id', 'status', 'revision', 'kind', 'category', 'role', 'single', 'icon', 'name', 'year', 'year_text', 'maker', 'countries', 'branches', 'aliases', 'generation', 'class', 'hotspot', 'count', 'count_src', 'badge', 'suppliers', 'sim', 'derived', 'profile', 'mounted_on', 'fired_by', 'loadout', 'kpi', 'sources'];
+/** One line of weapon-index.json. No `schema`: that is how the site tells it from a full record. `filled` = [done, total]. */
+export function lightWeapon(r, spec, linked) {
+  const v = validateWeapon(r, spec, { linked }), o = Object.fromEntries(LIGHT.filter(k => r[k] !== undefined).map(k => [k, r[k]]));
+  o.filled = [v.done, v.total];
+  if (r.combat?.length) o.fights = r.combat.length;
+  if (r.signature?.length) o.signature = r.signature.map(s => ({ name: s.name }));
+  o.specs = Object.fromEntries(Object.entries(r.specs || {}).filter(([k, c]) => spec.fields[k]?.type === 'number' && c.value != null).map(([k, c]) => [k, { value: c.value, src: c.src, ...(!r.kpi?.length && c.text ? { text: c.text } : {}) }]));   // no kpi: the first specs stand in for it
+  o.equip = Object.fromEntries(Object.entries(r.equip || {}).map(([k, v]) => [k, Array.isArray(v) ? v.filter(x => x.id).map(({ id, note, src }) => ({ id, note, src })) : []]));   // empty slots stay, they fix the order of links
+  return o;
 }
 export async function loadBattleIndex({ fresh = true, wait = 2500 } = {}) {
   const map = byId((await getJSON('data/generated/battles.json')).battles);

@@ -1,0 +1,258 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "roland",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "missile",
+ "name": {
+  "zh": "羅蘭防空飛彈系統",
+  "en": "Roland (missile)"
+ },
+ "year": 1977,
+ "maker": "歐洲飛彈（今 MBDA）",
+ "countries": [
+  "FR",
+  "DE",
+  "AR",
+  "BR",
+  "IQ",
+  "ES",
+  "US"
+ ],
+ "summary": "法德合作的自走防空：一輛車上搜索、追蹤、發射全包，打完兩枚十秒自動裝好下兩枚。",
+ "specs": {
+  "range": {
+   "value": 8000,
+   "text": "500–6,300 m；羅蘭 3 到 8,000 m",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.5,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 5500,
+   "src": "A"
+  },
+  "launcher_vehicle": {
+   "value": "AMX-30R、貂鼠底盤或卡車方艙",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 2,
+   "text": "待發；車內另有 8 枚",
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "radar": {
+   "value": "脈衝都卜勒搜索雷達，15–18 km",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "mobility": {
+   "value": "履帶自走或方艙",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "8,000",
+   "",
+   "A"
+  ],
+  [
+   "射高",
+   "5,500",
+   "m",
+   "A"
+  ],
+  [
+   "待發飛彈",
+   "2",
+   "枚",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "美國也買過一個營的量，後來因為太貴收掉。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1980–1988",
+   "conflict": "兩伊戰爭",
+   "result": "伊拉克使用",
+   "src": "A"
+  },
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "result": "阿根廷在史坦利港擊落英軍海獵鷹",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "羅蘭飛彈",
+    "note": "長 2.4 m",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "雙聯裝發射筒",
+    "note": "車內 8 枚自動補充",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "脈衝都卜勒搜索雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "追蹤雷達",
+    "note": "羅蘭 2 起",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光學追蹤器",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有機砲",
+   "src": "A"
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  },
+  "chassis": [
+   {
+    "name": "AMX-30R 底盤",
+    "src": "A"
+   },
+   {
+    "name": "貂鼠步戰車底盤",
+    "src": "A"
+   }
+  ],
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Roland (missile)",
+    "法文維基百科：Roland (missile)"
+   ]
+  }
+ },
+ "aliases": [
+  "roland",
+  "roland 2"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Roland (missile)",
+   "url": "https://en.wikipedia.org/wiki/Roland_(missile)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Roland (missile)",
+   "url": "https://fr.wikipedia.org/wiki/Roland_(missile)"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

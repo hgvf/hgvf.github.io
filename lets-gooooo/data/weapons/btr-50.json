@@ -1,0 +1,236 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "btr-50",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "BTR-50 裝甲運兵車",
+  "en": "BTR-50"
+ },
+ "year": 1954,
+ "maker": "伏爾加格勒拖拉機廠",
+ "countries": [
+  "SU",
+  "EG",
+  "SY",
+  "IR",
+  "CU",
+  "VN"
+ ],
+ "summary": "把 PT-76 的車身拿來載兵，會游泳，能坐二十個人。早期沒有車頂，士兵要翻牆下車。",
+ "specs": {
+  "weight_t": {
+   "value": 14.5,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.08,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 3.14,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.03,
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "另載 20 名",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 44,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 400,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 240,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 16.6,
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "V-6 六缸柴油機",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 1250,
+   "text": "7.62 mm 1,250 發",
+   "src": "A"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  },
+  "bms": {
+   "na": "年代早於數位戰場管理系統"
+  },
+  "armor": {
+   "value": "正面 13 mm、側面 10 mm",
+   "src": "A"
+  },
+  "era": {
+   "na": "年代早於反應裝甲"
+  },
+  "soft_kill": {
+   "value": "指揮改良型 BTR-50PU 有煙幕彈",
+   "src": "A"
+  },
+  "fording_m": {
+   "na": "兩棲，會浮"
+  },
+  "obstacle": {
+   "value": "爬坡 60°（來源原文）、側傾 30°、直牆 1.1 m、壕溝 2.8 m",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  },
+  "troops": {
+   "value": 20,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "14.5",
+   "公噸",
+   "A"
+  ],
+  [
+   "最高速度",
+   "44",
+   "km/h",
+   "A"
+  ],
+  [
+   "馬力",
+   "240",
+   "hp",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "伊朗、埃及拿它渡河強襲。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1973",
+   "conflict": "贖罪日戰爭",
+   "result": "埃及用它渡過蘇伊士運河",
+   "src": "A"
+  },
+  {
+   "date": "2023",
+   "conflict": "俄烏戰爭",
+   "result": "俄軍把封存車拿出來用",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "沒有主砲",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "SGMB 7.62 mm 機槍",
+    "note": "1,250 發",
+    "src": "A"
+   },
+   {
+    "id": "kpv",
+    "note": "BTR-50PA",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  },
+  "aps": {
+   "none": "年代早於主動防禦系統",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "V-6 直列六缸柴油引擎",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BTR-50",
+    "德文維基百科：BTR-50"
+   ]
+  }
+ },
+ "aliases": [
+  "btr-50"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：BTR-50",
+   "url": "https://en.wikipedia.org/wiki/BTR-50"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：BTR-50",
+   "url": "https://de.wikipedia.org/wiki/BTR-50"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

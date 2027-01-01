@@ -1,0 +1,131 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk-30",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "MK 30 機砲",
+  "en": "Mauser MK 30"
+ },
+ "year": null,
+ "year_text": {
+  "text": "條目沒有列出服役年份",
+  "src": "A"
+ },
+ "maker": "毛瑟（今萊茵金屬）",
+ "countries": [
+  "DE",
+  "AT",
+  "ES"
+ ],
+ "summary": "彪馬步兵戰車的 30 公釐機砲，新的 ABM 型可以設定砲彈在空中炸開，打躲在掩體後面的目標。",
+ "specs": {
+  "caliber_mm": {
+   "value": 30,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 86,
+   "text": "砲管 2,588 mm 換算",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 3,
+   "text": "有效 3 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 700,
+   "text": "MK 30-1 800、MK 30-2 700",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": null,
+   "searched": [
+    "德文維基百科：MK 30",
+    "英文維基百科：Puma (German infantry fighting vehicle)"
+   ]
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "德文維基百科：MK 30",
+    "英文維基百科：Puma (German infantry fighting vehicle)"
+   ]
+  },
+  "weight_t": {
+   "value": 0.198,
+   "text": "MK 30-2/ABM 0.198、MK 30-2 0.173",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "30",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "700",
+   "發/分",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [
+  [
+   "改型",
+   "MK 30-1：初型，每分鐘 800 發；MK 30-2：改良型，每分鐘 700 發；MK 30-2/ABM：可打空炸彈藥",
+   "A"
+  ]
+ ],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "彪馬的無人砲塔由車內遙控射擊。",
+   "src": "B"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "30×173 mm 彈藥",
+    "src": "A"
+   },
+   {
+    "name": "空炸彈藥（ABM）",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "德文維基百科：MK 30",
+    "英文維基百科：Puma (German infantry fighting vehicle)"
+   ]
+  }
+ },
+ "aliases": [
+  "mk-30"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：MK 30",
+   "url": "https://de.wikipedia.org/wiki/MK_30"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Puma (German infantry fighting vehicle)",
+   "url": "https://en.wikipedia.org/wiki/Puma_(German_infantry_fighting_vehicle)"
+  }
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ot-64",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "apc",
+ "icon": "tank",
+ "name": {
+  "zh": "OT-64 SKOT 裝甲運兵車",
+  "en": "OT-64 SKOT"
+ },
+ "year": 1963,
+ "maker": "波蘭 FSC、捷克太脫拉",
+ "countries": [
+  "CZ",
+  "PL",
+  "IN",
+  "MA",
+  "IQ"
+ ],
+ "summary": "捷克出引擎底盤、波蘭出車殼，不想用蘇聯 BTR-60 的兩個小弟自己做的八輪車，後門下車比蘇聯車安全得多。",
+ "specs": {
+  "weight_t": {
+   "value": 14.5,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 7.44,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.55,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.71,
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "另載 18 名",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 94,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 710,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 177,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 12.4,
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "太脫拉 T-928-14 V8 柴油機",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  },
+  "sensors": {
+   "value": "有夜視裝備",
+   "src": "A"
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  },
+  "bms": {
+   "na": "年代早於數位戰場管理系統"
+  },
+  "armor": {
+   "value": "6–13 mm",
+   "src": "A"
+  },
+  "era": {
+   "na": "年代早於反應裝甲"
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  },
+  "fording_m": {
+   "na": "兩棲，水上時速 9 km"
+  },
+  "obstacle": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  },
+  "built_count": {
+   "value": 4500,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "5.3 萬美元（1967，摩洛哥）",
+   "src": "A"
+  },
+  "troops": {
+   "value": 18,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "14.5",
+   "公噸",
+   "A"
+  ],
+  [
+   "最高速度",
+   "94",
+   "km/h",
+   "A"
+  ],
+  [
+   "馬力",
+   "177",
+   "hp",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "八輪驅動，下水時車尾兩具螺旋槳推進。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1968",
+   "conflict": "布拉格之春",
+   "result": "雙方部隊都有這款車",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "kpv",
+    "note": "14.5 mm，OT-64A 型",
+    "src": "A"
+   }
+  ],
+  "mg": [
+   {
+    "name": "PKT 7.62 mm 機槍",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  },
+  "aps": {
+   "none": "年代早於主動防禦系統",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "太脫拉 T-928-14 氣冷 V8 柴油引擎",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：OT-64 SKOT",
+    "德文維基百科：OT-64 SKOT"
+   ]
+  }
+ },
+ "aliases": [
+  "ot-64",
+  "skot"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：OT-64 SKOT",
+   "url": "https://en.wikipedia.org/wiki/OT-64_SKOT"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：OT-64 SKOT",
+   "url": "https://de.wikipedia.org/wiki/OT-64_SKOT"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

@@ -1,0 +1,131 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "shtora",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "soft",
+ "icon": "tank",
+ "name": {
+  "zh": "窗簾-1 光電干擾系統",
+  "en": "Shtora-1"
+ },
+ "year": 1988,
+ "maker": "聖彼得堡運輸機械研究院",
+ "countries": [
+  "SU",
+  "RU",
+  "UA"
+ ],
+ "summary": "T-90 砲塔前面兩顆紅眼睛。不攔截飛彈，而是發出紅外線騙飛彈的導引裝置，再噴煙把自己遮起來。",
+ "specs": {
+  "mode": {
+   "value": "兩具紅外線干擾燈，加雷射警告與煙幕彈",
+   "src": "A"
+  },
+  "role": {
+   "value": "干擾線導與雷射導引反戰車飛彈、雷射測距",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 400,
+   "text": "資訊欄另寫 350",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shtora-1",
+    "俄文維基百科：Штора-1"
+   ]
+  },
+  "coverage": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shtora-1",
+    "俄文維基百科：Штора-1"
+   ]
+  },
+  "reaction_time_s": {
+   "value": 3,
+   "text": "張開 15 m 高、20 m 寬的煙幕",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 12,
+   "text": "管煙幕彈",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "400",
+   "kg",
+   "A"
+  ],
+  [
+   "待發彈藥",
+   "12",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "被雷射照到時會自動把砲塔轉向威脅的方向。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shtora-1",
+    "俄文維基百科：Штора-1"
+   ]
+  },
+  "platform": [
+   {
+    "id": "t-90",
+    "src": "A"
+   },
+   {
+    "id": "t-80",
+    "src": "A"
+   },
+   {
+    "id": "t-84",
+    "src": "A"
+   },
+   {
+    "id": "bmp-3",
+    "note": "BMP-3M",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "shtora",
+  "shtora-1",
+  "штора"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Shtora-1",
+   "url": "https://en.wikipedia.org/wiki/Shtora-1"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Штора-1",
+   "url": "https://ru.wikipedia.org/wiki/Штора-1"
+  }
+ }
+}

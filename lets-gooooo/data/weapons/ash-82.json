@@ -1,0 +1,117 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ash-82",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "piston",
+ "icon": "engine",
+ "name": {
+  "zh": "ASh-82 發動機",
+  "en": "Shvetsov ASh-82"
+ },
+ "year": 1940,
+ "maker": "什韋佐夫設計局",
+ "countries": [
+  "SU",
+  "CN",
+  "PL",
+  "DD"
+ ],
+ "summary": "蘇聯把萊特旋風縮短行程、改成公制做出來的十四缸引擎。換上它，沒人想飛的 LaGG-3 變成了 La-5；戰後又裝進 Mi-4 直升機。",
+ "specs": {
+  "power_shp": {
+   "value": 1900,
+   "text": "2,600 轉起飛馬力",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 1.02,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 2,100 mm、直徑 1,260 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shvetsov ASh-82",
+    "俄文維基百科：АШ-82"
+   ]
+  },
+  "fuel": {
+   "value": "90–100 辛烷值汽油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "雙排 14 缸氣冷星形，附增壓器",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "1,900",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "1.02",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "戰鬥機、轟炸機、客機、直升機都用過。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Shvetsov ASh-82",
+    "俄文維基百科：АШ-82"
+   ]
+  },
+  "platform": [
+   {
+    "name": "La-5 戰鬥機",
+    "src": "A"
+   },
+   {
+    "name": "Tu-2 轟炸機",
+    "src": "A"
+   },
+   {
+    "name": "Il-14 運輸機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "ash-82",
+  "m-82"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Shvetsov ASh-82",
+   "url": "https://en.wikipedia.org/wiki/Shvetsov_ASh-82"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АШ-82",
+   "url": "https://ru.wikipedia.org/wiki/АШ-82"
+  }
+ }
+}

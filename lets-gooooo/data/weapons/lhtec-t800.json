@@ -1,0 +1,117 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lhtec-t800",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "turboshaft",
+ "icon": "engine",
+ "name": {
+  "zh": "T800 渦輪軸發動機",
+  "en": "LHTEC T800 / CTS800"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1988 年獲選為 LHX 動力",
+  "src": "A"
+ },
+ "maker": "LHTEC（勞斯萊斯與漢威合資）",
+ "countries": [
+  "US",
+  "GB",
+  "TR"
+ ],
+ "summary": "原本是給卡曼契匿蹤直升機的引擎。直升機取消了，引擎活了下來，野貓與 T129 都用它的外銷型 CTS800。",
+ "specs": {
+  "power_shp": {
+   "value": 1563,
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.143,
+   "text": "315 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 31.5 吋（0.80 m）",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "每馬力小時耗油約 0.459 磅",
+   "src": "A"
+  },
+  "fuel": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LHTEC T800",
+    "德文維基百科：LHTEC T800"
+   ]
+  },
+  "engine_type": {
+   "value": "雙級離心壓縮機、自由渦輪的渦輪軸發動機",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "1,563",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.143",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "海軍版野貓與土耳其的攻擊直升機都裝兩具。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LHTEC T800",
+    "德文維基百科：LHTEC T800"
+   ]
+  },
+  "platform": [
+   {
+    "id": "aw159",
+    "src": "A"
+   },
+   {
+    "id": "t129",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "lhtec-t800",
+  "cts800",
+  "t800"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：LHTEC T800",
+   "url": "https://en.wikipedia.org/wiki/LHTEC_T800"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：LHTEC T800",
+   "url": "https://de.wikipedia.org/wiki/LHTEC_T800"
+  }
+ }
+}

@@ -1,0 +1,143 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sniper",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "pod",
+ "icon": "radar",
+ "name": {
+  "zh": "狙擊手瞄準莢艙",
+  "en": "AN/AAQ-33 Sniper ATP"
+ },
+ "year": null,
+ "year_text": {
+  "text": "2001 年起生產",
+  "src": "B"
+ },
+ "maker": "洛克希德馬丁",
+ "countries": [
+  "US",
+  "GB",
+  "CA",
+  "TW",
+  "KR",
+  "SA",
+  "NO",
+  "PK"
+ ],
+ "summary": "楔形的藍寶石窗口是它的招牌。看得清楚、鎖得穩，讓飛機離目標老遠就能投雷射導引炸彈。",
+ "specs": {
+  "mode": {
+   "value": "前視紅外線、電視、雷射指示與測距、雷射光點追蹤",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP"
+   ]
+  },
+  "role": {
+   "value": "辨識目標、自動追蹤、產生 GPS 座標、導引炸彈",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP"
+   ]
+  },
+  "weight_kg": {
+   "value": 202,
+   "text": "446 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 98.2 吋（2.5 m）、直徑 11.9 吋",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Sniper Advanced Targeting Pod",
+    "德文維基百科：Sniper ATP"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "202",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "外銷型叫 PANTERA。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "eots",
+    "note": "F-35 內建的同門系統",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "f-15e",
+    "src": "A"
+   },
+   {
+    "id": "a-10",
+    "src": "A"
+   },
+   {
+    "id": "b-1b",
+    "src": "A"
+   },
+   {
+    "id": "b-52",
+    "src": "A"
+   },
+   {
+    "id": "f-2",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "sniper",
+  "aaq-33",
+  "sniper xr",
+  "pantera"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Sniper Advanced Targeting Pod",
+   "url": "https://en.wikipedia.org/wiki/Sniper_Advanced_Targeting_Pod"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Sniper ATP",
+   "url": "https://de.wikipedia.org/wiki/Sniper_ATP"
+  }
+ }
+}

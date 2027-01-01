@@ -1,0 +1,128 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "76mm-m1",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "M1 76 公釐戰車砲",
+  "en": "76 mm M1"
+ },
+ "year": 1942,
+ "maker": "美國陸軍軍械部",
+ "countries": [
+  "US"
+ ],
+ "summary": "給雪曼補火力的長砲管，1942 年就試射，前線到 1944 年 7 月才肯用。M18 地獄貓也裝這門砲。",
+ "specs": {
+  "caliber_mm": {
+   "value": 76.2,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 52,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 8.05,
+   "text": "8,805 碼",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": null,
+   "searched": [
+    "英文維基百科：76 mm gun M1",
+    "法文維基百科：Canon de 76 mm M1"
+   ]
+  },
+  "muzzle_velocity_ms": {
+   "value": 792,
+   "text": "M62 穿甲彈",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 11.2,
+   "text": "M62 穿甲彈整發重量",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.518,
+   "text": "1,141 磅",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "76.2",
+   "mm",
+   "A"
+  ],
+  [
+   "初速",
+   "792",
+   "m/s",
+   "A"
+  ],
+  [
+   "倍徑",
+   "52",
+   "倍",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在 M4 的改良型與 M18 驅逐戰車，專打德國重裝甲。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "M62 穿甲彈",
+    "src": "A"
+   },
+   {
+    "name": "M93 高速穿甲彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：76 mm gun M1",
+    "法文維基百科：Canon de 76 mm M1"
+   ]
+  },
+  "platform": [
+   {
+    "name": "M18 地獄貓驅逐戰車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "76mm-m1"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：76 mm gun M1",
+   "url": "https://en.wikipedia.org/wiki/76_mm_gun_M1"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Canon de 76 mm M1",
+   "url": "https://fr.wikipedia.org/wiki/Canon_de_76_mm_M1"
+  }
+ }
+}

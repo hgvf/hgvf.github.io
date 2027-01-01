@@ -1,0 +1,107 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "v-1710",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "piston",
+ "icon": "engine",
+ "name": {
+  "zh": "V-1710 發動機",
+  "en": "Allison V-1710"
+ },
+ "year": 1930,
+ "maker": "艾里遜",
+ "countries": [
+  "US"
+ ],
+ "summary": "二戰美國自己設計、產量最多的水冷引擎，P-38、P-39、P-40 與早期 P-51 都用它。配上渦輪增壓才有高空表現。",
+ "specs": {
+  "power_shp": {
+   "value": 1500,
+   "text": "3,000 轉起飛馬力",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.633,
+   "text": "1,395 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 86 吋（2.18 m）、寬 29.3 吋、高 37.6 吋",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Allison V-1710",
+    "德文維基百科：Allison V-1710"
+   ]
+  },
+  "fuel": {
+   "value": "100/130 辛烷值汽油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "60 度 V12 水冷四行程，28 公升",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "1,500",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.633",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "P-38 靠渦輪增壓飛高空；沒有渦輪的 P-40 就只能在中低空打。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Allison V-1710",
+    "德文維基百科：Allison V-1710"
+   ]
+  },
+  "platform": [
+   {
+    "name": "P-39 空中眼鏡蛇",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "v-1710",
+  "allison"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Allison V-1710",
+   "url": "https://en.wikipedia.org/wiki/Allison_V-1710"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Allison V-1710",
+   "url": "https://de.wikipedia.org/wiki/Allison_V-1710"
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rh-202",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "Rh 202 機砲",
+  "en": "Rheinmetall Mk 20 Rh 202"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1968–1969 年部隊試用",
+  "src": "B"
+ },
+ "maker": "萊茵金屬",
+ "countries": [
+  "DE",
+  "AR"
+ ],
+ "summary": "西德的 20 公釐機砲，貂鼠步兵戰車、山貓偵察車與海軍艦艇都裝，也有牽引雙管的防空型。",
+ "specs": {
+  "caliber_mm": {
+   "value": 20,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 100,
+   "text": "砲管 2,002 mm 換算",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 1.6,
+   "text": "對高速飛機 1.6 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 1030,
+   "text": "880–1,030",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1044,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 0.134,
+   "text": "全口徑彈；脫殼穿甲彈 0.108",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.083,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "20",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "1,030",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,044",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在步兵戰車砲塔，打步兵、輕車輛與低空飛機。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "20×139 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": [
+   {
+    "name": "牽引雙管防空型",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "山貓偵察車",
+    "src": "A"
+   },
+   {
+    "name": "鼬鼠空降戰車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "rh-202",
+  "mk-20"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Rheinmetall Mk 20 Rh-202",
+   "url": "https://en.wikipedia.org/wiki/Rheinmetall_Mk_20_Rh-202"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Rh 202",
+   "url": "https://de.wikipedia.org/wiki/Rh_202"
+  }
+ }
+}

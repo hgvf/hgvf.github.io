@@ -1,0 +1,115 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pirate",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "irst",
+ "icon": "radar",
+ "name": {
+  "zh": "海盜紅外線搜索追蹤系統",
+  "en": "EuroFIRST PIRATE"
+ },
+ "year": 2007,
+ "maker": "EuroFIRST（李奧納多、泰雷茲、Tecnobit）",
+ "countries": [
+  "IT",
+  "GB",
+  "ES",
+  "AT",
+  "KW"
+ ],
+ "summary": "颱風戰鬥機擋風玻璃左前方那顆球。不發射電波就能在幾十公里外找飛機，匿蹤機的熱也藏不住。",
+ "specs": {
+  "mode": {
+   "value": "被動紅外線搜索追蹤，也能當前視紅外線用",
+   "src": "A"
+  },
+  "band": {
+   "value": "紅外線",
+   "src": "A"
+  },
+  "role": {
+   "value": "被動偵測與追蹤空中目標、夜間導航影像",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 74,
+   "text": "公開只說超過這個距離",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 48,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：EuroFIRST PIRATE",
+    "德文維基百科：EuroFIRST PIRATE"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：EuroFIRST PIRATE",
+    "德文維基百科：EuroFIRST PIRATE"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "偵測距離",
+   "74",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "48",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "軟體更新一直在增加探測距離。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "captor",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "eurofighter-typhoon",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "pirate"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：EuroFIRST PIRATE",
+   "url": "https://en.wikipedia.org/wiki/EuroFIRST_PIRATE"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：EuroFIRST PIRATE",
+   "url": "https://de.wikipedia.org/wiki/EuroFIRST_PIRATE"
+  }
+ }
+}

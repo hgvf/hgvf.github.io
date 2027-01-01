@@ -1,0 +1,110 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tarps",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "recon",
+ "icon": "radar",
+ "name": {
+  "zh": "TARPS 戰術偵察莢艙",
+  "en": "TARPS"
+ },
+ "year": 1981,
+ "maker": "格魯曼",
+ "countries": [
+  "US"
+ ],
+ "summary": "F-14 肚子下面那根超大的照相莢艙，5 公尺多長。本來只是臨時湊合，結果一路用到 F-14 退役。",
+ "specs": {
+  "mode": {
+   "value": "三個相機艙，分裝不同相機向下拍",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tactical Airborne Reconnaissance Pod System",
+    "法文維基百科：TARPS"
+   ]
+  },
+  "role": {
+   "value": "空中照相偵察",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tactical Airborne Reconnaissance Pod System",
+    "法文維基百科：TARPS"
+   ]
+  },
+  "weight_kg": {
+   "value": 839,
+   "text": "1,850 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 17 呎（5.2 m）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tactical Airborne Reconnaissance Pod System",
+    "法文維基百科：TARPS"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "839",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "掛在兩具引擎中間的通道右側。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tactical Airborne Reconnaissance Pod System",
+    "法文維基百科：TARPS"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-14",
+    "note": "專門改過的 F-14A/B",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "tarps"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Tactical Airborne Reconnaissance Pod System",
+   "url": "https://en.wikipedia.org/wiki/Tactical_Airborne_Reconnaissance_Pod_System"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：TARPS",
+   "url": "https://fr.wikipedia.org/wiki/TARPS"
+  }
+ }
+}

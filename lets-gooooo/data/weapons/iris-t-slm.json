@@ -1,0 +1,273 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "iris-t-slm",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "IRIS-T SLM 中程防空系統",
+  "en": "IRIS-T SLM"
+ },
+ "year": 2022,
+ "maker": "Diehl Defence",
+ "countries": [
+  "DE",
+  "UA",
+  "EG",
+  "EE"
+ ],
+ "branches": {
+  "DE": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "EE": [
+   "army"
+  ]
+ },
+ "summary": "德國把 IRIS-T 空對空飛彈放大改成的中程防空系統，2022 年 10 月第一套直接送到烏克蘭上戰場，比德軍自己還早用到。",
+ "specs": {
+  "range": {
+   "value": 40,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  },
+  "ceiling_m": {
+   "value": 20000,
+   "text": "20 km",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 8,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "戰術作業中心、後勤支援單元、雷達與 3–4 輛飛彈車",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  },
+  "integration": {
+   "value": "採模組化設計，可搭配多種主動相位陣列雷達與光電裝置，也能併入共同防空指管網",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "飛彈以無線電資料鏈接收初段指令修正",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  },
+  "emplace_min": {
+   "value": 10,
+   "text": "發射車抵達後約 10 分鐘可發射",
+   "src": "B"
+  },
+  "mobility": {
+   "value": "輪型卡車自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  },
+  "unit_cost": {
+   "value": "每套約 1.4 億歐元（2022 年度）；飛彈每枚約 25–56 萬歐元",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "40",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "20,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "2022",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "短程的 SLS 射程 12 km；長程的 SLX 射程 80 km，仍在發展。",
+ "usage": [
+  {
+   "text": "先以 GPS 輔助慣性導引飛向目標，末段才打開抗干擾的紅外線尋標器。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-10 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "攔截飛機、巡弋飛彈與無人機",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "IRIS-T SL 飛彈",
+    "note": "130 kg、1,000 m/s、紅外線影像導引",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "卡車式垂直發射架",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "Hensoldt TRML-4D",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "Hensoldt TRML-4D",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線影像尋標器",
+    "note": "裝在飛彈上，末段才啟動",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "Airbus Fortion IBMS-FC 射控系統",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "MAN HX2 卡車",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：IRIS-T SL",
+    "德文維基百科：IRIS-T SLM"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Ukrainian Air Force",
+   "zh": "烏克蘭空軍",
+   "country": "UA",
+   "branch": "空軍",
+   "status": "active",
+   "note": "SLM 訂 12 套，陸續交付",
+   "src": "A"
+  },
+  {
+   "name": "German Air Force",
+   "zh": "德國空軍",
+   "country": "DE",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 2,
+   "note": "可運作的射擊單位；另訂 4 套",
+   "src": "A"
+  },
+  {
+   "name": "Egypt",
+   "zh": "埃及",
+   "country": "EG",
+   "branch": "防空軍",
+   "status": "active",
+   "qty": 7,
+   "note": "2018 年訂購的 SLM 套數",
+   "src": "A"
+  },
+  {
+   "name": "Estonia",
+   "zh": "愛沙尼亞",
+   "country": "EE",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 1,
+   "note": "2026 年 6 月交付首套，另訂 2 套",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "iris-t slm",
+  "iris-t sl",
+  "iris-t"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：IRIS-T SL",
+   "url": "https://en.wikipedia.org/wiki/IRIS-T_SL"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：IRIS-T SLM",
+   "url": "https://de.wikipedia.org/wiki/IRIS-T_SLM"
+  }
+ }
+}

@@ -1,0 +1,316 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hq-9",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "紅旗-9 防空飛彈系統",
+  "en": "HQ-9 (CH-SA-9)"
+ },
+ "year": 2001,
+ "maker": "中國航天科工集團（CASIC）",
+ "countries": [
+  "CN",
+  "PK",
+  "AZ",
+  "MA",
+  "TM",
+  "UZ"
+ ],
+ "branches": {
+  "CN": [
+   "air",
+   "navy"
+  ],
+  "PK": [
+   "army",
+   "air"
+  ],
+  "AZ": [
+   "ad"
+  ],
+  "MA": [
+   "air"
+  ],
+  "TM": [
+   "air"
+  ],
+  "UZ": [
+   "air"
+  ]
+ },
+ "summary": "中國的長程防空主力，設計融合 S-300 與西方技術。海軍的海紅旗-9 裝在驅逐艦上，外銷型稱 FD-2000。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "基本型 120；B 型 260；外銷型 125",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "ceiling_m": {
+   "value": 50000,
+   "text": "50 km（HQ-9B）",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "src": "B"
+  },
+  "battery_layout": {
+   "value": "一個旅約 48 輛發射車、192 枚飛彈，指揮車、控制車、照射雷達車與搜索雷達車各 6 輛",
+   "src": "B"
+  },
+  "fire_control_radar": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "integration": {
+   "value": "慣性、中途上鏈與末段主動雷達；可與其他中國防空系統的射控雷達搭配",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "中途以上鏈修正航向，經飛彈追蹤（TVM）",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "mobility": {
+   "value": "8×8 重型越野車自走",
+   "src": "B"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "50,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "2001",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "HQ-9B 增程、HQ-9C 強化攔截彈道飛彈、HHQ-9 為艦載型；條目沒有逐一寫明年份。",
+ "usage": [
+  {
+   "text": "國土長程防空，海軍型為艦隊區域防空。",
+   "src": "A"
+  },
+  {
+   "text": "2013 年曾以外銷型 FD-2000 贏得土耳其標案。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2025-05",
+   "conflict": "印巴衝突",
+   "who": "巴基斯坦",
+   "result": "首次投入實戰",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "HQ-9 飛彈",
+    "note": "約 2,000 kg、4.2 馬赫、彈頭 180 kg",
+    "src": "A"
+   },
+   {
+    "name": "HQ-9B",
+    "note": "射程 260 km，加紅外線尋標器",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "8×8 發射車",
+    "note": "每車 4 枚",
+    "src": "B"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "SJ-212 遠程搜索雷達",
+    "src": "B"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "radar_fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-9",
+    "中文維基百科：红旗-9中远程防空导弹"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "PLA Air Force",
+   "zh": "中國人民解放軍空軍",
+   "country": "CN",
+   "branch": "空軍",
+   "status": "active",
+   "note": "2024 年約 196 具 HQ-9、96 具 HQ-9B",
+   "src": "A"
+  },
+  {
+   "name": "Pakistan Army",
+   "zh": "巴基斯坦陸軍",
+   "country": "PK",
+   "branch": "陸軍",
+   "status": "active",
+   "note": "HQ-9P",
+   "src": "A"
+  },
+  {
+   "name": "Pakistan Air Force",
+   "zh": "巴基斯坦空軍",
+   "country": "PK",
+   "branch": "空軍",
+   "status": "active",
+   "note": "HQ-9BE",
+   "src": "A"
+  },
+  {
+   "name": "Royal Moroccan Air Force",
+   "zh": "摩洛哥皇家空軍",
+   "country": "MA",
+   "branch": "空軍",
+   "status": "active",
+   "note": "2021 年接收 FD-2000B",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "hq-9",
+  "红旗-9",
+  "fd-2000",
+  "hhq-9",
+  "海紅旗-9",
+  "ch-sa-9"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：HQ-9",
+   "url": "https://en.wikipedia.org/wiki/HQ-9"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "中文維基百科：红旗-9中远程防空导弹",
+   "url": "https://zh.wikipedia.org/wiki/红旗-9中远程防空导弹"
+  }
+ }
+}

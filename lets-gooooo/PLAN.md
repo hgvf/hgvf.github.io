@@ -22,6 +22,8 @@ agent 找資料 ─→ JSON ─┬─→ 網站「新增」─→ Firestore ─�
                       └─→ lets.mjs import ──────────────┴─→ data/ ─→ build ─→ data/generated/
 ```
 
+網站不會一次下載全部資料：清單、連結與同類比較用 `data/generated/weapon-index.json`（每筆一行的精簡版，欄位見 `js/store.js` 的 `lightWeapon`），打開某件武器才讀 `data/weapons/<id>.json`。首頁只讀 `portal.json` 和當天那一筆。新功能若要用到精簡版沒有的欄位，先等 `full(id)`，不要把欄位加回索引。
+
 ## 文件
 
 | 要做的事 | 看哪裡 |

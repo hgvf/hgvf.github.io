@@ -1,0 +1,122 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "atflir",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "pod",
+ "icon": "radar",
+ "name": {
+  "zh": "ATFLIR 先進瞄準莢艙",
+  "en": "AN/ASQ-228 ATFLIR"
+ },
+ "year": 2003,
+ "maker": "雷神",
+ "countries": [
+  "US",
+  "AU",
+  "CH",
+  "MY",
+  "FI"
+ ],
+ "summary": "美國海軍超級大黃蜂用的瞄準莢艙，貼在機身側面。那幾支有名的「不明飛行物」影片就是它拍的。",
+ "specs": {
+  "mode": {
+   "value": "熱像儀、低照度電視、雷射測距與指示、雷射光點追蹤",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/ASQ-228 ATFLIR",
+    "日文維基百科：AN/ASQ-228"
+   ]
+  },
+  "role": {
+   "value": "導航與目標標定",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 64,
+   "text": "斜距 40 哩",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 191,
+   "text": "420 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 72 吋（1.83 m）",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/ASQ-228 ATFLIR",
+    "日文維基百科：AN/ASQ-228"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "偵測距離",
+   "64",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "191",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "高度到 5 萬呎都能用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "nite-hawk",
+    "note": "被它取代",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   },
+   {
+    "name": "F/A-18E/F 超級大黃蜂",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "atflir",
+  "asq-228"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：AN/ASQ-228 ATFLIR",
+   "url": "https://en.wikipedia.org/wiki/AN/ASQ-228_ATFLIR"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AN/ASQ-228",
+   "url": "https://ja.wikipedia.org/wiki/AN/ASQ-228"
+  }
+ }
+}

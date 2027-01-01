@@ -1,0 +1,125 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "lantirn",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "pod",
+ "icon": "radar",
+ "name": {
+  "zh": "藍盾夜間導航瞄準莢艙",
+  "en": "LANTIRN (AN/AAQ-13/14)"
+ },
+ "year": 1987,
+ "maker": "馬丁馬瑞塔（今洛克希德馬丁）",
+ "countries": [
+  "US",
+  "SG",
+  "KR",
+  "GR",
+  "TR",
+  "TW",
+  "EG"
+ ],
+ "summary": "一次掛兩具：左邊看地形讓飛機晚上貼地飛，右邊找目標打雷射。波灣戰爭時只有少數 F-15E 分得到。",
+ "specs": {
+  "mode": {
+   "value": "導航莢艙：地形跟隨雷達加紅外線；瞄準莢艙：前視紅外線加雷射指示",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LANTIRN",
+    "德文維基百科：LANTIRN"
+   ]
+  },
+  "role": {
+   "value": "夜間低空穿透與精準投彈",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LANTIRN",
+    "德文維基百科：LANTIRN"
+   ]
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LANTIRN",
+    "德文維基百科：LANTIRN"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LANTIRN",
+    "德文維基百科：LANTIRN"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LANTIRN",
+    "德文維基百科：LANTIRN"
+   ]
+  }
+ },
+ "kpi": [],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "外銷降級版 AAQ-20 探路者拿掉了地形雷達。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：LANTIRN",
+    "德文維基百科：LANTIRN"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-15e",
+    "src": "A"
+   },
+   {
+    "id": "f-16c",
+    "src": "A"
+   },
+   {
+    "id": "f-14",
+    "note": "只用瞄準莢艙",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "lantirn",
+  "aaq-13",
+  "aaq-14",
+  "pathfinder"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：LANTIRN",
+   "url": "https://en.wikipedia.org/wiki/LANTIRN"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：LANTIRN",
+   "url": "https://de.wikipedia.org/wiki/LANTIRN"
+  }
+ }
+}

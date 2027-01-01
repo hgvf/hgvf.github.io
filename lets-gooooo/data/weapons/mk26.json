@@ -1,0 +1,125 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mk26",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "launcher",
+ "role": "rail",
+ "icon": "vls",
+ "name": {
+  "zh": "Mk 26 雙臂飛彈發射架",
+  "en": "Mark 26 GMLS"
+ },
+ "year": 1976,
+ "maker": "FMC／聯合防務／BAE",
+ "countries": [
+  "US",
+  "TW"
+ ],
+ "summary": "反應與射速最快的旋臂發射架，一個人坐在控制台就能操作。後來被不用轉頭的 Mk 41 垂直發射取代。",
+ "specs": {
+  "cells": {
+   "value": 64,
+   "text": "24–64，依 Mod 0 到 5",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 26 missile launcher",
+    "法文維基百科：Lance-missiles Mark 26"
+   ]
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 26 missile launcher",
+    "法文維基百科：Lance-missiles Mark 26"
+   ]
+  },
+  "rate_of_fire_launch": {
+   "value": "每 9 秒兩枚，兩枚間隔 1 秒",
+   "src": "A"
+  },
+  "role": {
+   "value": "艦隊防空與反潛",
+   "src": "A"
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 26 missile launcher",
+    "法文維基百科：Lance-missiles Mark 26"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "待發格數",
+   "64",
+   "格",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "一共 26 套裝在 13 艘船上；基隆級從 2005 年用到現在。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "munition": [
+   {
+    "id": "sm2",
+    "src": "A"
+   },
+   {
+    "id": "asroc",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Mark 26 missile launcher",
+    "法文維基百科：Lance-missiles Mark 26"
+   ]
+  },
+  "platform": [
+   {
+    "id": "kee-lung-class",
+    "src": "A"
+   },
+   {
+    "id": "virginia-class-cruiser",
+    "src": "A"
+   },
+   {
+    "name": "提康德羅加級巡洋艦（前五艘）",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "mk26",
+  "mk 26 gmls"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Mark 26 missile launcher",
+   "url": "https://en.wikipedia.org/wiki/Mark_26_missile_launcher"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Lance-missiles Mark 26",
+   "url": "https://fr.wikipedia.org/wiki/Lance-missiles_Mark_26"
+  }
+ }
+}

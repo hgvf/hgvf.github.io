@@ -1,0 +1,198 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "redstone",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "PGM-11 紅石飛彈",
+  "en": "PGM-11 Redstone"
+ },
+ "year": 1958,
+ "maker": "Chrysler；陸軍彈道飛彈局（ABMA）設計",
+ "countries": [
+  "US"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ]
+ },
+ "summary": "V-2 的直系後代，由馮布朗團隊在美國研製，是美國第一種大型彈道飛彈。改裝後送上美國第一顆衛星，也把第一位美國太空人送上太空。",
+ "specs": {
+  "range": {
+   "value": 323,
+   "text": "93–323（57.5–201 哩）",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 6,
+   "text": "5–6 馬赫（重返大氣層時）",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 27763,
+   "text": "61,207 磅",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 21.1,
+   "text": "69.3 呎",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 178,
+   "text": "5.83 呎",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": 2860,
+   "text": "6,305 磅",
+   "src": "A"
+  },
+  "accuracy_cep_m": {
+   "value": 300,
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PGM-11 Redstone",
+    "俄文維基百科：PGM-11 Redstone"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PGM-11 Redstone",
+    "俄文維基百科：PGM-11 Redstone"
+   ]
+  },
+  "basing": {
+   "value": "機動部署，直立在發射台上發射",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": 15,
+   "text": "加注燃料約 15 分鐘",
+   "src": "B"
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "單節液體燃料（酒精與液態氧）",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PGM-11 Redstone",
+    "俄文維基百科：PGM-11 Redstone"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "產量",
+   "128 枚（ABMA 27、Chrysler 101）",
+   "A"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "323",
+   "km",
+   "A"
+  ],
+  [
+   "彈頭",
+   "2,860",
+   "kg",
+   "A"
+  ],
+  [
+   "全重",
+   "27,763",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "1958 到 1964 年部署在西德。",
+   "src": "A"
+  },
+  {
+   "text": "後來由固體燃料的潘興飛彈取代。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "沒有實戰使用；1958 年曾用來做太平洋核試爆。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "Ford Instrument ST-80 慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Rocketdyne A-7 液體火箭發動機",
+    "note": "推力 78,000 磅",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W39 核彈頭",
+    "note": "約 3.8 百萬噸",
+    "src": "A"
+   }
+  ],
+  "fuze": [
+   {
+    "name": "雷達高度計引信",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M74 發射台",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國陸軍駐西德部隊",
+    "src": "A"
+   }
+  ]
+ },
+ "units": [],
+ "units_note": "查過的條目沒有列出部隊番號。",
+ "aliases": [
+  "redstone",
+  "紅石"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：PGM-11 Redstone",
+   "url": "https://en.wikipedia.org/wiki/PGM-11_Redstone"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：PGM-11 Redstone",
+   "url": "https://ru.wikipedia.org/wiki/PGM-11_Redstone"
+  }
+ }
+}

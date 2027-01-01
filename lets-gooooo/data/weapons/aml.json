@@ -1,0 +1,265 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "aml",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "light-tank",
+ "icon": "tank",
+ "name": {
+  "zh": "AML 輕裝甲車",
+  "en": "Panhard AML"
+ },
+ "year": 1960,
+ "maker": "潘哈德",
+ "countries": [
+  "FR",
+  "ZA",
+  "IE",
+  "MA",
+  "SA",
+  "NG",
+  "IL"
+ ],
+ "summary": "五噸半的小車扛 90 公釐砲，便宜又打得死戰車，五十幾個國家用過。南非授權生產的叫大羚羊。",
+ "specs": {
+  "weight_t": {
+   "value": 5.5,
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.11,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 1.97,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 2.07,
+   "src": "A"
+  },
+  "crew": {
+   "value": 3,
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 100,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 600,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 90,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 16.36,
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "潘哈德 Model 4 HD 汽油引擎",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 20,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "光學瞄準；升級型加雷射測距儀",
+   "src": "A"
+  },
+  "sensors": {
+   "value": "砲塔 7 具潛望鏡；駕駛一具可換紅外線或微光",
+   "src": "A"
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "bms": {
+   "na": "年代早於數位戰場管理系統"
+  },
+  "armor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "era": {
+   "na": "年代早於反應裝甲"
+  },
+  "soft_kill": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "fording_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "obstacle": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "built_count": {
+   "value": 4812,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "caliber_mm_main": {
+   "value": 90,
+   "src": "A"
+  },
+  "gun_type": {
+   "value": "90 mm D921 低初速線膛砲",
+   "src": "A"
+  },
+  "main_round": {
+   "value": "反戰車高爆彈（破甲 320 mm）、尾翼穩定高爆彈",
+   "src": "A"
+  },
+  "loader": {
+   "value": "人工裝填",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "5.5",
+   "公噸",
+   "A"
+  ],
+  [
+   "最高速度",
+   "100",
+   "km/h",
+   "A"
+  ],
+  [
+   "馬力",
+   "90",
+   "hp",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "四輪、三名乘員，飛機運得走。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1975–1976",
+   "conflict": "安哥拉內戰",
+   "result": "南非的大羚羊一路衝到羅安達附近",
+   "src": "A"
+  },
+  {
+   "date": "1982",
+   "conflict": "黎巴嫩戰爭",
+   "result": "黎巴嫩各派系都有使用",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "gun": [
+   {
+    "name": "D921 90 mm 低壓砲",
+    "note": "20 發",
+    "src": "A"
+   },
+   {
+    "name": "60 mm 後膛迫擊砲",
+    "note": "AML-60，53 發",
+    "src": "A"
+   }
+  ],
+  "ammo": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "mg": [
+   {
+    "name": "MAS 7.62 mm 同軸機槍 ×2",
+    "note": "2,400–3,800 發",
+    "src": "A"
+   }
+  ],
+  "atgm": {
+   "none": "沒有配反戰車飛彈",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  },
+  "aps": {
+   "none": "年代早於主動防禦系統",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "潘哈德 1.99 公升氣冷四缸汽油引擎",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Panhard AML",
+    "德文維基百科：Panhard AML"
+   ]
+  }
+ },
+ "aliases": [
+  "aml",
+  "eland",
+  "aml-90"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Panhard AML",
+   "url": "https://en.wikipedia.org/wiki/Panhard_AML"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Panhard AML",
+   "url": "https://de.wikipedia.org/wiki/Panhard_AML"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

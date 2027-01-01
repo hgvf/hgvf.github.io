@@ -1,0 +1,247 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "pershing-1",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "munition",
+ "category": "ballistic",
+ "role": "srbm",
+ "icon": "missile",
+ "name": {
+  "zh": "MGM-31A 潘興 1 型飛彈",
+  "en": "MGM-31A Pershing 1/1a"
+ },
+ "year": 1962,
+ "maker": "Martin Marietta",
+ "countries": [
+  "US",
+  "DE"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "DE": [
+   "air"
+  ]
+ },
+ "summary": "取代紅石的兩節固體燃料核武飛彈，由履帶發射車載運，是美國陸軍 1960 年代的主力戰區飛彈，西德空軍也有使用。",
+ "specs": {
+  "range": {
+   "value": 740,
+   "text": "460 哩",
+   "src": "A"
+  },
+  "speed_mach": {
+   "value": 8,
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 4661,
+   "text": "10,275 磅",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 10.5,
+   "text": "34.6 呎",
+   "src": "A"
+  },
+  "diameter_cm": {
+   "value": 102,
+   "text": "40 吋",
+   "src": "A"
+  },
+  "warhead_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MGM-31 Pershing",
+    "俄文維基百科：Першинг-1А"
+   ]
+  },
+  "accuracy_cep_m": {
+   "value": 400,
+   "text": "1,310 呎",
+   "src": "A"
+  },
+  "apogee_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MGM-31 Pershing",
+    "俄文維基百科：Першинг-1А"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MGM-31 Pershing",
+    "俄文維基百科：Першинг-1А"
+   ]
+  },
+  "basing": {
+   "value": "公路機動",
+   "src": "A"
+  },
+  "prep_time_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MGM-31 Pershing",
+    "俄文維基百科：Першинг-1А"
+   ]
+  },
+  "warhead_count": {
+   "value": 1,
+   "src": "A"
+  },
+  "stages": {
+   "value": "兩節固體燃料",
+   "src": "A"
+  },
+  "decoys": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MGM-31 Pershing",
+    "俄文維基百科：Першинг-1А"
+   ]
+  }
+ },
+ "facts": [
+  [
+   "產量",
+   "754 枚",
+   "A"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "740",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "4,661",
+   "kg",
+   "A"
+  ],
+  [
+   "長度",
+   "10.5",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "Pershing 1",
+   "year": 1963,
+   "note": "初始型",
+   "src": "A"
+  },
+  {
+   "name": "Pershing 1a",
+   "year": 1969,
+   "note": "改良型；美軍 108 具、西德空軍 72 具發射架",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "1983 年起美軍以潘興 II 取代，西德空軍的 1a 用到 1991 年全數銷毀。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "沒有實戰使用。",
+ "equip": {
+  "seeker": [
+   {
+    "name": "Eclipse-Pioneer ST-120 慣性導引",
+    "src": "A"
+   }
+  ],
+  "motor": [
+   {
+    "name": "Thiokol TX-174 固體火箭發動機",
+    "note": "第一節",
+    "src": "A"
+   },
+   {
+    "name": "Thiokol TX-175 固體火箭發動機",
+    "note": "第二節",
+    "src": "A"
+   }
+  ],
+  "warhead": [
+   {
+    "name": "W50 核彈頭",
+    "note": "60、200 或 400 千噸",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M474 履帶發射車",
+    "note": "潘興 1 型",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "name": "美國陸軍",
+    "src": "A"
+   },
+   {
+    "name": "西德空軍",
+    "src": "A"
+   }
+  ],
+  "fuze": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MGM-31 Pershing",
+    "俄文維基百科：Першинг-1А"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "US Army Pershing battalions",
+   "zh": "美國陸軍潘興飛彈營",
+   "country": "US",
+   "branch": "陸軍",
+   "status": "disbanded",
+   "qty": 24,
+   "note": "發射架數；西德 3 個營、錫爾堡 1 個營",
+   "src": "A"
+  },
+  {
+   "name": "German Air Force",
+   "zh": "西德空軍",
+   "country": "DE",
+   "branch": "空軍",
+   "status": "disbanded",
+   "qty": 16,
+   "note": "發射架數",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "pershing 1a",
+  "潘興",
+  "pershing"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：MGM-31 Pershing",
+   "url": "https://en.wikipedia.org/wiki/MGM-31_Pershing"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Першинг-1А",
+   "url": "https://ru.wikipedia.org/wiki/Першинг-1А"
+  }
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "75mm-m3",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "M3 75 公釐戰車砲",
+  "en": "75 mm M2–M6"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1940 年中開始發展",
+  "src": "A"
+ },
+ "maker": "美國陸軍軍械部",
+ "countries": [
+  "US",
+  "GB"
+ ],
+ "summary": "二戰美國戰車的標準砲。M3 裝在雪曼上，輕量化的 M5 被裝進 B-25 轟炸機打船，M6 裝在霞飛輕戰車。",
+ "specs": {
+  "caliber_mm": {
+   "value": 75,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 40,
+   "text": "M2 31、M3 40",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": null,
+   "searched": [
+    "英文維基百科：75 mm gun M2–M6",
+    "法文維基百科：Canon M2/M3/M6 de 75 mm"
+   ]
+  },
+  "rate_of_fire": {
+   "value": 20,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 619,
+   "text": "M3 發射 M72 穿甲彈",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 6.76,
+   "text": "M48 高爆彈；M61 穿甲彈 6.63",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": null,
+   "searched": [
+    "英文維基百科：75 mm gun M2–M6",
+    "法文維基百科：Canon M2/M3/M6 de 75 mm"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "75",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "20",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "619",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [
+  [
+   "改型",
+   "M2：31 倍徑，用在早期 M3 中型戰車；M3：40 倍徑；M5：輕量型，裝在 B-25",
+   "A"
+  ]
+ ],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在 M3 與 M4 中型戰車，支援步兵與打戰車都行。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "M72 與 M61 穿甲彈",
+    "src": "A"
+   },
+   {
+    "name": "M48 高爆彈",
+    "src": "A"
+   },
+   {
+    "name": "T30 霰彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：75 mm gun M2–M6",
+    "法文維基百科：Canon M2/M3/M6 de 75 mm"
+   ]
+  },
+  "platform": [
+   {
+    "name": "M3 中型戰車",
+    "src": "A"
+   },
+   {
+    "name": "M24 霞飛輕戰車",
+    "src": "A"
+   },
+   {
+    "name": "B-25 轟炸機",
+    "note": "M5 型",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "75mm-m3"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：75 mm gun M2–M6",
+   "url": "https://en.wikipedia.org/wiki/75_mm_gun_M2–M6"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Canon M2/M3/M6 de 75 mm",
+   "url": "https://fr.wikipedia.org/wiki/Canon_M2/M3/M6_de_75_mm"
+  }
+ }
+}

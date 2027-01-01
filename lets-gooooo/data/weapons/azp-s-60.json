@@ -1,0 +1,153 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "azp-s-60",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "aa",
+ "icon": "gun",
+ "name": {
+  "zh": "S-60 高射砲",
+  "en": "AZP S-60"
+ },
+ "year": 1950,
+ "maker": "格拉賓設計局",
+ "countries": [
+  "RU"
+ ],
+ "summary": "蘇聯的 57 公釐牽引高射砲，接上雷達能打到 6 公里。華約、中東與東南亞國家大量使用。",
+ "specs": {
+  "caliber_mm": {
+   "value": 57,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 85,
+   "text": "砲管 4,850 mm 換算",
+   "src": "B"
+  },
+  "range_gun": {
+   "value": 6,
+   "text": "雷達導引 6 km、光學瞄準 4 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 120,
+   "text": "理論 105–120、持續 70",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1000,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 2.8,
+   "src": "B"
+  },
+  "elevation_deg": {
+   "value": "−4° 至 +85°",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AZP S-60",
+    "俄文維基百科：С-60"
+   ]
+  },
+  "weight_t": {
+   "value": 4.66,
+   "src": "A"
+  },
+  "crew": {
+   "value": 7,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": "雷達或光學瞄準",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "57",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "120",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,000",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "由雷達指揮或目視瞄準，掩護部隊與據點。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "戰史請看出處條目的衝突清單。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "57×348 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "fc": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AZP S-60",
+    "俄文維基百科：С-60"
+   ]
+  },
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AZP S-60",
+    "俄文維基百科：С-60"
+   ]
+  },
+  "platform": [
+   {
+    "id": "zsu-57-2",
+    "note": "自走防空型",
+    "src": "A"
+   },
+   {
+    "name": "卡車",
+    "note": "伊拉克部隊把整門砲裝上卡車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "azp-s-60",
+  "azp-57"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：AZP S-60",
+   "url": "https://en.wikipedia.org/wiki/AZP_S-60"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：С-60",
+   "url": "https://ru.wikipedia.org/wiki/С-60"
+  }
+ }
+}

@@ -1,0 +1,121 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "2a28",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "2A28 低壓滑膛砲",
+  "en": "2A28 Grom"
+ },
+ "year": 1966,
+ "maker": "KBP 儀器設計局",
+ "countries": [
+  "RU"
+ ],
+ "summary": "BMP-1 與 BMD-1 的主砲，像把反戰車火箭筒裝進砲塔：後座力小、砲只有 115 公斤，但遠了就打不準。",
+ "specs": {
+  "caliber_mm": {
+   "value": 73,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 29,
+   "text": "砲管 2,117 mm 換算",
+   "src": "B"
+  },
+  "range_gun": {
+   "value": 4.5,
+   "text": "反戰車彈 1.3 km、榴彈 4.5 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 8,
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 400,
+   "text": "離膛 400，火箭加速後 665",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 3.47,
+   "text": "PG-15V 全彈",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.115,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "73",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "8",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "400",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "裝在 BMP-1 與 BMD-1，打輕裝甲與陣地。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "PG-15V 火箭增程反戰車彈",
+    "src": "A"
+   },
+   {
+    "name": "OG-15V 高爆榴彈",
+    "note": "1974 年後加入",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：2A28 Grom",
+    "俄文維基百科：2А28"
+   ]
+  }
+ },
+ "aliases": [
+  "2a28",
+  "grom"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：2A28 Grom",
+   "url": "https://en.wikipedia.org/wiki/2A28_Grom"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：2А28",
+   "url": "https://ru.wikipedia.org/wiki/2А28"
+  }
+ }
+}

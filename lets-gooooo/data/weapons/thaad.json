@@ -1,0 +1,266 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "thaad",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "bmd",
+ "icon": "vls",
+ "name": {
+  "zh": "終端高空區域防禦系統（薩德）",
+  "en": "THAAD"
+ },
+ "year": 2008,
+ "maker": "Lockheed Martin",
+ "countries": [
+  "US",
+  "AE",
+  "SA"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "AE": [
+   "ad"
+  ],
+  "SA": [
+   "ad"
+  ]
+ },
+ "summary": "專打彈道飛彈的美國陸軍系統，在末段的高空把目標撞毀，攔截彈不裝炸藥。部署到南韓時引發中國強烈反彈。",
+ "specs": {
+  "range": {
+   "value": 200,
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "ceiling_m": {
+   "value": 150000,
+   "text": "150 km",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 8,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "一個連 6 輛發射車、48 枚攔截彈、1 部 AN/TPY-2 雷達、3 座管制站",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "integration": {
+   "value": "發射車、雷達與射控通信單元組成一個連，目標資料由 AN/TPY-2 提供",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "mobility": {
+   "value": "發射架裝在 M1120 HEMTT 卡車上，雷達可運輸",
+   "src": "A"
+  },
+  "crew": {
+   "value": 90,
+   "text": "每連 90 人",
+   "note": "整個連的編制，不是單車乘員",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  },
+  "unit_cost": {
+   "value": "每連約 10 億美元；攔截彈每枚約 1,260 萬美元（2017 年度）",
+   "src": "A"
+  }
+ },
+ "facts": [
+  [
+   "攔截彈數量",
+   "2025 年 6 月至少 632 枚",
+   "A"
+  ]
+ ],
+ "kpi": [
+  [
+   "射程",
+   "200",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "150,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "2008",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "攔截短程、中程與中長程彈道飛彈的末段，位在愛國者之上的那一層。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2022-01",
+   "conflict": "阿布達比遇襲",
+   "who": "阿拉伯聯合大公國",
+   "result": "首次實戰攔截，擊落葉門青年運動的彈道飛彈",
+   "src": "A"
+  },
+  {
+   "date": "2025",
+   "conflict": "十二日戰爭",
+   "who": "美國",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  },
+  {
+   "date": "2026",
+   "conflict": "2026 年伊朗戰爭",
+   "who": "美國",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "THAAD 攔截彈",
+    "note": "動能直撞，900 kg、2,800 m/s",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M1120 HEMTT 發射車",
+    "note": "每車 8 枚",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "AN/TPY-2 雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "AN/TPY-2 雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "銻化銦紅外線影像尋標器",
+    "note": "裝在攔截彈上",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "射控通信單元",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "M1120 HEMTT",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Terminal High Altitude Area Defense",
+    "俄文維基百科：THAAD"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "US Army THAAD batteries",
+   "zh": "美國陸軍薩德連",
+   "country": "US",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 8,
+   "note": "連數",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "thaad",
+  "薩德",
+  "終端高空防禦飛彈",
+  "萨德"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Terminal High Altitude Area Defense",
+   "url": "https://en.wikipedia.org/wiki/Terminal_High_Altitude_Area_Defense"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：THAAD",
+   "url": "https://ru.wikipedia.org/wiki/THAAD"
+  }
+ }
+}

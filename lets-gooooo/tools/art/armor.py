@@ -423,3 +423,289 @@ def rockeye():
     for k in range(4):
         with at(-.78, 0, 0, roll=45 + k * 90): prism([(.05, .1), (-.35, .36), (-.42, .36), (-.38, .08)], -.008, .008, 'jet')
 model('rockeye', 2.34, az=-50, el=16)(rockeye)
+
+# ---------- 圖鑑補完：更多戰車（公開百科規格；遊戲/科普示意，數值抽象為像素模型）----------
+# WWII 德國
+tankm('panzer-iv', 5.89, 2.88, 1.9, 'ger', lambda G, z: t_weld(G, z, [(-1.15, 1.0), (1.0, 1.0), (1.15, .55)], .62, sm=0, cit=False, eyes=False, bask=.4, B='ger'), total=7.02, gr=.05, n=8, wr=.22, gl=.18, nz=.6, skirt='thin', SK='ger', h=1.5, up=.03, evac=False)
+tankm('tiger-i', 6.32, 3.56, 1.9, 'ger', lambda G, z: t_weld(G, z, [(-1.35, 1.25), (1.25, 1.25), (1.4, .7)], .72, sm=0, cit=False, eyes=False, B='ger'), total=8.45, gr=.062, n=8, wr=.4, gl=.12, nz=.5, h=1.55, up=.03, evac=False)
+tankm('tiger-ii', 7.38, 3.76, 2.0, 'ger', lambda G, z: t_weld(G, z, [(-1.6, 1.25), (1.3, 1.3), (1.7, .6)], .78, sm=0, cit=False, eyes=False, B='ger'), total=10.3, gr=.065, n=9, wr=.42, gl=.3, nz=.5, h=1.6, up=.03, evac=False)
+tankm('panther-tank', 6.87, 3.42, 1.95, 'ger', lambda G, z: t_weld(G, z, [(-1.45, 1.15), (1.2, 1.2), (1.75, .55)], .6, sm=0, cit=False, eyes=False, B='ger'), total=8.66, gr=.055, n=8, wr=.42, gl=.34, nz=.42, h=1.5, up=.03, evac=False)
+# 蘇聯重戰車
+tankm('kv-1', 6.75, 3.32, 2.0, 'green', lambda G, z: t_weld(G, z, [(-1.3, 1.1), (1.1, 1.15), (1.3, .6)], .66, sm=0, cit=False, eyes=False, B='green'), total=6.95, gr=.05, n=6, wr=.36, gl=.2, nz=.55, h=1.55, up=.03, evac=False)
+tankm('is-2', 6.77, 3.09, 1.8, 'green', lambda G, z: (cast_turret(0, 1.4, z, .78, G), cup(-.2, .4, z + .68, G, .3)), total=9.9, gr=.085, n=6, wr=.4, gl=.18, nz=.42, h=1.5, up=.04, evac=False)
+tankm('is-3', 6.9, 3.09, 1.6, 'green', lambda G, z: t_dome(G, z, 1.45, .62, snork=0, luna=0), total=9.85, gr=.085, n=6, wr=.4, gl=.42, nz=.3, h=1.35, up=.04, evac=False)
+tankm('t-10', 7.04, 3.52, 1.9, 'green', lambda G, z: t_dome(G, z, 1.5, .7, snork=0, luna=0), total=10.6, gr=.085, n=7, wr=.4, gl=.3, nz=.4, h=1.5, up=.04, evac=False)
+# 美國
+tankm('m24', 5.03, 2.95, 1.6, 'odg', lambda G, z: (cast_turret(0, 1.15, z, .6, G), cup(-.15, .4, z + .52, G, .28, gun=False)), total=5.6, gr=.05, n=5, wr=.3, gl=.22, nz=.5, h=1.3, up=.03, evac=False)
+tankm('m3-stuart', 4.53, 2.24, 1.8, 'odg', lambda G, z: t_weld(G, z, [(-.85, .85), (.75, .85), (.9, .5)], .6, sm=0, cit=False, eyes=False, B='odg'), total=4.53, gr=.03, n=4, wr=.33, gl=.16, nz=.7, h=1.45, up=.02, evac=False)
+tankm('m41', 5.8, 3.2, 1.8, 'odg', lambda G, z: (cast_turret(0, 1.3, z, .66, G), cup(-.2, .42, z + .58, G, .3)), total=8.2, gr=.05, n=5, wr=.34, gl=.24, nz=.55, h=1.4, up=.04, evac=False)
+tankm('m26', 6.33, 3.51, 1.8, 'odg', lambda G, z: (cast_turret(0, 1.42, z, .72, G), cup(-.2, .45, z + .64, G, .32)), total=8.6, gr=.065, n=6, wr=.33, gl=.28, nz=.5, h=1.5, up=.04, evac=False)
+tankm('m47', 6.31, 3.51, 1.9, 'nato', lambda G, z: (cast_turret(.1, 1.5, z, .74, G), cup(-.3, .45, z + .66, G, .32), eye(.7, -.4, z + .8, G)), total=8.5, gr=.065, n=6, wr=.33, gl=.3, nz=.52, h=1.55, up=.04, evac=False)
+tankm('m48', 6.42, 3.63, 1.9, 'nato', lambda G, z: (cast_turret(.05, 1.55, z, .8, G), cup(-.25, .45, z + .72, G, .34)), total=8.7, gr=.065, n=6, wr=.35, gl=.34, nz=.55, h=1.55, up=.04, evac=False)
+tankm('m60', 6.95, 3.63, 2.0, 'nato', lambda G, z: (cast_turret(.15, 1.5, z, .78, G, .1), cup(-.3, .42, z + .7, G, .34)), total=9.3, gr=.075, n=6, wr=.35, gl=.3, nz=.6, h=1.6, up=.05)
+tankm('m551', 6.3, 2.82, 1.7, 'odg', lambda G, z: (cast_turret(0, 1.3, z, .78, G), cup(-.2, .42, z + .7, G, .3)), total=6.3, gr=.11, n=5, wr=.33, gl=.3, nz=.55, h=1.4, up=.03, evac=False)
+tankm('m10-booker', 7.0, 3.3, 2.0, 'nato', lambda G, z: t_wedge(G, z, [(-1.8, 1.1), (.2, 1.35), (1.5, .65)], .8, 2.0, bask=.4, B='army', cit=True), total=9.9, gr=.075, n=7, wr=.33, gl=.3, nz=.55, skirt='thin', h=1.6, up=.05)
+# 英國
+tankm('chieftain', 7.52, 3.5, 1.9, 'nato', lambda G, z: (cast_turret(.1, 1.6, z, .6, G), cup(-.35, .45, z + .54, G, .32)), total=10.8, gr=.075, n=6, wr=.35, gl=.4, nz=.3, h=1.5, up=.03, evac=False)
+tankm('challenger-1', 8.33, 3.52, 1.95, 'nato', lambda G, z: t_wedge(G, z, [(-2.3, 1.2), (.1, 1.42), (1.9, .7), (2.05, .4)], .78, 2.2, bask=.4, B='army', cit=True, side=2.2), total=11.5, gr=.075, n=6, wr=.4, gl=.3, nz=.4, skirt='thick', h=1.5, gx=1.9)
+tankm('vickers-mbt', 7.56, 3.17, 1.9, 'jungle', lambda G, z: t_weld(G, z, [(-1.4, 1.15), (1.2, 1.2), (1.45, .6)], .6, sm=2, cit=False, B='army', bask=.4), total=9.8, gr=.075, n=6, wr=.33, gl=.3, nz=.55, h=1.5, up=.05)
+# 其他
+tankm('type-61', 6.3, 2.95, 1.9, 'jungle', lambda G, z: (cast_turret(.1, 1.4, z, .7, G), cup(-.25, .42, z + .62, G, .3)), total=8.19, gr=.05, n=6, wr=.33, gl=.3, nz=.55, h=1.5, up=.04, evac=False)
+tankm('tr-85', 6.6, 3.3, 1.8, 'green', lambda G, z: (cast_turret(.05, 1.42, z, .82, G), cup(-.2, .5, z + .74, G, .32)), total=9.0, gr=.072, n=6, wr=.4, gl=.2, nz=.5, h=1.45, up=.04)
+tankm('m-84', 6.86, 3.57, 1.6, 'green', lambda G, z: t_dome(G, z, 1.3, .78), total=9.53, gr=.09, **SOV)
+tankm('vt-4', 7.0, 3.4, 1.7, 'jungle', lambda G, z: t_wedge(G, z, [(-1.7, 1.05), (.3, 1.35), (1.35, .6)], .8, 2.2, bask=.5, cit=True), total=10.1, era='army', gr=.09, **{**SOV, 'skirt': 'thick'})
+tankm('2s25', 7.07, 3.15, 1.6, 'green', lambda G, z: t_dome(G, z, 1.3, .7, snork=0, luna=0), total=9.77, gr=.09, n=7, wr=.33, gl=.3, nz=.5, h=1.3, up=.05)
+
+# ---------- 圖鑑補完：裝甲車／輪型載具／自走防空（公開百科規格；遊戲/科普示意）----------
+# 輪型甲車（砲塔車）
+wheeled('aml', 3.79, 1.97, 1.5, 'sand', [1.0, -1.0], lambda G, z: gunturret(G, z, [(-.75, .6), (.3, .7), (.7, .4)], .5, 3.1, r=.05, bask=.2, cit=False, x=.5), r=.5, size=5.1, gl=.26, nz=.9)
+wheeled('ee-9', 5.2, 2.6, 1.7, 'jungle', [1.9, .3, -1.7], lambda G, z: gunturret(G, z, [(-1.1, .85), (.3, .95), (.9, .5)], .6, 4.0, r=.05, bask=.3, cit=False, x=.8), r=.55, size=6.5, gl=.26, nz=1.0)
+wheeled('rooikat', 7.1, 2.9, 2.0, 'sand', [2.7, 1.4, -1.0, -2.5], lambda G, z: gunturret(G, z, [(-1.6, 1.0), (.3, 1.15), (1.1, .55)], .72, 4.9, r=.05, bask=.4, x=1.0), r=.62, size=8.8, gl=.24, nz=1.1)
+# 輪型 APC
+wheeled('ot-64', 7.44, 2.5, 2.0, 'green', [2.6, 1.3, -1.0, -2.4], lambda G, z: (cyl((.6, 0, z), (.6, 0, z + .4), .55, G), box(.7, 0, z + .55, .5, .5, .3, G), mg(.9, 0, z + .7), cup(-.4, .4, z + .5, G, .3)), r=.55, gl=.2, nz=1.1)
+wheeled('btr-152', 6.83, 2.32, 1.5, 'green', [2.2, .9, -1.6], lambda G, z: (box(-.6, 0, z + .02, 3.2, 2.0, .08, G), cup(.3, 0, z + .1, G, .26)), r=.52, gl=.28, nz=1.1)
+wheeled('humvee', 4.57, 2.16, 1.75, 'sand', [1.5, -1.4], lambda G, z: (box(-.2, 0, z + .02, 2.4, 1.9, .12, G), box(.9, 0, z - .2, .9, 1.7, .5, 'glass'), cup(-.6, 0, z + .1, G, .26, .12)), r=.44, gl=.3, nz=1.0, wind=False)
+wheeled('bushmaster', 7.18, 2.5, 2.3, 'sand', [2.3, -2.0], lambda G, z: (box(-.3, 0, z + .02, 4.0, 2.1, .1, G), cup(-.8, 0, z + .1, G, .3), mg(.4, 0, z + .2)), r=.55, gl=.22, nz=1.6, bel=.75)
+# 履帶載具
+trackm('amx-10p', 5.78, 2.78, 1.3, 'nato', lambda G, z: t_auto(G, z, .1, .7, .55, .03, 2.2, .78, 0, 1.2), size=6.0, n=5, wr=.3, gl=.26, nz=.8)
+trackm('bmd-1', 5.4, 2.63, 1.1, 'green', lambda G, z: (cast_turret(0, .95, z, .5, G), cyl((.3, 0, z + .3), (1.9, 0, z + .4), .055, G), cyl((-.3, .2, z + .55), (.1, .2, z + .6), .09, 'army')), size=5.4, n=5, wr=.28, gl=.3, nz=.6)
+trackm('btr-50', 7.08, 3.14, 1.3, 'green', lambda G, z: (box(-.3, 0, z + .02, 3.2, 2.4, .1, G), cup(.4, .5, z + .14, G, .3), cup(.4, -.5, z + .14, G, .28, gun=False)), size=7.08, n=6, wr=.3, gl=.24, nz=.7)
+trackm('fv432', 5.25, 2.8, 1.3, 'nato', lambda G, z: (box(-.2, 0, z + .02, 3.4, 2.4, .5, G), cup(.6, .5, z + .6, G, .3), mg(.8, .5, z + .72), box(1.4, 0, z - .1, .1, 2.0, .5, 'glass')), size=5.25, n=5, wr=.3, gl=.2, nz=.85)
+trackm('fv101', 4.79, 2.24, 1.15, 'jungle', lambda G, z: (cast_turret(0, .9, z, .52, G), cyl((.2, 0, z + .3), (1.8, 0, z + .38), .05, G), cup(-.25, .3, z + .5, G, .24)), size=5.6, n=5, wr=.28, gl=.26, nz=.8)
+trackm('kurganets-25', 7.2, 3.2, 1.4, 'green', lambda G, z: (box(-.3, 0, z + .3, 1.6, 1.4, .5, G), cyl((.4, 0, z + .7), (2.3, 0, z + .78), .03, 'gun'), [cyl((-.2, s * .8, z + .6), (.6, s * .8, z + .64), .08, 'army') for s in S2], eye(.5, 0, z + .55, G)), size=7.6, n=6, wr=.33, gl=.24, nz=.85, skirt='thin')
+trackm('t-15', 8.7, 3.5, 1.55, 'green', lambda G, z: (box(-.5, 0, z + .4, 1.8, 1.5, .55, G), cyl((.5, 0, z + .82), (2.6, 0, z + .9), .032, 'gun'), [cyl((-.3, s * .85, z + .7), (.7, s * .85, z + .75), .09, 'army') for s in S2], eye(.6, 0, z + .62, G)), size=9.6, n=7, wr=.36, gl=.26, nz=.85, skirt='thick')
+# 自走防空（SPAAG）
+trackm('m42', 5.82, 3.23, 1.35, 'odg', lambda G, z: (slab([(-.9, 1.0), (.9, 1.0), (1.0, .5)], z, z + .6, G, .8), dual(G, .32, .6, z + .5, 3.8, .05, 8)), size=6.6, n=5, wr=.33, gl=.24, nz=.8)
+trackm('m163', 4.86, 2.69, 1.35, 'odg', lambda G, z: (cyl((0, 0, z), (0, 0, z + .4), .7, G), box(.2, -.1, z + .3, .7, .9, .45, G), cyl((.5, .1, z + .35), (1.8, .1, z + .35), .04, 'gun'), cyl((.9, -.55, z + .45), (.9, -.55, z + .7), .16, 'radome'), cup(-.35, .35, z + .4, G, .24)), size=4.86, n=5, wr=.3, gl=.22, nz=.85)
+trackm('zsu-37', 5.25, 2.7, 1.25, 'green', lambda G, z: (slab([(-.8, .9), (.7, .9), (.85, .45)], z, z + .55, G, .8), cyl((.5, 0, z + .4), (3.2, 0, z + .5), .035, 'gun'), cup(-.3, .3, z + .55, G, .24, gun=False)), size=6.0, n=6, wr=.33, gl=.24, nz=.8)
+
+# ---------- 圖鑑補完：自走砲／火砲（公開百科規格；遊戲/科普示意）----------
+openspg('2s5', 8.33, 3.25, 'green', 6, 8.6, .1, 11.2, 1, deck=1.35, cab=False, tx=-1.4, wr=.36)
+openspg('m107', 6.46, 3.15, 'odg', 5, 11.5, .13, 16.0, 0, deck=1.4, cab=False, tx=-1.5, wr=.4)
+openspg('m110-spg', 5.72, 3.15, 'odg', 5, 6.8, .17, 10.0, 0, deck=1.4, cab=False, tx=-1.5, wr=.4)
+openspg('m7-priest', 6.0, 2.88, 'odg', 6, 3.3, .075, 6.2, 0, deck=1.35, cab=True, tx=-1.0, wr=.33)
+spgm('auf1', 6.59, 3.1, 1.6, 'nato', [(-2.8, 1.3), (.4, 1.45), (1.3, .8)], 1.5, 6.2, .1, total=10.25, pitch=6, k=.86, evac=1, n=5, wr=.33, gl=.28, nz=.85)
+spgm('m1299', 6.19, 3.15, 1.55, 'nato', [(-2.6, 1.35), (.4, 1.45), (1.2, .85)], 1.4, 8.4, .1, total=13.3, pitch=6, k=.86, evac=1, n=7, wr=.3, gl=.26, nz=.85, skirt='thin')
+towed('fh-88', 11.0, 'jungle', 6.8, .11, wr=.6, trail=4.6, spread=22, jacket=.4, apu=True)
+
+# ================= 圖鑑補完：戰車砲與機砲（獨立組件） =================
+import math as _m
+def _cradle(x0, r, m='army', h=None):
+    """Compact trunnion cradle and pedestal under a standalone gun at x0."""
+    h = h or r * 3.4
+    cyl((x0, 0, -h), (x0, 0, -r * 1.3), r * 1.9, 'gun', r * 2.6, n=26); box(x0, 0, -h - r * .3, r * 6.5, r * 6.5, r * .6, 'gun')
+    [box(x0, s * r * 1.8, -r * .4, r * 1.2, r * .5, r * 1.6, m) for s in S2]  # trunnion arms
+    cyl((x0 - r * .2, -r * 2.4, -r * .2), (x0 - r * .2, r * 2.4, -r * .2), r * .5, 'gun', n=14)  # trunnion axle
+
+def tankgun(l, cal, breech=.6, mb=0, evac=0, sleeve=0, m='army', bm=None, el=4):
+    """Standalone tank / anti-tank gun: breech block, cradle, barrel with optional thermal sleeve,
+       bore evacuator (fraction along the tube from the trunnion) and muzzle brake (1 double, 2 multi-baffle, 3 single)."""
+    r = cal / 2; bm = bm or m; xb = -l / 2
+    box(xb + breech * .5, 0, 0, breech, r * 3.8, r * 3.8, 'gun')  # breech block
+    box(xb - .05, 0, 0, .1, r * 2.8, r * 3.0, 'steel'); cyl((xb + breech * .34, 0, 0), (xb + breech * .34 + .05, 0, 0), r * 1.5, 'black', n=16)
+    x0 = xb + breech; _cradle(x0 + l * .06, r)
+    with at(x0, 0, 0, pitch=el):
+        d = l - breech
+        [cyl((0, s * r * 1.5, r * .25), (d * .3, s * r * 1.3, r * .25), r * .4, 'gun', n=12) for s in S2]  # recoil cylinders
+        box(d * .12, 0, r * 1.5, d * .24, r * 1.1, r * .45, 'gun')  # recoil guard
+        if sleeve: cyl((0, 0, 0), (d * .55, 0, 0), r * 1.5, bm, r * 1.4, n=22)  # thermal sleeve
+        cyl((0, 0, 0), (d - (r if mb else 0), 0, 0), r, bm, r * .88, n=18)  # tube
+        if evac: cyl((d * evac - r * 1.3, 0, 0), (d * evac + r * 1.3, 0, 0), r * 1.8, bm, n=22)  # bore evacuator
+        if mb == 1: brake(d, 0, r, double=True)
+        elif mb == 2:
+            cyl((d - r * 5, 0, 0), (d, 0, 0), r * 1.7, 'gun', n=18); [cyl((d - r * 5 + i * r * .7 - .02, 0, 0), (d - r * 5 + i * r * .7 + .02, 0, 0), r * 2.0, 'steel', n=18) for i in range(6)]
+        elif mb == 3: brake(d, 0, r, double=False)
+        cyl((d - .01, 0, 0), (d + .02, 0, 0), r * .55, 'black', n=14)
+
+def autocannon(l, cal, barrels=1, feed=1, mbrake=0, gatling=0, m='gun', spacing=None, recv=.34):
+    """Standalone autocannon: receiver, barrel(s), ammo feed / drive. gatling: rotating cluster of barrels."""
+    r = cal / 2; xb = -l / 2; sp = spacing or r * 3.2
+    box(xb + l * recv * .5, 0, 0, l * recv, r * 4.5, r * 4.5, m)  # receiver
+    box(xb - .04, 0, 0, .08, r * 4, r * 4, 'steel')
+    x0 = xb + l * recv
+    if gatling:
+        cyl((x0 - l * .12, 0, 0), (x0, 0, 0), r * 2.6, 'gun', r * 1.6, n=20)  # rotor housing
+        for k in range(barrels):
+            a = k * _m.tau / barrels; y, z = r * 1.7 * _m.cos(a), r * 1.7 * _m.sin(a)
+            cyl((x0 - l * .1, y, z), (l / 2, y, z), r, 'steel', n=8); cyl((l / 2 - .01, y, z), (l / 2 + .02, y, z), r * .5, 'black', n=8)
+        cyl((l / 2 - r * 2, 0, 0), (l / 2, 0, 0), r * 2.2, 'gun', n=18)  # muzzle clamp
+    else:
+        for k in range(barrels):
+            y = (k - (barrels - 1) / 2) * sp
+            cyl((x0 - l * .04, y, 0), (l / 2 - (r * 2 if mbrake else 0), y, 0), r, 'steel', r * .92, n=12)
+            if mbrake: cyl((l / 2 - r * 3.5, y, 0), (l / 2, y, 0), r * 1.5, 'gun', n=12); [box(l / 2 - r * 3.5 + i * r * 1.8, y, 0, .02, r * 2.8, r * 1.2, 'steel') for i in range(2)]
+            cyl((l / 2 - .01, y, 0), (l / 2 + .02, y, 0), r * .5, 'black', n=10)
+    if feed: box(xb + l * recv * .5, r * 2.8, r * .4, l * recv * .8, r * 1.8, r * 2.4, m)  # feed / drive
+    _cradle(xb + l * recv * .7, r * 1.4, h=r * 5.5)
+
+# ---- tank & anti-tank guns ----
+tg = lambda i, l, cal, **k: model(i, l * 1.12, az=-50, el=12)(lambda: tankgun(l, cal, **k))
+tg('2a20', 6.05, .115, evac=.5, breech=.72)
+tg('2a46', 6.0, .125, evac=.5, breech=.72)
+tg('2a82', 7.0, .125, breech=.74, sleeve=1)
+tg('2a70', 4.0, .10, breech=.5)
+tg('2a28', 2.2, .073, breech=.42, m='army')
+tg('d-10', 5.61, .10, evac=.8, mb=0)
+tg('f-34-gun', 3.16, .0762, breech=.5)
+tg('d-56t', 3.4, .0762, mb=2, breech=.46)
+tg('l7-gun', 5.46, .105, evac=.55)
+tg('l11', 6.6, .12, evac=.5)
+tg('l30', 6.6, .12, sleeve=1)
+tg('rh-120', 5.28, .12, evac=.5, sleeve=1)
+tg('type-10-gun', 5.3, .12, sleeve=1, evac=.5)
+tg('zpt-98', 6.0, .125, evac=.5)
+tg('cn120-26', 6.2, .12, sleeve=1)
+tg('kwk-36', 4.93, .088, mb=1)
+tg('kwk-40', 3.6, .075, mb=1)
+tg('kwk-42', 5.25, .075, mb=1)
+tg('kwk-43', 6.3, .088, mb=1)
+tg('75mm-m3', 2.81, .075)
+tg('76mm-m1', 3.8, .0762, mb=3)
+tg('90mm-m3', 4.6, .09, mb=3)
+tg('17-pounder', 4.2, .0762, mb=3)
+tg('azp-s-60', 4.39, .057, mb=3, breech=.5, el=16)
+
+# ---- autocannons ----
+ac = lambda i, l, cal, **k: model(i, l * 1.12, az=-50, el=12)(lambda: autocannon(l, cal, **k))
+ac('2a38', 3.0, .03, barrels=2, spacing=.14)
+ac('2a42', 3.03, .03)
+ac('2a72', 3.0, .03, recv=.3)
+ac('m230', 1.68, .03, recv=.4)
+ac('m242', 2.18, .025)
+ac('mk44-gun', 2.4, .03)
+ac('bushmaster-3', 3.2, .035)
+ac('ctas-40', 2.2, .04, recv=.42)
+ac('rarden', 2.44, .03, recv=.3)
+ac('rh-202', 2.6, .02)
+ac('kba', 2.5, .025)
+ac('mk-30', 3.0, .03)
+ac('m621', 2.2, .02)
+ac('m811', 2.5, .02)
+ac('gsh-6-23', 1.4, .023, barrels=6, gatling=1)
+ac('bofors-l70', 3.5, .04, mbrake=1)
+
+# ================= 圖鑑補完：主動防禦與反應／複合裝甲（組件） =================
+PRO = dict(az=-44, el=16)
+def _back(w, h, t=.12, m='army'):
+    """A section of armour plate to mount add-on protection on; front face toward +X."""
+    box(-t * .5, 0, 0, t, w, h, m); [box(-t, s * (w / 2 - .06), 0, t * .6, .06, h * .9, 'gun') for s in S2]
+
+def era_grid(cols, rows, bw, bh, bt=.12, m='army', gap=.03, wedge=0, lip='gun'):
+    """Explosive reactive armour: a grid of reactive boxes on a backing plate."""
+    W = cols * (bw + gap) + .12; H = rows * (bh + gap) + .12; _back(W, H, m=m)
+    for i in range(cols):
+        for j in range(rows):
+            y = (i - (cols - 1) / 2) * (bw + gap); z = (j - (rows - 1) / 2) * (bh + gap)
+            if wedge:
+                prism([(0, -bh / 2), (bt * 1.7, -bh / 2), (bt * .7, bh / 2), (0, bh / 2)], y - bw / 2, y + bw / 2, m)
+                rings(lip, [[(0, y - bw / 2, z + bh / 2 + t_) for t_ in (0,)] for _ in (0,)]) if 0 else box(bt * .3, y, z + bh / 2, bt * .7, bw, .03, lip)
+                [globals().__setitem__('_z', z)]  # noop
+            else:
+                box(bt * .5, y, z, bt, bw, bh, m); box(bt * 1.02, y, z, .02, bw * .9, bh * .9, lip)
+    # mount in actual z: shift boxes by z already applied via center; add frame
+    [box(bt * .5, s * W / 2, 0, bt, .05, H, 'gun') for s in S2]
+
+def era_wedge(cols, rows, bw, bh, m='army', gap=.03):
+    """Heavy built-in ERA (Kontakt-5 style): wedge-faced blocks."""
+    W = cols * (bw + gap) + .12; H = rows * (bh + gap) + .12; _back(W, H, m=m)
+    for i in range(cols):
+        for j in range(rows):
+            y = (i - (cols - 1) / 2) * (bw + gap); z = (j - (rows - 1) / 2) * (bh + gap)
+            rings(m, [[(0, y - bw / 2, z - bh / 2), (0, y + bw / 2, z - bh / 2), (0, y + bw / 2, z + bh / 2), (0, y - bw / 2, z + bh / 2)],
+                      [(.20, y - bw / 2, z - bh / 2), (.20, y + bw / 2, z - bh / 2), (.07, y + bw / 2, z + bh / 2), (.07, y - bw / 2, z + bh / 2)]])
+            box(.1, y, z, .02, bw * .9, bh * .88, 'gun')
+
+def tiles(cols, rows, tw, th, m='sand', shape='sq', bolt=1):
+    """Modular applique / composite tiles bolted to a backing plate."""
+    W = cols * tw + .12; H = rows * th + .12; _back(W, H, m='army')
+    for i in range(cols):
+        for j in range(rows):
+            y = (i - (cols - 1) / 2) * tw; z = (j - (rows - 1) / 2) * th
+            if shape == 'hex':
+                hy = y + (th * .5 if (i % 2) else 0)
+                rings(m, [[(q, hy + tw * .5 * math.cos(a), z + th * .55 * math.sin(a)) for a in (k * math.tau / 6 for k in range(6))] for q in (0, .07)])
+            else:
+                box(.04, y, z, .08, tw * .9, th * .9, m)
+                if bolt: [box(.085, y + sy * tw * .34, z + sz * th * .34, .02, .03, .03, 'gun') for sy in S2 for sz in S2]
+
+def aps_hardkill(tubes=2, radar=1, vert=0, box_w=.7, tl=.9, m='army', rmount='side'):
+    """Hard-kill active protection: a rotating launcher with interceptor tubes and flat radar panels."""
+    _back(1.4, 1.2)
+    with at(.2, 0, 0):
+        cyl((0, 0, -.5), (0, 0, .2), .18, 'gun', n=18)  # pedestal
+        box(.1, 0, .35, .4, box_w, .4, m)  # launcher housing
+        for k in range(tubes):
+            off = (k - (tubes - 1) / 2) * .24
+            if vert: cyl((.1, off, .45), (.1, off, .45 + tl), .1, 'gun', n=14); cyl((.1, off, .45 + tl), (.1, off, .45 + tl + .02), .07, 'black', n=12)
+            else:
+                with at(.1, off, .4, pitch=6): cyl((0, 0, 0), (tl, 0, 0), .11, 'gun', n=14); cyl((tl, 0, 0), (tl + .02, 0, 0), .08, 'black', n=12)
+    if radar:
+        for s in (S2 if radar > 1 else (1,)):
+            with at(.12, s * .5, .35, yaw=s * 34): box(.05, 0, 0, .06, .34, .44, 'faced'); [box(.085, 0, -.14 + q * .07, .02, .3, .02, 'copper') for q in range(5)]
+
+@model('kontakt-1', 1.4, **PRO)
+def kontakt1(): era_grid(5, 4, .23, .14, bt=.12, gap=.04, m='army')
+@model('kontakt-5', 1.5, **PRO)
+def kontakt5(): era_wedge(4, 3, .3, .25, m='olive', gap=.04)
+@model('chobham', 1.4, **PRO)
+def chobham():
+    """Composite laminate block: steel skins over ceramic and elastomer layers, the layers showing on the exposed edges."""
+    layers = [('steel', .05), ('cer', .13), ('gun', .03), ('cer', .13), ('gun', .03), ('cer', .13), ('steel', .05), ('rub', .05), ('army', .12)]
+    x = -sum(w for _, w in layers) / 2
+    for c, w in layers:
+        box(x + w / 2, 0, 0, w, 1.3, 1.05, c); x += w  # each layer a full slab; colours differ through the thickness
+    [box(x - .02, y, z, .03, .06, .06, 'gun') for y in (-.42, 0, .42) for z in (-.34, .34)]  # bolt heads on the front face
+@model('mexas', 1.4, **PRO)
+def mexas(): tiles(4, 4, .3, .26, m='sand', shape='sq')
+@model('amap', 1.4, **PRO)
+def amap(): tiles(4, 4, .3, .28, m='cream', shape='hex', bolt=0)
+@model('slat-armor', 1.8, az=-46, el=16)
+def slat():
+    """Standoff bar (slat/cage) armour: horizontal bars on brackets."""
+    _back(1.6, 1.2, m='army')
+    for j in range(9): z = (j - 4) * .14; cyl((.34, -.78, z), (.34, .78, z), .02, 'gun', n=8)
+    [cyl((0, s * .7, 0), (.36, s * .7, 0), .025, 'gun', n=8) for s in S2]; [box(.18, y, .0, .04, .04, 1.1, 'gun') for y in (-.4, .4)]
+@model('trophy', 1.6, **PRO)
+def trophy(): aps_hardkill(tubes=1, radar=2, box_w=.8, tl=.5, m='army')
+@model('arena', 1.8, az=-44, el=22)
+def arena():
+    """Arena: a curved rack of vertical launch silos round the turret with a radar on top."""
+    _back(1.8, .5, m='army')
+    for k in range(9):
+        a = -.9 + k * .22; x, y = .3 + .1 * math.cos(a), 1.4 * math.sin(a) * .5
+        cyl((x, y, .0), (x, y, .5), .1, 'gun', n=12); cyl((x, y, .5), (x, y, .52), .07, 'black', n=10)
+    box(.3, 0, .78, .4, .5, .3, 'gun'); box(.52, 0, .78, .04, .42, .24, 'faced')  # radar
+@model('drozd', 1.4, **PRO)
+def drozd():
+    """Drozd: side banks of short forward-firing mortar tubes."""
+    _back(1.2, .8)
+    box(.12, 0, 0, .3, 1.0, .5, 'army')
+    for k in range(4):
+        y = (k - 1.5) * .24
+        with at(.25, y, .05, pitch=8): cyl((0, 0, 0), (.5, 0, 0), .08, 'gun', n=12); cyl((.5, 0, 0), (.52, 0, 0), .06, 'black', n=10)
+@model('iron-fist', 1.3, **PRO)
+def ironfist(): aps_hardkill(tubes=2, radar=1, box_w=.5, tl=.8, m='sand')
+@model('quick-kill', 1.4, **PRO)
+def quickkill(): aps_hardkill(tubes=4, radar=1, vert=1, box_w=.6, tl=.7, m='army')
+@model('strikeshield', 1.4, **PRO)
+def strikeshield():
+    """AMAP-ADS: very flat hard-kill modules with embedded sensors, close to the hull."""
+    _back(1.4, 1.1, m='gun')
+    for i in range(3):
+        for j in range(3):
+            y = (i - 1) * .42; z = (j - 1) * .34; box(.07, y, z, .14, .38, .3, 'stealth'); box(.145, y, z, .02, .3, .22, 'steel')
+            box(.15, y - .14, z - .1, .02, .05, .05, 'screen')  # sensor dot
+@model('muss', 1.2, **PRO)
+def muss():
+    """MUSS soft-kill: a warning-sensor head and a bank of multispectral grenade launchers."""
+    _back(1.0, .9)
+    box(.1, 0, .35, .3, .5, .4, 'army')  # sensor head
+    for k in range(4): a = k * math.tau / 4 + .4; box(.26, .2 * math.cos(a), .35 + .18 * math.sin(a), .06, .1, .1, 'glass')
+    for k in range(4): y = (k - 1.5) * .18; cyl((.12, y, -.15), (.34, y, -.05), .045, 'gun', n=10)  # launchers
+@model('shtora', 1.3, **PRO)
+def shtora():
+    """Shtora-1: two infrared dazzler emitters and laser-warning receivers."""
+    _back(1.2, .6, m='army')
+    for s in S2:
+        with at(.12, s * .42, .1): cyl((0, 0, 0), (.22, 0, 0), .16, 'gun', n=18); cyl((.22, 0, 0), (.26, 0, 0), .15, 'red', n=18); cyl((.26, 0, 0), (.27, 0, 0), .12, 'orange', n=16)
+    for s in S2: box(.1, s * .16, .34, .12, .12, .14, 'gun'); box(.17, s * .16, .34, .02, .08, .1, 'glass')  # laser warning receivers

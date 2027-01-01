@@ -1,0 +1,138 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "damocles",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "pod",
+ "icon": "radar",
+ "name": {
+  "zh": "達摩克利斯瞄準莢艙",
+  "en": "Damocles"
+ },
+ "year": 2009,
+ "maker": "泰雷茲",
+ "countries": [
+  "FR",
+  "AE",
+  "MY",
+  "SA",
+  "MA"
+ ],
+ "summary": "法國飆風與幻象的瞄準莢艙，也賣給馬來西亞的 Su-30。後來由更銳利的 TALIOS 接手。",
+ "specs": {
+  "mode": {
+   "value": "紅外線成像、導航紅外線、對眼睛安全的雷射指示與測距",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Damocles (targeting pod)",
+    "法文維基百科：Pod Damoclès"
+   ]
+  },
+  "role": {
+   "value": "目標標定、導引炸彈、簡易偵察",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 27,
+   "text": "辨認裝甲車；雷射導引到 16 km",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Damocles (targeting pod)",
+    "法文維基百科：Pod Damoclès"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Damocles (targeting pod)",
+    "法文維基百科：Pod Damoclès"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Damocles (targeting pod)",
+    "法文維基百科：Pod Damoclès"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "偵測距離",
+   "27",
+   "km",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "偵察影像可以即時傳回地面。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Damocles (targeting pod)",
+    "法文維基百科：Pod Damoclès"
+   ]
+  },
+  "platform": [
+   {
+    "id": "rafale",
+    "src": "A"
+   },
+   {
+    "id": "mirage-2000",
+    "src": "A"
+   },
+   {
+    "id": "su-30mki",
+    "note": "馬來西亞 Su-30MKM",
+    "src": "A"
+   },
+   {
+    "id": "mirage-f1",
+    "src": "A"
+   },
+   {
+    "id": "tornado",
+    "src": "A"
+   },
+   {
+    "id": "eurofighter-typhoon",
+    "note": "沙烏地",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "damocles"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Damocles (targeting pod)",
+   "url": "https://en.wikipedia.org/wiki/Damocles_(targeting_pod)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Pod Damoclès",
+   "url": "https://fr.wikipedia.org/wiki/Pod_Damoclès"
+  }
+ }
+}

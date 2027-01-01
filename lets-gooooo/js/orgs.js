@@ -19,7 +19,7 @@ export function orgIndex(map, spec) {
 export const WIDE = [
   ['艦艇', ['carrier', 'ship', 'sub']], ['飛機與無人機', ['aircraft', 'heli', 'drone']], ['車輛、火砲與防空系統', ['vehicle', 'artillery', 'airdefense']],
   ['飛彈、炸彈與魚雷', ['ssm', 'lam', 'ballistic', 'sam', 'aam', 'atgm', 'bomb', 'asw', 'mine']], ['步兵武器', ['infantry']],
-  ['艦砲、雷達與其他系統', ['gun', 'ciws', 'radar', 'sonar', 'ew', 'cms', 'launcher', 'tube', 'engine']]];
+  ['艦砲、雷達與其他系統', ['gun', 'ciws', 'radar', 'sonar', 'optic', 'ew', 'protect', 'cms', 'launcher', 'tube', 'engine']]];
 /** A handful of headings: [[label, ids]…]. Inside one: by category, by use, then by year (each card names its own type). */
 export function groupItems(ids, map, spec) {
   const cat = WIDE.flatMap(([, l]) => l), rank = r => [cat.indexOf(r.category), Object.keys(spec.categories[r.category].roles || {}).indexOf(r.role), r.year ?? 9999];

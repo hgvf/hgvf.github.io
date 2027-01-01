@@ -1,0 +1,111 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "sakae",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "piston",
+ "icon": "engine",
+ "name": {
+  "zh": "榮發動機",
+  "en": "Nakajima Sakae"
+ },
+ "year": 1939,
+ "maker": "中島飛機",
+ "countries": [
+  "JP"
+ ],
+ "summary": "零戰的心臟。體積小、省油，讓零戰飛得又輕又遠，但馬力也因此上不去。",
+ "specs": {
+  "power_shp": {
+   "value": 1130,
+   "text": "2,750 轉，在高度",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.59,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 1,600 mm、直徑 1,150 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nakajima Sakae",
+    "日文維基百科：栄 (エンジン)"
+   ]
+  },
+  "fuel": {
+   "value": "92 辛烷值汽油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "雙排 14 缸氣冷星形，兩速增壓",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "1,130",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.59",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "生產 30,233 具，陸軍的隼式戰鬥機也用它。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Nakajima Sakae",
+    "日文維基百科：栄 (エンジン)"
+   ]
+  },
+  "platform": [
+   {
+    "name": "一式戰鬥機隼",
+    "src": "A"
+   },
+   {
+    "name": "九九式雙發輕轟炸機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "sakae",
+  "榮",
+  "ha-25"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Nakajima Sakae",
+   "url": "https://en.wikipedia.org/wiki/Nakajima_Sakae"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：栄 (エンジン)",
+   "url": "https://ja.wikipedia.org/wiki/栄_(エンジン)"
+  }
+ }
+}

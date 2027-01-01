@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import kit
 from PIL import Image, ImageDraw
 from land_air import MODELS
-for m in ('ships', 'gear', 'modern', 'strike', 'strategic', 'subs', 'munitions', 'world', 'armor', 'fleet', 'arms', 'uav', 'smallarms', 'support', 'engines', 'sensors', 'systems', 'ground'):
+for m in ('ships', 'gear', 'modern', 'strike', 'strategic', 'subs', 'munitions', 'world', 'armor', 'fleet', 'arms', 'uav', 'smallarms', 'support', 'engines', 'sensors', 'systems', 'ground', 'airdef'):
     try: MODELS.update(__import__(m).MODELS)
     except ModuleNotFoundError: pass
 # battle drawings that reuse a weapon-page model: drawing key -> model

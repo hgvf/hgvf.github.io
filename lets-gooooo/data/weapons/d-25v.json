@@ -1,0 +1,108 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "d-25v",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "turboshaft",
+ "icon": "engine",
+ "name": {
+  "zh": "D-25V 渦輪軸發動機",
+  "en": "Soloviev D-25V"
+ },
+ "year": 1954,
+ "maker": "索洛維約夫設計局",
+ "countries": [
+  "SU",
+  "RU"
+ ],
+ "summary": "Mi-6 巨型直升機的動力，一架裝兩具，共用一個超過三噸重的減速箱。",
+ "specs": {
+  "power_shp": {
+   "value": 5500,
+   "text": "可維持到 3,000 m；D-25VF 為 6,500",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 1.2,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 2,737 mm、直徑 508 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "每馬力小時耗油 0.639 磅",
+   "src": "A"
+  },
+  "fuel": {
+   "value": "航空煤油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "單軸、自由渦輪的渦輪軸發動機",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "5,500",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "1.2",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "四具 D-25VF 推動過史上最大的直升機 Mi-12。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Soloviev D-25",
+    "俄文維基百科：Д-25 (двигатель)"
+   ]
+  },
+  "platform": [
+   {
+    "name": "Mi-10 起重直升機",
+    "src": "A"
+   },
+   {
+    "name": "Mi-12 雙旋翼直升機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "d-25v",
+  "d-25"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Soloviev D-25",
+   "url": "https://en.wikipedia.org/wiki/Soloviev_D-25"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Д-25 (двигатель)",
+   "url": "https://ru.wikipedia.org/wiki/Д-25_(двигатель)"
+  }
+ }
+}

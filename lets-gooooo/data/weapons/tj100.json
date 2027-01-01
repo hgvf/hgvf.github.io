@@ -1,0 +1,132 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tj100",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "jet",
+ "icon": "engine",
+ "name": {
+  "zh": "TJ100 渦輪噴射發動機",
+  "en": "PBS TJ100"
+ },
+ "year": 2003,
+ "maker": "PBS Velká Bíteš",
+ "countries": [
+  "CZ"
+ ],
+ "summary": "捷克的小型噴射發動機，17.6 公斤，內建啟動發電機。靶機、無人機和單座小飛機都用，賣出一千多顆。",
+ "specs": {
+  "weight_t": {
+   "value": 0.0176,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 636 mm、直徑 272 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PBS TJ100",
+    "英文維基百科：PBS Velká Bíteš"
+   ]
+  },
+  "fuel": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PBS TJ100",
+    "英文維基百科：PBS Velká Bíteš"
+   ]
+  },
+  "engine_type": {
+   "value": "單軸渦輪噴射",
+   "src": "A"
+  },
+  "thrust_kn": {
+   "value": 1.25,
+   "text": "1.1–1.25",
+   "src": "A"
+  },
+  "afterburner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PBS TJ100",
+    "英文維基百科：PBS Velká Bíteš"
+   ]
+  },
+  "bypass": {
+   "na": "渦輪噴射沒有外旁通"
+  },
+  "twr": {
+   "value": 7.2,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "推力",
+   "1.25",
+   "kN",
+   "A"
+  ],
+  [
+   "重量",
+   "0.0176",
+   "公噸",
+   "A"
+  ],
+  [
+   "推重比",
+   "7.2",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "風車啟動可以在 7 秒內點著；有一型能從海水撈回再用。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：PBS TJ100",
+    "英文維基百科：PBS Velká Bíteš"
+   ]
+  },
+  "platform": [
+   {
+    "name": "SubSonex 單座噴射機",
+    "src": "A"
+   },
+   {
+    "name": "BD-5J 微型噴射機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "tj100"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：PBS TJ100",
+   "url": "https://en.wikipedia.org/wiki/PBS_TJ100"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：PBS Velká Bíteš",
+   "url": "https://en.wikipedia.org/wiki/PBS_Velká_Bíteš"
+  }
+ }
+}

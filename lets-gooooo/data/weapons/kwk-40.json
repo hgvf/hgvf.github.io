@@ -1,0 +1,124 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "kwk-40",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "KwK 40 戰車砲",
+  "en": "7.5 cm KwK 40"
+ },
+ "year": 1942,
+ "maker": "萊茵金屬",
+ "countries": [
+  "DE"
+ ],
+ "summary": "四號戰車換上它才追得上 T-34。先是 43 倍徑，後來加長到 48 倍徑，三號突擊砲也用同一門。",
+ "specs": {
+  "caliber_mm": {
+   "value": 75,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 48,
+   "text": "43 或 48",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 7.7,
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 15,
+   "text": "10–15",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 750,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 6.8,
+   "text": "PzGr. 39",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.75,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "75",
+   "mm",
+   "A"
+  ],
+  [
+   "初速",
+   "750",
+   "m/s",
+   "A"
+  ],
+  [
+   "倍徑",
+   "48",
+   "倍",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "四號戰車從 F2 型開始換裝。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "75×495 mm 穿甲彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：7.5 cm KwK 40",
+    "德文維基百科：7,5-cm-KwK 40"
+   ]
+  },
+  "platform": [
+   {
+    "name": "四號戰車",
+    "src": "A"
+   },
+   {
+    "name": "三號突擊砲",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "kwk-40"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：7.5 cm KwK 40",
+   "url": "https://en.wikipedia.org/wiki/7.5_cm_KwK_40"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：7,5-cm-KwK 40",
+   "url": "https://de.wikipedia.org/wiki/7,5-cm-KwK_40"
+  }
+ }
+}

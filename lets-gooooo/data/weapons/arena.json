@@ -1,0 +1,111 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "arena",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "hard",
+ "icon": "tank",
+ "name": {
+  "zh": "競技場主動防禦系統",
+  "en": "Arena"
+ },
+ "year": 1997,
+ "maker": "科洛姆納機械製造設計局",
+ "countries": [
+  "RU"
+ ],
+ "summary": "砲塔周圍一圈盒子，裡面是往外彈的小彈片包。車臣巷戰吃了火箭彈的虧之後開發的。",
+ "specs": {
+  "mode": {
+   "value": "都卜勒雷達偵測，向目標方向彈出攔截彈並在旁邊引爆",
+   "src": "A"
+  },
+  "role": {
+   "value": "攔截火箭彈、反戰車飛彈與攻頂飛彈",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 1100,
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": "30 萬美元",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "300 度，砲塔正後方除外",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": 0.05,
+   "text": "0.05 秒",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arena (countermeasure)",
+    "俄文維基百科：Арена (активная защита)"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "1,100",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "1997 年在鄂木斯克公開展示。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arena (countermeasure)",
+    "俄文維基百科：Арена (активная защита)"
+   ]
+  },
+  "platform": [
+   {
+    "id": "t-80",
+    "note": "T-80UM-1",
+    "src": "A"
+   },
+   {
+    "id": "t-90",
+    "note": "Arena-M",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "arena",
+  "arena-m",
+  "arena-e"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Arena (countermeasure)",
+   "url": "https://en.wikipedia.org/wiki/Arena_(countermeasure)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Арена (активная защита)",
+   "url": "https://ru.wikipedia.org/wiki/Арена_(активная_защита)"
+  }
+ }
+}

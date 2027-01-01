@@ -1,0 +1,141 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "l11",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "L11 線膛砲",
+  "en": "Royal Ordnance L11"
+ },
+ "year": 1966,
+ "maker": "英國皇家兵工廠",
+ "countries": [
+  "GB",
+  "IR",
+  "JO",
+  "OM"
+ ],
+ "summary": "酋長式與挑戰者 1 的主砲，北約第一款普及的 120 公釐戰車砲，共造 3,012 門。發射藥用布袋裝，沒有彈殼。",
+ "specs": {
+  "caliber_mm": {
+   "value": 120,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 55,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 10.2,
+   "text": "間接射擊；直射 3.2 km",
+   "src": "B"
+  },
+  "rate_of_fire": {
+   "value": 8,
+   "text": "6–8",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1534,
+   "text": "依彈種 670–1,534",
+   "src": "B"
+  },
+  "shell_kg": {
+   "value": 10.4,
+   "text": "脫殼穿甲彈含彈托；去掉 7.5",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 1.778,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "120",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "8",
+   "發/分",
+   "A"
+  ],
+  [
+   "倍徑",
+   "55",
+   "倍",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [
+  [
+   "產量",
+   "到 2005 年共 3,012 門",
+   "A"
+  ],
+  [
+   "單價",
+   "1990 年約 22.7 萬美元",
+   "A"
+  ]
+ ],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "酋長式與挑戰者 1 的裝填手分開裝彈頭與藥包。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "分裝式穿甲彈與碎甲彈",
+    "note": "布袋裝發射藥",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Royal Ordnance L11",
+    "法文維基百科：Royal Ordnance L11"
+   ]
+  },
+  "platform": [
+   {
+    "name": "酋長式戰車",
+    "src": "A"
+   },
+   {
+    "name": "挑戰者 1 戰車",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "l11",
+  "l11a5"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Royal Ordnance L11",
+   "url": "https://en.wikipedia.org/wiki/Royal_Ordnance_L11"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Royal Ordnance L11",
+   "url": "https://fr.wikipedia.org/wiki/Royal_Ordnance_L11"
+  }
+ }
+}

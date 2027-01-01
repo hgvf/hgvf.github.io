@@ -1,0 +1,116 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "2a20",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "tank",
+ "icon": "gun",
+ "name": {
+  "zh": "2A20 滑膛砲",
+  "en": "U-5TS（2A20）"
+ },
+ "year": 1961,
+ "maker": "蘇聯",
+ "countries": [
+  "RU"
+ ],
+ "summary": "第一款專為戰車設計的滑膛砲，裝在 T-62，從此戰車主砲慢慢從有膛線變成沒膛線。",
+ "specs": {
+  "caliber_mm": {
+   "value": 115,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 52.6,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 9,
+   "text": "高爆彈；打坦克的直射距離約 1.9 km",
+   "src": "B"
+  },
+  "rate_of_fire": {
+   "value": 10,
+   "text": "6–10",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1600,
+   "text": "穿甲彈",
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": 4,
+   "text": "3BM3 穿甲彈含彈托，彈芯 2.8 kg",
+   "src": "B"
+  },
+  "weight_t": {
+   "value": 2.35,
+   "src": "B"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "115",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "10",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,600",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "幾乎只裝在 T-62。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "115×728 mm 定裝彈",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：U-5TS",
+    "俄文維基百科：2А20"
+   ]
+  }
+ },
+ "aliases": [
+  "2a20",
+  "u-5ts"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：U-5TS",
+   "url": "https://en.wikipedia.org/wiki/U-5TS"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：2А20",
+   "url": "https://ru.wikipedia.org/wiki/2А20"
+  }
+ }
+}

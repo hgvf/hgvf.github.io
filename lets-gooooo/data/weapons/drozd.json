@@ -1,0 +1,107 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "drozd",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "hard",
+ "icon": "tank",
+ "name": {
+  "zh": "畫眉鳥主動防禦系統",
+  "en": "Drozd"
+ },
+ "year": 1978,
+ "maker": "圖拉儀器製造設計局",
+ "countries": [
+  "SU"
+ ],
+ "summary": "世界上第一套上場的主動防禦。砲塔兩側各兩根發射管，對付火箭彈的成功率約八成，但彈片也會波及旁邊的自己人。",
+ "specs": {
+  "mode": {
+   "value": "24.5 GHz 都卜勒雷達找到目標，在 7 公尺外引爆 107 mm 破片彈",
+   "src": "A"
+  },
+  "role": {
+   "value": "攔截火箭彈與反戰車飛彈",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Drozd",
+    "俄文維基百科：Дрозд (активная защита)"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 3 萬美元",
+   "src": "A"
+  },
+  "coverage": {
+   "value": "只有砲塔前方 60 度",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Drozd",
+    "俄文維基百科：Дрозд (активная защита)"
+   ]
+  },
+  "ready_rounds": {
+   "value": 4,
+   "text": "砲塔每側兩管",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "待發彈藥",
+   "4",
+   "發",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "在阿富汗用過；只對每秒 70–700 公尺的東西反應，免得被子彈騙。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Drozd",
+    "俄文維基百科：Дрозд (активная защита)"
+   ]
+  },
+  "platform": [
+   {
+    "id": "t-55",
+    "note": "約 250 輛海軍步兵 T-55A(D)",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "drozd"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Drozd",
+   "url": "https://en.wikipedia.org/wiki/Drozd"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Дрозд (активная защита)",
+   "url": "https://ru.wikipedia.org/wiki/Дрозд_(активная_защита)"
+  }
+ }
+}

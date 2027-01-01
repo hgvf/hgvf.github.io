@@ -1,0 +1,118 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "m242",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "gun",
+ "role": "vehicle",
+ "icon": "gun",
+ "name": {
+  "zh": "M242 大毒蛇機砲",
+  "en": "M242 Bushmaster"
+ },
+ "year": 1981,
+ "maker": "休斯直升機公司設計，今由諾斯洛普格魯曼生產",
+ "countries": [
+  "US"
+ ],
+ "summary": "用鏈條帶動的 25 公釐機砲，M2 布萊德雷與 LAV-25 的主武器。可以同時接兩種彈藥隨時切換，造了超過 11,000 門。",
+ "specs": {
+  "caliber_mm": {
+   "value": 25,
+   "src": "A"
+  },
+  "barrel_calibers": {
+   "value": 87,
+   "text": "砲管 2,175 mm 換算",
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 6.8,
+   "text": "最大 6.8 km、有效 3 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "value": 500,
+   "text": "200 或 500",
+   "src": "A"
+  },
+  "muzzle_velocity_ms": {
+   "value": 1100,
+   "src": "A"
+  },
+  "shell_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M242 Bushmaster",
+    "德文維基百科：M242 Bushmaster"
+   ]
+  },
+  "weight_t": {
+   "value": 0.119,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "口徑",
+   "25",
+   "mm",
+   "A"
+  ],
+  [
+   "射速",
+   "500",
+   "發/分",
+   "A"
+  ],
+  [
+   "初速",
+   "1,100",
+   "m/s",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "可以單發、短連發或連發，打輕裝甲目標。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "ammo": [
+   {
+    "name": "25×137 mm 彈藥",
+    "src": "A"
+   }
+  ],
+  "mount": {
+   "value": null,
+   "searched": [
+    "英文維基百科：M242 Bushmaster",
+    "德文維基百科：M242 Bushmaster"
+   ]
+  }
+ },
+ "aliases": [
+  "m242",
+  "bushmaster"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：M242 Bushmaster",
+   "url": "https://en.wikipedia.org/wiki/M242_Bushmaster"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：M242 Bushmaster",
+   "url": "https://de.wikipedia.org/wiki/M242_Bushmaster"
+  }
+ }
+}

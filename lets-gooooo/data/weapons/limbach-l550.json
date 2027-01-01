@@ -1,0 +1,103 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "limbach-l550",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "piston",
+ "icon": "engine",
+ "name": {
+  "zh": "L550E 發動機",
+  "en": "Limbach L550E"
+ },
+ "year": 1987,
+ "maker": "Limbach",
+ "countries": [
+  "DE",
+  "IR",
+  "RU"
+ ],
+ "summary": "德國的 16 公斤小引擎，原本給小型無人機用。伊朗仿製成 MD550，裝在見證者 136 上，俄國後來也自己仿。",
+ "specs": {
+  "power_shp": {
+   "value": 50,
+   "text": "37 kW",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.016,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 300 mm、寬 410 mm、高 301 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Limbach L550E",
+    "俄文維基百科：Limbach L550E"
+   ]
+  },
+  "fuel": {
+   "value": "90 辛烷值無鉛汽油或 100LL",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "水平對臥四缸二行程，氣冷",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "50",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.016",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "四個化油器、混合油潤滑，直接帶動螺旋槳。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Limbach L550E",
+    "俄文維基百科：Limbach L550E"
+   ]
+  }
+ },
+ "aliases": [
+  "limbach-l550",
+  "md550",
+  "md-550"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Limbach L550E",
+   "url": "https://en.wikipedia.org/wiki/Limbach_L550E"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Limbach L550E",
+   "url": "https://ru.wikipedia.org/wiki/Limbach_L550E"
+  }
+ }
+}

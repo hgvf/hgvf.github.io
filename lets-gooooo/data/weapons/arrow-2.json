@@ -1,0 +1,260 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "arrow-2",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "bmd",
+ "icon": "vls",
+ "name": {
+  "zh": "箭式-2 反彈道飛彈系統",
+  "en": "Arrow 2 (Hetz 2)"
+ },
+ "year": 2000,
+ "maker": "Israel Aerospace Industries、Boeing",
+ "countries": [
+  "IL"
+ ],
+ "branches": {
+  "IL": [
+   "air"
+  ]
+ },
+ "summary": "以色列與美國合作的反彈道飛彈系統，是世界第一套投入運作的國家級飛彈防禦。用破片彈頭在大氣層高層攔截，箭式-3 接在它上面。",
+ "specs": {
+  "range": {
+   "value": 90,
+   "text": "90–150",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "missiles_per_launcher": {
+   "value": 6,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "每連 4–8 具拖車式發射架，搭配綠松雷達、金香櫞戰管中心與棕榛果發射管制中心",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "tracks": {
+   "value": "雷達站可同時追蹤 12 個目標，每個目標最多導引 2 枚攔截彈",
+   "src": "B"
+  },
+  "integration": {
+   "value": "綠松雷達預警追蹤、金香櫞指管、棕榛果發射管制三站分工",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "mobility": {
+   "value": "可運輸到預備陣地，不能隨處架設；滿載發射架重 35 公噸",
+   "src": "A"
+  },
+  "crew": {
+   "value": 100,
+   "text": "每連約 100 人",
+   "note": "整個連的編制，不是單車乘員",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "unit_cost": {
+   "value": "約 300 萬美元（2003 年，每枚）",
+   "src": "A"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "90",
+   "km",
+   "A"
+  ],
+  [
+   "服役",
+   "2000",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "先求直接撞擊，沒撞上就由近炸引信引爆破片彈頭。",
+   "src": "A"
+  },
+  {
+   "text": "發射後約一小時可重新裝填。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2017-03",
+   "conflict": "以色列與敘利亞衝突",
+   "who": "以色列",
+   "result": "攔截一枚敘利亞防空飛彈",
+   "src": "A"
+  },
+  {
+   "date": "2023 起",
+   "conflict": "加薩戰爭",
+   "who": "以色列",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  },
+  {
+   "date": "2024",
+   "conflict": "以伊衝突",
+   "who": "以色列",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "Arrow 2 飛彈",
+    "note": "9 馬赫、破片彈頭 150 kg",
+    "src": "A"
+   },
+   {
+    "id": "arrow-3",
+    "note": "共用同一套系統",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拖車式垂直發射架",
+    "note": "6 管",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "EL/M-2080 綠松雷達",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "EL/M-2080 綠松雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "紅外線與主動雷達雙模尋標器",
+    "note": "裝在飛彈上",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "金香櫞指管中心",
+    "src": "A"
+   },
+   {
+    "name": "棕榛果發射管制中心",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Arrow (missile family)",
+    "俄文維基百科：Хец (противоракетный комплекс)"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Israeli Air Defense Command",
+   "zh": "以色列空軍防空司令部",
+   "country": "IL",
+   "branch": "空軍",
+   "status": "active",
+   "note": "帕勒馬希姆基地於 2000 年部署第一個連",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "arrow 2",
+  "hetz",
+  "箭-2",
+  "箭二",
+  "חץ"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Arrow (missile family)",
+   "url": "https://en.wikipedia.org/wiki/Arrow_(missile_family)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Хец (противоракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Хец_(противоракетный_комплекс)"
+  }
+ }
+}

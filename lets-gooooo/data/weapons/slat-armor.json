@@ -1,0 +1,108 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "slat-armor",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "passive",
+ "icon": "tank",
+ "name": {
+  "zh": "柵欄裝甲",
+  "en": "Slat armor"
+ },
+ "year": 1943,
+ "maker": "各國都有",
+ "countries": [
+  "US",
+  "DE",
+  "GB",
+  "IL",
+  "RU"
+ ],
+ "summary": "車身外面圍一圈鐵柵欄，火箭彈撞進縫裡，彈頭被夾歪或引信壞掉。最早是二戰德國戰車外掛的鐵網。",
+ "specs": {
+  "mode": {
+   "value": "金屬柵欄或鐵網，在離車體一段距離處破壞來襲彈頭",
+   "src": "A"
+  },
+  "role": {
+   "value": "對付火箭彈與反戰車飛彈",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Slat armor",
+    "德文維基百科：Käfigpanzerung"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Slat armor",
+    "德文維基百科：Käfigpanzerung"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Slat armor",
+    "德文維基百科：Käfigpanzerung"
+   ]
+  }
+ },
+ "kpi": [],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "便宜好裝，但大約一半的飛彈還是擋不住。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Slat armor",
+    "德文維基百科：Käfigpanzerung"
+   ]
+  },
+  "platform": [
+   {
+    "id": "stryker",
+    "src": "A"
+   },
+   {
+    "id": "lav-25",
+    "src": "A"
+   },
+   {
+    "id": "challenger-2",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "slat-armor",
+  "cage armor",
+  "bar armor",
+  "鳥籠裝甲"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Slat armor",
+   "url": "https://en.wikipedia.org/wiki/Slat_armor"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Käfigpanzerung",
+   "url": "https://de.wikipedia.org/wiki/Käfigpanzerung"
+  }
+ }
+}

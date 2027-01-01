@@ -573,3 +573,91 @@ def subbow(m='sub', arr='sph', flank=1, G='red', rows=5):
     cyl((-4.6, 0, 2.3), (-4.6, 0, 2.7), .5, 'subd', n=20)
 U_ = dict(az=-40, el=12); model('sonar-2076', 13, **U_)(lambda: subbow(flank=4)); model('skat', 13, **U_)(lambda: subbow('subd', 'cyl', 3, rows=6)); model('csu-90', 12.5, **U_)(lambda: subbow('sub', 'cyl', 2, rows=4))
 model('p-70-radar', 24, az=-42, el=14)(_p70)
+
+# ================= 圖鑑補完：瞄準／偵照光電莢艙與感測器 =================
+POD = dict(az=-40, el=14)
+def tgpod(l, d, m='white', bm='gun', win='glass', lug=1, tail='cone', wins=2, ball=1, faceted=0):
+    """Targeting / nav pod: cylindrical body, gimballed nose turret with optical windows, top mounting lugs."""
+    r = d / 2; X = lambda u: l * (.5 - u)
+    cyl((X(.16), 0, 0), (X(.88), 0, 0), r, m, n=30)
+    [cyl((X(u + .006), 0, 0), (X(u - .006), 0, 0), r * 1.02, 'gun', n=30) for u in (.34, .62)]  # joint rings
+    if tail == 'cone': body([(X(.88), r * .96, r * .96), (X(1.0), r * .4, r * .4)], m, 24)
+    else: cyl((X(.88), 0, 0), (X(.96), 0, 0), r, m, r * .72, n=26); cyl((X(.96), 0, 0), (X(1.0), 0, 0), r * .5, 'gun', n=20)
+    cyl((X(.04), 0, 0), (X(.16), 0, 0), r, bm, n=30)  # rotating gimbal drum
+    if ball:
+        sph(X(.04), 0, 0, r * .98, bm, n=26)
+        with at(X(.04), 0, 0, yaw=-16, pitch=8): cyl((r * .5, 0, 0), (r * .74, 0, 0), r * .66, win, n=24)  # main window, angled
+    elif faceted:
+        body([(X(.16), r * .96, r * .96), (X(.02), r * .74, r * .74), (X(-.04), r * .4, r * .4)], bm, 10)
+        with at(X(.02), 0, 0, yaw=-18): box(r * .6, 0, 0, r * .5, r * .9, r * .9, win)
+    for k in range(wins):
+        a = .6 + k * 1.4; box(X(.11), r * .66 * math.cos(a), r * .66 * math.sin(a), .05, r * .3, r * .3, win)  # side apertures
+    if lug: box(X(.5), 0, r + .12, l * .3, r * .3, .14, 'gun'); [box(X(u), 0, r + .05, .1, r * .42, .12, 'gun') for u in (.36, .64)]
+p = lambda i, l, d, **k: model(i, l, **POD)(lambda: tgpod(l, d, **k))
+p('litening', 2.2, .4, m='white', tail='cone')
+p('sniper', 2.52, .3, m='cream', tail='flat', bm='steel')
+p('damocles', 2.5, .35, m='white', tail='cone')
+p('lantirn', 2.0, .3, m='jet', tail='flat', wins=3)
+p('nite-hawk', 1.9, .38, m='white', tail='cone')
+p('pave-spike', 3.7, .3, m='white', tail='cone', bm='white')
+p('atflir', 1.83, .33, m='cream', tail='flat', bm='steel')
+p('tiald', 2.9, .3, m='white', tail='cone')
+
+@model('tads-pnvs', 1.4, **POD)
+def tads_pnvs():
+    """Apache nose: TADS day/night turret below, PNVS night-vision turret above, both rotating."""
+    box(-.5, 0, .2, .5, .8, .7, 'army')  # mount to airframe
+    with at(.0, 0, .55):  # PNVS (upper, smaller)
+        cyl((0, 0, 0), (0, 0, .18), .2, 'gun', n=22); sph(0, 0, .22, .22, 'gun', n=20)
+        with at(.0, 0, .22, pitch=10): cyl((.14, 0, 0), (.2, 0, 0), .13, 'glass', n=18)
+    with at(.1, 0, -.15):  # TADS (lower, larger, two windows side by side)
+        cyl((0, s if 0 else 0, 0), (0, 0, 0), .3, 'gun') if 0 else None
+        sph(0, 0, 0, .34, 'gun', n=24)
+        for y, rr, mm in ((-.16, .14, 'glass'), (.16, .1, 'screen')): 
+            with at(0, y, 0, yaw=-14): cyl((.24, 0, 0), (.32, 0, 0), rr, mm, n=16)
+        box(0, 0, -.34, .5, .6, .14, 'gun')
+
+@model('eots', 1.6, **POD)
+def eots():
+    """F-35 EOTS: a multi-faceted sapphire window in a chin housing."""
+    body([(.7, .34, .3), (.2, .52, .46), (-.5, .54, .48), (-.8, .36, .32)], 'jetd', 20)  # faired housing
+    box(-.75, 0, .3, .2, .7, .6, 'gun')  # bulkhead to fuselage
+    with at(.35, 0, -.18):  # faceted transparent window (7 facets)
+        for k in range(5):
+            a = -1.0 + k * .5; box(.16 * math.cos(a), .0, -.16 * abs(math.sin(a)) - .02, .16, .34, .14, 'glass')
+        body([(.34, .2, .1), (.0, .42, .26), (-.3, .36, .2)], 'glass', 14)
+
+@model('osf', 1.3, **POD)
+def osf():
+    """Rafale OSF: two sensor balls (IRST and TV) on a base ahead of the canopy."""
+    box(-.2, 0, -.1, .7, .7, .3, 'jetd')
+    for x, rr, mm in ((.45, .24, 'glass'), (-.05, .2, 'canopy')):
+        cyl((x, 0, .0), (x, 0, .16), rr * .9, 'gun', n=22); sph(x, 0, .2, rr, 'gun', n=22)
+        with at(x, 0, .2, pitch=6): cyl((rr * .5, 0, 0), (rr * .7, 0, 0), rr * .6, mm, n=18)
+
+@model('pirate', 1.2, **POD)
+def pirate():
+    """Typhoon PIRATE IRST: a faceted sensor head with flat windows on a side mount."""
+    body([(.5, .28, .3), (.1, .42, .44), (-.4, .4, .42), (-.6, .24, .26)], 'jetd', 18)
+    box(-.58, 0, 0, .18, .6, .6, 'gun')
+    with at(.28, 0, 0, yaw=-20, pitch=8):
+        box(.18, 0, 0, .1, .5, .5, 'glass'); [box(.2, y, z, .06, .18, .18, 'screen') for y, z in ((-.18, .14), (.18, -.14))]
+
+@model('das', 1.0, **POD)
+def das():
+    """AN/AAQ-37 DAS: one of six distributed flush IR apertures, a faceted window in a flat plate."""
+    box(0, 0, 0, .18, .8, .8, 'stealth')  # skin panel
+    with at(.1, 0, 0):
+        body([(.1, .26, .26), (.0, .34, .34), (-.02, .3, .3)], 'gun', 8)  # bezel
+        box(.12, 0, 0, .05, .42, .42, 'glass')  # faceted window
+        [box(.14, y * .18, z * .18, .02, .14, .14, 'screen') for y in (-1, 1) for z in (-1, 1)]
+
+@model('tarps', 4.6, az=-42, el=16)
+def tarps():
+    """TARPS reconnaissance pod: long pod with camera stations and downward optical windows."""
+    r = .34; X = lambda u: 4.6 * (.5 - u)
+    body([(X(.0), r * .4, r * .4), (X(.08), r * .9, r * .9), (X(.9), r, r), (X(1.0), r * .5, r * .5)], 'jet', 26)
+    [cyl((X(u + .006), 0, 0), (X(u - .006), 0, 0), r * 1.02, 'gun', n=26) for u in (.34, .6)]
+    for u, w in ((.22, 'glass'), (.5, 'glass'), (.78, 'screen')):  # camera windows on the belly
+        box(X(u), 0, -r * .88, r * .5, r * .9, r * .3, w)
+    box(X(.5), 0, r + .1, 1.4, r * .3, .14, 'gun'); [box(X(u), 0, r + .04, .1, r * .4, .12, 'gun') for u in (.36, .64)]  # lugs

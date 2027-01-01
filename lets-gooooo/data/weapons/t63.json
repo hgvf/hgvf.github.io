@@ -1,0 +1,116 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "t63",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "turboshaft",
+ "icon": "engine",
+ "name": {
+  "zh": "T63 渦輪軸發動機",
+  "en": "Allison Model 250 / T63"
+ },
+ "year": null,
+ "year_text": {
+  "text": "1959 年 4 月開始測試",
+  "src": "A"
+ },
+ "maker": "艾里遜；今勞斯萊斯 M250",
+ "countries": [
+  "US",
+  "DE",
+  "IT"
+ ],
+ "summary": "六十幾公斤的小渦輪，讓輕型直升機告別活塞引擎。Bell 206、MD 500 與 Bo 105 都靠它，生產超過三萬具。",
+ "specs": {
+  "power_shp": {
+   "value": 317,
+   "text": "起飛馬力；後期型更大",
+   "src": "A"
+  },
+  "weight_t": {
+   "value": 0.063,
+   "text": "138.5 磅",
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 40.5 吋（1.03 m）、直徑 22.5 吋",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "每馬力小時耗油 0.697 磅",
+   "src": "A"
+  },
+  "fuel": {
+   "value": "JP-4，也可用 JP-1、JP-5",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "六級軸流加一級離心壓縮機的渦輪軸發動機",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "功率",
+   "317",
+   "馬力",
+   "A"
+  ],
+  [
+   "重量",
+   "0.063",
+   "公噸",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "空氣先往前、再繞到後面燃燒，所以排氣口開在引擎中段。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Allison Model 250",
+    "德文維基百科：Allison 250"
+   ]
+  },
+  "platform": [
+   {
+    "id": "md500",
+    "src": "A"
+   },
+   {
+    "id": "bo-105",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "t63",
+  "allison 250",
+  "m250",
+  "t703"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Allison Model 250",
+   "url": "https://en.wikipedia.org/wiki/Allison_Model_250"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：Allison 250",
+   "url": "https://de.wikipedia.org/wiki/Allison_250"
+  }
+ }
+}

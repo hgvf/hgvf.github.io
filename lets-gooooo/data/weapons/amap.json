@@ -1,0 +1,108 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "amap",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "protect",
+ "role": "passive",
+ "icon": "tank",
+ "name": {
+  "zh": "AMAP 模組化裝甲",
+  "en": "AMAP"
+ },
+ "year": null,
+ "year_text": {
+  "text": "2000 到 2006 年間研發",
+  "src": "B"
+ },
+ "maker": "IBD Deisenroth（今萊茵金屬）",
+ "countries": [
+  "DE",
+  "PL",
+  "SG"
+ ],
+ "summary": "MEXAS 的下一代，用奈米陶瓷與新鋼材，同樣的防護更輕。從防破片內襯到車頂裝甲，挑需要的模組裝。",
+ "specs": {
+  "mode": {
+   "value": "奈米陶瓷、鈦鋁合金與高硬度鋼組成的模組化複合裝甲",
+   "src": "A"
+  },
+  "role": {
+   "value": "依需求拼裝：彈道、地雷、車頂、內襯等模組",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Advanced Modular Armor Protection",
+    "德文維基百科：AMAP"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Advanced Modular Armor Protection",
+    "德文維基百科：AMAP"
+   ]
+  },
+  "dimensions": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Advanced Modular Armor Protection",
+    "德文維基百科：AMAP"
+   ]
+  }
+ },
+ "kpi": [],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "波蘭授權生產，用在 Leopard 2PL 的砲塔。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "strikeshield",
+    "src": "A"
+   },
+   {
+    "id": "mexas",
+    "note": "前一代",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "leopard-2",
+    "note": "Leopard 2PL",
+    "src": "A"
+   },
+   {
+    "id": "boxer",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "amap"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Advanced Modular Armor Protection",
+   "url": "https://en.wikipedia.org/wiki/Advanced_Modular_Armor_Protection"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "德文維基百科：AMAP",
+   "url": "https://de.wikipedia.org/wiki/AMAP"
+  }
+ }
+}

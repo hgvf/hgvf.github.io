@@ -154,14 +154,15 @@ function related(){
 }
 // Other ships of that family: their own main equipment.
 function gear(id){const sw=DER[id]&&DER[id].sw;return sw&&sw.length?'<div class="sec"><h4>主要裝備</h4><div class="swaps">'+sw.map(([role,,to,label,sr])=>'<div class="sw"><small>'+esc(role)+'</small>'+(to?'<button class="chipb" data-e="'+to+'">'+ico(E[to].ic,16)+esc(label)+'</button>':'<span class="chipb off2">'+esc(label)+'</span>')+tag(sr)+'</div>').join('')+'</div></div>':''}
-function render(){
+/** `still`: the rest of the record arrived while its page was open; fill in without playing the entrance again. */
+function render(still){
  const e=E[cur],P=$('panel');
  const crumbs=hist.slice(-3).map((k,i,a)=>(i?'<i>›</i>':'')+'<button data-e="'+k+'" data-crumb="'+(hist.length-a.length+i)+'">'+esc(shortName(k))+'</button>').join('');
  let h='<div class="nav"><button class="ib" id="back" aria-label="上一頁"'+(hist.length<2?' disabled':'')+'>←</button><div class="crumb">'+crumbs+'</div><button class="ib" id="foldAll" aria-label="全部收合或展開" title="全部收合／展開">≡</button><button class="ib'+(pins.includes(cur)?' on':'')+'" id="pin" aria-label="加入比較" title="加入比較">⇄</button></div>';
- h+='<div class="enter">';
+ h+='<div'+(still?'':' class="enter"')+'>';
  h+='<div class="hero"><div class="tileic'+(e.cat==='radar'?' sweep':'')+'">'+(ART(cur)||ART(e.cls||cur)||ico(e.ic||'ship',34))+'</div><div><h3>'+esc(e.zh)+'</h3><div class="en">'+esc(e.en)+'</div>'+(e.cc&&e.cc.length?'<div class="hflags">'+e.cc.slice(0,8).map(c=>flagBtn(c,15)).join('')+(e.cc.length>8?'<details class="hmore"><summary>+'+(e.cc.length-8)+'</summary>'+e.cc.slice(8).map(c=>flagBtn(c,15)).join('')+'</details>':'')+'</div>':'')+'<div class="meta"><span class="pill c">'+esc(typeOf(cur))+'</span>'+(e.yt?'<span class="pill">'+esc(String(e.yt))+'</span>':'')+(e.mk?'<span class="pill">'+mkHtml(e.mk)+'</span>':'')+(e.note?'<span class="pill">'+esc(e.note)+'</span>':'')+'</div></div></div>';
  if(e.kpi&&e.kpi.length)h+='<div class="kpis">'+e.kpi.map(([l,v,u,sr])=>'<div class="kpi"><small>'+esc(l)+tag(sr)+'</small><b'+(/^[\d.,–~≈<>×+\-\s]+$/.test(v)?'':' class="txt"')+'>'+esc(v)+(u?'<em>'+esc(u)+'</em>':'')+'</b></div>').join('')+'</div>';
- if(e.sig&&e.sig.length)h+='<div class="sec sig"><h4>獨有設計</h4>'+e.sig.map(([n,t,sr])=>'<div class="sg1"><b>'+esc(n)+'</b>'+tag(sr)+'<p>'+esc(t)+'</p></div>').join('')+'</div>';
+ if(!e.lite&&e.sig.length)h+='<div class="sec sig"><h4>獨有設計</h4>'+e.sig.map(([n,t,sr])=>'<div class="sg1"><b>'+esc(n)+'</b>'+tag(sr)+'<p>'+esc(t)+'</p></div>').join('')+'</div>';
  h+=specBox(cur);
  if(e.st&&e.st.length){const L0=levels(cur)[0];h+='<button class="vsb" data-vs="'+cur+'"><span>同類完整比較</span><small>'+esc(L0.l)+' · '+(L0.ks.length>1?L0.ks.length+' 項 · 參數與外型':'目前只有這一項，可放寬範圍')+'</small><i>↗</i></button>'}
  h+=profSec(cur);
@@ -172,7 +173,7 @@ function render(){
  if(SUP[cur])h+='<div class="sec"><h4>廠商與供應鏈</h4><div class="sup"><div class="root">'+esc(e.zh)+'</div>'+SUP[cur].map(([r,c,sr])=>'<div class="nd2"><small>'+esc(r)+'</small><b>'+mkHtml(c)+'</b>'+tag(sr)+'</div>').join('')+'</div></div>';
  else if(e.mk)h+='<div class="sec"><h4>廠商</h4><div class="sup"><div class="nd2"><b>'+mkHtml(e.mk)+'</b></div></div></div>';
  if(e.vars&&e.vars.length){h+='<div class="sec"><h4>改型與年代</h4><div class="tlx">'+varTL(e.vars)+'</div><div class="vnote">'+(vsel!=null&&e.vars[vsel]?esc(e.vars[vsel][0]+' · '+e.vars[vsel][1]+(e.vars[vsel][2]?' · '+e.vars[vsel][2]:''))+tag(e.vars[vsel][3]):'點節點看說明')+'</div></div>'}
- h+=equipSec(e);
+ if(!e.lite)h+=equipSec(e);
  if(e.cls&&E[e.cls])h+='<div class="sec"><h4>所屬艦級</h4>'+tilesFor([[e.cls,E[e.cls].en,'']])+'</div>';
  {const sis=Object.keys(E).filter(k=>E[k].cls===cur);if(sis.length)h+='<div class="sec"><h4>同級艦 '+sis.length+'</h4>'+tilesFor(sis.map(k=>[k,E[k].note||E[k].en,'']))+'</div>';}
  if(cur==='burke')h+='<div class="sec"><button class="go" data-scroll="1">回到拆解圖</button></div>';
@@ -183,7 +184,8 @@ function render(){
  if(used.length)h+='<details><summary>出處 '+used.length+'</summary><ul style="padding-left:18px;font-size:13px;color:var(--mut)">'+used.map(k=>'<li><a href="'+SRC[k][2]+'" style="color:var(--mut)">'+esc(SRC[k][1])+'</a></li>').join('')+'</ul></details>';
  h+='</div>';
  P.innerHTML=h;fold(P);if(PROF[cur])profPlay(cur);
- requestAnimationFrame(()=>requestAnimationFrame(()=>{P.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');P.querySelectorAll('.pc').forEach(f=>f.style.left=f.dataset.w+'%')}));
+ const run=still?f=>f():f=>requestAnimationFrame(()=>requestAnimationFrame(f));
+ run(()=>{P.querySelectorAll('.fill').forEach(f=>f.style.width=f.dataset.w+'%');P.querySelectorAll('.pc').forEach(f=>f.style.left=f.dataset.w+'%')});
 }
 let fromPanel=false;
 const rid=k=>{k=(k||'').replace(/^vs-/,'');return E[k]?k:ALIAS[k]&&E[ALIAS[k]]?ALIAS[k]:null};
@@ -239,7 +241,9 @@ function ops(){
 }
 // palette
 let hit=[],hi=0;
-const idx=Object.keys(E).map(k=>({k,s:(E[k].zh+' '+E[k].en+' '+shortName(k)+' '+(CAT[E[k].cat]||'')+' '+typeOf(k)+' '+E[k].mk+' '+(E[k].cc||[]).join(' ')).toLowerCase()}));
+let idx=[];
+/** Search text; built again when newer records change the tables. */
+const reindex=()=>{idx=Object.keys(E).map(k=>({k,s:(E[k].zh+' '+E[k].en+' '+shortName(k)+' '+(CAT[E[k].cat]||'')+' '+typeOf(k)+' '+E[k].mk+' '+(E[k].cc||[]).join(' ')).toLowerCase()}))};reindex();
 function palShow(){$('palOv').classList.add('show');$('q').value='';find();setTimeout(()=>$('q').focus(),30)}
 function palHide(){$('palOv').classList.remove('show')}
 function find(){
@@ -564,12 +568,13 @@ document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.close
 // hover link hotspot <-> part
 $('ship').addEventListener('mouseover',e=>{const h=e.target.closest('[data-h]');$('ship').querySelectorAll('.zone.hov').forEach(p=>p.classList.remove('hov'));if(h)$('ship').querySelectorAll('.zone[data-c="'+h.dataset.h+'"]').forEach(p=>p.classList.add('hov'))});
 $('ship').addEventListener('click',e=>{const p=e.target.closest('.zone[data-c]');if(p&&HS2E[p.dataset.c])open(HS2E[p.dataset.c])});
-$('srcs').innerHTML=Object.keys(SRC).filter(k=>SRC[k][2]).map(k=>'<li>'+tag(k)+' <a href="'+SRC[k][2]+'">'+esc(SRC[k][1])+'</a></li>').join('');
+const srcList=()=>{$('srcs').innerHTML=Object.keys(SRC).filter(k=>SRC[k][2]).map(k=>'<li>'+tag(k)+' <a href="'+SRC[k][2]+'">'+esc(SRC[k][1])+'</a></li>').join('')};
+$('srcs').closest('details').addEventListener('toggle',srcList,{once:true});
 addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(/^sim-/.test(h)){simFromHash(h);return}if(/^maker-/.test(h)){mkOpen(h.slice(6));return}mkClose(true);if(/^org(-|$)|^quiz$/.test(h))return;const k=rid(h);if(!k)return;if(/^vs-/.test(h)){if(k!==cur)open(k);vsOpen(k);return}vsClose(true);if(k!==cur)open(k)});
 
 const start=d=>{const hk=location.hash.slice(1);if(d&&F[d.fl])fl=d.fl;if(d&&Array.isArray(d.pins))pins=d.pins.filter(k=>E[k]);if(d&&d.coh==='era')coh='era';if(d&&Array.isArray(d.folded))d.folded.forEach(k=>folded.add(k));const c=rid(hk.replace(/^add$/,''))||(d&&E[d.cur]?d.cur:'burke');gauges();timeline();ops();tray();open(c);if(/^vs-/.test(hk))vsOpen(c);if(/^sim-/.test(hk))simFromHash(hk);if(/^maker-/.test(hk))mkOpen(hk.slice(6))};
 const snapshot=()=>({fl,cur,pins,coh,folded:[...folded]});
 /** Shut whatever is open over the page, before the page itself changes. */
 const leave=()=>{vsClose(true);rankClose();mkClose(true);simClose(true);$('cmpOv').classList.remove('show');palHide()};
-return {start,open,leave,snapshot,flag,flagBtn,pic,ico,shortName,tag,mkHtml,mkOpen,mkClose,mkCards,mkName,setOrg};
+return {start,open,leave,reindex,refresh:()=>render(true),snapshot,flag,flagBtn,pic,ico,shortName,tag,mkHtml,mkOpen,mkClose,mkCards,mkName,setOrg};
 }

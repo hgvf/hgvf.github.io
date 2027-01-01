@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validateWeapon, validateBattle, splitBundle, weaponFields, equipSlots, linkedIds } from '../js/validate.js';
 import { makerIndex } from '../js/classify.js';
-import { battleSummary } from '../js/store.js';
+import { battleSummary, lightWeapon } from '../js/store.js';
 import { extendSchedule, twDay } from '../js/daily.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -59,7 +59,10 @@ function build() {
   const W = dir('weapons').map(x => x.rec), B = dir('battles').map(x => x.rec), G = f => P('data/generated', f);
   const meta = fs.existsSync(G('meta.json')) ? read(G('meta.json')) : { synced_at: '' };
   write(G('meta.json'), { synced_at: meta.synced_at || '' });
-  fs.writeFileSync(G('weapons.json'), JSON.stringify({ weapons: W }) + '\n');
+  // what every visitor downloads; one record per line. The full records are read one by one from data/weapons/.
+  const linked = linkedIds(W);
+  fs.writeFileSync(G('weapon-index.json'), `{"weapons":[\n${W.map(w => JSON.stringify(lightWeapon(w, SPEC, linked))).join(',\n')}\n]}\n`);
+  fs.writeFileSync(G('portal.json'), JSON.stringify({ weapons: W.length, countries: new Set(W.flatMap(w => w.countries || [])).size, daily: W.filter(w => w.kpi?.length).map(w => w.id) }) + '\n');
   write(G('weapon-ids.json'), W.map(w => ({ id: w.id, zh: w.name.zh, en: w.name.en, category: w.category, status: w.status, class: w.class })));
   write(G('battles.json'), { battles: B.map(battleSummary).sort((a, b) => a.date.localeCompare(b.date)) });
   const files = {}; for (const f of artFiles().sort()) files[f.replace(ART, '')] ??= f;

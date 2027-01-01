@@ -1,0 +1,135 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "ai-25",
+ "status": "verified",
+ "revision": "2026-12-31T09:00:00Z",
+ "kind": "system",
+ "category": "engine",
+ "role": "jet",
+ "icon": "engine",
+ "name": {
+  "zh": "AI-25 渦輪扇發動機",
+  "en": "Ivchenko AI-25"
+ },
+ "year": 1967,
+ "maker": "伊夫琴科設計局（馬達西奇生產）",
+ "countries": [
+  "UA",
+  "RU",
+  "CZ",
+  "CN",
+  "TR"
+ ],
+ "summary": "蘇聯第一款短程客機用的旁通發動機，生產超過 9,360 顆。改良的 AI-25TL 裝在 L-39 教練機，後來也被拿去裝無人機與巡弋飛彈。",
+ "specs": {
+  "weight_t": {
+   "value": 0.35,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 3,358 mm、進氣口直徑約 611.6 mm",
+   "src": "A"
+  },
+  "efficiency": {
+   "value": "起飛時每公斤推力每小時耗油 0.6 kg",
+   "src": "A"
+  },
+  "fuel": {
+   "value": "航空煤油",
+   "src": "A"
+  },
+  "engine_type": {
+   "value": "雙軸中旁通比渦輪扇",
+   "src": "A"
+  },
+  "thrust_kn": {
+   "value": 16.9,
+   "text": "1,720 公斤力（AI-25TL）",
+   "src": "A"
+  },
+  "afterburner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Ivchenko AI-25",
+    "俄文維基百科：АИ-25"
+   ]
+  },
+  "bypass": {
+   "value": "2.0:1",
+   "src": "A"
+  },
+  "twr": {
+   "value": 4.914,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "推力",
+   "16.9",
+   "kN",
+   "A"
+  ],
+  [
+   "重量",
+   "0.35",
+   "公噸",
+   "A"
+  ],
+  [
+   "推重比",
+   "4.914",
+   "",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "AI-25",
+   "year": 1967,
+   "note": "推力 1,500 公斤力，裝在 Yak-40 客機。",
+   "src": "B"
+  }
+ ],
+ "facts": [],
+ "usage": [
+  {
+   "text": "一架 Yak-40 裝三顆，L-39 教練機裝一顆改良型。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Ivchenko AI-25",
+    "俄文維基百科：АИ-25"
+   ]
+  },
+  "platform": [
+   {
+    "name": "Yak-40 客機",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "ai-25",
+  "ai-25tl",
+  "ai-25tlt"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Ivchenko AI-25",
+   "url": "https://en.wikipedia.org/wiki/Ivchenko_AI-25"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：АИ-25",
+   "url": "https://ru.wikipedia.org/wiki/АИ-25"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "osf",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "irst",
+ "icon": "radar",
+ "name": {
+  "zh": "OSF 前扇區光電系統",
+  "en": "Optronique Secteur Frontal"
+ },
+ "year": null,
+ "year_text": {
+  "text": "出處沒寫服役年份",
+  "src": "A"
+ },
+ "maker": "泰雷茲、賽峰",
+ "countries": [
+  "FR",
+  "IN",
+  "EG",
+  "QA"
+ ],
+ "summary": "飆風機頭兩顆眼睛，一顆看紅外線、一顆看電視影像，不開雷達就能確認對面是誰。",
+ "specs": {
+  "mode": {
+   "value": "左邊紅外線搜索追蹤，右邊電視加雷射測距",
+   "src": "A"
+  },
+  "band": {
+   "value": "紅外線與可見光",
+   "src": "A"
+  },
+  "role": {
+   "value": "被動偵測、追蹤與目視辨識",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": 100,
+   "text": "空中目標；辨識 40",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 87,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "體積 80 公升",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Optronique secteur frontal",
+    "法文維基百科：Optronique secteur frontal"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "偵測距離",
+   "100",
+   "km",
+   "A"
+  ],
+  [
+   "全重",
+   "87",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "對地面或海上目標約 6 公里。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": [
+   {
+    "id": "rbe2",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "rafale",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "osf",
+  "osf"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Optronique secteur frontal",
+   "url": "https://en.wikipedia.org/wiki/Optronique_secteur_frontal"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Optronique secteur frontal",
+   "url": "https://fr.wikipedia.org/wiki/Optronique_secteur_frontal"
+  }
+ }
+}

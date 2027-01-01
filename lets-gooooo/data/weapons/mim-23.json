@@ -1,0 +1,351 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "mim-23",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "MIM-23 鷹式防空飛彈系統",
+  "en": "MIM-23 Hawk"
+ },
+ "year": 1960,
+ "maker": "Raytheon",
+ "countries": [
+  "US",
+  "TW",
+  "JP",
+  "KR",
+  "IL",
+  "SA",
+  "EG",
+  "GR",
+  "ES",
+  "SE",
+  "KW",
+  "AE",
+  "SG",
+  "JO",
+  "MA",
+  "BH",
+  "IR",
+  "UA",
+  "RO",
+  "TR"
+ ],
+ "branches": {
+  "US": [
+   "army"
+  ],
+  "TW": [
+   "air"
+  ],
+  "JP": [
+   "army"
+  ],
+  "KR": [
+   "air"
+  ],
+  "IL": [
+   "air"
+  ],
+  "SA": [
+   "ad"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "GR": [
+   "army"
+  ],
+  "ES": [
+   "army"
+  ],
+  "SE": [
+   "army"
+  ],
+  "KW": [
+   "ad"
+  ],
+  "AE": [
+   "ad"
+  ],
+  "SG": [
+   "air"
+  ],
+  "JO": [
+   "air"
+  ],
+  "MA": [
+   "army"
+  ],
+  "BH": [
+   "ad"
+  ],
+  "IR": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "RO": [
+   "air"
+  ],
+  "TR": [
+   "air"
+  ]
+ },
+ "summary": "美國冷戰時期最普及的中程防空飛彈，三枚一架的發射架是最好認的特徵。台灣已在 2023 年汰除，2022 年起西班牙、美國等國把庫存轉交烏克蘭。",
+ "specs": {
+  "range": {
+   "value": 45,
+   "text": "45–50；早期 A 型 25",
+   "note": "依飛彈型號而異",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 2,
+   "text": "2（A 型）",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 19800,
+   "text": "65,000 呎；A 型 11,000 m",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 3,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "基本型一個連有 6 具發射架、18 枚飛彈，搭配脈波搜索、連續波搜索、測距與 2 部高功率照射雷達",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 2,
+   "text": "第二階段以前每連 2 個；第三階段可同時攔截多個低空目標",
+   "src": "B"
+  },
+  "tracks": {
+   "value": "第三階段改良加入 LASHE，可同時攔截多個低空目標",
+   "src": "A"
+  },
+  "integration": {
+   "value": "多部雷達分工，由連級管制中心整合；一個射擊排可用 1 部照射雷達管 3 具發射架",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MIM-23 Hawk",
+    "俄文維基百科：MIM-23 Hawk"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MIM-23 Hawk",
+    "俄文維基百科：MIM-23 Hawk"
+   ]
+  },
+  "emplace_min": {
+   "value": 45,
+   "text": "進入 45–60、撤出 30",
+   "src": "B"
+  },
+  "mobility": {
+   "value": "拖車式；1969 年曾有 M727 自走型",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MIM-23 Hawk",
+    "俄文維基百科：MIM-23 Hawk"
+   ]
+  },
+  "built_count": {
+   "value": 1700,
+   "text": "發射架數",
+   "src": "B"
+  },
+  "unit_cost": {
+   "value": "飛彈每枚約 25 萬美元、整套約 3,000 萬美元",
+   "src": "B"
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "45",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "19,800",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "1960",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [
+  {
+   "name": "MIM-23A",
+   "year": 1960,
+   "note": "初始型",
+   "src": "A"
+  },
+  {
+   "name": "MIM-23B（Improved Hawk）",
+   "year": 1972,
+   "note": "加大彈頭、換新發動機與導引段",
+   "src": "A"
+  }
+ ],
+ "usage": [
+  {
+   "text": "低空性能比勝利女神力士型好得多，專補高空防空飛彈的漏洞。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1967-06-05",
+   "conflict": "六日戰爭",
+   "who": "以色列",
+   "result": "首次實戰發射，擊落一架受損可能墜入核設施的己方戰機",
+   "src": "A"
+  },
+  {
+   "date": "1987-09-07",
+   "conflict": "查德與利比亞戰爭",
+   "who": "法國",
+   "result": "在查德擊落一架利比亞 Tu-22B",
+   "src": "A"
+  },
+  {
+   "date": "1990-08-02",
+   "conflict": "伊拉克入侵科威特",
+   "who": "科威特",
+   "result": "宣稱擊落最多 14 架伊拉克飛機",
+   "src": "A"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "使用西班牙、美國、瑞典提供的裝備",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "MIM-23A",
+    "note": "584 kg、彈頭 54 kg",
+    "src": "A"
+   },
+   {
+    "name": "MIM-23B 改良鷹式",
+    "note": "638 kg、彈頭 75 kg、2.4 馬赫",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "M192 三聯裝拖車發射架",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "AN/MPQ-50 脈波搜索雷達（PAR）",
+    "src": "A"
+   },
+   {
+    "name": "連續波搜索雷達（CWAR）",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "AN/MPQ-46 高功率照射雷達（HPI）",
+    "src": "A"
+   },
+   {
+    "name": "測距雷達（ROR）",
+    "note": "第三階段改良後取消",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "射擊排指揮所（PCP）",
+    "src": "A"
+   }
+  ],
+  "support": [
+   {
+    "name": "M390 飛彈運輸拖車",
+    "src": "A"
+   },
+   {
+    "name": "M501 裝填車",
+    "src": "A"
+   },
+   {
+    "name": "SEA 發電機",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MIM-23 Hawk",
+    "俄文維基百科：MIM-23 Hawk"
+   ]
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：MIM-23 Hawk",
+    "俄文維基百科：MIM-23 Hawk"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "使用國眾多，查過的條目沒有逐一列出現役番號。",
+ "aliases": [
+  "mim-23",
+  "hawk",
+  "鷹式",
+  "improved hawk",
+  "i-hawk",
+  "霍克"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：MIM-23 Hawk",
+   "url": "https://en.wikipedia.org/wiki/MIM-23_Hawk"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：MIM-23 Hawk",
+   "url": "https://ru.wikipedia.org/wiki/MIM-23_Hawk"
+  }
+ }
+}

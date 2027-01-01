@@ -1,0 +1,258 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "bmd-1",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "vehicle",
+ "role": "ifv",
+ "icon": "tank",
+ "name": {
+  "zh": "BMD-1 空降步兵戰車",
+  "en": "BMD-1"
+ },
+ "year": 1969,
+ "maker": "伏爾加格勒拖拉機廠",
+ "countries": [
+  "SU",
+  "RU",
+  "UA",
+  "IN"
+ ],
+ "summary": "蘇聯空降兵的小戰車，裡面坐著兵一起從飛機上丟下來。武裝跟 BMP-1 一樣，裝甲卻只擋得住機槍。",
+ "specs": {
+  "weight_t": {
+   "value": 8.3,
+   "text": "戰鬥全重",
+   "src": "A"
+  },
+  "length_m": {
+   "value": 5.41,
+   "src": "A"
+  },
+  "width_m": {
+   "value": 2.53,
+   "src": "A"
+  },
+  "height_m": {
+   "value": 1.97,
+   "src": "A"
+  },
+  "crew": {
+   "value": 2,
+   "text": "另載 6 名",
+   "src": "A"
+  },
+  "max_speed_kmh": {
+   "value": 80,
+   "src": "A"
+  },
+  "road_range_km": {
+   "value": 600,
+   "src": "A"
+  },
+  "power_hp": {
+   "value": 241,
+   "src": "A"
+  },
+  "pwr": {
+   "value": 32.1,
+   "text": "空重；滿載 18.1",
+   "src": "A"
+  },
+  "engine_maker": {
+   "value": "5D-20 六缸柴油機",
+   "src": "A"
+  },
+  "ready_rounds": {
+   "value": 40,
+   "src": "A"
+  },
+  "fire_control": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "sensors": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "stabilizer": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "bms": {
+   "na": "年代早於這類裝備"
+  },
+  "armor": {
+   "value": "鋁合金車體 10–15 mm；砲盾 26–33 mm",
+   "src": "A"
+  },
+  "era": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "soft_kill": {
+   "value": "TDA 熱煙幕；BMD-1M 加煙幕彈發射器",
+   "src": "A"
+  },
+  "fording_m": {
+   "na": "兩棲，會浮，水上時速 10 km"
+  },
+  "obstacle": {
+   "value": "爬坡 60%、側傾 30%、直牆 0.8 m、壕溝 1.6 m",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "caliber_mm_main": {
+   "value": 73,
+   "src": "A"
+  },
+  "troops": {
+   "value": 6,
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "8.3",
+   "公噸",
+   "A"
+  ],
+  [
+   "最高速度",
+   "80",
+   "km/h",
+   "A"
+  ],
+  [
+   "馬力",
+   "241",
+   "hp",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "車頭兩側還各有一挺機槍。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1979",
+   "conflict": "蘇聯入侵阿富汗",
+   "result": "空降部隊開進喀布爾時使用",
+   "src": "A"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "result": "雙方都還在用",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "gun": [
+   {
+    "id": "2a28",
+    "note": "40 發",
+    "src": "A"
+   }
+  ],
+  "ammo": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "mg": [
+   {
+    "name": "PKT 7.62 mm 同軸機槍",
+    "note": "2,000 發",
+    "src": "A"
+   }
+  ],
+  "atgm": [
+   {
+    "id": "at-3",
+    "note": "9M14M",
+    "src": "A"
+   },
+   {
+    "id": "konkurs",
+    "note": "9M113",
+    "src": "A"
+   }
+  ],
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  },
+  "aps": {
+   "none": "沒有主動防禦",
+   "src": "A"
+  },
+  "engine": [
+   {
+    "name": "5D-20 柴油引擎",
+    "src": "A"
+   }
+  ],
+  "comms": {
+   "value": null,
+   "searched": [
+    "英文維基百科：BMD-1",
+    "俄文維基百科：БМД-1"
+   ]
+  }
+ },
+ "aliases": [
+  "bmd-1"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：BMD-1",
+   "url": "https://en.wikipedia.org/wiki/BMD-1"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：БМД-1",
+   "url": "https://ru.wikipedia.org/wiki/БМД-1"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

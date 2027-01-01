@@ -1,0 +1,239 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "rapier-sam",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "missile",
+ "name": {
+  "zh": "輕劍防空飛彈系統",
+  "en": "Rapier (missile)"
+ },
+ "year": 1971,
+ "maker": "英國飛機公司；後來的 MBDA",
+ "countries": [
+  "GB",
+  "CH",
+  "TR",
+  "OM",
+  "SG",
+  "AU",
+  "MY"
+ ],
+ "summary": "英國陸軍用了五十年的短程防空，原理很簡單：操作員把十字對準飛機，飛彈就照著飛過去撞它。福克蘭戰爭時搬上聖卡洛斯灣。",
+ "specs": {
+  "range": {
+   "value": 8200,
+   "text": "400–8,200 m",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 0.4,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 3000,
+   "text": "Mk1；Mk2 有 5,000 的說法",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "battery_layout": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "radar": {
+   "value": "搜索雷達整合在發射架上；全天候用盲射（Blindfire）追蹤雷達",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "integration": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "mobility": {
+   "value": "拖車式，另有履帶自走型",
+   "src": "A"
+  },
+  "crew": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "built_count": {
+   "value": 600,
+   "text": "發射架約 600 座；飛彈約 25,000 枚",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "射程",
+   "8,200",
+   "",
+   "A"
+  ],
+  [
+   "射高",
+   "3,000",
+   "m",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "早期飛彈要直接打中才有效，工程師開玩笑叫它「撞彈」。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "1982",
+   "conflict": "福克蘭戰爭",
+   "result": "掩護聖卡洛斯灣登陸場，戰果多有爭議",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "輕劍飛彈",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "拖車式發射架",
+    "src": "A"
+   }
+  ],
+  "radar_air": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "radar_fc": [
+   {
+    "name": "Blindfire 追蹤雷達",
+    "note": "加裝後可夜間與全天候",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光學追瞄器",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "沒有機砲",
+   "src": "A"
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "chassis": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Rapier (missile)",
+    "日文維基百科：レイピア (ミサイル)"
+   ]
+  }
+ },
+ "aliases": [
+  "rapier-sam",
+  "rapier"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Rapier (missile)",
+   "url": "https://en.wikipedia.org/wiki/Rapier_(missile)"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：レイピア (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/レイピア_(ミサイル)"
+  }
+ },
+ "units_note": "這裡沒有整理部隊編制，使用國見上方清單。"
+}

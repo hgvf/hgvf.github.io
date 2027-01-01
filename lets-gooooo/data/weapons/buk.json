@@ -1,0 +1,302 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "buk",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "mrad",
+ "icon": "vls",
+ "name": {
+  "zh": "9K37 山毛櫸防空系統",
+  "en": "Buk (SA-11 Gadfly / SA-17 Grizzly)"
+ },
+ "year": 1980,
+ "maker": "Almaz-Antey",
+ "countries": [
+  "RU",
+  "UA",
+  "BY",
+  "AZ",
+  "DZ",
+  "EG",
+  "KZ",
+  "AM",
+  "CY",
+  "GE",
+  "IR"
+ ],
+ "branches": {
+  "RU": [
+   "army",
+   "air"
+  ],
+  "UA": [
+   "air"
+  ],
+  "BY": [
+   "ad"
+  ],
+  "AZ": [
+   "ad"
+  ],
+  "DZ": [
+   "ad"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "KZ": [
+   "ad"
+  ],
+  "AM": [
+   "ad"
+  ],
+  "CY": [
+   "army"
+  ],
+  "GE": [
+   "ad"
+  ],
+  "IR": [
+   "ad"
+  ]
+ },
+ "summary": "接替 2K12 的蘇聯履帶式中程防空系統，每輛發射車自帶射控雷達，單車就能接戰。2014 年馬來西亞航空 MH17 班機就是被它的飛彈擊落。",
+ "specs": {
+  "range": {
+   "value": 42,
+   "text": "3–42；對彈道飛彈 3–20",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 3,
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 25000,
+   "text": "15–25,000 m",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 4,
+   "text": "4；Buk-M3 為 6",
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "一個營有 1 輛指揮車、1 部目標搜索雷達車、6 輛發射雷達車（TELAR）、3 輛裝填發射車（TEL）",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 6,
+   "text": "每營 6 個射擊單位",
+   "src": "A"
+  },
+  "tracks": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Buk missile system",
+    "俄文維基百科：Бук (зенитный ракетный комплекс)"
+   ]
+  },
+  "integration": {
+   "value": "搜索雷達車把目標交給各發射雷達車，發射雷達車自帶射控雷達；裝填發射車須由發射雷達車導引",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Buk missile system",
+    "俄文維基百科：Бук (зенитный ракетный комплекс)"
+   ]
+  },
+  "reaction_time_s": {
+   "value": 10,
+   "src": "B"
+  },
+  "emplace_min": {
+   "value": 5,
+   "text": "不超過 5 分鐘",
+   "src": "A"
+  },
+  "mobility": {
+   "value": "履帶自走",
+   "src": "A"
+  },
+  "crew": {
+   "value": 4,
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Buk missile system",
+    "俄文維基百科：Бук (зенитный ракетный комплекс)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Buk missile system",
+    "俄文維基百科：Бук (зенитный ракетный комплекс)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "42",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "25,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "1980",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "主要有 Buk-M1、M1-2、M2 與 M3；M2 換裝相位陣列射控雷達，M3 每車 6 枚。查過的條目沒有逐一寫明服役年份。",
+ "usage": [
+  {
+   "text": "在俄軍防空網裡補在 S-300、S-400 之下，道爾與鎧甲之上。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2008",
+   "conflict": "俄羅斯與喬治亞戰爭",
+   "who": "喬治亞",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  },
+  {
+   "date": "2014-07",
+   "conflict": "頓巴斯戰爭",
+   "who": "烏克蘭東部上空",
+   "result": "馬來西亞航空 MH17 班機遭山毛櫸飛彈擊落",
+   "src": "A"
+  },
+  {
+   "date": "2020",
+   "conflict": "第二次納戈爾諾-卡拉巴赫戰爭",
+   "who": "亞美尼亞",
+   "result": "條目列為參戰紀錄",
+   "src": "A"
+  },
+  {
+   "date": "2022 起",
+   "conflict": "俄烏戰爭",
+   "who": "俄羅斯、烏克蘭",
+   "result": "雙方都使用",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "9M38 系列飛彈",
+    "note": "690 kg、彈頭 70 kg",
+    "src": "A"
+   },
+   {
+    "name": "9M317 系列飛彈",
+    "note": "射程約 50 km、彈頭 62–70 kg",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "發射雷達車（TELAR）",
+    "note": "4 枚待射",
+    "src": "A"
+   },
+   {
+    "name": "裝填發射車（TEL）",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "9S18 目標搜索雷達",
+    "src": "A"
+   },
+   {
+    "name": "9S18M1 目標搜索雷達",
+    "note": "搜索 140 km",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "9S35 射控雷達",
+    "note": "裝在每輛發射車上",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "營指揮車",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "履帶底盤",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Buk missile system",
+    "俄文維基百科：Бук (зенитный ракетный комплекс)"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Buk missile system",
+    "俄文維基百科：Бук (зенитный ракетный комплекс)"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "俄軍 2016 年約有 440 套以上（陸軍 350、空軍 80）；其他國家只列總數。",
+ "aliases": [
+  "buk",
+  "9k37",
+  "sa-11",
+  "sa-17",
+  "山毛櫸",
+  "山毛榉",
+  "Бук",
+  "gadfly",
+  "grizzly"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Buk missile system",
+   "url": "https://en.wikipedia.org/wiki/Buk_missile_system"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Бук (зенитный ракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Бук_(зенитный_ракетный_комплекс)"
+  }
+ }
+}

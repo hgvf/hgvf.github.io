@@ -1,0 +1,151 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "hq-10",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "ciws",
+ "role": "missile",
+ "icon": "ciws",
+ "name": {
+  "zh": "海紅旗 10 近迫飛彈",
+  "en": "HQ-10 / FL-3000N"
+ },
+ "year": 2011,
+ "maker": "上海航天技術研究院",
+ "countries": [
+  "CN",
+  "DZ",
+  "NG"
+ ],
+ "summary": "中國版的 RAM，從遼寧號到 056 型小艦都裝，發射箱有 8、15、18、24 枚幾種大小。",
+ "specs": {
+  "caliber_mm": {
+   "value": 127,
+   "src": "A"
+  },
+  "range_gun": {
+   "value": 9,
+   "text": "0.5–9 km；打超音速目標約 6 km",
+   "src": "A"
+  },
+  "rate_of_fire": {
+   "na": "發射飛彈，沒有射速"
+  },
+  "muzzle_velocity_ms": {
+   "na": "發射飛彈，沒有初速"
+  },
+  "ready_rounds": {
+   "value": 24,
+   "text": "8、15、18 或 24 枚",
+   "src": "A"
+  },
+  "weight_kg": {
+   "value": 20,
+   "text": "每枚飛彈",
+   "src": "A"
+  },
+  "guidance": {
+   "value": "紅外線成像；彈頭前面兩根角可能是被動雷達天線",
+   "src": "A"
+  },
+  "reaction_time_s": {
+   "value": 10,
+   "text": "號稱",
+   "src": "A"
+  }
+ },
+ "kpi": [
+  [
+   "待發彈藥",
+   "24",
+   "發",
+   "A"
+  ],
+  [
+   "全重",
+   "20",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "射高最低 1.5 公尺，就是衝著掠海飛彈來的。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "gun": [
+   {
+    "name": "none",
+    "src": "A"
+   },
+   {
+    "name": "src",
+    "src": "A"
+   }
+  ],
+  "radar": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-10",
+    "日文維基百科：HHQ-10 (ミサイル)"
+   ]
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：HQ-10",
+    "日文維基百科：HHQ-10 (ミサイル)"
+   ]
+  },
+  "ammo": [
+   {
+    "name": "海紅旗 10 飛彈",
+    "note": "長 2 m、直徑 127 mm",
+    "src": "A"
+   }
+  ],
+  "platform": [
+   {
+    "id": "liaoning",
+    "src": "A"
+   },
+   {
+    "id": "type-056",
+    "src": "A"
+   },
+   {
+    "id": "type-055",
+    "src": "A"
+   },
+   {
+    "id": "type-052d",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "hq-10",
+  "hhq-10",
+  "fl-3000n"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：HQ-10",
+   "url": "https://en.wikipedia.org/wiki/HQ-10"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：HHQ-10 (ミサイル)",
+   "url": "https://ja.wikipedia.org/wiki/HHQ-10_(ミサイル)"
+  }
+ }
+}

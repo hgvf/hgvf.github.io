@@ -1,0 +1,118 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "nite-hawk",
+ "status": "verified",
+ "revision": "2026-12-31T10:00:00Z",
+ "kind": "system",
+ "category": "optic",
+ "role": "pod",
+ "icon": "radar",
+ "name": {
+  "zh": "夜鷹瞄準莢艙",
+  "en": "AN/AAS-38 Nite Hawk"
+ },
+ "year": 1984,
+ "maker": "福特航太、洛克希德馬丁",
+ "countries": [
+  "US",
+  "AU",
+  "CA",
+  "ES",
+  "KW"
+ ],
+ "summary": "F/A-18 早期的紅外線莢艙，後來加上雷射，才能自己替炸彈照目標。",
+ "specs": {
+  "mode": {
+   "value": "前視紅外線、雷射指示、雷射追蹤",
+   "src": "A"
+  },
+  "band": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAS-38",
+    "日文維基百科：AN/AAS-38"
+   ]
+  },
+  "role": {
+   "value": "夜間對地攻擊的找目標與標定",
+   "src": "A"
+  },
+  "detect_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAS-38",
+    "日文維基百科：AN/AAS-38"
+   ]
+  },
+  "weight_kg": {
+   "value": 154.36,
+   "src": "A"
+  },
+  "dimensions": {
+   "value": "長 1.8 m、直徑 33 cm",
+   "src": "A"
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAS-38",
+    "日文維基百科：AN/AAS-38"
+   ]
+  }
+ },
+ "kpi": [
+  [
+   "全重",
+   "154.36",
+   "kg",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "facts": [],
+ "variants_note": "沒有另外整理改型，請看出處條目。",
+ "usage": [
+  {
+   "text": "跟 AAS-50 導航紅外線莢艙搭著用；生產超過 450 具。",
+   "src": "A"
+  }
+ ],
+ "combat": [],
+ "combat_note": "實戰紀錄寫在搭載它的武器頁。",
+ "equip": {
+  "partner": {
+   "value": null,
+   "searched": [
+    "英文維基百科：AN/AAS-38",
+    "日文維基百科：AN/AAS-38"
+   ]
+  },
+  "platform": [
+   {
+    "id": "f-a-18c",
+    "src": "A"
+   },
+   {
+    "id": "f-14",
+    "note": "F-14D",
+    "src": "A"
+   }
+  ]
+ },
+ "aliases": [
+  "nite-hawk",
+  "aas-38"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：AN/AAS-38",
+   "url": "https://en.wikipedia.org/wiki/AN/AAS-38"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "日文維基百科：AN/AAS-38",
+   "url": "https://ja.wikipedia.org/wiki/AN/AAS-38"
+  }
+ }
+}

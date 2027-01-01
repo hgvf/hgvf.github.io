@@ -1,0 +1,339 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "tor",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "shorad",
+ "icon": "vls",
+ "name": {
+  "zh": "9K330 道爾防空系統",
+  "en": "Tor (SA-15 Gauntlet)"
+ },
+ "year": 1986,
+ "maker": "IEMZ Kupol；Almaz-Antey 設計",
+ "countries": [
+  "RU",
+  "BY",
+  "GR",
+  "CN",
+  "EG",
+  "IR",
+  "CY",
+  "DZ",
+  "AM",
+  "UA"
+ ],
+ "branches": {
+  "RU": [
+   "army"
+  ],
+  "BY": [
+   "ad"
+  ],
+  "GR": [
+   "army",
+   "air"
+  ],
+  "CN": [
+   "army"
+  ],
+  "EG": [
+   "ad"
+  ],
+  "IR": [
+   "ad"
+  ],
+  "CY": [
+   "army"
+  ],
+  "DZ": [
+   "ad"
+  ],
+  "AM": [
+   "ad"
+  ],
+  "UA": [
+   "army"
+  ]
+ },
+ "summary": "一輛車包辦搜索、追蹤與發射的蘇聯短程防空系統，飛彈垂直彈射，專打精準武器與低空目標。2020 年伊朗誤擊烏克蘭客機的就是它。",
+ "specs": {
+  "range": {
+   "value": 16,
+   "text": "M2 型 16；早期型 12",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": 1.5,
+   "text": "1.5–2",
+   "src": "A"
+  },
+  "ceiling_m": {
+   "value": 10000,
+   "text": "10 km（M2 型）",
+   "src": "A"
+  },
+  "missiles_per_launcher": {
+   "value": 8,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "每輛車就是一個獨立射擊單位",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 4,
+   "text": "M1 型 2 個、M2E 型 4 個",
+   "src": "A"
+  },
+  "tracks": {
+   "value": "原型可偵測 48 個、追蹤 10 個目標；M2 型 144 個與 20 個",
+   "src": "A"
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tor missile system",
+    "俄文維基百科：Тор (зенитный ракетный комплекс)"
+   ]
+  },
+  "integration": {
+   "value": "搜索雷達、追蹤雷達與飛彈都在同一輛車上，可獨立作戰",
+   "src": "A"
+  },
+  "datalink": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tor missile system",
+    "俄文維基百科：Тор (зенитный ракетный комплекс)"
+   ]
+  },
+  "reaction_time_s": {
+   "value": 8,
+   "text": "7–8 秒；依型別 5–8 秒",
+   "src": "A"
+  },
+  "emplace_min": {
+   "value": 3,
+   "src": "A"
+  },
+  "mobility": {
+   "value": "履帶自走，34 公噸、時速 65 km；另有輪型、拖曳與固定式",
+   "src": "A"
+  },
+  "crew": {
+   "value": 4,
+   "text": "1 名駕駛、3 名操作員；M1 型 3 人",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tor missile system",
+    "俄文維基百科：Тор (зенитный ракетный комплекс)"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tor missile system",
+    "俄文維基百科：Тор (зенитный ракетный комплекс)"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "16",
+   "km",
+   "A"
+  ],
+  [
+   "升限",
+   "10,000",
+   "m",
+   "A"
+  ],
+  [
+   "服役",
+   "1986",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "有 Tor-M1、Tor-M2 等改型；條目沒有逐一寫明可確認的服役年份。",
+ "usage": [
+  {
+   "text": "行進間可搜索與追蹤目標，原型要停車才能發射。",
+   "src": "A"
+  },
+  {
+   "text": "電波指令導引，受干擾時改用光學追蹤。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2020-01-08",
+   "conflict": "伊朗誤擊客機事件",
+   "who": "伊朗",
+   "result": "兩枚 Tor-M1 飛彈誤擊烏克蘭國際航空 752 號班機",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "9M330 飛彈",
+    "note": "167 kg、彈頭 15 kg、2.8 馬赫",
+    "src": "A"
+   },
+   {
+    "name": "9M331 飛彈",
+    "note": "M1 型",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "車內垂直發射箱",
+    "note": "8 枚",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "F 頻脈波都卜勒 3D 搜索雷達",
+    "note": "最大 25 km",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "G/H 頻相位陣列射控雷達",
+    "src": "A"
+   }
+  ],
+  "sensor": [
+   {
+    "name": "光學追蹤系統",
+    "note": "受電子干擾時使用",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "9A330 戰鬥車",
+    "src": "A"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "c2": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tor missile system",
+    "俄文維基百科：Тор (зенитный ракетный комплекс)"
+   ]
+  },
+  "support": {
+   "value": null,
+   "searched": [
+    "英文維基百科：Tor missile system",
+    "俄文維基百科：Тор (зенитный ракетный комплекс)"
+   ]
+  }
+ },
+ "units": [
+  {
+   "name": "Hellenic Army",
+   "zh": "希臘陸軍",
+   "country": "GR",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 21,
+   "note": "Tor-M1，2025 年",
+   "src": "A"
+  },
+  {
+   "name": "Hellenic Air Force",
+   "zh": "希臘空軍",
+   "country": "GR",
+   "branch": "空軍",
+   "status": "active",
+   "qty": 4,
+   "note": "Tor-M1，2025 年",
+   "src": "A"
+  },
+  {
+   "name": "Belarus",
+   "zh": "白俄羅斯",
+   "country": "BY",
+   "branch": "防空軍",
+   "status": "active",
+   "qty": 25,
+   "note": "21 套 Tor-M2E、4 套 Tor-M2K，2025 年",
+   "src": "A"
+  },
+  {
+   "name": "Cyprus National Guard",
+   "zh": "賽普勒斯國民警衛隊",
+   "country": "CY",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 6,
+   "note": "Tor-M1，2025 年",
+   "src": "A"
+  },
+  {
+   "name": "Iran",
+   "zh": "伊朗",
+   "country": "IR",
+   "branch": "防空部隊",
+   "status": "active",
+   "qty": 29,
+   "note": "Tor-M1，2025 年",
+   "src": "A"
+  },
+  {
+   "name": "China",
+   "zh": "中國",
+   "country": "CN",
+   "branch": "陸軍",
+   "status": "active",
+   "qty": 24,
+   "note": "Tor-M1，2025 年",
+   "src": "A"
+  }
+ ],
+ "units_asof": "2026-12",
+ "aliases": [
+  "tor",
+  "9k330",
+  "sa-15",
+  "道爾",
+  "道尔",
+  "Тор",
+  "gauntlet",
+  "tor-m1",
+  "tor-m2"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：Tor missile system",
+   "url": "https://en.wikipedia.org/wiki/Tor_missile_system"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "俄文維基百科：Тор (зенитный ракетный комплекс)",
+   "url": "https://ru.wikipedia.org/wiki/Тор_(зенитный_ракетный_комплекс)"
+  }
+ }
+}

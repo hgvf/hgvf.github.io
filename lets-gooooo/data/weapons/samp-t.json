@@ -1,0 +1,244 @@
+{
+ "schema": "lets-weapon/1",
+ "id": "samp-t",
+ "status": "verified",
+ "revision": "2026-12-29T12:00:00Z",
+ "kind": "platform",
+ "category": "airdefense",
+ "role": "lrad",
+ "icon": "vls",
+ "name": {
+  "zh": "SAMP/T 中程地對空飛彈系統",
+  "en": "SAMP/T (Mamba)"
+ },
+ "year": 2010,
+ "maker": "Eurosam（Thales 與 MBDA 合資）",
+ "countries": [
+  "FR",
+  "IT",
+  "SG",
+  "UA"
+ ],
+ "branches": {
+  "FR": [
+   "air"
+  ],
+  "IT": [
+   "army"
+  ],
+  "SG": [
+   "air"
+  ],
+  "UA": [
+   "air"
+  ]
+ },
+ "summary": "歐洲自製、對標愛國者的防空系統，用垂直發射的 Aster 30 飛彈，360 度都能接戰，也能攔短程彈道飛彈。烏克蘭從 2023 年起使用。",
+ "specs": {
+  "range": {
+   "value": 120,
+   "text": "對飛機 120；NG 型 150 以上",
+   "src": "A"
+  },
+  "min_range_km": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  },
+  "ceiling_m": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  },
+  "missiles_per_launcher": {
+   "value": 8,
+   "src": "A"
+  },
+  "battery_layout": {
+   "value": "4–6 具發射架、1 部多功能雷達、1 輛接戰管制車",
+   "src": "A"
+  },
+  "engage_count": {
+   "value": 10,
+   "src": "A"
+  },
+  "tracks": {
+   "value": "追蹤 100 個空中目標",
+   "src": "A"
+  },
+  "integration": {
+   "value": "取得外部遠程預警資料後，可攔截 600 km 外發射的戰術彈道飛彈",
+   "src": "A"
+  },
+  "datalink": {
+   "value": "指揮模組配 MIDS-LVT 終端機，可接入其他防空單位",
+   "src": "B"
+  },
+  "reaction_time_s": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  },
+  "emplace_min": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  },
+  "mobility": {
+   "value": "整套可用 C-130 級運輸機空運",
+   "src": "A"
+  },
+  "crew": {
+   "value": 14,
+   "text": "四具發射架的連 14 人",
+   "src": "A"
+  },
+  "built_count": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  },
+  "unit_cost": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  }
+ },
+ "facts": [],
+ "kpi": [
+  [
+   "射程",
+   "120",
+   "km",
+   "A"
+  ],
+  [
+   "服役",
+   "2010",
+   "年",
+   "A"
+  ]
+ ],
+ "variants": [],
+ "variants_note": "查過的條目沒有列出可確認年份的改型。",
+ "usage": [
+  {
+   "text": "四具發射架的連只要 14 人操作。",
+   "src": "A"
+  }
+ ],
+ "combat": [
+  {
+   "date": "2023 起",
+   "conflict": "俄烏戰爭",
+   "who": "烏克蘭",
+   "result": "用於攔截俄軍彈道飛彈；初期有軟體問題，評價不一",
+   "src": "A"
+  }
+ ],
+ "equip": {
+  "missile": [
+   {
+    "name": "Aster 30",
+    "src": "A"
+   }
+  ],
+  "launcher": [
+   {
+    "name": "垂直發射架",
+    "note": "每具 8 枚",
+    "src": "A"
+   }
+  ],
+  "radar_air": [
+   {
+    "name": "多功能雷達",
+    "src": "A"
+   },
+   {
+    "name": "Ground Fire 300",
+    "note": "NG 型，法國版",
+    "src": "A"
+   },
+   {
+    "name": "Kronos GMHP",
+    "note": "NG 型，義大利版",
+    "src": "A"
+   }
+  ],
+  "radar_fc": [
+   {
+    "name": "多功能雷達",
+    "src": "A"
+   }
+  ],
+  "c2": [
+   {
+    "name": "接戰管制車",
+    "src": "A"
+   }
+  ],
+  "chassis": [
+   {
+    "name": "Renault Kerax",
+    "note": "法國",
+    "src": "B"
+   },
+   {
+    "name": "Iveco ACTL",
+    "note": "義大利",
+    "src": "B"
+   }
+  ],
+  "support": [
+   {
+    "name": "地面裝填車（MRT）",
+    "note": "載 8 枚備彈，30 分鐘內完成裝填",
+    "src": "B"
+   }
+  ],
+  "gun": {
+   "none": "條目所列組成沒有火砲",
+   "src": "A"
+  },
+  "sensor": {
+   "value": null,
+   "searched": [
+    "英文維基百科：SAMP/T",
+    "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba"
+   ]
+  }
+ },
+ "units": [],
+ "units_note": "查過的條目沒有逐一列出番號。",
+ "aliases": [
+  "samp/t",
+  "mamba",
+  "aster 30",
+  "samp-t"
+ ],
+ "sources": {
+  "A": {
+   "type": "Wikipedia",
+   "title": "英文維基百科：SAMP/T",
+   "url": "https://en.wikipedia.org/wiki/SAMP/T"
+  },
+  "B": {
+   "type": "Wikipedia",
+   "title": "法文維基百科：Système sol-air moyenne portée/terrestre (SAMP/T) - Mamba",
+   "url": "https://fr.wikipedia.org/wiki/Système_sol-air_moyenne_portée/terrestre_(SAMP/T)_-_Mamba"
+  }
+ }
+}
