@@ -583,3 +583,129 @@ ac('m621', 2.2, .02)
 ac('m811', 2.5, .02)
 ac('gsh-6-23', 1.4, .023, barrels=6, gatling=1)
 ac('bofors-l70', 3.5, .04, mbrake=1)
+
+# ================= 圖鑑補完：主動防禦與反應／複合裝甲（組件） =================
+PRO = dict(az=-44, el=16)
+def _back(w, h, t=.12, m='army'):
+    """A section of armour plate to mount add-on protection on; front face toward +X."""
+    box(-t * .5, 0, 0, t, w, h, m); [box(-t, s * (w / 2 - .06), 0, t * .6, .06, h * .9, 'gun') for s in S2]
+
+def era_grid(cols, rows, bw, bh, bt=.12, m='army', gap=.03, wedge=0, lip='gun'):
+    """Explosive reactive armour: a grid of reactive boxes on a backing plate."""
+    W = cols * (bw + gap) + .12; H = rows * (bh + gap) + .12; _back(W, H, m=m)
+    for i in range(cols):
+        for j in range(rows):
+            y = (i - (cols - 1) / 2) * (bw + gap); z = (j - (rows - 1) / 2) * (bh + gap)
+            if wedge:
+                prism([(0, -bh / 2), (bt * 1.7, -bh / 2), (bt * .7, bh / 2), (0, bh / 2)], y - bw / 2, y + bw / 2, m)
+                rings(lip, [[(0, y - bw / 2, z + bh / 2 + t_) for t_ in (0,)] for _ in (0,)]) if 0 else box(bt * .3, y, z + bh / 2, bt * .7, bw, .03, lip)
+                [globals().__setitem__('_z', z)]  # noop
+            else:
+                box(bt * .5, y, z, bt, bw, bh, m); box(bt * 1.02, y, z, .02, bw * .9, bh * .9, lip)
+    # mount in actual z: shift boxes by z already applied via center; add frame
+    [box(bt * .5, s * W / 2, 0, bt, .05, H, 'gun') for s in S2]
+
+def era_wedge(cols, rows, bw, bh, m='army', gap=.03):
+    """Heavy built-in ERA (Kontakt-5 style): wedge-faced blocks."""
+    W = cols * (bw + gap) + .12; H = rows * (bh + gap) + .12; _back(W, H, m=m)
+    for i in range(cols):
+        for j in range(rows):
+            y = (i - (cols - 1) / 2) * (bw + gap); z = (j - (rows - 1) / 2) * (bh + gap)
+            rings(m, [[(0, y - bw / 2, z - bh / 2), (0, y + bw / 2, z - bh / 2), (0, y + bw / 2, z + bh / 2), (0, y - bw / 2, z + bh / 2)],
+                      [(.20, y - bw / 2, z - bh / 2), (.20, y + bw / 2, z - bh / 2), (.07, y + bw / 2, z + bh / 2), (.07, y - bw / 2, z + bh / 2)]])
+            box(.1, y, z, .02, bw * .9, bh * .88, 'gun')
+
+def tiles(cols, rows, tw, th, m='sand', shape='sq', bolt=1):
+    """Modular applique / composite tiles bolted to a backing plate."""
+    W = cols * tw + .12; H = rows * th + .12; _back(W, H, m='army')
+    for i in range(cols):
+        for j in range(rows):
+            y = (i - (cols - 1) / 2) * tw; z = (j - (rows - 1) / 2) * th
+            if shape == 'hex':
+                hy = y + (th * .5 if (i % 2) else 0)
+                rings(m, [[(q, hy + tw * .5 * math.cos(a), z + th * .55 * math.sin(a)) for a in (k * math.tau / 6 for k in range(6))] for q in (0, .07)])
+            else:
+                box(.04, y, z, .08, tw * .9, th * .9, m)
+                if bolt: [box(.085, y + sy * tw * .34, z + sz * th * .34, .02, .03, .03, 'gun') for sy in S2 for sz in S2]
+
+def aps_hardkill(tubes=2, radar=1, vert=0, box_w=.7, tl=.9, m='army', rmount='side'):
+    """Hard-kill active protection: a rotating launcher with interceptor tubes and flat radar panels."""
+    _back(1.4, 1.2)
+    with at(.2, 0, 0):
+        cyl((0, 0, -.5), (0, 0, .2), .18, 'gun', n=18)  # pedestal
+        box(.1, 0, .35, .4, box_w, .4, m)  # launcher housing
+        for k in range(tubes):
+            off = (k - (tubes - 1) / 2) * .24
+            if vert: cyl((.1, off, .45), (.1, off, .45 + tl), .1, 'gun', n=14); cyl((.1, off, .45 + tl), (.1, off, .45 + tl + .02), .07, 'black', n=12)
+            else:
+                with at(.1, off, .4, pitch=6): cyl((0, 0, 0), (tl, 0, 0), .11, 'gun', n=14); cyl((tl, 0, 0), (tl + .02, 0, 0), .08, 'black', n=12)
+    if radar:
+        for s in (S2 if radar > 1 else (1,)):
+            with at(.12, s * .5, .35, yaw=s * 34): box(.05, 0, 0, .06, .34, .44, 'faced'); [box(.085, 0, -.14 + q * .07, .02, .3, .02, 'copper') for q in range(5)]
+
+@model('kontakt-1', 1.4, **PRO)
+def kontakt1(): era_grid(5, 4, .23, .14, bt=.12, gap=.04, m='army')
+@model('kontakt-5', 1.5, **PRO)
+def kontakt5(): era_wedge(4, 3, .3, .25, m='olive', gap=.04)
+@model('chobham', 1.4, **PRO)
+def chobham():
+    """Composite laminate block: steel skins over ceramic and elastomer layers, the layers showing on the exposed edges."""
+    layers = [('steel', .05), ('cer', .13), ('gun', .03), ('cer', .13), ('gun', .03), ('cer', .13), ('steel', .05), ('rub', .05), ('army', .12)]
+    x = -sum(w for _, w in layers) / 2
+    for c, w in layers:
+        box(x + w / 2, 0, 0, w, 1.3, 1.05, c); x += w  # each layer a full slab; colours differ through the thickness
+    [box(x - .02, y, z, .03, .06, .06, 'gun') for y in (-.42, 0, .42) for z in (-.34, .34)]  # bolt heads on the front face
+@model('mexas', 1.4, **PRO)
+def mexas(): tiles(4, 4, .3, .26, m='sand', shape='sq')
+@model('amap', 1.4, **PRO)
+def amap(): tiles(4, 4, .3, .28, m='cream', shape='hex', bolt=0)
+@model('slat-armor', 1.8, az=-46, el=16)
+def slat():
+    """Standoff bar (slat/cage) armour: horizontal bars on brackets."""
+    _back(1.6, 1.2, m='army')
+    for j in range(9): z = (j - 4) * .14; cyl((.34, -.78, z), (.34, .78, z), .02, 'gun', n=8)
+    [cyl((0, s * .7, 0), (.36, s * .7, 0), .025, 'gun', n=8) for s in S2]; [box(.18, y, .0, .04, .04, 1.1, 'gun') for y in (-.4, .4)]
+@model('trophy', 1.6, **PRO)
+def trophy(): aps_hardkill(tubes=1, radar=2, box_w=.8, tl=.5, m='army')
+@model('arena', 1.8, az=-44, el=22)
+def arena():
+    """Arena: a curved rack of vertical launch silos round the turret with a radar on top."""
+    _back(1.8, .5, m='army')
+    for k in range(9):
+        a = -.9 + k * .22; x, y = .3 + .1 * math.cos(a), 1.4 * math.sin(a) * .5
+        cyl((x, y, .0), (x, y, .5), .1, 'gun', n=12); cyl((x, y, .5), (x, y, .52), .07, 'black', n=10)
+    box(.3, 0, .78, .4, .5, .3, 'gun'); box(.52, 0, .78, .04, .42, .24, 'faced')  # radar
+@model('drozd', 1.4, **PRO)
+def drozd():
+    """Drozd: side banks of short forward-firing mortar tubes."""
+    _back(1.2, .8)
+    box(.12, 0, 0, .3, 1.0, .5, 'army')
+    for k in range(4):
+        y = (k - 1.5) * .24
+        with at(.25, y, .05, pitch=8): cyl((0, 0, 0), (.5, 0, 0), .08, 'gun', n=12); cyl((.5, 0, 0), (.52, 0, 0), .06, 'black', n=10)
+@model('iron-fist', 1.3, **PRO)
+def ironfist(): aps_hardkill(tubes=2, radar=1, box_w=.5, tl=.8, m='sand')
+@model('quick-kill', 1.4, **PRO)
+def quickkill(): aps_hardkill(tubes=4, radar=1, vert=1, box_w=.6, tl=.7, m='army')
+@model('strikeshield', 1.4, **PRO)
+def strikeshield():
+    """AMAP-ADS: very flat hard-kill modules with embedded sensors, close to the hull."""
+    _back(1.4, 1.1, m='gun')
+    for i in range(3):
+        for j in range(3):
+            y = (i - 1) * .42; z = (j - 1) * .34; box(.07, y, z, .14, .38, .3, 'stealth'); box(.145, y, z, .02, .3, .22, 'steel')
+            box(.15, y - .14, z - .1, .02, .05, .05, 'screen')  # sensor dot
+@model('muss', 1.2, **PRO)
+def muss():
+    """MUSS soft-kill: a warning-sensor head and a bank of multispectral grenade launchers."""
+    _back(1.0, .9)
+    box(.1, 0, .35, .3, .5, .4, 'army')  # sensor head
+    for k in range(4): a = k * math.tau / 4 + .4; box(.26, .2 * math.cos(a), .35 + .18 * math.sin(a), .06, .1, .1, 'glass')
+    for k in range(4): y = (k - 1.5) * .18; cyl((.12, y, -.15), (.34, y, -.05), .045, 'gun', n=10)  # launchers
+@model('shtora', 1.3, **PRO)
+def shtora():
+    """Shtora-1: two infrared dazzler emitters and laser-warning receivers."""
+    _back(1.2, .6, m='army')
+    for s in S2:
+        with at(.12, s * .42, .1): cyl((0, 0, 0), (.22, 0, 0), .16, 'gun', n=18); cyl((.22, 0, 0), (.26, 0, 0), .15, 'red', n=18); cyl((.26, 0, 0), (.27, 0, 0), .12, 'orange', n=16)
+    for s in S2: box(.1, s * .16, .34, .12, .12, .14, 'gun'); box(.17, s * .16, .34, .02, .08, .1, 'glass')  # laser warning receivers

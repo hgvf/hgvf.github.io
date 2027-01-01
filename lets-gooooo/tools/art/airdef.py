@@ -107,3 +107,41 @@ def skysabre():
     G = 'nato'; trailer(G, 9)
     with at(-1.0, 0, 1.6, pitch=84):
         tubes(3.2, .13, (-.6, -.2, .2, .6), (.3, .7), G, square=True, rings_=3); box(1.4, 0, -.2, 3.0, 2.0, .2, 'army')
+
+# ================= 圖鑑補完：陸基短程防空（SHORAD） =================
+def _shmsl(x, y, z, l=2.9, r=.07, m='white', yaw=0, pitch=12):
+    """A small rail-launched air-defence missile (Stinger / Sidewinder class)."""
+    with at(x, y, z, yaw=yaw, pitch=pitch):
+        cyl((-l / 2, 0, 0), (l / 2 - r * 6, 0, 0), r, m, n=12); cyl((l / 2 - r * 6, 0, 0), (l / 2, 0, 0), r, 'gun', r * .12, n=12)
+        cross(-l * .3, -l * .46, -l * .34, -l * .46, r, r * 2.4, .03, m); cross(l * .22, l * .1, l * .18, l * .08, r, r * 2.0, .03, m)
+
+@model('mim-72', 6.0, az=-50, el=14)
+def chaparral():
+    """MIM-72 Chaparral: an M730 tracked carrier with a turret of four rail-launched missiles."""
+    G = 'army'; tracked(G, 5.9, H=1.7)
+    with at(-.4, 0, 1.7):
+        cyl((0, 0, 0), (0, 0, .45), .72, G, n=22); box(0, 0, .55, 1.4, 1.7, .75, G)  # trainable turret
+        box(.4, -.95, .7, .5, .5, .5, 'glass')  # gunner sight
+        with at(.1, 0, 1.0, pitch=12):
+            for s in S2:
+                box(0, s * .55, 0, 2.2, .14, .12, 'gun')  # rail beam
+                _shmsl(.2, s * .55, .18, 2.9, .075, m='white')
+                _shmsl(.2, s * .55, -.18, 2.9, .075, m='white')
+
+@model('avenger-shorad', 5.0, az=-50, el=14)
+def avenger():
+    """AN/TWQ-1 Avenger: a HMMWV carrying a turret with two Stinger launch pods and a gun."""
+    G = 'army'; L = 4.8; X = L / 2
+    for x in (X - 1.1, -X + 1.2):
+        for s in S2: tyre(x, s * .92, .5, .5, .34, G)
+    prism([(-X, .5), (-X, 1.55), (-X + .7, 1.75), (X - 1.7, 1.75), (X - 1.3, 1.25), (X, 1.15), (X, .55)], -.92, .92, G)
+    box(X - 2.0, 0, 1.95, 1.3, 1.7, .5, 'glass')  # cab windscreen
+    with at(-.5, 0, 1.85):
+        cyl((0, 0, 0), (0, 0, .5), .55, G, n=20); box(0, 0, .75, .9, 1.0, .7, G)  # turret basket
+        box(.35, -.7, .95, .9, .18, .18, 'gun'); cyl((.55, -.7, .95), (1.5, -.7, .95), .04, 'gun', n=10)  # .50 cal / gun
+        for s in S2:
+            with at(.05, s * .78, 1.0, pitch=12):
+                box(.0, 0, 0, 1.3, .62, 1.0, G)  # Stinger pod (4 missiles)
+                for a in S2:
+                    for b in S2: cyl((.62, a * .16, b * .22), (.66, a * .16, b * .22), .08, 'black', n=10); [cyl((-.5 + q * .28, a * .16, b * .22), (-.46 + q * .28, a * .16, b * .22), .1, 'navyd', n=10) for q in range(4)]
+        box(.5, .75, 1.5, .5, .4, .5, 'gun')  # FLIR sight

@@ -494,3 +494,51 @@ def barracks():
     [box(-19 + i * 2.3, -13.4, .55, 2, 1.0, 1.1, 'sand' if i % 2 else 'sandd') for i in range(6)]; [box(9 + i * 2.3, -13.4, .55, 2, 1.0, 1.1, 'sandd' if i % 2 else 'sand') for i in range(6)]
     with at(27, -6, 0, yaw=90): prism([(-2.35, .62), (-2.35, 1.5), (.55, 1.6), (.8, 1.2), (2.2, 1.0), (2.2, .6)], -.9, .9, 'sand'); [tyre(x, s * .92, .46, .46, .3, 'sand') for x in (1.5, -1.6) for s in S2]
     cyl((-28, 6, 0), (-28, 6, 12), .5, 'steel'); cyl((-28, 6, 12), (-28, 6, 16), 2.6, 'steel', 2.6, n=24); cyl((-28, 6, 16), (-28, 6, 17.4), 2.6, 'steel', .3, n=24)
+
+# ================= 圖鑑補完：艦載飛彈發射架與近迫飛彈系統 =================
+def twin_arm(base_h=1.8, arm_l=4.4, pitch=20, m='navy', box_mag=0, rails=2):
+    """Trainable twin-arm (or single-arm) guided-missile launcher with a magazine below."""
+    ring(1.7, .5); cyl((0, 0, .5), (0, 0, base_h), 1.0, m)
+    if box_mag: [box(0, s * .8, base_h - .5, 2.6, 1.3, 1.1, m) for s in S2]  # Mk 26 flanking magazine
+    with at(0, 0, base_h + .3, pitch=pitch):
+        for k in range(rails):
+            y = (k - (rails - 1) / 2) * 1.1
+            box(-.3, y, .05, arm_l * .8, .42, .4, 'navyd'); at_missile(.3, y, .45, arm_l, .22)
+        box(-arm_l * .34, 0, .05, .5, rails * 1.1 + .3, .5, m)  # arm root
+
+def vls(cols, rows, cell=.85, h=6.2, m='navy', lid='navyd', openc=1):
+    """Vertical launching system: an array of cells with deck hatches; one cell open."""
+    for i in range(cols):
+        for j in range(rows):
+            x = (i - (cols - 1) / 2) * cell; y = (j - (rows - 1) / 2) * cell
+            op = openc and i == 0 and j == 0
+            box(x, y, h / 2, cell * .92, cell * .92, h, m)
+            if op: box(x, y, h - .1, cell * .8, cell * .8, .3, 'black')
+            else: box(x, y, h + .05, cell * .86, cell * .86, .12, lid); box(x, y, h + .12, cell * .8, .05, .03, 'gun')
+    box(0, 0, h * .5, cols * cell + .2, rows * cell + .2, .3, 'gun'); box(0, 0, .15, cols * cell + .3, rows * cell + .3, .3, 'deck')
+    if openc:
+        with at(-(cols - 1) / 2 * cell, -(rows - 1) / 2 * cell, h + .2, pitch=90): missile_small(3.2, .22, 'white')
+
+def ciws_ram(cells, m='navy', dome=1, cols=None):
+    """RAM-type point-defence launcher on a trainable mount; optional Phalanx-style radome (SeaRAM)."""
+    cols = cols or (6 if cells > 12 else 4); rows = -(-cells // cols)
+    ring(1.0, .4); cyl((0, 0, .4), (0, 0, 1.3), .8, m)
+    with at(0, 0, 1.5, pitch=12):
+        box(-.1, 0, .55, 1.3, cols * .28 + .3, rows * .3 + .3, m)
+        n = 0
+        for j in range(rows):
+            for i in range(cols):
+                if n >= cells: break
+                y = (i - (cols - 1) / 2) * .28; z = .55 + (j - (rows - 1) / 2) * .3
+                cyl((.55, y, z), (.58, y, z), .11, 'black', n=10); cyl((.3, y, z), (.55, y, z), .12, 'navyd', n=10); n += 1
+        if dome:
+            cyl((-.2, 0, .55 + rows * .18), (-.2, 0, .95 + rows * .18), .5, 'navyd', n=20); sph(-.2, 0, 1.3 + rows * .18, .55, 'cream', n=22)
+
+VIEW = dict(az=-50, el=20)
+model('mk13', 6.5, **VIEW)(mk13)
+model('mk11', 7, **VIEW)(lambda: twin_arm(base_h=1.9, arm_l=4.6, m='navy', rails=2))
+model('mk26', 7, **VIEW)(lambda: twin_arm(base_h=1.5, arm_l=4.4, m='navy', box_mag=1, rails=2))
+model('k-vls', 7.5, **VIEW)(lambda: vls(4, 2, cell=.9, h=6.5, m='navy'))
+model('gjb-5860', 7.5, **VIEW)(lambda: vls(4, 2, cell=.85, h=6.2, m='ednavy', lid='gun'))
+model('searam', 4.5, **VIEW)(lambda: ciws_ram(11, dome=1, cols=4))
+model('hq-10', 4.5, **VIEW)(lambda: ciws_ram(18, dome=0, cols=6))
