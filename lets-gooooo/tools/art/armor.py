@@ -487,3 +487,99 @@ openspg('m7-priest', 6.0, 2.88, 'odg', 6, 3.3, .075, 6.2, 0, deck=1.35, cab=True
 spgm('auf1', 6.59, 3.1, 1.6, 'nato', [(-2.8, 1.3), (.4, 1.45), (1.3, .8)], 1.5, 6.2, .1, total=10.25, pitch=6, k=.86, evac=1, n=5, wr=.33, gl=.28, nz=.85)
 spgm('m1299', 6.19, 3.15, 1.55, 'nato', [(-2.6, 1.35), (.4, 1.45), (1.2, .85)], 1.4, 8.4, .1, total=13.3, pitch=6, k=.86, evac=1, n=7, wr=.3, gl=.26, nz=.85, skirt='thin')
 towed('fh-88', 11.0, 'jungle', 6.8, .11, wr=.6, trail=4.6, spread=22, jacket=.4, apu=True)
+
+# ================= 圖鑑補完：戰車砲與機砲（獨立組件） =================
+import math as _m
+def _cradle(x0, r, m='army', h=None):
+    """Compact trunnion cradle and pedestal under a standalone gun at x0."""
+    h = h or r * 3.4
+    cyl((x0, 0, -h), (x0, 0, -r * 1.3), r * 1.9, 'gun', r * 2.6, n=26); box(x0, 0, -h - r * .3, r * 6.5, r * 6.5, r * .6, 'gun')
+    [box(x0, s * r * 1.8, -r * .4, r * 1.2, r * .5, r * 1.6, m) for s in S2]  # trunnion arms
+    cyl((x0 - r * .2, -r * 2.4, -r * .2), (x0 - r * .2, r * 2.4, -r * .2), r * .5, 'gun', n=14)  # trunnion axle
+
+def tankgun(l, cal, breech=.6, mb=0, evac=0, sleeve=0, m='army', bm=None, el=4):
+    """Standalone tank / anti-tank gun: breech block, cradle, barrel with optional thermal sleeve,
+       bore evacuator (fraction along the tube from the trunnion) and muzzle brake (1 double, 2 multi-baffle, 3 single)."""
+    r = cal / 2; bm = bm or m; xb = -l / 2
+    box(xb + breech * .5, 0, 0, breech, r * 3.8, r * 3.8, 'gun')  # breech block
+    box(xb - .05, 0, 0, .1, r * 2.8, r * 3.0, 'steel'); cyl((xb + breech * .34, 0, 0), (xb + breech * .34 + .05, 0, 0), r * 1.5, 'black', n=16)
+    x0 = xb + breech; _cradle(x0 + l * .06, r)
+    with at(x0, 0, 0, pitch=el):
+        d = l - breech
+        [cyl((0, s * r * 1.5, r * .25), (d * .3, s * r * 1.3, r * .25), r * .4, 'gun', n=12) for s in S2]  # recoil cylinders
+        box(d * .12, 0, r * 1.5, d * .24, r * 1.1, r * .45, 'gun')  # recoil guard
+        if sleeve: cyl((0, 0, 0), (d * .55, 0, 0), r * 1.5, bm, r * 1.4, n=22)  # thermal sleeve
+        cyl((0, 0, 0), (d - (r if mb else 0), 0, 0), r, bm, r * .88, n=18)  # tube
+        if evac: cyl((d * evac - r * 1.3, 0, 0), (d * evac + r * 1.3, 0, 0), r * 1.8, bm, n=22)  # bore evacuator
+        if mb == 1: brake(d, 0, r, double=True)
+        elif mb == 2:
+            cyl((d - r * 5, 0, 0), (d, 0, 0), r * 1.7, 'gun', n=18); [cyl((d - r * 5 + i * r * .7 - .02, 0, 0), (d - r * 5 + i * r * .7 + .02, 0, 0), r * 2.0, 'steel', n=18) for i in range(6)]
+        elif mb == 3: brake(d, 0, r, double=False)
+        cyl((d - .01, 0, 0), (d + .02, 0, 0), r * .55, 'black', n=14)
+
+def autocannon(l, cal, barrels=1, feed=1, mbrake=0, gatling=0, m='gun', spacing=None, recv=.34):
+    """Standalone autocannon: receiver, barrel(s), ammo feed / drive. gatling: rotating cluster of barrels."""
+    r = cal / 2; xb = -l / 2; sp = spacing or r * 3.2
+    box(xb + l * recv * .5, 0, 0, l * recv, r * 4.5, r * 4.5, m)  # receiver
+    box(xb - .04, 0, 0, .08, r * 4, r * 4, 'steel')
+    x0 = xb + l * recv
+    if gatling:
+        cyl((x0 - l * .12, 0, 0), (x0, 0, 0), r * 2.6, 'gun', r * 1.6, n=20)  # rotor housing
+        for k in range(barrels):
+            a = k * _m.tau / barrels; y, z = r * 1.7 * _m.cos(a), r * 1.7 * _m.sin(a)
+            cyl((x0 - l * .1, y, z), (l / 2, y, z), r, 'steel', n=8); cyl((l / 2 - .01, y, z), (l / 2 + .02, y, z), r * .5, 'black', n=8)
+        cyl((l / 2 - r * 2, 0, 0), (l / 2, 0, 0), r * 2.2, 'gun', n=18)  # muzzle clamp
+    else:
+        for k in range(barrels):
+            y = (k - (barrels - 1) / 2) * sp
+            cyl((x0 - l * .04, y, 0), (l / 2 - (r * 2 if mbrake else 0), y, 0), r, 'steel', r * .92, n=12)
+            if mbrake: cyl((l / 2 - r * 3.5, y, 0), (l / 2, y, 0), r * 1.5, 'gun', n=12); [box(l / 2 - r * 3.5 + i * r * 1.8, y, 0, .02, r * 2.8, r * 1.2, 'steel') for i in range(2)]
+            cyl((l / 2 - .01, y, 0), (l / 2 + .02, y, 0), r * .5, 'black', n=10)
+    if feed: box(xb + l * recv * .5, r * 2.8, r * .4, l * recv * .8, r * 1.8, r * 2.4, m)  # feed / drive
+    _cradle(xb + l * recv * .7, r * 1.4, h=r * 5.5)
+
+# ---- tank & anti-tank guns ----
+tg = lambda i, l, cal, **k: model(i, l * 1.12, az=-50, el=12)(lambda: tankgun(l, cal, **k))
+tg('2a20', 6.05, .115, evac=.5, breech=.72)
+tg('2a46', 6.0, .125, evac=.5, breech=.72)
+tg('2a82', 7.0, .125, breech=.74, sleeve=1)
+tg('2a70', 4.0, .10, breech=.5)
+tg('2a28', 2.2, .073, breech=.42, m='army')
+tg('d-10', 5.61, .10, evac=.8, mb=0)
+tg('f-34-gun', 3.16, .0762, breech=.5)
+tg('d-56t', 3.4, .0762, mb=2, breech=.46)
+tg('l7-gun', 5.46, .105, evac=.55)
+tg('l11', 6.6, .12, evac=.5)
+tg('l30', 6.6, .12, sleeve=1)
+tg('rh-120', 5.28, .12, evac=.5, sleeve=1)
+tg('type-10-gun', 5.3, .12, sleeve=1, evac=.5)
+tg('zpt-98', 6.0, .125, evac=.5)
+tg('cn120-26', 6.2, .12, sleeve=1)
+tg('kwk-36', 4.93, .088, mb=1)
+tg('kwk-40', 3.6, .075, mb=1)
+tg('kwk-42', 5.25, .075, mb=1)
+tg('kwk-43', 6.3, .088, mb=1)
+tg('75mm-m3', 2.81, .075)
+tg('76mm-m1', 3.8, .0762, mb=3)
+tg('90mm-m3', 4.6, .09, mb=3)
+tg('17-pounder', 4.2, .0762, mb=3)
+tg('azp-s-60', 4.39, .057, mb=3, breech=.5, el=16)
+
+# ---- autocannons ----
+ac = lambda i, l, cal, **k: model(i, l * 1.12, az=-50, el=12)(lambda: autocannon(l, cal, **k))
+ac('2a38', 3.0, .03, barrels=2, spacing=.14)
+ac('2a42', 3.03, .03)
+ac('2a72', 3.0, .03, recv=.3)
+ac('m230', 1.68, .03, recv=.4)
+ac('m242', 2.18, .025)
+ac('mk44-gun', 2.4, .03)
+ac('bushmaster-3', 3.2, .035)
+ac('ctas-40', 2.2, .04, recv=.42)
+ac('rarden', 2.44, .03, recv=.3)
+ac('rh-202', 2.6, .02)
+ac('kba', 2.5, .025)
+ac('mk-30', 3.0, .03)
+ac('m621', 2.2, .02)
+ac('m811', 2.5, .02)
+ac('gsh-6-23', 1.4, .023, barrels=6, gatling=1)
+ac('bofors-l70', 3.5, .04, mbrake=1)
